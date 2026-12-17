@@ -10,6 +10,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Org::BouncyCastle::Crypto::Tl
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Org.BouncyCastle.Crypto.Tls";
     const CLASS_NAME: &'static str = "TlsPeer";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Org.BouncyCastle.Crypto.Tls", "TlsPeer")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "Org.BouncyCastle.Crypto.Tls", "TlsPeer"
+                    )
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -40,21 +53,12 @@ impl std::ops::DerefMut for crate::Org::BouncyCastle::Crypto::Tls::TlsPeer {
 #[cfg(feature = "Org+BouncyCastle+Crypto+Tls+TlsPeer")]
 impl crate::Org::BouncyCastle::Crypto::Tls::TlsPeer {
     pub fn Cancel(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("Cancel")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Cancel",
-                            0usize
-                        )
-                    })
-            });
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 1u16)
+            .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 1u16, "Cancel"));
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -64,26 +68,17 @@ impl crate::Org::BouncyCastle::Crypto::Tls::TlsPeer {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsCipher>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::Org::BouncyCastle::Crypto::Tls::TlsCipher,
-                        >,
-                        0usize,
-                    >("GetCipher")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetCipher", 0usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 7u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    7u16, "GetCipher"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Org::BouncyCastle::Crypto::Tls::TlsCipher,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -94,47 +89,34 @@ impl crate::Org::BouncyCastle::Crypto::Tls::TlsPeer {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsCompression>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::Org::BouncyCastle::Crypto::Tls::TlsCompression,
-                        >,
-                        0usize,
-                    >("GetCompression")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetCompression", 0usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 6u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    6u16, "GetCompression"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Org::BouncyCastle::Crypto::Tls::TlsCompression,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn GetHandshakeTimeoutMillis(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), i32, 0usize>("GetHandshakeTimeoutMillis")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetHandshakeTimeoutMillis",
-                            0usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 2u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    2u16, "GetHandshakeTimeoutMillis"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -145,26 +127,17 @@ impl crate::Org::BouncyCastle::Crypto::Tls::TlsPeer {
         message: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         cause: quest_hook::libil2cpp::Gc<crate::System::Exception>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        u8,
-                        u8,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<crate::System::Exception>,
-                    ), quest_hook::libil2cpp::Void, 4usize>("NotifyAlertRaised")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "NotifyAlertRaised",
-                            4usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 8u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    8u16, "NotifyAlertRaised"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
                 .invoke_unchecked(self, (alertLevel, alertDescription, message, cause))?
@@ -176,23 +149,17 @@ impl crate::Org::BouncyCastle::Crypto::Tls::TlsPeer {
         alertLevel: u8,
         alertDescription: u8,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(u8, u8), quest_hook::libil2cpp::Void, 2usize>(
-                        "NotifyAlertReceived",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "NotifyAlertReceived",
-                            2usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 9u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    9u16, "NotifyAlertReceived"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (alertLevel, alertDescription))? };
         Ok(__cordl_ret.into())
@@ -201,26 +168,17 @@ impl crate::Org::BouncyCastle::Crypto::Tls::TlsPeer {
         &mut self,
         closehandle: quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsCloseable>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::Org::BouncyCastle::Crypto::Tls::TlsCloseable,
-                        >),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("NotifyCloseHandle")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "NotifyCloseHandle", 1usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 0u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    0u16, "NotifyCloseHandle"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (closehandle))? };
         Ok(__cordl_ret.into())
@@ -228,23 +186,17 @@ impl crate::Org::BouncyCastle::Crypto::Tls::TlsPeer {
     pub fn NotifyHandshakeComplete(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(
-                        "NotifyHandshakeComplete",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "NotifyHandshakeComplete",
-                            0usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 10u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    10u16, "NotifyHandshakeComplete"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -253,75 +205,79 @@ impl crate::Org::BouncyCastle::Crypto::Tls::TlsPeer {
         &mut self,
         secureRenegotiation: bool,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "NotifySecureRenegotiation",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "NotifySecureRenegotiation",
-                            1usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 5u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    5u16, "NotifySecureRenegotiation"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (secureRenegotiation))? };
         Ok(__cordl_ret.into())
     }
     pub fn RequiresExtendedMasterSecret(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("RequiresExtendedMasterSecret")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "RequiresExtendedMasterSecret",
-                            0usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 3u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    3u16, "RequiresExtendedMasterSecret"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn ShouldUseGmtUnixTime(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("ShouldUseGmtUnixTime")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ShouldUseGmtUnixTime",
-                            0usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 4u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    4u16, "ShouldUseGmtUnixTime"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
-    pub fn from_object_mut(object_param: *mut quest_hook::libil2cpp::Il2CppObject) -> *mut Self {
-        unsafe { (object_param as *mut Self) }
+    pub fn try_cast(object: &quest_hook::libil2cpp::Il2CppObject) -> Option<&Self> {
+        match <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(object.class()) {
+            true => Some(unsafe {
+                &*(object as *const quest_hook::libil2cpp::Il2CppObject as *const Self)
+            }),
+            false => None,
+        }
+    }
+    pub fn try_cast_mut(object: &mut quest_hook::libil2cpp::Il2CppObject) -> Option<&mut Self> {
+        let __cordl_matches =
+            <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(object.class());
+        match __cordl_matches {
+            true => Some(unsafe {
+                &mut *(object as *mut quest_hook::libil2cpp::Il2CppObject as *mut Self)
+            }),
+            false => None,
+        }
     }
 }
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+TlsPeer")]
-impl quest_hook::libil2cpp::ObjectType for crate::Org::BouncyCastle::Crypto::Tls::TlsPeer {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::Org::BouncyCastle::Crypto::Tls::TlsPeer {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+TlsPeer")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::Org::BouncyCastle::Crypto::Tls::TlsPeer {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

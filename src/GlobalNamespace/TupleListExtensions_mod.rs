@@ -10,6 +10,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::TupleListExt
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "TupleListExtensions";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "TupleListExtensions")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "TupleListExtensions"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -59,23 +67,37 @@ impl crate::GlobalNamespace::TupleListExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::IList_1<
-                                quest_hook::libil2cpp::Gc<crate::System::Tuple_2<T1, T2>>,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::IList_1<
+                                    quest_hook::libil2cpp::Gc<crate::System::Tuple_2<T1, T2>>,
+                                >,
                             >,
-                        >,
-                        T1,
-                        T2,
-                    ), quest_hook::libil2cpp::Void, 3usize>("Add")
+                            T1,
+                            T2,
+                        ), (T1, T2), quest_hook::libil2cpp::Void, 3usize>(
+                            "Add"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Add",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T1, T2)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Add")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Add",
-                            3usize
+                            "generic method instantiation returned no method for {}",
+                            "Add"
                         )
                     })
             });
@@ -107,24 +129,38 @@ impl crate::GlobalNamespace::TupleListExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::IList_1<
-                                quest_hook::libil2cpp::Gc<crate::System::Tuple_3<T1, T2, T3>>,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::IList_1<
+                                    quest_hook::libil2cpp::Gc<crate::System::Tuple_3<T1, T2, T3>>,
+                                >,
                             >,
-                        >,
-                        T1,
-                        T2,
-                        T3,
-                    ), quest_hook::libil2cpp::Void, 4usize>("Add")
+                            T1,
+                            T2,
+                            T3,
+                        ), (T1, T2, T3), quest_hook::libil2cpp::Void, 4usize>(
+                            "Add"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Add",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T1, T2, T3)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Add")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Add",
-                            4usize
+                            "generic method instantiation returned no method for {}",
+                            "Add"
                         )
                     })
             });
@@ -160,25 +196,41 @@ impl crate::GlobalNamespace::TupleListExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::IList_1<
-                                quest_hook::libil2cpp::Gc<crate::System::Tuple_4<T1, T2, T3, T4>>,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::IList_1<
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::System::Tuple_4<T1, T2, T3, T4>,
+                                    >,
+                                >,
                             >,
-                        >,
-                        T1,
-                        T2,
-                        T3,
-                        T4,
-                    ), quest_hook::libil2cpp::Void, 5usize>("Add")
+                            T1,
+                            T2,
+                            T3,
+                            T4,
+                        ), (T1, T2, T3, T4), quest_hook::libil2cpp::Void, 5usize>(
+                            "Add"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Add",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T1, T2, T3, T4)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Add")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Add",
-                            5usize
+                            "generic method instantiation returned no method for {}",
+                            "Add"
                         )
                     })
             });
@@ -188,11 +240,14 @@ impl crate::GlobalNamespace::TupleListExtensions {
     }
 }
 #[cfg(feature = "cordl_class_TupleListExtensions")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::TupleListExtensions {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::TupleListExtensions {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_TupleListExtensions")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::TupleListExtensions {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

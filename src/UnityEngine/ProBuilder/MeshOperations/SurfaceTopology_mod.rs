@@ -12,6 +12,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "UnityEngine.ProBuilder.MeshOperations";
     const CLASS_NAME: &'static str = "SurfaceTopology";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.ProBuilder.MeshOperations",
+                "SurfaceTopology",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.ProBuilder.MeshOperations", "SurfaceTopology"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -61,33 +77,37 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::List_1<
-                                quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Vertex>,
-                            >,
-                        >,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::Dictionary_2<i32, i32>,
-                        >,
-                    ), quest_hook::libil2cpp::Gc<
-                        crate::System::Collections::Generic::List_1<
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
                             quest_hook::libil2cpp::Gc<
-                                crate::UnityEngine::ProBuilder::FaceRebuildData,
+                                crate::System::Collections::Generic::List_1<
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::UnityEngine::ProBuilder::Vertex,
+                                    >,
+                                >,
                             >,
-                        >,
-                    >, 3usize>("BreakFaceIntoTris")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "BreakFaceIntoTris",
-                            3usize
-                        )
-                    })
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::Dictionary_2<i32, i32>,
+                            >,
+                        ), (), quest_hook::libil2cpp::Gc<
+                            crate::System::Collections::Generic::List_1<
+                                quest_hook::libil2cpp::Gc<
+                                    crate::UnityEngine::ProBuilder::FaceRebuildData,
+                                >,
+                            >,
+                        >, 3usize>("BreakFaceIntoTris")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "BreakFaceIntoTris",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Collections::Generic::List_1<
@@ -108,9 +128,9 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -124,6 +144,7 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
                                 >,
                             >,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::UnityEngine::ProBuilder::ActionResult,
                         >,
@@ -135,7 +156,8 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConformNormals", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::ActionResult> =
             unsafe { cordl_method_info.invoke_unchecked((), (mesh, faces))? };
@@ -148,13 +170,14 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::UnityEngine::ProBuilder::WingedEdge,
                         >),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::UnityEngine::ProBuilder::ActionResult,
                         >,
@@ -166,7 +189,8 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConformOppositeNormal", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::ActionResult> =
             unsafe { cordl_method_info.invoke_unchecked((), (source))? };
@@ -179,20 +203,24 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::ProBuilderMesh>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
-                    ), bool, 2usize>("FlipEdge")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "FlipEdge",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::ProBuilder::ProBuilderMesh,
+                            >,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
+                        ), (), bool, 2usize>("FlipEdge")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "FlipEdge",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (mesh, face))? };
         Ok(__cordl_ret.into())
@@ -202,13 +230,14 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::ProBuilder::Edge> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::UnityEngine::ProBuilder::WingedEdge,
                         >),
+                        (),
                         crate::UnityEngine::ProBuilder::Edge,
                         1usize,
                     >("GetCommonEdgeInWindingOrder")
@@ -218,7 +247,8 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetCommonEdgeInWindingOrder", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::ProBuilder::Edge =
             unsafe { cordl_method_info.invoke_unchecked((), (wing))? };
@@ -237,26 +267,30 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::WingedEdge>,
-                        bool,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::Dictionary_2<
-                                quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
-                                bool,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::WingedEdge>,
+                            bool,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::Dictionary_2<
+                                    quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
+                                    bool,
+                                >,
                             >,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 3usize>("GetWindingFlags")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetWindingFlags",
-                            3usize
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(
+                            "GetWindingFlags"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetWindingFlags",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (edge, flag, flags))? };
@@ -270,21 +304,25 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::Gc<
-                        crate::System::Collections::Generic::IList_1<crate::UnityEngine::Vector2>,
-                    >), crate::UnityEngine::ProBuilder::WindingOrder, 1usize>(
-                        "GetWindingOrder"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::Gc<
+                            crate::System::Collections::Generic::IList_1<
+                                crate::UnityEngine::Vector2,
+                            >,
+                        >), (), crate::UnityEngine::ProBuilder::WindingOrder, 1usize>(
                             "GetWindingOrder",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetWindingOrder",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::ProBuilder::WindingOrder =
             unsafe { cordl_method_info.invoke_unchecked((), (points))? };
@@ -301,28 +339,32 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::IList_1<
-                                quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Vertex>,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::IList_1<
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::UnityEngine::ProBuilder::Vertex,
+                                    >,
+                                >,
                             >,
-                        >,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::IList_1<i32>,
-                        >,
-                    ), crate::UnityEngine::ProBuilder::WindingOrder, 2usize>(
-                        "GetWindingOrder"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::IList_1<i32>,
+                            >,
+                        ), (), crate::UnityEngine::ProBuilder::WindingOrder, 2usize>(
                             "GetWindingOrder",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetWindingOrder",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::ProBuilder::WindingOrder =
             unsafe { cordl_method_info.invoke_unchecked((), (vertices, indexes))? };
@@ -335,22 +377,26 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::ProBuilderMesh>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
-                    ), crate::UnityEngine::ProBuilder::WindingOrder, 2usize>(
-                        "GetWindingOrder"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::ProBuilder::ProBuilderMesh,
+                            >,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
+                        ), (), crate::UnityEngine::ProBuilder::WindingOrder, 2usize>(
                             "GetWindingOrder",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetWindingOrder",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::ProBuilder::WindingOrder =
             unsafe { cordl_method_info.invoke_unchecked((), (mesh, face))? };
@@ -366,23 +412,27 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::Dictionary_2<i32, i32>,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 3usize>("MatchNormal")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "MatchNormal",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::Dictionary_2<i32, i32>,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(
+                            "MatchNormal"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "MatchNormal",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (source, target, lookup))? };
@@ -405,28 +455,32 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::ProBuilderMesh>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::IList_1<
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::ProBuilder::ProBuilderMesh,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::IList_1<
+                                    quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
+                                >,
+                            >,
+                        ), (), quest_hook::libil2cpp::Gc<
+                            quest_hook::libil2cpp::Il2CppArray<
                                 quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
                             >,
-                        >,
-                    ), quest_hook::libil2cpp::Gc<
-                        quest_hook::libil2cpp::Il2CppArray<
-                            quest_hook::libil2cpp::Gc<crate::UnityEngine::ProBuilder::Face>,
-                        >,
-                    >, 2usize>("ToTriangles")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToTriangles",
-                            2usize
-                        )
-                    })
+                        >, 2usize>("ToTriangles")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToTriangles",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             quest_hook::libil2cpp::Il2CppArray<
@@ -437,13 +491,18 @@ impl crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology {
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+MeshOperations+SurfaceTopology")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_UnityEngine+ProBuilder+MeshOperations+SurfaceTopology")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::UnityEngine::ProBuilder::MeshOperations::SurfaceTopology
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

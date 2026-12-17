@@ -67,6 +67,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "UnityEngine.Rendering.Universal";
     const CLASS_NAME: &'static str = "DecalRendererFeature";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.Rendering.Universal",
+                "DecalRendererFeature",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.Rendering.Universal", "DecalRendererFeature"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -105,28 +121,17 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
             crate::UnityEngine::Rendering::Universal::RenderingData,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::Rendering::Universal::ScriptableRenderer,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Rendering::Universal::RenderingData,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 2usize>("AddRenderPasses")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AddRenderPasses",
-                            2usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 9u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    9u16, "AddRenderPasses"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (renderer, renderingData))? };
         Ok(__cordl_ret.into())
@@ -137,40 +142,33 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(
-                        "ChangeAdaptivePerformanceDrawDistances",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
                             "ChangeAdaptivePerformanceDrawDistances",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ChangeAdaptivePerformanceDrawDistances",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn Create(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("Create")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Create",
-                            0usize
-                        )
-                    })
-            });
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 7u16)
+            .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 7u16, "Create"));
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -179,21 +177,14 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         &mut self,
         disposing: bool,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>("Dispose")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Dispose",
-                            1usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 11u16)
+            .unwrap_or_else(|| {
+                panic!("no vtable method found for slot {} of {}", 11u16, "Dispose")
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (disposing))? };
         Ok(__cordl_ret.into())
@@ -206,19 +197,21 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::UnityEngine::Rendering::Universal::DBufferSettings,
-                    >, 0usize>("GetDBufferSettings")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetDBufferSettings",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Gc<
+                            crate::UnityEngine::Rendering::Universal::DBufferSettings,
+                        >, 0usize>("GetDBufferSettings")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetDBufferSettings",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::Rendering::Universal::DBufferSettings,
@@ -235,19 +228,21 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::UnityEngine::Rendering::Universal::DecalScreenSpaceSettings,
-                    >, 0usize>("GetScreenSpaceSettings")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetScreenSpaceSettings",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Gc<
+                            crate::UnityEngine::Rendering::Universal::DecalScreenSpaceSettings,
+                        >, 0usize>("GetScreenSpaceSettings")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetScreenSpaceSettings",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::Rendering::Universal::DecalScreenSpaceSettings,
@@ -264,21 +259,23 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::Gc<
-                        crate::UnityEngine::Rendering::Universal::ScriptableRenderer,
-                    >), crate::UnityEngine::Rendering::Universal::DecalTechnique, 1usize>(
-                        "GetTechnique",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(quest_hook::libil2cpp::Gc<
+                            crate::UnityEngine::Rendering::Universal::ScriptableRenderer,
+                        >), (), crate::UnityEngine::Rendering::Universal::DecalTechnique, 1usize>(
                             "GetTechnique",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetTechnique",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Rendering::Universal::DecalTechnique =
             unsafe { cordl_method_info.invoke_unchecked(self, (renderer))? };
@@ -294,21 +291,23 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::Gc<
-                        crate::UnityEngine::Rendering::Universal::ScriptableRendererData,
-                    >), crate::UnityEngine::Rendering::Universal::DecalTechnique, 1usize>(
-                        "GetTechnique",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(quest_hook::libil2cpp::Gc<
+                            crate::UnityEngine::Rendering::Universal::ScriptableRendererData,
+                        >), (), crate::UnityEngine::Rendering::Universal::DecalTechnique, 1usize>(
                             "GetTechnique",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetTechnique",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Rendering::Universal::DecalTechnique =
             unsafe { cordl_method_info.invoke_unchecked(self, (renderer))? };
@@ -323,11 +322,12 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (bool, bool, bool),
+                        (),
                         crate::UnityEngine::Rendering::Universal::DecalTechnique,
                         3usize,
                     >("GetTechnique")
@@ -337,7 +337,8 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetTechnique", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Rendering::Universal::DecalTechnique = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -355,17 +356,19 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("IsAutomaticDBuffer")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IsAutomaticDBuffer",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>("IsAutomaticDBuffer")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IsAutomaticDBuffer",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -373,8 +376,20 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
     pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(), (), (), 0usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
     }
     pub fn OnCameraPreCull(
@@ -382,32 +397,21 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         renderer: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::Rendering::Universal::ScriptableRenderer,
         >,
-        cameraData: quest_hook::libil2cpp::ByRefMut<
+        cameraData: quest_hook::libil2cpp::ByRef<
             crate::UnityEngine::Rendering::Universal::CameraData,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::Rendering::Universal::ScriptableRenderer,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Rendering::Universal::CameraData,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 2usize>("OnCameraPreCull")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "OnCameraPreCull",
-                            2usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 8u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    8u16, "OnCameraPreCull"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (renderer, cameraData))? };
         Ok(__cordl_ret.into())
@@ -417,31 +421,33 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         renderer: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::Rendering::Universal::ScriptableRenderer,
         >,
-        cameraData: quest_hook::libil2cpp::ByRefMut<
+        cameraData: quest_hook::libil2cpp::ByRef<
             crate::UnityEngine::Rendering::Universal::CameraData,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::Rendering::Universal::ScriptableRenderer,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Rendering::Universal::CameraData,
-                        >,
-                    ), bool, 2usize>("RecreateSystemsIfNeeded")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "RecreateSystemsIfNeeded",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::Rendering::Universal::ScriptableRenderer,
+                            >,
+                            quest_hook::libil2cpp::ByRef<
+                                crate::UnityEngine::Rendering::Universal::CameraData,
+                            >,
+                        ), (), bool, 2usize>("RecreateSystemsIfNeeded")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "RecreateSystemsIfNeeded",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (renderer, cameraData))? };
@@ -458,30 +464,17 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
             crate::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        bool,
-                        bool,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Rendering::Universal::RenderingLayerUtils_Event,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Rendering::Universal::RenderingLayerUtils_MaskSize,
-                        >,
-                    ), bool, 4usize>("RequireRenderingLayers")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "RequireRenderingLayers",
-                            4usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 10u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    10u16, "RequireRenderingLayers"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked(
                 self,
@@ -495,70 +488,42 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         renderer: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::Rendering::Universal::ScriptableRenderer,
         >,
-        renderingData: quest_hook::libil2cpp::ByRefMut<
+        renderingData: quest_hook::libil2cpp::ByRef<
             crate::UnityEngine::Rendering::Universal::RenderingData,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::Rendering::Universal::ScriptableRenderer,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Rendering::Universal::RenderingData,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 2usize>("SetupRenderPasses")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "SetupRenderPasses",
-                            2usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 5u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    5u16, "SetupRenderPasses"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (renderer, renderingData))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn SupportsNativeRenderPass(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("SupportsNativeRenderPass")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "SupportsNativeRenderPass",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -568,17 +533,19 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("get_intermediateRendering")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_intermediateRendering",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>("get_intermediateRendering")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_intermediateRendering",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -587,17 +554,19 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), bool, 0usize>("get_isGLDevice")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_isGLDevice",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), bool, 0usize>("get_isGLDevice")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_isGLDevice",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -606,17 +575,19 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("get_requiresDecalLayers")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_requiresDecalLayers",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>("get_requiresDecalLayers")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_requiresDecalLayers",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -631,21 +602,23 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::ByRefMut<
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::Rendering::Universal::DecalSettings,
-                        >,
-                    >, 0usize>("get_settings")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_settings",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::ByRefMut<
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::Rendering::Universal::DecalSettings,
+                            >,
+                        >, 0usize>("get_settings")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_settings",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::ByRefMut<
             quest_hook::libil2cpp::Gc<crate::UnityEngine::Rendering::Universal::DecalSettings>,
@@ -660,19 +633,21 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::UnityEngine::Rendering::Universal::SharedDecalEntityManager,
-                    >, 0usize>("get_sharedDecalEntityManager")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_sharedDecalEntityManager",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), quest_hook::libil2cpp::Gc<
+                            crate::UnityEngine::Rendering::Universal::SharedDecalEntityManager,
+                        >, 0usize>("get_sharedDecalEntityManager")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_sharedDecalEntityManager",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::Rendering::Universal::SharedDecalEntityManager,
@@ -681,13 +656,18 @@ impl crate::UnityEngine::Rendering::Universal::DecalRendererFeature {
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+DecalRendererFeature")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::UnityEngine::Rendering::Universal::DecalRendererFeature
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+DecalRendererFeature")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::UnityEngine::Rendering::Universal::DecalRendererFeature
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

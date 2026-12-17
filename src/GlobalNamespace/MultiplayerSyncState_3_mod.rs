@@ -28,10 +28,20 @@ unsafe impl<
             ::std::sync::OnceLock::new();
         CLASS.get_or_init(|| {
             quest_hook::libil2cpp::Il2CppClass::find("", "MultiplayerSyncState`3")
-                .unwrap()
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "MultiplayerSyncState`3"))
                 .make_generic::<(TStateTable, TType, TState)>()
-                .unwrap()
-                .unwrap()
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "failed to instantiate generic class {}.{}: {e:?}",
+                        "", "MultiplayerSyncState`3"
+                    )
+                })
+                .unwrap_or_else(|| {
+                    panic!(
+                        "generic class instantiation returned no class for {}.{}",
+                        "", "MultiplayerSyncState`3"
+                    )
+                })
         })
     }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -100,17 +110,21 @@ impl<
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("ClearBufferedStates")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
                             "ClearBufferedStates",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ClearBufferedStates",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -134,17 +148,19 @@ impl<
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(TType), TState, 1usize>("GetLatestState")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetLatestState",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(TType), (), TState, 1usize>("GetLatestState")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetLatestState",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: TState =
             unsafe { cordl_method_info.invoke_unchecked(self, (_cordl_type))? };
@@ -168,17 +184,19 @@ impl<
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), i64, 0usize>("GetLatestTime")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetLatestTime",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), i64, 0usize>("GetLatestTime")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetLatestTime",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i64 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -202,21 +220,14 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(TType, i64), TState, 2usize>("GetState")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetState",
-                            2usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 6u16)
+            .unwrap_or_else(|| {
+                panic!("no vtable method found for slot {} of {}", 6u16, "GetState")
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: TState =
             unsafe { cordl_method_info.invoke_unchecked(self, (_cordl_type, _cordl_time))? };
         Ok(__cordl_ret.into())
@@ -238,8 +249,20 @@ impl<
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(), (), (), 0usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
     }
     pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void>
@@ -260,17 +283,19 @@ impl<
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -295,26 +320,17 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::IBeatSaberConnectedPlayer,
-                        >,
-                        0usize,
-                    >("get_player")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_player", 0usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 5u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    5u16, "get_player"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::GlobalNamespace::IBeatSaberConnectedPlayer,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -341,23 +357,17 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::StateBuffer_3<TStateTable, TType, TState>,
-                    >, 0usize>("get_stateBuffer")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_stateBuffer",
-                            0usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 4u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    4u16, "get_stateBuffer"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::GlobalNamespace::StateBuffer_3<TStateTable, TType, TState>,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -369,13 +379,22 @@ impl<
         TStateTable: quest_hook::libil2cpp::Type,
         TType: quest_hook::libil2cpp::Type,
         TState: quest_hook::libil2cpp::Type,
-    > quest_hook::libil2cpp::ObjectType
+    > AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::GlobalNamespace::MultiplayerSyncState_3<TStateTable, TType, TState>
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_MultiplayerSyncState_3")]
+impl<
+        TStateTable: quest_hook::libil2cpp::Type,
+        TType: quest_hook::libil2cpp::Type,
+        TState: quest_hook::libil2cpp::Type,
+    > AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::GlobalNamespace::MultiplayerSyncState_3<TStateTable, TType, TState>
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

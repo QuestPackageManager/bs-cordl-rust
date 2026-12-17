@@ -19,6 +19,19 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "QuestGraphicSettingsViewController";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "QuestGraphicSettingsViewController")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "", "QuestGraphicSettingsViewController"
+                    )
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -54,23 +67,17 @@ impl crate::GlobalNamespace::QuestGraphicSettingsViewController {
         addedToHierarchy: bool,
         screenSystemEnabling: bool,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool, bool, bool), quest_hook::libil2cpp::Void, 3usize>(
-                        "DidActivate",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DidActivate",
-                            3usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 5u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    5u16, "DidActivate"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
                 self,
@@ -84,23 +91,17 @@ impl crate::GlobalNamespace::QuestGraphicSettingsViewController {
         removedFromHierarchy: bool,
         screenSystemDisabling: bool,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool, bool), quest_hook::libil2cpp::Void, 2usize>(
-                        "DidDeactivate",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DidDeactivate",
-                            2usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 6u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    6u16, "DidDeactivate"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
                 .invoke_unchecked(self, (removedFromHierarchy, screenSystemDisabling))?
@@ -114,19 +115,21 @@ impl crate::GlobalNamespace::QuestGraphicSettingsViewController {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "Handle120HzToggleValueChanged",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(bool), (), quest_hook::libil2cpp::Void, 1usize>(
                             "Handle120HzToggleValueChanged",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Handle120HzToggleValueChanged",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (newState))? };
@@ -139,19 +142,21 @@ impl crate::GlobalNamespace::QuestGraphicSettingsViewController {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32), quest_hook::libil2cpp::Void, 1usize>(
-                        "HandleMirrorChanged",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32), (), quest_hook::libil2cpp::Void, 1usize>(
                             "HandleMirrorChanged",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "HandleMirrorChanged",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (newValue))? };
@@ -160,25 +165,39 @@ impl crate::GlobalNamespace::QuestGraphicSettingsViewController {
     pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(), (), (), 0usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
     }
     pub fn ShouldShowStinsonEntries() -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), bool, 0usize>("ShouldShowStinsonEntries")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ShouldShowStinsonEntries",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), bool, 0usize>("ShouldShowStinsonEntries")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ShouldShowStinsonEntries",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -187,17 +206,19 @@ impl crate::GlobalNamespace::QuestGraphicSettingsViewController {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -205,13 +226,18 @@ impl crate::GlobalNamespace::QuestGraphicSettingsViewController {
     }
 }
 #[cfg(feature = "cordl_class_QuestGraphicSettingsViewController")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::GlobalNamespace::QuestGraphicSettingsViewController
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_QuestGraphicSettingsViewController")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::GlobalNamespace::QuestGraphicSettingsViewController
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

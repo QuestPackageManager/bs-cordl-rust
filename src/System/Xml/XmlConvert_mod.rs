@@ -10,6 +10,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::System::Xml::XmlConvert {
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "System.Xml";
     const CLASS_NAME: &'static str = "XmlConvert";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("System.Xml", "XmlConvert")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "System.Xml", "XmlConvert"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -44,19 +52,21 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), quest_hook::libil2cpp::Void, 0usize>(
-                        "CreateAllDateTimeFormats",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
                             "CreateAllDateTimeFormats",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CreateAllDateTimeFormats",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
@@ -71,24 +81,26 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        crate::System::Xml::ExceptionType,
-                        i32,
-                        i32,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 4usize>(
-                        "CreateException",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            crate::System::Xml::ExceptionType,
+                            i32,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 4usize>(
                             "CreateException",
-                            4usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CreateException",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> = unsafe {
             cordl_method_info.invoke_unchecked((), (res, exceptionType, lineNo, linePos))?
@@ -107,27 +119,29 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<
-                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<
+                                    quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                                >,
                             >,
-                        >,
-                        crate::System::Xml::ExceptionType,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 3usize>(
-                        "CreateException",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+                            crate::System::Xml::ExceptionType,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 3usize>(
                             "CreateException",
-                            3usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CreateException",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (res, args, exceptionType))? };
@@ -147,29 +161,31 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<
-                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<
+                                    quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                                >,
                             >,
-                        >,
-                        crate::System::Xml::ExceptionType,
-                        i32,
-                        i32,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 5usize>(
-                        "CreateException",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+                            crate::System::Xml::ExceptionType,
+                            i32,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 5usize>(
                             "CreateException",
-                            5usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CreateException",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> = unsafe {
             cordl_method_info.invoke_unchecked((), (res, args, exceptionType, lineNo, linePos))?
@@ -186,25 +202,27 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        crate::System::Xml::ExceptionType,
-                        i32,
-                        i32,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 5usize>(
-                        "CreateException",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            crate::System::Xml::ExceptionType,
+                            i32,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 5usize>(
                             "CreateException",
-                            5usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CreateException",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> = unsafe {
             cordl_method_info.invoke_unchecked((), (res, arg, exceptionType, lineNo, linePos))?
@@ -219,23 +237,25 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        i32,
-                        crate::System::Xml::ExceptionType,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 3usize>(
-                        "CreateInvalidCharException",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            i32,
+                            crate::System::Xml::ExceptionType,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 3usize>(
                             "CreateInvalidCharException",
-                            3usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CreateInvalidCharException",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (data, invCharPos, exceptionType))? };
@@ -247,11 +267,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (char, char),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Exception>,
                         2usize,
                     >("CreateInvalidCharException")
@@ -261,7 +282,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CreateInvalidCharException", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (invChar, nextChar))? };
@@ -274,11 +296,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (char, char, crate::System::Xml::ExceptionType),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Exception>,
                         3usize,
                     >("CreateInvalidCharException")
@@ -288,7 +311,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CreateInvalidCharException", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (invChar, nextChar, exceptionType))? };
@@ -300,11 +324,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (char, crate::System::Xml::ExceptionType),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Exception>,
                         2usize,
                     >("CreateInvalidHighSurrogateCharException")
@@ -314,7 +339,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CreateInvalidHighSurrogateCharException", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (hi, exceptionType))? };
@@ -328,11 +354,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (char, crate::System::Xml::ExceptionType, i32, i32),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Exception>,
                         4usize,
                     >("CreateInvalidHighSurrogateCharException")
@@ -342,7 +369,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CreateInvalidHighSurrogateCharException", 4usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> = unsafe {
             cordl_method_info.invoke_unchecked((), (hi, exceptionType, lineNo, linePos))?
@@ -354,11 +382,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (char),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Exception>,
                         1usize,
                     >("CreateInvalidHighSurrogateCharException")
@@ -368,7 +397,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CreateInvalidHighSurrogateCharException", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (hi))? };
@@ -382,22 +412,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::ArgumentException>, 2usize>(
-                        "CreateInvalidNameArgumentException",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::ArgumentException>, 2usize>(
                             "CreateInvalidNameArgumentException",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CreateInvalidNameArgumentException",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::ArgumentException> =
             unsafe { cordl_method_info.invoke_unchecked((), (name, argumentName))? };
@@ -411,23 +443,25 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        i32,
-                        crate::System::Xml::ExceptionType,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 3usize>(
-                        "CreateInvalidNameCharException",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            i32,
+                            crate::System::Xml::ExceptionType,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 3usize>(
                             "CreateInvalidNameCharException",
-                            3usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CreateInvalidNameCharException",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (name, index, exceptionType))? };
@@ -440,11 +474,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (char, char, crate::System::Xml::ExceptionType),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Exception>,
                         3usize,
                     >("CreateInvalidSurrogatePairException")
@@ -454,7 +489,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CreateInvalidSurrogatePairException", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (low, hi, exceptionType))? };
@@ -469,11 +505,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (char, char, crate::System::Xml::ExceptionType, i32, i32),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Exception>,
                         5usize,
                     >("CreateInvalidSurrogatePairException")
@@ -483,7 +520,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CreateInvalidSurrogatePairException", 5usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> = unsafe {
             cordl_method_info.invoke_unchecked((), (low, hi, exceptionType, lineNo, linePos))?
@@ -496,11 +534,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (char, char),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Exception>,
                         2usize,
                     >("CreateInvalidSurrogatePairException")
@@ -510,7 +549,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CreateInvalidSurrogatePairException", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (low, hi))? };
@@ -522,11 +562,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("DecodeName")
@@ -536,7 +577,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "DecodeName", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (name))? };
@@ -546,17 +588,19 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(f64), i64, 1usize>("DoubleToInt64Bits")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DoubleToInt64Bits",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(f64), (), i64, 1usize>("DoubleToInt64Bits")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "DoubleToInt64Bits",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i64 = unsafe { cordl_method_info.invoke_unchecked((), (value))? };
         Ok(__cordl_ret.into())
@@ -567,11 +611,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("EncodeLocalName")
@@ -581,7 +626,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "EncodeLocalName", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (name))? };
@@ -593,11 +639,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("EncodeName")
@@ -607,7 +654,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "EncodeName", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (name))? };
@@ -621,24 +669,29 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >,
+                            bool,
+                            bool,
+                        ),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        bool,
-                        bool,
-                    ), quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>, 3usize>(
-                        "EncodeName",
-                    )
+                        3usize,
+                    >("EncodeName")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "EncodeName",
-                            3usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "EncodeName", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (name, first, local))? };
@@ -651,11 +704,12 @@ impl crate::System::Xml::XmlConvert {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             quest_hook::libil2cpp::Il2CppArray<u8>,
                         >,
@@ -667,7 +721,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromBinHexString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>> =
             unsafe { cordl_method_info.invoke_unchecked((), (s))? };
@@ -681,23 +736,30 @@ impl crate::System::Xml::XmlConvert {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        bool,
-                    ), quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>, 2usize>(
-                        "FromBinHexString",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >,
+                            bool,
+                        ),
+                        (),
+                        quest_hook::libil2cpp::Gc<
+                            quest_hook::libil2cpp::Il2CppArray<u8>,
+                        >,
+                        2usize,
+                    >("FromBinHexString")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "FromBinHexString",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "FromBinHexString", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, allowOddCount))? };
@@ -707,17 +769,19 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(char), i32, 1usize>("FromHex")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "FromHex",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(char), (), i32, 1usize>("FromHex")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "FromHex",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (digit))? };
         Ok(__cordl_ret.into())
@@ -726,17 +790,19 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(f64), bool, 1usize>("IsNegativeZero")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IsNegativeZero",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(f64), (), bool, 1usize>("IsNegativeZero")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IsNegativeZero",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (value))? };
         Ok(__cordl_ret.into())
@@ -752,11 +818,12 @@ impl crate::System::Xml::XmlConvert {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             quest_hook::libil2cpp::Il2CppArray<
                                 quest_hook::libil2cpp::Gc<
@@ -772,7 +839,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "SplitString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             quest_hook::libil2cpp::Il2CppArray<
@@ -790,22 +858,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<char>>,
-                        i32,
-                        i32,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    ), bool, 4usize>("StrEqual")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "StrEqual",
-                            4usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<char>>,
+                            i32,
+                            i32,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        ), (), bool, 4usize>("StrEqual")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "StrEqual",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked((), (chars, strPos1, strLen1, str2))? };
@@ -816,11 +886,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<crate::System::DateTime> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::DateTime),
+                        (),
                         crate::System::DateTime,
                         1usize,
                     >("SwitchToLocalTime")
@@ -830,7 +901,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "SwitchToLocalTime", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::DateTime =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -841,11 +913,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<crate::System::DateTime> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::DateTime),
+                        (),
                         crate::System::DateTime,
                         1usize,
                     >("SwitchToUtcTime")
@@ -855,7 +928,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "SwitchToUtcTime", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::DateTime =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -867,13 +941,14 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<
                             quest_hook::libil2cpp::Il2CppArray<u8>,
                         >),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToBinHexString")
@@ -883,7 +958,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToBinHexString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (inArray))? };
@@ -894,11 +970,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         bool,
                         1usize,
                     >("ToBoolean")
@@ -908,7 +985,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToBoolean", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (s))? };
         Ok(__cordl_ret.into())
@@ -918,11 +996,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<u8> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         u8,
                         1usize,
                     >("ToByte")
@@ -932,7 +1011,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "ToByte",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: u8 = unsafe { cordl_method_info.invoke_unchecked((), (s))? };
         Ok(__cordl_ret.into())
@@ -942,11 +1022,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<char> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         char,
                         1usize,
                     >("ToChar")
@@ -956,7 +1037,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "ToChar",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: char = unsafe { cordl_method_info.invoke_unchecked((), (s))? };
         Ok(__cordl_ret.into())
@@ -966,11 +1048,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<crate::System::DateTimeOffset> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         crate::System::DateTimeOffset,
                         1usize,
                     >("ToDateTimeOffset")
@@ -980,7 +1063,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToDateTimeOffset", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::DateTimeOffset =
             unsafe { cordl_method_info.invoke_unchecked((), (s))? };
@@ -997,24 +1081,26 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<
-                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<
+                                    quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                                >,
                             >,
-                        >,
-                    ), crate::System::DateTime, 2usize>("ToDateTime")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToDateTime",
-                            2usize
-                        )
-                    })
+                        ), (), crate::System::DateTime, 2usize>("ToDateTime")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToDateTime",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::DateTime =
             unsafe { cordl_method_info.invoke_unchecked((), (s, formats))? };
@@ -1025,11 +1111,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<crate::System::DateTime> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         crate::System::DateTime,
                         1usize,
                     >("ToDateTime")
@@ -1039,7 +1126,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToDateTime", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::DateTime =
             unsafe { cordl_method_info.invoke_unchecked((), (s))? };
@@ -1052,20 +1140,22 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        crate::System::Xml::XmlDateTimeSerializationMode,
-                    ), crate::System::DateTime, 2usize>("ToDateTime")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToDateTime",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            crate::System::Xml::XmlDateTimeSerializationMode,
+                        ), (), crate::System::DateTime, 2usize>("ToDateTime")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToDateTime",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::DateTime =
             unsafe { cordl_method_info.invoke_unchecked((), (s, dateTimeOption))? };
@@ -1076,11 +1166,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<crate::System::Decimal> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         crate::System::Decimal,
                         1usize,
                     >("ToDecimal")
@@ -1090,7 +1181,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToDecimal", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::Decimal =
             unsafe { cordl_method_info.invoke_unchecked((), (s))? };
@@ -1101,11 +1193,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<f64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         f64,
                         1usize,
                     >("ToDouble")
@@ -1115,7 +1208,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToDouble", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f64 = unsafe { cordl_method_info.invoke_unchecked((), (s))? };
         Ok(__cordl_ret.into())
@@ -1125,11 +1219,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<crate::System::Guid> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         crate::System::Guid,
                         1usize,
                     >("ToGuid")
@@ -1139,7 +1234,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "ToGuid",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::Guid =
             unsafe { cordl_method_info.invoke_unchecked((), (s))? };
@@ -1150,11 +1246,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<i16> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         i16,
                         1usize,
                     >("ToInt16")
@@ -1164,7 +1261,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "ToInt16",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i16 = unsafe { cordl_method_info.invoke_unchecked((), (s))? };
         Ok(__cordl_ret.into())
@@ -1174,11 +1272,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<i32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         i32,
                         1usize,
                     >("ToInt32")
@@ -1188,7 +1287,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "ToInt32",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (s))? };
         Ok(__cordl_ret.into())
@@ -1198,11 +1298,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<i64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         i64,
                         1usize,
                     >("ToInt64")
@@ -1212,7 +1313,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "ToInt64",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i64 = unsafe { cordl_method_info.invoke_unchecked((), (s))? };
         Ok(__cordl_ret.into())
@@ -1222,11 +1324,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<crate::System::Decimal> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         crate::System::Decimal,
                         1usize,
                     >("ToInteger")
@@ -1236,7 +1339,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToInteger", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::Decimal =
             unsafe { cordl_method_info.invoke_unchecked((), (s))? };
@@ -1247,11 +1351,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<i8> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         i8,
                         1usize,
                     >("ToSByte")
@@ -1261,7 +1366,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "ToSByte",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i8 = unsafe { cordl_method_info.invoke_unchecked((), (s))? };
         Ok(__cordl_ret.into())
@@ -1271,11 +1377,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         f32,
                         1usize,
                     >("ToSingle")
@@ -1285,7 +1392,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToSingle", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked((), (s))? };
         Ok(__cordl_ret.into())
@@ -1296,11 +1404,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::DateTimeOffset),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1310,7 +1419,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1323,23 +1433,28 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::DateTime,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            crate::System::DateTime,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >,
+                        ),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    ), quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>, 2usize>(
-                        "ToString",
-                    )
+                        2usize,
+                    >("ToString")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToString",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ToString", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value, format))? };
@@ -1352,23 +1467,26 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::DateTime,
-                        crate::System::Xml::XmlDateTimeSerializationMode,
-                    ), quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>, 2usize>(
-                        "ToString",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            crate::System::DateTime,
+                            crate::System::Xml::XmlDateTimeSerializationMode,
+                        ),
+                        (),
+                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        2usize,
+                    >("ToString")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToString",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ToString", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value, dateTimeOption))? };
@@ -1380,11 +1498,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::Decimal),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1394,7 +1513,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1406,11 +1526,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::Guid),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1420,7 +1541,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1432,11 +1554,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::TimeSpan),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1446,7 +1569,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1458,11 +1582,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (bool),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1472,7 +1597,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1484,11 +1610,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (char),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1498,7 +1625,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1510,11 +1638,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (f32),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1524,7 +1653,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1536,11 +1666,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (f64),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1550,7 +1681,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1562,11 +1694,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i16),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1576,7 +1709,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1588,11 +1722,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1602,7 +1737,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1614,11 +1750,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i64),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1628,7 +1765,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1640,11 +1778,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i8),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1654,7 +1793,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1666,11 +1806,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (u16),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1680,7 +1821,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1692,11 +1834,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (u32),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1706,7 +1849,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1718,11 +1862,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (u64),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1732,7 +1877,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1744,11 +1890,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (u8),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ToString")
@@ -1758,7 +1905,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1769,11 +1917,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<crate::System::TimeSpan> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         crate::System::TimeSpan,
                         1usize,
                     >("ToTimeSpan")
@@ -1783,7 +1932,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToTimeSpan", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::TimeSpan =
             unsafe { cordl_method_info.invoke_unchecked((), (s))? };
@@ -1794,11 +1944,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<u16> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         u16,
                         1usize,
                     >("ToUInt16")
@@ -1808,7 +1959,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToUInt16", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: u16 = unsafe { cordl_method_info.invoke_unchecked((), (s))? };
         Ok(__cordl_ret.into())
@@ -1818,11 +1970,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<u32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         u32,
                         1usize,
                     >("ToUInt32")
@@ -1832,7 +1985,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToUInt32", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: u32 = unsafe { cordl_method_info.invoke_unchecked((), (s))? };
         Ok(__cordl_ret.into())
@@ -1842,11 +1996,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<u64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         u64,
                         1usize,
                     >("ToUInt64")
@@ -1856,7 +2011,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToUInt64", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: u64 = unsafe { cordl_method_info.invoke_unchecked((), (s))? };
         Ok(__cordl_ret.into())
@@ -1866,11 +2022,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Uri>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Uri>,
                         1usize,
                     >("ToUri")
@@ -1880,7 +2037,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "ToUri",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Uri> =
             unsafe { cordl_method_info.invoke_unchecked((), (s))? };
@@ -1891,11 +2049,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<f64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>),
+                        (),
                         f64,
                         1usize,
                     >("ToXPathDouble")
@@ -1905,7 +2064,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToXPathDouble", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f64 = unsafe { cordl_method_info.invoke_unchecked((), (o))? };
         Ok(__cordl_ret.into())
@@ -1916,11 +2076,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("TrimString")
@@ -1930,7 +2091,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "TrimString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1942,11 +2104,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("TrimStringEnd")
@@ -1956,7 +2119,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "TrimStringEnd", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1968,11 +2132,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("TrimStringStart")
@@ -1982,7 +2147,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "TrimStringStart", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -1995,22 +2161,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<bool>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToBoolean"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<bool>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToBoolean",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToBoolean",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2023,22 +2191,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<u8>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToByte"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<u8>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToByte",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToByte",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2051,22 +2221,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<char>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToChar"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<char>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToChar",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToChar",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2079,22 +2251,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::Decimal>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToDecimal"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::Decimal>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToDecimal",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToDecimal",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2107,22 +2281,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<f64>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToDouble"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<f64>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToDouble",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToDouble",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2135,22 +2311,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::Guid>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToGuid"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::Guid>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToGuid",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToGuid",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2163,22 +2341,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<i16>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToInt16"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<i16>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToInt16",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToInt16",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2191,22 +2371,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToInt32"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToInt32",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToInt32",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2219,22 +2401,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<i64>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToInt64"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<i64>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToInt64",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToInt64",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2247,22 +2431,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::Decimal>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToInteger"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::Decimal>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToInteger",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToInteger",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2275,22 +2461,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<i8>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToSByte"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<i8>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToSByte",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToSByte",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2303,22 +2491,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<f32>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToSingle"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<f32>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToSingle",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToSingle",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2331,22 +2521,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::TimeSpan>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToTimeSpan"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::TimeSpan>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToTimeSpan",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToTimeSpan",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2359,22 +2551,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<u16>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToUInt16"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<u16>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToUInt16",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToUInt16",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2387,22 +2581,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<u32>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToUInt32"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<u32>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToUInt32",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToUInt32",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2415,22 +2611,24 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<u64>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToUInt64"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<u64>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToUInt64",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToUInt64",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2443,24 +2641,26 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::Gc<crate::System::Uri>,
-                        >,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
-                        "TryToUri"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::Gc<crate::System::Uri>,
+                            >,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Exception>, 2usize>(
                             "TryToUri",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryToUri",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (s, result))? };
@@ -2471,11 +2671,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Exception>,
                         1usize,
                     >("TryVerifyNCName")
@@ -2485,7 +2686,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "TryVerifyNCName", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (name))? };
@@ -2496,11 +2698,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Exception>,
                         1usize,
                     >("TryVerifyNMTOKEN")
@@ -2510,7 +2713,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "TryVerifyNMTOKEN", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (name))? };
@@ -2521,11 +2725,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Exception>,
                         1usize,
                     >("TryVerifyName")
@@ -2535,7 +2740,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "TryVerifyName", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (name))? };
@@ -2546,11 +2752,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Exception>,
                         1usize,
                     >("TryVerifyNormalizedString")
@@ -2560,7 +2767,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "TryVerifyNormalizedString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (str))? };
@@ -2571,11 +2779,12 @@ impl crate::System::Xml::XmlConvert {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Exception>,
                         1usize,
                     >("TryVerifyTOKEN")
@@ -2585,7 +2794,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "TryVerifyTOKEN", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (token))? };
@@ -2599,21 +2809,25 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        crate::System::Xml::ExceptionType,
-                        crate::System::Xml::ExceptionType,
-                    ), quest_hook::libil2cpp::Void, 3usize>("VerifyCharData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "VerifyCharData",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            crate::System::Xml::ExceptionType,
+                            crate::System::Xml::ExceptionType,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(
+                            "VerifyCharData"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "VerifyCharData",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
@@ -2628,23 +2842,28 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >,
+                            crate::System::Xml::ExceptionType,
+                        ),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        crate::System::Xml::ExceptionType,
-                    ), quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>, 2usize>(
-                        "VerifyNCName",
-                    )
+                        2usize,
+                    >("VerifyNCName")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "VerifyNCName",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "VerifyNCName", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (name, exceptionType))? };
@@ -2656,11 +2875,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("VerifyNCName")
@@ -2670,7 +2890,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "VerifyNCName", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (name))? };
@@ -2682,11 +2903,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("VerifyName")
@@ -2696,7 +2918,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "VerifyName", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (name))? };
@@ -2709,23 +2932,28 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >,
+                            crate::System::Xml::ExceptionType,
+                        ),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        crate::System::Xml::ExceptionType,
-                    ), quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>, 2usize>(
-                        "VerifyQName",
-                    )
+                        2usize,
+                    >("VerifyQName")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "VerifyQName",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "VerifyQName", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (name, exceptionType))? };
@@ -2737,11 +2965,12 @@ impl crate::System::Xml::XmlConvert {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("VerifyTOKEN")
@@ -2751,7 +2980,8 @@ impl crate::System::Xml::XmlConvert {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "VerifyTOKEN", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (token))? };
@@ -2767,21 +2997,23 @@ impl crate::System::Xml::XmlConvert {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), quest_hook::libil2cpp::Gc<
-                        quest_hook::libil2cpp::Il2CppArray<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        >,
-                    >, 0usize>("get_AllDateTimeFormats")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_AllDateTimeFormats",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), quest_hook::libil2cpp::Gc<
+                            quest_hook::libil2cpp::Il2CppArray<
+                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            >,
+                        >, 0usize>("get_AllDateTimeFormats")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_AllDateTimeFormats",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             quest_hook::libil2cpp::Il2CppArray<
@@ -2792,11 +3024,14 @@ impl crate::System::Xml::XmlConvert {
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlConvert")]
-impl quest_hook::libil2cpp::ObjectType for crate::System::Xml::XmlConvert {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::System::Xml::XmlConvert {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_System+Xml+XmlConvert")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::System::Xml::XmlConvert {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

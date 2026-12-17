@@ -18,6 +18,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::OVRFaceExpre
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRFaceExpressions";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "OVRFaceExpressions")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OVRFaceExpressions"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -65,17 +73,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("Awake")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Awake",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("Awake")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Awake",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -85,17 +95,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("CheckValidity")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CheckValidity",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("CheckValidity")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CheckValidity",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -107,17 +119,21 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("CheckVisemesValidity")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
                             "CheckVisemesValidity",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CheckVisemesValidity",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -131,20 +147,22 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<f32>>,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 2usize>("CopyTo")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyTo",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<f32>>,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>("CopyTo")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyTo",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (array, startIndex))? };
@@ -158,20 +176,24 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<f32>>,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 2usize>("CopyVisemesTo")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyVisemesTo",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<f32>>,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "CopyVisemesTo"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyVisemesTo",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (array, startIndex))? };
@@ -184,10 +206,11 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator,
                         0usize,
@@ -198,7 +221,8 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetEnumerator", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -216,21 +240,23 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        quest_hook::libil2cpp::Il2CppArray<
-                            crate::GlobalNamespace::OVRPlugin_FaceTrackingDataSource,
-                        >,
-                    >, 0usize>("GetRequestedFaceTrackingDataSources")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetRequestedFaceTrackingDataSources",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Gc<
+                            quest_hook::libil2cpp::Il2CppArray<
+                                crate::GlobalNamespace::OVRPlugin_FaceTrackingDataSource,
+                            >,
+                        >, 0usize>("GetRequestedFaceTrackingDataSources")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetRequestedFaceTrackingDataSources",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             quest_hook::libil2cpp::Il2CppArray<
@@ -245,11 +271,12 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::GlobalNamespace::OVRFaceExpressions_FaceViseme),
+                        (),
                         f32,
                         1usize,
                     >("GetViseme")
@@ -259,7 +286,8 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetViseme", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, (viseme))? };
         Ok(__cordl_ret.into())
@@ -270,11 +298,12 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::GlobalNamespace::OVRFaceExpressions_FaceExpression),
+                        (),
                         f32,
                         1usize,
                     >("GetWeight")
@@ -284,7 +313,8 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetWeight", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, (expression))? };
         Ok(__cordl_ret.into())
@@ -292,25 +322,39 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
     pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(), (), (), 0usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
     }
     pub fn OnDestroy(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("OnDestroy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "OnDestroy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("OnDestroy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OnDestroy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -320,17 +364,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("OnDisable")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "OnDisable",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("OnDisable")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OnDisable",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -340,17 +386,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("OnEnable")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "OnEnable",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("OnEnable")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OnEnable",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -362,11 +410,12 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("OnPermissionGranted")
@@ -376,7 +425,8 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "OnPermissionGranted", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (permissionId))? };
@@ -386,17 +436,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("StartFaceTracking")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "StartFaceTracking",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>("StartFaceTracking")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "StartFaceTracking",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -409,21 +461,23 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::System::Collections::Generic::IEnumerator_1<f32>,
-                    >, 0usize>(
-                        "System.Collections.Generic.IEnumerable<System.Single>.GetEnumerator",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Gc<
+                            crate::System::Collections::Generic::IEnumerator_1<f32>,
+                        >, 0usize>(
+                            "System.Collections.Generic.IEnumerable<System.Single>.GetEnumerator",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
                             "System.Collections.Generic.IEnumerable<System.Single>.GetEnumerator",
                             0usize
                         )
-                    })
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Collections::Generic::IEnumerator_1<f32>,
@@ -437,10 +491,11 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Collections::IEnumerator,
@@ -453,7 +508,8 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "System.Collections.IEnumerable.GetEnumerator", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Collections::IEnumerator> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -466,10 +522,11 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         quest_hook::libil2cpp::Gc<
                             quest_hook::libil2cpp::Il2CppArray<f32>,
@@ -482,7 +539,8 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "ToArray",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<f32>> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -496,20 +554,22 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        crate::GlobalNamespace::OVRFaceExpressions_FaceExpression,
-                        quest_hook::libil2cpp::ByRefMut<f32>,
-                    ), bool, 2usize>("TryGetFaceExpressionWeight")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryGetFaceExpressionWeight",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            crate::GlobalNamespace::OVRFaceExpressions_FaceExpression,
+                            quest_hook::libil2cpp::ByRefMut<f32>,
+                        ), (), bool, 2usize>("TryGetFaceExpressionWeight")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryGetFaceExpressionWeight",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (expression, weight))? };
@@ -524,19 +584,21 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::ByRefMut<
-                        crate::GlobalNamespace::OVRFaceExpressions_FaceTrackingDataSource,
-                    >), bool, 1usize>("TryGetFaceTrackingDataSource")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryGetFaceTrackingDataSource",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(quest_hook::libil2cpp::ByRefMut<
+                            crate::GlobalNamespace::OVRFaceExpressions_FaceTrackingDataSource,
+                        >), (), bool, 1usize>("TryGetFaceTrackingDataSource")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryGetFaceTrackingDataSource",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (dataSource))? };
         Ok(__cordl_ret.into())
@@ -549,20 +611,22 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        crate::GlobalNamespace::OVRFaceExpressions_FaceViseme,
-                        quest_hook::libil2cpp::ByRefMut<f32>,
-                    ), bool, 2usize>("TryGetFaceViseme")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryGetFaceViseme",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            crate::GlobalNamespace::OVRFaceExpressions_FaceViseme,
+                            quest_hook::libil2cpp::ByRefMut<f32>,
+                        ), (), bool, 2usize>("TryGetFaceViseme")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryGetFaceViseme",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (viseme, weight))? };
@@ -576,20 +640,22 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        crate::GlobalNamespace::OVRFaceExpressions_FaceRegionConfidence,
-                        quest_hook::libil2cpp::ByRefMut<f32>,
-                    ), bool, 2usize>("TryGetWeightConfidence")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryGetWeightConfidence",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            crate::GlobalNamespace::OVRFaceExpressions_FaceRegionConfidence,
+                            quest_hook::libil2cpp::ByRefMut<f32>,
+                        ), (), bool, 2usize>("TryGetWeightConfidence")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryGetWeightConfidence",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (region, weightConfidence))? };
@@ -599,17 +665,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("Update")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Update",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("Update")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Update",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -619,17 +687,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -639,17 +709,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("get_AreVisemesValid")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_AreVisemesValid",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>("get_AreVisemesValid")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_AreVisemesValid",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -658,17 +730,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), i32, 0usize>("get_Count")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_Count",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), i32, 0usize>("get_Count")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_Count",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -677,17 +751,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("get_EyeFollowingBlendshapesValid")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_EyeFollowingBlendshapesValid",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>("get_EyeFollowingBlendshapesValid")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_EyeFollowingBlendshapesValid",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -696,17 +772,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("get_FaceTrackingEnabled")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_FaceTrackingEnabled",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>("get_FaceTrackingEnabled")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_FaceTrackingEnabled",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -717,11 +795,12 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::GlobalNamespace::OVRFaceExpressions_FaceExpression),
+                        (),
                         f32,
                         1usize,
                     >("get_Item")
@@ -731,7 +810,8 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "get_Item", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, (expression))? };
         Ok(__cordl_ret.into())
@@ -740,17 +820,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("get_ValidExpressions")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_ValidExpressions",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>("get_ValidExpressions")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_ValidExpressions",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -762,19 +844,21 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "set_AreVisemesValid",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(bool), (), quest_hook::libil2cpp::Void, 1usize>(
                             "set_AreVisemesValid",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "set_AreVisemesValid",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -787,19 +871,21 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "set_EyeFollowingBlendshapesValid",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(bool), (), quest_hook::libil2cpp::Void, 1usize>(
                             "set_EyeFollowingBlendshapesValid",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "set_EyeFollowingBlendshapesValid",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -812,19 +898,21 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "set_ValidExpressions",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(bool), (), quest_hook::libil2cpp::Void, 1usize>(
                             "set_ValidExpressions",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "set_ValidExpressions",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -832,12 +920,15 @@ impl crate::GlobalNamespace::OVRFaceExpressions {
     }
 }
 #[cfg(feature = "cordl_class_OVRFaceExpressions")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::OVRFaceExpressions {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::OVRFaceExpressions {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_OVRFaceExpressions")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::OVRFaceExpressions {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(feature = "OVRFaceExpressions")]
@@ -991,6 +1082,19 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRFaceExpressions/FaceExpression";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "OVRFaceExpressions/FaceExpression")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "", "OVRFaceExpressions/FaceExpression"
+                    )
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -1019,6 +1123,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -1030,6 +1137,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -1086,6 +1196,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRFaceExpressions/FaceExpressionsEnumerator";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "",
+                "OVRFaceExpressions/FaceExpressionsEnumerator",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "", "OVRFaceExpressions/FaceExpressionsEnumerator"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -1114,6 +1240,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -1125,6 +1254,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -1167,11 +1299,11 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
     for crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator
 {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "OVRFaceExpressions+FaceExpressionsEnumerator")]
@@ -1180,17 +1312,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("Dispose")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Dispose",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("Dispose")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Dispose",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -1200,17 +1334,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("MoveNext")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "MoveNext",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>("MoveNext")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "MoveNext",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -1219,17 +1355,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("Reset")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Reset",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("Reset")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Reset",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -1241,10 +1379,11 @@ impl crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
                         0usize,
@@ -1255,7 +1394,8 @@ impl crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "System.Collections.IEnumerator.get_Current", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -1267,13 +1407,14 @@ impl crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<
                             quest_hook::libil2cpp::Il2CppArray<f32>,
                         >),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(".ctor")
@@ -1283,7 +1424,8 @@ impl crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator {
                             < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (array))? };
@@ -1293,17 +1435,19 @@ impl crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f32, 0usize>("get_Current")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_Current",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), f32, 0usize>("get_Current")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_Current",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -1311,50 +1455,62 @@ impl crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator {
 }
 #[cfg(feature = "OVRFaceExpressions+FaceExpressionsEnumerator")]
 impl AsRef<crate::System::Collections::Generic::IEnumerator_1<f32>>
-    for crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator
+    for quest_hook::libil2cpp::BoxedValue<
+        crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator,
+    >
 {
     fn as_ref(&self) -> &crate::System::Collections::Generic::IEnumerator_1<f32> {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "OVRFaceExpressions+FaceExpressionsEnumerator")]
 impl AsMut<crate::System::Collections::Generic::IEnumerator_1<f32>>
-    for crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator
+    for quest_hook::libil2cpp::BoxedValue<
+        crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator,
+    >
 {
     fn as_mut(&mut self) -> &mut crate::System::Collections::Generic::IEnumerator_1<f32> {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "OVRFaceExpressions+FaceExpressionsEnumerator")]
 impl AsRef<crate::System::Collections::IEnumerator>
-    for crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator
+    for quest_hook::libil2cpp::BoxedValue<
+        crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator,
+    >
 {
     fn as_ref(&self) -> &crate::System::Collections::IEnumerator {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "OVRFaceExpressions+FaceExpressionsEnumerator")]
 impl AsMut<crate::System::Collections::IEnumerator>
-    for crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator
+    for quest_hook::libil2cpp::BoxedValue<
+        crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator,
+    >
 {
     fn as_mut(&mut self) -> &mut crate::System::Collections::IEnumerator {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "OVRFaceExpressions+FaceExpressionsEnumerator")]
 impl AsRef<crate::System::IDisposable>
-    for crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator
+    for quest_hook::libil2cpp::BoxedValue<
+        crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator,
+    >
 {
     fn as_ref(&self) -> &crate::System::IDisposable {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "OVRFaceExpressions+FaceExpressionsEnumerator")]
 impl AsMut<crate::System::IDisposable>
-    for crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator
+    for quest_hook::libil2cpp::BoxedValue<
+        crate::GlobalNamespace::OVRFaceExpressions_FaceExpressionsEnumerator,
+    >
 {
     fn as_mut(&mut self) -> &mut crate::System::IDisposable {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "cordl_class_OVRFaceExpressions+FaceRegionConfidence")]
@@ -1379,6 +1535,19 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRFaceExpressions/FaceRegionConfidence";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "OVRFaceExpressions/FaceRegionConfidence")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "", "OVRFaceExpressions/FaceRegionConfidence"
+                    )
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -1407,6 +1576,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -1418,6 +1590,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -1477,6 +1652,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRFaceExpressions/FaceTrackingDataSource";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "",
+                "OVRFaceExpressions/FaceTrackingDataSource",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "", "OVRFaceExpressions/FaceTrackingDataSource"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -1505,6 +1696,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -1516,6 +1710,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -1587,6 +1784,16 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::OVRFaceExpre
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRFaceExpressions/FaceViseme";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "OVRFaceExpressions/FaceViseme")
+                .unwrap_or_else(|| {
+                    panic!("Class {}.{} not found", "", "OVRFaceExpressions/FaceViseme")
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -1615,6 +1822,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -1626,6 +1836,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -1677,6 +1890,19 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRFaceExpressions/WeightProvider";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "OVRFaceExpressions/WeightProvider")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "", "OVRFaceExpressions/WeightProvider"
+                    )
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -1710,39 +1936,52 @@ impl crate::GlobalNamespace::OVRFaceExpressions_WeightProvider {
         &mut self,
         expression: crate::GlobalNamespace::OVRFaceExpressions_FaceExpression,
     ) -> quest_hook::libil2cpp::Result<f32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::GlobalNamespace::OVRFaceExpressions_FaceExpression),
-                        f32,
-                        1usize,
-                    >("GetWeight")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetWeight", 1usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 0u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    0u16, "GetWeight"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, (expression))? };
         Ok(__cordl_ret.into())
     }
-    pub fn from_object_mut(object_param: *mut quest_hook::libil2cpp::Il2CppObject) -> *mut Self {
-        unsafe { (object_param as *mut Self) }
+    pub fn try_cast(object: &quest_hook::libil2cpp::Il2CppObject) -> Option<&Self> {
+        match <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(object.class()) {
+            true => Some(unsafe {
+                &*(object as *const quest_hook::libil2cpp::Il2CppObject as *const Self)
+            }),
+            false => None,
+        }
+    }
+    pub fn try_cast_mut(object: &mut quest_hook::libil2cpp::Il2CppObject) -> Option<&mut Self> {
+        let __cordl_matches =
+            <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(object.class());
+        match __cordl_matches {
+            true => Some(unsafe {
+                &mut *(object as *mut quest_hook::libil2cpp::Il2CppObject as *mut Self)
+            }),
+            false => None,
+        }
     }
 }
 #[cfg(feature = "cordl_class_OVRFaceExpressions+WeightProvider")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::GlobalNamespace::OVRFaceExpressions_WeightProvider
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_OVRFaceExpressions+WeightProvider")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::GlobalNamespace::OVRFaceExpressions_WeightProvider
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

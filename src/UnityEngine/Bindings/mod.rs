@@ -46,6 +46,9 @@ pub use NativeThrowsAttribute_mod::*;
 // class NativeTypeAttribute_mod; export all
 mod NativeTypeAttribute_mod;
 pub use NativeTypeAttribute_mod::*;
+// class NativeType_mod; export all
+mod NativeType_mod;
+pub use NativeType_mod::*;
 // class NotNullAttribute_mod; export all
 mod NotNullAttribute_mod;
 pub use NotNullAttribute_mod::*;
@@ -73,12 +76,12 @@ pub use ThreadSafeAttribute_mod::*;
 // class ThrowHelper_mod; export all
 mod ThrowHelper_mod;
 pub use ThrowHelper_mod::*;
+// class UnityMarshalAsAttribute_mod; export all
+mod UnityMarshalAsAttribute_mod;
+pub use UnityMarshalAsAttribute_mod::*;
 // class Unmarshal_mod; export all
 mod Unmarshal_mod;
 pub use Unmarshal_mod::*;
-// class UnmarshalledAttribute_mod; export all
-mod UnmarshalledAttribute_mod;
-pub use UnmarshalledAttribute_mod::*;
 // class VisibleToOtherModulesAttribute_mod; export all
 mod VisibleToOtherModulesAttribute_mod;
 pub use VisibleToOtherModulesAttribute_mod::*;

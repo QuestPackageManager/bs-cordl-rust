@@ -10,6 +10,16 @@ unsafe impl quest_hook::libil2cpp::Type for crate::System::Threading::Interlocke
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "System.Threading";
     const CLASS_NAME: &'static str = "Interlocked";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("System.Threading", "Interlocked")
+                .unwrap_or_else(|| {
+                    panic!("Class {}.{} not found", "System.Threading", "Interlocked")
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -45,20 +55,23 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<i32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<i32>, i32), i32, 2usize>(
-                        "Add",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<i32>, i32),
+                        (),
+                        i32,
+                        2usize,
+                    >("Add")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Add",
+                            < Self as quest_hook::libil2cpp::Type > ::class(), "Add",
                             2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i32 =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value))? };
@@ -70,20 +83,23 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<i64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<i64>, i64), i64, 2usize>(
-                        "Add",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<i64>, i64),
+                        (),
+                        i64,
+                        2usize,
+                    >("Add")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Add",
+                            < Self as quest_hook::libil2cpp::Type > ::class(), "Add",
                             2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i64 =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value))? };
@@ -106,30 +122,34 @@ impl crate::System::Threading::Interlocked {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 4usize>("CompareExchange")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CompareExchange",
-                            4usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 4usize>(
+                            "CompareExchange"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CompareExchange",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked((), (location1, value, comparand, result))?
@@ -146,26 +166,35 @@ impl crate::System::Threading::Interlocked {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::Gc<
+                                    quest_hook::libil2cpp::Il2CppObject,
+                                >,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppObject,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppObject,
+                            >,
+                        ),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                    ), quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>, 3usize>(
-                        "CompareExchange",
-                    )
+                        3usize,
+                    >("CompareExchange")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CompareExchange",
-                            3usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "CompareExchange", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject> =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value, comparand))? };
@@ -179,21 +208,25 @@ impl crate::System::Threading::Interlocked {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::System::IntPtr>,
-                        crate::System::IntPtr,
-                        crate::System::IntPtr,
-                    ), crate::System::IntPtr, 3usize>("CompareExchange")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CompareExchange",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::System::IntPtr>,
+                            crate::System::IntPtr,
+                            crate::System::IntPtr,
+                        ), (), crate::System::IntPtr, 3usize>(
+                            "CompareExchange"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CompareExchange",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::IntPtr =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value, comparand))? };
@@ -211,18 +244,34 @@ impl crate::System::Threading::Interlocked {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>, T, T), T, 3usize>(
-                        "CompareExchange",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<T>, T, T),
+                        (T),
+                        T,
+                        3usize,
+                    >("CompareExchange")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CompareExchange",
-                            3usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "CompareExchange", 3usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "CompareExchange"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "CompareExchange"
                         )
                     })
             });
@@ -237,11 +286,12 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<f32>, f32, f32),
+                        (),
                         f32,
                         3usize,
                     >("CompareExchange")
@@ -251,7 +301,8 @@ impl crate::System::Threading::Interlocked {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CompareExchange", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value, comparand))? };
@@ -264,11 +315,12 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<f64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<f64>, f64, f64),
+                        (),
                         f64,
                         3usize,
                     >("CompareExchange")
@@ -278,7 +330,8 @@ impl crate::System::Threading::Interlocked {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CompareExchange", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f64 =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value, comparand))? };
@@ -291,11 +344,12 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<i32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<i32>, i32, i32),
+                        (),
                         i32,
                         3usize,
                     >("CompareExchange")
@@ -305,7 +359,8 @@ impl crate::System::Threading::Interlocked {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CompareExchange", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i32 =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value, comparand))? };
@@ -320,22 +375,24 @@ impl crate::System::Threading::Interlocked {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                        i32,
-                        i32,
-                        quest_hook::libil2cpp::ByRefMut<bool>,
-                    ), i32, 4usize>("CompareExchange")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CompareExchange",
-                            4usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                            i32,
+                            i32,
+                            quest_hook::libil2cpp::ByRefMut<bool>,
+                        ), (), i32, 4usize>("CompareExchange")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CompareExchange",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe {
             cordl_method_info.invoke_unchecked((), (location1, value, comparand, succeeded))?
@@ -349,11 +406,12 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<i64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<i64>, i64, i64),
+                        (),
                         i64,
                         3usize,
                     >("CompareExchange")
@@ -363,7 +421,8 @@ impl crate::System::Threading::Interlocked {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CompareExchange", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i64 =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value, comparand))? };
@@ -374,20 +433,23 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<i32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<i32>), i32, 1usize>(
-                        "Decrement",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<i32>),
+                        (),
+                        i32,
+                        1usize,
+                    >("Decrement")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Decrement",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "Decrement", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (location))? };
         Ok(__cordl_ret.into())
@@ -397,20 +459,23 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<i64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<i64>), i64, 1usize>(
-                        "Decrement",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<i64>),
+                        (),
+                        i64,
+                        1usize,
+                    >("Decrement")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Decrement",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "Decrement", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i64 = unsafe { cordl_method_info.invoke_unchecked((), (location))? };
         Ok(__cordl_ret.into())
@@ -429,27 +494,31 @@ impl crate::System::Threading::Interlocked {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 3usize>("Exchange")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Exchange",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(
+                            "Exchange"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Exchange",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value, result))? };
@@ -464,25 +533,32 @@ impl crate::System::Threading::Interlocked {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::Gc<
+                                    quest_hook::libil2cpp::Il2CppObject,
+                                >,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppObject,
+                            >,
+                        ),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                    ), quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>, 2usize>(
-                        "Exchange",
-                    )
+                        2usize,
+                    >("Exchange")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Exchange",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "Exchange", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject> =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value))? };
@@ -495,20 +571,22 @@ impl crate::System::Threading::Interlocked {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::System::IntPtr>,
-                        crate::System::IntPtr,
-                    ), crate::System::IntPtr, 2usize>("Exchange")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Exchange",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::System::IntPtr>,
+                            crate::System::IntPtr,
+                        ), (), crate::System::IntPtr, 2usize>("Exchange")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Exchange",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::IntPtr =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value))? };
@@ -525,18 +603,33 @@ impl crate::System::Threading::Interlocked {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>, T), T, 2usize>(
-                        "Exchange",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<T>, T),
+                        (T),
+                        T,
+                        2usize,
+                    >("Exchange")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Exchange",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "Exchange", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "Exchange"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Exchange"
                         )
                     })
             });
@@ -549,20 +642,23 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<f32>, f32), f32, 2usize>(
-                        "Exchange",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<f32>, f32),
+                        (),
+                        f32,
+                        2usize,
+                    >("Exchange")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Exchange",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "Exchange", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value))? };
@@ -574,20 +670,23 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<f64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<f64>, f64), f64, 2usize>(
-                        "Exchange",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<f64>, f64),
+                        (),
+                        f64,
+                        2usize,
+                    >("Exchange")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Exchange",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "Exchange", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f64 =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value))? };
@@ -599,20 +698,23 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<i32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<i32>, i32), i32, 2usize>(
-                        "Exchange",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<i32>, i32),
+                        (),
+                        i32,
+                        2usize,
+                    >("Exchange")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Exchange",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "Exchange", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i32 =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value))? };
@@ -624,20 +726,23 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<i64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<i64>, i64), i64, 2usize>(
-                        "Exchange",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<i64>, i64),
+                        (),
+                        i64,
+                        2usize,
+                    >("Exchange")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Exchange",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "Exchange", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i64 =
             unsafe { cordl_method_info.invoke_unchecked((), (location1, value))? };
@@ -648,20 +753,23 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<i32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<i32>), i32, 1usize>(
-                        "Increment",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<i32>),
+                        (),
+                        i32,
+                        1usize,
+                    >("Increment")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Increment",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "Increment", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (location))? };
         Ok(__cordl_ret.into())
@@ -671,20 +779,23 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<i64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<i64>), i64, 1usize>(
-                        "Increment",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<i64>),
+                        (),
+                        i64,
+                        1usize,
+                    >("Increment")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Increment",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "Increment", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i64 = unsafe { cordl_method_info.invoke_unchecked((), (location))? };
         Ok(__cordl_ret.into())
@@ -693,17 +804,21 @@ impl crate::System::Threading::Interlocked {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), quest_hook::libil2cpp::Void, 0usize>("MemoryBarrier")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
                             "MemoryBarrier",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "MemoryBarrier",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
@@ -714,31 +829,37 @@ impl crate::System::Threading::Interlocked {
     ) -> quest_hook::libil2cpp::Result<i64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<i64>), i64, 1usize>(
-                        "Read",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<i64>),
+                        (),
+                        i64,
+                        1usize,
+                    >("Read")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Read",
+                            < Self as quest_hook::libil2cpp::Type > ::class(), "Read",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i64 = unsafe { cordl_method_info.invoke_unchecked((), (location))? };
         Ok(__cordl_ret.into())
     }
 }
 #[cfg(feature = "cordl_class_System+Threading+Interlocked")]
-impl quest_hook::libil2cpp::ObjectType for crate::System::Threading::Interlocked {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::System::Threading::Interlocked {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_System+Threading+Interlocked")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::System::Threading::Interlocked {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

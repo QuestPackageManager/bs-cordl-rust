@@ -11,6 +11,7 @@ pub struct AllocateBinsPerBatch {
     pub drawInstanceIndices: crate::Unity::Collections::NativeArray_1<i32>,
     pub instanceData: crate::UnityEngine::Rendering::CPUInstanceData_ReadOnly,
     pub rendererVisibilityMasks: crate::Unity::Collections::NativeArray_1<u8>,
+    pub rendererMeshLodSettings: crate::Unity::Collections::NativeArray_1<u8>,
     pub batchBinAllocOffsets: crate::Unity::Collections::NativeArray_1<i32>,
     pub batchBinCounts: crate::Unity::Collections::NativeArray_1<i32>,
     pub binAllocCounter: crate::Unity::Collections::NativeArray_1<i32>,
@@ -25,6 +26,22 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::Rendering::Alloc
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.Rendering";
     const CLASS_NAME: &'static str = "AllocateBinsPerBatch";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.Rendering",
+                "AllocateBinsPerBatch",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.Rendering", "AllocateBinsPerBatch"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -53,6 +70,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -64,6 +84,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -104,11 +127,11 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
     for crate::UnityEngine::Rendering::AllocateBinsPerBatch
 {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "UnityEngine+Rendering+AllocateBinsPerBatch")]
@@ -120,56 +143,118 @@ impl crate::UnityEngine::Rendering::AllocateBinsPerBatch {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32), quest_hook::libil2cpp::Void, 1usize>("Execute")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Execute",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32), (), quest_hook::libil2cpp::Void, 1usize>("Execute")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Execute",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (batchIndex))? };
+        Ok(__cordl_ret.into())
+    }
+    pub fn GetPrimitiveCount(
+        indexCount: i32,
+        topology: crate::UnityEngine::MeshTopology,
+        nativeQuads: bool,
+    ) -> quest_hook::libil2cpp::Result<i32> {
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (i32, crate::UnityEngine::MeshTopology, bool),
+                        (),
+                        i32,
+                        3usize,
+                    >("GetPrimitiveCount")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "GetPrimitiveCount", 3usize
+                        )
+                    });
+                __cordl_base_method
+            });
+        let __cordl_ret: i32 =
+            unsafe { cordl_method_info.invoke_unchecked((), (indexCount, topology, nativeQuads))? };
         Ok(__cordl_ret.into())
     }
     pub fn IsInstanceFlipped(&mut self, rendererIndex: i32) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32), bool, 1usize>("IsInstanceFlipped")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IsInstanceFlipped",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32), (), bool, 1usize>("IsInstanceFlipped")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IsInstanceFlipped",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (rendererIndex))? };
         Ok(__cordl_ret.into())
     }
+    pub fn IsMeshLodVisible(
+        &mut self,
+        batchLodLevel: i32,
+        rendererIndex: i32,
+        supportsCrossFade: bool,
+    ) -> quest_hook::libil2cpp::Result<bool> {
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32, i32, bool), (), bool, 3usize>("IsMeshLodVisible")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IsMeshLodVisible",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+            });
+        let __cordl_ret: bool = unsafe {
+            cordl_method_info
+                .invoke_unchecked(self, (batchLodLevel, rendererIndex, supportsCrossFade))?
+        };
+        Ok(__cordl_ret.into())
+    }
 }
 #[cfg(feature = "UnityEngine+Rendering+AllocateBinsPerBatch")]
 impl AsRef<crate::Unity::Jobs::IJobParallelFor>
-    for crate::UnityEngine::Rendering::AllocateBinsPerBatch
+    for quest_hook::libil2cpp::BoxedValue<crate::UnityEngine::Rendering::AllocateBinsPerBatch>
 {
     fn as_ref(&self) -> &crate::Unity::Jobs::IJobParallelFor {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "UnityEngine+Rendering+AllocateBinsPerBatch")]
 impl AsMut<crate::Unity::Jobs::IJobParallelFor>
-    for crate::UnityEngine::Rendering::AllocateBinsPerBatch
+    for quest_hook::libil2cpp::BoxedValue<crate::UnityEngine::Rendering::AllocateBinsPerBatch>
 {
     fn as_mut(&mut self) -> &mut crate::Unity::Jobs::IJobParallelFor {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }

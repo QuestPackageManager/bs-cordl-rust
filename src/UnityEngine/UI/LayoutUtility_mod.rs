@@ -10,6 +10,16 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::UI::LayoutUtilit
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "UnityEngine.UI";
     const CLASS_NAME: &'static str = "LayoutUtility";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("UnityEngine.UI", "LayoutUtility")
+                .unwrap_or_else(|| {
+                    panic!("Class {}.{} not found", "UnityEngine.UI", "LayoutUtility")
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -44,11 +54,12 @@ impl crate::UnityEngine::UI::LayoutUtility {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>),
+                        (),
                         f32,
                         1usize,
                     >("GetFlexibleHeight")
@@ -58,7 +69,8 @@ impl crate::UnityEngine::UI::LayoutUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetFlexibleHeight", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked((), (rect))? };
         Ok(__cordl_ret.into())
@@ -70,20 +82,22 @@ impl crate::UnityEngine::UI::LayoutUtility {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
-                        i32,
-                    ), f32, 2usize>("GetFlexibleSize")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetFlexibleSize",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
+                            i32,
+                        ), (), f32, 2usize>("GetFlexibleSize")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetFlexibleSize",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked((), (rect, axis))? };
         Ok(__cordl_ret.into())
@@ -93,11 +107,12 @@ impl crate::UnityEngine::UI::LayoutUtility {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>),
+                        (),
                         f32,
                         1usize,
                     >("GetFlexibleWidth")
@@ -107,7 +122,8 @@ impl crate::UnityEngine::UI::LayoutUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetFlexibleWidth", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked((), (rect))? };
         Ok(__cordl_ret.into())
@@ -128,29 +144,33 @@ impl crate::UnityEngine::UI::LayoutUtility {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Func_2<
-                                quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ILayoutElement>,
-                                f32,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Func_2<
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::UnityEngine::UI::ILayoutElement,
+                                    >,
+                                    f32,
+                                >,
                             >,
-                        >,
-                        f32,
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ILayoutElement>,
-                        >,
-                    ), f32, 4usize>("GetLayoutProperty")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetLayoutProperty",
-                            4usize
-                        )
-                    })
+                            f32,
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ILayoutElement>,
+                            >,
+                        ), (), f32, 4usize>("GetLayoutProperty")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetLayoutProperty",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe {
             cordl_method_info.invoke_unchecked((), (rect, property, defaultValue, source))?
@@ -170,26 +190,30 @@ impl crate::UnityEngine::UI::LayoutUtility {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Func_2<
-                                quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ILayoutElement>,
-                                f32,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Func_2<
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::UnityEngine::UI::ILayoutElement,
+                                    >,
+                                    f32,
+                                >,
                             >,
-                        >,
-                        f32,
-                    ), f32, 3usize>("GetLayoutProperty")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetLayoutProperty",
-                            3usize
-                        )
-                    })
+                            f32,
+                        ), (), f32, 3usize>("GetLayoutProperty")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetLayoutProperty",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 =
             unsafe { cordl_method_info.invoke_unchecked((), (rect, property, defaultValue))? };
@@ -200,11 +224,12 @@ impl crate::UnityEngine::UI::LayoutUtility {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>),
+                        (),
                         f32,
                         1usize,
                     >("GetMinHeight")
@@ -214,7 +239,8 @@ impl crate::UnityEngine::UI::LayoutUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetMinHeight", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked((), (rect))? };
         Ok(__cordl_ret.into())
@@ -226,20 +252,22 @@ impl crate::UnityEngine::UI::LayoutUtility {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
-                        i32,
-                    ), f32, 2usize>("GetMinSize")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetMinSize",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
+                            i32,
+                        ), (), f32, 2usize>("GetMinSize")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetMinSize",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked((), (rect, axis))? };
         Ok(__cordl_ret.into())
@@ -249,11 +277,12 @@ impl crate::UnityEngine::UI::LayoutUtility {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>),
+                        (),
                         f32,
                         1usize,
                     >("GetMinWidth")
@@ -263,7 +292,8 @@ impl crate::UnityEngine::UI::LayoutUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetMinWidth", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked((), (rect))? };
         Ok(__cordl_ret.into())
@@ -273,11 +303,12 @@ impl crate::UnityEngine::UI::LayoutUtility {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>),
+                        (),
                         f32,
                         1usize,
                     >("GetPreferredHeight")
@@ -287,7 +318,8 @@ impl crate::UnityEngine::UI::LayoutUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetPreferredHeight", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked((), (rect))? };
         Ok(__cordl_ret.into())
@@ -299,20 +331,22 @@ impl crate::UnityEngine::UI::LayoutUtility {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
-                        i32,
-                    ), f32, 2usize>("GetPreferredSize")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetPreferredSize",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
+                            i32,
+                        ), (), f32, 2usize>("GetPreferredSize")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetPreferredSize",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked((), (rect, axis))? };
         Ok(__cordl_ret.into())
@@ -322,11 +356,12 @@ impl crate::UnityEngine::UI::LayoutUtility {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>),
+                        (),
                         f32,
                         1usize,
                     >("GetPreferredWidth")
@@ -336,18 +371,22 @@ impl crate::UnityEngine::UI::LayoutUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetPreferredWidth", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked((), (rect))? };
         Ok(__cordl_ret.into())
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UI+LayoutUtility")]
-impl quest_hook::libil2cpp::ObjectType for crate::UnityEngine::UI::LayoutUtility {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::UnityEngine::UI::LayoutUtility {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_UnityEngine+UI+LayoutUtility")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::UnityEngine::UI::LayoutUtility {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

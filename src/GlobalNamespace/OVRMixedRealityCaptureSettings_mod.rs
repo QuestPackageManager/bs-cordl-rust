@@ -39,6 +39,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::OVRMixedReal
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRMixedRealityCaptureSettings";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "OVRMixedRealityCaptureSettings")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "", "OVRMixedRealityCaptureSettings"
+                    )
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -71,8 +84,20 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(), (), (), 0usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
     }
     pub fn OVRMixedRealityCaptureConfiguration_get_capturingCameraDevice(
@@ -80,20 +105,24 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRManager_CameraDevice> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::GlobalNamespace::OVRManager_CameraDevice, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_capturingCameraDevice",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (),
+                        (),
+                        crate::GlobalNamespace::OVRManager_CameraDevice,
+                        0usize,
+                    >("OVRMixedRealityCaptureConfiguration.get_capturingCameraDevice")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
                             "OVRMixedRealityCaptureConfiguration.get_capturingCameraDevice",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRManager_CameraDevice =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -105,19 +134,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::UnityEngine::Color, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_chromaKeyColor",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::UnityEngine::Color, 0usize>(
                             "OVRMixedRealityCaptureConfiguration.get_chromaKeyColor",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.get_chromaKeyColor",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Color =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -129,19 +160,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f32, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_chromaKeySimilarity",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), f32, 0usize>(
                             "OVRMixedRealityCaptureConfiguration.get_chromaKeySimilarity",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.get_chromaKeySimilarity",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -152,19 +185,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f32, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_chromaKeySmoothRange",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), f32, 0usize>(
                             "OVRMixedRealityCaptureConfiguration.get_chromaKeySmoothRange",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.get_chromaKeySmoothRange",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -175,19 +210,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f32, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_chromaKeySpillRange",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), f32, 0usize>(
                             "OVRMixedRealityCaptureConfiguration.get_chromaKeySpillRange",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.get_chromaKeySpillRange",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -197,10 +234,11 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRManager_CompositionMethod> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         crate::GlobalNamespace::OVRManager_CompositionMethod,
                         0usize,
@@ -212,7 +250,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.get_compositionMethod",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRManager_CompositionMethod =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -223,20 +262,24 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRManager_DepthQuality> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::GlobalNamespace::OVRManager_DepthQuality, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_depthQuality",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (),
+                        (),
+                        crate::GlobalNamespace::OVRManager_DepthQuality,
+                        0usize,
+                    >("OVRMixedRealityCaptureConfiguration.get_depthQuality")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
                             "OVRMixedRealityCaptureConfiguration.get_depthQuality",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRManager_DepthQuality =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -248,19 +291,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_dynamicCullingMask",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>(
                             "OVRMixedRealityCaptureConfiguration.get_dynamicCullingMask",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.get_dynamicCullingMask",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -270,10 +315,11 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         f32,
                         0usize,
@@ -287,7 +333,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.get_dynamicLightingDepthVariationClampingValue",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -298,19 +345,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f32, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_dynamicLightingSmoothFactor",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), f32, 0usize>(
+                            "OVRMixedRealityCaptureConfiguration.get_dynamicLightingSmoothFactor",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
                             "OVRMixedRealityCaptureConfiguration.get_dynamicLightingSmoothFactor",
                             0usize
                         )
-                    })
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -321,19 +370,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_enableMixedReality",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>(
                             "OVRMixedRealityCaptureConfiguration.get_enableMixedReality",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.get_enableMixedReality",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -343,10 +394,11 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Color> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         crate::UnityEngine::Color,
                         0usize,
@@ -360,7 +412,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.get_externalCompositionBackdropColorQuest",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Color =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -371,10 +424,11 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Color> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         crate::UnityEngine::Color,
                         0usize,
@@ -388,7 +442,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.get_externalCompositionBackdropColorRift",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Color =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -400,19 +455,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::UnityEngine::LayerMask, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_extraHiddenLayers",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::UnityEngine::LayerMask, 0usize>(
                             "OVRMixedRealityCaptureConfiguration.get_extraHiddenLayers",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.get_extraHiddenLayers",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::LayerMask =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -424,19 +481,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::UnityEngine::LayerMask, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_extraVisibleLayers",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::UnityEngine::LayerMask, 0usize>(
                             "OVRMixedRealityCaptureConfiguration.get_extraVisibleLayers",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.get_extraVisibleLayers",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::LayerMask =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -448,19 +507,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_flipCameraFrameHorizontally",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>(
+                            "OVRMixedRealityCaptureConfiguration.get_flipCameraFrameHorizontally",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
                             "OVRMixedRealityCaptureConfiguration.get_flipCameraFrameHorizontally",
                             0usize
                         )
-                    })
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -471,19 +532,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_flipCameraFrameVertically",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>(
                             "OVRMixedRealityCaptureConfiguration.get_flipCameraFrameVertically",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.get_flipCameraFrameVertically",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -494,19 +557,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f32, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_handPoseStateLatency",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), f32, 0usize>(
                             "OVRMixedRealityCaptureConfiguration.get_handPoseStateLatency",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.get_handPoseStateLatency",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -518,10 +583,11 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         quest_hook::libil2cpp::Gc<
                             crate::GlobalNamespace::OVRManager_InstantiateMrcCameraDelegate,
@@ -537,7 +603,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.get_instantiateMixedRealityCameraGameObject",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::GlobalNamespace::OVRManager_InstantiateMrcCameraDelegate,
@@ -549,10 +616,11 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRManager_MrcActivationMode> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         crate::GlobalNamespace::OVRManager_MrcActivationMode,
                         0usize,
@@ -564,7 +632,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.get_mrcActivationMode",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRManager_MrcActivationMode =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -575,10 +644,11 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<i32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         i32,
                         0usize,
@@ -592,7 +662,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.get_sandwichCompositionBufferedFrames",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -602,10 +673,11 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         f32,
                         0usize,
@@ -619,7 +691,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.get_sandwichCompositionRenderLatency",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -630,19 +703,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_useDynamicLighting",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>(
                             "OVRMixedRealityCaptureConfiguration.get_useDynamicLighting",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.get_useDynamicLighting",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -652,10 +727,11 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         bool,
                         0usize,
@@ -669,7 +745,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenApplyDepthCulling",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -680,19 +757,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f32, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenBottomY",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), f32, 0usize>(
                             "OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenBottomY",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenBottomY",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -702,10 +781,11 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<f32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         f32,
                         0usize,
@@ -719,7 +799,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenDepthTolerance",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -730,19 +811,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f32, 0usize>(
-                        "OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenTopY",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), f32, 0usize>(
                             "OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenTopY",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenTopY",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -753,10 +836,11 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         crate::GlobalNamespace::OVRManager_VirtualGreenScreenType,
                         0usize,
@@ -768,7 +852,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.get_virtualGreenScreenType",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRManager_VirtualGreenScreenType =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -780,11 +865,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::GlobalNamespace::OVRManager_CameraDevice),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("OVRMixedRealityCaptureConfiguration.set_capturingCameraDevice")
@@ -795,7 +881,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_capturingCameraDevice",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -807,11 +894,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::UnityEngine::Color),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("OVRMixedRealityCaptureConfiguration.set_chromaKeyColor")
@@ -822,7 +910,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_chromaKeyColor",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -835,19 +924,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(f32), quest_hook::libil2cpp::Void, 1usize>(
-                        "OVRMixedRealityCaptureConfiguration.set_chromaKeySimilarity",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(f32), (), quest_hook::libil2cpp::Void, 1usize>(
                             "OVRMixedRealityCaptureConfiguration.set_chromaKeySimilarity",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.set_chromaKeySimilarity",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -860,19 +951,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(f32), quest_hook::libil2cpp::Void, 1usize>(
-                        "OVRMixedRealityCaptureConfiguration.set_chromaKeySmoothRange",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(f32), (), quest_hook::libil2cpp::Void, 1usize>(
                             "OVRMixedRealityCaptureConfiguration.set_chromaKeySmoothRange",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.set_chromaKeySmoothRange",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -885,19 +978,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(f32), quest_hook::libil2cpp::Void, 1usize>(
-                        "OVRMixedRealityCaptureConfiguration.set_chromaKeySpillRange",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(f32), (), quest_hook::libil2cpp::Void, 1usize>(
                             "OVRMixedRealityCaptureConfiguration.set_chromaKeySpillRange",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.set_chromaKeySpillRange",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -909,11 +1004,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::GlobalNamespace::OVRManager_CompositionMethod),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("OVRMixedRealityCaptureConfiguration.set_compositionMethod")
@@ -924,7 +1020,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_compositionMethod",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -936,11 +1033,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::GlobalNamespace::OVRManager_DepthQuality),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("OVRMixedRealityCaptureConfiguration.set_depthQuality")
@@ -951,7 +1049,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_depthQuality",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -964,19 +1063,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "OVRMixedRealityCaptureConfiguration.set_dynamicCullingMask",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(bool), (), quest_hook::libil2cpp::Void, 1usize>(
                             "OVRMixedRealityCaptureConfiguration.set_dynamicCullingMask",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.set_dynamicCullingMask",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -988,11 +1089,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (f32),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(
@@ -1005,7 +1107,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_dynamicLightingDepthVariationClampingValue",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1018,19 +1121,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(f32), quest_hook::libil2cpp::Void, 1usize>(
-                        "OVRMixedRealityCaptureConfiguration.set_dynamicLightingSmoothFactor",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(f32), (), quest_hook::libil2cpp::Void, 1usize>(
+                            "OVRMixedRealityCaptureConfiguration.set_dynamicLightingSmoothFactor",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
                             "OVRMixedRealityCaptureConfiguration.set_dynamicLightingSmoothFactor",
                             1usize
                         )
-                    })
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1043,19 +1148,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "OVRMixedRealityCaptureConfiguration.set_enableMixedReality",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(bool), (), quest_hook::libil2cpp::Void, 1usize>(
                             "OVRMixedRealityCaptureConfiguration.set_enableMixedReality",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.set_enableMixedReality",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1067,11 +1174,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::UnityEngine::Color),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(
@@ -1084,7 +1192,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_externalCompositionBackdropColorQuest",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1096,11 +1205,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::UnityEngine::Color),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(
@@ -1113,7 +1223,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_externalCompositionBackdropColorRift",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1125,11 +1236,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::UnityEngine::LayerMask),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("OVRMixedRealityCaptureConfiguration.set_extraHiddenLayers")
@@ -1140,7 +1252,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_extraHiddenLayers",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1152,11 +1265,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::UnityEngine::LayerMask),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("OVRMixedRealityCaptureConfiguration.set_extraVisibleLayers")
@@ -1167,7 +1281,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_extraVisibleLayers",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1180,19 +1295,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "OVRMixedRealityCaptureConfiguration.set_flipCameraFrameHorizontally",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(bool), (), quest_hook::libil2cpp::Void, 1usize>(
+                            "OVRMixedRealityCaptureConfiguration.set_flipCameraFrameHorizontally",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
                             "OVRMixedRealityCaptureConfiguration.set_flipCameraFrameHorizontally",
                             1usize
                         )
-                    })
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1205,19 +1322,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "OVRMixedRealityCaptureConfiguration.set_flipCameraFrameVertically",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(bool), (), quest_hook::libil2cpp::Void, 1usize>(
                             "OVRMixedRealityCaptureConfiguration.set_flipCameraFrameVertically",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.set_flipCameraFrameVertically",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1230,19 +1349,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(f32), quest_hook::libil2cpp::Void, 1usize>(
-                        "OVRMixedRealityCaptureConfiguration.set_handPoseStateLatency",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(f32), (), quest_hook::libil2cpp::Void, 1usize>(
                             "OVRMixedRealityCaptureConfiguration.set_handPoseStateLatency",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.set_handPoseStateLatency",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1256,13 +1377,14 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::GlobalNamespace::OVRManager_InstantiateMrcCameraDelegate,
                         >),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(
@@ -1275,7 +1397,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_instantiateMixedRealityCameraGameObject",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1287,11 +1410,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::GlobalNamespace::OVRManager_MrcActivationMode),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("OVRMixedRealityCaptureConfiguration.set_mrcActivationMode")
@@ -1302,7 +1426,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_mrcActivationMode",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1314,11 +1439,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (i32),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(
@@ -1331,7 +1457,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_sandwichCompositionBufferedFrames",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1343,11 +1470,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (f32),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(
@@ -1360,7 +1488,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_sandwichCompositionRenderLatency",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1373,19 +1502,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "OVRMixedRealityCaptureConfiguration.set_useDynamicLighting",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(bool), (), quest_hook::libil2cpp::Void, 1usize>(
                             "OVRMixedRealityCaptureConfiguration.set_useDynamicLighting",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.set_useDynamicLighting",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1397,11 +1528,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (bool),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(
@@ -1414,7 +1546,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenApplyDepthCulling",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1427,19 +1560,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(f32), quest_hook::libil2cpp::Void, 1usize>(
-                        "OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenBottomY",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(f32), (), quest_hook::libil2cpp::Void, 1usize>(
                             "OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenBottomY",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenBottomY",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1451,11 +1586,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (f32),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(
@@ -1468,7 +1604,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenDepthTolerance",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1481,19 +1618,21 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(f32), quest_hook::libil2cpp::Void, 1usize>(
-                        "OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenTopY",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(f32), (), quest_hook::libil2cpp::Void, 1usize>(
                             "OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenTopY",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenTopY",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1505,11 +1644,12 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::GlobalNamespace::OVRManager_VirtualGreenScreenType),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenType")
@@ -1520,7 +1660,8 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
                             "OVRMixedRealityCaptureConfiguration.set_virtualGreenScreenType",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1530,17 +1671,19 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -1548,12 +1691,19 @@ impl crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
     }
 }
 #[cfg(feature = "cordl_class_OVRMixedRealityCaptureSettings")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::OVRMixedRealityCaptureSettings {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::GlobalNamespace::OVRMixedRealityCaptureSettings
+{
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_OVRMixedRealityCaptureSettings")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::GlobalNamespace::OVRMixedRealityCaptureSettings
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(feature = "OVRMixedRealityCaptureSettings")]

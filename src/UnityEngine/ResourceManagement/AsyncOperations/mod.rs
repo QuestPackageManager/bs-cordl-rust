@@ -13,6 +13,9 @@ pub use AsyncOperationStatus_mod::*;
 // class DownloadStatus_mod; export all
 mod DownloadStatus_mod;
 pub use DownloadStatus_mod::*;
+// class GetDownloadSizeOperation_mod; export all
+mod GetDownloadSizeOperation_mod;
+pub use GetDownloadSizeOperation_mod::*;
 // class GroupOperation_mod; export all
 mod GroupOperation_mod;
 pub use GroupOperation_mod::*;

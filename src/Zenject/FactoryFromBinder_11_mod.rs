@@ -64,7 +64,9 @@ unsafe impl<
             ::std::sync::OnceLock::new();
         CLASS.get_or_init(|| {
             quest_hook::libil2cpp::Il2CppClass::find("Zenject", "FactoryFromBinder`11")
-                .unwrap()
+                .unwrap_or_else(|| {
+                    panic!("Class {}.{} not found", "Zenject", "FactoryFromBinder`11")
+                })
                 .make_generic::<(
                     TParam1,
                     TParam2,
@@ -78,8 +80,18 @@ unsafe impl<
                     TParam10,
                     TContract,
                 )>()
-                .unwrap()
-                .unwrap()
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "failed to instantiate generic class {}.{}: {e:?}",
+                        "Zenject", "FactoryFromBinder`11"
+                    )
+                })
+                .unwrap_or_else(|| {
+                    panic!(
+                        "generic class instantiation returned no class for {}.{}",
+                        "Zenject", "FactoryFromBinder`11"
+                    )
+                })
         })
     }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -245,11 +257,12 @@ impl<
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (),
+                        (TSubFactory),
                         quest_hook::libil2cpp::Gc<
                             crate::Zenject::ConditionCopyNonLazyBinder,
                         >,
@@ -260,6 +273,20 @@ impl<
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromFactory", 0usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(TSubFactory)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "FromFactory"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "FromFactory"
                         )
                     })
             });
@@ -343,9 +370,9 @@ impl<
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::System::Action_1<
@@ -370,6 +397,7 @@ impl<
                                 >,
                             >,
                         >),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::Zenject::ArgConditionCopyNonLazyBinder,
                         >,
@@ -381,7 +409,8 @@ impl<
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromIFactory", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::Zenject::ArgConditionCopyNonLazyBinder> =
             unsafe { cordl_method_info.invoke_unchecked(self, (factoryBindGenerator))? };
@@ -456,9 +485,9 @@ impl<
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::System::Func_12<
@@ -476,6 +505,7 @@ impl<
                                 TContract,
                             >,
                         >),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::Zenject::ConditionCopyNonLazyBinder,
                         >,
@@ -487,7 +517,8 @@ impl<
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromMethod", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::Zenject::ConditionCopyNonLazyBinder> =
             unsafe { cordl_method_info.invoke_unchecked(self, (method))? };
@@ -561,31 +592,33 @@ impl<
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::FactorySubContainerBinder_11<
-                            TParam1,
-                            TParam2,
-                            TParam3,
-                            TParam4,
-                            TParam5,
-                            TParam6,
-                            TParam7,
-                            TParam8,
-                            TParam9,
-                            TParam10,
-                            TContract,
-                        >,
-                    >, 0usize>("FromSubContainerResolve")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "FromSubContainerResolve",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Gc<
+                            crate::Zenject::FactorySubContainerBinder_11<
+                                TParam1,
+                                TParam2,
+                                TParam3,
+                                TParam4,
+                                TParam5,
+                                TParam6,
+                                TParam7,
+                                TParam8,
+                                TParam9,
+                                TParam10,
+                                TContract,
+                            >,
+                        >, 0usize>("FromSubContainerResolve")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "FromSubContainerResolve",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Zenject::FactorySubContainerBinder_11<
@@ -672,11 +705,12 @@ impl<
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::Zenject::FactorySubContainerBinder_11<
                                 TParam1,
@@ -700,7 +734,8 @@ impl<
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromSubContainerResolve", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Zenject::FactorySubContainerBinder_11<
@@ -772,8 +807,26 @@ impl<
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (container, bindInfo, factoryBindInfo))?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(
+                    quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
+                    quest_hook::libil2cpp::Gc<crate::Zenject::BindInfo>,
+                    quest_hook::libil2cpp::Gc<crate::Zenject::FactoryBindInfo>,
+                ), (), (), 3usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () = unsafe {
+            __cordl_ctor
+                .invoke_unchecked(&mut *__cordl_object, (container, bindInfo, factoryBindInfo))?
+        };
         Ok(__cordl_object.into())
     }
     pub fn _ctor(
@@ -831,21 +884,23 @@ impl<
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
-                        quest_hook::libil2cpp::Gc<crate::Zenject::BindInfo>,
-                        quest_hook::libil2cpp::Gc<crate::Zenject::FactoryBindInfo>,
-                    ), quest_hook::libil2cpp::Void, 3usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            3usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
+                            quest_hook::libil2cpp::Gc<crate::Zenject::BindInfo>,
+                            quest_hook::libil2cpp::Gc<crate::Zenject::FactoryBindInfo>,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(self, (container, bindInfo, factoryBindInfo))?
@@ -866,7 +921,7 @@ impl<
         TParam9: quest_hook::libil2cpp::Type,
         TParam10: quest_hook::libil2cpp::Type,
         TContract: quest_hook::libil2cpp::Type,
-    > quest_hook::libil2cpp::ObjectType
+    > AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::Zenject::FactoryFromBinder_11<
         TParam1,
         TParam2,
@@ -881,10 +936,39 @@ impl<
         TContract,
     >
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Zenject+FactoryFromBinder_11")]
+impl<
+        TParam1: quest_hook::libil2cpp::Type,
+        TParam2: quest_hook::libil2cpp::Type,
+        TParam3: quest_hook::libil2cpp::Type,
+        TParam4: quest_hook::libil2cpp::Type,
+        TParam5: quest_hook::libil2cpp::Type,
+        TParam6: quest_hook::libil2cpp::Type,
+        TParam7: quest_hook::libil2cpp::Type,
+        TParam8: quest_hook::libil2cpp::Type,
+        TParam9: quest_hook::libil2cpp::Type,
+        TParam10: quest_hook::libil2cpp::Type,
+        TContract: quest_hook::libil2cpp::Type,
+    > AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Zenject::FactoryFromBinder_11<
+        TParam1,
+        TParam2,
+        TParam3,
+        TParam4,
+        TParam5,
+        TParam6,
+        TParam7,
+        TParam8,
+        TParam9,
+        TParam10,
+        TContract,
+    >
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

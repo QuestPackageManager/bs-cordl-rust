@@ -10,6 +10,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::Graphics {
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "UnityEngine";
     const CLASS_NAME: &'static str = "Graphics";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("UnityEngine", "Graphics")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "UnityEngine", "Graphics"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -46,20 +54,22 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("Blit2")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Blit2",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>("Blit2")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Blit2",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (source, dest))? };
@@ -71,11 +81,12 @@ impl crate::UnityEngine::Graphics {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::IntPtr, crate::System::IntPtr),
+                        (),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("Blit2_Injected")
@@ -85,7 +96,8 @@ impl crate::UnityEngine::Graphics {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "Blit2_Injected", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (source, dest))? };
@@ -100,22 +112,24 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
-                        crate::UnityEngine::Vector2,
-                        crate::UnityEngine::Vector2,
-                    ), quest_hook::libil2cpp::Void, 4usize>("Blit4")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Blit4",
-                            4usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
+                            crate::UnityEngine::Vector2,
+                            crate::UnityEngine::Vector2,
+                        ), (), quest_hook::libil2cpp::Void, 4usize>("Blit4")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Blit4",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (source, dest, scale, offset))? };
@@ -124,28 +138,32 @@ impl crate::UnityEngine::Graphics {
     pub fn Blit4_Injected(
         source: crate::System::IntPtr,
         dest: crate::System::IntPtr,
-        scale: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
-        offset: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
+        scale: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
+        offset: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::IntPtr,
-                        crate::System::IntPtr,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
-                    ), quest_hook::libil2cpp::Void, 4usize>("Blit4_Injected")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Blit4_Injected",
-                            4usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::System::IntPtr,
+                            crate::System::IntPtr,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
+                        ), (), quest_hook::libil2cpp::Void, 4usize>(
+                            "Blit4_Injected"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Blit4_Injected",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (source, dest, scale, offset))? };
@@ -159,21 +177,23 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                    ), quest_hook::libil2cpp::Void, 3usize>("Blit")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Blit",
-                            3usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>("Blit")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Blit",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (source, dest, mat))? };
@@ -188,22 +208,24 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 4usize>("Blit")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Blit",
-                            4usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 4usize>("Blit")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Blit",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (source, dest, mat, pass))? };
@@ -216,20 +238,22 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("Blit")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Blit",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>("Blit")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Blit",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (source, dest))? };
@@ -244,22 +268,24 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
-                        crate::UnityEngine::Vector2,
-                        crate::UnityEngine::Vector2,
-                    ), quest_hook::libil2cpp::Void, 4usize>("Blit")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Blit",
-                            4usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
+                            crate::UnityEngine::Vector2,
+                            crate::UnityEngine::Vector2,
+                        ), (), quest_hook::libil2cpp::Void, 4usize>("Blit")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Blit",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (source, dest, scale, offset))? };
@@ -272,22 +298,24 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::Rendering::RenderBufferLoadAction,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    ), quest_hook::libil2cpp::Void, 2usize>(
-                        "CheckLoadActionValid"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CheckLoadActionValid",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::UnityEngine::Rendering::RenderBufferLoadAction,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "CheckLoadActionValid"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CheckLoadActionValid",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (load, bufferType))? };
@@ -300,22 +328,24 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::Rendering::RenderBufferStoreAction,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    ), quest_hook::libil2cpp::Void, 2usize>(
-                        "CheckStoreActionValid"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CheckStoreActionValid",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::UnityEngine::Rendering::RenderBufferStoreAction,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "CheckStoreActionValid"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CheckStoreActionValid",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (store, bufferType))? };
@@ -325,19 +355,21 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), quest_hook::libil2cpp::Void, 0usize>(
-                        "ClearRandomWriteTargets",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
                             "ClearRandomWriteTargets",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ClearRandomWriteTargets",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
@@ -360,32 +392,34 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        i32,
-                        i32,
-                        i32,
-                        i32,
-                        i32,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        i32,
-                        i32,
-                        i32,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 12usize>(
-                        "CopyTexture_Region"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyTexture_Region",
-                            12usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            i32,
+                            i32,
+                            i32,
+                            i32,
+                            i32,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            i32,
+                            i32,
+                            i32,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 12usize>(
+                            "CopyTexture_Region"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyTexture_Region",
+                                12usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -415,32 +449,34 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::IntPtr,
-                        i32,
-                        i32,
-                        i32,
-                        i32,
-                        i32,
-                        i32,
-                        crate::System::IntPtr,
-                        i32,
-                        i32,
-                        i32,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 12usize>(
-                        "CopyTexture_Region_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyTexture_Region_Injected",
-                            12usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::System::IntPtr,
+                            i32,
+                            i32,
+                            i32,
+                            i32,
+                            i32,
+                            i32,
+                            crate::System::IntPtr,
+                            i32,
+                            i32,
+                            i32,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 12usize>(
+                            "CopyTexture_Region_Injected"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyTexture_Region_Injected",
+                                12usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -464,24 +500,28 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        i32,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        i32,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 6usize>("CopyTexture_Slice")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyTexture_Slice",
-                            6usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            i32,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            i32,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 6usize>(
+                            "CopyTexture_Slice"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyTexture_Slice",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
@@ -500,26 +540,28 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::IntPtr,
-                        i32,
-                        i32,
-                        crate::System::IntPtr,
-                        i32,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 6usize>(
-                        "CopyTexture_Slice_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyTexture_Slice_Injected",
-                            6usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::System::IntPtr,
+                            i32,
+                            i32,
+                            crate::System::IntPtr,
+                            i32,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 6usize>(
+                            "CopyTexture_Slice_Injected"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyTexture_Slice_Injected",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
@@ -538,24 +580,28 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        i32,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        i32,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 6usize>("CopyTexture")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyTexture",
-                            6usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            i32,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            i32,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 6usize>(
+                            "CopyTexture"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyTexture",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
@@ -580,30 +626,34 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        i32,
-                        i32,
-                        i32,
-                        i32,
-                        i32,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        i32,
-                        i32,
-                        i32,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 12usize>("CopyTexture")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyTexture",
-                            12usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            i32,
+                            i32,
+                            i32,
+                            i32,
+                            i32,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            i32,
+                            i32,
+                            i32,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 12usize>(
+                            "CopyTexture"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyTexture",
+                                12usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -634,33 +684,35 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        crate::UnityEngine::Bounds,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::ComputeBuffer>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
-                        crate::UnityEngine::Rendering::ShadowCastingMode,
-                        bool,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                        crate::UnityEngine::Rendering::LightProbeUsage,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::LightProbeProxyVolume>,
-                    ), quest_hook::libil2cpp::Void, 13usize>(
-                        "DrawMeshInstancedIndirect"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DrawMeshInstancedIndirect",
-                            13usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                            crate::UnityEngine::Bounds,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::ComputeBuffer>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
+                            crate::UnityEngine::Rendering::ShadowCastingMode,
+                            bool,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
+                            crate::UnityEngine::Rendering::LightProbeUsage,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::LightProbeProxyVolume>,
+                        ), (), quest_hook::libil2cpp::Void, 13usize>(
+                            "DrawMeshInstancedIndirect"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "DrawMeshInstancedIndirect",
+                                13usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -701,32 +753,34 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        crate::UnityEngine::Bounds,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::ComputeBuffer>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
-                        crate::UnityEngine::Rendering::ShadowCastingMode,
-                        bool,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                        crate::UnityEngine::Rendering::LightProbeUsage,
-                    ), quest_hook::libil2cpp::Void, 12usize>(
-                        "DrawMeshInstancedIndirect"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DrawMeshInstancedIndirect",
-                            12usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                            crate::UnityEngine::Bounds,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::ComputeBuffer>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
+                            crate::UnityEngine::Rendering::ShadowCastingMode,
+                            bool,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
+                            crate::UnityEngine::Rendering::LightProbeUsage,
+                        ), (), quest_hook::libil2cpp::Void, 12usize>(
+                            "DrawMeshInstancedIndirect"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "DrawMeshInstancedIndirect",
+                                12usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -766,30 +820,34 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<crate::UnityEngine::Matrix4x4>,
-                        >,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
-                        crate::UnityEngine::Rendering::ShadowCastingMode,
-                        bool,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                    ), quest_hook::libil2cpp::Void, 10usize>("DrawMeshInstanced")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DrawMeshInstanced",
-                            10usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<crate::UnityEngine::Matrix4x4>,
+                            >,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
+                            crate::UnityEngine::Rendering::ShadowCastingMode,
+                            bool,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
+                        ), (), quest_hook::libil2cpp::Void, 10usize>(
+                            "DrawMeshInstanced"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "DrawMeshInstanced",
+                                10usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -829,32 +887,36 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<crate::UnityEngine::Matrix4x4>,
-                        >,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
-                        crate::UnityEngine::Rendering::ShadowCastingMode,
-                        bool,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                        crate::UnityEngine::Rendering::LightProbeUsage,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::LightProbeProxyVolume>,
-                    ), quest_hook::libil2cpp::Void, 12usize>("DrawMeshInstanced")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DrawMeshInstanced",
-                            12usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<crate::UnityEngine::Matrix4x4>,
+                            >,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
+                            crate::UnityEngine::Rendering::ShadowCastingMode,
+                            bool,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
+                            crate::UnityEngine::Rendering::LightProbeUsage,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::LightProbeProxyVolume>,
+                        ), (), quest_hook::libil2cpp::Void, 12usize>(
+                            "DrawMeshInstanced"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "DrawMeshInstanced",
+                                12usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -893,29 +955,33 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<crate::UnityEngine::Matrix4x4>,
-                        >,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
-                        crate::UnityEngine::Rendering::ShadowCastingMode,
-                        bool,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 9usize>("DrawMeshInstanced")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DrawMeshInstanced",
-                            9usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<crate::UnityEngine::Matrix4x4>,
+                            >,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
+                            crate::UnityEngine::Rendering::ShadowCastingMode,
+                            bool,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 9usize>(
+                            "DrawMeshInstanced"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "DrawMeshInstanced",
+                                9usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -943,27 +1009,31 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        crate::UnityEngine::Matrix4x4,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 3usize>("DrawMeshNow")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DrawMeshNow",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            crate::UnityEngine::Matrix4x4,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(
+                            "DrawMeshNow"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "DrawMeshNow",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (mesh, matrix, materialIndex))? };
         Ok(__cordl_ret.into())
     }
-    pub fn DrawMesh_Matrix4x4_Material_i32_Camera_i32_MaterialPropertyBlock3(
+    pub fn DrawMesh_Matrix4x4_Material_i32_Camera_i32_MaterialPropertyBlock2(
         mesh: quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
         matrix: crate::UnityEngine::Matrix4x4,
         material: quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
@@ -975,25 +1045,29 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        crate::UnityEngine::Matrix4x4,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
-                    ), quest_hook::libil2cpp::Void, 7usize>("DrawMesh")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DrawMesh",
-                            7usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            crate::UnityEngine::Matrix4x4,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
+                        ), (), quest_hook::libil2cpp::Void, 7usize>(
+                            "DrawMesh"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "DrawMesh",
+                                7usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -1011,7 +1085,7 @@ impl crate::UnityEngine::Graphics {
         };
         Ok(__cordl_ret.into())
     }
-    pub fn DrawMesh_Matrix4x4_Material_i32_Camera_i32_MaterialPropertyBlock_ShadowCastingMode__cordl_bool_Transform_LightProbeUsage_LightProbeProxyVolume1(
+    pub fn DrawMesh_Matrix4x4_Material_i32_Camera_i32_MaterialPropertyBlock_ShadowCastingMode__cordl_bool_Transform_LightProbeUsage_LightProbeProxyVolume0(
         mesh: quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
         matrix: crate::UnityEngine::Matrix4x4,
         material: quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
@@ -1028,30 +1102,34 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        crate::UnityEngine::Matrix4x4,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
-                        crate::UnityEngine::Rendering::ShadowCastingMode,
-                        bool,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
-                        crate::UnityEngine::Rendering::LightProbeUsage,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::LightProbeProxyVolume>,
-                    ), quest_hook::libil2cpp::Void, 12usize>("DrawMesh")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DrawMesh",
-                            12usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            crate::UnityEngine::Matrix4x4,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
+                            crate::UnityEngine::Rendering::ShadowCastingMode,
+                            bool,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
+                            crate::UnityEngine::Rendering::LightProbeUsage,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::LightProbeProxyVolume>,
+                        ), (), quest_hook::libil2cpp::Void, 12usize>(
+                            "DrawMesh"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "DrawMesh",
+                                12usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -1074,64 +1152,7 @@ impl crate::UnityEngine::Graphics {
         };
         Ok(__cordl_ret.into())
     }
-    pub fn DrawMesh_Matrix4x4_Material_i32_Camera_i32_MaterialPropertyBlock__cordl_bool__cordl_bool__cordl_bool0(
-        mesh: quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-        matrix: crate::UnityEngine::Matrix4x4,
-        material: quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-        layer: i32,
-        camera: quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-        submeshIndex: i32,
-        properties: quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
-        castShadows: bool,
-        receiveShadows: bool,
-        useLightProbes: bool,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        crate::UnityEngine::Matrix4x4,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
-                        bool,
-                        bool,
-                        bool,
-                    ), quest_hook::libil2cpp::Void, 10usize>("DrawMesh")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DrawMesh",
-                            10usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
-            cordl_method_info.invoke_unchecked(
-                (),
-                (
-                    mesh,
-                    matrix,
-                    material,
-                    layer,
-                    camera,
-                    submeshIndex,
-                    properties,
-                    castShadows,
-                    receiveShadows,
-                    useLightProbes,
-                ),
-            )?
-        };
-        Ok(__cordl_ret.into())
-    }
-    pub fn DrawMesh_Vector3_Quaternion_Material_i32_Camera2(
+    pub fn DrawMesh_Vector3_Quaternion_Material_i32_Camera1(
         mesh: quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
         position: crate::UnityEngine::Vector3,
         rotation: crate::UnityEngine::Quaternion,
@@ -1142,24 +1163,28 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        crate::UnityEngine::Vector3,
-                        crate::UnityEngine::Quaternion,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                    ), quest_hook::libil2cpp::Void, 6usize>("DrawMesh")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DrawMesh",
-                            6usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            crate::UnityEngine::Vector3,
+                            crate::UnityEngine::Quaternion,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
+                        ), (), quest_hook::libil2cpp::Void, 6usize>(
+                            "DrawMesh"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "DrawMesh",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
@@ -1174,11 +1199,12 @@ impl crate::UnityEngine::Graphics {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::MeshTopology, i32, i32),
+                        (),
                         quest_hook::libil2cpp::Void,
                         3usize,
                     >("DrawProceduralNow")
@@ -1188,7 +1214,8 @@ impl crate::UnityEngine::Graphics {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "DrawProceduralNow", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked((), (topology, vertexCount, instanceCount))?
@@ -1200,13 +1227,14 @@ impl crate::UnityEngine::Graphics {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::UnityEngine::Rendering::CommandBuffer,
                         >),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("ExecuteCommandBuffer")
@@ -1216,7 +1244,8 @@ impl crate::UnityEngine::Graphics {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ExecuteCommandBuffer", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (buffer))? };
@@ -1227,11 +1256,12 @@ impl crate::UnityEngine::Graphics {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::IntPtr),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("ExecuteCommandBuffer_Injected")
@@ -1241,7 +1271,8 @@ impl crate::UnityEngine::Graphics {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ExecuteCommandBuffer_Injected", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (buffer))? };
@@ -1251,10 +1282,11 @@ impl crate::UnityEngine::Graphics {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::OpenGLESVersion> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
+                        (),
                         (),
                         crate::UnityEngine::Rendering::OpenGLESVersion,
                         0usize,
@@ -1265,7 +1297,8 @@ impl crate::UnityEngine::Graphics {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetMinOpenGLESVersion", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Rendering::OpenGLESVersion =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
@@ -1275,17 +1308,19 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), bool, 0usize>("GetPreserveFramebufferAlpha")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetPreserveFramebufferAlpha",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), bool, 0usize>("GetPreserveFramebufferAlpha")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetPreserveFramebufferAlpha",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -1300,25 +1335,27 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        i32,
-                        bool,
-                    ), quest_hook::libil2cpp::Void, 5usize>(
-                        "Internal_BlitMaterial5"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Internal_BlitMaterial5",
-                            5usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                            i32,
+                            bool,
+                        ), (), quest_hook::libil2cpp::Void, 5usize>(
+                            "Internal_BlitMaterial5"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_BlitMaterial5",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (source, dest, mat, pass, setRT))? };
@@ -1334,25 +1371,27 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::IntPtr,
-                        crate::System::IntPtr,
-                        crate::System::IntPtr,
-                        i32,
-                        bool,
-                    ), quest_hook::libil2cpp::Void, 5usize>(
-                        "Internal_BlitMaterial5_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::System::IntPtr,
+                            crate::System::IntPtr,
+                            crate::System::IntPtr,
+                            i32,
+                            bool,
+                        ), (), quest_hook::libil2cpp::Void, 5usize>(
                             "Internal_BlitMaterial5_Injected",
-                            5usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_BlitMaterial5_Injected",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (source, dest, mat, pass, setRT))? };
@@ -1375,30 +1414,34 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        i32,
-                        crate::UnityEngine::Matrix4x4,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
-                        crate::UnityEngine::Rendering::ShadowCastingMode,
-                        bool,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
-                        crate::UnityEngine::Rendering::LightProbeUsage,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::LightProbeProxyVolume>,
-                    ), quest_hook::libil2cpp::Void, 12usize>("Internal_DrawMesh")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Internal_DrawMesh",
-                            12usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            i32,
+                            crate::UnityEngine::Matrix4x4,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
+                            crate::UnityEngine::Rendering::ShadowCastingMode,
+                            bool,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
+                            crate::UnityEngine::Rendering::LightProbeUsage,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::LightProbeProxyVolume>,
+                        ), (), quest_hook::libil2cpp::Void, 12usize>(
+                            "Internal_DrawMesh"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_DrawMesh",
+                                12usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -1440,34 +1483,36 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<crate::UnityEngine::Matrix4x4>,
-                        >,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
-                        crate::UnityEngine::Rendering::ShadowCastingMode,
-                        bool,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                        crate::UnityEngine::Rendering::LightProbeUsage,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::LightProbeProxyVolume>,
-                    ), quest_hook::libil2cpp::Void, 12usize>(
-                        "Internal_DrawMeshInstanced"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Internal_DrawMeshInstanced",
-                            12usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<crate::UnityEngine::Matrix4x4>,
+                            >,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
+                            crate::UnityEngine::Rendering::ShadowCastingMode,
+                            bool,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
+                            crate::UnityEngine::Rendering::LightProbeUsage,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::LightProbeProxyVolume>,
+                        ), (), quest_hook::libil2cpp::Void, 12usize>(
+                            "Internal_DrawMeshInstanced"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_DrawMeshInstanced",
+                                12usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -1508,33 +1553,35 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        crate::UnityEngine::Bounds,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::ComputeBuffer>,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
-                        crate::UnityEngine::Rendering::ShadowCastingMode,
-                        bool,
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                        crate::UnityEngine::Rendering::LightProbeUsage,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::LightProbeProxyVolume>,
-                    ), quest_hook::libil2cpp::Void, 13usize>(
-                        "Internal_DrawMeshInstancedIndirect"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
+                            crate::UnityEngine::Bounds,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::ComputeBuffer>,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::MaterialPropertyBlock>,
+                            crate::UnityEngine::Rendering::ShadowCastingMode,
+                            bool,
+                            i32,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
+                            crate::UnityEngine::Rendering::LightProbeUsage,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::LightProbeProxyVolume>,
+                        ), (), quest_hook::libil2cpp::Void, 13usize>(
                             "Internal_DrawMeshInstancedIndirect",
-                            13usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_DrawMeshInstancedIndirect",
+                                13usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -1562,7 +1609,7 @@ impl crate::UnityEngine::Graphics {
         mesh: crate::System::IntPtr,
         submeshIndex: i32,
         material: crate::System::IntPtr,
-        bounds: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Bounds>,
+        bounds: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Bounds>,
         bufferWithArgs: crate::System::IntPtr,
         argsOffset: i32,
         properties: crate::System::IntPtr,
@@ -1576,33 +1623,35 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::IntPtr,
-                        i32,
-                        crate::System::IntPtr,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Bounds>,
-                        crate::System::IntPtr,
-                        i32,
-                        crate::System::IntPtr,
-                        crate::UnityEngine::Rendering::ShadowCastingMode,
-                        bool,
-                        i32,
-                        crate::System::IntPtr,
-                        crate::UnityEngine::Rendering::LightProbeUsage,
-                        crate::System::IntPtr,
-                    ), quest_hook::libil2cpp::Void, 13usize>(
-                        "Internal_DrawMeshInstancedIndirect_Injected",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::System::IntPtr,
+                            i32,
+                            crate::System::IntPtr,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Bounds>,
+                            crate::System::IntPtr,
+                            i32,
+                            crate::System::IntPtr,
+                            crate::UnityEngine::Rendering::ShadowCastingMode,
+                            bool,
+                            i32,
+                            crate::System::IntPtr,
+                            crate::UnityEngine::Rendering::LightProbeUsage,
+                            crate::System::IntPtr,
+                        ), (), quest_hook::libil2cpp::Void, 13usize>(
                             "Internal_DrawMeshInstancedIndirect_Injected",
-                            13usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_DrawMeshInstancedIndirect_Injected",
+                                13usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -1643,34 +1692,36 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::IntPtr,
-                        i32,
-                        crate::System::IntPtr,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Bindings::ManagedSpanWrapper,
-                        >,
-                        i32,
-                        crate::System::IntPtr,
-                        crate::UnityEngine::Rendering::ShadowCastingMode,
-                        bool,
-                        i32,
-                        crate::System::IntPtr,
-                        crate::UnityEngine::Rendering::LightProbeUsage,
-                        crate::System::IntPtr,
-                    ), quest_hook::libil2cpp::Void, 12usize>(
-                        "Internal_DrawMeshInstanced_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::System::IntPtr,
+                            i32,
+                            crate::System::IntPtr,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Bindings::ManagedSpanWrapper,
+                            >,
+                            i32,
+                            crate::System::IntPtr,
+                            crate::UnityEngine::Rendering::ShadowCastingMode,
+                            bool,
+                            i32,
+                            crate::System::IntPtr,
+                            crate::UnityEngine::Rendering::LightProbeUsage,
+                            crate::System::IntPtr,
+                        ), (), quest_hook::libil2cpp::Void, 12usize>(
                             "Internal_DrawMeshInstanced_Injected",
-                            12usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_DrawMeshInstanced_Injected",
+                                12usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -1701,23 +1752,25 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        i32,
-                        crate::UnityEngine::Matrix4x4,
-                    ), quest_hook::libil2cpp::Void, 3usize>(
-                        "Internal_DrawMeshNow2"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Internal_DrawMeshNow2",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            i32,
+                            crate::UnityEngine::Matrix4x4,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(
+                            "Internal_DrawMeshNow2"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_DrawMeshNow2",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (mesh, subsetIndex, matrix))? };
@@ -1726,28 +1779,30 @@ impl crate::UnityEngine::Graphics {
     pub fn Internal_DrawMeshNow2_Injected(
         mesh: crate::System::IntPtr,
         subsetIndex: i32,
-        matrix: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Matrix4x4>,
+        matrix: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Matrix4x4>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::IntPtr,
-                        i32,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Matrix4x4>,
-                    ), quest_hook::libil2cpp::Void, 3usize>(
-                        "Internal_DrawMeshNow2_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::System::IntPtr,
+                            i32,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Matrix4x4>,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(
                             "Internal_DrawMeshNow2_Injected",
-                            3usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_DrawMeshNow2_Injected",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (mesh, subsetIndex, matrix))? };
@@ -1756,7 +1811,7 @@ impl crate::UnityEngine::Graphics {
     pub fn Internal_DrawMesh_Injected(
         mesh: crate::System::IntPtr,
         submeshIndex: i32,
-        matrix: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Matrix4x4>,
+        matrix: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Matrix4x4>,
         material: crate::System::IntPtr,
         layer: i32,
         camera: crate::System::IntPtr,
@@ -1770,32 +1825,34 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::IntPtr,
-                        i32,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Matrix4x4>,
-                        crate::System::IntPtr,
-                        i32,
-                        crate::System::IntPtr,
-                        crate::System::IntPtr,
-                        crate::UnityEngine::Rendering::ShadowCastingMode,
-                        bool,
-                        crate::System::IntPtr,
-                        crate::UnityEngine::Rendering::LightProbeUsage,
-                        crate::System::IntPtr,
-                    ), quest_hook::libil2cpp::Void, 12usize>(
-                        "Internal_DrawMesh_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Internal_DrawMesh_Injected",
-                            12usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::System::IntPtr,
+                            i32,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Matrix4x4>,
+                            crate::System::IntPtr,
+                            i32,
+                            crate::System::IntPtr,
+                            crate::System::IntPtr,
+                            crate::UnityEngine::Rendering::ShadowCastingMode,
+                            bool,
+                            crate::System::IntPtr,
+                            crate::UnityEngine::Rendering::LightProbeUsage,
+                            crate::System::IntPtr,
+                        ), (), quest_hook::libil2cpp::Void, 12usize>(
+                            "Internal_DrawMesh_Injected"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_DrawMesh_Injected",
+                                12usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -1825,11 +1882,12 @@ impl crate::UnityEngine::Graphics {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::MeshTopology, i32, i32),
+                        (),
                         quest_hook::libil2cpp::Void,
                         3usize,
                     >("Internal_DrawProceduralNow")
@@ -1839,7 +1897,8 @@ impl crate::UnityEngine::Graphics {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "Internal_DrawProceduralNow", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked((), (topology, vertexCount, instanceCount))?
@@ -1850,17 +1909,21 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), i32, 0usize>("Internal_GetMaxDrawMeshInstanceCount")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), i32, 0usize>(
                             "Internal_GetMaxDrawMeshInstanceCount",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_GetMaxDrawMeshInstanceCount",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -1889,39 +1952,43 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<crate::UnityEngine::RenderBuffer>,
-                        >,
-                        crate::UnityEngine::RenderBuffer,
-                        i32,
-                        crate::UnityEngine::CubemapFace,
-                        i32,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<
-                                crate::UnityEngine::Rendering::RenderBufferLoadAction,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<
+                                    crate::UnityEngine::RenderBuffer,
+                                >,
                             >,
-                        >,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<
-                                crate::UnityEngine::Rendering::RenderBufferStoreAction,
+                            crate::UnityEngine::RenderBuffer,
+                            i32,
+                            crate::UnityEngine::CubemapFace,
+                            i32,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<
+                                    crate::UnityEngine::Rendering::RenderBufferLoadAction,
+                                >,
                             >,
-                        >,
-                        crate::UnityEngine::Rendering::RenderBufferLoadAction,
-                        crate::UnityEngine::Rendering::RenderBufferStoreAction,
-                    ), quest_hook::libil2cpp::Void, 9usize>(
-                        "Internal_SetMRTFullSetup"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Internal_SetMRTFullSetup",
-                            9usize
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<
+                                    crate::UnityEngine::Rendering::RenderBufferStoreAction,
+                                >,
+                            >,
+                            crate::UnityEngine::Rendering::RenderBufferLoadAction,
+                            crate::UnityEngine::Rendering::RenderBufferStoreAction,
+                        ), (), quest_hook::libil2cpp::Void, 9usize>(
+                            "Internal_SetMRTFullSetup"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_SetMRTFullSetup",
+                                9usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -1935,7 +2002,7 @@ impl crate::UnityEngine::Graphics {
     }
     pub fn Internal_SetMRTFullSetup_Injected(
         color: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Bindings::ManagedSpanWrapper>,
-        depth: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::RenderBuffer>,
+        depth: quest_hook::libil2cpp::ByRef<crate::UnityEngine::RenderBuffer>,
         mip: i32,
         face: crate::UnityEngine::CubemapFace,
         depthSlice: i32,
@@ -1947,35 +2014,37 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Bindings::ManagedSpanWrapper,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::RenderBuffer>,
-                        i32,
-                        crate::UnityEngine::CubemapFace,
-                        i32,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Bindings::ManagedSpanWrapper,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Bindings::ManagedSpanWrapper,
-                        >,
-                        crate::UnityEngine::Rendering::RenderBufferLoadAction,
-                        crate::UnityEngine::Rendering::RenderBufferStoreAction,
-                    ), quest_hook::libil2cpp::Void, 9usize>(
-                        "Internal_SetMRTFullSetup_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Bindings::ManagedSpanWrapper,
+                            >,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::RenderBuffer>,
+                            i32,
+                            crate::UnityEngine::CubemapFace,
+                            i32,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Bindings::ManagedSpanWrapper,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Bindings::ManagedSpanWrapper,
+                            >,
+                            crate::UnityEngine::Rendering::RenderBufferLoadAction,
+                            crate::UnityEngine::Rendering::RenderBufferStoreAction,
+                        ), (), quest_hook::libil2cpp::Void, 9usize>(
                             "Internal_SetMRTFullSetup_Injected",
-                            9usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_SetMRTFullSetup_Injected",
+                                9usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -1991,19 +2060,21 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), quest_hook::libil2cpp::Void, 0usize>(
-                        "Internal_SetNullRT",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
                             "Internal_SetNullRT",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_SetNullRT",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
@@ -2019,25 +2090,27 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::RenderBuffer,
-                        crate::UnityEngine::RenderBuffer,
-                        i32,
-                        crate::UnityEngine::CubemapFace,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 5usize>(
-                        "Internal_SetRTSimple"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Internal_SetRTSimple",
-                            5usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::UnityEngine::RenderBuffer,
+                            crate::UnityEngine::RenderBuffer,
+                            i32,
+                            crate::UnityEngine::CubemapFace,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 5usize>(
+                            "Internal_SetRTSimple"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_SetRTSimple",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked((), (color, depth, mip, face, depthSlice))?
@@ -2045,8 +2118,8 @@ impl crate::UnityEngine::Graphics {
         Ok(__cordl_ret.into())
     }
     pub fn Internal_SetRTSimple_Injected(
-        color: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::RenderBuffer>,
-        depth: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::RenderBuffer>,
+        color: quest_hook::libil2cpp::ByRef<crate::UnityEngine::RenderBuffer>,
+        depth: quest_hook::libil2cpp::ByRef<crate::UnityEngine::RenderBuffer>,
         mip: i32,
         face: crate::UnityEngine::CubemapFace,
         depthSlice: i32,
@@ -2054,25 +2127,27 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::RenderBuffer>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::RenderBuffer>,
-                        i32,
-                        crate::UnityEngine::CubemapFace,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 5usize>(
-                        "Internal_SetRTSimple_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Internal_SetRTSimple_Injected",
-                            5usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::RenderBuffer>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::RenderBuffer>,
+                            i32,
+                            crate::UnityEngine::CubemapFace,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 5usize>(
+                            "Internal_SetRTSimple_Injected"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Internal_SetRTSimple_Injected",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked((), (color, depth, mip, face, depthSlice))?
@@ -2089,25 +2164,27 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::RenderBuffer,
-                        crate::UnityEngine::RenderBuffer,
-                        i32,
-                        crate::UnityEngine::CubemapFace,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 5usize>(
-                        "SetRenderTargetImpl"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "SetRenderTargetImpl",
-                            5usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::UnityEngine::RenderBuffer,
+                            crate::UnityEngine::RenderBuffer,
+                            i32,
+                            crate::UnityEngine::CubemapFace,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 5usize>(
+                            "SetRenderTargetImpl"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "SetRenderTargetImpl",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
@@ -2120,11 +2197,12 @@ impl crate::UnityEngine::Graphics {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::RenderTargetSetup),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("SetRenderTargetImpl")
@@ -2134,7 +2212,8 @@ impl crate::UnityEngine::Graphics {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "SetRenderTargetImpl", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (setup))? };
@@ -2149,24 +2228,26 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
-                        i32,
-                        crate::UnityEngine::CubemapFace,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 4usize>(
-                        "SetRenderTargetImpl"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "SetRenderTargetImpl",
-                            4usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
+                            i32,
+                            crate::UnityEngine::CubemapFace,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 4usize>(
+                            "SetRenderTargetImpl"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "SetRenderTargetImpl",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (rt, mipLevel, face, depthSlice))? };
@@ -2177,11 +2258,12 @@ impl crate::UnityEngine::Graphics {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::RenderTargetSetup),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("SetRenderTarget")
@@ -2191,7 +2273,8 @@ impl crate::UnityEngine::Graphics {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "SetRenderTarget", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (setup))? };
@@ -2202,11 +2285,12 @@ impl crate::UnityEngine::Graphics {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("SetRenderTarget")
@@ -2216,7 +2300,8 @@ impl crate::UnityEngine::Graphics {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "SetRenderTarget", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (rt))? };
@@ -2229,20 +2314,24 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 2usize>("SetRenderTarget")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "SetRenderTarget",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "SetRenderTarget"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "SetRenderTarget",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (rt, mipLevel))? };
@@ -2256,21 +2345,25 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
-                        i32,
-                        crate::UnityEngine::CubemapFace,
-                    ), quest_hook::libil2cpp::Void, 3usize>("SetRenderTarget")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "SetRenderTarget",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
+                            i32,
+                            crate::UnityEngine::CubemapFace,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(
+                            "SetRenderTarget"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "SetRenderTarget",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (rt, mipLevel, face))? };
@@ -2285,22 +2378,26 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
-                        i32,
-                        crate::UnityEngine::CubemapFace,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 4usize>("SetRenderTarget")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "SetRenderTarget",
-                            4usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::RenderTexture>,
+                            i32,
+                            crate::UnityEngine::CubemapFace,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 4usize>(
+                            "SetRenderTarget"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "SetRenderTarget",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (rt, mipLevel, face, depthSlice))? };
@@ -2310,20 +2407,23 @@ impl crate::UnityEngine::Graphics {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::GraphicsTier> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), crate::UnityEngine::Rendering::GraphicsTier, 0usize>(
-                        "get_activeTier",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (),
+                        (),
+                        crate::UnityEngine::Rendering::GraphicsTier,
+                        0usize,
+                    >("get_activeTier")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_activeTier",
-                            0usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "get_activeTier", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Rendering::GraphicsTier =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
@@ -2333,10 +2433,11 @@ impl crate::UnityEngine::Graphics {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::OpenGLESVersion> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
+                        (),
                         (),
                         crate::UnityEngine::Rendering::OpenGLESVersion,
                         0usize,
@@ -2347,7 +2448,8 @@ impl crate::UnityEngine::Graphics {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "get_minOpenGLESVersion", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Rendering::OpenGLESVersion =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
@@ -2357,17 +2459,19 @@ impl crate::UnityEngine::Graphics {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), bool, 0usize>("get_preserveFramebufferAlpha")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_preserveFramebufferAlpha",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), bool, 0usize>("get_preserveFramebufferAlpha")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_preserveFramebufferAlpha",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -2377,11 +2481,12 @@ impl crate::UnityEngine::Graphics {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Rendering::GraphicsTier),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("set_activeTier")
@@ -2391,7 +2496,8 @@ impl crate::UnityEngine::Graphics {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "set_activeTier", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -2399,11 +2505,14 @@ impl crate::UnityEngine::Graphics {
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Graphics")]
-impl quest_hook::libil2cpp::ObjectType for crate::UnityEngine::Graphics {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::UnityEngine::Graphics {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_UnityEngine+Graphics")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::UnityEngine::Graphics {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

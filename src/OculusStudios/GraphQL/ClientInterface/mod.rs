@@ -37,6 +37,9 @@ pub use IGraphQLInputSupportsClientMutationId_mod::*;
 // class IGraphQLModel_mod; export all
 mod IGraphQLModel_mod;
 pub use IGraphQLModel_mod::*;
+// class IGraphQLOperationSupportsClientMutationId_mod; export all
+mod IGraphQLOperationSupportsClientMutationId_mod;
+pub use IGraphQLOperationSupportsClientMutationId_mod::*;
 // class IGraphQLOperation_mod; export all
 mod IGraphQLOperation_mod;
 pub use IGraphQLOperation_mod::*;

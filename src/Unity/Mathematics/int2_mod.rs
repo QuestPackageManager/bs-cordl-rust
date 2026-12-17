@@ -14,6 +14,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Unity::Mathematics::int2 {
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "Unity.Mathematics";
     const CLASS_NAME: &'static str = "int2";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Unity.Mathematics", "int2")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "Unity.Mathematics", "int2"))
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -40,6 +48,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::Unity::Mathematics::int2 
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -49,6 +60,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::Unity::Mathematics::int2
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -85,11 +99,11 @@ unsafe impl quest_hook::libil2cpp::Return for crate::Unity::Mathematics::int2 {
 #[cfg(feature = "cordl_class_Unity+Mathematics+int2")]
 unsafe impl quest_hook::libil2cpp::ThisArgument for crate::Unity::Mathematics::int2 {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "Unity+Mathematics+int2")]
@@ -100,24 +114,12 @@ impl crate::Unity::Mathematics::int2 {
         &mut self,
         o: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>),
-                        bool,
-                        1usize,
-                    >("Equals")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Equals",
-                            1usize
-                        )
-                    })
-            });
+        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 0u16)
+            .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 0u16, "Equals"));
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (o))? };
         Ok(__cordl_ret.into())
     }
@@ -128,37 +130,37 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(crate::Unity::Mathematics::int2), bool, 1usize>("Equals")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(crate::Unity::Mathematics::int2), (), bool, 1usize>(
                             "Equals",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Equals",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (rhs))? };
         Ok(__cordl_ret.into())
     }
     pub fn GetHashCode(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), i32, 0usize>("GetHashCode")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetHashCode",
-                            0usize
-                        )
-                    })
+        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 2u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    2u16, "GetHashCode"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -166,24 +168,14 @@ impl crate::Unity::Mathematics::int2 {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        0usize,
-                    >("ToString")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ToString", 0usize
-                        )
-                    })
+        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 3u16)
+            .unwrap_or_else(|| {
+                panic!("no vtable method found for slot {} of {}", 3u16, "ToString")
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -196,23 +188,28 @@ impl crate::Unity::Mathematics::int2 {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >,
+                            quest_hook::libil2cpp::Gc<crate::System::IFormatProvider>,
+                        ),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<crate::System::IFormatProvider>,
-                    ), quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>, 2usize>(
-                        "ToString",
-                    )
+                        2usize,
+                    >("ToString")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToString",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ToString", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked(self, (format, formatProvider))? };
@@ -225,17 +222,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(bool), (), quest_hook::libil2cpp::Void, 1usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (v))? };
@@ -247,11 +246,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::Unity::Mathematics::bool2),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(".ctor")
@@ -261,7 +261,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (v))? };
@@ -273,11 +274,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::Unity::Mathematics::double2),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(".ctor")
@@ -287,7 +289,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (v))? };
@@ -300,17 +303,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(f32), quest_hook::libil2cpp::Void, 1usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(f32), (), quest_hook::libil2cpp::Void, 1usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (v))? };
@@ -323,17 +328,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(f64), quest_hook::libil2cpp::Void, 1usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(f64), (), quest_hook::libil2cpp::Void, 1usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (v))? };
@@ -345,11 +352,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::Unity::Mathematics::float2),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(".ctor")
@@ -359,7 +367,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (v))? };
@@ -372,17 +381,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32), quest_hook::libil2cpp::Void, 1usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32), (), quest_hook::libil2cpp::Void, 1usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (v))? };
@@ -396,17 +407,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32, i32), quest_hook::libil2cpp::Void, 2usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32, i32), (), quest_hook::libil2cpp::Void, 2usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (x, y))? };
@@ -418,11 +431,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::Unity::Mathematics::int2),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(".ctor")
@@ -432,7 +446,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (xy))? };
@@ -445,17 +460,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(u32), quest_hook::libil2cpp::Void, 1usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(u32), (), quest_hook::libil2cpp::Void, 1usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (v))? };
@@ -467,11 +484,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::Unity::Mathematics::uint2),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(".ctor")
@@ -481,7 +499,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (v))? };
@@ -491,17 +510,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32), i32, 1usize>("get_Item")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_Item",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32), (), i32, 1usize>("get_Item")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_Item",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, (index))? };
         Ok(__cordl_ret.into())
@@ -510,17 +531,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int2, 0usize>("get_xx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int2, 0usize>("get_xx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -530,17 +553,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int3, 0usize>("get_xxx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xxx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int3, 0usize>("get_xxx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xxx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int3 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -550,17 +575,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_xxxx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xxxx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_xxxx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xxxx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -570,17 +597,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_xxxy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xxxy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_xxxy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xxxy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -590,17 +619,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int3, 0usize>("get_xxy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xxy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int3, 0usize>("get_xxy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xxy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int3 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -610,17 +641,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_xxyx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xxyx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_xxyx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xxyx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -630,17 +663,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_xxyy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xxyy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_xxyy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xxyy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -650,17 +685,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int2, 0usize>("get_xy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int2, 0usize>("get_xy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -670,17 +707,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int3, 0usize>("get_xyx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xyx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int3, 0usize>("get_xyx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xyx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int3 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -690,17 +729,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_xyxx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xyxx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_xyxx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xyxx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -710,17 +751,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_xyxy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xyxy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_xyxy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xyxy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -730,17 +773,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int3, 0usize>("get_xyy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xyy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int3, 0usize>("get_xyy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xyy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int3 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -750,17 +795,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_xyyx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xyyx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_xyyx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xyyx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -770,17 +817,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_xyyy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_xyyy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_xyyy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_xyyy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -790,17 +839,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int2, 0usize>("get_yx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int2, 0usize>("get_yx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -810,17 +861,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int3, 0usize>("get_yxx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yxx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int3, 0usize>("get_yxx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yxx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int3 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -830,17 +883,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_yxxx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yxxx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_yxxx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yxxx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -850,17 +905,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_yxxy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yxxy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_yxxy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yxxy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -870,17 +927,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int3, 0usize>("get_yxy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yxy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int3, 0usize>("get_yxy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yxy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int3 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -890,17 +949,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_yxyx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yxyx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_yxyx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yxyx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -910,17 +971,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_yxyy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yxyy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_yxyy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yxyy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -930,17 +993,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int2, 0usize>("get_yy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int2, 0usize>("get_yy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -950,17 +1015,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int3, 0usize>("get_yyx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yyx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int3, 0usize>("get_yyx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yyx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int3 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -970,17 +1037,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_yyxx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yyxx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_yyxx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yyxx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -990,17 +1059,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_yyxy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yyxy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_yyxy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yyxy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -1010,17 +1081,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int3, 0usize>("get_yyy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yyy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int3, 0usize>("get_yyy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yyy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int3 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -1030,17 +1103,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_yyyx")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yyyx",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_yyyx")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yyyx",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -1050,17 +1125,19 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Mathematics::int4, 0usize>("get_yyyy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_yyyy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Mathematics::int4, 0usize>("get_yyyy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_yyyy",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int4 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -1072,11 +1149,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_Addition")
@@ -1086,7 +1164,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Addition", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1098,11 +1177,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_Addition")
@@ -1112,7 +1192,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Addition", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1125,20 +1206,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::int2, 2usize>("op_Addition")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_Addition",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::int2, 2usize>(
+                            "op_Addition"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_Addition",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1150,11 +1235,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_BitwiseAnd")
@@ -1164,7 +1250,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_BitwiseAnd", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1176,11 +1263,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_BitwiseAnd")
@@ -1190,7 +1278,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_BitwiseAnd", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1203,20 +1292,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::int2, 2usize>("op_BitwiseAnd")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_BitwiseAnd",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::int2, 2usize>(
+                            "op_BitwiseAnd"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_BitwiseAnd",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1228,11 +1321,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_BitwiseOr")
@@ -1242,7 +1336,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_BitwiseOr", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1254,11 +1349,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_BitwiseOr")
@@ -1268,7 +1364,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_BitwiseOr", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1281,20 +1378,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::int2, 2usize>("op_BitwiseOr")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_BitwiseOr",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::int2, 2usize>(
+                            "op_BitwiseOr"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_BitwiseOr",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1305,11 +1406,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         1usize,
                     >("op_Decrement")
@@ -1319,7 +1421,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Decrement", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (val))? };
@@ -1331,11 +1434,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_Division")
@@ -1345,7 +1449,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Division", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1357,11 +1462,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_Division")
@@ -1371,7 +1477,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Division", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1384,20 +1491,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::int2, 2usize>("op_Division")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_Division",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::int2, 2usize>(
+                            "op_Division"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_Division",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1409,11 +1520,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::bool2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::bool2,
                         2usize,
                     >("op_Equality")
@@ -1423,7 +1535,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Equality", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1435,11 +1548,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::bool2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::bool2,
                         2usize,
                     >("op_Equality")
@@ -1449,7 +1563,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Equality", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1462,20 +1577,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::bool2, 2usize>("op_Equality")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_Equality",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::bool2, 2usize>(
+                            "op_Equality"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_Equality",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1487,11 +1606,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_ExclusiveOr")
@@ -1501,7 +1621,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_ExclusiveOr", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1513,11 +1634,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_ExclusiveOr")
@@ -1527,7 +1649,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_ExclusiveOr", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1540,20 +1663,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::int2, 2usize>("op_ExclusiveOr")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_ExclusiveOr",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::int2, 2usize>(
+                            "op_ExclusiveOr"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_ExclusiveOr",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1565,19 +1692,21 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(bool), crate::Unity::Mathematics::int2, 1usize>(
-                        "op_Explicit",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(bool), (), crate::Unity::Mathematics::int2, 1usize>(
                             "op_Explicit",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_Explicit",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -1588,11 +1717,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::bool2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         1usize,
                     >("op_Explicit")
@@ -1602,7 +1732,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Explicit", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -1613,11 +1744,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::double2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         1usize,
                     >("op_Explicit")
@@ -1627,7 +1759,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Explicit", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -1639,19 +1772,21 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(f32), crate::Unity::Mathematics::int2, 1usize>(
-                        "op_Explicit",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(f32), (), crate::Unity::Mathematics::int2, 1usize>(
                             "op_Explicit",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_Explicit",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -1663,19 +1798,21 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(f64), crate::Unity::Mathematics::int2, 1usize>(
-                        "op_Explicit",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(f64), (), crate::Unity::Mathematics::int2, 1usize>(
                             "op_Explicit",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_Explicit",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -1686,11 +1823,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::float2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         1usize,
                     >("op_Explicit")
@@ -1700,7 +1838,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Explicit", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -1712,19 +1851,21 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(u32), crate::Unity::Mathematics::int2, 1usize>(
-                        "op_Explicit",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(u32), (), crate::Unity::Mathematics::int2, 1usize>(
                             "op_Explicit",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_Explicit",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -1735,11 +1876,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::uint2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         1usize,
                     >("op_Explicit")
@@ -1749,7 +1891,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Explicit", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -1761,11 +1904,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::bool2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::bool2,
                         2usize,
                     >("op_GreaterThanOrEqual")
@@ -1775,7 +1919,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_GreaterThanOrEqual", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1787,11 +1932,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::bool2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::bool2,
                         2usize,
                     >("op_GreaterThanOrEqual")
@@ -1801,7 +1947,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_GreaterThanOrEqual", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1814,22 +1961,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::bool2, 2usize>(
-                        "op_GreaterThanOrEqual"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_GreaterThanOrEqual",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::bool2, 2usize>(
+                            "op_GreaterThanOrEqual"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_GreaterThanOrEqual",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1841,11 +1990,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::bool2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::bool2,
                         2usize,
                     >("op_GreaterThan")
@@ -1855,7 +2005,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_GreaterThan", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1867,11 +2018,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::bool2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::bool2,
                         2usize,
                     >("op_GreaterThan")
@@ -1881,7 +2033,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_GreaterThan", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1894,22 +2047,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::bool2, 2usize>(
-                        "op_GreaterThan"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_GreaterThan",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::bool2, 2usize>(
+                            "op_GreaterThan"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_GreaterThan",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1919,19 +2074,21 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(i32), crate::Unity::Mathematics::int2, 1usize>(
-                        "op_Implicit",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(i32), (), crate::Unity::Mathematics::int2, 1usize>(
                             "op_Implicit",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_Implicit",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -1942,11 +2099,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         1usize,
                     >("op_Increment")
@@ -1956,7 +2114,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Increment", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (val))? };
@@ -1968,11 +2127,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::bool2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::bool2,
                         2usize,
                     >("op_Inequality")
@@ -1982,7 +2142,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Inequality", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -1994,11 +2155,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::bool2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::bool2,
                         2usize,
                     >("op_Inequality")
@@ -2008,7 +2170,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Inequality", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2021,20 +2184,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::bool2, 2usize>("op_Inequality")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_Inequality",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::bool2, 2usize>(
+                            "op_Inequality"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_Inequality",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2046,11 +2213,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_LeftShift")
@@ -2060,7 +2228,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_LeftShift", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (x, n))? };
@@ -2072,11 +2241,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::bool2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::bool2,
                         2usize,
                     >("op_LessThanOrEqual")
@@ -2086,7 +2256,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_LessThanOrEqual", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2098,11 +2269,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::bool2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::bool2,
                         2usize,
                     >("op_LessThanOrEqual")
@@ -2112,7 +2284,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_LessThanOrEqual", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2125,22 +2298,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::bool2, 2usize>(
-                        "op_LessThanOrEqual"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_LessThanOrEqual",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::bool2, 2usize>(
+                            "op_LessThanOrEqual"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_LessThanOrEqual",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2152,11 +2327,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::bool2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::bool2,
                         2usize,
                     >("op_LessThan")
@@ -2166,7 +2342,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_LessThan", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2178,11 +2355,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::bool2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::bool2,
                         2usize,
                     >("op_LessThan")
@@ -2192,7 +2370,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_LessThan", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2205,20 +2384,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::bool2, 2usize>("op_LessThan")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_LessThan",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::bool2, 2usize>(
+                            "op_LessThan"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_LessThan",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::bool2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2230,11 +2413,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_Modulus")
@@ -2244,7 +2428,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Modulus", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2256,11 +2441,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_Modulus")
@@ -2270,7 +2456,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Modulus", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2283,20 +2470,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::int2, 2usize>("op_Modulus")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_Modulus",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::int2, 2usize>(
+                            "op_Modulus"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_Modulus",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2308,11 +2499,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_Multiply")
@@ -2322,7 +2514,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Multiply", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2334,11 +2527,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_Multiply")
@@ -2348,7 +2542,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Multiply", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2361,20 +2556,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::int2, 2usize>("op_Multiply")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_Multiply",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::int2, 2usize>(
+                            "op_Multiply"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_Multiply",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2385,11 +2584,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         1usize,
                     >("op_OnesComplement")
@@ -2399,7 +2599,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_OnesComplement", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (val))? };
@@ -2411,11 +2612,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_RightShift")
@@ -2425,7 +2627,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_RightShift", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (x, n))? };
@@ -2437,11 +2640,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_Subtraction")
@@ -2451,7 +2655,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Subtraction", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2463,11 +2668,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2, i32),
+                        (),
                         crate::Unity::Mathematics::int2,
                         2usize,
                     >("op_Subtraction")
@@ -2477,7 +2683,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_Subtraction", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2490,20 +2697,24 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::int2,
-                        crate::Unity::Mathematics::int2,
-                    ), crate::Unity::Mathematics::int2, 2usize>("op_Subtraction")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "op_Subtraction",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::int2,
+                            crate::Unity::Mathematics::int2,
+                        ), (), crate::Unity::Mathematics::int2, 2usize>(
+                            "op_Subtraction"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "op_Subtraction",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (lhs, rhs))? };
@@ -2514,11 +2725,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         1usize,
                     >("op_UnaryNegation")
@@ -2528,7 +2740,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_UnaryNegation", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (val))? };
@@ -2539,11 +2752,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::int2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Unity::Mathematics::int2),
+                        (),
                         crate::Unity::Mathematics::int2,
                         1usize,
                     >("op_UnaryPlus")
@@ -2553,7 +2767,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "op_UnaryPlus", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::int2 =
             unsafe { cordl_method_info.invoke_unchecked((), (val))? };
@@ -2567,17 +2782,21 @@ impl crate::Unity::Mathematics::int2 {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32, i32), quest_hook::libil2cpp::Void, 2usize>("set_Item")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32, i32), (), quest_hook::libil2cpp::Void, 2usize>(
                             "set_Item",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "set_Item",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (index, value))? };
@@ -2589,11 +2808,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::Unity::Mathematics::int2),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("set_xy")
@@ -2603,7 +2823,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "set_xy",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -2615,11 +2836,12 @@ impl crate::Unity::Mathematics::int2 {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::Unity::Mathematics::int2),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("set_yx")
@@ -2629,7 +2851,8 @@ impl crate::Unity::Mathematics::int2 {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "set_yx",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -2638,30 +2861,34 @@ impl crate::Unity::Mathematics::int2 {
 }
 #[cfg(feature = "Unity+Mathematics+int2")]
 impl AsRef<crate::System::IEquatable_1<crate::Unity::Mathematics::int2>>
-    for crate::Unity::Mathematics::int2
+    for quest_hook::libil2cpp::BoxedValue<crate::Unity::Mathematics::int2>
 {
     fn as_ref(&self) -> &crate::System::IEquatable_1<crate::Unity::Mathematics::int2> {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "Unity+Mathematics+int2")]
 impl AsMut<crate::System::IEquatable_1<crate::Unity::Mathematics::int2>>
-    for crate::Unity::Mathematics::int2
+    for quest_hook::libil2cpp::BoxedValue<crate::Unity::Mathematics::int2>
 {
     fn as_mut(&mut self) -> &mut crate::System::IEquatable_1<crate::Unity::Mathematics::int2> {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "Unity+Mathematics+int2")]
-impl AsRef<crate::System::IFormattable> for crate::Unity::Mathematics::int2 {
+impl AsRef<crate::System::IFormattable>
+    for quest_hook::libil2cpp::BoxedValue<crate::Unity::Mathematics::int2>
+{
     fn as_ref(&self) -> &crate::System::IFormattable {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "Unity+Mathematics+int2")]
-impl AsMut<crate::System::IFormattable> for crate::Unity::Mathematics::int2 {
+impl AsMut<crate::System::IFormattable>
+    for quest_hook::libil2cpp::BoxedValue<crate::Unity::Mathematics::int2>
+{
     fn as_mut(&mut self) -> &mut crate::System::IFormattable {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "cordl_class_Unity+Mathematics+int2+DebuggerProxy")]
@@ -2678,6 +2905,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Unity::Mathematics::int2_Debu
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Unity.Mathematics";
     const CLASS_NAME: &'static str = "int2/DebuggerProxy";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Unity.Mathematics", "int2/DebuggerProxy")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "Unity.Mathematics", "int2/DebuggerProxy"
+                    )
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -2712,8 +2952,20 @@ impl crate::Unity::Mathematics::int2_DebuggerProxy {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (v))?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(crate::Unity::Mathematics::int2), (), (), 1usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (v))? };
         Ok(__cordl_object.into())
     }
     pub fn _ctor(
@@ -2722,11 +2974,12 @@ impl crate::Unity::Mathematics::int2_DebuggerProxy {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::Unity::Mathematics::int2),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(".ctor")
@@ -2736,7 +2989,8 @@ impl crate::Unity::Mathematics::int2_DebuggerProxy {
                             < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (v))? };
@@ -2744,11 +2998,14 @@ impl crate::Unity::Mathematics::int2_DebuggerProxy {
     }
 }
 #[cfg(feature = "cordl_class_Unity+Mathematics+int2+DebuggerProxy")]
-impl quest_hook::libil2cpp::ObjectType for crate::Unity::Mathematics::int2_DebuggerProxy {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::Unity::Mathematics::int2_DebuggerProxy {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Unity+Mathematics+int2+DebuggerProxy")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::Unity::Mathematics::int2_DebuggerProxy {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

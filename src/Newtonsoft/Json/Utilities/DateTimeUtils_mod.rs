@@ -10,6 +10,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Newtonsoft::Json::Utilities::
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Newtonsoft.Json.Utilities";
     const CLASS_NAME: &'static str = "DateTimeUtils";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Newtonsoft.Json.Utilities", "DateTimeUtils")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "Newtonsoft.Json.Utilities", "DateTimeUtils"
+                    )
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -51,19 +64,21 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(crate::System::DateTime), i64, 1usize>(
-                        "ConvertDateTimeToJavaScriptTicks",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(crate::System::DateTime), (), i64, 1usize>(
                             "ConvertDateTimeToJavaScriptTicks",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ConvertDateTimeToJavaScriptTicks",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i64 = unsafe { cordl_method_info.invoke_unchecked((), (dateTime))? };
         Ok(__cordl_ret.into())
@@ -74,11 +89,12 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
     ) -> quest_hook::libil2cpp::Result<i64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::DateTime, crate::System::TimeSpan),
+                        (),
                         i64,
                         2usize,
                     >("ConvertDateTimeToJavaScriptTicks")
@@ -88,7 +104,8 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertDateTimeToJavaScriptTicks", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i64 =
             unsafe { cordl_method_info.invoke_unchecked((), (dateTime, offset))? };
@@ -101,19 +118,21 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(crate::System::DateTime, bool), i64, 2usize>(
-                        "ConvertDateTimeToJavaScriptTicks",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(crate::System::DateTime, bool), (), i64, 2usize>(
                             "ConvertDateTimeToJavaScriptTicks",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ConvertDateTimeToJavaScriptTicks",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i64 =
             unsafe { cordl_method_info.invoke_unchecked((), (dateTime, convertToUtc))? };
@@ -125,19 +144,21 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(i64), crate::System::DateTime, 1usize>(
-                        "ConvertJavaScriptTicksToDateTime",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(i64), (), crate::System::DateTime, 1usize>(
                             "ConvertJavaScriptTicksToDateTime",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ConvertJavaScriptTicksToDateTime",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::DateTime =
             unsafe { cordl_method_info.invoke_unchecked((), (javaScriptTicks))? };
@@ -152,22 +173,26 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<char>>,
-                        i32,
-                        i32,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 4usize>("CopyIntToCharArray")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyIntToCharArray",
-                            4usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<char>>,
+                            i32,
+                            i32,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Void, 4usize>(
+                            "CopyIntToCharArray"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyIntToCharArray",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (chars, start, value, digits))? };
@@ -178,11 +203,12 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
     ) -> quest_hook::libil2cpp::Result<crate::System::DateTime> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Newtonsoft::Json::Utilities::DateTimeParser),
+                        (),
                         crate::System::DateTime,
                         1usize,
                     >("CreateDateTime")
@@ -192,7 +218,8 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CreateDateTime", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::DateTime =
             unsafe { cordl_method_info.invoke_unchecked((), (dateTimeParser))? };
@@ -205,20 +232,24 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::DateTime,
-                        crate::Newtonsoft::Json::DateTimeZoneHandling,
-                    ), crate::System::DateTime, 2usize>("EnsureDateTime")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "EnsureDateTime",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::System::DateTime,
+                            crate::Newtonsoft::Json::DateTimeZoneHandling,
+                        ), (), crate::System::DateTime, 2usize>(
+                            "EnsureDateTime"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "EnsureDateTime",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::DateTime =
             unsafe { cordl_method_info.invoke_unchecked((), (value, timeZone))? };
@@ -233,22 +264,26 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::DateTime,
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                    ), quest_hook::libil2cpp::Void, 4usize>("GetDateValues")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetDateValues",
-                            4usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::System::DateTime,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                        ), (), quest_hook::libil2cpp::Void, 4usize>(
+                            "GetDateValues"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetDateValues",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (td, year, month, day))? };
@@ -259,11 +294,12 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
     ) -> quest_hook::libil2cpp::Result<crate::System::TimeSpan> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::DateTime),
+                        (),
                         crate::System::TimeSpan,
                         1usize,
                     >("GetUtcOffset")
@@ -273,7 +309,8 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetUtcOffset", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::TimeSpan =
             unsafe { cordl_method_info.invoke_unchecked((), (d))? };
@@ -284,11 +321,12 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
     ) -> quest_hook::libil2cpp::Result<crate::System::DateTime> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::DateTime),
+                        (),
                         crate::System::DateTime,
                         1usize,
                     >("SwitchToLocalTime")
@@ -298,7 +336,8 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "SwitchToLocalTime", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::DateTime =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -309,11 +348,12 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
     ) -> quest_hook::libil2cpp::Result<crate::System::DateTime> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::DateTime),
+                        (),
                         crate::System::DateTime,
                         1usize,
                     >("SwitchToUtcTime")
@@ -323,7 +363,8 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "SwitchToUtcTime", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::DateTime =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -334,11 +375,12 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
     ) -> quest_hook::libil2cpp::Result<crate::System::Xml::XmlDateTimeSerializationMode> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::DateTimeKind),
+                        (),
                         crate::System::Xml::XmlDateTimeSerializationMode,
                         1usize,
                     >("ToSerializationMode")
@@ -348,7 +390,8 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToSerializationMode", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::Xml::XmlDateTimeSerializationMode =
             unsafe { cordl_method_info.invoke_unchecked((), (kind))? };
@@ -360,19 +403,21 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(crate::System::DateTime), i64, 1usize>(
-                        "ToUniversalTicks",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(crate::System::DateTime), (), i64, 1usize>(
                             "ToUniversalTicks",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToUniversalTicks",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i64 = unsafe { cordl_method_info.invoke_unchecked((), (dateTime))? };
         Ok(__cordl_ret.into())
@@ -383,11 +428,12 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
     ) -> quest_hook::libil2cpp::Result<i64> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::DateTime, crate::System::TimeSpan),
+                        (),
                         i64,
                         2usize,
                     >("ToUniversalTicks")
@@ -397,7 +443,8 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToUniversalTicks", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i64 =
             unsafe { cordl_method_info.invoke_unchecked((), (dateTime, offset))? };
@@ -413,23 +460,25 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        crate::Newtonsoft::Json::DateTimeZoneHandling,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::DateTime>,
-                    ), bool, 5usize>("TryParseDateTimeExact")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryParseDateTimeExact",
-                            5usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            crate::Newtonsoft::Json::DateTimeZoneHandling,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::DateTime>,
+                        ), (), bool, 5usize>("TryParseDateTimeExact")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryParseDateTimeExact",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -447,21 +496,23 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Newtonsoft::Json::Utilities::StringReference,
-                        crate::Newtonsoft::Json::DateTimeZoneHandling,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::DateTime>,
-                    ), bool, 3usize>("TryParseDateTimeIso")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryParseDateTimeIso",
-                            3usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Newtonsoft::Json::Utilities::StringReference,
+                            crate::Newtonsoft::Json::DateTimeZoneHandling,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::DateTime>,
+                        ), (), bool, 3usize>("TryParseDateTimeIso")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryParseDateTimeIso",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked((), (text, dateTimeZoneHandling, dt))? };
@@ -475,21 +526,23 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Newtonsoft::Json::Utilities::StringReference,
-                        crate::Newtonsoft::Json::DateTimeZoneHandling,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::DateTime>,
-                    ), bool, 3usize>("TryParseDateTimeMicrosoft")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryParseDateTimeMicrosoft",
-                            3usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Newtonsoft::Json::Utilities::StringReference,
+                            crate::Newtonsoft::Json::DateTimeZoneHandling,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::DateTime>,
+                        ), (), bool, 3usize>("TryParseDateTimeMicrosoft")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryParseDateTimeMicrosoft",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked((), (text, dateTimeZoneHandling, dt))? };
@@ -504,22 +557,24 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::DateTimeOffset>,
-                    ), bool, 4usize>("TryParseDateTimeOffsetExact")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryParseDateTimeOffsetExact",
-                            4usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::DateTimeOffset>,
+                        ), (), bool, 4usize>("TryParseDateTimeOffsetExact")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryParseDateTimeOffsetExact",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked((), (text, dateFormatString, culture, dt))?
@@ -533,20 +588,22 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Newtonsoft::Json::Utilities::StringReference,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::DateTimeOffset>,
-                    ), bool, 2usize>("TryParseDateTimeOffsetIso")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryParseDateTimeOffsetIso",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Newtonsoft::Json::Utilities::StringReference,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::DateTimeOffset>,
+                        ), (), bool, 2usize>("TryParseDateTimeOffsetIso")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryParseDateTimeOffsetIso",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (text, dt))? };
         Ok(__cordl_ret.into())
@@ -558,20 +615,24 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Newtonsoft::Json::Utilities::StringReference,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::DateTimeOffset>,
-                    ), bool, 2usize>("TryParseDateTimeOffsetMicrosoft")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryParseDateTimeOffsetMicrosoft",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Newtonsoft::Json::Utilities::StringReference,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::DateTimeOffset>,
+                        ), (), bool, 2usize>(
+                            "TryParseDateTimeOffsetMicrosoft"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryParseDateTimeOffsetMicrosoft",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (text, dt))? };
         Ok(__cordl_ret.into())
@@ -585,22 +646,24 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::DateTimeOffset>,
-                    ), bool, 4usize>("TryParseDateTimeOffset")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryParseDateTimeOffset",
-                            4usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::DateTimeOffset>,
+                        ), (), bool, 4usize>("TryParseDateTimeOffset")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryParseDateTimeOffset",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked((), (s, dateFormatString, culture, dt))? };
@@ -615,22 +678,24 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Newtonsoft::Json::Utilities::StringReference,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::DateTimeOffset>,
-                    ), bool, 4usize>("TryParseDateTimeOffset")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryParseDateTimeOffset",
-                            4usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Newtonsoft::Json::Utilities::StringReference,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::DateTimeOffset>,
+                        ), (), bool, 4usize>("TryParseDateTimeOffset")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryParseDateTimeOffset",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked((), (s, dateFormatString, culture, dt))? };
@@ -646,23 +711,25 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        crate::Newtonsoft::Json::DateTimeZoneHandling,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::DateTime>,
-                    ), bool, 5usize>("TryParseDateTime")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryParseDateTime",
-                            5usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            crate::Newtonsoft::Json::DateTimeZoneHandling,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::DateTime>,
+                        ), (), bool, 5usize>("TryParseDateTime")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryParseDateTime",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe {
             cordl_method_info
@@ -680,23 +747,25 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Newtonsoft::Json::Utilities::StringReference,
-                        crate::Newtonsoft::Json::DateTimeZoneHandling,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::DateTime>,
-                    ), bool, 5usize>("TryParseDateTime")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryParseDateTime",
-                            5usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Newtonsoft::Json::Utilities::StringReference,
+                            crate::Newtonsoft::Json::DateTimeZoneHandling,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::DateTime>,
+                        ), (), bool, 5usize>("TryParseDateTime")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryParseDateTime",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe {
             cordl_method_info
@@ -713,22 +782,24 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Newtonsoft::Json::Utilities::StringReference,
-                        quest_hook::libil2cpp::ByRefMut<i64>,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::TimeSpan>,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::DateTimeKind>,
-                    ), bool, 4usize>("TryParseMicrosoftDate")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryParseMicrosoftDate",
-                            4usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Newtonsoft::Json::Utilities::StringReference,
+                            quest_hook::libil2cpp::ByRefMut<i64>,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::TimeSpan>,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::DateTimeKind>,
+                        ), (), bool, 4usize>("TryParseMicrosoftDate")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryParseMicrosoftDate",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked((), (text, ticks, offset, kind))? };
@@ -742,21 +813,23 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Newtonsoft::Json::Utilities::StringReference,
-                        i32,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::TimeSpan>,
-                    ), bool, 3usize>("TryReadOffset")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TryReadOffset",
-                            3usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Newtonsoft::Json::Utilities::StringReference,
+                            i32,
+                            quest_hook::libil2cpp::ByRefMut<crate::System::TimeSpan>,
+                        ), (), bool, 3usize>("TryReadOffset")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryReadOffset",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked((), (offsetText, startIndex, offset))? };
@@ -768,17 +841,21 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(i64), i64, 1usize>("UniversalTicksToJavaScriptTicks")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(i64), (), i64, 1usize>(
                             "UniversalTicksToJavaScriptTicks",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UniversalTicksToJavaScriptTicks",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i64 = unsafe { cordl_method_info.invoke_unchecked((), (universalTicks))? };
         Ok(__cordl_ret.into())
@@ -792,22 +869,24 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<char>>,
-                        i32,
-                        crate::System::TimeSpan,
-                        crate::Newtonsoft::Json::DateFormatHandling,
-                    ), i32, 4usize>("WriteDateTimeOffset")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WriteDateTimeOffset",
-                            4usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<char>>,
+                            i32,
+                            crate::System::TimeSpan,
+                            crate::Newtonsoft::Json::DateFormatHandling,
+                        ), (), i32, 4usize>("WriteDateTimeOffset")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WriteDateTimeOffset",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 =
             unsafe { cordl_method_info.invoke_unchecked((), (chars, start, offset, format))? };
@@ -823,25 +902,27 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::IO::TextWriter>,
-                        crate::System::DateTimeOffset,
-                        crate::Newtonsoft::Json::DateFormatHandling,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
-                    ), quest_hook::libil2cpp::Void, 5usize>(
-                        "WriteDateTimeOffsetString"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WriteDateTimeOffsetString",
-                            5usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::System::IO::TextWriter>,
+                            crate::System::DateTimeOffset,
+                            crate::Newtonsoft::Json::DateFormatHandling,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
+                        ), (), quest_hook::libil2cpp::Void, 5usize>(
+                            "WriteDateTimeOffsetString"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WriteDateTimeOffsetString",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
@@ -860,24 +941,26 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<char>>,
-                        i32,
-                        crate::System::DateTime,
-                        crate::System::Nullable_1<crate::System::TimeSpan>,
-                        crate::System::DateTimeKind,
-                        crate::Newtonsoft::Json::DateFormatHandling,
-                    ), i32, 6usize>("WriteDateTimeString")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WriteDateTimeString",
-                            6usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<char>>,
+                            i32,
+                            crate::System::DateTime,
+                            crate::System::Nullable_1<crate::System::TimeSpan>,
+                            crate::System::DateTimeKind,
+                            crate::Newtonsoft::Json::DateFormatHandling,
+                        ), (), i32, 6usize>("WriteDateTimeString")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WriteDateTimeString",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe {
             cordl_method_info.invoke_unchecked((), (chars, start, value, offset, kind, format))?
@@ -894,25 +977,27 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::IO::TextWriter>,
-                        crate::System::DateTime,
-                        crate::Newtonsoft::Json::DateFormatHandling,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
-                    ), quest_hook::libil2cpp::Void, 5usize>(
-                        "WriteDateTimeString"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WriteDateTimeString",
-                            5usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::System::IO::TextWriter>,
+                            crate::System::DateTime,
+                            crate::Newtonsoft::Json::DateFormatHandling,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
+                        ), (), quest_hook::libil2cpp::Void, 5usize>(
+                            "WriteDateTimeString"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WriteDateTimeString",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
@@ -928,21 +1013,23 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<char>>,
-                        i32,
-                        crate::System::DateTime,
-                    ), i32, 3usize>("WriteDefaultIsoDate")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WriteDefaultIsoDate",
-                            3usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<char>>,
+                            i32,
+                            crate::System::DateTime,
+                        ), (), i32, 3usize>("WriteDefaultIsoDate")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WriteDefaultIsoDate",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 =
             unsafe { cordl_method_info.invoke_unchecked((), (chars, start, dt))? };
@@ -950,11 +1037,18 @@ impl crate::Newtonsoft::Json::Utilities::DateTimeUtils {
     }
 }
 #[cfg(feature = "cordl_class_Newtonsoft+Json+Utilities+DateTimeUtils")]
-impl quest_hook::libil2cpp::ObjectType for crate::Newtonsoft::Json::Utilities::DateTimeUtils {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Newtonsoft::Json::Utilities::DateTimeUtils
+{
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Newtonsoft+Json+Utilities+DateTimeUtils")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Newtonsoft::Json::Utilities::DateTimeUtils
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

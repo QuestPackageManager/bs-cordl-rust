@@ -10,6 +10,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Unity::Collections::FixedStri
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Unity.Collections";
     const CLASS_NAME: &'static str = "FixedStringMethods";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Unity.Collections", "FixedStringMethods")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "Unity.Collections", "FixedStringMethods"
+                    )
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -39,11 +52,11 @@ impl std::ops::DerefMut for crate::Unity::Collections::FixedStringMethods {
 }
 #[cfg(feature = "Unity+Collections+FixedStringMethods")]
 impl crate::Unity::Collections::FixedStringMethods {
-    pub fn AppendFormat_ByRefMut1<T, U, T0, T1>(
+    pub fn AppendFormat_ByRef1<T, U, T0, T1>(
         dest: quest_hook::libil2cpp::ByRefMut<T>,
-        format: quest_hook::libil2cpp::ByRefMut<U>,
-        arg0: quest_hook::libil2cpp::ByRefMut<T0>,
-        arg1: quest_hook::libil2cpp::ByRefMut<T1>,
+        format: quest_hook::libil2cpp::ByRef<U>,
+        arg0: quest_hook::libil2cpp::ByRef<T0>,
+        arg1: quest_hook::libil2cpp::ByRef<T1>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FormatError>
     where
         T: quest_hook::libil2cpp::Type
@@ -62,22 +75,37 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<U>,
-                        quest_hook::libil2cpp::ByRefMut<T0>,
-                        quest_hook::libil2cpp::ByRefMut<T1>,
-                    ), crate::Unity::Collections::FormatError, 4usize>(
-                        "AppendFormat"
-                    )
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<U>,
+                            quest_hook::libil2cpp::ByRef<T0>,
+                            quest_hook::libil2cpp::ByRef<T1>,
+                        ), (T, U, T0, T1), crate::Unity::Collections::FormatError, 4usize>(
+                            "AppendFormat",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "AppendFormat",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, U, T0, T1)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AppendFormat",
-                            4usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "AppendFormat"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "AppendFormat"
                         )
                     })
             });
@@ -85,12 +113,68 @@ impl crate::Unity::Collections::FixedStringMethods {
             unsafe { cordl_method_info.invoke_unchecked((), (dest, format, arg0, arg1))? };
         Ok(__cordl_ret.into())
     }
-    pub fn AppendFormat_ByRefMut_ByRefMut2<T, U, T0, T1, T2>(
+    pub fn AppendFormat_ByRefMut_ByRef_ByRef0<T, U, T0>(
         dest: quest_hook::libil2cpp::ByRefMut<T>,
-        format: quest_hook::libil2cpp::ByRefMut<U>,
-        arg0: quest_hook::libil2cpp::ByRefMut<T0>,
-        arg1: quest_hook::libil2cpp::ByRefMut<T1>,
-        arg2: quest_hook::libil2cpp::ByRefMut<T2>,
+        format: quest_hook::libil2cpp::ByRef<U>,
+        arg0: quest_hook::libil2cpp::ByRef<T0>,
+    ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FormatError>
+    where
+        T: quest_hook::libil2cpp::Type
+            + quest_hook::libil2cpp::Argument
+            + quest_hook::libil2cpp::Returned,
+        U: quest_hook::libil2cpp::Type
+            + quest_hook::libil2cpp::Argument
+            + quest_hook::libil2cpp::Returned,
+        T0: quest_hook::libil2cpp::Type
+            + quest_hook::libil2cpp::Argument
+            + quest_hook::libil2cpp::Returned,
+    {
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<U>,
+                            quest_hook::libil2cpp::ByRef<T0>,
+                        ), (T, U, T0), crate::Unity::Collections::FormatError, 3usize>(
+                            "AppendFormat",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "AppendFormat",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, U, T0)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "AppendFormat"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "AppendFormat"
+                        )
+                    })
+            });
+        let __cordl_ret: crate::Unity::Collections::FormatError =
+            unsafe { cordl_method_info.invoke_unchecked((), (dest, format, arg0))? };
+        Ok(__cordl_ret.into())
+    }
+    pub fn AppendFormat_ByRef_ByRef2<T, U, T0, T1, T2>(
+        dest: quest_hook::libil2cpp::ByRefMut<T>,
+        format: quest_hook::libil2cpp::ByRef<U>,
+        arg0: quest_hook::libil2cpp::ByRef<T0>,
+        arg1: quest_hook::libil2cpp::ByRef<T1>,
+        arg2: quest_hook::libil2cpp::ByRef<T2>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FormatError>
     where
         T: quest_hook::libil2cpp::Type
@@ -112,23 +196,38 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<U>,
-                        quest_hook::libil2cpp::ByRefMut<T0>,
-                        quest_hook::libil2cpp::ByRefMut<T1>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                    ), crate::Unity::Collections::FormatError, 5usize>(
-                        "AppendFormat"
-                    )
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<U>,
+                            quest_hook::libil2cpp::ByRef<T0>,
+                            quest_hook::libil2cpp::ByRef<T1>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                        ), (T, U, T0, T1, T2), crate::Unity::Collections::FormatError, 5usize>(
+                            "AppendFormat",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "AppendFormat",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, U, T0, T1, T2)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AppendFormat",
-                            5usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "AppendFormat"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "AppendFormat"
                         )
                     })
             });
@@ -136,54 +235,13 @@ impl crate::Unity::Collections::FixedStringMethods {
             unsafe { cordl_method_info.invoke_unchecked((), (dest, format, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
     }
-    pub fn AppendFormat_ByRefMut_ByRefMut_ByRefMut0<T, U, T0>(
+    pub fn AppendFormat_ByRef_ByRef_ByRef3<T, U, T0, T1, T2, T3>(
         dest: quest_hook::libil2cpp::ByRefMut<T>,
-        format: quest_hook::libil2cpp::ByRefMut<U>,
-        arg0: quest_hook::libil2cpp::ByRefMut<T0>,
-    ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FormatError>
-    where
-        T: quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Argument
-            + quest_hook::libil2cpp::Returned,
-        U: quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Argument
-            + quest_hook::libil2cpp::Returned,
-        T0: quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Argument
-            + quest_hook::libil2cpp::Returned,
-    {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<U>,
-                        quest_hook::libil2cpp::ByRefMut<T0>,
-                    ), crate::Unity::Collections::FormatError, 3usize>(
-                        "AppendFormat"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AppendFormat",
-                            3usize
-                        )
-                    })
-            });
-        let __cordl_ret: crate::Unity::Collections::FormatError =
-            unsafe { cordl_method_info.invoke_unchecked((), (dest, format, arg0))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn AppendFormat_ByRefMut_ByRefMut_ByRefMut3<T, U, T0, T1, T2, T3>(
-        dest: quest_hook::libil2cpp::ByRefMut<T>,
-        format: quest_hook::libil2cpp::ByRefMut<U>,
-        arg0: quest_hook::libil2cpp::ByRefMut<T0>,
-        arg1: quest_hook::libil2cpp::ByRefMut<T1>,
-        arg2: quest_hook::libil2cpp::ByRefMut<T2>,
-        arg3: quest_hook::libil2cpp::ByRefMut<T3>,
+        format: quest_hook::libil2cpp::ByRef<U>,
+        arg0: quest_hook::libil2cpp::ByRef<T0>,
+        arg1: quest_hook::libil2cpp::ByRef<T1>,
+        arg2: quest_hook::libil2cpp::ByRef<T2>,
+        arg3: quest_hook::libil2cpp::ByRef<T3>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FormatError>
     where
         T: quest_hook::libil2cpp::Type
@@ -208,24 +266,39 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<U>,
-                        quest_hook::libil2cpp::ByRefMut<T0>,
-                        quest_hook::libil2cpp::ByRefMut<T1>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                        quest_hook::libil2cpp::ByRefMut<T3>,
-                    ), crate::Unity::Collections::FormatError, 6usize>(
-                        "AppendFormat"
-                    )
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<U>,
+                            quest_hook::libil2cpp::ByRef<T0>,
+                            quest_hook::libil2cpp::ByRef<T1>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                            quest_hook::libil2cpp::ByRef<T3>,
+                        ), (T, U, T0, T1, T2, T3), crate::Unity::Collections::FormatError, 6usize>(
+                            "AppendFormat",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "AppendFormat",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, U, T0, T1, T2, T3)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AppendFormat",
-                            6usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "AppendFormat"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "AppendFormat"
                         )
                     })
             });
@@ -234,14 +307,14 @@ impl crate::Unity::Collections::FixedStringMethods {
         };
         Ok(__cordl_ret.into())
     }
-    pub fn AppendFormat_ByRefMut_ByRefMut_ByRefMut_ByRefMut4<T, U, T0, T1, T2, T3, T4>(
+    pub fn AppendFormat_ByRef_ByRef_ByRef_ByRef4<T, U, T0, T1, T2, T3, T4>(
         dest: quest_hook::libil2cpp::ByRefMut<T>,
-        format: quest_hook::libil2cpp::ByRefMut<U>,
-        arg0: quest_hook::libil2cpp::ByRefMut<T0>,
-        arg1: quest_hook::libil2cpp::ByRefMut<T1>,
-        arg2: quest_hook::libil2cpp::ByRefMut<T2>,
-        arg3: quest_hook::libil2cpp::ByRefMut<T3>,
-        arg4: quest_hook::libil2cpp::ByRefMut<T4>,
+        format: quest_hook::libil2cpp::ByRef<U>,
+        arg0: quest_hook::libil2cpp::ByRef<T0>,
+        arg1: quest_hook::libil2cpp::ByRef<T1>,
+        arg2: quest_hook::libil2cpp::ByRef<T2>,
+        arg3: quest_hook::libil2cpp::ByRef<T3>,
+        arg4: quest_hook::libil2cpp::ByRef<T4>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FormatError>
     where
         T: quest_hook::libil2cpp::Type
@@ -268,26 +341,42 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<U>,
-                        quest_hook::libil2cpp::ByRefMut<T0>,
-                        quest_hook::libil2cpp::ByRefMut<T1>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                        quest_hook::libil2cpp::ByRefMut<T3>,
-                        quest_hook::libil2cpp::ByRefMut<T4>,
-                    ), crate::Unity::Collections::FormatError, 7usize>(
-                        "AppendFormat"
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<U>,
+                            quest_hook::libil2cpp::ByRef<T0>,
+                            quest_hook::libil2cpp::ByRef<T1>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                            quest_hook::libil2cpp::ByRef<T3>,
+                            quest_hook::libil2cpp::ByRef<T4>,
+                        ),
+                        (T, U, T0, T1, T2, T3, T4),
+                        crate::Unity::Collections::FormatError,
+                        7usize,
+                    >("AppendFormat")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AppendFormat",
-                            7usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "AppendFormat", 7usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T, U, T0, T1, T2, T3, T4)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "AppendFormat"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "AppendFormat"
                         )
                     })
             });
@@ -296,24 +385,15 @@ impl crate::Unity::Collections::FixedStringMethods {
         };
         Ok(__cordl_ret.into())
     }
-    pub fn AppendFormat_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut5<
-        T,
-        U,
-        T0,
-        T1,
-        T2,
-        T3,
-        T4,
-        T5,
-    >(
+    pub fn AppendFormat_ByRef_ByRef_ByRef_ByRef_ByRef5<T, U, T0, T1, T2, T3, T4, T5>(
         dest: quest_hook::libil2cpp::ByRefMut<T>,
-        format: quest_hook::libil2cpp::ByRefMut<U>,
-        arg0: quest_hook::libil2cpp::ByRefMut<T0>,
-        arg1: quest_hook::libil2cpp::ByRefMut<T1>,
-        arg2: quest_hook::libil2cpp::ByRefMut<T2>,
-        arg3: quest_hook::libil2cpp::ByRefMut<T3>,
-        arg4: quest_hook::libil2cpp::ByRefMut<T4>,
-        arg5: quest_hook::libil2cpp::ByRefMut<T5>,
+        format: quest_hook::libil2cpp::ByRef<U>,
+        arg0: quest_hook::libil2cpp::ByRef<T0>,
+        arg1: quest_hook::libil2cpp::ByRef<T1>,
+        arg2: quest_hook::libil2cpp::ByRef<T2>,
+        arg3: quest_hook::libil2cpp::ByRef<T3>,
+        arg4: quest_hook::libil2cpp::ByRef<T4>,
+        arg5: quest_hook::libil2cpp::ByRef<T5>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FormatError>
     where
         T: quest_hook::libil2cpp::Type
@@ -343,27 +423,43 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<U>,
-                        quest_hook::libil2cpp::ByRefMut<T0>,
-                        quest_hook::libil2cpp::ByRefMut<T1>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                        quest_hook::libil2cpp::ByRefMut<T3>,
-                        quest_hook::libil2cpp::ByRefMut<T4>,
-                        quest_hook::libil2cpp::ByRefMut<T5>,
-                    ), crate::Unity::Collections::FormatError, 8usize>(
-                        "AppendFormat"
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<U>,
+                            quest_hook::libil2cpp::ByRef<T0>,
+                            quest_hook::libil2cpp::ByRef<T1>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                            quest_hook::libil2cpp::ByRef<T3>,
+                            quest_hook::libil2cpp::ByRef<T4>,
+                            quest_hook::libil2cpp::ByRef<T5>,
+                        ),
+                        (T, U, T0, T1, T2, T3, T4, T5),
+                        crate::Unity::Collections::FormatError,
+                        8usize,
+                    >("AppendFormat")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AppendFormat",
-                            8usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "AppendFormat", 8usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T, U, T0, T1, T2, T3, T4, T5)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "AppendFormat"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "AppendFormat"
                         )
                     })
             });
@@ -373,26 +469,16 @@ impl crate::Unity::Collections::FixedStringMethods {
         };
         Ok(__cordl_ret.into())
     }
-    pub fn AppendFormat_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut6<
-        T,
-        U,
-        T0,
-        T1,
-        T2,
-        T3,
-        T4,
-        T5,
-        T6,
-    >(
+    pub fn AppendFormat_ByRef_ByRef_ByRef_ByRef_ByRef_ByRef6<T, U, T0, T1, T2, T3, T4, T5, T6>(
         dest: quest_hook::libil2cpp::ByRefMut<T>,
-        format: quest_hook::libil2cpp::ByRefMut<U>,
-        arg0: quest_hook::libil2cpp::ByRefMut<T0>,
-        arg1: quest_hook::libil2cpp::ByRefMut<T1>,
-        arg2: quest_hook::libil2cpp::ByRefMut<T2>,
-        arg3: quest_hook::libil2cpp::ByRefMut<T3>,
-        arg4: quest_hook::libil2cpp::ByRefMut<T4>,
-        arg5: quest_hook::libil2cpp::ByRefMut<T5>,
-        arg6: quest_hook::libil2cpp::ByRefMut<T6>,
+        format: quest_hook::libil2cpp::ByRef<U>,
+        arg0: quest_hook::libil2cpp::ByRef<T0>,
+        arg1: quest_hook::libil2cpp::ByRef<T1>,
+        arg2: quest_hook::libil2cpp::ByRef<T2>,
+        arg3: quest_hook::libil2cpp::ByRef<T3>,
+        arg4: quest_hook::libil2cpp::ByRef<T4>,
+        arg5: quest_hook::libil2cpp::ByRef<T5>,
+        arg6: quest_hook::libil2cpp::ByRef<T6>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FormatError>
     where
         T: quest_hook::libil2cpp::Type
@@ -425,28 +511,44 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<U>,
-                        quest_hook::libil2cpp::ByRefMut<T0>,
-                        quest_hook::libil2cpp::ByRefMut<T1>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                        quest_hook::libil2cpp::ByRefMut<T3>,
-                        quest_hook::libil2cpp::ByRefMut<T4>,
-                        quest_hook::libil2cpp::ByRefMut<T5>,
-                        quest_hook::libil2cpp::ByRefMut<T6>,
-                    ), crate::Unity::Collections::FormatError, 9usize>(
-                        "AppendFormat"
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<U>,
+                            quest_hook::libil2cpp::ByRef<T0>,
+                            quest_hook::libil2cpp::ByRef<T1>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                            quest_hook::libil2cpp::ByRef<T3>,
+                            quest_hook::libil2cpp::ByRef<T4>,
+                            quest_hook::libil2cpp::ByRef<T5>,
+                            quest_hook::libil2cpp::ByRef<T6>,
+                        ),
+                        (T, U, T0, T1, T2, T3, T4, T5, T6),
+                        crate::Unity::Collections::FormatError,
+                        9usize,
+                    >("AppendFormat")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AppendFormat",
-                            9usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "AppendFormat", 9usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T, U, T0, T1, T2, T3, T4, T5, T6)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "AppendFormat"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "AppendFormat"
                         )
                     })
             });
@@ -456,7 +558,7 @@ impl crate::Unity::Collections::FixedStringMethods {
         };
         Ok(__cordl_ret.into())
     }
-    pub fn AppendFormat_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut7<
+    pub fn AppendFormat_ByRef_ByRef_ByRef_ByRef_ByRef_ByRef_ByRef7<
         T,
         U,
         T0,
@@ -469,15 +571,15 @@ impl crate::Unity::Collections::FixedStringMethods {
         T7,
     >(
         dest: quest_hook::libil2cpp::ByRefMut<T>,
-        format: quest_hook::libil2cpp::ByRefMut<U>,
-        arg0: quest_hook::libil2cpp::ByRefMut<T0>,
-        arg1: quest_hook::libil2cpp::ByRefMut<T1>,
-        arg2: quest_hook::libil2cpp::ByRefMut<T2>,
-        arg3: quest_hook::libil2cpp::ByRefMut<T3>,
-        arg4: quest_hook::libil2cpp::ByRefMut<T4>,
-        arg5: quest_hook::libil2cpp::ByRefMut<T5>,
-        arg6: quest_hook::libil2cpp::ByRefMut<T6>,
-        arg7: quest_hook::libil2cpp::ByRefMut<T7>,
+        format: quest_hook::libil2cpp::ByRef<U>,
+        arg0: quest_hook::libil2cpp::ByRef<T0>,
+        arg1: quest_hook::libil2cpp::ByRef<T1>,
+        arg2: quest_hook::libil2cpp::ByRef<T2>,
+        arg3: quest_hook::libil2cpp::ByRef<T3>,
+        arg4: quest_hook::libil2cpp::ByRef<T4>,
+        arg5: quest_hook::libil2cpp::ByRef<T5>,
+        arg6: quest_hook::libil2cpp::ByRef<T6>,
+        arg7: quest_hook::libil2cpp::ByRef<T7>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FormatError>
     where
         T: quest_hook::libil2cpp::Type
@@ -513,29 +615,45 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<U>,
-                        quest_hook::libil2cpp::ByRefMut<T0>,
-                        quest_hook::libil2cpp::ByRefMut<T1>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                        quest_hook::libil2cpp::ByRefMut<T3>,
-                        quest_hook::libil2cpp::ByRefMut<T4>,
-                        quest_hook::libil2cpp::ByRefMut<T5>,
-                        quest_hook::libil2cpp::ByRefMut<T6>,
-                        quest_hook::libil2cpp::ByRefMut<T7>,
-                    ), crate::Unity::Collections::FormatError, 10usize>(
-                        "AppendFormat"
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<U>,
+                            quest_hook::libil2cpp::ByRef<T0>,
+                            quest_hook::libil2cpp::ByRef<T1>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                            quest_hook::libil2cpp::ByRef<T3>,
+                            quest_hook::libil2cpp::ByRef<T4>,
+                            quest_hook::libil2cpp::ByRef<T5>,
+                            quest_hook::libil2cpp::ByRef<T6>,
+                            quest_hook::libil2cpp::ByRef<T7>,
+                        ),
+                        (T, U, T0, T1, T2, T3, T4, T5, T6, T7),
+                        crate::Unity::Collections::FormatError,
+                        10usize,
+                    >("AppendFormat")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AppendFormat",
-                            10usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "AppendFormat", 10usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T, U, T0, T1, T2, T3, T4, T5, T6, T7)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "AppendFormat"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "AppendFormat"
                         )
                     })
             });
@@ -547,7 +665,7 @@ impl crate::Unity::Collections::FixedStringMethods {
         };
         Ok(__cordl_ret.into())
     }
-    pub fn AppendFormat_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut8<
+    pub fn AppendFormat_ByRef_ByRef_ByRef_ByRef_ByRef_ByRef_ByRef_ByRef8<
         T,
         U,
         T0,
@@ -561,16 +679,16 @@ impl crate::Unity::Collections::FixedStringMethods {
         T8,
     >(
         dest: quest_hook::libil2cpp::ByRefMut<T>,
-        format: quest_hook::libil2cpp::ByRefMut<U>,
-        arg0: quest_hook::libil2cpp::ByRefMut<T0>,
-        arg1: quest_hook::libil2cpp::ByRefMut<T1>,
-        arg2: quest_hook::libil2cpp::ByRefMut<T2>,
-        arg3: quest_hook::libil2cpp::ByRefMut<T3>,
-        arg4: quest_hook::libil2cpp::ByRefMut<T4>,
-        arg5: quest_hook::libil2cpp::ByRefMut<T5>,
-        arg6: quest_hook::libil2cpp::ByRefMut<T6>,
-        arg7: quest_hook::libil2cpp::ByRefMut<T7>,
-        arg8: quest_hook::libil2cpp::ByRefMut<T8>,
+        format: quest_hook::libil2cpp::ByRef<U>,
+        arg0: quest_hook::libil2cpp::ByRef<T0>,
+        arg1: quest_hook::libil2cpp::ByRef<T1>,
+        arg2: quest_hook::libil2cpp::ByRef<T2>,
+        arg3: quest_hook::libil2cpp::ByRef<T3>,
+        arg4: quest_hook::libil2cpp::ByRef<T4>,
+        arg5: quest_hook::libil2cpp::ByRef<T5>,
+        arg6: quest_hook::libil2cpp::ByRef<T6>,
+        arg7: quest_hook::libil2cpp::ByRef<T7>,
+        arg8: quest_hook::libil2cpp::ByRef<T8>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FormatError>
     where
         T: quest_hook::libil2cpp::Type
@@ -609,30 +727,46 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<U>,
-                        quest_hook::libil2cpp::ByRefMut<T0>,
-                        quest_hook::libil2cpp::ByRefMut<T1>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                        quest_hook::libil2cpp::ByRefMut<T3>,
-                        quest_hook::libil2cpp::ByRefMut<T4>,
-                        quest_hook::libil2cpp::ByRefMut<T5>,
-                        quest_hook::libil2cpp::ByRefMut<T6>,
-                        quest_hook::libil2cpp::ByRefMut<T7>,
-                        quest_hook::libil2cpp::ByRefMut<T8>,
-                    ), crate::Unity::Collections::FormatError, 11usize>(
-                        "AppendFormat"
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<U>,
+                            quest_hook::libil2cpp::ByRef<T0>,
+                            quest_hook::libil2cpp::ByRef<T1>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                            quest_hook::libil2cpp::ByRef<T3>,
+                            quest_hook::libil2cpp::ByRef<T4>,
+                            quest_hook::libil2cpp::ByRef<T5>,
+                            quest_hook::libil2cpp::ByRef<T6>,
+                            quest_hook::libil2cpp::ByRef<T7>,
+                            quest_hook::libil2cpp::ByRef<T8>,
+                        ),
+                        (T, U, T0, T1, T2, T3, T4, T5, T6, T7, T8),
+                        crate::Unity::Collections::FormatError,
+                        11usize,
+                    >("AppendFormat")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AppendFormat",
-                            11usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "AppendFormat", 11usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T, U, T0, T1, T2, T3, T4, T5, T6, T7, T8)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "AppendFormat"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "AppendFormat"
                         )
                     })
             });
@@ -646,7 +780,7 @@ impl crate::Unity::Collections::FixedStringMethods {
         };
         Ok(__cordl_ret.into())
     }
-    pub fn AppendFormat_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut_ByRefMut9<
+    pub fn AppendFormat_ByRef_ByRef_ByRef_ByRef_ByRef_ByRef_ByRef_ByRef_ByRef9<
         T,
         U,
         T0,
@@ -661,17 +795,17 @@ impl crate::Unity::Collections::FixedStringMethods {
         T9,
     >(
         dest: quest_hook::libil2cpp::ByRefMut<T>,
-        format: quest_hook::libil2cpp::ByRefMut<U>,
-        arg0: quest_hook::libil2cpp::ByRefMut<T0>,
-        arg1: quest_hook::libil2cpp::ByRefMut<T1>,
-        arg2: quest_hook::libil2cpp::ByRefMut<T2>,
-        arg3: quest_hook::libil2cpp::ByRefMut<T3>,
-        arg4: quest_hook::libil2cpp::ByRefMut<T4>,
-        arg5: quest_hook::libil2cpp::ByRefMut<T5>,
-        arg6: quest_hook::libil2cpp::ByRefMut<T6>,
-        arg7: quest_hook::libil2cpp::ByRefMut<T7>,
-        arg8: quest_hook::libil2cpp::ByRefMut<T8>,
-        arg9: quest_hook::libil2cpp::ByRefMut<T9>,
+        format: quest_hook::libil2cpp::ByRef<U>,
+        arg0: quest_hook::libil2cpp::ByRef<T0>,
+        arg1: quest_hook::libil2cpp::ByRef<T1>,
+        arg2: quest_hook::libil2cpp::ByRef<T2>,
+        arg3: quest_hook::libil2cpp::ByRef<T3>,
+        arg4: quest_hook::libil2cpp::ByRef<T4>,
+        arg5: quest_hook::libil2cpp::ByRef<T5>,
+        arg6: quest_hook::libil2cpp::ByRef<T6>,
+        arg7: quest_hook::libil2cpp::ByRef<T7>,
+        arg8: quest_hook::libil2cpp::ByRef<T8>,
+        arg9: quest_hook::libil2cpp::ByRef<T9>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FormatError>
     where
         T: quest_hook::libil2cpp::Type
@@ -713,31 +847,47 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<U>,
-                        quest_hook::libil2cpp::ByRefMut<T0>,
-                        quest_hook::libil2cpp::ByRefMut<T1>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                        quest_hook::libil2cpp::ByRefMut<T3>,
-                        quest_hook::libil2cpp::ByRefMut<T4>,
-                        quest_hook::libil2cpp::ByRefMut<T5>,
-                        quest_hook::libil2cpp::ByRefMut<T6>,
-                        quest_hook::libil2cpp::ByRefMut<T7>,
-                        quest_hook::libil2cpp::ByRefMut<T8>,
-                        quest_hook::libil2cpp::ByRefMut<T9>,
-                    ), crate::Unity::Collections::FormatError, 12usize>(
-                        "AppendFormat"
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<U>,
+                            quest_hook::libil2cpp::ByRef<T0>,
+                            quest_hook::libil2cpp::ByRef<T1>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                            quest_hook::libil2cpp::ByRef<T3>,
+                            quest_hook::libil2cpp::ByRef<T4>,
+                            quest_hook::libil2cpp::ByRef<T5>,
+                            quest_hook::libil2cpp::ByRef<T6>,
+                            quest_hook::libil2cpp::ByRef<T7>,
+                            quest_hook::libil2cpp::ByRef<T8>,
+                            quest_hook::libil2cpp::ByRef<T9>,
+                        ),
+                        (T, U, T0, T1, T2, T3, T4, T5, T6, T7, T8, T9),
+                        crate::Unity::Collections::FormatError,
+                        12usize,
+                    >("AppendFormat")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AppendFormat",
-                            12usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "AppendFormat", 12usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T, U, T0, T1, T2, T3, T4, T5, T6, T7, T8, T9)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "AppendFormat"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "AppendFormat"
                         )
                     })
             });
@@ -762,11 +912,12 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<T>, u8),
+                        (T),
                         crate::Unity::Collections::FormatError,
                         2usize,
                     >("AppendRawByte")
@@ -775,6 +926,20 @@ impl crate::Unity::Collections::FixedStringMethods {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "AppendRawByte", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "AppendRawByte"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "AppendRawByte"
                         )
                     })
             });
@@ -797,23 +962,38 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        i32,
-                        i32,
-                        char,
-                    ), crate::Unity::Collections::FormatError, 5usize>(
-                        "AppendScientific"
-                    )
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            i32,
+                            i32,
+                            char,
+                        ), (T), crate::Unity::Collections::FormatError, 5usize>(
+                            "AppendScientific"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "AppendScientific",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AppendScientific",
-                            5usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "AppendScientific"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "AppendScientific"
                         )
                     })
             });
@@ -825,9 +1005,9 @@ impl crate::Unity::Collections::FixedStringMethods {
         };
         Ok(__cordl_ret.into())
     }
-    pub fn Append_ByRefMut8<T, T2>(
+    pub fn Append_ByRef8<T, T2>(
         fs: quest_hook::libil2cpp::ByRefMut<T>,
-        input: quest_hook::libil2cpp::ByRefMut<T2>,
+        input: quest_hook::libil2cpp::ByRef<T2>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FormatError>
     where
         T: quest_hook::libil2cpp::Type
@@ -840,18 +1020,32 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                    ), crate::Unity::Collections::FormatError, 2usize>("Append")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                        ), (T, T2), crate::Unity::Collections::FormatError, 2usize>(
+                            "Append"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Append",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, T2)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Append")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Append",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -872,19 +1066,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        i32,
-                    ), crate::Unity::Collections::FormatError, 3usize>("Append")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            i32,
+                        ), (T), crate::Unity::Collections::FormatError, 3usize>(
+                            "Append"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Append",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Append")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Append",
-                            3usize
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -904,18 +1112,32 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    ), crate::Unity::Collections::FormatError, 2usize>("Append")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        ), (T), crate::Unity::Collections::FormatError, 2usize>(
+                            "Append"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Append",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Append")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Append",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -935,18 +1157,32 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        crate::Unity::Collections::Unicode_Rune,
-                    ), crate::Unity::Collections::FormatError, 2usize>("Append")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            crate::Unity::Collections::Unicode_Rune,
+                        ), (T), crate::Unity::Collections::FormatError, 2usize>(
+                            "Append"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Append",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Append")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Append",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -967,19 +1203,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        crate::Unity::Collections::Unicode_Rune,
-                        i32,
-                    ), crate::Unity::Collections::FormatError, 3usize>("Append")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            crate::Unity::Collections::Unicode_Rune,
+                            i32,
+                        ), (T), crate::Unity::Collections::FormatError, 3usize>(
+                            "Append"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Append",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Append")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Append",
-                            3usize
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -998,11 +1248,12 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<T>, char),
+                        (T),
                         crate::Unity::Collections::FormatError,
                         2usize,
                     >("Append")
@@ -1011,6 +1262,19 @@ impl crate::Unity::Collections::FixedStringMethods {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Append",
                             2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "Append"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -1030,11 +1294,12 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<T>, char, char),
+                        (T),
                         crate::Unity::Collections::FormatError,
                         3usize,
                     >("Append")
@@ -1043,6 +1308,19 @@ impl crate::Unity::Collections::FixedStringMethods {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Append",
                             3usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "Append"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -1063,11 +1341,12 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<T>, char, char, char),
+                        (T),
                         crate::Unity::Collections::FormatError,
                         4usize,
                     >("Append")
@@ -1076,6 +1355,19 @@ impl crate::Unity::Collections::FixedStringMethods {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Append",
                             4usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "Append"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -1104,25 +1396,39 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        char,
-                        char,
-                        char,
-                        char,
-                        char,
-                        char,
-                        char,
-                        char,
-                    ), crate::Unity::Collections::FormatError, 9usize>("Append")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            char,
+                            char,
+                            char,
+                            char,
+                            char,
+                            char,
+                            char,
+                            char,
+                        ), (T), crate::Unity::Collections::FormatError, 9usize>(
+                            "Append"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Append",
+                                9usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Append")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Append",
-                            9usize
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -1142,11 +1448,12 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<T>, f32, char),
+                        (T),
                         crate::Unity::Collections::FormatError,
                         3usize,
                     >("Append")
@@ -1155,6 +1462,19 @@ impl crate::Unity::Collections::FixedStringMethods {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Append",
                             3usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "Append"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -1173,11 +1493,12 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<T>, i32),
+                        (T),
                         crate::Unity::Collections::FormatError,
                         2usize,
                     >("Append")
@@ -1186,6 +1507,19 @@ impl crate::Unity::Collections::FixedStringMethods {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Append",
                             2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "Append"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -1204,11 +1538,12 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<T>, i64),
+                        (T),
                         crate::Unity::Collections::FormatError,
                         2usize,
                     >("Append")
@@ -1217,6 +1552,19 @@ impl crate::Unity::Collections::FixedStringMethods {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Append",
                             2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "Append"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -1235,11 +1583,12 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<T>, u32),
+                        (T),
                         crate::Unity::Collections::FormatError,
                         2usize,
                     >("Append")
@@ -1248,6 +1597,19 @@ impl crate::Unity::Collections::FixedStringMethods {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Append",
                             2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "Append"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -1266,11 +1628,12 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<T>, u64),
+                        (T),
                         crate::Unity::Collections::FormatError,
                         2usize,
                     >("Append")
@@ -1279,6 +1642,19 @@ impl crate::Unity::Collections::FixedStringMethods {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Append",
                             2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "Append"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Append"
                         )
                     })
             });
@@ -1293,28 +1669,31 @@ impl crate::Unity::Collections::FixedStringMethods {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(i32, i32, i32), quest_hook::libil2cpp::Void, 3usize>(
-                        "CheckSubstringInRange",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (i32, i32, i32),
+                        (),
+                        quest_hook::libil2cpp::Void,
+                        3usize,
+                    >("CheckSubstringInRange")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CheckSubstringInRange",
-                            3usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "CheckSubstringInRange", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (strLength, startIndex, length))? };
         Ok(__cordl_ret.into())
     }
-    pub fn CompareTo_ByRefMut1<T, T2>(
+    pub fn CompareTo_ByRef1<T, T2>(
         fs: quest_hook::libil2cpp::ByRefMut<T>,
-        other: quest_hook::libil2cpp::ByRefMut<T2>,
+        other: quest_hook::libil2cpp::ByRef<T2>,
     ) -> quest_hook::libil2cpp::Result<i32>
     where
         T: quest_hook::libil2cpp::Type
@@ -1327,18 +1706,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                    ), i32, 2usize>("CompareTo")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                        ), (T, T2), i32, 2usize>("CompareTo")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CompareTo",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, T2)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CompareTo",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "CompareTo"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "CompareTo"
                         )
                     })
             });
@@ -1358,19 +1752,34 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        i32,
-                    ), i32, 3usize>("CompareTo")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            i32,
+                        ), (T), i32, 3usize>("CompareTo")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CompareTo",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CompareTo",
-                            3usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "CompareTo"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "CompareTo"
                         )
                     })
             });
@@ -1388,18 +1797,34 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), i32, 1usize>(
-                        "ComputeHashCode",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<T>),
+                        (T),
+                        i32,
+                        1usize,
+                    >("ComputeHashCode")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ComputeHashCode",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ComputeHashCode", 1usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ComputeHashCode"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ComputeHashCode"
                         )
                     })
             });
@@ -1408,7 +1833,7 @@ impl crate::Unity::Collections::FixedStringMethods {
     }
     pub fn Contains<T, T2>(
         fs: quest_hook::libil2cpp::ByRefMut<T>,
-        other: quest_hook::libil2cpp::ByRefMut<T2>,
+        other: quest_hook::libil2cpp::ByRef<T2>,
     ) -> quest_hook::libil2cpp::Result<bool>
     where
         T: quest_hook::libil2cpp::Type
@@ -1421,18 +1846,30 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                    ), bool, 2usize>("Contains")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                        ), (T, T2), bool, 2usize>("Contains")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Contains",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, T2)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Contains")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Contains",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "Contains"
                         )
                     })
             });
@@ -1449,11 +1886,12 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<T>),
+                        (T),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("ConvertToString")
@@ -1463,15 +1901,29 @@ impl crate::Unity::Collections::FixedStringMethods {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertToString", 1usize
                         )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ConvertToString"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ConvertToString"
+                        )
                     })
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (fs))? };
         Ok(__cordl_ret.into())
     }
-    pub fn CopyFromTruncated_ByRefMut1<T, T2>(
+    pub fn CopyFromTruncated_ByRef1<T, T2>(
         fs: quest_hook::libil2cpp::ByRefMut<T>,
-        input: quest_hook::libil2cpp::ByRefMut<T2>,
+        input: quest_hook::libil2cpp::ByRef<T2>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::CopyError>
     where
         T: quest_hook::libil2cpp::Type
@@ -1484,20 +1936,35 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                    ), crate::Unity::Collections::CopyError, 2usize>(
-                        "CopyFromTruncated"
-                    )
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                        ), (T, T2), crate::Unity::Collections::CopyError, 2usize>(
+                            "CopyFromTruncated",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyFromTruncated",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, T2)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyFromTruncated",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "CopyFromTruncated"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "CopyFromTruncated"
                         )
                     })
             });
@@ -1517,20 +1984,35 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    ), crate::Unity::Collections::CopyError, 2usize>(
-                        "CopyFromTruncated"
-                    )
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        ), (T), crate::Unity::Collections::CopyError, 2usize>(
+                            "CopyFromTruncated"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyFromTruncated",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyFromTruncated",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "CopyFromTruncated"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "CopyFromTruncated"
                         )
                     })
             });
@@ -1538,9 +2020,9 @@ impl crate::Unity::Collections::FixedStringMethods {
             unsafe { cordl_method_info.invoke_unchecked((), (fs, s))? };
         Ok(__cordl_ret.into())
     }
-    pub fn CopyFrom_ByRefMut0<T, T2>(
+    pub fn CopyFrom_ByRef0<T, T2>(
         fs: quest_hook::libil2cpp::ByRefMut<T>,
-        input: quest_hook::libil2cpp::ByRefMut<T2>,
+        input: quest_hook::libil2cpp::ByRef<T2>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::CopyError>
     where
         T: quest_hook::libil2cpp::Type
@@ -1553,18 +2035,32 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                    ), crate::Unity::Collections::CopyError, 2usize>("CopyFrom")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                        ), (T, T2), crate::Unity::Collections::CopyError, 2usize>(
+                            "CopyFrom"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyFrom",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, T2)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "CopyFrom")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyFrom",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "CopyFrom"
                         )
                     })
             });
@@ -1584,18 +2080,32 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    ), crate::Unity::Collections::CopyError, 2usize>("CopyFrom")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        ), (T), crate::Unity::Collections::CopyError, 2usize>(
+                            "CopyFrom"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyFrom",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "CopyFrom")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyFrom",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "CopyFrom"
                         )
                     })
             });
@@ -1613,27 +2123,43 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), i32, 1usize>(
-                        "EffectiveSizeOf",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<T>),
+                        (T),
+                        i32,
+                        1usize,
+                    >("EffectiveSizeOf")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "EffectiveSizeOf",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "EffectiveSizeOf", 1usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "EffectiveSizeOf"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "EffectiveSizeOf"
                         )
                     })
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (fs))? };
         Ok(__cordl_ret.into())
     }
-    pub fn EndsWith_ByRefMut1<T, U>(
+    pub fn EndsWith_ByRef1<T, U>(
         fs: quest_hook::libil2cpp::ByRefMut<T>,
-        other: quest_hook::libil2cpp::ByRefMut<U>,
+        other: quest_hook::libil2cpp::ByRef<U>,
     ) -> quest_hook::libil2cpp::Result<bool>
     where
         T: quest_hook::libil2cpp::Type
@@ -1646,18 +2172,30 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<U>,
-                    ), bool, 2usize>("EndsWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<U>,
+                        ), (T, U), bool, 2usize>("EndsWith")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "EndsWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, U)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "EndsWith")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "EndsWith",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "EndsWith"
                         )
                     })
             });
@@ -1676,27 +2214,39 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        crate::Unity::Collections::Unicode_Rune,
-                    ), bool, 2usize>("EndsWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            crate::Unity::Collections::Unicode_Rune,
+                        ), (T), bool, 2usize>("EndsWith")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "EndsWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "EndsWith")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "EndsWith",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "EndsWith"
                         )
                     })
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (fs, rune))? };
         Ok(__cordl_ret.into())
     }
-    pub fn Equals_ByRefMut1<T, T2>(
+    pub fn Equals_ByRef1<T, T2>(
         fs: quest_hook::libil2cpp::ByRefMut<T>,
-        other: quest_hook::libil2cpp::ByRefMut<T2>,
+        other: quest_hook::libil2cpp::ByRef<T2>,
     ) -> quest_hook::libil2cpp::Result<bool>
     where
         T: quest_hook::libil2cpp::Type
@@ -1709,18 +2259,30 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                    ), bool, 2usize>("Equals")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                        ), (T, T2), bool, 2usize>("Equals")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Equals",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, T2)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Equals")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Equals",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "Equals"
                         )
                     })
             });
@@ -1740,19 +2302,31 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        i32,
-                    ), bool, 3usize>("Equals")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            i32,
+                        ), (T), bool, 3usize>("Equals")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Equals",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Equals")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Equals",
-                            3usize
+                            "generic method instantiation returned no method for {}",
+                            "Equals"
                         )
                     })
             });
@@ -1775,21 +2349,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                        char,
-                        char,
-                        char,
-                    ), bool, 5usize>("Found")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                            char,
+                            char,
+                            char,
+                        ), (T), bool, 5usize>("Found")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Found",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Found")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Found",
-                            5usize
+                            "generic method instantiation returned no method for {}",
+                            "Found"
                         )
                     })
             });
@@ -1817,26 +2403,38 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                        char,
-                        char,
-                        char,
-                        char,
-                        char,
-                        char,
-                        char,
-                        char,
-                    ), bool, 10usize>("Found")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                            char,
+                            char,
+                            char,
+                            char,
+                            char,
+                            char,
+                            char,
+                            char,
+                        ), (T), bool, 10usize>("Found")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Found",
+                                10usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Found")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Found",
-                            10usize
+                            "generic method instantiation returned no method for {}",
+                            "Found"
                         )
                     })
             });
@@ -1845,9 +2443,9 @@ impl crate::Unity::Collections::FixedStringMethods {
         };
         Ok(__cordl_ret.into())
     }
-    pub fn IndexOf_ByRefMut3<T, T2>(
+    pub fn IndexOf_ByRef3<T, T2>(
         fs: quest_hook::libil2cpp::ByRefMut<T>,
-        other: quest_hook::libil2cpp::ByRefMut<T2>,
+        other: quest_hook::libil2cpp::ByRef<T2>,
     ) -> quest_hook::libil2cpp::Result<i32>
     where
         T: quest_hook::libil2cpp::Type
@@ -1860,27 +2458,39 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                    ), i32, 2usize>("IndexOf")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                        ), (T, T2), i32, 2usize>("IndexOf")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IndexOf",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, T2)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "IndexOf")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IndexOf",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "IndexOf"
                         )
                     })
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (fs, other))? };
         Ok(__cordl_ret.into())
     }
-    pub fn IndexOf_ByRefMut_i32_i32_4<T, T2>(
+    pub fn IndexOf_ByRef_i32_i32_4<T, T2>(
         fs: quest_hook::libil2cpp::ByRefMut<T>,
-        other: quest_hook::libil2cpp::ByRefMut<T2>,
+        other: quest_hook::libil2cpp::ByRef<T2>,
         startIndex: i32,
         distance: i32,
     ) -> quest_hook::libil2cpp::Result<i32>
@@ -1895,20 +2505,32 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                        i32,
-                        i32,
-                    ), i32, 4usize>("IndexOf")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                            i32,
+                            i32,
+                        ), (T, T2), i32, 4usize>("IndexOf")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IndexOf",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, T2)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "IndexOf")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IndexOf",
-                            4usize
+                            "generic method instantiation returned no method for {}",
+                            "IndexOf"
                         )
                     })
             });
@@ -1929,19 +2551,31 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        i32,
-                    ), i32, 3usize>("IndexOf")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            i32,
+                        ), (T), i32, 3usize>("IndexOf")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IndexOf",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "IndexOf")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IndexOf",
-                            3usize
+                            "generic method instantiation returned no method for {}",
+                            "IndexOf"
                         )
                     })
             });
@@ -1964,21 +2598,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        i32,
-                        i32,
-                        i32,
-                    ), i32, 5usize>("IndexOf")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            i32,
+                            i32,
+                            i32,
+                        ), (T), i32, 5usize>("IndexOf")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IndexOf",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "IndexOf")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IndexOf",
-                            5usize
+                            "generic method instantiation returned no method for {}",
+                            "IndexOf"
                         )
                     })
             });
@@ -1999,27 +2645,39 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        crate::Unity::Collections::Unicode_Rune,
-                    ), i32, 2usize>("IndexOf")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            crate::Unity::Collections::Unicode_Rune,
+                        ), (T), i32, 2usize>("IndexOf")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IndexOf",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "IndexOf")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IndexOf",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "IndexOf"
                         )
                     })
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (fs, rune))? };
         Ok(__cordl_ret.into())
     }
-    pub fn LastIndexOf_ByRefMut3<T, T2>(
+    pub fn LastIndexOf_ByRef3<T, T2>(
         fs: quest_hook::libil2cpp::ByRefMut<T>,
-        other: quest_hook::libil2cpp::ByRefMut<T2>,
+        other: quest_hook::libil2cpp::ByRef<T2>,
     ) -> quest_hook::libil2cpp::Result<i32>
     where
         T: quest_hook::libil2cpp::Type
@@ -2032,27 +2690,42 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                    ), i32, 2usize>("LastIndexOf")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                        ), (T, T2), i32, 2usize>("LastIndexOf")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "LastIndexOf",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, T2)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "LastIndexOf",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "LastIndexOf"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "LastIndexOf"
                         )
                     })
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (fs, other))? };
         Ok(__cordl_ret.into())
     }
-    pub fn LastIndexOf_ByRefMut_i32_i32_4<T, T2>(
+    pub fn LastIndexOf_ByRef_i32_i32_4<T, T2>(
         fs: quest_hook::libil2cpp::ByRefMut<T>,
-        other: quest_hook::libil2cpp::ByRefMut<T2>,
+        other: quest_hook::libil2cpp::ByRef<T2>,
         startIndex: i32,
         distance: i32,
     ) -> quest_hook::libil2cpp::Result<i32>
@@ -2067,20 +2740,35 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<T2>,
-                        i32,
-                        i32,
-                    ), i32, 4usize>("LastIndexOf")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<T2>,
+                            i32,
+                            i32,
+                        ), (T, T2), i32, 4usize>("LastIndexOf")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "LastIndexOf",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, T2)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "LastIndexOf",
-                            4usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "LastIndexOf"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "LastIndexOf"
                         )
                     })
             });
@@ -2101,19 +2789,34 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        i32,
-                    ), i32, 3usize>("LastIndexOf")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            i32,
+                        ), (T), i32, 3usize>("LastIndexOf")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "LastIndexOf",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "LastIndexOf",
-                            3usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "LastIndexOf"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "LastIndexOf"
                         )
                     })
             });
@@ -2136,21 +2839,36 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        i32,
-                        i32,
-                        i32,
-                    ), i32, 5usize>("LastIndexOf")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            i32,
+                            i32,
+                            i32,
+                        ), (T), i32, 5usize>("LastIndexOf")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "LastIndexOf",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "LastIndexOf",
-                            5usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "LastIndexOf"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "LastIndexOf"
                         )
                     })
             });
@@ -2171,18 +2889,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        crate::Unity::Collections::Unicode_Rune,
-                    ), i32, 2usize>("LastIndexOf")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            crate::Unity::Collections::Unicode_Rune,
+                        ), (T), i32, 2usize>("LastIndexOf")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "LastIndexOf",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "LastIndexOf",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "LastIndexOf"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "LastIndexOf"
                         )
                     })
             });
@@ -2202,19 +2935,34 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                        quest_hook::libil2cpp::ByRefMut<i64>,
-                    ), bool, 3usize>("ParseLongInternal")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                            quest_hook::libil2cpp::ByRefMut<i64>,
+                        ), (T), bool, 3usize>("ParseLongInternal")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ParseLongInternal",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ParseLongInternal",
-                            3usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ParseLongInternal"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ParseLongInternal"
                         )
                     })
             });
@@ -2235,19 +2983,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                    ), crate::Unity::Collections::ParseError, 3usize>("Parse")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                        ), (T), crate::Unity::Collections::ParseError, 3usize>(
+                            "Parse"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Parse",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Parse")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Parse",
-                            3usize
+                            "generic method instantiation returned no method for {}",
+                            "Parse"
                         )
                     })
             });
@@ -2268,19 +3030,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                        quest_hook::libil2cpp::ByRefMut<u32>,
-                    ), crate::Unity::Collections::ParseError, 3usize>("Parse")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                            quest_hook::libil2cpp::ByRefMut<u32>,
+                        ), (T), crate::Unity::Collections::ParseError, 3usize>(
+                            "Parse"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Parse",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Parse")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Parse",
-                            3usize
+                            "generic method instantiation returned no method for {}",
+                            "Parse"
                         )
                     })
             });
@@ -2302,20 +3078,34 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                        quest_hook::libil2cpp::ByRefMut<f32>,
-                        char,
-                    ), crate::Unity::Collections::ParseError, 4usize>("Parse")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                            quest_hook::libil2cpp::ByRefMut<f32>,
+                            char,
+                        ), (T), crate::Unity::Collections::ParseError, 4usize>(
+                            "Parse"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Parse",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Parse")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Parse",
-                            4usize
+                            "generic method instantiation returned no method for {}",
+                            "Parse"
                         )
                     })
             });
@@ -2335,11 +3125,12 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<T>, i32),
+                        (T),
                         crate::Unity::Collections::Unicode_Rune,
                         2usize,
                     >("Peek")
@@ -2348,6 +3139,17 @@ impl crate::Unity::Collections::FixedStringMethods {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Peek",
                             2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Peek")
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Peek"
                         )
                     })
             });
@@ -2367,18 +3169,32 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                    ), crate::Unity::Collections::Unicode_Rune, 2usize>("Read")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                        ), (T), crate::Unity::Collections::Unicode_Rune, 2usize>(
+                            "Read"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Read",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Read")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Read",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "Read"
                         )
                     })
             });
@@ -2386,9 +3202,9 @@ impl crate::Unity::Collections::FixedStringMethods {
             unsafe { cordl_method_info.invoke_unchecked((), (fs, index))? };
         Ok(__cordl_ret.into())
     }
-    pub fn StartsWith_ByRefMut1<T, U>(
+    pub fn StartsWith_ByRef1<T, U>(
         fs: quest_hook::libil2cpp::ByRefMut<T>,
-        other: quest_hook::libil2cpp::ByRefMut<U>,
+        other: quest_hook::libil2cpp::ByRef<U>,
     ) -> quest_hook::libil2cpp::Result<bool>
     where
         T: quest_hook::libil2cpp::Type
@@ -2401,18 +3217,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<U>,
-                    ), bool, 2usize>("StartsWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRef<U>,
+                        ), (T, U), bool, 2usize>("StartsWith")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "StartsWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T, U)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "StartsWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "StartsWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "StartsWith"
                         )
                     })
             });
@@ -2431,18 +3262,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        crate::Unity::Collections::Unicode_Rune,
-                    ), bool, 2usize>("StartsWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            crate::Unity::Collections::Unicode_Rune,
+                        ), (T), bool, 2usize>("StartsWith")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "StartsWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "StartsWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "StartsWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "StartsWith"
                         )
                     })
             });
@@ -2457,23 +3303,25 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
-                        i32,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                    ), crate::Unity::Collections::NativeText, 3usize>(
-                        "Substring"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Substring",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
+                            i32,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                        ), (), crate::Unity::Collections::NativeText, 3usize>(
+                            "Substring"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Substring",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeText =
             unsafe { cordl_method_info.invoke_unchecked((), (str, startIndex, allocator))? };
@@ -2490,18 +3338,33 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>, i32), T, 2usize>(
-                        "Substring",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<T>, i32),
+                        (T),
+                        T,
+                        2usize,
+                    >("Substring")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Substring",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "Substring", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "Substring"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Substring"
                         )
                     })
             });
@@ -2515,22 +3378,24 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
-                        i32,
-                    ), crate::Unity::Collections::NativeText, 2usize>(
-                        "Substring"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Substring",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
+                            i32,
+                        ), (), crate::Unity::Collections::NativeText, 2usize>(
+                            "Substring"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Substring",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeText =
             unsafe { cordl_method_info.invoke_unchecked((), (str, startIndex))? };
@@ -2548,11 +3413,12 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::ByRefMut<T>, i32, i32),
+                        (T),
                         T,
                         3usize,
                     >("Substring")
@@ -2561,6 +3427,19 @@ impl crate::Unity::Collections::FixedStringMethods {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "Substring", 3usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "Substring"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Substring"
                         )
                     })
             });
@@ -2576,23 +3455,25 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
-                        i32,
-                        i32,
-                    ), crate::Unity::Collections::NativeText, 3usize>(
-                        "Substring"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Substring",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
+                            i32,
+                            i32,
+                        ), (), crate::Unity::Collections::NativeText, 3usize>(
+                            "Substring"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Substring",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeText =
             unsafe { cordl_method_info.invoke_unchecked((), (str, startIndex, length))? };
@@ -2607,24 +3488,26 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
-                        i32,
-                        i32,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                    ), crate::Unity::Collections::NativeText, 4usize>(
-                        "Substring"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Substring",
-                            4usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
+                            i32,
+                            i32,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                        ), (), crate::Unity::Collections::NativeText, 4usize>(
+                            "Substring"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Substring",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeText = unsafe {
             cordl_method_info.invoke_unchecked((), (str, startIndex, length, allocator))?
@@ -2641,24 +3524,26 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
-                        >,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                    ), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 2usize>(
-                        "ToLowerAscii",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
+                            >,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                        ), (), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 2usize>(
                             "ToLowerAscii",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToLowerAscii",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::LowLevel::Unsafe::UnsafeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator))? };
@@ -2671,22 +3556,24 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                    ), crate::Unity::Collections::NativeText, 2usize>(
-                        "ToLowerAscii"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToLowerAscii",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                        ), (), crate::Unity::Collections::NativeText, 2usize>(
+                            "ToLowerAscii"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToLowerAscii",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator))? };
@@ -2703,17 +3590,32 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), T, 1usize>(
-                        "ToLowerAscii",
-                    )
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), (T), T, 1usize>(
+                            "ToLowerAscii",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToLowerAscii",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToLowerAscii",
-                            1usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ToLowerAscii"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ToLowerAscii"
                         )
                     })
             });
@@ -2730,24 +3632,26 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
-                        >,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                    ), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 2usize>(
-                        "ToUpperAscii",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
+                            >,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                        ), (), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 2usize>(
                             "ToUpperAscii",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToUpperAscii",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::LowLevel::Unsafe::UnsafeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator))? };
@@ -2760,22 +3664,24 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                    ), crate::Unity::Collections::NativeText, 2usize>(
-                        "ToUpperAscii"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToUpperAscii",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                        ), (), crate::Unity::Collections::NativeText, 2usize>(
+                            "ToUpperAscii"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToUpperAscii",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator))? };
@@ -2792,17 +3698,32 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), T, 1usize>(
-                        "ToUpperAscii",
-                    )
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), (T), T, 1usize>(
+                            "ToUpperAscii",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToUpperAscii",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToUpperAscii",
-                            1usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ToUpperAscii"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ToUpperAscii"
                         )
                     })
             });
@@ -2819,18 +3740,34 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), i32, 1usize>(
-                        "TrimEndIndex",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<T>),
+                        (T),
+                        i32,
+                        1usize,
+                    >("TrimEndIndex")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TrimEndIndex",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "TrimEndIndex", 1usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "TrimEndIndex"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "TrimEndIndex"
                         )
                     })
             });
@@ -2849,18 +3786,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
-                    ), i32, 2usize>("TrimEndIndex")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
+                        ), (T), i32, 2usize>("TrimEndIndex")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimEndIndex",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TrimEndIndex",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "TrimEndIndex"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "TrimEndIndex"
                         )
                     })
             });
@@ -2877,24 +3829,26 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
-                        >,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                    ), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 2usize>(
-                        "TrimEnd"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
+                            >,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                        ), (), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 2usize>(
                             "TrimEnd",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimEnd",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::LowLevel::Unsafe::UnsafeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator))? };
@@ -2907,20 +3861,24 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                    ), crate::Unity::Collections::NativeText, 2usize>("TrimEnd")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TrimEnd",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                        ), (), crate::Unity::Collections::NativeText, 2usize>(
+                            "TrimEnd"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimEnd",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator))? };
@@ -2937,25 +3895,27 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
-                        >,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                        crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
-                    ), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 3usize>(
-                        "TrimEnd"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
+                            >,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                            crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
+                        ), (), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 3usize>(
                             "TrimEnd",
-                            3usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimEnd",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::LowLevel::Unsafe::UnsafeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator, trimRunes))? };
@@ -2969,21 +3929,25 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                        crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
-                    ), crate::Unity::Collections::NativeText, 3usize>("TrimEnd")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TrimEnd",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                            crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
+                        ), (), crate::Unity::Collections::NativeText, 3usize>(
+                            "TrimEnd"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimEnd",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator, trimRunes))? };
@@ -3000,17 +3964,29 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), T, 1usize>(
-                        "TrimEnd",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), (T), T, 1usize>(
                             "TrimEnd",
-                            1usize
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimEnd",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "TrimEnd")
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "TrimEnd"
                         )
                     })
             });
@@ -3029,18 +4005,30 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
-                    ), T, 2usize>("TrimEnd")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
+                        ), (T), T, 2usize>("TrimEnd")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimEnd",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "TrimEnd")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TrimEnd",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "TrimEnd"
                         )
                     })
             });
@@ -3057,18 +4045,34 @@ impl crate::Unity::Collections::FixedStringMethods {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), i32, 1usize>(
-                        "TrimStartIndex",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRefMut<T>),
+                        (T),
+                        i32,
+                        1usize,
+                    >("TrimStartIndex")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TrimStartIndex",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "TrimStartIndex", 1usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "TrimStartIndex"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "TrimStartIndex"
                         )
                     })
             });
@@ -3087,18 +4091,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
-                    ), i32, 2usize>("TrimStartIndex")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
+                        ), (T), i32, 2usize>("TrimStartIndex")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimStartIndex",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TrimStartIndex",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "TrimStartIndex"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "TrimStartIndex"
                         )
                     })
             });
@@ -3115,24 +4134,26 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
-                        >,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                    ), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 2usize>(
-                        "TrimStart"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
+                            >,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                        ), (), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 2usize>(
                             "TrimStart",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimStart",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::LowLevel::Unsafe::UnsafeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator))? };
@@ -3145,22 +4166,24 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                    ), crate::Unity::Collections::NativeText, 2usize>(
-                        "TrimStart"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TrimStart",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                        ), (), crate::Unity::Collections::NativeText, 2usize>(
+                            "TrimStart"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimStart",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator))? };
@@ -3177,25 +4200,27 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
-                        >,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                        crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
-                    ), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 3usize>(
-                        "TrimStart"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
+                            >,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                            crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
+                        ), (), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 3usize>(
                             "TrimStart",
-                            3usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimStart",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::LowLevel::Unsafe::UnsafeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator, trimRunes))? };
@@ -3209,23 +4234,25 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                        crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
-                    ), crate::Unity::Collections::NativeText, 3usize>(
-                        "TrimStart"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TrimStart",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                            crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
+                        ), (), crate::Unity::Collections::NativeText, 3usize>(
+                            "TrimStart"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimStart",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator, trimRunes))? };
@@ -3242,17 +4269,32 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), T, 1usize>(
-                        "TrimStart",
-                    )
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), (T), T, 1usize>(
+                            "TrimStart",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimStart",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TrimStart",
-                            1usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "TrimStart"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "TrimStart"
                         )
                     })
             });
@@ -3271,18 +4313,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
-                    ), T, 2usize>("TrimStart")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
+                        ), (T), T, 2usize>("TrimStart")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TrimStart",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TrimStart",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "TrimStart"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "TrimStart"
                         )
                     })
             });
@@ -3299,24 +4356,26 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
-                        >,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                    ), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 2usize>(
-                        "Trim"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
+                            >,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                        ), (), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 2usize>(
                             "Trim",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Trim",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::LowLevel::Unsafe::UnsafeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator))? };
@@ -3329,20 +4388,24 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                    ), crate::Unity::Collections::NativeText, 2usize>("Trim")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Trim",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                        ), (), crate::Unity::Collections::NativeText, 2usize>(
+                            "Trim"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Trim",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator))? };
@@ -3359,25 +4422,27 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
-                        >,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                        crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
-                    ), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 3usize>(
-                        "Trim"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
+                            >,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                            crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
+                        ), (), crate::Unity::Collections::LowLevel::Unsafe::UnsafeText, 3usize>(
                             "Trim",
-                            3usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Trim",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::LowLevel::Unsafe::UnsafeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator, trimRunes))? };
@@ -3391,21 +4456,25 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
-                        crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                        crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
-                    ), crate::Unity::Collections::NativeText, 3usize>("Trim")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Trim",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Collections::NativeText>,
+                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                            crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
+                        ), (), crate::Unity::Collections::NativeText, 3usize>(
+                            "Trim"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Trim",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeText =
             unsafe { cordl_method_info.invoke_unchecked((), (fs, allocator, trimRunes))? };
@@ -3422,15 +4491,29 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), T, 1usize>("Trim")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::ByRefMut<T>), (T), T, 1usize>(
                             "Trim",
-                            1usize
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Trim",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Trim")
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Trim"
                         )
                     })
             });
@@ -3449,18 +4532,30 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
-                    ), T, 2usize>("Trim")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            crate::System::ReadOnlySpan_1<crate::Unity::Collections::Unicode_Rune>,
+                        ), (T), T, 2usize>("Trim")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Trim",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Trim")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Trim",
-                            2usize
+                            "generic method instantiation returned no method for {}",
+                            "Trim"
                         )
                     })
             });
@@ -3480,19 +4575,33 @@ impl crate::Unity::Collections::FixedStringMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<T>,
-                        quest_hook::libil2cpp::ByRefMut<i32>,
-                        crate::Unity::Collections::Unicode_Rune,
-                    ), crate::Unity::Collections::FormatError, 3usize>("Write")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<T>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                            crate::Unity::Collections::Unicode_Rune,
+                        ), (T), crate::Unity::Collections::FormatError, 3usize>(
+                            "Write"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Write",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Write")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Write",
-                            3usize
+                            "generic method instantiation returned no method for {}",
+                            "Write"
                         )
                     })
             });
@@ -3502,11 +4611,14 @@ impl crate::Unity::Collections::FixedStringMethods {
     }
 }
 #[cfg(feature = "cordl_class_Unity+Collections+FixedStringMethods")]
-impl quest_hook::libil2cpp::ObjectType for crate::Unity::Collections::FixedStringMethods {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::Unity::Collections::FixedStringMethods {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Unity+Collections+FixedStringMethods")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::Unity::Collections::FixedStringMethods {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

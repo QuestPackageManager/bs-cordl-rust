@@ -10,6 +10,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Unity::IntegerTime::RationalT
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Unity.IntegerTime";
     const CLASS_NAME: &'static str = "RationalTimeExtensions";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Unity.IntegerTime", "RationalTimeExtensions")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "Unity.IntegerTime", "RationalTimeExtensions"
+                    )
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -46,54 +59,60 @@ impl crate::Unity::IntegerTime::RationalTimeExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::IntegerTime::RationalTime,
-                        crate::Unity::IntegerTime::RationalTime_TicksPerSecond,
-                    ), crate::Unity::IntegerTime::RationalTime, 2usize>(
-                        "Convert"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Convert",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::IntegerTime::RationalTime,
+                            crate::Unity::IntegerTime::RationalTime_TicksPerSecond,
+                        ), (), crate::Unity::IntegerTime::RationalTime, 2usize>(
+                            "Convert"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Convert",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::IntegerTime::RationalTime =
             unsafe { cordl_method_info.invoke_unchecked((), (_cordl_time, rate))? };
         Ok(__cordl_ret.into())
     }
     pub fn Convert_Injected(
-        _cordl_time: quest_hook::libil2cpp::ByRefMut<crate::Unity::IntegerTime::RationalTime>,
-        rate: quest_hook::libil2cpp::ByRefMut<
-            crate::Unity::IntegerTime::RationalTime_TicksPerSecond,
-        >,
+        _cordl_time: quest_hook::libil2cpp::ByRef<crate::Unity::IntegerTime::RationalTime>,
+        rate: quest_hook::libil2cpp::ByRef<crate::Unity::IntegerTime::RationalTime_TicksPerSecond>,
         ret: quest_hook::libil2cpp::ByRefMut<crate::Unity::IntegerTime::RationalTime>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::IntegerTime::RationalTime>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::IntegerTime::RationalTime_TicksPerSecond,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::IntegerTime::RationalTime>,
-                    ), quest_hook::libil2cpp::Void, 3usize>("Convert_Injected")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Convert_Injected",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRef<crate::Unity::IntegerTime::RationalTime>,
+                            quest_hook::libil2cpp::ByRef<
+                                crate::Unity::IntegerTime::RationalTime_TicksPerSecond,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::IntegerTime::RationalTime,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(
+                            "Convert_Injected"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Convert_Injected",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (_cordl_time, rate, ret))? };
@@ -101,11 +120,18 @@ impl crate::Unity::IntegerTime::RationalTimeExtensions {
     }
 }
 #[cfg(feature = "cordl_class_Unity+IntegerTime+RationalTimeExtensions")]
-impl quest_hook::libil2cpp::ObjectType for crate::Unity::IntegerTime::RationalTimeExtensions {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Unity::IntegerTime::RationalTimeExtensions
+{
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Unity+IntegerTime+RationalTimeExtensions")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Unity::IntegerTime::RationalTimeExtensions
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

@@ -10,6 +10,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::OVRSpaceQuer
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRSpaceQuery";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "OVRSpaceQuery")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OVRSpaceQuery"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -60,27 +68,31 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
-                        >,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::IEnumerable_1<crate::System::Guid>,
-                        >,
-                    ), crate::System::ValueTuple_2<
-                        crate::GlobalNamespace::OVRPlugin_Result,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    >, 2usize>("AppendAnchors")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AppendAnchors",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::IEnumerable_1<
+                                    crate::System::Guid,
+                                >,
+                            >,
+                        ), (), crate::System::ValueTuple_2<
+                            crate::GlobalNamespace::OVRPlugin_Result,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        >, 2usize>("AppendAnchors")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "AppendAnchors",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::ValueTuple_2<
             crate::GlobalNamespace::OVRPlugin_Result,
@@ -102,27 +114,31 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::IEnumerable_1<crate::System::Guid>,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
-                        >,
-                    ), crate::System::ValueTuple_2<
-                        crate::GlobalNamespace::OVRPlugin_Result,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    >, 2usize>("ForAnchors")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ForAnchors",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::IEnumerable_1<
+                                    crate::System::Guid,
+                                >,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
+                            >,
+                        ), (), crate::System::ValueTuple_2<
+                            crate::GlobalNamespace::OVRPlugin_Result,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        >, 2usize>("ForAnchors")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ForAnchors",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::ValueTuple_2<
             crate::GlobalNamespace::OVRPlugin_Result,
@@ -139,24 +155,28 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::IEnumerable_1<crate::System::Guid>,
-                        >,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    ), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, 2usize>(
-                        "ForAnchorsThrow"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::IEnumerable_1<
+                                    crate::System::Guid,
+                                >,
+                            >,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        ), (), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, 2usize>(
                             "ForAnchorsThrow",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ForAnchorsThrow",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2 =
             unsafe { cordl_method_info.invoke_unchecked((), (anchorIds, argName))? };
@@ -167,11 +187,12 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVREnumerable_1<crate::System::Guid>),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
                         1usize,
                     >("ForAnchorsUnchecked")
@@ -181,7 +202,8 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ForAnchorsUnchecked", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2 =
             unsafe { cordl_method_info.invoke_unchecked((), (anchorIds))? };
@@ -199,25 +221,27 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::GlobalNamespace::OVRPlugin_SpaceComponentType,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
-                        >,
-                    ), crate::System::ValueTuple_2<
-                        crate::GlobalNamespace::OVRPlugin_Result,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    >, 2usize>("ForComponent")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ForComponent",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::GlobalNamespace::OVRPlugin_SpaceComponentType,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
+                            >,
+                        ), (), crate::System::ValueTuple_2<
+                            crate::GlobalNamespace::OVRPlugin_Result,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        >, 2usize>("ForComponent")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ForComponent",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::ValueTuple_2<
             crate::GlobalNamespace::OVRPlugin_Result,
@@ -232,22 +256,24 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::GlobalNamespace::OVRPlugin_SpaceComponentType,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    ), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, 2usize>(
-                        "ForComponentThrow",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::GlobalNamespace::OVRPlugin_SpaceComponentType,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        ), (), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, 2usize>(
                             "ForComponentThrow",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ForComponentThrow",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2 =
             unsafe { cordl_method_info.invoke_unchecked((), (_cordl_type, argName))? };
@@ -258,11 +284,12 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_SpaceComponentType),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
                         1usize,
                     >("ForComponentUnchecked")
@@ -272,7 +299,8 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ForComponentUnchecked", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2 =
             unsafe { cordl_method_info.invoke_unchecked((), (_cordl_type))? };
@@ -293,28 +321,32 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::Guid,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
-                        >,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::IEnumerable_1<crate::System::Guid>,
-                        >,
-                    ), crate::System::ValueTuple_2<
-                        crate::GlobalNamespace::OVRPlugin_Result,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    >, 3usize>("ForGroup")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ForGroup",
-                            3usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::System::Guid,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::IEnumerable_1<
+                                    crate::System::Guid,
+                                >,
+                            >,
+                        ), (), crate::System::ValueTuple_2<
+                            crate::GlobalNamespace::OVRPlugin_Result,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        >, 3usize>("ForGroup")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ForGroup",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::ValueTuple_2<
             crate::GlobalNamespace::OVRPlugin_Result,
@@ -332,25 +364,29 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::Guid,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::IEnumerable_1<crate::System::Guid>,
-                        >,
-                    ), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, 3usize>(
-                        "ForGroupThrow"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::System::Guid,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::IEnumerable_1<
+                                    crate::System::Guid,
+                                >,
+                            >,
+                        ), (), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, 3usize>(
                             "ForGroupThrow",
-                            3usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ForGroupThrow",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2 =
             unsafe { cordl_method_info.invoke_unchecked((), (groupUuid, argName, anchorIds))? };
@@ -363,22 +399,24 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::System::Guid,
-                        crate::GlobalNamespace::OVREnumerable_1<crate::System::Guid>,
-                    ), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, 2usize>(
-                        "ForGroupUnchecked",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::System::Guid,
+                            crate::GlobalNamespace::OVREnumerable_1<crate::System::Guid>,
+                        ), (), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, 2usize>(
                             "ForGroupUnchecked",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ForGroupUnchecked",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2 =
             unsafe { cordl_method_info.invoke_unchecked((), (groupUuid, anchorIds))? };
@@ -387,7 +425,7 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
     pub fn PostProcessQuery(
         query: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2>,
         result: crate::GlobalNamespace::OVRPlugin_Result,
-        why: quest_hook::libil2cpp::ByRefMut<
+        why: quest_hook::libil2cpp::ByRef<
             quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         >,
     ) -> quest_hook::libil2cpp::Result<
@@ -399,28 +437,30 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
-                        >,
-                        crate::GlobalNamespace::OVRPlugin_Result,
-                        quest_hook::libil2cpp::ByRefMut<
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
+                            >,
+                            crate::GlobalNamespace::OVRPlugin_Result,
+                            quest_hook::libil2cpp::ByRef<
+                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            >,
+                        ), (), crate::System::ValueTuple_2<
+                            crate::GlobalNamespace::OVRPlugin_Result,
                             quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        >,
-                    ), crate::System::ValueTuple_2<
-                        crate::GlobalNamespace::OVRPlugin_Result,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    >, 3usize>("PostProcessQuery")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "PostProcessQuery",
-                            3usize
-                        )
-                    })
+                        >, 3usize>("PostProcessQuery")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "PostProcessQuery",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::ValueTuple_2<
             crate::GlobalNamespace::OVRPlugin_Result,
@@ -429,52 +469,56 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
         Ok(__cordl_ret.into())
     }
     pub fn ToV1(
-        query2: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2>,
+        query2: quest_hook::libil2cpp::ByRef<crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2>,
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<
-                        crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
-                    >), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo, 1usize>(
-                        "ToV1"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToV1",
-                            1usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::ByRef<
+                            crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
+                        >), (), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo, 1usize>(
+                            "ToV1"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToV1",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo =
             unsafe { cordl_method_info.invoke_unchecked((), (query2))? };
         Ok(__cordl_ret.into())
     }
     pub fn ToV2(
-        query1: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo>,
+        query1: quest_hook::libil2cpp::ByRef<crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo>,
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<
-                        crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo,
-                    >), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, 1usize>(
-                        "ToV2"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToV2",
-                            1usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::ByRef<
+                            crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo,
+                        >), (), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, 1usize>(
+                            "ToV2"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToV2",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2 =
             unsafe { cordl_method_info.invoke_unchecked((), (query1))? };
@@ -482,12 +526,15 @@ impl crate::GlobalNamespace::OVRSpaceQuery {
     }
 }
 #[cfg(feature = "cordl_class_OVRSpaceQuery")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::OVRSpaceQuery {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::OVRSpaceQuery {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_OVRSpaceQuery")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::OVRSpaceQuery {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(feature = "cordl_class_OVRSpaceQuery+Options")]
@@ -514,6 +561,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::OVRSpaceQuer
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRSpaceQuery/Options";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "OVRSpaceQuery/Options")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OVRSpaceQuery/Options"))
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -540,6 +595,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::OVRSpace
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -549,6 +607,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::GlobalNamespace::OVRSpac
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -585,11 +646,11 @@ unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::OVRSpaceQu
 #[cfg(feature = "cordl_class_OVRSpaceQuery+Options")]
 unsafe impl quest_hook::libil2cpp::ThisArgument for crate::GlobalNamespace::OVRSpaceQuery_Options {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "OVRSpaceQuery+Options")]
@@ -600,20 +661,23 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo, 0usize>(
-                        "ToQueryInfo",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (),
+                        (),
+                        crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo,
+                        0usize,
+                    >("ToQueryInfo")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToQueryInfo",
-                            0usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ToQueryInfo", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -624,20 +688,23 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2, 0usize>(
-                        "ToQueryInfo2",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (),
+                        (),
+                        crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2,
+                        0usize,
+                    >("ToQueryInfo2")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToQueryInfo2",
-                            0usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ToQueryInfo2", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2 =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -650,19 +717,21 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::ByRefMut<u64>), bool, 1usize>(
-                        "TryQuerySpaces",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(quest_hook::libil2cpp::ByRefMut<u64>), (), bool, 1usize>(
                             "TryQuerySpaces",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryQuerySpaces",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (requestId))? };
         Ok(__cordl_ret.into())
@@ -677,25 +746,29 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::IEnumerable_1<crate::System::Guid>,
-                        >,
-                        crate::GlobalNamespace::OVRPlugin_SpaceComponentType,
-                        crate::System::Nullable_1<crate::System::Guid>,
-                    ), quest_hook::libil2cpp::Void, 3usize>(
-                        "ValidateSingleFilter"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ValidateSingleFilter",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::IEnumerable_1<
+                                    crate::System::Guid,
+                                >,
+                            >,
+                            crate::GlobalNamespace::OVRPlugin_SpaceComponentType,
+                            crate::System::Nullable_1<crate::System::Guid>,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(
+                            "ValidateSingleFilter"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ValidateSingleFilter",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked((), (uuidFilter, componentFilter, groupFilter))?
@@ -707,10 +780,11 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_SpaceQueryActionType> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         crate::GlobalNamespace::OVRPlugin_SpaceQueryActionType,
                         0usize,
@@ -721,7 +795,8 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "get_ActionType", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceQueryActionType =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -732,10 +807,11 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_SpaceComponentType> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         crate::GlobalNamespace::OVRPlugin_SpaceComponentType,
                         0usize,
@@ -746,7 +822,8 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "get_ComponentFilter", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceComponentType =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -757,20 +834,23 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
     ) -> quest_hook::libil2cpp::Result<crate::System::Nullable_1<crate::System::Guid>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::System::Nullable_1<crate::System::Guid>, 0usize>(
-                        "get_GroupFilter",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (),
+                        (),
+                        crate::System::Nullable_1<crate::System::Guid>,
+                        0usize,
+                    >("get_GroupFilter")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_GroupFilter",
-                            0usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "get_GroupFilter", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::Nullable_1<crate::System::Guid> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -781,20 +861,23 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRSpace_StorageLocation> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::GlobalNamespace::OVRSpace_StorageLocation, 0usize>(
-                        "get_Location",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (),
+                        (),
+                        crate::GlobalNamespace::OVRSpace_StorageLocation,
+                        0usize,
+                    >("get_Location")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_Location",
-                            0usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "get_Location", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRSpace_StorageLocation =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -804,17 +887,19 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), i32, 0usize>("get_MaxResults")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_MaxResults",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), i32, 0usize>("get_MaxResults")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_MaxResults",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -824,20 +909,23 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_SpaceQueryType> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::GlobalNamespace::OVRPlugin_SpaceQueryType, 0usize>(
-                        "get_QueryType",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (),
+                        (),
+                        crate::GlobalNamespace::OVRPlugin_SpaceQueryType,
+                        0usize,
+                    >("get_QueryType")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_QueryType",
-                            0usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "get_QueryType", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceQueryType =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -847,17 +935,19 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f64, 0usize>("get_Timeout")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_Timeout",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), f64, 0usize>("get_Timeout")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_Timeout",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f64 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -872,19 +962,21 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::System::Collections::Generic::IEnumerable_1<crate::System::Guid>,
-                    >, 0usize>("get_UuidFilter")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_UuidFilter",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Gc<
+                            crate::System::Collections::Generic::IEnumerable_1<crate::System::Guid>,
+                        >, 0usize>("get_UuidFilter")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_UuidFilter",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Collections::Generic::IEnumerable_1<crate::System::Guid>,
@@ -897,11 +989,12 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::GlobalNamespace::OVRPlugin_SpaceQueryActionType),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("set_ActionType")
@@ -911,7 +1004,8 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "set_ActionType", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -923,11 +1017,12 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::GlobalNamespace::OVRPlugin_SpaceComponentType),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("set_ComponentFilter")
@@ -937,7 +1032,8 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "set_ComponentFilter", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -949,11 +1045,12 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::System::Nullable_1<crate::System::Guid>),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("set_GroupFilter")
@@ -963,7 +1060,8 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "set_GroupFilter", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -975,11 +1073,12 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::GlobalNamespace::OVRSpace_StorageLocation),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("set_Location")
@@ -989,7 +1088,8 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "set_Location", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1002,17 +1102,21 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32), quest_hook::libil2cpp::Void, 1usize>("set_MaxResults")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32), (), quest_hook::libil2cpp::Void, 1usize>(
                             "set_MaxResults",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "set_MaxResults",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1024,11 +1128,12 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::GlobalNamespace::OVRPlugin_SpaceQueryType),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("set_QueryType")
@@ -1038,7 +1143,8 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "set_QueryType", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1051,17 +1157,21 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(f64), quest_hook::libil2cpp::Void, 1usize>("set_Timeout")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(f64), (), quest_hook::libil2cpp::Void, 1usize>(
                             "set_Timeout",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "set_Timeout",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1076,19 +1186,23 @@ impl crate::GlobalNamespace::OVRSpaceQuery_Options {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::Gc<
-                        crate::System::Collections::Generic::IEnumerable_1<crate::System::Guid>,
-                    >), quest_hook::libil2cpp::Void, 1usize>("set_UuidFilter")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "set_UuidFilter",
-                            1usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(quest_hook::libil2cpp::Gc<
+                            crate::System::Collections::Generic::IEnumerable_1<crate::System::Guid>,
+                        >), (), quest_hook::libil2cpp::Void, 1usize>(
+                            "set_UuidFilter"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "set_UuidFilter",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
@@ -1110,6 +1224,16 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::OVRSpaceQuer
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRSpaceQuery/QueryInfoUnion";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "OVRSpaceQuery/QueryInfoUnion")
+                .unwrap_or_else(|| {
+                    panic!("Class {}.{} not found", "", "OVRSpaceQuery/QueryInfoUnion")
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -1138,6 +1262,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -1149,6 +1276,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -1189,11 +1319,11 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
     for crate::GlobalNamespace::OVRSpaceQuery_QueryInfoUnion
 {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "OVRSpaceQuery+QueryInfoUnion")]

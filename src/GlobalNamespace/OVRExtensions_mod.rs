@@ -10,6 +10,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::OVRExtension
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRExtensions";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "OVRExtensions")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OVRExtensions"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -44,11 +52,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::OVR::OpenVR::HmdMatrix34_t> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Matrix4x4),
+                        (),
                         crate::OVR::OpenVR::HmdMatrix34_t,
                         1usize,
                     >("ConvertToHMDMatrix34")
@@ -58,7 +67,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertToHMDMatrix34", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::OVR::OpenVR::HmdMatrix34_t =
             unsafe { cordl_method_info.invoke_unchecked((), (m))? };
@@ -71,20 +81,24 @@ impl crate::GlobalNamespace::OVRExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Gradient>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Gradient>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("CopyFrom")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CopyFrom",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Gradient>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Gradient>,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "CopyFrom"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CopyFrom",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (gradient, otherGradient))? };
@@ -97,20 +111,22 @@ impl crate::GlobalNamespace::OVRExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Gradient>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Gradient>,
-                    ), bool, 2usize>("Equals")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Equals",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Gradient>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Gradient>,
+                        ), (), bool, 2usize>("Equals")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Equals",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked((), (gradient, otherGradient))? };
@@ -124,22 +140,24 @@ impl crate::GlobalNamespace::OVRExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    ), quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>, 2usize>(
-                        "FindChildRecursive",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        ), (), quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>, 2usize>(
                             "FindChildRecursive",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "FindChildRecursive",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform> =
             unsafe { cordl_method_info.invoke_unchecked((), (parent, name))? };
@@ -150,11 +168,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Color> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Colorf),
+                        (),
                         crate::UnityEngine::Color,
                         1usize,
                     >("FromColorf")
@@ -164,7 +183,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromColorf", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Color =
             unsafe { cordl_method_info.invoke_unchecked((), (c))? };
@@ -175,11 +195,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Quaternion> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Quatf),
+                        (),
                         crate::UnityEngine::Quaternion,
                         1usize,
                     >("FromFlippedXQuatf")
@@ -189,7 +210,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromFlippedXQuatf", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Quaternion =
             unsafe { cordl_method_info.invoke_unchecked((), (q))? };
@@ -200,11 +222,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Vector2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Vector2f),
+                        (),
                         crate::UnityEngine::Vector2,
                         1usize,
                     >("FromFlippedXVector2f")
@@ -214,7 +237,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromFlippedXVector2f", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Vector2 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -225,11 +249,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Vector3> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Vector3f),
+                        (),
                         crate::UnityEngine::Vector3,
                         1usize,
                     >("FromFlippedXVector3f")
@@ -239,7 +264,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromFlippedXVector3f", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Vector3 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -250,11 +276,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Quaternion> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Quatf),
+                        (),
                         crate::UnityEngine::Quaternion,
                         1usize,
                     >("FromFlippedZQuatf")
@@ -264,7 +291,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromFlippedZQuatf", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Quaternion =
             unsafe { cordl_method_info.invoke_unchecked((), (q))? };
@@ -275,11 +303,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Vector3> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Vector3f),
+                        (),
                         crate::UnityEngine::Vector3,
                         1usize,
                     >("FromFlippedZVector3f")
@@ -289,7 +318,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromFlippedZVector3f", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Vector3 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -303,21 +333,25 @@ impl crate::GlobalNamespace::OVRExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
-                        crate::GlobalNamespace::OVRPose,
-                        bool,
-                    ), quest_hook::libil2cpp::Void, 3usize>("FromOVRPose")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "FromOVRPose",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
+                            crate::GlobalNamespace::OVRPose,
+                            bool,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(
+                            "FromOVRPose"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "FromOVRPose",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (t, pose, isLocal))? };
@@ -328,11 +362,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Quaternion> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Quatf),
+                        (),
                         crate::UnityEngine::Quaternion,
                         1usize,
                     >("FromQuatf")
@@ -342,7 +377,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromQuatf", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Quaternion =
             unsafe { cordl_method_info.invoke_unchecked((), (q))? };
@@ -353,11 +389,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Vector3> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Size3f),
+                        (),
                         crate::UnityEngine::Vector3,
                         1usize,
                     >("FromSize3f")
@@ -367,7 +404,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromSize3f", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Vector3 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -378,11 +416,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Vector2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Sizef),
+                        (),
                         crate::UnityEngine::Vector2,
                         1usize,
                     >("FromSizef")
@@ -392,7 +431,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromSizef", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Vector2 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -403,11 +443,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Vector2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Vector2f),
+                        (),
                         crate::UnityEngine::Vector2,
                         1usize,
                     >("FromVector2f")
@@ -417,7 +458,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromVector2f", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Vector2 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -428,11 +470,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Vector3> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Vector3f),
+                        (),
                         crate::UnityEngine::Vector3,
                         1usize,
                     >("FromVector3f")
@@ -442,7 +485,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromVector3f", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Vector3 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -453,11 +497,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Vector4> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Vector4f),
+                        (),
                         crate::UnityEngine::Vector4,
                         1usize,
                     >("FromVector4f")
@@ -467,7 +512,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromVector4f", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Vector4 =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -478,11 +524,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_Colorf> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Color),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_Colorf,
                         1usize,
                     >("ToColorf")
@@ -492,7 +539,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToColorf", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_Colorf =
             unsafe { cordl_method_info.invoke_unchecked((), (c))? };
@@ -503,11 +551,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_Quatf> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Quaternion),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_Quatf,
                         1usize,
                     >("ToFlippedXQuatf")
@@ -517,7 +566,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToFlippedXQuatf", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_Quatf =
             unsafe { cordl_method_info.invoke_unchecked((), (q))? };
@@ -528,11 +578,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_Vector3f> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Vector3),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_Vector3f,
                         1usize,
                     >("ToFlippedXVector3f")
@@ -542,7 +593,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToFlippedXVector3f", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_Vector3f =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -553,11 +605,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_Quatf> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Quaternion),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_Quatf,
                         1usize,
                     >("ToFlippedZQuatf")
@@ -567,7 +620,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToFlippedZQuatf", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_Quatf =
             unsafe { cordl_method_info.invoke_unchecked((), (q))? };
@@ -578,11 +632,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_Vector3f> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Vector3),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_Vector3f,
                         1usize,
                     >("ToFlippedZVector3f")
@@ -592,7 +647,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToFlippedZVector3f", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_Vector3f =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -603,11 +659,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRTracker_Frustum> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Frustumf),
+                        (),
                         crate::GlobalNamespace::OVRTracker_Frustum,
                         1usize,
                     >("ToFrustum")
@@ -617,7 +674,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToFrustum", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRTracker_Frustum =
             unsafe { cordl_method_info.invoke_unchecked((), (f))? };
@@ -628,11 +686,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPose> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPose),
+                        (),
                         crate::GlobalNamespace::OVRPose,
                         1usize,
                     >("ToHeadSpacePose")
@@ -642,7 +701,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToHeadSpacePose", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPose =
             unsafe { cordl_method_info.invoke_unchecked((), (trackingSpacePose))? };
@@ -655,22 +715,24 @@ impl crate::GlobalNamespace::OVRExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                    ), crate::GlobalNamespace::OVRPose, 2usize>(
-                        "ToHeadSpacePose"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToHeadSpacePose",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
+                        ), (), crate::GlobalNamespace::OVRPose, 2usize>(
+                            "ToHeadSpacePose"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToHeadSpacePose",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPose =
             unsafe { cordl_method_info.invoke_unchecked((), (transform, camera))? };
@@ -690,22 +752,37 @@ impl crate::GlobalNamespace::OVRExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::IEnumerable_1<T>,
-                        >,
-                        crate::Unity::Collections::Allocator,
-                    ), crate::Unity::Collections::NativeArray_1<T>, 2usize>(
-                        "ToNativeArray"
-                    )
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::IEnumerable_1<T>,
+                            >,
+                            crate::Unity::Collections::Allocator,
+                        ), (T), crate::Unity::Collections::NativeArray_1<T>, 2usize>(
+                            "ToNativeArray",
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToNativeArray",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToNativeArray",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ToNativeArray"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ToNativeArray"
                         )
                     })
             });
@@ -726,19 +803,34 @@ impl crate::GlobalNamespace::OVRExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::Gc<
-                        crate::System::Collections::Generic::IEnumerable_1<T>,
-                    >), crate::GlobalNamespace::OVREnumerable_1<T>, 1usize>(
-                        "ToNonAlloc"
-                    )
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::Gc<
+                            crate::System::Collections::Generic::IEnumerable_1<T>,
+                        >), (T), crate::GlobalNamespace::OVREnumerable_1<T>, 1usize>(
+                            "ToNonAlloc"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToNonAlloc",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToNonAlloc",
-                            1usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ToNonAlloc"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ToNonAlloc"
                         )
                     })
             });
@@ -751,11 +843,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPose> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPlugin_Posef),
+                        (),
                         crate::GlobalNamespace::OVRPose,
                         1usize,
                     >("ToOVRPose")
@@ -765,7 +858,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToOVRPose", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPose =
             unsafe { cordl_method_info.invoke_unchecked((), (p))? };
@@ -778,20 +872,24 @@ impl crate::GlobalNamespace::OVRExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
-                        bool,
-                    ), crate::GlobalNamespace::OVRPose, 2usize>("ToOVRPose")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToOVRPose",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
+                            bool,
+                        ), (), crate::GlobalNamespace::OVRPose, 2usize>(
+                            "ToOVRPose"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToOVRPose",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPose =
             unsafe { cordl_method_info.invoke_unchecked((), (t, isLocal))? };
@@ -802,11 +900,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_Quatf> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Quaternion),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_Quatf,
                         1usize,
                     >("ToQuatf")
@@ -816,7 +915,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "ToQuatf",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_Quatf =
             unsafe { cordl_method_info.invoke_unchecked((), (q))? };
@@ -827,11 +927,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_Size3f> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Vector3),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_Size3f,
                         1usize,
                     >("ToSize3f")
@@ -841,7 +942,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToSize3f", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_Size3f =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -852,11 +954,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_Sizef> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Vector2),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_Sizef,
                         1usize,
                     >("ToSizef")
@@ -866,7 +969,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "ToSizef",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_Sizef =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -877,11 +981,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_SpaceStorageLocation> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRSpace_StorageLocation),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_SpaceStorageLocation,
                         1usize,
                     >("ToSpaceStorageLocation")
@@ -891,7 +996,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToSpaceStorageLocation", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_SpaceStorageLocation =
             unsafe { cordl_method_info.invoke_unchecked((), (storageLocation))? };
@@ -904,22 +1010,24 @@ impl crate::GlobalNamespace::OVRExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                    ), crate::GlobalNamespace::OVRPose, 2usize>(
-                        "ToTrackingSpacePose"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToTrackingSpacePose",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
+                        ), (), crate::GlobalNamespace::OVRPose, 2usize>(
+                            "ToTrackingSpacePose"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToTrackingSpacePose",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPose =
             unsafe { cordl_method_info.invoke_unchecked((), (transform, camera))? };
@@ -930,11 +1038,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_Vector2f> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Vector2),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_Vector2f,
                         1usize,
                     >("ToVector2f")
@@ -944,7 +1053,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToVector2f", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_Vector2f =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -955,11 +1065,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_Vector3f> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Vector3),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_Vector3f,
                         1usize,
                     >("ToVector3f")
@@ -969,7 +1080,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToVector3f", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_Vector3f =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -980,11 +1092,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPlugin_Vector4f> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Vector4),
+                        (),
                         crate::GlobalNamespace::OVRPlugin_Vector4f,
                         1usize,
                     >("ToVector4f")
@@ -994,7 +1107,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToVector4f", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPlugin_Vector4f =
             unsafe { cordl_method_info.invoke_unchecked((), (v))? };
@@ -1007,22 +1121,24 @@ impl crate::GlobalNamespace::OVRExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::GlobalNamespace::OVRPose,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                    ), crate::GlobalNamespace::OVRPose, 2usize>(
-                        "ToWorldSpacePose"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ToWorldSpacePose",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::GlobalNamespace::OVRPose,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
+                        ), (), crate::GlobalNamespace::OVRPose, 2usize>(
+                            "ToWorldSpacePose"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ToWorldSpacePose",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPose =
             unsafe { cordl_method_info.invoke_unchecked((), (trackingSpacePose, mainCamera))? };
@@ -1033,11 +1149,12 @@ impl crate::GlobalNamespace::OVRExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRPose> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::OVRPose),
+                        (),
                         crate::GlobalNamespace::OVRPose,
                         1usize,
                     >("ToWorldSpacePose")
@@ -1047,7 +1164,8 @@ impl crate::GlobalNamespace::OVRExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ToWorldSpacePose", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OVRPose =
             unsafe { cordl_method_info.invoke_unchecked((), (trackingSpacePose))? };
@@ -1055,11 +1173,14 @@ impl crate::GlobalNamespace::OVRExtensions {
     }
 }
 #[cfg(feature = "cordl_class_OVRExtensions")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::OVRExtensions {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::OVRExtensions {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_OVRExtensions")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::OVRExtensions {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

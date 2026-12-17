@@ -6,12 +6,28 @@ pub struct NotEqualInstruction_NotEqualChar {
 }
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualChar")]
 unsafe impl quest_hook::libil2cpp::Type
-    for crate::GlobalNamespace::NotEqualInstruction_NotEqualChar
+    for crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualChar
 {
     type Held<'a> = ::std::option::Option<&'a mut Self>;
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "System.Linq.Expressions.Interpreter";
     const CLASS_NAME: &'static str = "NotEqualInstruction/NotEqualChar";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "System.Linq.Expressions.Interpreter",
+                "NotEqualInstruction/NotEqualChar",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "System.Linq.Expressions.Interpreter", "NotEqualInstruction/NotEqualChar"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -27,25 +43,37 @@ unsafe impl quest_hook::libil2cpp::Type
     }
 }
 #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualChar")]
-impl std::ops::Deref for crate::GlobalNamespace::NotEqualInstruction_NotEqualChar {
+impl std::ops::Deref for crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualChar {
     type Target = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction;
     fn deref(&self) -> &<Self as std::ops::Deref>::Target {
         unsafe { &self.__cordl_parent }
     }
 }
 #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualChar")]
-impl std::ops::DerefMut for crate::GlobalNamespace::NotEqualInstruction_NotEqualChar {
+impl std::ops::DerefMut for crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualChar {
     fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
         unsafe { &mut self.__cordl_parent }
     }
 }
 #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualChar")]
-impl crate::GlobalNamespace::NotEqualInstruction_NotEqualChar {
+impl crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualChar {
     pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(), (), (), 0usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
     }
     pub fn Run(
@@ -54,23 +82,12 @@ impl crate::GlobalNamespace::NotEqualInstruction_NotEqualChar {
             crate::System::Linq::Expressions::Interpreter::InterpretedFrame,
         >,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::Gc<
-                        crate::System::Linq::Expressions::Interpreter::InterpretedFrame,
-                    >), i32, 1usize>("Run")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Run",
-                            1usize
-                        )
-                    })
-            });
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 8u16)
+            .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 8u16, "Run"));
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, (frame))? };
         Ok(__cordl_ret.into())
     }
@@ -78,17 +95,19 @@ impl crate::GlobalNamespace::NotEqualInstruction_NotEqualChar {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -96,13 +115,18 @@ impl crate::GlobalNamespace::NotEqualInstruction_NotEqualChar {
     }
 }
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualChar")]
-impl quest_hook::libil2cpp::ObjectType
-    for crate::GlobalNamespace::NotEqualInstruction_NotEqualChar
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualChar
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualChar")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualChar
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

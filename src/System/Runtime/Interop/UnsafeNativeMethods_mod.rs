@@ -10,6 +10,22 @@ unsafe impl quest_hook::libil2cpp::Type for crate::System::Runtime::Interop::Uns
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "System.Runtime.Interop";
     const CLASS_NAME: &'static str = "UnsafeNativeMethods";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "System.Runtime.Interop",
+                "UnsafeNativeMethods",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "System.Runtime.Interop", "UnsafeNativeMethods"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -45,56 +61,60 @@ impl crate::System::Runtime::Interop::UnsafeNativeMethods {
     #[cfg(feature = "System+Runtime+Interop+UnsafeNativeMethods+EventData")]
     pub type EventData = crate::System::Runtime::Interop::UnsafeNativeMethods_EventData;
     pub fn EventActivityIdControl(
-        ControlCode: quest_hook::libil2cpp::ByRef<i32>,
+        ControlCode: i32,
         ActivityId: quest_hook::libil2cpp::ByRefMut<crate::System::Guid>,
     ) -> quest_hook::libil2cpp::Result<u32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRef<i32>,
-                        quest_hook::libil2cpp::ByRefMut<crate::System::Guid>,
-                    ), u32, 2usize>("EventActivityIdControl")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (i32, quest_hook::libil2cpp::ByRefMut<crate::System::Guid>),
+                        (),
+                        u32,
+                        2usize,
+                    >("EventActivityIdControl")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "EventActivityIdControl",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "EventActivityIdControl", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: u32 =
             unsafe { cordl_method_info.invoke_unchecked((), (ControlCode, ActivityId))? };
         Ok(__cordl_ret.into())
     }
     pub fn EventEnabled(
-        registrationHandle: quest_hook::libil2cpp::ByRef<i64>,
-        eventDescriptor: quest_hook::libil2cpp::ByRefMut<
+        registrationHandle: i64,
+        eventDescriptor: quest_hook::libil2cpp::ByRef<
             crate::System::Runtime::Diagnostics::EventDescriptor,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRef<i64>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::System::Runtime::Diagnostics::EventDescriptor,
-                        >,
-                    ), bool, 2usize>("EventEnabled")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "EventEnabled",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            i64,
+                            quest_hook::libil2cpp::ByRef<
+                                crate::System::Runtime::Diagnostics::EventDescriptor,
+                            >,
+                        ), (), bool, 2usize>("EventEnabled")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "EventEnabled",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked((), (registrationHandle, eventDescriptor))?
@@ -102,37 +122,30 @@ impl crate::System::Runtime::Interop::UnsafeNativeMethods {
         Ok(__cordl_ret.into())
     }
     pub fn EventRegister(
-        providerId: quest_hook::libil2cpp::ByRefMut<crate::System::Guid>,
-        enableCallback: quest_hook::libil2cpp::ByRef<
-            quest_hook::libil2cpp::Gc<
-                crate::System::Runtime::Interop::UnsafeNativeMethods_EtwEnableCallback,
-            >,
+        providerId: quest_hook::libil2cpp::ByRef<crate::System::Guid>,
+        enableCallback: quest_hook::libil2cpp::Gc<
+            crate::System::Runtime::Interop::UnsafeNativeMethods_EtwEnableCallback,
         >,
-        callbackContext: quest_hook::libil2cpp::ByRef<
-            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-        >,
+        callbackContext: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
         registrationHandle: quest_hook::libil2cpp::ByRefMut<i64>,
     ) -> quest_hook::libil2cpp::Result<u32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
-                            quest_hook::libil2cpp::ByRefMut<crate::System::Guid>,
-                            quest_hook::libil2cpp::ByRef<
-                                quest_hook::libil2cpp::Gc<
-                                    crate::System::Runtime::Interop::UnsafeNativeMethods_EtwEnableCallback,
-                                >,
+                            quest_hook::libil2cpp::ByRef<crate::System::Guid>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Runtime::Interop::UnsafeNativeMethods_EtwEnableCallback,
                             >,
-                            quest_hook::libil2cpp::ByRef<
-                                quest_hook::libil2cpp::Gc<
-                                    quest_hook::libil2cpp::Il2CppObject,
-                                >,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppObject,
                             >,
                             quest_hook::libil2cpp::ByRefMut<i64>,
                         ),
+                        (),
                         u32,
                         4usize,
                     >("EventRegister")
@@ -142,7 +155,8 @@ impl crate::System::Runtime::Interop::UnsafeNativeMethods {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "EventRegister", 4usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: u32 = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -157,63 +171,59 @@ impl crate::System::Runtime::Interop::UnsafeNativeMethods {
         };
         Ok(__cordl_ret.into())
     }
-    pub fn EventUnregister(
-        registrationHandle: quest_hook::libil2cpp::ByRef<i64>,
-    ) -> quest_hook::libil2cpp::Result<u32> {
+    pub fn EventUnregister(registrationHandle: i64) -> quest_hook::libil2cpp::Result<u32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRef<i64>), u32, 1usize>(
-                        "EventUnregister",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "EventUnregister",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(i64), (), u32, 1usize>("EventUnregister")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "EventUnregister",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: u32 =
             unsafe { cordl_method_info.invoke_unchecked((), (registrationHandle))? };
         Ok(__cordl_ret.into())
     }
     pub fn EventWrite(
-        registrationHandle: quest_hook::libil2cpp::ByRef<i64>,
-        eventDescriptor: quest_hook::libil2cpp::ByRefMut<
+        registrationHandle: i64,
+        eventDescriptor: quest_hook::libil2cpp::ByRef<
             crate::System::Runtime::Diagnostics::EventDescriptor,
         >,
-        userDataCount: quest_hook::libil2cpp::ByRef<u32>,
-        userData: quest_hook::libil2cpp::ByRef<
-            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-        >,
+        userDataCount: u32,
+        userData: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
     ) -> quest_hook::libil2cpp::Result<u32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRef<i64>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::System::Runtime::Diagnostics::EventDescriptor,
-                        >,
-                        quest_hook::libil2cpp::ByRef<u32>,
-                        quest_hook::libil2cpp::ByRef<
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            i64,
+                            quest_hook::libil2cpp::ByRef<
+                                crate::System::Runtime::Diagnostics::EventDescriptor,
+                            >,
+                            u32,
                             quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
-                    ), u32, 4usize>("EventWrite")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "EventWrite",
-                            4usize
-                        )
-                    })
+                        ), (), u32, 4usize>("EventWrite")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "EventWrite",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: u32 = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -232,22 +242,24 @@ impl crate::System::Runtime::Interop::UnsafeNativeMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                    ), quest_hook::libil2cpp::Gc<
-                        crate::System::Runtime::Interop::SafeEventLogWriteHandle,
-                    >, 2usize>("RegisterEventSource")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "RegisterEventSource",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                        ), (), quest_hook::libil2cpp::Gc<
+                            crate::System::Runtime::Interop::SafeEventLogWriteHandle,
+                        >, 2usize>("RegisterEventSource")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "RegisterEventSource",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Runtime::Interop::SafeEventLogWriteHandle,
@@ -268,29 +280,31 @@ impl crate::System::Runtime::Interop::UnsafeNativeMethods {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Runtime::InteropServices::SafeHandle,
-                        >,
-                        u16,
-                        u16,
-                        u32,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-                        u16,
-                        u32,
-                        crate::System::Runtime::InteropServices::HandleRef,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-                    ), bool, 9usize>("ReportEvent")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ReportEvent",
-                            9usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Runtime::InteropServices::SafeHandle,
+                            >,
+                            u16,
+                            u16,
+                            u32,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
+                            u16,
+                            u32,
+                            crate::System::Runtime::InteropServices::HandleRef,
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
+                        ), (), bool, 9usize>("ReportEvent")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ReportEvent",
+                                9usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -312,12 +326,19 @@ impl crate::System::Runtime::Interop::UnsafeNativeMethods {
     }
 }
 #[cfg(feature = "cordl_class_System+Runtime+Interop+UnsafeNativeMethods")]
-impl quest_hook::libil2cpp::ObjectType for crate::System::Runtime::Interop::UnsafeNativeMethods {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::System::Runtime::Interop::UnsafeNativeMethods
+{
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_System+Runtime+Interop+UnsafeNativeMethods")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::System::Runtime::Interop::UnsafeNativeMethods
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(feature = "cordl_class_System+Runtime+Interop+UnsafeNativeMethods+EtwEnableCallback")]
@@ -334,6 +355,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "System.Runtime.Interop";
     const CLASS_NAME: &'static str = "UnsafeNativeMethods/EtwEnableCallback";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "System.Runtime.Interop",
+                "UnsafeNativeMethods/EtwEnableCallback",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "System.Runtime.Interop", "UnsafeNativeMethods/EtwEnableCallback"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -365,45 +402,20 @@ impl std::ops::DerefMut for crate::System::Runtime::Interop::UnsafeNativeMethods
 impl crate::System::Runtime::Interop::UnsafeNativeMethods_EtwEnableCallback {
     pub fn Invoke(
         &mut self,
-        sourceId: quest_hook::libil2cpp::ByRefMut<crate::System::Guid>,
-        isEnabled: quest_hook::libil2cpp::ByRef<i32>,
-        level: quest_hook::libil2cpp::ByRef<u8>,
-        matchAnyKeywords: quest_hook::libil2cpp::ByRef<i64>,
-        matchAllKeywords: quest_hook::libil2cpp::ByRef<i64>,
-        filterData: quest_hook::libil2cpp::ByRef<
-            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-        >,
-        callbackContext: quest_hook::libil2cpp::ByRef<
-            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-        >,
+        sourceId: quest_hook::libil2cpp::ByRef<crate::System::Guid>,
+        isEnabled: i32,
+        level: u8,
+        matchAnyKeywords: i64,
+        matchAllKeywords: i64,
+        filterData: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+        callbackContext: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::System::Guid>,
-                        quest_hook::libil2cpp::ByRef<i32>,
-                        quest_hook::libil2cpp::ByRef<u8>,
-                        quest_hook::libil2cpp::ByRef<i64>,
-                        quest_hook::libil2cpp::ByRef<i64>,
-                        quest_hook::libil2cpp::ByRef<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
-                        quest_hook::libil2cpp::ByRef<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 7usize>("Invoke")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Invoke",
-                            7usize
-                        )
-                    })
-            });
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 13u16)
+            .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 13u16, "Invoke"));
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
                 self,
@@ -426,8 +438,23 @@ impl crate::System::Runtime::Interop::UnsafeNativeMethods_EtwEnableCallback {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (object, method))?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(
+                    quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                    crate::System::IntPtr,
+                ), (), (), 2usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (object, method))? };
         Ok(__cordl_object.into())
     }
     pub fn _ctor(
@@ -438,20 +465,22 @@ impl crate::System::Runtime::Interop::UnsafeNativeMethods_EtwEnableCallback {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        crate::System::IntPtr,
-                    ), quest_hook::libil2cpp::Void, 2usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            crate::System::IntPtr,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (object, method))? };
@@ -459,14 +488,19 @@ impl crate::System::Runtime::Interop::UnsafeNativeMethods_EtwEnableCallback {
     }
 }
 #[cfg(feature = "cordl_class_System+Runtime+Interop+UnsafeNativeMethods+EtwEnableCallback")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::System::Runtime::Interop::UnsafeNativeMethods_EtwEnableCallback
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_System+Runtime+Interop+UnsafeNativeMethods+EtwEnableCallback")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::System::Runtime::Interop::UnsafeNativeMethods_EtwEnableCallback
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(feature = "cordl_class_System+Runtime+Interop+UnsafeNativeMethods+EventData")]
@@ -486,6 +520,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "System.Runtime.Interop";
     const CLASS_NAME: &'static str = "UnsafeNativeMethods/EventData";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "System.Runtime.Interop",
+                "UnsafeNativeMethods/EventData",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "System.Runtime.Interop", "UnsafeNativeMethods/EventData"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -514,6 +564,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -525,6 +578,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -567,11 +623,11 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
     for crate::System::Runtime::Interop::UnsafeNativeMethods_EventData
 {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "System+Runtime+Interop+UnsafeNativeMethods+EventData")]

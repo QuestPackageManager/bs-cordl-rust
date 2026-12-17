@@ -23,10 +23,25 @@ unsafe impl<K: quest_hook::libil2cpp::Type, V: quest_hook::libil2cpp::Type>
                 "System.Collections.Generic",
                 "DictionaryDebugView`2",
             )
-            .unwrap()
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "System.Collections.Generic", "DictionaryDebugView`2"
+                )
+            })
             .make_generic::<(K, V)>()
-            .unwrap()
-            .unwrap()
+            .unwrap_or_else(|e| {
+                panic!(
+                    "failed to instantiate generic class {}.{}: {e:?}",
+                    "System.Collections.Generic", "DictionaryDebugView`2"
+                )
+            })
+            .unwrap_or_else(|| {
+                panic!(
+                    "generic class instantiation returned no class for {}.{}",
+                    "System.Collections.Generic", "DictionaryDebugView`2"
+                )
+            })
         })
     }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -67,13 +82,19 @@ impl<K: quest_hook::libil2cpp::Type, V: quest_hook::libil2cpp::Type>
 }
 #[cfg(feature = "cordl_class_System+Collections+Generic+DictionaryDebugView_2")]
 impl<K: quest_hook::libil2cpp::Type, V: quest_hook::libil2cpp::Type>
-    quest_hook::libil2cpp::ObjectType
+    AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::System::Collections::Generic::DictionaryDebugView_2<K, V>
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_System+Collections+Generic+DictionaryDebugView_2")]
+impl<K: quest_hook::libil2cpp::Type, V: quest_hook::libil2cpp::Type>
+    AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::System::Collections::Generic::DictionaryDebugView_2<K, V>
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

@@ -12,6 +12,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Meta.XR.MultiplayerBlocks.Shared";
     const CLASS_NAME: &'static str = "PlatformInit";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "Meta.XR.MultiplayerBlocks.Shared",
+                "PlatformInit",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "Meta.XR.MultiplayerBlocks.Shared", "PlatformInit"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -49,23 +65,25 @@ impl crate::Meta::XR::MultiplayerBlocks::Shared::PlatformInit {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::Gc<
-                        crate::System::Action_1<
-                            crate::Meta::XR::MultiplayerBlocks::Shared::PlatformInfo,
-                        >,
-                    >), quest_hook::libil2cpp::Void, 1usize>(
-                        "GetEntitlementInformation"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetEntitlementInformation",
-                            1usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::Gc<
+                            crate::System::Action_1<
+                                crate::Meta::XR::MultiplayerBlocks::Shared::PlatformInfo,
+                            >,
+                        >), (), quest_hook::libil2cpp::Void, 1usize>(
+                            "GetEntitlementInformation"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetEntitlementInformation",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (callback))? };
@@ -76,10 +94,11 @@ impl crate::Meta::XR::MultiplayerBlocks::Shared::PlatformInit {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
+                        (),
                         (),
                         crate::Meta::XR::MultiplayerBlocks::Shared::BBPlatformInitStatus,
                         0usize,
@@ -90,7 +109,8 @@ impl crate::Meta::XR::MultiplayerBlocks::Shared::PlatformInit {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "get_status", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Meta::XR::MultiplayerBlocks::Shared::BBPlatformInitStatus =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
@@ -101,11 +121,12 @@ impl crate::Meta::XR::MultiplayerBlocks::Shared::PlatformInit {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Meta::XR::MultiplayerBlocks::Shared::BBPlatformInitStatus),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("set_status")
@@ -115,7 +136,8 @@ impl crate::Meta::XR::MultiplayerBlocks::Shared::PlatformInit {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "set_status", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -123,13 +145,18 @@ impl crate::Meta::XR::MultiplayerBlocks::Shared::PlatformInit {
     }
 }
 #[cfg(feature = "cordl_class_Meta+XR+MultiplayerBlocks+Shared+PlatformInit")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::Meta::XR::MultiplayerBlocks::Shared::PlatformInit
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Meta+XR+MultiplayerBlocks+Shared+PlatformInit")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Meta::XR::MultiplayerBlocks::Shared::PlatformInit
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

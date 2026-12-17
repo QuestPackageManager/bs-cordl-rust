@@ -831,12 +831,6 @@ pub use NameTransformScopeConcreteIdArgConditionCopyNonLazyBinder_mod::*;
 // class NoReflectionBakingAttribute_mod; export all
 mod NoReflectionBakingAttribute_mod;
 pub use NoReflectionBakingAttribute_mod::*;
-// class NoTransitionContext_mod; export all
-mod NoTransitionContext_mod;
-pub use NoTransitionContext_mod::*;
-// class NoTransitionInstaller_mod; export all
-mod NoTransitionInstaller_mod;
-pub use NoTransitionInstaller_mod::*;
 // class NonLazyBinder_mod; export all
 mod NonLazyBinder_mod;
 pub use NonLazyBinder_mod::*;

@@ -10,6 +10,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::RankModel {
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "RankModel";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "RankModel")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "RankModel"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -41,7 +49,36 @@ impl std::ops::DerefMut for crate::GlobalNamespace::RankModel {
 impl crate::GlobalNamespace::RankModel {
     #[cfg(feature = "RankModel+Rank")]
     pub type Rank = crate::GlobalNamespace::RankModel_Rank;
-    pub fn GetRankForScore(
+    pub fn GetRankForScore_ByRef0(
+        score: quest_hook::libil2cpp::ByRef<crate::GlobalNamespace::LevelScore>,
+    ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::RankModel_Rank> {
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::ByRef<
+                            crate::GlobalNamespace::LevelScore,
+                        >),
+                        (),
+                        crate::GlobalNamespace::RankModel_Rank,
+                        1usize,
+                    >("GetRankForScore")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "GetRankForScore", 1usize
+                        )
+                    });
+                __cordl_base_method
+            });
+        let __cordl_ret: crate::GlobalNamespace::RankModel_Rank =
+            unsafe { cordl_method_info.invoke_unchecked((), (score))? };
+        Ok(__cordl_ret.into())
+    }
+    pub fn GetRankForScore_i32_i32_i32_i32_1(
         multipliedScore: i32,
         modifiedScore: i32,
         maxMultipliedScore: i32,
@@ -49,11 +86,12 @@ impl crate::GlobalNamespace::RankModel {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::RankModel_Rank> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, i32, i32, i32),
+                        (),
                         crate::GlobalNamespace::RankModel_Rank,
                         4usize,
                     >("GetRankForScore")
@@ -63,7 +101,8 @@ impl crate::GlobalNamespace::RankModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetRankForScore", 4usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::RankModel_Rank = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -84,11 +123,12 @@ impl crate::GlobalNamespace::RankModel {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::RankModel_Rank),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("GetRankName")
@@ -98,7 +138,8 @@ impl crate::GlobalNamespace::RankModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetRankName", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (rank))? };
@@ -106,12 +147,15 @@ impl crate::GlobalNamespace::RankModel {
     }
 }
 #[cfg(feature = "cordl_class_RankModel")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::RankModel {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::RankModel {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_RankModel")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::RankModel {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(feature = "cordl_class_RankModel+Rank")]
@@ -139,6 +183,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::RankModel_Ra
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "RankModel/Rank";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "RankModel/Rank")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "RankModel/Rank"))
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -165,6 +217,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::RankMode
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -174,6 +229,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::GlobalNamespace::RankMod
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual

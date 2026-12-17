@@ -10,6 +10,22 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Unity::Collections::NativeFix
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Unity.Collections";
     const CLASS_NAME: &'static str = "NativeFixedLengthAttribute";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "Unity.Collections",
+                "NativeFixedLengthAttribute",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "Unity.Collections", "NativeFixedLengthAttribute"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -40,11 +56,18 @@ impl std::ops::DerefMut for crate::Unity::Collections::NativeFixedLengthAttribut
 #[cfg(feature = "Unity+Collections+NativeFixedLengthAttribute")]
 impl crate::Unity::Collections::NativeFixedLengthAttribute {}
 #[cfg(feature = "cordl_class_Unity+Collections+NativeFixedLengthAttribute")]
-impl quest_hook::libil2cpp::ObjectType for crate::Unity::Collections::NativeFixedLengthAttribute {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Unity::Collections::NativeFixedLengthAttribute
+{
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Unity+Collections+NativeFixedLengthAttribute")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Unity::Collections::NativeFixedLengthAttribute
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

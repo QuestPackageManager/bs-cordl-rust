@@ -14,6 +14,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::System::Reflection::Emit::Loc
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "System.Reflection.Emit";
     const CLASS_NAME: &'static str = "LocalBuilder";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("System.Reflection.Emit", "LocalBuilder")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "System.Reflection.Emit", "LocalBuilder"
+                    )
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -44,11 +57,14 @@ impl std::ops::DerefMut for crate::System::Reflection::Emit::LocalBuilder {
 #[cfg(feature = "System+Reflection+Emit+LocalBuilder")]
 impl crate::System::Reflection::Emit::LocalBuilder {}
 #[cfg(feature = "cordl_class_System+Reflection+Emit+LocalBuilder")]
-impl quest_hook::libil2cpp::ObjectType for crate::System::Reflection::Emit::LocalBuilder {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::System::Reflection::Emit::LocalBuilder {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_System+Reflection+Emit+LocalBuilder")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::System::Reflection::Emit::LocalBuilder {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

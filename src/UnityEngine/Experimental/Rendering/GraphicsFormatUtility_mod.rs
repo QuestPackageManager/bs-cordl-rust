@@ -12,6 +12,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "UnityEngine.Experimental.Rendering";
     const CLASS_NAME: &'static str = "GraphicsFormatUtility";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.Experimental.Rendering",
+                "GraphicsFormatUtility",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.Experimental.Rendering", "GraphicsFormatUtility"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -46,11 +62,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         bool,
                         1usize,
                     >("CanDecompressFormat")
@@ -60,7 +77,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CanDecompressFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -72,20 +90,22 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
-                        bool,
-                    ), bool, 2usize>("CanDecompressFormat")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "CanDecompressFormat",
-                            2usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
+                            bool,
+                        ), (), bool, 2usize>("CanDecompressFormat")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CanDecompressFormat",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked((), (format, wholeImage))? };
@@ -96,11 +116,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<u32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         u32,
                         1usize,
                     >("GetAlphaComponentCount")
@@ -110,7 +131,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetAlphaComponentCount", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: u32 = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -120,11 +142,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<u32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         u32,
                         1usize,
                     >("GetBlockSize")
@@ -134,7 +157,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetBlockSize", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: u32 = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -144,11 +168,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<u32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         u32,
                         1usize,
                     >("GetComponentCount")
@@ -158,7 +183,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetComponentCount", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: u32 = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -168,11 +194,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<i32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         i32,
                         1usize,
                     >("GetDepthBits")
@@ -182,7 +209,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetDepthBits", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -193,11 +221,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32),
+                        (),
                         crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
                         1usize,
                     >("GetDepthStencilFormatFromBitsLegacy_Native")
@@ -207,7 +236,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetDepthStencilFormatFromBitsLegacy_Native", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Experimental::Rendering::GraphicsFormat =
             unsafe { cordl_method_info.invoke_unchecked((), (minimumDepthBits))? };
@@ -219,11 +249,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32),
+                        (),
                         crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
                         1usize,
                     >("GetDepthStencilFormat")
@@ -233,7 +264,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetDepthStencilFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Experimental::Rendering::GraphicsFormat =
             unsafe { cordl_method_info.invoke_unchecked((), (depthBits))? };
@@ -246,11 +278,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (i32, i32),
+                        (),
                         crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
                         2usize,
                     >("GetDepthStencilFormat")
@@ -260,7 +293,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetDepthStencilFormat", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Experimental::Rendering::GraphicsFormat = unsafe {
             cordl_method_info.invoke_unchecked((), (minimumDepthBits, minimumStencilBits))?
@@ -273,11 +307,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<crate::UnityEngine::Texture>),
+                        (),
                         crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
                         1usize,
                     >("GetFormat")
@@ -287,7 +322,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Experimental::Rendering::GraphicsFormat =
             unsafe { cordl_method_info.invoke_unchecked((), (texture))? };
@@ -299,11 +335,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("GetFormatString")
@@ -313,7 +350,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetFormatString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (format))? };
@@ -326,24 +364,26 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Bindings::ManagedSpanWrapper,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 2usize>(
-                        "GetFormatString_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetFormatString_Injected",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Bindings::ManagedSpanWrapper,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "GetFormatString_Injected"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetFormatString_Injected",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (format, ret))? };
@@ -355,11 +395,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::System::IntPtr),
+                        (),
                         crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
                         1usize,
                     >("GetFormat_Injected")
@@ -369,7 +410,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetFormat_Injected", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Experimental::Rendering::GraphicsFormat =
             unsafe { cordl_method_info.invoke_unchecked((), (texture))? };
@@ -382,11 +424,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::RenderTextureFormat, bool),
+                        (),
                         crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
                         2usize,
                     >("GetGraphicsFormat_Native_RenderTextureFormat")
@@ -396,7 +439,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetGraphicsFormat_Native_RenderTextureFormat", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Experimental::Rendering::GraphicsFormat =
             unsafe { cordl_method_info.invoke_unchecked((), (format, isSRGB))? };
@@ -409,11 +453,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::TextureFormat, bool),
+                        (),
                         crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
                         2usize,
                     >("GetGraphicsFormat_Native_TextureFormat")
@@ -423,7 +468,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetGraphicsFormat_Native_TextureFormat", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Experimental::Rendering::GraphicsFormat =
             unsafe { cordl_method_info.invoke_unchecked((), (format, isSRGB))? };
@@ -437,22 +483,24 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::RenderTextureFormat,
-                        crate::UnityEngine::RenderTextureReadWrite,
-                    ), crate::UnityEngine::Experimental::Rendering::GraphicsFormat, 2usize>(
-                        "GetGraphicsFormat",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::UnityEngine::RenderTextureFormat,
+                            crate::UnityEngine::RenderTextureReadWrite,
+                        ), (), crate::UnityEngine::Experimental::Rendering::GraphicsFormat, 2usize>(
                             "GetGraphicsFormat",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetGraphicsFormat",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Experimental::Rendering::GraphicsFormat =
             unsafe { cordl_method_info.invoke_unchecked((), (format, readWrite))? };
@@ -465,11 +513,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::RenderTextureFormat, bool),
+                        (),
                         crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
                         2usize,
                     >("GetGraphicsFormat")
@@ -479,7 +528,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetGraphicsFormat", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Experimental::Rendering::GraphicsFormat =
             unsafe { cordl_method_info.invoke_unchecked((), (format, isSRGB))? };
@@ -492,11 +542,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::TextureFormat, bool),
+                        (),
                         crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
                         2usize,
                     >("GetGraphicsFormat")
@@ -506,7 +557,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetGraphicsFormat", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Experimental::Rendering::GraphicsFormat =
             unsafe { cordl_method_info.invoke_unchecked((), (format, isSRGB))? };
@@ -518,11 +570,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
                         1usize,
                     >("GetLinearFormat")
@@ -532,7 +585,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetLinearFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Experimental::Rendering::GraphicsFormat =
             unsafe { cordl_method_info.invoke_unchecked((), (format))? };
@@ -543,11 +597,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::RenderTextureFormat> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         crate::UnityEngine::RenderTextureFormat,
                         1usize,
                     >("GetRenderTextureFormat")
@@ -557,7 +612,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetRenderTextureFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::RenderTextureFormat =
             unsafe { cordl_method_info.invoke_unchecked((), (format))? };
@@ -569,11 +625,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         crate::UnityEngine::Experimental::Rendering::GraphicsFormat,
                         1usize,
                     >("GetSRGBFormat")
@@ -583,7 +640,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetSRGBFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Experimental::Rendering::GraphicsFormat =
             unsafe { cordl_method_info.invoke_unchecked((), (format))? };
@@ -594,11 +652,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::FormatSwizzle> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         crate::UnityEngine::Rendering::FormatSwizzle,
                         1usize,
                     >("GetSwizzleA")
@@ -608,7 +667,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetSwizzleA", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Rendering::FormatSwizzle =
             unsafe { cordl_method_info.invoke_unchecked((), (format))? };
@@ -619,11 +679,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::FormatSwizzle> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         crate::UnityEngine::Rendering::FormatSwizzle,
                         1usize,
                     >("GetSwizzleB")
@@ -633,7 +694,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetSwizzleB", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Rendering::FormatSwizzle =
             unsafe { cordl_method_info.invoke_unchecked((), (format))? };
@@ -644,11 +706,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::FormatSwizzle> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         crate::UnityEngine::Rendering::FormatSwizzle,
                         1usize,
                     >("GetSwizzleG")
@@ -658,7 +721,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetSwizzleG", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Rendering::FormatSwizzle =
             unsafe { cordl_method_info.invoke_unchecked((), (format))? };
@@ -669,11 +733,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::FormatSwizzle> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         crate::UnityEngine::Rendering::FormatSwizzle,
                         1usize,
                     >("GetSwizzleR")
@@ -683,7 +748,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetSwizzleR", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Rendering::FormatSwizzle =
             unsafe { cordl_method_info.invoke_unchecked((), (format))? };
@@ -694,11 +760,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         bool,
                         1usize,
                     >("HasAlphaChannel")
@@ -708,7 +775,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "HasAlphaChannel", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -718,11 +786,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         bool,
                         1usize,
                     >("IsAlphaOnlyFormat")
@@ -732,7 +801,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "IsAlphaOnlyFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -742,20 +812,23 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(crate::UnityEngine::TextureFormat), bool, 1usize>(
-                        "IsCompressedFormat",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (crate::UnityEngine::TextureFormat),
+                        (),
+                        bool,
+                        1usize,
+                    >("IsCompressedFormat")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IsCompressedFormat",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IsCompressedFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -765,20 +838,23 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(crate::UnityEngine::TextureFormat), bool, 1usize>(
-                        "IsCompressedFormat_Native_TextureFormat",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (crate::UnityEngine::TextureFormat),
+                        (),
+                        bool,
+                        1usize,
+                    >("IsCompressedFormat_Native_TextureFormat")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IsCompressedFormat_Native_TextureFormat",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IsCompressedFormat_Native_TextureFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -788,20 +864,23 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(crate::UnityEngine::TextureFormat), bool, 1usize>(
-                        "IsCrunchFormat",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (crate::UnityEngine::TextureFormat),
+                        (),
+                        bool,
+                        1usize,
+                    >("IsCrunchFormat")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IsCrunchFormat",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IsCrunchFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -811,11 +890,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         bool,
                         1usize,
                     >("IsDepthFormat")
@@ -825,7 +905,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "IsDepthFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -835,11 +916,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         bool,
                         1usize,
                     >("IsDepthStencilFormat")
@@ -849,7 +931,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "IsDepthStencilFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -859,11 +942,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         bool,
                         1usize,
                     >("IsFloatFormat")
@@ -873,7 +957,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "IsFloatFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -883,11 +968,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         bool,
                         1usize,
                     >("IsHalfFormat")
@@ -897,7 +983,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "IsHalfFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -907,11 +994,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         bool,
                         1usize,
                     >("IsPVRTCFormat")
@@ -921,7 +1009,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "IsPVRTCFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -931,11 +1020,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         bool,
                         1usize,
                     >("IsSRGBFormat")
@@ -945,7 +1035,8 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "IsSRGBFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
@@ -955,11 +1046,12 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::UnityEngine::Experimental::Rendering::GraphicsFormat),
+                        (),
                         bool,
                         1usize,
                     >("IsStencilFormat")
@@ -969,20 +1061,26 @@ impl crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "IsStencilFormat", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (format))? };
         Ok(__cordl_ret.into())
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Experimental+Rendering+GraphicsFormatUtility")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_UnityEngine+Experimental+Rendering+GraphicsFormatUtility")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::UnityEngine::Experimental::Rendering::GraphicsFormatUtility
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

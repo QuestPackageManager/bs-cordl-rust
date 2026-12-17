@@ -19,6 +19,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::PlayerDataFi
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "PlayerDataFileModel";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "PlayerDataFileModel")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "PlayerDataFileModel"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -52,16 +60,16 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     pub fn ColorOverrideTypeFromSaveData(
         &mut self,
         c: crate::GlobalNamespace::PlayerSaveData_ColorOverrideType,
-    ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::ColorSchemesSettings_ColorOverrideType>
-    {
+    ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::ColorOverrideType> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::GlobalNamespace::PlayerSaveData_ColorOverrideType),
-                        crate::GlobalNamespace::ColorSchemesSettings_ColorOverrideType,
+                        (),
+                        crate::GlobalNamespace::ColorOverrideType,
                         1usize,
                     >("ColorOverrideTypeFromSaveData")
                     .unwrap_or_else(|e| {
@@ -70,24 +78,26 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ColorOverrideTypeFromSaveData", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
-        let __cordl_ret: crate::GlobalNamespace::ColorSchemesSettings_ColorOverrideType =
+        let __cordl_ret: crate::GlobalNamespace::ColorOverrideType =
             unsafe { cordl_method_info.invoke_unchecked(self, (c))? };
         Ok(__cordl_ret.into())
     }
     pub fn ColorOverrideTypeToSaveData(
         &mut self,
-        c: crate::GlobalNamespace::ColorSchemesSettings_ColorOverrideType,
+        c: crate::GlobalNamespace::ColorOverrideType,
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::PlayerSaveData_ColorOverrideType>
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
-                        (crate::GlobalNamespace::ColorSchemesSettings_ColorOverrideType),
+                        (crate::GlobalNamespace::ColorOverrideType),
+                        (),
                         crate::GlobalNamespace::PlayerSaveData_ColorOverrideType,
                         1usize,
                     >("ColorOverrideTypeToSaveData")
@@ -97,7 +107,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ColorOverrideTypeToSaveData", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::PlayerSaveData_ColorOverrideType =
             unsafe { cordl_method_info.invoke_unchecked(self, (c))? };
@@ -111,22 +122,23 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Gc<
                             crate::GlobalNamespace::OverrideEnvironmentSettings,
-                        >,
-                        0usize,
-                    >("CreateDefaultOverrideEnvironmentSettings")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "CreateDefaultOverrideEnvironmentSettings", 0usize
+                        >, 0usize>(
+                            "CreateDefaultOverrideEnvironmentSettings"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CreateDefaultOverrideEnvironmentSettings",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::GlobalNamespace::OverrideEnvironmentSettings,
@@ -139,10 +151,11 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData>,
                         0usize,
@@ -153,7 +166,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CreateDefaultPlayerData", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -165,13 +179,13 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
         >,
         levelId: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapCharacteristicSO>,
+        crate::System::Nullable_1<crate::GlobalNamespace::BeatmapCharacteristic>,
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -181,8 +195,9 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                                 quest_hook::libil2cpp::Il2CppString,
                             >,
                         ),
-                        quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::BeatmapCharacteristicSO,
+                        (),
+                        crate::System::Nullable_1<
+                            crate::GlobalNamespace::BeatmapCharacteristic,
                         >,
                         2usize,
                     >("GetBeatmapCharacteristicFromV_1_0_1LevelId")
@@ -192,11 +207,10 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetBeatmapCharacteristicFromV_1_0_1LevelId", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::BeatmapCharacteristicSO,
-        > = unsafe {
+        let __cordl_ret: crate::System::Nullable_1<crate::GlobalNamespace::BeatmapCharacteristic> = unsafe {
             cordl_method_info.invoke_unchecked((), (beatmapCharacteristicCollection, levelId))?
         };
         Ok(__cordl_ret.into())
@@ -209,11 +223,12 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::GlobalNamespace::EnvironmentInfoSO,
                         >,
@@ -225,7 +240,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetEnvironmentInfoBySerializedName", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::EnvironmentInfoSO> =
             unsafe { cordl_method_info.invoke_unchecked(self, (environmentName))? };
@@ -233,30 +249,33 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     }
     pub fn GetLevelIdFromV_1_0_1LevelId(
         oldLevelId: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-        beatmapCharacteristic: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::BeatmapCharacteristicSO,
-        >,
+        beatmapCharacteristic: crate::GlobalNamespace::BeatmapCharacteristic,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >,
+                            crate::GlobalNamespace::BeatmapCharacteristic,
+                        ),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapCharacteristicSO>,
-                    ), quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>, 2usize>(
-                        "GetLevelIdFromV_1_0_1LevelId",
-                    )
+                        2usize,
+                    >("GetLevelIdFromV_1_0_1LevelId")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetLevelIdFromV_1_0_1LevelId",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "GetLevelIdFromV_1_0_1LevelId", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (oldLevelId, beatmapCharacteristic))? };
@@ -270,11 +289,12 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData>),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::GlobalNamespace::PlayerSaveData,
                         >,
@@ -286,7 +306,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetPlayerSaveData", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerSaveData> =
             unsafe { cordl_method_info.invoke_unchecked(self, (playerData))? };
@@ -296,17 +317,19 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), quest_hook::libil2cpp::Void, 0usize>("Init")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Init",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("Init")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Init",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
@@ -318,10 +341,11 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData>,
                         0usize,
@@ -332,7 +356,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Load",
                             0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -344,13 +369,14 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::GlobalNamespace::IFileStorage,
                         >),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("LoadAsString")
@@ -360,7 +386,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "LoadAsString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (fileStorage))? };
@@ -377,13 +404,14 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::GlobalNamespace::IFileStorage,
                         >),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Threading::Tasks::Task_1<
                                 quest_hook::libil2cpp::Gc<
@@ -399,7 +427,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "LoadAsStringAsync", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Threading::Tasks::Task_1<
@@ -420,21 +449,23 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::System::Threading::Tasks::Task_1<
-                            quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData>,
-                        >,
-                    >, 0usize>("LoadAsync")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "LoadAsync",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Gc<
+                            crate::System::Threading::Tasks::Task_1<
+                                quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData>,
+                            >,
+                        >, 0usize>("LoadAsync")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "LoadAsync",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Threading::Tasks::Task_1<
@@ -450,13 +481,14 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<
                             quest_hook::libil2cpp::Il2CppArray<u8>,
                         >),
+                        (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         1usize,
                     >("LoadCorrectedSongPackMask")
@@ -466,7 +498,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "LoadCorrectedSongPackMask", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked(self, (songMaskPackBytes))? };
@@ -479,13 +512,14 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::GlobalNamespace::PlayerSaveData,
                         >),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData>,
                         1usize,
                     >("LoadFromCurrentVersion")
@@ -495,7 +529,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "LoadFromCurrentVersion", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData> =
             unsafe { cordl_method_info.invoke_unchecked(self, (playerSaveData))? };
@@ -508,11 +543,12 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData>,
                         1usize,
                     >("LoadFromJSONString")
@@ -522,7 +558,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "LoadFromJSONString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData> =
             unsafe { cordl_method_info.invoke_unchecked(self, (jsonString))? };
@@ -537,13 +574,14 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::GlobalNamespace::PlayerSaveDataV1_0_1,
                         >),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData>,
                         1usize,
                     >("LoadFromVersionV1_0_1")
@@ -553,7 +591,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "LoadFromVersionV1_0_1", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData> =
             unsafe { cordl_method_info.invoke_unchecked(self, (playerDataModelSaveData))? };
@@ -566,11 +605,12 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData>,
                         1usize,
                     >("LoadOrCreateFromJsonString")
@@ -580,7 +620,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "LoadOrCreateFromJsonString", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData> =
             unsafe { cordl_method_info.invoke_unchecked(self, (jsonString))? };
@@ -603,16 +644,38 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object).invoke_void(
-            ".ctor",
-            (
-                playerDataFileManager,
-                fileStorage,
-                beatmapCharacteristicCollection,
-                colorSchemesSettings,
-                environmentsListModel,
-            ),
-        )?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(
+                    quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerDataFileManagerSO>,
+                    quest_hook::libil2cpp::Gc<crate::GlobalNamespace::IFileStorage>,
+                    quest_hook::libil2cpp::Gc<
+                        crate::GlobalNamespace::BeatmapCharacteristicCollection,
+                    >,
+                    quest_hook::libil2cpp::Gc<crate::GlobalNamespace::ColorSchemesSettings>,
+                    quest_hook::libil2cpp::Gc<crate::GlobalNamespace::EnvironmentsListModel>,
+                ), (), (), 5usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () = unsafe {
+            __cordl_ctor.invoke_unchecked(
+                &mut *__cordl_object,
+                (
+                    playerDataFileManager,
+                    fileStorage,
+                    beatmapCharacteristicCollection,
+                    colorSchemesSettings,
+                    environmentsListModel,
+                ),
+            )?
+        };
         Ok(__cordl_object.into())
     }
     pub fn Save(
@@ -621,11 +684,12 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData>),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("Save")
@@ -635,7 +699,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Save",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (playerData))? };
@@ -649,11 +714,12 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerData>),
+                        (),
                         quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
                         1usize,
                     >("SaveAsync")
@@ -663,7 +729,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "SaveAsync", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task> =
             unsafe { cordl_method_info.invoke_unchecked(self, (playerData))? };
@@ -673,19 +740,21 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), quest_hook::libil2cpp::Void, 0usize>(
-                        "WipePlayerDataFiles",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
                             "WipePlayerDataFiles",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WipePlayerDataFiles",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
@@ -710,25 +779,31 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerDataFileManagerSO>,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::IFileStorage>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::BeatmapCharacteristicCollection,
-                        >,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::ColorSchemesSettings>,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::EnvironmentsListModel>,
-                    ), quest_hook::libil2cpp::Void, 5usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            5usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::PlayerDataFileManagerSO,
+                            >,
+                            quest_hook::libil2cpp::Gc<crate::GlobalNamespace::IFileStorage>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::BeatmapCharacteristicCollection,
+                            >,
+                            quest_hook::libil2cpp::Gc<crate::GlobalNamespace::ColorSchemesSettings>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::EnvironmentsListModel,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 5usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -749,10 +824,11 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
+                        (),
                         (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         0usize,
@@ -763,7 +839,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "get_PlayerDataFileName", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
@@ -774,11 +851,12 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("set_PlayerDataFileName")
@@ -788,7 +866,8 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "set_PlayerDataFileName", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
@@ -796,11 +875,14 @@ impl crate::GlobalNamespace::PlayerDataFileModel {
     }
 }
 #[cfg(feature = "cordl_class_PlayerDataFileModel")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::PlayerDataFileModel {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::PlayerDataFileModel {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_PlayerDataFileModel")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::PlayerDataFileModel {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

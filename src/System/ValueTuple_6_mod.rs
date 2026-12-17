@@ -44,10 +44,20 @@ unsafe impl<
             ::std::sync::OnceLock::new();
         CLASS.get_or_init(|| {
             quest_hook::libil2cpp::Il2CppClass::find("System", "ValueTuple`6")
-                .unwrap()
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "System", "ValueTuple`6"))
                 .make_generic::<(T1, T2, T3, T4, T5, T6)>()
-                .unwrap()
-                .unwrap()
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "failed to instantiate generic class {}.{}: {e:?}",
+                        "System", "ValueTuple`6"
+                    )
+                })
+                .unwrap_or_else(|| {
+                    panic!(
+                        "generic class instantiation returned no class for {}.{}",
+                        "System", "ValueTuple`6"
+                    )
+                })
         })
     }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -84,6 +94,9 @@ unsafe impl<
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -101,6 +114,9 @@ unsafe impl<
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -161,11 +177,11 @@ unsafe impl<
     > quest_hook::libil2cpp::ThisArgument for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
 {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -210,11 +226,12 @@ impl<
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>),
+                        (),
                         i32,
                         1usize,
                     >("CompareTo")
@@ -224,7 +241,8 @@ impl<
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CompareTo", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, (other))? };
         Ok(__cordl_ret.into())
@@ -259,24 +277,12 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>),
-                        bool,
-                        1usize,
-                    >("Equals")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Equals",
-                            1usize
-                        )
-                    })
-            });
+        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 0u16)
+            .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 0u16, "Equals"));
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (obj))? };
         Ok(__cordl_ret.into())
     }
@@ -312,11 +318,12 @@ impl<
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>),
+                        (),
                         bool,
                         1usize,
                     >("Equals")
@@ -326,7 +333,8 @@ impl<
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Equals",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (other))? };
         Ok(__cordl_ret.into())
@@ -358,21 +366,17 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), i32, 0usize>("GetHashCode")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetHashCode",
-                            0usize
-                        )
-                    })
+        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 2u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    2u16, "GetHashCode"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -408,13 +412,14 @@ impl<
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::System::Collections::IEqualityComparer,
                         >),
+                        (),
                         i32,
                         1usize,
                     >("GetHashCodeCore")
@@ -424,7 +429,8 @@ impl<
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetHashCodeCore", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, (comparer))? };
         Ok(__cordl_ret.into())
@@ -463,22 +469,24 @@ impl<
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        quest_hook::libil2cpp::Gc<crate::System::Collections::IComparer>,
-                    ), i32, 2usize>(
-                        "System.Collections.IStructuralComparable.CompareTo"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "System.Collections.IStructuralComparable.CompareTo",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            quest_hook::libil2cpp::Gc<crate::System::Collections::IComparer>,
+                        ), (), i32, 2usize>(
+                            "System.Collections.IStructuralComparable.CompareTo"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "System.Collections.IStructuralComparable.CompareTo",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 =
             unsafe { cordl_method_info.invoke_unchecked(self, (other, comparer))? };
@@ -518,22 +526,26 @@ impl<
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        quest_hook::libil2cpp::Gc<crate::System::Collections::IEqualityComparer>,
-                    ), bool, 2usize>(
-                        "System.Collections.IStructuralEquatable.Equals"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "System.Collections.IStructuralEquatable.Equals",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::IEqualityComparer,
+                            >,
+                        ), (), bool, 2usize>(
+                            "System.Collections.IStructuralEquatable.Equals"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "System.Collections.IStructuralEquatable.Equals",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (other, comparer))? };
@@ -571,13 +583,14 @@ impl<
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::System::Collections::IEqualityComparer,
                         >),
+                        (),
                         i32,
                         1usize,
                     >("System.Collections.IStructuralEquatable.GetHashCode")
@@ -587,7 +600,8 @@ impl<
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "System.Collections.IStructuralEquatable.GetHashCode", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, (comparer))? };
         Ok(__cordl_ret.into())
@@ -624,11 +638,12 @@ impl<
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>),
+                        (),
                         i32,
                         1usize,
                     >("System.IComparable.CompareTo")
@@ -638,7 +653,8 @@ impl<
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "System.IComparable.CompareTo", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, (other))? };
         Ok(__cordl_ret.into())
@@ -675,13 +691,14 @@ impl<
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::System::Collections::IEqualityComparer,
                         >),
+                        (),
                         i32,
                         1usize,
                     >("System.IValueTupleInternal.GetHashCode")
@@ -691,7 +708,8 @@ impl<
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "System.IValueTupleInternal.GetHashCode", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, (comparer))? };
         Ok(__cordl_ret.into())
@@ -727,10 +745,11 @@ impl<
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                         0usize,
@@ -741,7 +760,8 @@ impl<
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "System.IValueTupleInternal.ToStringEnd", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -779,19 +799,21 @@ impl<
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), i32, 0usize>(
-                        "System.Runtime.CompilerServices.ITuple.get_Length",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), i32, 0usize>(
                             "System.Runtime.CompilerServices.ITuple.get_Length",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "System.Runtime.CompilerServices.ITuple.get_Length",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -825,24 +847,14 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        0usize,
-                    >("ToString")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ToString", 0usize
-                        )
-                    })
+        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 3u16)
+            .unwrap_or_else(|| {
+                panic!("no vtable method found for slot {} of {}", 3u16, "ToString")
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -857,10 +869,10 @@ impl<
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
     > AsRef<crate::System::Collections::IStructuralComparable>
-    for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_ref(&self) -> &crate::System::Collections::IStructuralComparable {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -872,10 +884,10 @@ impl<
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
     > AsMut<crate::System::Collections::IStructuralComparable>
-    for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_mut(&mut self) -> &mut crate::System::Collections::IStructuralComparable {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -887,10 +899,10 @@ impl<
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
     > AsRef<crate::System::Collections::IStructuralEquatable>
-    for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_ref(&self) -> &crate::System::Collections::IStructuralEquatable {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -902,10 +914,10 @@ impl<
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
     > AsMut<crate::System::Collections::IStructuralEquatable>
-    for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_mut(&mut self) -> &mut crate::System::Collections::IStructuralEquatable {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -916,10 +928,11 @@ impl<
         T4: quest_hook::libil2cpp::Type,
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
-    > AsRef<crate::System::IComparable> for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    > AsRef<crate::System::IComparable>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_ref(&self) -> &crate::System::IComparable {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -930,10 +943,11 @@ impl<
         T4: quest_hook::libil2cpp::Type,
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
-    > AsMut<crate::System::IComparable> for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    > AsMut<crate::System::IComparable>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_mut(&mut self) -> &mut crate::System::IComparable {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -945,12 +959,12 @@ impl<
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
     > AsRef<crate::System::IComparable_1<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>>
-    for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_ref(
         &self,
     ) -> &crate::System::IComparable_1<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>> {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -962,13 +976,13 @@ impl<
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
     > AsMut<crate::System::IComparable_1<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>>
-    for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_mut(
         &mut self,
     ) -> &mut crate::System::IComparable_1<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
     {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -980,12 +994,12 @@ impl<
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
     > AsRef<crate::System::IEquatable_1<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>>
-    for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_ref(
         &self,
     ) -> &crate::System::IEquatable_1<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>> {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -997,12 +1011,12 @@ impl<
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
     > AsMut<crate::System::IEquatable_1<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>>
-    for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_mut(
         &mut self,
     ) -> &mut crate::System::IEquatable_1<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>> {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -1014,10 +1028,10 @@ impl<
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
     > AsRef<crate::System::IValueTupleInternal>
-    for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_ref(&self) -> &crate::System::IValueTupleInternal {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -1029,10 +1043,10 @@ impl<
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
     > AsMut<crate::System::IValueTupleInternal>
-    for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_mut(&mut self) -> &mut crate::System::IValueTupleInternal {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -1044,10 +1058,10 @@ impl<
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
     > AsRef<crate::System::Runtime::CompilerServices::ITuple>
-    for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_ref(&self) -> &crate::System::Runtime::CompilerServices::ITuple {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "System+ValueTuple_6")]
@@ -1059,9 +1073,9 @@ impl<
         T5: quest_hook::libil2cpp::Type,
         T6: quest_hook::libil2cpp::Type,
     > AsMut<crate::System::Runtime::CompilerServices::ITuple>
-    for crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>
+    for quest_hook::libil2cpp::BoxedValue<crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>>
 {
     fn as_mut(&mut self) -> &mut crate::System::Runtime::CompilerServices::ITuple {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }

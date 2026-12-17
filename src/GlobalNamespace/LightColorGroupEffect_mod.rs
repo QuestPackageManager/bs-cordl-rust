@@ -4,25 +4,11 @@
 pub struct LightColorGroupEffect {
     __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
     pub _colorManager: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::ColorManager>,
-    pub _lightId: i32,
-    pub _lightManager: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LightWithIdManager>,
-    pub _tweeningManager: quest_hook::libil2cpp::Gc<crate::Tweening::SongTimeTweeningManager>,
     pub _beatmapCallbacksController:
         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapCallbacksController>,
-    pub _bpmController: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::IBpmController>,
-    pub _floatTween: quest_hook::libil2cpp::Gc<crate::Tweening::FloatTween>,
+    pub _handler: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LightColorEventHandler>,
     pub _lightColorBeatmapEventCallbackWrapper:
         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapDataCallbackWrapper>,
-    pub _fromColor: crate::UnityEngine::Color,
-    pub _toColor: crate::UnityEngine::Color,
-    pub _alternativeFromColor: crate::UnityEngine::Color,
-    pub _alternativeToColor: crate::UnityEngine::Color,
-    pub _fromStrobeFrequency: f32,
-    pub _toStrobeFrequency: f32,
-    pub _fromStrobeBrightness: f32,
-    pub _toStrobeBrightness: f32,
-    pub _strobeFade: bool,
-    pub _usingBoostColors: bool,
 }
 #[cfg(feature = "cordl_class_LightColorGroupEffect")]
 unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::LightColorGroupEffect {
@@ -30,6 +16,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::LightColorGr
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "LightColorGroupEffect";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "LightColorGroupEffect")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "LightColorGroupEffect"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -65,17 +59,19 @@ impl crate::GlobalNamespace::LightColorGroupEffect {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("Cleanup")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Cleanup",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("Cleanup")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Cleanup",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -87,57 +83,17 @@ impl crate::GlobalNamespace::LightColorGroupEffect {
         colorBoost: bool,
         brightness: f32,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Color> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::GlobalNamespace::EnvironmentColorType, bool, f32),
-                        crate::UnityEngine::Color,
-                        3usize,
-                    >("GetColor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetColor", 3usize
-                        )
-                    })
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 4u16)
+            .unwrap_or_else(|| {
+                panic!("no vtable method found for slot {} of {}", 4u16, "GetColor")
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: crate::UnityEngine::Color = unsafe {
             cordl_method_info.invoke_unchecked(self, (colorType, colorBoost, brightness))?
         };
-        Ok(__cordl_ret.into())
-    }
-    pub fn HandleColorChangeBeatmapEvent(
-        &mut self,
-        currentEventData: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::LightColorBeatmapEventData,
-        >,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::LightColorBeatmapEventData,
-                        >),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("HandleColorChangeBeatmapEvent")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "HandleColorChangeBeatmapEvent", 1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (currentEventData))? };
         Ok(__cordl_ret.into())
     }
     pub fn New(
@@ -152,96 +108,41 @@ impl crate::GlobalNamespace::LightColorGroupEffect {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object).invoke_void(
-            ".ctor",
-            (
-                initData,
-                lightManager,
-                tweeningManager,
-                colorManager,
-                beatmapCallbacksController,
-                bpmController,
-            ),
-        )?;
-        Ok(__cordl_object.into())
-    }
-    pub fn SetColor(
-        &mut self,
-        t: f32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(f32), quest_hook::libil2cpp::Void, 1usize>("SetColor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "SetColor",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (t))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn SetData(
-        &mut self,
-        fromColor: crate::UnityEngine::Color,
-        toColor: crate::UnityEngine::Color,
-        alternativeFromColor: crate::UnityEngine::Color,
-        alternativeToColor: crate::UnityEngine::Color,
-        fromStrobeBeatFrequency: f32,
-        toStrobeBeatFrequency: f32,
-        fromStrobeBrightness: f32,
-        toStrobeBrightness: f32,
-        strobeFade: bool,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        crate::UnityEngine::Color,
-                        crate::UnityEngine::Color,
-                        crate::UnityEngine::Color,
-                        crate::UnityEngine::Color,
-                        f32,
-                        f32,
-                        f32,
-                        f32,
-                        bool,
-                    ), quest_hook::libil2cpp::Void, 9usize>("SetData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "SetData",
-                            9usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
-            cordl_method_info.invoke_unchecked(
-                self,
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(
+                    quest_hook::libil2cpp::Gc<
+                        crate::GlobalNamespace::LightColorGroupEffect_InitData,
+                    >,
+                    quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LightWithIdManager>,
+                    quest_hook::libil2cpp::Gc<crate::Tweening::SongTimeTweeningManager>,
+                    quest_hook::libil2cpp::Gc<crate::GlobalNamespace::ColorManager>,
+                    quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapCallbacksController>,
+                    quest_hook::libil2cpp::Gc<crate::GlobalNamespace::IBpmController>,
+                ), (), (), 6usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () = unsafe {
+            __cordl_ctor.invoke_unchecked(
+                &mut *__cordl_object,
                 (
-                    fromColor,
-                    toColor,
-                    alternativeFromColor,
-                    alternativeToColor,
-                    fromStrobeBeatFrequency,
-                    toStrobeBeatFrequency,
-                    fromStrobeBrightness,
-                    toStrobeBrightness,
-                    strobeFade,
+                    initData,
+                    lightManager,
+                    tweeningManager,
+                    colorManager,
+                    beatmapCallbacksController,
+                    bpmController,
                 ),
             )?
         };
-        Ok(__cordl_ret.into())
+        Ok(__cordl_object.into())
     }
     pub fn UseBoostColors(
         &mut self,
@@ -250,17 +151,21 @@ impl crate::GlobalNamespace::LightColorGroupEffect {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>("UseBoostColors")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(bool), (), quest_hook::libil2cpp::Void, 1usize>(
                             "UseBoostColors",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UseBoostColors",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (useBoostColors))? };
@@ -280,28 +185,30 @@ impl crate::GlobalNamespace::LightColorGroupEffect {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::LightColorGroupEffect_InitData,
-                        >,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LightWithIdManager>,
-                        quest_hook::libil2cpp::Gc<crate::Tweening::SongTimeTweeningManager>,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::ColorManager>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::BeatmapCallbacksController,
-                        >,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::IBpmController>,
-                    ), quest_hook::libil2cpp::Void, 6usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            6usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::LightColorGroupEffect_InitData,
+                            >,
+                            quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LightWithIdManager>,
+                            quest_hook::libil2cpp::Gc<crate::Tweening::SongTimeTweeningManager>,
+                            quest_hook::libil2cpp::Gc<crate::GlobalNamespace::ColorManager>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::BeatmapCallbacksController,
+                            >,
+                            quest_hook::libil2cpp::Gc<crate::GlobalNamespace::IBpmController>,
+                        ), (), quest_hook::libil2cpp::Void, 6usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -320,12 +227,15 @@ impl crate::GlobalNamespace::LightColorGroupEffect {
     }
 }
 #[cfg(feature = "cordl_class_LightColorGroupEffect")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::LightColorGroupEffect {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::LightColorGroupEffect {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_LightColorGroupEffect")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::LightColorGroupEffect {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(feature = "cordl_class_LightColorGroupEffect+InitData")]
@@ -343,6 +253,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::LightColorGr
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "LightColorGroupEffect/InitData";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "LightColorGroupEffect/InitData")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "", "LightColorGroupEffect/InitData"
+                    )
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -379,8 +302,21 @@ impl crate::GlobalNamespace::LightColorGroupEffect_InitData {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (groupId, elementId, lightId))?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(i32, i32, i32), (), (), 3usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () = unsafe {
+            __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (groupId, elementId, lightId))?
+        };
         Ok(__cordl_object.into())
     }
     pub fn _ctor(
@@ -392,17 +328,21 @@ impl crate::GlobalNamespace::LightColorGroupEffect_InitData {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32, i32, i32), quest_hook::libil2cpp::Void, 3usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32, i32, i32), (), quest_hook::libil2cpp::Void, 3usize>(
                             ".ctor",
-                            3usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (groupId, elementId, lightId))? };
@@ -410,11 +350,18 @@ impl crate::GlobalNamespace::LightColorGroupEffect_InitData {
     }
 }
 #[cfg(feature = "cordl_class_LightColorGroupEffect+InitData")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::LightColorGroupEffect_InitData {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::GlobalNamespace::LightColorGroupEffect_InitData
+{
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_LightColorGroupEffect+InitData")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::GlobalNamespace::LightColorGroupEffect_InitData
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

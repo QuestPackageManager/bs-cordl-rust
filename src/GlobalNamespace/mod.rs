@@ -16,18 +16,21 @@ pub use AchievementSO_mod::*;
 // class AchievementsEvaluationHandler_mod; export all
 mod AchievementsEvaluationHandler_mod;
 pub use AchievementsEvaluationHandler_mod::*;
-// class ActivateOnPlatform_mod; export all
-mod ActivateOnPlatform_mod;
-pub use ActivateOnPlatform_mod::*;
 // class AdaptiveSfxVolume_mod; export all
 mod AdaptiveSfxVolume_mod;
 pub use AdaptiveSfxVolume_mod::*;
+// class AdbCommandReceiver_mod; export all
+mod AdbCommandReceiver_mod;
+pub use AdbCommandReceiver_mod::*;
 // class AdditionalContentModel_mod; export all
 mod AdditionalContentModel_mod;
 pub use AdditionalContentModel_mod::*;
 // class AddressablesConstants_mod; export all
 mod AddressablesConstants_mod;
 pub use AddressablesConstants_mod::*;
+// class AfterPlayerSendFrameStarted_mod; export all
+mod AfterPlayerSendFrameStarted_mod;
+pub use AfterPlayerSendFrameStarted_mod::*;
 // class AlertViewHUD_mod; export all
 mod AlertViewHUD_mod;
 pub use AlertViewHUD_mod::*;
@@ -43,6 +46,9 @@ pub use AlphabetScrollInfo_mod::*;
 // class AlphabetScrollbarInfoBeatmapLevelHelper_mod; export all
 mod AlphabetScrollbarInfoBeatmapLevelHelper_mod;
 pub use AlphabetScrollbarInfoBeatmapLevelHelper_mod::*;
+// class AlwaysOwnedMockPlayerEntitlementResolver_mod; export all
+mod AlwaysOwnedMockPlayerEntitlementResolver_mod;
+pub use AlwaysOwnedMockPlayerEntitlementResolver_mod::*;
 // class AlwaysVisibleQuad_mod; export all
 mod AlwaysVisibleQuad_mod;
 pub use AlwaysVisibleQuad_mod::*;
@@ -73,15 +79,9 @@ pub use AnnotatedBeatmapLevelCollectionsViewController_mod::*;
 // class AppIdentificationSO_mod; export all
 mod AppIdentificationSO_mod;
 pub use AppIdentificationSO_mod::*;
-// class AppInitScenesTransitionSetupDataSO_mod; export all
-mod AppInitScenesTransitionSetupDataSO_mod;
-pub use AppInitScenesTransitionSetupDataSO_mod::*;
-// class AppInitSetupData_mod; export all
-mod AppInitSetupData_mod;
-pub use AppInitSetupData_mod::*;
-// class AppInitSetupInstaller_mod; export all
-mod AppInitSetupInstaller_mod;
-pub use AppInitSetupInstaller_mod::*;
+// class AppInitScenesTransitionSetupData_mod; export all
+mod AppInitScenesTransitionSetupData_mod;
+pub use AppInitScenesTransitionSetupData_mod::*;
 // class AppInit_mod; export all
 mod AppInit_mod;
 pub use AppInit_mod::*;
@@ -100,6 +100,9 @@ pub use ArcVisibilityTypeSettingsDropdown_mod::*;
 // class ArcVisibilityType_mod; export all
 mod ArcVisibilityType_mod;
 pub use ArcVisibilityType_mod::*;
+// class ArgumentBase_mod; export all
+mod ArgumentBase_mod;
+pub use ArgumentBase_mod::*;
 // class ArrayExtension_mod; export all
 mod ArrayExtension_mod;
 pub use ArrayExtension_mod::*;
@@ -184,6 +187,9 @@ pub use AutoSetupController_mod::*;
 // class AutoSetupData_mod; export all
 mod AutoSetupData_mod;
 pub use AutoSetupData_mod::*;
+// class AutocompleteResult_mod; export all
+mod AutocompleteResult_mod;
+pub use AutocompleteResult_mod::*;
 // class AutomaticSFXVolumeParamsSO_mod; export all
 mod AutomaticSFXVolumeParamsSO_mod;
 pub use AutomaticSFXVolumeParamsSO_mod::*;
@@ -265,9 +271,6 @@ pub use BakedLightsNormalizer_mod::*;
 // class BakedReflectionProbe_mod; export all
 mod BakedReflectionProbe_mod;
 pub use BakedReflectionProbe_mod::*;
-// class BaseMultiplayerStartGameCountdownViewController_mod; export all
-mod BaseMultiplayerStartGameCountdownViewController_mod;
-pub use BaseMultiplayerStartGameCountdownViewController_mod::*;
 // class BaseNetworkPlayerModel_mod; export all
 mod BaseNetworkPlayerModel_mod;
 pub use BaseNetworkPlayerModel_mod::*;
@@ -280,6 +283,9 @@ pub use BaseStateTransition_1_mod::*;
 // class BaseStateTransition_mod; export all
 mod BaseStateTransition_mod;
 pub use BaseStateTransition_mod::*;
+// class BaseTerminalViewController_mod; export all
+mod BaseTerminalViewController_mod;
+pub use BaseTerminalViewController_mod::*;
 // class BaseTransitionSO_mod; export all
 mod BaseTransitionSO_mod;
 pub use BaseTransitionSO_mod::*;
@@ -385,6 +391,9 @@ pub use BeatmapCallbacksController_mod::*;
 // class BeatmapCallbacksUpdater_mod; export all
 mod BeatmapCallbacksUpdater_mod;
 pub use BeatmapCallbacksUpdater_mod::*;
+// class BeatmapCharacteristicAsyncInstaller_mod; export all
+mod BeatmapCharacteristicAsyncInstaller_mod;
+pub use BeatmapCharacteristicAsyncInstaller_mod::*;
 // class BeatmapCharacteristicCollectionSO_mod; export all
 mod BeatmapCharacteristicCollectionSO_mod;
 pub use BeatmapCharacteristicCollectionSO_mod::*;
@@ -394,9 +403,6 @@ pub use BeatmapCharacteristicCollection_mod::*;
 // class BeatmapCharacteristicExtensions_mod; export all
 mod BeatmapCharacteristicExtensions_mod;
 pub use BeatmapCharacteristicExtensions_mod::*;
-// class BeatmapCharacteristicInstaller_mod; export all
-mod BeatmapCharacteristicInstaller_mod;
-pub use BeatmapCharacteristicInstaller_mod::*;
 // class BeatmapCharacteristicSO_mod; export all
 mod BeatmapCharacteristicSO_mod;
 pub use BeatmapCharacteristicSO_mod::*;
@@ -409,6 +415,9 @@ pub use BeatmapCharacteristicSelectionViewController_mod::*;
 // class BeatmapCharacteristicTableCell_mod; export all
 mod BeatmapCharacteristicTableCell_mod;
 pub use BeatmapCharacteristicTableCell_mod::*;
+// class BeatmapCharacteristic_mod; export all
+mod BeatmapCharacteristic_mod;
+pub use BeatmapCharacteristic_mod::*;
 // class BeatmapCharacteristicsDropdown_mod; export all
 mod BeatmapCharacteristicsDropdown_mod;
 pub use BeatmapCharacteristicsDropdown_mod::*;
@@ -427,6 +436,9 @@ pub use BeatmapDataAssetsModel_mod::*;
 // class BeatmapDataBasicInfo_mod; export all
 mod BeatmapDataBasicInfo_mod;
 pub use BeatmapDataBasicInfo_mod::*;
+// class BeatmapDataCache_mod; export all
+mod BeatmapDataCache_mod;
+pub use BeatmapDataCache_mod::*;
 // class BeatmapDataCallbackWrapper_1_mod; export all
 mod BeatmapDataCallbackWrapper_1_mod;
 pub use BeatmapDataCallbackWrapper_1_mod::*;
@@ -505,9 +517,9 @@ pub use BeatmapEditorGameplaySceneSetupData_mod::*;
 // class BeatmapEditorSceneSetupData_mod; export all
 mod BeatmapEditorSceneSetupData_mod;
 pub use BeatmapEditorSceneSetupData_mod::*;
-// class BeatmapEditorScenesTransitionSetupDataSO_mod; export all
-mod BeatmapEditorScenesTransitionSetupDataSO_mod;
-pub use BeatmapEditorScenesTransitionSetupDataSO_mod::*;
+// class BeatmapEditorScenesTransitionSetupData_mod; export all
+mod BeatmapEditorScenesTransitionSetupData_mod;
+pub use BeatmapEditorScenesTransitionSetupData_mod::*;
 // class BeatmapEditorStartTestLevelData_mod; export all
 mod BeatmapEditorStartTestLevelData_mod;
 pub use BeatmapEditorStartTestLevelData_mod::*;
@@ -589,9 +601,6 @@ pub use BeatmapLevelExtensions_mod::*;
 // class BeatmapLevelLoader_mod; export all
 mod BeatmapLevelLoader_mod;
 pub use BeatmapLevelLoader_mod::*;
-// class BeatmapLevelMask_mod; export all
-mod BeatmapLevelMask_mod;
-pub use BeatmapLevelMask_mod::*;
 // class BeatmapLevelOrPackIdAttribute_mod; export all
 mod BeatmapLevelOrPackIdAttribute_mod;
 pub use BeatmapLevelOrPackIdAttribute_mod::*;
@@ -601,6 +610,9 @@ pub use BeatmapLevelOrPackIdFilterExtensions_mod::*;
 // class BeatmapLevelOrPackIdFilter_mod; export all
 mod BeatmapLevelOrPackIdFilter_mod;
 pub use BeatmapLevelOrPackIdFilter_mod::*;
+// class BeatmapLevelOrPackPromoInfoIdAttribute_mod; export all
+mod BeatmapLevelOrPackPromoInfoIdAttribute_mod;
+pub use BeatmapLevelOrPackPromoInfoIdAttribute_mod::*;
 // class BeatmapLevelPackGroup_mod; export all
 mod BeatmapLevelPackGroup_mod;
 pub use BeatmapLevelPackGroup_mod::*;
@@ -640,6 +652,9 @@ pub use BeatmapLightEventConverterNoConvert_mod::*;
 // class BeatmapLineData_mod; export all
 mod BeatmapLineData_mod;
 pub use BeatmapLineData_mod::*;
+// class BeatmapLoadProfiler_mod; export all
+mod BeatmapLoadProfiler_mod;
+pub use BeatmapLoadProfiler_mod::*;
 // class BeatmapObjectAvoidancePathEvaluator_mod; export all
 mod BeatmapObjectAvoidancePathEvaluator_mod;
 pub use BeatmapObjectAvoidancePathEvaluator_mod::*;
@@ -697,6 +712,9 @@ pub use BeatmapSelectionView_mod::*;
 // class BeatmapTypeConverters_mod; export all
 mod BeatmapTypeConverters_mod;
 pub use BeatmapTypeConverters_mod::*;
+// class BeforePlayerSendFrameStarted_mod; export all
+mod BeforePlayerSendFrameStarted_mod;
+pub use BeforePlayerSendFrameStarted_mod::*;
 // class BezierCurve_mod; export all
 mod BezierCurve_mod;
 pub use BezierCurve_mod::*;
@@ -709,9 +727,6 @@ pub use BezierSplineEvaluator_mod::*;
 // class BezierSpline_mod; export all
 mod BezierSpline_mod;
 pub use BezierSpline_mod::*;
-// class Billboard_mod; export all
-mod Billboard_mod;
-pub use Billboard_mod::*;
 // class BinaryHeap_1_mod; export all
 mod BinaryHeap_1_mod;
 pub use BinaryHeap_1_mod::*;
@@ -724,18 +739,15 @@ pub use BitMask128_mod::*;
 // class BitMask256_mod; export all
 mod BitMask256_mod;
 pub use BitMask256_mod::*;
-// class BitMaskArray_mod; export all
-mod BitMaskArray_mod;
-pub use BitMaskArray_mod::*;
-// class BitMaskSparse_mod; export all
-mod BitMaskSparse_mod;
-pub use BitMaskSparse_mod::*;
 // class BitMaskUtil_mod; export all
 mod BitMaskUtil_mod;
 pub use BitMaskUtil_mod::*;
 // class BladeMovementDataElement_mod; export all
 mod BladeMovementDataElement_mod;
 pub use BladeMovementDataElement_mod::*;
+// class BlockLevelGameplayAnalyticsEventsCache_mod; export all
+mod BlockLevelGameplayAnalyticsEventsCache_mod;
+pub use BlockLevelGameplayAnalyticsEventsCache_mod::*;
 // class BlocksBlade_mod; export all
 mod BlocksBlade_mod;
 pub use BlocksBlade_mod::*;
@@ -808,9 +820,6 @@ pub use BloomPrePassBackgroundTextureGradient_mod::*;
 // class BloomPrePassBloomTextureEffectSO_mod; export all
 mod BloomPrePassBloomTextureEffectSO_mod;
 pub use BloomPrePassBloomTextureEffectSO_mod::*;
-// class BloomPrePassDoubleKawaseBlurTextureEffectSO_mod; export all
-mod BloomPrePassDoubleKawaseBlurTextureEffectSO_mod;
-pub use BloomPrePassDoubleKawaseBlurTextureEffectSO_mod::*;
 // class BloomPrePassEffectContainerSO_mod; export all
 mod BloomPrePassEffectContainerSO_mod;
 pub use BloomPrePassEffectContainerSO_mod::*;
@@ -835,6 +844,9 @@ pub use BloomPrePassNonLightPass_mod::*;
 // class BloomPrePassRenderDataSO_mod; export all
 mod BloomPrePassRenderDataSO_mod;
 pub use BloomPrePassRenderDataSO_mod::*;
+// class BloomPrePassRenderPass_mod; export all
+mod BloomPrePassRenderPass_mod;
+pub use BloomPrePassRenderPass_mod::*;
 // class BloomPrePassRendererFeature_mod; export all
 mod BloomPrePassRendererFeature_mod;
 pub use BloomPrePassRendererFeature_mod::*;
@@ -871,6 +883,9 @@ pub use BombNoteController_mod::*;
 // class BookmarksFoldersModel_mod; export all
 mod BookmarksFoldersModel_mod;
 pub use BookmarksFoldersModel_mod::*;
+// class BoolCvar_mod; export all
+mod BoolCvar_mod;
+pub use BoolCvar_mod::*;
 // class BoolSO_mod; export all
 mod BoolSO_mod;
 pub use BoolSO_mod::*;
@@ -946,6 +961,9 @@ pub use CenterStageLobbyViewController_mod::*;
 // class CenterStageScreenController_mod; export all
 mod CenterStageScreenController_mod;
 pub use CenterStageScreenController_mod::*;
+// class ChangeGlobalValue_mod; export all
+mod ChangeGlobalValue_mod;
+pub use ChangeGlobalValue_mod::*;
 // class ClickButtonWithCommandArgument_mod; export all
 mod ClickButtonWithCommandArgument_mod;
 pub use ClickButtonWithCommandArgument_mod::*;
@@ -955,6 +973,9 @@ pub use ClothRandomFluctuation_mod::*;
 // class CloudsMeshGenerator_mod; export all
 mod CloudsMeshGenerator_mod;
 pub use CloudsMeshGenerator_mod::*;
+// class CollectGarbageConsoleCommand_mod; export all
+mod CollectGarbageConsoleCommand_mod;
+pub use CollectGarbageConsoleCommand_mod::*;
 // class ColliderEventEffect_mod; export all
 mod ColliderEventEffect_mod;
 pub use ColliderEventEffect_mod::*;
@@ -1003,6 +1024,9 @@ pub use ColorNoAlphaSerializable_mod::*;
 // class ColorNoteVisuals_mod; export all
 mod ColorNoteVisuals_mod;
 pub use ColorNoteVisuals_mod::*;
+// class ColorOverrideType_mod; export all
+mod ColorOverrideType_mod;
+pub use ColorOverrideType_mod::*;
 // class ColorPickerButtonController_mod; export all
 mod ColorPickerButtonController_mod;
 pub use ColorPickerButtonController_mod::*;
@@ -1069,6 +1093,9 @@ pub use ColorStyle_mod::*;
 // class ColorTMPTextStateTransition_mod; export all
 mod ColorTMPTextStateTransition_mod;
 pub use ColorTMPTextStateTransition_mod::*;
+// class ColorTargetsBucket_mod; export all
+mod ColorTargetsBucket_mod;
+pub use ColorTargetsBucket_mod::*;
 // class ColorTransitionSO_mod; export all
 mod ColorTransitionSO_mod;
 pub use ColorTransitionSO_mod::*;
@@ -1105,6 +1132,12 @@ pub use CommandBufferGrabPass_mod::*;
 // class CommandBufferOwners_mod; export all
 mod CommandBufferOwners_mod;
 pub use CommandBufferOwners_mod::*;
+// class CommandNode_mod; export all
+mod CommandNode_mod;
+pub use CommandNode_mod::*;
+// class CommandRootNode_mod; export all
+mod CommandRootNode_mod;
+pub use CommandRootNode_mod::*;
 // class ComparisonOperation_mod; export all
 mod ComparisonOperation_mod;
 pub use ComparisonOperation_mod::*;
@@ -1120,9 +1153,54 @@ pub use CompletableViewController_mod::*;
 // class ComponentExtensions_mod; export all
 mod ComponentExtensions_mod;
 pub use ComponentExtensions_mod::*;
+// class CompositeCircularLayout_mod; export all
+mod CompositeCircularLayout_mod;
+pub use CompositeCircularLayout_mod::*;
+// class CompositeColorFloatFxFilter_mod; export all
+mod CompositeColorFloatFxFilter_mod;
+pub use CompositeColorFloatFxFilter_mod::*;
+// class CompositeColorGroup_mod; export all
+mod CompositeColorGroup_mod;
+pub use CompositeColorGroup_mod::*;
+// class CompositeElement_mod; export all
+mod CompositeElement_mod;
+pub use CompositeElement_mod::*;
+// class CompositeGridLayout_mod; export all
+mod CompositeGridLayout_mod;
+pub use CompositeGridLayout_mod::*;
+// class CompositeLayoutBase_mod; export all
+mod CompositeLayoutBase_mod;
+pub use CompositeLayoutBase_mod::*;
+// class CompositeLightControllerData_mod; export all
+mod CompositeLightControllerData_mod;
+pub use CompositeLightControllerData_mod::*;
+// class CompositeLightControllerSet_mod; export all
+mod CompositeLightControllerSet_mod;
+pub use CompositeLightControllerSet_mod::*;
+// class CompositeLightController_mod; export all
+mod CompositeLightController_mod;
+pub use CompositeLightController_mod::*;
+// class CompositeLinearLayout_mod; export all
+mod CompositeLinearLayout_mod;
+pub use CompositeLinearLayout_mod::*;
 // class CompositeLogger_mod; export all
 mod CompositeLogger_mod;
 pub use CompositeLogger_mod::*;
+// class CompositeModificationFlags_mod; export all
+mod CompositeModificationFlags_mod;
+pub use CompositeModificationFlags_mod::*;
+// class CompositeModification_mod; export all
+mod CompositeModification_mod;
+pub use CompositeModification_mod::*;
+// class CompositeRotationSpreadLayout_mod; export all
+mod CompositeRotationSpreadLayout_mod;
+pub use CompositeRotationSpreadLayout_mod::*;
+// class CompositeTransformMode_mod; export all
+mod CompositeTransformMode_mod;
+pub use CompositeTransformMode_mod::*;
+// class CompositeTransformTarget_mod; export all
+mod CompositeTransformTarget_mod;
+pub use CompositeTransformTarget_mod::*;
 // class ConditionalActivation_mod; export all
 mod ConditionalActivation_mod;
 pub use ConditionalActivation_mod::*;
@@ -1141,6 +1219,9 @@ pub use ConditionalSpriteSwitcher_mod::*;
 // class ConfigSerializer_mod; export all
 mod ConfigSerializer_mod;
 pub use ConfigSerializer_mod::*;
+// class ConnectedPlayerExtension_mod; export all
+mod ConnectedPlayerExtension_mod;
+pub use ConnectedPlayerExtension_mod::*;
 // class ConnectedPlayerHelpers_mod; export all
 mod ConnectedPlayerHelpers_mod;
 pub use ConnectedPlayerHelpers_mod::*;
@@ -1165,6 +1246,12 @@ pub use ConnectionFailedReasonMethods_mod::*;
 // class ConnectionFailedReason_mod; export all
 mod ConnectionFailedReason_mod;
 pub use ConnectionFailedReason_mod::*;
+// class ConsoleCommandBase_mod; export all
+mod ConsoleCommandBase_mod;
+pub use ConsoleCommandBase_mod::*;
+// class ConsoleMessage_mod; export all
+mod ConsoleMessage_mod;
+pub use ConsoleMessage_mod::*;
 // class ConstructorStringExtensions_mod; export all
 mod ConstructorStringExtensions_mod;
 pub use ConstructorStringExtensions_mod::*;
@@ -1216,9 +1303,9 @@ pub use CreditsController_mod::*;
 // class CreditsData_mod; export all
 mod CreditsData_mod;
 pub use CreditsData_mod::*;
-// class CreditsScenesTransitionSetupDataSO_mod; export all
-mod CreditsScenesTransitionSetupDataSO_mod;
-pub use CreditsScenesTransitionSetupDataSO_mod::*;
+// class CreditsScenesTransitionSetupData_mod; export all
+mod CreditsScenesTransitionSetupData_mod;
+pub use CreditsScenesTransitionSetupData_mod::*;
 // class CreditsSetupSO_mod; export all
 mod CreditsSetupSO_mod;
 pub use CreditsSetupSO_mod::*;
@@ -1285,6 +1372,21 @@ pub use CuttableBySaber_mod::*;
 // class CuttingManager_mod; export all
 mod CuttingManager_mod;
 pub use CuttingManager_mod::*;
+// class CvarBoolCommand_mod; export all
+mod CvarBoolCommand_mod;
+pub use CvarBoolCommand_mod::*;
+// class CvarCommand_1_mod; export all
+mod CvarCommand_1_mod;
+pub use CvarCommand_1_mod::*;
+// class CvarFloatCommand_mod; export all
+mod CvarFloatCommand_mod;
+pub use CvarFloatCommand_mod::*;
+// class CvarIntCommand_mod; export all
+mod CvarIntCommand_mod;
+pub use CvarIntCommand_mod::*;
+// class Cvar_1_mod; export all
+mod Cvar_1_mod;
+pub use Cvar_1_mod::*;
 // class DIContainerSignal_mod; export all
 mod DIContainerSignal_mod;
 pub use DIContainerSignal_mod::*;
@@ -1315,9 +1417,9 @@ pub use DefaultEnvironmentEvents_mod::*;
 // class DefaultSceneStart_mod; export all
 mod DefaultSceneStart_mod;
 pub use DefaultSceneStart_mod::*;
-// class DefaultUnityXRHapticsHandler_mod; export all
-mod DefaultUnityXRHapticsHandler_mod;
-pub use DefaultUnityXRHapticsHandler_mod::*;
+// class DelayConsoleCommand_mod; export all
+mod DelayConsoleCommand_mod;
+pub use DelayConsoleCommand_mod::*;
 // class DelayedMenuButtonTrigger_mod; export all
 mod DelayedMenuButtonTrigger_mod;
 pub use DelayedMenuButtonTrigger_mod::*;
@@ -1417,6 +1519,12 @@ pub use DnsEndPoint_mod::*;
 // class DoesNotRequireDomainReloadInitAttribute_mod; export all
 mod DoesNotRequireDomainReloadInitAttribute_mod;
 pub use DoesNotRequireDomainReloadInitAttribute_mod::*;
+// class DomainReloadInitOutsourceAttribute_mod; export all
+mod DomainReloadInitOutsourceAttribute_mod;
+pub use DomainReloadInitOutsourceAttribute_mod::*;
+// class DownloadSongConsoleCommand_mod; export all
+mod DownloadSongConsoleCommand_mod;
+pub use DownloadSongConsoleCommand_mod::*;
 // class DrawIfAttribute_mod; export all
 mod DrawIfAttribute_mod;
 pub use DrawIfAttribute_mod::*;
@@ -1429,18 +1537,15 @@ pub use DropdownDialogPromptViewController_mod::*;
 // class DropdownSettingsController_mod; export all
 mod DropdownSettingsController_mod;
 pub use DropdownSettingsController_mod::*;
-// class DroppedFramesLabel_mod; export all
-mod DroppedFramesLabel_mod;
-pub use DroppedFramesLabel_mod::*;
 // class DuplicateMirrorForReflectionProbe_mod; export all
 mod DuplicateMirrorForReflectionProbe_mod;
 pub use DuplicateMirrorForReflectionProbe_mod::*;
-// class DynamicScenesTransitionSetupDataSO_mod; export all
-mod DynamicScenesTransitionSetupDataSO_mod;
-pub use DynamicScenesTransitionSetupDataSO_mod::*;
 // class EaseType_mod; export all
 mod EaseType_mod;
 pub use EaseType_mod::*;
+// class EasedFloat_mod; export all
+mod EasedFloat_mod;
+pub use EasedFloat_mod::*;
 // class Easing_mod; export all
 mod Easing_mod;
 pub use Easing_mod::*;
@@ -1471,6 +1576,15 @@ pub use EnableAfterDelay_mod::*;
 // class EnableEmmisionOnVisible_mod; export all
 mod EnableEmmisionOnVisible_mod;
 pub use EnableEmmisionOnVisible_mod::*;
+// class EnableFPSCounterConsoleCommand_mod; export all
+mod EnableFPSCounterConsoleCommand_mod;
+pub use EnableFPSCounterConsoleCommand_mod::*;
+// class EnableFPSRecorderConsoleCommand_mod; export all
+mod EnableFPSRecorderConsoleCommand_mod;
+pub use EnableFPSRecorderConsoleCommand_mod::*;
+// class EnableMemoryTrackerConsoleCommand_mod; export all
+mod EnableMemoryTrackerConsoleCommand_mod;
+pub use EnableMemoryTrackerConsoleCommand_mod::*;
 // class EnableOnVisible_mod; export all
 mod EnableOnVisible_mod;
 pub use EnableOnVisible_mod::*;
@@ -1603,21 +1717,15 @@ pub use EulaViewController_mod::*;
 // class EventBinder_mod; export all
 mod EventBinder_mod;
 pub use EventBinder_mod::*;
-// class EventsTestGameplayManager_mod; export all
-mod EventsTestGameplayManager_mod;
-pub use EventsTestGameplayManager_mod::*;
-// class EventsTestSceneSetup_mod; export all
-mod EventsTestSceneSetup_mod;
-pub use EventsTestSceneSetup_mod::*;
-// class EventsTestScenesTransitionSetupDataSO_mod; export all
-mod EventsTestScenesTransitionSetupDataSO_mod;
-pub use EventsTestScenesTransitionSetupDataSO_mod::*;
 // class ExceptionExtensions_mod; export all
 mod ExceptionExtensions_mod;
 pub use ExceptionExtensions_mod::*;
 // class ExclusiveFetchRequestAttribute_mod; export all
 mod ExclusiveFetchRequestAttribute_mod;
 pub use ExclusiveFetchRequestAttribute_mod::*;
+// class ExecuteCommandsFromFileConsoleCommand_mod; export all
+mod ExecuteCommandsFromFileConsoleCommand_mod;
+pub use ExecuteCommandsFromFileConsoleCommand_mod::*;
 // class ExpiringDictionary_2_mod; export all
 mod ExpiringDictionary_2_mod;
 pub use ExpiringDictionary_2_mod::*;
@@ -1732,6 +1840,9 @@ pub use FlickeringNeonSign_mod::*;
 // class FloatArrayMaterialPropertyEffectTarget_mod; export all
 mod FloatArrayMaterialPropertyEffectTarget_mod;
 pub use FloatArrayMaterialPropertyEffectTarget_mod::*;
+// class FloatCvar_mod; export all
+mod FloatCvar_mod;
+pub use FloatCvar_mod::*;
 // class FloatFxBaseData_mod; export all
 mod FloatFxBaseData_mod;
 pub use FloatFxBaseData_mod::*;
@@ -1750,6 +1861,9 @@ pub use FloatFxBeatmapEventDataProcessor_mod::*;
 // class FloatFxBeatmapEventData_mod; export all
 mod FloatFxBeatmapEventData_mod;
 pub use FloatFxBeatmapEventData_mod::*;
+// class FloatFxEventHandler_mod; export all
+mod FloatFxEventHandler_mod;
+pub use FloatFxEventHandler_mod::*;
 // class FloatFxGroupEffectCollectionTarget_mod; export all
 mod FloatFxGroupEffectCollectionTarget_mod;
 pub use FloatFxGroupEffectCollectionTarget_mod::*;
@@ -1765,6 +1879,9 @@ pub use FloatFxGroupEffect_mod::*;
 // class FloatFxGroup_mod; export all
 mod FloatFxGroup_mod;
 pub use FloatFxGroup_mod::*;
+// class FloatFxTargetsBucket_mod; export all
+mod FloatFxTargetsBucket_mod;
+pub use FloatFxTargetsBucket_mod::*;
 // class FloatLocalScaleEffect_mod; export all
 mod FloatLocalScaleEffect_mod;
 pub use FloatLocalScaleEffect_mod::*;
@@ -1840,15 +1957,15 @@ pub use FormattedFloatListSettingsController_mod::*;
 // class FormattedIntListSettingsController_mod; export all
 mod FormattedIntListSettingsController_mod;
 pub use FormattedIntListSettingsController_mod::*;
-// class FriendsViewController_mod; export all
-mod FriendsViewController_mod;
-pub use FriendsViewController_mod::*;
+// class FrameTiming_mod; export all
+mod FrameTiming_mod;
+pub use FrameTiming_mod::*;
 // class FullComboMissionObjectiveChecker_mod; export all
 mod FullComboMissionObjectiveChecker_mod;
 pub use FullComboMissionObjectiveChecker_mod::*;
-// class FullScreenPassRendererFeature_mod; export all
-mod FullScreenPassRendererFeature_mod;
-pub use FullScreenPassRendererFeature_mod::*;
+// class FullScreenPassRendererFeature_OldGUID_mod; export all
+mod FullScreenPassRendererFeature_OldGUID_mod;
+pub use FullScreenPassRendererFeature_OldGUID_mod::*;
 // class FxBaseData_mod; export all
 mod FxBaseData_mod;
 pub use FxBaseData_mod::*;
@@ -1858,6 +1975,21 @@ pub use GameCoreSceneSetupData_mod::*;
 // class GameCoreSceneSetup_mod; export all
 mod GameCoreSceneSetup_mod;
 pub use GameCoreSceneSetup_mod::*;
+// class GameDlcIds_mod; export all
+mod GameDlcIds_mod;
+pub use GameDlcIds_mod::*;
+// class GameDlcProductAsyncInstaller_mod; export all
+mod GameDlcProductAsyncInstaller_mod;
+pub use GameDlcProductAsyncInstaller_mod::*;
+// class GameDlcProductSO_mod; export all
+mod GameDlcProductSO_mod;
+pub use GameDlcProductSO_mod::*;
+// class GameDlcPurchaseManager_mod; export all
+mod GameDlcPurchaseManager_mod;
+pub use GameDlcPurchaseManager_mod::*;
+// class GameDlcPurchaseResult_mod; export all
+mod GameDlcPurchaseResult_mod;
+pub use GameDlcPurchaseResult_mod::*;
 // class GameEnergyCounter_mod; export all
 mod GameEnergyCounter_mod;
 pub use GameEnergyCounter_mod::*;
@@ -1876,9 +2008,15 @@ pub use GameLiftNetworkPlayerModel_mod::*;
 // class GameLoader_mod; export all
 mod GameLoader_mod;
 pub use GameLoader_mod::*;
+// class GameMode_mod; export all
+mod GameMode_mod;
+pub use GameMode_mod::*;
 // class GameNoteController_mod; export all
 mod GameNoteController_mod;
 pub use GameNoteController_mod::*;
+// class GameObjectExtensions_mod; export all
+mod GameObjectExtensions_mod;
+pub use GameObjectExtensions_mod::*;
 // class GameObjectIntSwitchEventEffect_mod; export all
 mod GameObjectIntSwitchEventEffect_mod;
 pub use GameObjectIntSwitchEventEffect_mod::*;
@@ -1942,6 +2080,9 @@ pub use GameServersListTableView_mod::*;
 // class GameSessionAnalyticsManager_mod; export all
 mod GameSessionAnalyticsManager_mod;
 pub use GameSessionAnalyticsManager_mod::*;
+// class GameSettingsCommand_mod; export all
+mod GameSettingsCommand_mod;
+pub use GameSettingsCommand_mod::*;
 // class GameSongController_mod; export all
 mod GameSongController_mod;
 pub use GameSongController_mod::*;
@@ -1966,6 +2107,9 @@ pub use GameplayCoreSceneSetupData_mod::*;
 // class GameplayLevelSceneTransitionEvents_mod; export all
 mod GameplayLevelSceneTransitionEvents_mod;
 pub use GameplayLevelSceneTransitionEvents_mod::*;
+// class GameplayModifierCommand_mod; export all
+mod GameplayModifierCommand_mod;
+pub use GameplayModifierCommand_mod::*;
 // class GameplayModifierInfoListItem_mod; export all
 mod GameplayModifierInfoListItem_mod;
 pub use GameplayModifierInfoListItem_mod::*;
@@ -2020,6 +2164,18 @@ pub use GameplayServerMode_mod::*;
 // class GameplaySetupViewController_mod; export all
 mod GameplaySetupViewController_mod;
 pub use GameplaySetupViewController_mod::*;
+// class GameplayTypeExtensions_mod; export all
+mod GameplayTypeExtensions_mod;
+pub use GameplayTypeExtensions_mod::*;
+// class GameplayTypeFilterExtensions_mod; export all
+mod GameplayTypeFilterExtensions_mod;
+pub use GameplayTypeFilterExtensions_mod::*;
+// class GameplayType_mod; export all
+mod GameplayType_mod;
+pub use GameplayType_mod::*;
+// class GameplayTypes_mod; export all
+mod GameplayTypes_mod;
+pub use GameplayTypes_mod::*;
 // class GaussianSeparableBlurRendererSO_mod; export all
 mod GaussianSeparableBlurRendererSO_mod;
 pub use GaussianSeparableBlurRendererSO_mod::*;
@@ -2035,6 +2191,15 @@ pub use GeometryTools_mod::*;
 // class GetAssetBundleFileResult_mod; export all
 mod GetAssetBundleFileResult_mod;
 pub use GetAssetBundleFileResult_mod::*;
+// class GetEntitlementStatusConsoleCommand_mod; export all
+mod GetEntitlementStatusConsoleCommand_mod;
+pub use GetEntitlementStatusConsoleCommand_mod::*;
+// class GetLevelIdsConsoleCommand_mod; export all
+mod GetLevelIdsConsoleCommand_mod;
+pub use GetLevelIdsConsoleCommand_mod::*;
+// class GetPackIdsConsoleCommand_mod; export all
+mod GetPackIdsConsoleCommand_mod;
+pub use GetPackIdsConsoleCommand_mod::*;
 // class GhostDuplicationEffect_mod; export all
 mod GhostDuplicationEffect_mod;
 pub use GhostDuplicationEffect_mod::*;
@@ -2059,6 +2224,12 @@ pub use GradientDirection_mod::*;
 // class GradientImageViewStateTransition_mod; export all
 mod GradientImageViewStateTransition_mod;
 pub use GradientImageViewStateTransition_mod::*;
+// class GradientLutBaker_mod; export all
+mod GradientLutBaker_mod;
+pub use GradientLutBaker_mod::*;
+// class GradientSO_mod; export all
+mod GradientSO_mod;
+pub use GradientSO_mod::*;
 // class GradientTransitionSO_mod; export all
 mod GradientTransitionSO_mod;
 pub use GradientTransitionSO_mod::*;
@@ -2092,15 +2263,15 @@ pub use HMAsyncRequest_mod::*;
 // class HMAutoincrementedRequestId_mod; export all
 mod HMAutoincrementedRequestId_mod;
 pub use HMAutoincrementedRequestId_mod::*;
+// class HMDSessionTracker_mod; export all
+mod HMDSessionTracker_mod;
+pub use HMDSessionTracker_mod::*;
 // class HSVPanelController_mod; export all
 mod HSVPanelController_mod;
 pub use HSVPanelController_mod::*;
 // class HandsMovementMissionObjectiveChecker_mod; export all
 mod HandsMovementMissionObjectiveChecker_mod;
 pub use HandsMovementMissionObjectiveChecker_mod::*;
-// class HapticFeedbackManager_mod; export all
-mod HapticFeedbackManager_mod;
-pub use HapticFeedbackManager_mod::*;
 // class HardwareCategories_mod; export all
 mod HardwareCategories_mod;
 pub use HardwareCategories_mod::*;
@@ -2128,12 +2299,15 @@ pub use HealthWarningFlowCoordinator_mod::*;
 // class HealthWarningSceneSetupData_mod; export all
 mod HealthWarningSceneSetupData_mod;
 pub use HealthWarningSceneSetupData_mod::*;
-// class HealthWarningScenesTransitionSetupDataSO_mod; export all
-mod HealthWarningScenesTransitionSetupDataSO_mod;
-pub use HealthWarningScenesTransitionSetupDataSO_mod::*;
+// class HealthWarningScenesTransitionSetupData_mod; export all
+mod HealthWarningScenesTransitionSetupData_mod;
+pub use HealthWarningScenesTransitionSetupData_mod::*;
 // class HealthWarningViewController_mod; export all
 mod HealthWarningViewController_mod;
 pub use HealthWarningViewController_mod::*;
+// class HelpConsoleCommand_mod; export all
+mod HelpConsoleCommand_mod;
+pub use HelpConsoleCommand_mod::*;
 // class HelpFlowCoordinator_mod; export all
 mod HelpFlowCoordinator_mod;
 pub use HelpFlowCoordinator_mod::*;
@@ -2143,6 +2317,9 @@ pub use HelpMenuViewController_mod::*;
 // class HelpNavigationController_mod; export all
 mod HelpNavigationController_mod;
 pub use HelpNavigationController_mod::*;
+// class HelpTooltipAttribute_mod; export all
+mod HelpTooltipAttribute_mod;
+pub use HelpTooltipAttribute_mod::*;
 // class HologramRays_mod; export all
 mod HologramRays_mod;
 pub use HologramRays_mod::*;
@@ -2239,6 +2416,9 @@ pub use IBitMask_1_mod::*;
 // class IBladeMovementData_mod; export all
 mod IBladeMovementData_mod;
 pub use IBladeMovementData_mod::*;
+// class IBlockLevelGameplayAnalyticsEventsCache_mod; export all
+mod IBlockLevelGameplayAnalyticsEventsCache_mod;
+pub use IBlockLevelGameplayAnalyticsEventsCache_mod::*;
 // class IBloomPrePassParams_mod; export all
 mod IBloomPrePassParams_mod;
 pub use IBloomPrePassParams_mod::*;
@@ -2365,9 +2545,6 @@ pub use IGameplayColorScheme_mod::*;
 // class IGameplayRpcManager_mod; export all
 mod IGameplayRpcManager_mod;
 pub use IGameplayRpcManager_mod::*;
-// class IHapticFeedbackPlayer_mod; export all
-mod IHapticFeedbackPlayer_mod;
-pub use IHapticFeedbackPlayer_mod::*;
 // class IHealthCheckService_mod; export all
 mod IHealthCheckService_mod;
 pub use IHealthCheckService_mod::*;
@@ -2452,6 +2629,9 @@ pub use IMissionNodesManager_mod::*;
 // class IMockBeatmapDataProvider_mod; export all
 mod IMockBeatmapDataProvider_mod;
 pub use IMockBeatmapDataProvider_mod::*;
+// class IMockPlayerEntitlementResolver_mod; export all
+mod IMockPlayerEntitlementResolver_mod;
+pub use IMockPlayerEntitlementResolver_mod::*;
 // class IMockPlayerScoreCalculator_mod; export all
 mod IMockPlayerScoreCalculator_mod;
 pub use IMockPlayerScoreCalculator_mod::*;
@@ -2485,6 +2665,12 @@ pub use IMultiplayerStatusModel_mod::*;
 // class INetworkConfig_mod; export all
 mod INetworkConfig_mod;
 pub use INetworkConfig_mod::*;
+// class INetworkPacketProcessedHandler_1_mod; export all
+mod INetworkPacketProcessedHandler_1_mod;
+pub use INetworkPacketProcessedHandler_1_mod::*;
+// class INetworkPacketProcessor_1_mod; export all
+mod INetworkPacketProcessor_1_mod;
+pub use INetworkPacketProcessor_1_mod::*;
 // class INetworkPacketSerializer_1_mod; export all
 mod INetworkPacketSerializer_1_mod;
 pub use INetworkPacketSerializer_1_mod::*;
@@ -2563,6 +2749,9 @@ pub use IPacketPool_1_mod::*;
 // class IPacketPool_mod; export all
 mod IPacketPool_mod;
 pub use IPacketPool_mod::*;
+// class IPerformanceBoostController_mod; export all
+mod IPerformanceBoostController_mod;
+pub use IPerformanceBoostController_mod::*;
 // class IPlayerDataModel_mod; export all
 mod IPlayerDataModel_mod;
 pub use IPlayerDataModel_mod::*;
@@ -2701,15 +2890,15 @@ pub use ISyncStateDeltaSerializable_1_mod::*;
 // class ISyncStateSerializable_1_mod; export all
 mod ISyncStateSerializable_1_mod;
 pub use ISyncStateSerializable_1_mod::*;
+// class ITerminalView_mod; export all
+mod ITerminalView_mod;
+pub use ITerminalView_mod::*;
 // class ITimeProvider_mod; export all
 mod ITimeProvider_mod;
 pub use ITimeProvider_mod::*;
 // class IUnifiedNetworkPlayerModel_mod; export all
 mod IUnifiedNetworkPlayerModel_mod;
 pub use IUnifiedNetworkPlayerModel_mod::*;
-// class IUnityXRHapticsHandler_mod; export all
-mod IUnityXRHapticsHandler_mod;
-pub use IUnityXRHapticsHandler_mod::*;
 // class IVRInputModule_mod; export all
 mod IVRInputModule_mod;
 pub use IVRInputModule_mod::*;
@@ -2725,15 +2914,15 @@ pub use IVariableMovementDataProvider_mod::*;
 // class IVerboseLogger_mod; export all
 mod IVerboseLogger_mod;
 pub use IVerboseLogger_mod::*;
+// class IXRSystemState_mod; export all
+mod IXRSystemState_mod;
+pub use IXRSystemState_mod::*;
 // class IgnoranceConnectionManager_mod; export all
 mod IgnoranceConnectionManager_mod;
 pub use IgnoranceConnectionManager_mod::*;
 // class IgnoreForReflectionProbeBaking_mod; export all
 mod IgnoreForReflectionProbeBaking_mod;
 pub use IgnoreForReflectionProbeBaking_mod::*;
-// class ImageEffectController_mod; export all
-mod ImageEffectController_mod;
-pub use ImageEffectController_mod::*;
 // class ImageWithHintItemsList_mod; export all
 mod ImageWithHintItemsList_mod;
 pub use ImageWithHintItemsList_mod::*;
@@ -2770,15 +2959,15 @@ pub use InstancedMaterialLightWithId_mod::*;
 // class InstantMenuButtonTrigger_mod; export all
 mod InstantMenuButtonTrigger_mod;
 pub use InstantMenuButtonTrigger_mod::*;
+// class IntCvar_mod; export all
+mod IntCvar_mod;
+pub use IntCvar_mod::*;
 // class IntFxBaseData_mod; export all
 mod IntFxBaseData_mod;
 pub use IntFxBaseData_mod::*;
 // class IntVfxBeatmapEventDataBox_mod; export all
 mod IntVfxBeatmapEventDataBox_mod;
 pub use IntVfxBeatmapEventDataBox_mod::*;
-// class InternalPlatformInstaller_mod; export all
-mod InternalPlatformInstaller_mod;
-pub use InternalPlatformInstaller_mod::*;
 // class InternetConnectionChecker_mod; export all
 mod InternetConnectionChecker_mod;
 pub use InternetConnectionChecker_mod::*;
@@ -2797,6 +2986,9 @@ pub use IntroTutorialController_mod::*;
 // class IntroTutorialRing_mod; export all
 mod IntroTutorialRing_mod;
 pub use IntroTutorialRing_mod::*;
+// class InvalidBeatmapDataException_mod; export all
+mod InvalidBeatmapDataException_mod;
+pub use InvalidBeatmapDataException_mod::*;
 // class InvitePolicy_mod; export all
 mod InvitePolicy_mod;
 pub use InvitePolicy_mod::*;
@@ -2818,18 +3010,12 @@ pub use JumpMarker_mod::*;
 // class JumpReceiver_mod; export all
 mod JumpReceiver_mod;
 pub use JumpReceiver_mod::*;
-// class KawaseBloomMainEffectSO_mod; export all
-mod KawaseBloomMainEffectSO_mod;
-pub use KawaseBloomMainEffectSO_mod::*;
 // class KawaseBlurRendererSO_mod; export all
 mod KawaseBlurRendererSO_mod;
 pub use KawaseBlurRendererSO_mod::*;
 // class KickPlayerPacket_mod; export all
 mod KickPlayerPacket_mod;
 pub use KickPlayerPacket_mod::*;
-// class KnucklesUnityXRHapticsHandler_mod; export all
-mod KnucklesUnityXRHapticsHandler_mod;
-pub use KnucklesUnityXRHapticsHandler_mod::*;
 // class LanguageFactory_mod; export all
 mod LanguageFactory_mod;
 pub use LanguageFactory_mod::*;
@@ -2839,9 +3025,6 @@ pub use LanguageSettingsController_mod::*;
 // class LanguageSettingsViewController_mod; export all
 mod LanguageSettingsViewController_mod;
 pub use LanguageSettingsViewController_mod::*;
-// class LastUsedBeatmapDataCache_mod; export all
-mod LastUsedBeatmapDataCache_mod;
-pub use LastUsedBeatmapDataCache_mod::*;
 // class LayerMasks_mod; export all
 mod LayerMasks_mod;
 pub use LayerMasks_mod::*;
@@ -2893,6 +3076,9 @@ pub use LevelCollectionViewController_mod::*;
 // class LevelCompletionResultsAnalyticsHelper_mod; export all
 mod LevelCompletionResultsAnalyticsHelper_mod;
 pub use LevelCompletionResultsAnalyticsHelper_mod::*;
+// class LevelCompletionResultsBase_mod; export all
+mod LevelCompletionResultsBase_mod;
+pub use LevelCompletionResultsBase_mod::*;
 // class LevelCompletionResultsHelper_mod; export all
 mod LevelCompletionResultsHelper_mod;
 pub use LevelCompletionResultsHelper_mod::*;
@@ -2926,9 +3112,6 @@ pub use LevelInfo_mod::*;
 // class LevelListTableCell_mod; export all
 mod LevelListTableCell_mod;
 pub use LevelListTableCell_mod::*;
-// class LevelMissionParser_mod; export all
-mod LevelMissionParser_mod;
-pub use LevelMissionParser_mod::*;
 // class LevelPackDetailViewController_mod; export all
 mod LevelPackDetailViewController_mod;
 pub use LevelPackDetailViewController_mod::*;
@@ -2941,9 +3124,15 @@ pub use LevelPackInfo_mod::*;
 // class LevelParamsPanel_mod; export all
 mod LevelParamsPanel_mod;
 pub use LevelParamsPanel_mod::*;
-// class LevelScenesTransitionSetupDataSO_mod; export all
-mod LevelScenesTransitionSetupDataSO_mod;
-pub use LevelScenesTransitionSetupDataSO_mod::*;
+// class LevelProductDataExtensions_mod; export all
+mod LevelProductDataExtensions_mod;
+pub use LevelProductDataExtensions_mod::*;
+// class LevelScenesTransitionSetupData_mod; export all
+mod LevelScenesTransitionSetupData_mod;
+pub use LevelScenesTransitionSetupData_mod::*;
+// class LevelScore_mod; export all
+mod LevelScore_mod;
+pub use LevelScore_mod::*;
 // class LevelSearchViewController_mod; export all
 mod LevelSearchViewController_mod;
 pub use LevelSearchViewController_mod::*;
@@ -2980,6 +3169,9 @@ pub use LightColorBeatmapEventDataProcessor_mod::*;
 // class LightColorBeatmapEventData_mod; export all
 mod LightColorBeatmapEventData_mod;
 pub use LightColorBeatmapEventData_mod::*;
+// class LightColorEventHandler_mod; export all
+mod LightColorEventHandler_mod;
+pub use LightColorEventHandler_mod::*;
 // class LightColorGroupEffectManager_mod; export all
 mod LightColorGroupEffectManager_mod;
 pub use LightColorGroupEffectManager_mod::*;
@@ -2995,9 +3187,21 @@ pub use LightColorGroup_mod::*;
 // class LightConstants_mod; export all
 mod LightConstants_mod;
 pub use LightConstants_mod::*;
+// class LightGroupAxis_mod; export all
+mod LightGroupAxis_mod;
+pub use LightGroupAxis_mod::*;
 // class LightGroupCircularLayouter_mod; export all
 mod LightGroupCircularLayouter_mod;
 pub use LightGroupCircularLayouter_mod::*;
+// class LightGroupCountProviderComposite_mod; export all
+mod LightGroupCountProviderComposite_mod;
+pub use LightGroupCountProviderComposite_mod::*;
+// class LightGroupCountProviderDefault_mod; export all
+mod LightGroupCountProviderDefault_mod;
+pub use LightGroupCountProviderDefault_mod::*;
+// class LightGroupCountProvider_mod; export all
+mod LightGroupCountProvider_mod;
+pub use LightGroupCountProvider_mod::*;
 // class LightGroupEditorPrefabContext_mod; export all
 mod LightGroupEditorPrefabContext_mod;
 pub use LightGroupEditorPrefabContext_mod::*;
@@ -3028,6 +3232,9 @@ pub use LightGroupSO_mod::*;
 // class LightGroupSubsystem_mod; export all
 mod LightGroupSubsystem_mod;
 pub use LightGroupSubsystem_mod::*;
+// class LightGroupTranslationLimits_mod; export all
+mod LightGroupTranslationLimits_mod;
+pub use LightGroupTranslationLimits_mod::*;
 // class LightGroupTranslationXTransform_mod; export all
 mod LightGroupTranslationXTransform_mod;
 pub use LightGroupTranslationXTransform_mod::*;
@@ -3070,6 +3277,9 @@ pub use LightRotationDirection_mod::*;
 // class LightRotationEventEffect_mod; export all
 mod LightRotationEventEffect_mod;
 pub use LightRotationEventEffect_mod::*;
+// class LightRotationEventHandler_mod; export all
+mod LightRotationEventHandler_mod;
+pub use LightRotationEventHandler_mod::*;
 // class LightRotationGroupEffectManager_mod; export all
 mod LightRotationGroupEffectManager_mod;
 pub use LightRotationGroupEffectManager_mod::*;
@@ -3100,6 +3310,9 @@ pub use LightTranslationBeatmapEventDataProcessor_mod::*;
 // class LightTranslationBeatmapEventData_mod; export all
 mod LightTranslationBeatmapEventData_mod;
 pub use LightTranslationBeatmapEventData_mod::*;
+// class LightTranslationEventHandler_mod; export all
+mod LightTranslationEventHandler_mod;
+pub use LightTranslationEventHandler_mod::*;
 // class LightTranslationGroupEffectManager_mod; export all
 mod LightTranslationGroupEffectManager_mod;
 pub use LightTranslationGroupEffectManager_mod::*;
@@ -3175,6 +3388,9 @@ pub use LoadBeatmapLevelDataResult_mod::*;
 // class LoadingControl_mod; export all
 mod LoadingControl_mod;
 pub use LoadingControl_mod::*;
+// class LobbyAvatarItemsInstaller_mod; export all
+mod LobbyAvatarItemsInstaller_mod;
+pub use LobbyAvatarItemsInstaller_mod::*;
 // class LobbyDataModelInstaller_mod; export all
 mod LobbyDataModelInstaller_mod;
 pub use LobbyDataModelInstaller_mod::*;
@@ -3280,6 +3496,18 @@ pub use MainEffectCore_mod::*;
 // class MainEffectGraphicsSettingsPresetsSO_mod; export all
 mod MainEffectGraphicsSettingsPresetsSO_mod;
 pub use MainEffectGraphicsSettingsPresetsSO_mod::*;
+// class MainEffectLoadingIndicatorPass_mod; export all
+mod MainEffectLoadingIndicatorPass_mod;
+pub use MainEffectLoadingIndicatorPass_mod::*;
+// class MainEffectPostRenderPass_mod; export all
+mod MainEffectPostRenderPass_mod;
+pub use MainEffectPostRenderPass_mod::*;
+// class MainEffectPreRenderPass_mod; export all
+mod MainEffectPreRenderPass_mod;
+pub use MainEffectPreRenderPass_mod::*;
+// class MainEffectRenderData_mod; export all
+mod MainEffectRenderData_mod;
+pub use MainEffectRenderData_mod::*;
 // class MainEffectRendererFeature_mod; export all
 mod MainEffectRendererFeature_mod;
 pub use MainEffectRendererFeature_mod::*;
@@ -3316,6 +3544,15 @@ pub use MainSystemInit_mod::*;
 // class MainThreadDispatcher_mod; export all
 mod MainThreadDispatcher_mod;
 pub use MainThreadDispatcher_mod::*;
+// class MakeRunEnvFileCommand_mod; export all
+mod MakeRunEnvFileCommand_mod;
+pub use MakeRunEnvFileCommand_mod::*;
+// class MakeRunPackFileCommand_mod; export all
+mod MakeRunPackFileCommand_mod;
+pub use MakeRunPackFileCommand_mod::*;
+// class MakeRunsongFileBaseCommand_mod; export all
+mod MakeRunsongFileBaseCommand_mod;
+pub use MakeRunsongFileBaseCommand_mod::*;
 // class MaterialController_mod; export all
 mod MaterialController_mod;
 pub use MaterialController_mod::*;
@@ -3352,6 +3589,9 @@ pub use MaterialPropertyBlockFloatCurve_mod::*;
 // class MaterialPropertyBlockLocalScaleAnimator_mod; export all
 mod MaterialPropertyBlockLocalScaleAnimator_mod;
 pub use MaterialPropertyBlockLocalScaleAnimator_mod::*;
+// class MaterialPropertyBlockPanStutter_mod; export all
+mod MaterialPropertyBlockPanStutter_mod;
+pub use MaterialPropertyBlockPanStutter_mod::*;
 // class MaterialPropertyBlockPositionUpdater_mod; export all
 mod MaterialPropertyBlockPositionUpdater_mod;
 pub use MaterialPropertyBlockPositionUpdater_mod::*;
@@ -3385,6 +3625,9 @@ pub use MemoryPoolContainer_1_mod::*;
 // class MemoryPoolContainer_2_mod; export all
 mod MemoryPoolContainer_2_mod;
 pub use MemoryPoolContainer_2_mod::*;
+// class MemoryUsageConsoleCommand_mod; export all
+mod MemoryUsageConsoleCommand_mod;
+pub use MemoryUsageConsoleCommand_mod::*;
 // class MenuDestination_mod; export all
 mod MenuDestination_mod;
 pub use MenuDestination_mod::*;
@@ -3406,12 +3649,9 @@ pub use MenuPlayerController_mod::*;
 // class MenuRpcManager_mod; export all
 mod MenuRpcManager_mod;
 pub use MenuRpcManager_mod::*;
-// class MenuSceneSetup_mod; export all
-mod MenuSceneSetup_mod;
-pub use MenuSceneSetup_mod::*;
-// class MenuScenesTransitionSetupDataSO_mod; export all
-mod MenuScenesTransitionSetupDataSO_mod;
-pub use MenuScenesTransitionSetupDataSO_mod::*;
+// class MenuScenesTransitionSetupData_mod; export all
+mod MenuScenesTransitionSetupData_mod;
+pub use MenuScenesTransitionSetupData_mod::*;
 // class MenuShockwave_mod; export all
 mod MenuShockwave_mod;
 pub use MenuShockwave_mod::*;
@@ -3421,15 +3661,27 @@ pub use MenuTransitionsHelper_mod::*;
 // class MeshRendererSwitchEventEffect_mod; export all
 mod MeshRendererSwitchEventEffect_mod;
 pub use MeshRendererSwitchEventEffect_mod::*;
-// class MirrorCamera_mod; export all
-mod MirrorCamera_mod;
-pub use MirrorCamera_mod::*;
+// class MetaApiUserAgentProviderInstaller_mod; export all
+mod MetaApiUserAgentProviderInstaller_mod;
+pub use MetaApiUserAgentProviderInstaller_mod::*;
+// class MirrorFrameData_mod; export all
+mod MirrorFrameData_mod;
+pub use MirrorFrameData_mod::*;
+// class MirrorReflectionMath_mod; export all
+mod MirrorReflectionMath_mod;
+pub use MirrorReflectionMath_mod::*;
+// class MirrorRendererFeature_mod; export all
+mod MirrorRendererFeature_mod;
+pub use MirrorRendererFeature_mod::*;
 // class MirrorRendererGraphicsSettingsPresets_mod; export all
 mod MirrorRendererGraphicsSettingsPresets_mod;
 pub use MirrorRendererGraphicsSettingsPresets_mod::*;
 // class MirrorRendererSO_mod; export all
 mod MirrorRendererSO_mod;
 pub use MirrorRendererSO_mod::*;
+// class MirrorType_mod; export all
+mod MirrorType_mod;
+pub use MirrorType_mod::*;
 // class Mirror_mod; export all
 mod Mirror_mod;
 pub use Mirror_mod::*;
@@ -3508,18 +3760,15 @@ pub use MissionLevelGameplayManager_mod::*;
 // class MissionLevelModifiersViewController_mod; export all
 mod MissionLevelModifiersViewController_mod;
 pub use MissionLevelModifiersViewController_mod::*;
-// class MissionLevelNoTransitionInstaller_mod; export all
-mod MissionLevelNoTransitionInstaller_mod;
-pub use MissionLevelNoTransitionInstaller_mod::*;
 // class MissionLevelRestartController_mod; export all
 mod MissionLevelRestartController_mod;
 pub use MissionLevelRestartController_mod::*;
 // class MissionLevelReturnToMenuController_mod; export all
 mod MissionLevelReturnToMenuController_mod;
 pub use MissionLevelReturnToMenuController_mod::*;
-// class MissionLevelScenesTransitionSetupDataSO_mod; export all
-mod MissionLevelScenesTransitionSetupDataSO_mod;
-pub use MissionLevelScenesTransitionSetupDataSO_mod::*;
+// class MissionLevelScenesTransitionSetupData_mod; export all
+mod MissionLevelScenesTransitionSetupData_mod;
+pub use MissionLevelScenesTransitionSetupData_mod::*;
 // class MissionMapAnimationController_mod; export all
 mod MissionMapAnimationController_mod;
 pub use MissionMapAnimationController_mod::*;
@@ -3565,6 +3814,12 @@ pub use MissionObjectiveResult_mod::*;
 // class MissionObjectiveStyleSO_mod; export all
 mod MissionObjectiveStyleSO_mod;
 pub use MissionObjectiveStyleSO_mod::*;
+// class MissionObjectiveTypeCollectionInstallerSO_mod; export all
+mod MissionObjectiveTypeCollectionInstallerSO_mod;
+pub use MissionObjectiveTypeCollectionInstallerSO_mod::*;
+// class MissionObjectiveTypeCollection_mod; export all
+mod MissionObjectiveTypeCollection_mod;
+pub use MissionObjectiveTypeCollection_mod::*;
 // class MissionObjectiveTypeSO_mod; export all
 mod MissionObjectiveTypeSO_mod;
 pub use MissionObjectiveTypeSO_mod::*;
@@ -3655,6 +3910,12 @@ pub use MockPlayerAuthenticationTokenProvider_mod::*;
 // class MockPlayerAvatarType_mod; export all
 mod MockPlayerAvatarType_mod;
 pub use MockPlayerAvatarType_mod::*;
+// class MockPlayerDlcOwnership_mod; export all
+mod MockPlayerDlcOwnership_mod;
+pub use MockPlayerDlcOwnership_mod::*;
+// class MockPlayerEntitlementResolver_mod; export all
+mod MockPlayerEntitlementResolver_mod;
+pub use MockPlayerEntitlementResolver_mod::*;
 // class MockPlayerFiniteStateMachine_mod; export all
 mod MockPlayerFiniteStateMachine_mod;
 pub use MockPlayerFiniteStateMachine_mod::*;
@@ -3706,6 +3967,9 @@ pub use MockServerSettings_mod::*;
 // class MockVRHelper_mod; export all
 mod MockVRHelper_mod;
 pub use MockVRHelper_mod::*;
+// class MockXRSystemState_mod; export all
+mod MockXRSystemState_mod;
+pub use MockXRSystemState_mod::*;
 // class ModifiersSelectionView_mod; export all
 mod ModifiersSelectionView_mod;
 pub use ModifiersSelectionView_mod::*;
@@ -3742,6 +4006,9 @@ pub use MovementHistoryRecorder_mod::*;
 // class MultiClickButtonController_mod; export all
 mod MultiClickButtonController_mod;
 pub use MultiClickButtonController_mod::*;
+// class MultiplayerActiveHand_mod; export all
+mod MultiplayerActiveHand_mod;
+pub use MultiplayerActiveHand_mod::*;
 // class MultiplayerActivePlayersTimeOffsetAverage_mod; export all
 mod MultiplayerActivePlayersTimeOffsetAverage_mod;
 pub use MultiplayerActivePlayersTimeOffsetAverage_mod::*;
@@ -3916,15 +4183,12 @@ pub use MultiplayerLevelFinishedController_mod::*;
 // class MultiplayerLevelLoader_mod; export all
 mod MultiplayerLevelLoader_mod;
 pub use MultiplayerLevelLoader_mod::*;
-// class MultiplayerLevelNoTransitionInstaller_mod; export all
-mod MultiplayerLevelNoTransitionInstaller_mod;
-pub use MultiplayerLevelNoTransitionInstaller_mod::*;
 // class MultiplayerLevelSceneSetupData_mod; export all
 mod MultiplayerLevelSceneSetupData_mod;
 pub use MultiplayerLevelSceneSetupData_mod::*;
-// class MultiplayerLevelScenesTransitionSetupDataSO_mod; export all
-mod MultiplayerLevelScenesTransitionSetupDataSO_mod;
-pub use MultiplayerLevelScenesTransitionSetupDataSO_mod::*;
+// class MultiplayerLevelScenesTransitionSetupData_mod; export all
+mod MultiplayerLevelScenesTransitionSetupData_mod;
+pub use MultiplayerLevelScenesTransitionSetupData_mod::*;
 // class MultiplayerLevelSelectionFlowCoordinator_mod; export all
 mod MultiplayerLevelSelectionFlowCoordinator_mod;
 pub use MultiplayerLevelSelectionFlowCoordinator_mod::*;
@@ -4270,6 +4534,24 @@ pub use NoRichPresencePlatformHandler_mod::*;
 // class NoTransitionButtonSelectableStateController_mod; export all
 mod NoTransitionButtonSelectableStateController_mod;
 pub use NoTransitionButtonSelectableStateController_mod::*;
+// class NoTransitionCircleSliderSelectableStateController_mod; export all
+mod NoTransitionCircleSliderSelectableStateController_mod;
+pub use NoTransitionCircleSliderSelectableStateController_mod::*;
+// class NoTransitionColorGradientSlider_mod; export all
+mod NoTransitionColorGradientSlider_mod;
+pub use NoTransitionColorGradientSlider_mod::*;
+// class NoTransitionColorHueSlider_mod; export all
+mod NoTransitionColorHueSlider_mod;
+pub use NoTransitionColorHueSlider_mod::*;
+// class NoTransitionColorSaturationValueSlider_mod; export all
+mod NoTransitionColorSaturationValueSlider_mod;
+pub use NoTransitionColorSaturationValueSlider_mod::*;
+// class NoTransitionSlider2DSelectableStateController_mod; export all
+mod NoTransitionSlider2DSelectableStateController_mod;
+pub use NoTransitionSlider2DSelectableStateController_mod::*;
+// class NoTransitionTextSliderSelectableStateController_mod; export all
+mod NoTransitionTextSliderSelectableStateController_mod;
+pub use NoTransitionTextSliderSelectableStateController_mod::*;
 // class NoTransitionToggleSelectableStateController_mod; export all
 mod NoTransitionToggleSelectableStateController_mod;
 pub use NoTransitionToggleSelectableStateController_mod::*;
@@ -4297,6 +4579,12 @@ pub use NodeStatePropertyType_mod::*;
 // class Noise3DTexturesGenerator_mod; export all
 mod Noise3DTexturesGenerator_mod;
 pub use Noise3DTexturesGenerator_mod::*;
+// class NoopBlockLevelGameplayAnalyticsEventsCache_mod; export all
+mod NoopBlockLevelGameplayAnalyticsEventsCache_mod;
+pub use NoopBlockLevelGameplayAnalyticsEventsCache_mod::*;
+// class NormalizedHash_mod; export all
+mod NormalizedHash_mod;
+pub use NormalizedHash_mod::*;
 // class NoteBasicCutInfoHelper_mod; export all
 mod NoteBasicCutInfoHelper_mod;
 pub use NoteBasicCutInfoHelper_mod::*;
@@ -4420,12 +4708,15 @@ pub use NoteVisualModifierType_mod::*;
 // class NoteWaiting_mod; export all
 mod NoteWaiting_mod;
 pub use NoteWaiting_mod::*;
-// class NullAllowedIf_mod; export all
-mod NullAllowedIf_mod;
-pub use NullAllowedIf_mod::*;
-// class NullAllowed_mod; export all
-mod NullAllowed_mod;
-pub use NullAllowed_mod::*;
+// class NullAllowedAttribute_mod; export all
+mod NullAllowedAttribute_mod;
+pub use NullAllowedAttribute_mod::*;
+// class NullAllowedContext_mod; export all
+mod NullAllowedContext_mod;
+pub use NullAllowedContext_mod::*;
+// class NullAllowedIfAttribute_mod; export all
+mod NullAllowedIfAttribute_mod;
+pub use NullAllowedIfAttribute_mod::*;
 // class NullableScriptableObjectInstaller_mod; export all
 mod NullableScriptableObjectInstaller_mod;
 pub use NullableScriptableObjectInstaller_mod::*;
@@ -5002,9 +5293,6 @@ pub use ObstacleSpawnData_mod::*;
 // class ObstacleSpawnInfoNetSerializable_mod; export all
 mod ObstacleSpawnInfoNetSerializable_mod;
 pub use ObstacleSpawnInfoNetSerializable_mod::*;
-// class OculusAdvancedHapticFeedbackPlayer_mod; export all
-mod OculusAdvancedHapticFeedbackPlayer_mod;
-pub use OculusAdvancedHapticFeedbackPlayer_mod::*;
 // class OculusAnalyticsModel_mod; export all
 mod OculusAnalyticsModel_mod;
 pub use OculusAnalyticsModel_mod::*;
@@ -5014,6 +5302,12 @@ pub use OculusBeatmapDataAssetFileModel_mod::*;
 // class OculusDeeplinkManager_mod; export all
 mod OculusDeeplinkManager_mod;
 pub use OculusDeeplinkManager_mod::*;
+// class OculusGameDlcProductCollectionModel_mod; export all
+mod OculusGameDlcProductCollectionModel_mod;
+pub use OculusGameDlcProductCollectionModel_mod::*;
+// class OculusGameDlcProductSO_mod; export all
+mod OculusGameDlcProductSO_mod;
+pub use OculusGameDlcProductSO_mod::*;
 // class OculusInvitePlatformHandler_mod; export all
 mod OculusInvitePlatformHandler_mod;
 pub use OculusInvitePlatformHandler_mod::*;
@@ -5026,9 +5320,6 @@ pub use OculusLevelProductPacksSO_mod::*;
 // class OculusMetrics_mod; export all
 mod OculusMetrics_mod;
 pub use OculusMetrics_mod::*;
-// class OculusNetworkPlayerModel_mod; export all
-mod OculusNetworkPlayerModel_mod;
-pub use OculusNetworkPlayerModel_mod::*;
 // class OculusPlatformAdditionalContentModel_mod; export all
 mod OculusPlatformAdditionalContentModel_mod;
 pub use OculusPlatformAdditionalContentModel_mod::*;
@@ -5041,9 +5332,6 @@ pub use OculusRichPresencePlatformHandler_mod::*;
 // class OculusTestExperiment_mod; export all
 mod OculusTestExperiment_mod;
 pub use OculusTestExperiment_mod::*;
-// class OculusVRHelper_mod; export all
-mod OculusVRHelper_mod;
-pub use OculusVRHelper_mod::*;
 // class OffsetByBeatmapObjectSpawnCenter_mod; export all
 mod OffsetByBeatmapObjectSpawnCenter_mod;
 pub use OffsetByBeatmapObjectSpawnCenter_mod::*;
@@ -5053,12 +5341,21 @@ pub use OffsetDirectionExtensions_mod::*;
 // class OffsetDirection_mod; export all
 mod OffsetDirection_mod;
 pub use OffsetDirection_mod::*;
+// class OnTilePostProcessFeature_mod; export all
+mod OnTilePostProcessFeature_mod;
+pub use OnTilePostProcessFeature_mod::*;
+// class OnTilePostProcessPass_mod; export all
+mod OnTilePostProcessPass_mod;
+pub use OnTilePostProcessPass_mod::*;
 // class OnWillRenderObjectTrigger_mod; export all
 mod OnWillRenderObjectTrigger_mod;
 pub use OnWillRenderObjectTrigger_mod::*;
 // class OneTimeLightColorEffect_mod; export all
 mod OneTimeLightColorEffect_mod;
 pub use OneTimeLightColorEffect_mod::*;
+// class OpenBeatmapLevelDestination_mod; export all
+mod OpenBeatmapLevelDestination_mod;
+pub use OpenBeatmapLevelDestination_mod::*;
 // class OpenProductStoreResult_mod; export all
 mod OpenProductStoreResult_mod;
 pub use OpenProductStoreResult_mod::*;
@@ -5068,6 +5365,9 @@ pub use OpenXRRuntimeBasedActionBindingComposite_mod::*;
 // class OperationResultExtensions_mod; export all
 mod OperationResultExtensions_mod;
 pub use OperationResultExtensions_mod::*;
+// class OptionalArgument_1_mod; export all
+mod OptionalArgument_1_mod;
+pub use OptionalArgument_1_mod::*;
 // class OptionsViewController_mod; export all
 mod OptionsViewController_mod;
 pub use OptionsViewController_mod::*;
@@ -5077,6 +5377,12 @@ pub use OrderedSet_1_mod::*;
 // class OtherSettingsViewController_mod; export all
 mod OtherSettingsViewController_mod;
 pub use OtherSettingsViewController_mod::*;
+// class OverdrawComputePass_mod; export all
+mod OverdrawComputePass_mod;
+pub use OverdrawComputePass_mod::*;
+// class OverdrawRendererFeature_mod; export all
+mod OverdrawRendererFeature_mod;
+pub use OverdrawRendererFeature_mod::*;
 // class OverridableGradientDirection_mod; export all
 mod OverridableGradientDirection_mod;
 pub use OverridableGradientDirection_mod::*;
@@ -5167,9 +5473,6 @@ pub use ParticleSystemLightWithIds_mod::*;
 // class PartyFreePlayFlowCoordinator_mod; export all
 mod PartyFreePlayFlowCoordinator_mod;
 pub use PartyFreePlayFlowCoordinator_mod::*;
-// class PartyMessageHandler_mod; export all
-mod PartyMessageHandler_mod;
-pub use PartyMessageHandler_mod::*;
 // class PathsHolder_mod; export all
 mod PathsHolder_mod;
 pub use PathsHolder_mod::*;
@@ -5212,9 +5515,6 @@ pub use PerformanceVisualizer_mod::*;
 // class PerlinNoise_mod; export all
 mod PerlinNoise_mod;
 pub use PerlinNoise_mod::*;
-// class PersistentAudioNoiseController_mod; export all
-mod PersistentAudioNoiseController_mod;
-pub use PersistentAudioNoiseController_mod::*;
 // class PersistentScriptableObject_mod; export all
 mod PersistentScriptableObject_mod;
 pub use PersistentScriptableObject_mod::*;
@@ -5227,6 +5527,15 @@ pub use PingPacket_mod::*;
 // class PingUtility_mod; export all
 mod PingUtility_mod;
 pub use PingUtility_mod::*;
+// class PlanarMirrorBloomPass_mod; export all
+mod PlanarMirrorBloomPass_mod;
+pub use PlanarMirrorBloomPass_mod::*;
+// class PlanarMirrorInitializePass_mod; export all
+mod PlanarMirrorInitializePass_mod;
+pub use PlanarMirrorInitializePass_mod::*;
+// class PlanarMirrorRenderPass_mod; export all
+mod PlanarMirrorRenderPass_mod;
+pub use PlanarMirrorRenderPass_mod::*;
 // class PlatformAuthenticationTokenProvider_mod; export all
 mod PlatformAuthenticationTokenProvider_mod;
 pub use PlatformAuthenticationTokenProvider_mod::*;
@@ -5245,18 +5554,21 @@ pub use PlatformLeaderboardsHandler_mod::*;
 // class PlatformLeaderboardsModel_mod; export all
 mod PlatformLeaderboardsModel_mod;
 pub use PlatformLeaderboardsModel_mod::*;
+// class PlatformLoader_mod; export all
+mod PlatformLoader_mod;
+pub use PlatformLoader_mod::*;
 // class PlatformLogger_mod; export all
 mod PlatformLogger_mod;
 pub use PlatformLogger_mod::*;
-// class PlatformNetworkPlayerModel_mod; export all
-mod PlatformNetworkPlayerModel_mod;
-pub use PlatformNetworkPlayerModel_mod::*;
+// class PlatformPersistenceContainerInstaller_mod; export all
+mod PlatformPersistenceContainerInstaller_mod;
+pub use PlatformPersistenceContainerInstaller_mod::*;
+// class PlatformPersistenceContainer_mod; export all
+mod PlatformPersistenceContainer_mod;
+pub use PlatformPersistenceContainer_mod::*;
 // class PlatformUpdater_mod; export all
 mod PlatformUpdater_mod;
 pub use PlatformUpdater_mod::*;
-// class PlatformUserAuthTokenData_mod; export all
-mod PlatformUserAuthTokenData_mod;
-pub use PlatformUserAuthTokenData_mod::*;
 // class PlayAudioOnGameEventController_mod; export all
 mod PlayAudioOnGameEventController_mod;
 pub use PlayAudioOnGameEventController_mod::*;
@@ -5278,6 +5590,9 @@ pub use PlayerAvatarPacket_mod::*;
 // class PlayerConnectedPacket_mod; export all
 mod PlayerConnectedPacket_mod;
 pub use PlayerConnectedPacket_mod::*;
+// class PlayerControllerDataPacket_mod; export all
+mod PlayerControllerDataPacket_mod;
+pub use PlayerControllerDataPacket_mod::*;
 // class PlayerDataAsyncLoader_mod; export all
 mod PlayerDataAsyncLoader_mod;
 pub use PlayerDataAsyncLoader_mod::*;
@@ -5344,6 +5659,12 @@ pub use PlayerSensitivityDropdown_mod::*;
 // class PlayerSensitivityFlag_mod; export all
 mod PlayerSensitivityFlag_mod;
 pub use PlayerSensitivityFlag_mod::*;
+// class PlayerSensitivitySettingsCommand_mod; export all
+mod PlayerSensitivitySettingsCommand_mod;
+pub use PlayerSensitivitySettingsCommand_mod::*;
+// class PlayerSettingsCommand_mod; export all
+mod PlayerSettingsCommand_mod;
+pub use PlayerSettingsCommand_mod::*;
 // class PlayerSettingsPanelController_mod; export all
 mod PlayerSettingsPanelController_mod;
 pub use PlayerSettingsPanelController_mod::*;
@@ -5476,24 +5797,21 @@ pub use PreviousColorPanelController_mod::*;
 // class PrivacyPolicyDisplayViewController_mod; export all
 mod PrivacyPolicyDisplayViewController_mod;
 pub use PrivacyPolicyDisplayViewController_mod::*;
-// class PrivacyPolicyNoticeDisplayViewController_mod; export all
-mod PrivacyPolicyNoticeDisplayViewController_mod;
-pub use PrivacyPolicyNoticeDisplayViewController_mod::*;
-// class PrivacyPolicyNoticeViewController_mod; export all
-mod PrivacyPolicyNoticeViewController_mod;
-pub use PrivacyPolicyNoticeViewController_mod::*;
-// class PrivacyPolicyNoticeView_mod; export all
-mod PrivacyPolicyNoticeView_mod;
-pub use PrivacyPolicyNoticeView_mod::*;
 // class PrivacyPolicyViewController_mod; export all
 mod PrivacyPolicyViewController_mod;
 pub use PrivacyPolicyViewController_mod::*;
+// class PrivacyPolicyView_mod; export all
+mod PrivacyPolicyView_mod;
+pub use PrivacyPolicyView_mod::*;
 // class ProModeTrailingCollidersController_mod; export all
 mod ProModeTrailingCollidersController_mod;
 pub use ProModeTrailingCollidersController_mod::*;
 // class ProcessPort_mod; export all
 mod ProcessPort_mod;
 pub use ProcessPort_mod::*;
+// class ProductDisplayMode_mod; export all
+mod ProductDisplayMode_mod;
+pub use ProductDisplayMode_mod::*;
 // class ProfanityFilter_mod; export all
 mod ProfanityFilter_mod;
 pub use ProfanityFilter_mod::*;
@@ -5521,6 +5839,9 @@ pub use QuantizedMathf_mod::*;
 // class QuaternionSerializable_mod; export all
 mod QuaternionSerializable_mod;
 pub use QuaternionSerializable_mod::*;
+// class QuestBoostController_mod; export all
+mod QuestBoostController_mod;
+pub use QuestBoostController_mod::*;
 // class QuestGraphicSettingsViewController_mod; export all
 mod QuestGraphicSettingsViewController_mod;
 pub use QuestGraphicSettingsViewController_mod::*;
@@ -5539,6 +5860,9 @@ pub use QuickPlaySetupModel_mod::*;
 // class QuickPlaySongPacksDropdown_mod; export all
 mod QuickPlaySongPacksDropdown_mod;
 pub use QuickPlaySongPacksDropdown_mod::*;
+// class QuitGameCommand_mod; export all
+mod QuitGameCommand_mod;
+pub use QuitGameCommand_mod::*;
 // class RGBPanelController_mod; export all
 mod RGBPanelController_mod;
 pub use RGBPanelController_mod::*;
@@ -5575,6 +5899,9 @@ pub use RecPlayBehaviour_mod::*;
 // class RecordingConverter_mod; export all
 mod RecordingConverter_mod;
 pub use RecordingConverter_mod::*;
+// class RecordingPlaybackSettings_mod; export all
+mod RecordingPlaybackSettings_mod;
+pub use RecordingPlaybackSettings_mod::*;
 // class RecordingSettings_mod; export all
 mod RecordingSettings_mod;
 pub use RecordingSettings_mod::*;
@@ -5596,15 +5923,9 @@ pub use RecordingToolManager_mod::*;
 // class RecordingToolSceneSetupData_mod; export all
 mod RecordingToolSceneSetupData_mod;
 pub use RecordingToolSceneSetupData_mod::*;
-// class RecordingToolScenesTransitionSetupDataSO_mod; export all
-mod RecordingToolScenesTransitionSetupDataSO_mod;
-pub use RecordingToolScenesTransitionSetupDataSO_mod::*;
 // class RecordingToolSettingsFlowCoordinator_mod; export all
 mod RecordingToolSettingsFlowCoordinator_mod;
 pub use RecordingToolSettingsFlowCoordinator_mod::*;
-// class RecordingToolSettingsNoTransitionInstaller_mod; export all
-mod RecordingToolSettingsNoTransitionInstaller_mod;
-pub use RecordingToolSettingsNoTransitionInstaller_mod::*;
 // class RecordingToolSettingsViewController_mod; export all
 mod RecordingToolSettingsViewController_mod;
 pub use RecordingToolSettingsViewController_mod::*;
@@ -5632,6 +5953,12 @@ pub use ReflectionProbeBakingOverride_mod::*;
 // class ReflectionProbeDataSO_mod; export all
 mod ReflectionProbeDataSO_mod;
 pub use ReflectionProbeDataSO_mod::*;
+// class RegionToLocalizationKeyPair_mod; export all
+mod RegionToLocalizationKeyPair_mod;
+pub use RegionToLocalizationKeyPair_mod::*;
+// class Region_mod; export all
+mod Region_mod;
+pub use Region_mod::*;
 // class RelativeScoreAndImmediateRankCounter_mod; export all
 mod RelativeScoreAndImmediateRankCounter_mod;
 pub use RelativeScoreAndImmediateRankCounter_mod::*;
@@ -5668,6 +5995,9 @@ pub use RenderTextureFromPostEffect_mod::*;
 // class RenderingParamsSetupApplicator_mod; export all
 mod RenderingParamsSetupApplicator_mod;
 pub use RenderingParamsSetupApplicator_mod::*;
+// class RequiredArgument_1_mod; export all
+mod RequiredArgument_1_mod;
+pub use RequiredArgument_1_mod::*;
 // class ResetPitchOnGameplayFinished_mod; export all
 mod ResetPitchOnGameplayFinished_mod;
 pub use ResetPitchOnGameplayFinished_mod::*;
@@ -5680,6 +6010,9 @@ pub use ResizablePanel_mod::*;
 // class ResizableTextMeshPro_mod; export all
 mod ResizableTextMeshPro_mod;
 pub use ResizableTextMeshPro_mod::*;
+// class RestartGameCommand_mod; export all
+mod RestartGameCommand_mod;
+pub use RestartGameCommand_mod::*;
 // class ResultObjectiveListItem_mod; export all
 mod ResultObjectiveListItem_mod;
 pub use ResultObjectiveListItem_mod::*;
@@ -5713,6 +6046,9 @@ pub use RoomMeshAnchor_mod::*;
 // class RotateBySpawnRotation_mod; export all
 mod RotateBySpawnRotation_mod;
 pub use RotateBySpawnRotation_mod::*;
+// class RotateToTargetEffect_mod; export all
+mod RotateToTargetEffect_mod;
+pub use RotateToTargetEffect_mod::*;
 // class Rotate_mod; export all
 mod Rotate_mod;
 pub use Rotate_mod::*;
@@ -5725,12 +6061,15 @@ pub use RpcHandler_3_mod::*;
 // class RpcPool_mod; export all
 mod RpcPool_mod;
 pub use RpcPool_mod::*;
-// class RumbleHapticFeedbackPlayer_mod; export all
-mod RumbleHapticFeedbackPlayer_mod;
-pub use RumbleHapticFeedbackPlayer_mod::*;
 // class RunLevelMenuDestination_mod; export all
 mod RunLevelMenuDestination_mod;
 pub use RunLevelMenuDestination_mod::*;
+// class RunSongConsoleCommand_mod; export all
+mod RunSongConsoleCommand_mod;
+pub use RunSongConsoleCommand_mod::*;
+// class RunSongScreenshotsConsoleCommand_mod; export all
+mod RunSongScreenshotsConsoleCommand_mod;
+pub use RunSongScreenshotsConsoleCommand_mod::*;
 // class RuntimeLightWithIds_mod; export all
 mod RuntimeLightWithIds_mod;
 pub use RuntimeLightWithIds_mod::*;
@@ -5815,9 +6154,6 @@ pub use ScaleAnimator_mod::*;
 // class ScaleRectTransformViewStateTransition_mod; export all
 mod ScaleRectTransformViewStateTransition_mod;
 pub use ScaleRectTransformViewStateTransition_mod::*;
-// class SceneCameraBloomPrePass_mod; export all
-mod SceneCameraBloomPrePass_mod;
-pub use SceneCameraBloomPrePass_mod::*;
 // class SceneIdAttribute_mod; export all
 mod SceneIdAttribute_mod;
 pub use SceneIdAttribute_mod::*;
@@ -5839,9 +6175,9 @@ pub use SceneTransitionFadingExtensions_mod::*;
 // class SceneType_mod; export all
 mod SceneType_mod;
 pub use SceneType_mod::*;
-// class ScenesTransitionSetupDataSO_mod; export all
-mod ScenesTransitionSetupDataSO_mod;
-pub use ScenesTransitionSetupDataSO_mod::*;
+// class ScenesTransitionSetupData_mod; export all
+mod ScenesTransitionSetupData_mod;
+pub use ScenesTransitionSetupData_mod::*;
 // class ScoreController_mod; export all
 mod ScoreController_mod;
 pub use ScoreController_mod::*;
@@ -5881,6 +6217,9 @@ pub use ScreenCaptureAfterDelay_mod::*;
 // class ScreenCaptureCache_mod; export all
 mod ScreenCaptureCache_mod;
 pub use ScreenCaptureCache_mod::*;
+// class ScreenDisplacementEffectCopyDepthPass_mod; export all
+mod ScreenDisplacementEffectCopyDepthPass_mod;
+pub use ScreenDisplacementEffectCopyDepthPass_mod::*;
 // class ScreenDisplacementEffectDrawPass_mod; export all
 mod ScreenDisplacementEffectDrawPass_mod;
 pub use ScreenDisplacementEffectDrawPass_mod::*;
@@ -5974,6 +6313,15 @@ pub use SetBlocksBladeSaberGlowColor_mod::*;
 // class SetChildrenLightId_mod; export all
 mod SetChildrenLightId_mod;
 pub use SetChildrenLightId_mod::*;
+// class SetFrustumPlanesPass_mod; export all
+mod SetFrustumPlanesPass_mod;
+pub use SetFrustumPlanesPass_mod::*;
+// class SetFrustumPlanes_mod; export all
+mod SetFrustumPlanes_mod;
+pub use SetFrustumPlanes_mod::*;
+// class SetGarbageCollectorModeConsoleCommand_mod; export all
+mod SetGarbageCollectorModeConsoleCommand_mod;
+pub use SetGarbageCollectorModeConsoleCommand_mod::*;
 // class SetGlobalShaderFloat_mod; export all
 mod SetGlobalShaderFloat_mod;
 pub use SetGlobalShaderFloat_mod::*;
@@ -5992,6 +6340,12 @@ pub use SetSaberFakeGlowColor_mod::*;
 // class SetSaberGlowColor_mod; export all
 mod SetSaberGlowColor_mod;
 pub use SetSaberGlowColor_mod::*;
+// class SetShaderDefaultsPass_mod; export all
+mod SetShaderDefaultsPass_mod;
+pub use SetShaderDefaultsPass_mod::*;
+// class SetShaderDefaults_mod; export all
+mod SetShaderDefaults_mod;
+pub use SetShaderDefaults_mod::*;
 // class SetTubeBloomPrePassLightColor_mod; export all
 mod SetTubeBloomPrePassLightColor_mod;
 pub use SetTubeBloomPrePassLightColor_mod::*;
@@ -6025,9 +6379,9 @@ pub use ShaderWarmupSceneSetup_mod::*;
 // class ShaderWarmupSceneStart_mod; export all
 mod ShaderWarmupSceneStart_mod;
 pub use ShaderWarmupSceneStart_mod::*;
-// class ShaderWarmupScenesTransitionSetupDataSO_mod; export all
-mod ShaderWarmupScenesTransitionSetupDataSO_mod;
-pub use ShaderWarmupScenesTransitionSetupDataSO_mod::*;
+// class ShaderWarmupScenesTransitionSetupData_mod; export all
+mod ShaderWarmupScenesTransitionSetupData_mod;
+pub use ShaderWarmupScenesTransitionSetupData_mod::*;
 // class SharedSpatialAnchorCoreBuildingBlock_mod; export all
 mod SharedSpatialAnchorCoreBuildingBlock_mod;
 pub use SharedSpatialAnchorCoreBuildingBlock_mod::*;
@@ -6079,9 +6433,6 @@ pub use SimpleMemoryPool_1_mod::*;
 // class SimpleRandom_mod; export all
 mod SimpleRandom_mod;
 pub use SimpleRandom_mod::*;
-// class SimpleScriptableObjectsPool_1_mod; export all
-mod SimpleScriptableObjectsPool_1_mod;
-pub use SimpleScriptableObjectsPool_1_mod::*;
 // class SimpleTemporalFiltering_mod; export all
 mod SimpleTemporalFiltering_mod;
 pub use SimpleTemporalFiltering_mod::*;
@@ -6352,21 +6703,15 @@ pub use StandardLevelInfoSaveData_V100_mod::*;
 // class StandardLevelInfoSaveData_mod; export all
 mod StandardLevelInfoSaveData_mod;
 pub use StandardLevelInfoSaveData_mod::*;
-// class StandardLevelNoTransitionInstallerData_mod; export all
-mod StandardLevelNoTransitionInstallerData_mod;
-pub use StandardLevelNoTransitionInstallerData_mod::*;
-// class StandardLevelNoTransitionInstaller_mod; export all
-mod StandardLevelNoTransitionInstaller_mod;
-pub use StandardLevelNoTransitionInstaller_mod::*;
 // class StandardLevelRestartController_mod; export all
 mod StandardLevelRestartController_mod;
 pub use StandardLevelRestartController_mod::*;
 // class StandardLevelReturnToMenuController_mod; export all
 mod StandardLevelReturnToMenuController_mod;
 pub use StandardLevelReturnToMenuController_mod::*;
-// class StandardLevelScenesTransitionSetupDataSO_mod; export all
-mod StandardLevelScenesTransitionSetupDataSO_mod;
-pub use StandardLevelScenesTransitionSetupDataSO_mod::*;
+// class StandardLevelScenesTransitionSetupData_mod; export all
+mod StandardLevelScenesTransitionSetupData_mod;
+pub use StandardLevelScenesTransitionSetupData_mod::*;
 // class StandardScoreSyncStateDeltaNetSerializable_mod; export all
 mod StandardScoreSyncStateDeltaNetSerializable_mod;
 pub use StandardScoreSyncStateDeltaNetSerializable_mod::*;
@@ -6388,9 +6733,9 @@ pub use StartupErrorFlowCoordinator_mod::*;
 // class StartupErrorSceneSetupData_mod; export all
 mod StartupErrorSceneSetupData_mod;
 pub use StartupErrorSceneSetupData_mod::*;
-// class StartupErrorScenesTransitionSetupDataSO_mod; export all
-mod StartupErrorScenesTransitionSetupDataSO_mod;
-pub use StartupErrorScenesTransitionSetupDataSO_mod::*;
+// class StartupErrorScenesTransitionSetupData_mod; export all
+mod StartupErrorScenesTransitionSetupData_mod;
+pub use StartupErrorScenesTransitionSetupData_mod::*;
 // class StartupErrorViewController_mod; export all
 mod StartupErrorViewController_mod;
 pub use StartupErrorViewController_mod::*;
@@ -6421,15 +6766,18 @@ pub use StaticPacketPoolProvider_mod::*;
 // class StaticPreviewMediaData_mod; export all
 mod StaticPreviewMediaData_mod;
 pub use StaticPreviewMediaData_mod::*;
+// class SteamGameDlcProductCollectionModel_mod; export all
+mod SteamGameDlcProductCollectionModel_mod;
+pub use SteamGameDlcProductCollectionModel_mod::*;
+// class SteamGameDlcProductSO_mod; export all
+mod SteamGameDlcProductSO_mod;
+pub use SteamGameDlcProductSO_mod::*;
 // class SteamLevelProductCollectionModel_mod; export all
 mod SteamLevelProductCollectionModel_mod;
 pub use SteamLevelProductCollectionModel_mod::*;
 // class SteamLevelProductPacksSO_mod; export all
 mod SteamLevelProductPacksSO_mod;
 pub use SteamLevelProductPacksSO_mod::*;
-// class SteamNetworkPlayerModel_mod; export all
-mod SteamNetworkPlayerModel_mod;
-pub use SteamNetworkPlayerModel_mod::*;
 // class SteamPlatformAdditionalContentModel_mod; export all
 mod SteamPlatformAdditionalContentModel_mod;
 pub use SteamPlatformAdditionalContentModel_mod::*;
@@ -6439,9 +6787,6 @@ pub use StepFloatMaterialPropertyEffectTarget_mod::*;
 // class StepValuePicker_mod; export all
 mod StepValuePicker_mod;
 pub use StepValuePicker_mod::*;
-// class StopPreviewPlayerOnTransitionDidFinish_mod; export all
-mod StopPreviewPlayerOnTransitionDidFinish_mod;
-pub use StopPreviewPlayerOnTransitionDidFinish_mod::*;
 // class StoragePreference_mod; export all
 mod StoragePreference_mod;
 pub use StoragePreference_mod::*;
@@ -6511,9 +6856,21 @@ pub use TaskExtensions_mod::*;
 // class TelemetryModelInstaller_mod; export all
 mod TelemetryModelInstaller_mod;
 pub use TelemetryModelInstaller_mod::*;
+// class TerminalController_mod; export all
+mod TerminalController_mod;
+pub use TerminalController_mod::*;
+// class TerminalExtensionMethods_mod; export all
+mod TerminalExtensionMethods_mod;
+pub use TerminalExtensionMethods_mod::*;
+// class TerminalInstaller_mod; export all
+mod TerminalInstaller_mod;
+pub use TerminalInstaller_mod::*;
 // class TestAnalyticsModel_mod; export all
 mod TestAnalyticsModel_mod;
 pub use TestAnalyticsModel_mod::*;
+// class TestCommandAttribute_mod; export all
+mod TestCommandAttribute_mod;
+pub use TestCommandAttribute_mod::*;
 // class TestFlowCoordinator_mod; export all
 mod TestFlowCoordinator_mod;
 pub use TestFlowCoordinator_mod::*;
@@ -6538,9 +6895,6 @@ pub use TextMeshProAutosizeGroup_mod::*;
 // class TextMeshProButton_mod; export all
 mod TextMeshProButton_mod;
 pub use TextMeshProButton_mod::*;
-// class TextMeshProInstaller_mod; export all
-mod TextMeshProInstaller_mod;
-pub use TextMeshProInstaller_mod::*;
 // class TextOnlyTableCell_mod; export all
 mod TextOnlyTableCell_mod;
 pub use TextOnlyTableCell_mod::*;
@@ -6646,6 +7000,9 @@ pub use TriggerFloatFxGroupEffectManager_mod::*;
 // class TriggerFloatFxGroupEffect_mod; export all
 mod TriggerFloatFxGroupEffect_mod;
 pub use TriggerFloatFxGroupEffect_mod::*;
+// class TubeBloomPrePassLightCollisionEffectUpdater_mod; export all
+mod TubeBloomPrePassLightCollisionEffectUpdater_mod;
+pub use TubeBloomPrePassLightCollisionEffectUpdater_mod::*;
 // class TubeBloomPrePassLightCollisionEffect_mod; export all
 mod TubeBloomPrePassLightCollisionEffect_mod;
 pub use TubeBloomPrePassLightCollisionEffect_mod::*;
@@ -6709,9 +7066,9 @@ pub use TutorialReturnToMenuController_mod::*;
 // class TutorialSceneSetupData_mod; export all
 mod TutorialSceneSetupData_mod;
 pub use TutorialSceneSetupData_mod::*;
-// class TutorialScenesTransitionSetupDataSO_mod; export all
-mod TutorialScenesTransitionSetupDataSO_mod;
-pub use TutorialScenesTransitionSetupDataSO_mod::*;
+// class TutorialScenesTransitionSetupData_mod; export all
+mod TutorialScenesTransitionSetupData_mod;
+pub use TutorialScenesTransitionSetupData_mod::*;
 // class TutorialSongController_mod; export all
 mod TutorialSongController_mod;
 pub use TutorialSongController_mod::*;
@@ -6751,6 +7108,9 @@ pub use UnityLightWithId_mod::*;
 // class UnityPlayerLoopManager_mod; export all
 mod UnityPlayerLoopManager_mod;
 pub use UnityPlayerLoopManager_mod::*;
+// class UnityPlayerLoopMarker_1_mod; export all
+mod UnityPlayerLoopMarker_1_mod;
+pub use UnityPlayerLoopMarker_1_mod::*;
 // class UnityScenesHelper_mod; export all
 mod UnityScenesHelper_mod;
 pub use UnityScenesHelper_mod::*;
@@ -6766,9 +7126,9 @@ pub use UnityXRController_mod::*;
 // class UnityXRHelper_mod; export all
 mod UnityXRHelper_mod;
 pub use UnityXRHelper_mod::*;
-// class UnsupportedAdvancedHapticsPlayer_mod; export all
-mod UnsupportedAdvancedHapticsPlayer_mod;
-pub use UnsupportedAdvancedHapticsPlayer_mod::*;
+// class UnityXRSystemState_mod; export all
+mod UnityXRSystemState_mod;
+pub use UnityXRSystemState_mod::*;
 // class UpdateConnectionStateReason_mod; export all
 mod UpdateConnectionStateReason_mod;
 pub use UpdateConnectionStateReason_mod::*;
@@ -6805,12 +7165,6 @@ pub use VRControllersRecorder_mod::*;
 // class VRControllersValueSettingsOffsets_mod; export all
 mod VRControllersValueSettingsOffsets_mod;
 pub use VRControllersValueSettingsOffsets_mod::*;
-// class VRPlatformEventsDebugger_mod; export all
-mod VRPlatformEventsDebugger_mod;
-pub use VRPlatformEventsDebugger_mod::*;
-// class VRPlatformSDK_mod; export all
-mod VRPlatformSDK_mod;
-pub use VRPlatformSDK_mod::*;
 // class VRPlatformUtils_mod; export all
 mod VRPlatformUtils_mod;
 pub use VRPlatformUtils_mod::*;
@@ -6865,21 +7219,18 @@ pub use VideoProjectionEffect_mod::*;
 // class VideoProjectionInstaller_mod; export all
 mod VideoProjectionInstaller_mod;
 pub use VideoProjectionInstaller_mod::*;
+// class VisualEffectActivationBehaviour_mod; export all
+mod VisualEffectActivationBehaviour_mod;
+pub use VisualEffectActivationBehaviour_mod::*;
+// class VisualEffectActivationClip_mod; export all
+mod VisualEffectActivationClip_mod;
+pub use VisualEffectActivationClip_mod::*;
 // class VisualMetronome_mod; export all
 mod VisualMetronome_mod;
 pub use VisualMetronome_mod::*;
-// class VoipManager_mod; export all
-mod VoipManager_mod;
-pub use VoipManager_mod::*;
 // class WaypointData_mod; export all
 mod WaypointData_mod;
 pub use WaypointData_mod::*;
-// class WaypointsTestGameplayManager_mod; export all
-mod WaypointsTestGameplayManager_mod;
-pub use WaypointsTestGameplayManager_mod::*;
-// class WaypointsTestMenuViewController_mod; export all
-mod WaypointsTestMenuViewController_mod;
-pub use WaypointsTestMenuViewController_mod::*;
 // class WhiteColorOrAlphaGroupEffectManager_mod; export all
 mod WhiteColorOrAlphaGroupEffectManager_mod;
 pub use WhiteColorOrAlphaGroupEffectManager_mod::*;
@@ -6901,6 +7252,12 @@ pub use XPlatformAccessTokenData_mod::*;
 // class XRSubsystemHelper_mod; export all
 mod XRSubsystemHelper_mod;
 pub use XRSubsystemHelper_mod::*;
+// class XRSystemEventType_mod; export all
+mod XRSystemEventType_mod;
+pub use XRSystemEventType_mod::*;
+// class XRSystemStateEventsDebugger_mod; export all
+mod XRSystemStateEventsDebugger_mod;
+pub use XRSystemStateEventsDebugger_mod::*;
 // class ZenjectExtensions_mod; export all
 mod ZenjectExtensions_mod;
 pub use ZenjectExtensions_mod::*;
@@ -6922,3 +7279,6 @@ pub use __JobReflectionRegistrationOutput__15867191014387474753_mod::*;
 // class __JobReflectionRegistrationOutput__1652832624114795843_mod; export all
 mod __JobReflectionRegistrationOutput__1652832624114795843_mod;
 pub use __JobReflectionRegistrationOutput__1652832624114795843_mod::*;
+// class __JobReflectionRegistrationOutput__1874814860780562806_mod; export all
+mod __JobReflectionRegistrationOutput__1874814860780562806_mod;
+pub use __JobReflectionRegistrationOutput__1874814860780562806_mod::*;

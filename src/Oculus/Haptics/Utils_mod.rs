@@ -10,6 +10,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Oculus::Haptics::Utils {
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Oculus.Haptics";
     const CLASS_NAME: &'static str = "Utils";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Oculus.Haptics", "Utils")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "Oculus.Haptics", "Utils"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -44,11 +52,12 @@ impl crate::Oculus::Haptics::Utils {
     ) -> quest_hook::libil2cpp::Result<crate::Oculus::Haptics::Ffi_Controller> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::Oculus::Haptics::Controller),
+                        (),
                         crate::Oculus::Haptics::Ffi_Controller,
                         1usize,
                     >("ControllerToFfiController")
@@ -58,7 +67,8 @@ impl crate::Oculus::Haptics::Utils {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ControllerToFfiController", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Oculus::Haptics::Ffi_Controller =
             unsafe { cordl_method_info.invoke_unchecked((), (controller))? };
@@ -74,17 +84,19 @@ impl crate::Oculus::Haptics::Utils {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(i32, i32, i32, i32, i32), f32, 5usize>("Map")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Map",
-                            5usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(i32, i32, i32, i32, i32), (), f32, 5usize>("Map")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Map",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe {
             cordl_method_info.invoke_unchecked((), (input, inMin, inMax, outMin, outMax))?
@@ -93,11 +105,14 @@ impl crate::Oculus::Haptics::Utils {
     }
 }
 #[cfg(feature = "cordl_class_Oculus+Haptics+Utils")]
-impl quest_hook::libil2cpp::ObjectType for crate::Oculus::Haptics::Utils {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::Oculus::Haptics::Utils {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Oculus+Haptics+Utils")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::Oculus::Haptics::Utils {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

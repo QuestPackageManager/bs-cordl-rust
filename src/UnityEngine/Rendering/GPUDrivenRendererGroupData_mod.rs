@@ -5,12 +5,13 @@
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[repr(C)]
 pub struct GPUDrivenRendererGroupData {
-    pub rendererGroupID: crate::Unity::Collections::NativeArray_1<i32>,
+    pub rendererGroupID: crate::Unity::Collections::NativeArray_1<crate::UnityEngine::EntityId>,
     pub localBounds: crate::Unity::Collections::NativeArray_1<crate::UnityEngine::Bounds>,
     pub lightmapScaleOffset: crate::Unity::Collections::NativeArray_1<crate::UnityEngine::Vector4>,
     pub gameObjectLayer: crate::Unity::Collections::NativeArray_1<i32>,
     pub renderingLayerMask: crate::Unity::Collections::NativeArray_1<u32>,
-    pub lodGroupID: crate::Unity::Collections::NativeArray_1<i32>,
+    pub rendererUserValues: crate::Unity::Collections::NativeArray_1<u32>,
+    pub lodGroupID: crate::Unity::Collections::NativeArray_1<crate::UnityEngine::EntityId>,
     pub lightmapIndex: crate::Unity::Collections::NativeArray_1<i32>,
     pub packedRendererData: crate::Unity::Collections::NativeArray_1<
         crate::UnityEngine::Rendering::GPUDrivenPackedRendererData,
@@ -25,18 +26,25 @@ pub struct GPUDrivenRendererGroupData {
     pub editorData: crate::Unity::Collections::NativeArray_1<
         crate::UnityEngine::Rendering::GPUDrivenRendererEditorData,
     >,
-    pub invalidRendererGroupID: crate::Unity::Collections::NativeArray_1<i32>,
+    pub meshLodData: crate::Unity::Collections::NativeArray_1<
+        crate::UnityEngine::Rendering::GPUDrivenRendererMeshLodData,
+    >,
+    pub invalidRendererGroupID:
+        crate::Unity::Collections::NativeArray_1<crate::UnityEngine::EntityId>,
     pub localToWorldMatrix: crate::Unity::Collections::NativeArray_1<crate::UnityEngine::Matrix4x4>,
     pub prevLocalToWorldMatrix:
         crate::Unity::Collections::NativeArray_1<crate::UnityEngine::Matrix4x4>,
     pub rendererGroupIndex: crate::Unity::Collections::NativeArray_1<i32>,
-    pub meshID: crate::Unity::Collections::NativeArray_1<i32>,
+    pub meshID: crate::Unity::Collections::NativeArray_1<crate::UnityEngine::EntityId>,
+    pub meshLodInfo: crate::Unity::Collections::NativeArray_1<
+        crate::UnityEngine::Rendering::GPUDrivenMeshLodInfo,
+    >,
     pub subMeshCount: crate::Unity::Collections::NativeArray_1<i16>,
     pub subMeshDescOffset: crate::Unity::Collections::NativeArray_1<i32>,
     pub subMeshDesc:
         crate::Unity::Collections::NativeArray_1<crate::UnityEngine::Rendering::SubMeshDescriptor>,
     pub materialIndex: crate::Unity::Collections::NativeArray_1<i32>,
-    pub materialID: crate::Unity::Collections::NativeArray_1<i32>,
+    pub materialID: crate::Unity::Collections::NativeArray_1<crate::UnityEngine::EntityId>,
     pub packedMaterialData: crate::Unity::Collections::NativeArray_1<
         crate::UnityEngine::Rendering::GPUDrivenPackedMaterialData,
     >,
@@ -50,6 +58,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.Rendering";
     const CLASS_NAME: &'static str = "GPUDrivenRendererGroupData";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.Rendering",
+                "GPUDrivenRendererGroupData",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.Rendering", "GPUDrivenRendererGroupData"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -78,6 +102,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -89,6 +116,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -131,11 +161,11 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
     for crate::UnityEngine::Rendering::GPUDrivenRendererGroupData
 {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "UnityEngine+Rendering+GPUDrivenRendererGroupData")]

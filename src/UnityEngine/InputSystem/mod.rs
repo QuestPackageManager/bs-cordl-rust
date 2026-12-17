@@ -24,6 +24,8 @@ pub mod DualShock;
 // class DynamicBitfield_mod; export all
 mod DynamicBitfield_mod;
 pub use DynamicBitfield_mod::*;
+// namespace Editor;
+pub mod Editor;
 // namespace EnhancedTouch;
 pub mod EnhancedTouch;
 // class FastKeyboard_mod; export all
@@ -179,6 +181,9 @@ pub mod Interactions;
 // class Joystick_mod; export all
 mod Joystick_mod;
 pub use Joystick_mod::*;
+// class KeyEx_mod; export all
+mod KeyEx_mod;
+pub use KeyEx_mod::*;
 // class Key_mod; export all
 mod Key_mod;
 pub use Key_mod::*;

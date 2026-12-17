@@ -91,9 +91,15 @@ pub use HoverTextSetter_mod::*;
 // class IColorStyledComponent_mod; export all
 mod IColorStyledComponent_mod;
 pub use IColorStyledComponent_mod::*;
+// class IForcedHighlightHandler_mod; export all
+mod IForcedHighlightHandler_mod;
+pub use IForcedHighlightHandler_mod::*;
 // class IGlobalLightTintIntensity_mod; export all
 mod IGlobalLightTintIntensity_mod;
 pub use IGlobalLightTintIntensity_mod::*;
+// class IScrollInputBlocker_mod; export all
+mod IScrollInputBlocker_mod;
+pub use IScrollInputBlocker_mod::*;
 // class ITableCellOwner_mod; export all
 mod ITableCellOwner_mod;
 pub use ITableCellOwner_mod::*;
@@ -160,6 +166,15 @@ pub use MouseBinder_mod::*;
 // class NavigationController_mod; export all
 mod NavigationController_mod;
 pub use NavigationController_mod::*;
+// class NoTransitionCircleSlider_mod; export all
+mod NoTransitionCircleSlider_mod;
+pub use NoTransitionCircleSlider_mod::*;
+// class NoTransitionSlider2D_mod; export all
+mod NoTransitionSlider2D_mod;
+pub use NoTransitionSlider2D_mod::*;
+// class NoTransitionTextSlider_mod; export all
+mod NoTransitionTextSlider_mod;
+pub use NoTransitionTextSlider_mod::*;
 // class NoTransitionsButton_mod; export all
 mod NoTransitionsButton_mod;
 pub use NoTransitionsButton_mod::*;

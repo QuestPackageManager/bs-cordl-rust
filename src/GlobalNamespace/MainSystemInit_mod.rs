@@ -7,13 +7,6 @@ pub struct MainSystemInit {
         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::SongPackMasksModelSO>,
     pub _playerDataFileManager:
         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerDataFileManagerSO>,
-    pub _standardLevelScenesTransitionSetupData:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::StandardLevelScenesTransitionSetupDataSO>,
-    pub _missionLevelScenesTransitionSetupData:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MissionLevelScenesTransitionSetupDataSO>,
-    pub _multiplayerLevelScenesTransitionSetupData: quest_hook::libil2cpp::Gc<
-        crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupDataSO,
-    >,
     pub _playerDataModelPrefab: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerDataModel>,
     pub _campaignProgressModelPrefab:
         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::CampaignProgressModel>,
@@ -21,7 +14,6 @@ pub struct MainSystemInit {
         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::CustomLevelLoader>,
     pub _multiplayerSessionManagerPrefab:
         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatSaberMultiplayerSessionManager>,
-    pub _voipManagerPrefab: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::VoipManager>,
     pub _gameLiftNetworkPlayerModelPrefab:
         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::GameLiftNetworkPlayerModel>,
     pub _localServerNetworkPlayerModelPrefab:
@@ -43,21 +35,16 @@ pub struct MainSystemInit {
     pub _dlcPromoPanelData: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::DlcPromoPanelDataSO>,
     pub _beatmapLevelsPromoData:
         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapLevelsPromoDataSO>,
-    pub _networkConfig: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::NetworkConfigSO>,
-    pub _steamNetworkPlayerModelPrefab:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::SteamNetworkPlayerModel>,
-    pub _oculusNetworkPlayerModelPrefab:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::OculusNetworkPlayerModel>,
     pub _leaderboardScoreUploader:
         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LeaderboardScoreUploader>,
     pub _platformLeaderboardsModel:
         quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlatformLeaderboardsModel>,
     pub _coroutineStarter: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::CoroutineStarter>,
-    pub _menuTransitionHelperPrefab:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MenuTransitionsHelper>,
     pub _defaultMaxCachedBeatmapLevels: i32,
-    pub _persistentAudioNoisePrefab:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PersistentAudioNoiseController>,
+    pub _hapticFeedbackControllerPrefab:
+        quest_hook::libil2cpp::Gc<crate::BeatSaber::Haptics::HapticFeedbackManager>,
+    pub _audioManagerConfig:
+        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::AudioManagerConfigSO>,
     pub _settingsManager: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::SettingsManager>,
 }
 #[cfg(feature = "cordl_class_MainSystemInit")]
@@ -66,6 +53,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::MainSystemIn
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "MainSystemInit";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "MainSystemInit")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "MainSystemInit"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -101,13 +96,14 @@ impl crate::GlobalNamespace::MainSystemInit {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::GlobalNamespace::SettingsApplicatorSO,
                         >),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("Init")
@@ -117,7 +113,8 @@ impl crate::GlobalNamespace::MainSystemInit {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Init",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (settingsApplicator))? };
@@ -126,28 +123,32 @@ impl crate::GlobalNamespace::MainSystemInit {
     pub fn InstallBindings(
         &mut self,
         container: quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
-        isRunningFromTests: bool,
+        destination: quest_hook::libil2cpp::Gc<crate::BeatSaber::Destinations::Destination>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>, bool),
-                        quest_hook::libil2cpp::Void,
-                        2usize,
-                    >("InstallBindings")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "InstallBindings", 2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
+                            quest_hook::libil2cpp::Gc<crate::BeatSaber::Destinations::Destination>,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "InstallBindings"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "InstallBindings",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (container, isRunningFromTests))? };
+            unsafe { cordl_method_info.invoke_unchecked(self, (container, destination))? };
         Ok(__cordl_ret.into())
     }
     pub fn InstallOculusDestinationBindings(
@@ -156,11 +157,12 @@ impl crate::GlobalNamespace::MainSystemInit {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("InstallOculusDestinationBindings")
@@ -170,7 +172,8 @@ impl crate::GlobalNamespace::MainSystemInit {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "InstallOculusDestinationBindings", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (container))? };
@@ -183,11 +186,12 @@ impl crate::GlobalNamespace::MainSystemInit {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>, bool),
+                        (),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("InstallPlatformLeaderboardsModel")
@@ -197,7 +201,8 @@ impl crate::GlobalNamespace::MainSystemInit {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "InstallPlatformLeaderboardsModel", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (container, isRunningFromTests))? };
@@ -210,11 +215,12 @@ impl crate::GlobalNamespace::MainSystemInit {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>, bool),
+                        (),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("InstallRichPresence")
@@ -224,7 +230,8 @@ impl crate::GlobalNamespace::MainSystemInit {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "InstallRichPresence", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (container, isRunningFromTests))? };
@@ -233,25 +240,39 @@ impl crate::GlobalNamespace::MainSystemInit {
     pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(), (), (), 0usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
     }
     pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -259,11 +280,14 @@ impl crate::GlobalNamespace::MainSystemInit {
     }
 }
 #[cfg(feature = "cordl_class_MainSystemInit")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::MainSystemInit {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::MainSystemInit {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_MainSystemInit")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::MainSystemInit {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

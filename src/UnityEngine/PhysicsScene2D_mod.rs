@@ -13,6 +13,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::PhysicsScene2D {
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine";
     const CLASS_NAME: &'static str = "PhysicsScene2D";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("UnityEngine", "PhysicsScene2D")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "UnityEngine", "PhysicsScene2D"))
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -39,6 +47,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::UnityEngine::PhysicsScene
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -48,6 +59,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::UnityEngine::PhysicsScen
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -84,11 +98,11 @@ unsafe impl quest_hook::libil2cpp::Return for crate::UnityEngine::PhysicsScene2D
 #[cfg(feature = "cordl_class_UnityEngine+PhysicsScene2D")]
 unsafe impl quest_hook::libil2cpp::ThisArgument for crate::UnityEngine::PhysicsScene2D {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "UnityEngine+PhysicsScene2D")]
@@ -97,24 +111,12 @@ impl crate::UnityEngine::PhysicsScene2D {
         &mut self,
         other: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>),
-                        bool,
-                        1usize,
-                    >("Equals")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Equals",
-                            1usize
-                        )
-                    })
-            });
+        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 0u16)
+            .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 0u16, "Equals"));
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (other))? };
         Ok(__cordl_ret.into())
     }
@@ -125,37 +127,37 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(crate::UnityEngine::PhysicsScene2D), bool, 1usize>("Equals")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(crate::UnityEngine::PhysicsScene2D), (), bool, 1usize>(
                             "Equals",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Equals",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (other))? };
         Ok(__cordl_ret.into())
     }
     pub fn GetHashCode(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), i32, 0usize>("GetHashCode")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetHashCode",
-                            0usize
-                        )
-                    })
+        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 2u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    2u16, "GetHashCode"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -172,26 +174,32 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::PhysicsScene2D,
-                        crate::UnityEngine::Vector3,
-                        crate::UnityEngine::Vector3,
-                        f32,
-                        i32,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<crate::UnityEngine::RaycastHit2D>,
-                        >,
-                    ), i32, 6usize>("GetRayIntersectionArray_Internal")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetRayIntersectionArray_Internal",
-                            6usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::UnityEngine::PhysicsScene2D,
+                            crate::UnityEngine::Vector3,
+                            crate::UnityEngine::Vector3,
+                            f32,
+                            i32,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<
+                                    crate::UnityEngine::RaycastHit2D,
+                                >,
+                            >,
+                        ), (), i32, 6usize>(
+                            "GetRayIntersectionArray_Internal"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetRayIntersectionArray_Internal",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -209,9 +217,9 @@ impl crate::UnityEngine::PhysicsScene2D {
         Ok(__cordl_ret.into())
     }
     pub fn GetRayIntersectionArray_Internal_Injected(
-        physicsScene: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::PhysicsScene2D>,
-        origin: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector3>,
-        direction: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector3>,
+        physicsScene: quest_hook::libil2cpp::ByRef<crate::UnityEngine::PhysicsScene2D>,
+        origin: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector3>,
+        direction: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector3>,
         distance: f32,
         layerMask: i32,
         results: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Bindings::ManagedSpanWrapper>,
@@ -219,26 +227,30 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::PhysicsScene2D>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector3>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector3>,
-                        f32,
-                        i32,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Bindings::ManagedSpanWrapper,
-                        >,
-                    ), i32, 6usize>("GetRayIntersectionArray_Internal_Injected")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetRayIntersectionArray_Internal_Injected",
-                            6usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::PhysicsScene2D>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector3>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector3>,
+                            f32,
+                            i32,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Bindings::ManagedSpanWrapper,
+                            >,
+                        ), (), i32, 6usize>(
+                            "GetRayIntersectionArray_Internal_Injected"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetRayIntersectionArray_Internal_Injected",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -267,24 +279,28 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        crate::UnityEngine::Ray,
-                        f32,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<crate::UnityEngine::RaycastHit2D>,
-                        >,
-                        i32,
-                    ), i32, 4usize>("GetRayIntersection")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetRayIntersection",
-                            4usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            crate::UnityEngine::Ray,
+                            f32,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<
+                                    crate::UnityEngine::RaycastHit2D,
+                                >,
+                            >,
+                            i32,
+                        ), (), i32, 4usize>("GetRayIntersection")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetRayIntersection",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe {
             cordl_method_info.invoke_unchecked(self, (ray, distance, results, layerMask))?
@@ -301,25 +317,27 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::PhysicsScene2D,
-                        crate::UnityEngine::Vector3,
-                        crate::UnityEngine::Vector3,
-                        f32,
-                        i32,
-                    ), crate::UnityEngine::RaycastHit2D, 5usize>(
-                        "GetRayIntersection_Internal"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::UnityEngine::PhysicsScene2D,
+                            crate::UnityEngine::Vector3,
+                            crate::UnityEngine::Vector3,
+                            f32,
+                            i32,
+                        ), (), crate::UnityEngine::RaycastHit2D, 5usize>(
                             "GetRayIntersection_Internal",
-                            5usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetRayIntersection_Internal",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::RaycastHit2D = unsafe {
             cordl_method_info
@@ -328,9 +346,9 @@ impl crate::UnityEngine::PhysicsScene2D {
         Ok(__cordl_ret.into())
     }
     pub fn GetRayIntersection_Internal_Injected(
-        physicsScene: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::PhysicsScene2D>,
-        origin: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector3>,
-        direction: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector3>,
+        physicsScene: quest_hook::libil2cpp::ByRef<crate::UnityEngine::PhysicsScene2D>,
+        origin: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector3>,
+        direction: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector3>,
         distance: f32,
         layerMask: i32,
         ret: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::RaycastHit2D>,
@@ -338,26 +356,28 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::PhysicsScene2D>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector3>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector3>,
-                        f32,
-                        i32,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::RaycastHit2D>,
-                    ), quest_hook::libil2cpp::Void, 6usize>(
-                        "GetRayIntersection_Internal_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::PhysicsScene2D>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector3>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector3>,
+                            f32,
+                            i32,
+                            quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::RaycastHit2D>,
+                        ), (), quest_hook::libil2cpp::Void, 6usize>(
                             "GetRayIntersection_Internal_Injected",
-                            6usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetRayIntersection_Internal_Injected",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -375,11 +395,12 @@ impl crate::UnityEngine::PhysicsScene2D {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::RaycastHit2D> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::UnityEngine::Ray, f32, i32),
+                        (),
                         crate::UnityEngine::RaycastHit2D,
                         3usize,
                     >("GetRayIntersection")
@@ -389,7 +410,8 @@ impl crate::UnityEngine::PhysicsScene2D {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetRayIntersection", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::RaycastHit2D =
             unsafe { cordl_method_info.invoke_unchecked(self, (ray, distance, layerMask))? };
@@ -408,26 +430,30 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::PhysicsScene2D,
-                        crate::UnityEngine::Vector2,
-                        crate::UnityEngine::Vector2,
-                        f32,
-                        crate::UnityEngine::ContactFilter2D,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<crate::UnityEngine::RaycastHit2D>,
-                        >,
-                    ), i32, 6usize>("RaycastArray_Internal")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "RaycastArray_Internal",
-                            6usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::UnityEngine::PhysicsScene2D,
+                            crate::UnityEngine::Vector2,
+                            crate::UnityEngine::Vector2,
+                            f32,
+                            crate::UnityEngine::ContactFilter2D,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<
+                                    crate::UnityEngine::RaycastHit2D,
+                                >,
+                            >,
+                        ), (), i32, 6usize>("RaycastArray_Internal")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "RaycastArray_Internal",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -445,36 +471,38 @@ impl crate::UnityEngine::PhysicsScene2D {
         Ok(__cordl_ret.into())
     }
     pub fn RaycastArray_Internal_Injected(
-        physicsScene: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::PhysicsScene2D>,
-        origin: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
-        direction: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
+        physicsScene: quest_hook::libil2cpp::ByRef<crate::UnityEngine::PhysicsScene2D>,
+        origin: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
+        direction: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
         distance: f32,
-        contactFilter: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::ContactFilter2D>,
+        contactFilter: quest_hook::libil2cpp::ByRef<crate::UnityEngine::ContactFilter2D>,
         results: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Bindings::ManagedSpanWrapper>,
     ) -> quest_hook::libil2cpp::Result<i32> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::PhysicsScene2D>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
-                        f32,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::ContactFilter2D>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Bindings::ManagedSpanWrapper,
-                        >,
-                    ), i32, 6usize>("RaycastArray_Internal_Injected")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "RaycastArray_Internal_Injected",
-                            6usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::PhysicsScene2D>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
+                            f32,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::ContactFilter2D>,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Bindings::ManagedSpanWrapper,
+                            >,
+                        ), (), i32, 6usize>("RaycastArray_Internal_Injected")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "RaycastArray_Internal_Injected",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -504,28 +532,30 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::PhysicsScene2D,
-                        crate::UnityEngine::Vector2,
-                        crate::UnityEngine::Vector2,
-                        f32,
-                        crate::UnityEngine::ContactFilter2D,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::List_1<
-                                crate::UnityEngine::RaycastHit2D,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::UnityEngine::PhysicsScene2D,
+                            crate::UnityEngine::Vector2,
+                            crate::UnityEngine::Vector2,
+                            f32,
+                            crate::UnityEngine::ContactFilter2D,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::List_1<
+                                    crate::UnityEngine::RaycastHit2D,
+                                >,
                             >,
-                        >,
-                    ), i32, 6usize>("RaycastList_Internal")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "RaycastList_Internal",
-                            6usize
-                        )
-                    })
+                        ), (), i32, 6usize>("RaycastList_Internal")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "RaycastList_Internal",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -543,11 +573,11 @@ impl crate::UnityEngine::PhysicsScene2D {
         Ok(__cordl_ret.into())
     }
     pub fn RaycastList_Internal_Injected(
-        physicsScene: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::PhysicsScene2D>,
-        origin: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
-        direction: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
+        physicsScene: quest_hook::libil2cpp::ByRef<crate::UnityEngine::PhysicsScene2D>,
+        origin: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
+        direction: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
         distance: f32,
-        contactFilter: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::ContactFilter2D>,
+        contactFilter: quest_hook::libil2cpp::ByRef<crate::UnityEngine::ContactFilter2D>,
         results: quest_hook::libil2cpp::ByRefMut<
             crate::UnityEngine::Bindings::BlittableListWrapper,
         >,
@@ -555,26 +585,28 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::PhysicsScene2D>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
-                        f32,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::ContactFilter2D>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Bindings::BlittableListWrapper,
-                        >,
-                    ), i32, 6usize>("RaycastList_Internal_Injected")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "RaycastList_Internal_Injected",
-                            6usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::PhysicsScene2D>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
+                            f32,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::ContactFilter2D>,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Bindings::BlittableListWrapper,
+                            >,
+                        ), (), i32, 6usize>("RaycastList_Internal_Injected")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "RaycastList_Internal_Injected",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -601,22 +633,26 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        crate::UnityEngine::Vector2,
-                        crate::UnityEngine::Vector2,
-                        f32,
-                        crate::UnityEngine::ContactFilter2D,
-                    ), crate::UnityEngine::RaycastHit2D, 4usize>("Raycast")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Raycast",
-                            4usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            crate::UnityEngine::Vector2,
+                            crate::UnityEngine::Vector2,
+                            f32,
+                            crate::UnityEngine::ContactFilter2D,
+                        ), (), crate::UnityEngine::RaycastHit2D, 4usize>(
+                            "Raycast"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Raycast",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::RaycastHit2D = unsafe {
             cordl_method_info
@@ -637,25 +673,29 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        crate::UnityEngine::Vector2,
-                        crate::UnityEngine::Vector2,
-                        f32,
-                        crate::UnityEngine::ContactFilter2D,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<crate::UnityEngine::RaycastHit2D>,
-                        >,
-                    ), i32, 5usize>("Raycast")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Raycast",
-                            5usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            crate::UnityEngine::Vector2,
+                            crate::UnityEngine::Vector2,
+                            f32,
+                            crate::UnityEngine::ContactFilter2D,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<
+                                    crate::UnityEngine::RaycastHit2D,
+                                >,
+                            >,
+                        ), (), i32, 5usize>("Raycast")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Raycast",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe {
             cordl_method_info
@@ -676,27 +716,29 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        crate::UnityEngine::Vector2,
-                        crate::UnityEngine::Vector2,
-                        f32,
-                        crate::UnityEngine::ContactFilter2D,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::List_1<
-                                crate::UnityEngine::RaycastHit2D,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            crate::UnityEngine::Vector2,
+                            crate::UnityEngine::Vector2,
+                            f32,
+                            crate::UnityEngine::ContactFilter2D,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Collections::Generic::List_1<
+                                    crate::UnityEngine::RaycastHit2D,
+                                >,
                             >,
-                        >,
-                    ), i32, 5usize>("Raycast")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Raycast",
-                            5usize
-                        )
-                    })
+                        ), (), i32, 5usize>("Raycast")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Raycast",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: i32 = unsafe {
             cordl_method_info
@@ -714,25 +756,27 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::PhysicsScene2D,
-                        crate::UnityEngine::Vector2,
-                        crate::UnityEngine::Vector2,
-                        f32,
-                        crate::UnityEngine::ContactFilter2D,
-                    ), crate::UnityEngine::RaycastHit2D, 5usize>(
-                        "Raycast_Internal"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Raycast_Internal",
-                            5usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::UnityEngine::PhysicsScene2D,
+                            crate::UnityEngine::Vector2,
+                            crate::UnityEngine::Vector2,
+                            f32,
+                            crate::UnityEngine::ContactFilter2D,
+                        ), (), crate::UnityEngine::RaycastHit2D, 5usize>(
+                            "Raycast_Internal"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Raycast_Internal",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::RaycastHit2D = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -743,36 +787,38 @@ impl crate::UnityEngine::PhysicsScene2D {
         Ok(__cordl_ret.into())
     }
     pub fn Raycast_Internal_Injected(
-        physicsScene: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::PhysicsScene2D>,
-        origin: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
-        direction: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
+        physicsScene: quest_hook::libil2cpp::ByRef<crate::UnityEngine::PhysicsScene2D>,
+        origin: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
+        direction: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
         distance: f32,
-        contactFilter: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::ContactFilter2D>,
+        contactFilter: quest_hook::libil2cpp::ByRef<crate::UnityEngine::ContactFilter2D>,
         ret: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::RaycastHit2D>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::PhysicsScene2D>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector2>,
-                        f32,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::ContactFilter2D>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::RaycastHit2D>,
-                    ), quest_hook::libil2cpp::Void, 6usize>(
-                        "Raycast_Internal_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Raycast_Internal_Injected",
-                            6usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::PhysicsScene2D>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector2>,
+                            f32,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::ContactFilter2D>,
+                            quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::RaycastHit2D>,
+                        ), (), quest_hook::libil2cpp::Void, 6usize>(
+                            "Raycast_Internal_Injected"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Raycast_Internal_Injected",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -799,22 +845,26 @@ impl crate::UnityEngine::PhysicsScene2D {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        crate::UnityEngine::Vector2,
-                        crate::UnityEngine::Vector2,
-                        f32,
-                        i32,
-                    ), crate::UnityEngine::RaycastHit2D, 4usize>("Raycast")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Raycast",
-                            4usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            crate::UnityEngine::Vector2,
+                            crate::UnityEngine::Vector2,
+                            f32,
+                            i32,
+                        ), (), crate::UnityEngine::RaycastHit2D, 4usize>(
+                            "Raycast"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Raycast",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::RaycastHit2D = unsafe {
             cordl_method_info.invoke_unchecked(self, (origin, direction, distance, layerMask))?
@@ -825,24 +875,14 @@ impl crate::UnityEngine::PhysicsScene2D {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        0usize,
-                    >("ToString")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ToString", 0usize
-                        )
-                    })
+        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 3u16)
+            .unwrap_or_else(|| {
+                panic!("no vtable method found for slot {} of {}", 3u16, "ToString")
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -850,17 +890,17 @@ impl crate::UnityEngine::PhysicsScene2D {
 }
 #[cfg(feature = "UnityEngine+PhysicsScene2D")]
 impl AsRef<crate::System::IEquatable_1<crate::UnityEngine::PhysicsScene2D>>
-    for crate::UnityEngine::PhysicsScene2D
+    for quest_hook::libil2cpp::BoxedValue<crate::UnityEngine::PhysicsScene2D>
 {
     fn as_ref(&self) -> &crate::System::IEquatable_1<crate::UnityEngine::PhysicsScene2D> {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "UnityEngine+PhysicsScene2D")]
 impl AsMut<crate::System::IEquatable_1<crate::UnityEngine::PhysicsScene2D>>
-    for crate::UnityEngine::PhysicsScene2D
+    for quest_hook::libil2cpp::BoxedValue<crate::UnityEngine::PhysicsScene2D>
 {
     fn as_mut(&mut self) -> &mut crate::System::IEquatable_1<crate::UnityEngine::PhysicsScene2D> {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }

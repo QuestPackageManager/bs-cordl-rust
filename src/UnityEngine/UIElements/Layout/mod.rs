@@ -1,12 +1,12 @@
 // class ComponentType_mod; export all
 mod ComponentType_mod;
 pub use ComponentType_mod::*;
-// class FixedBuffer16_1_mod; export all
-mod FixedBuffer16_1_mod;
-pub use FixedBuffer16_1_mod::*;
 // class FixedBuffer2_1_mod; export all
 mod FixedBuffer2_1_mod;
 pub use FixedBuffer2_1_mod::*;
+// class FixedBuffer4_1_mod; export all
+mod FixedBuffer4_1_mod;
+pub use FixedBuffer4_1_mod::*;
 // class FixedBuffer9_1_mod; export all
 mod FixedBuffer9_1_mod;
 pub use FixedBuffer9_1_mod::*;

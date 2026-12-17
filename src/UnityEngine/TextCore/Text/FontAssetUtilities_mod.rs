@@ -10,6 +10,22 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::TextCore::Text::
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "UnityEngine.TextCore.Text";
     const CLASS_NAME: &'static str = "FontAssetUtilities";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.TextCore.Text",
+                "FontAssetUtilities",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.TextCore.Text", "FontAssetUtilities"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -52,9 +68,9 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             u32,
@@ -67,6 +83,7 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
                             quest_hook::libil2cpp::ByRefMut<bool>,
                             bool,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::UnityEngine::TextCore::Text::Character,
                         >,
@@ -78,7 +95,8 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetCharacterFromFontAsset", 7usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::TextCore::Text::Character> = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -109,9 +127,9 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             u32,
@@ -124,6 +142,7 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
                             quest_hook::libil2cpp::ByRefMut<bool>,
                             bool,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::UnityEngine::TextCore::Text::Character,
                         >,
@@ -135,7 +154,8 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetCharacterFromFontAsset_Internal", 7usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::TextCore::Text::Character> = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -176,9 +196,9 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             u32,
@@ -205,6 +225,7 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
                             quest_hook::libil2cpp::ByRefMut<bool>,
                             bool,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::UnityEngine::TextCore::Text::Character,
                         >,
@@ -216,7 +237,8 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetCharacterFromFontAssetsInternal", 9usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::TextCore::Text::Character> = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -253,9 +275,9 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             u32,
@@ -272,6 +294,7 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
                             quest_hook::libil2cpp::ByRefMut<bool>,
                             bool,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::UnityEngine::TextCore::Text::Character,
                         >,
@@ -283,7 +306,8 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetCharacterFromFontAssetsInternal", 7usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::TextCore::Text::Character> = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -301,6 +325,61 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
         };
         Ok(__cordl_ret.into())
     }
+    pub fn GetCodePoint_Il2CppArray1(
+        codesPoints: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u32>>,
+        index: quest_hook::libil2cpp::ByRefMut<i32>,
+    ) -> quest_hook::libil2cpp::Result<u32> {
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u32>>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                        ), (), u32, 2usize>("GetCodePoint")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetCodePoint",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+            });
+        let __cordl_ret: u32 =
+            unsafe { cordl_method_info.invoke_unchecked((), (codesPoints, index))? };
+        Ok(__cordl_ret.into())
+    }
+    pub fn GetCodePoint_Il2CppString0(
+        text: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+        index: quest_hook::libil2cpp::ByRefMut<i32>,
+    ) -> quest_hook::libil2cpp::Result<u32> {
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
+                            quest_hook::libil2cpp::ByRefMut<i32>,
+                        ), (), u32, 2usize>("GetCodePoint")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetCodePoint",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+            });
+        let __cordl_ret: u32 = unsafe { cordl_method_info.invoke_unchecked((), (text, index))? };
+        Ok(__cordl_ret.into())
+    }
     pub fn GetSpriteCharacterFromSpriteAsset(
         unicode: u32,
         spriteAsset: quest_hook::libil2cpp::Gc<crate::UnityEngine::TextCore::Text::SpriteAsset>,
@@ -311,28 +390,27 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
                             u32,
                             quest_hook::libil2cpp::Gc<
                                 crate::UnityEngine::TextCore::Text::SpriteAsset,
                             >,
                             bool,
-                        ),
-                        quest_hook::libil2cpp::Gc<
+                        ), (), quest_hook::libil2cpp::Gc<
                             crate::UnityEngine::TextCore::Text::SpriteCharacter,
-                        >,
-                        3usize,
-                    >("GetSpriteCharacterFromSpriteAsset")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetSpriteCharacterFromSpriteAsset", 3usize
-                        )
-                    })
+                        >, 3usize>("GetSpriteCharacterFromSpriteAsset")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetSpriteCharacterFromSpriteAsset",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::TextCore::Text::SpriteCharacter,
@@ -351,28 +429,29 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
                             u32,
                             quest_hook::libil2cpp::Gc<
                                 crate::UnityEngine::TextCore::Text::SpriteAsset,
                             >,
                             bool,
-                        ),
-                        quest_hook::libil2cpp::Gc<
+                        ), (), quest_hook::libil2cpp::Gc<
                             crate::UnityEngine::TextCore::Text::SpriteCharacter,
-                        >,
-                        3usize,
-                    >("GetSpriteCharacterFromSpriteAsset_Internal")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetSpriteCharacterFromSpriteAsset_Internal", 3usize
+                        >, 3usize>(
+                            "GetSpriteCharacterFromSpriteAsset_Internal"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetSpriteCharacterFromSpriteAsset_Internal",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::TextCore::Text::SpriteCharacter,
@@ -399,9 +478,9 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             u32,
@@ -421,6 +500,7 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
                             quest_hook::libil2cpp::ByRefMut<bool>,
                             bool,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::UnityEngine::TextCore::Text::TextElement,
                         >,
@@ -432,7 +512,8 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetTextElementFromTextAssets", 8usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::TextCore::Text::TextElement,
@@ -455,11 +536,18 @@ impl crate::UnityEngine::TextCore::Text::FontAssetUtilities {
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+TextCore+Text+FontAssetUtilities")]
-impl quest_hook::libil2cpp::ObjectType for crate::UnityEngine::TextCore::Text::FontAssetUtilities {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::UnityEngine::TextCore::Text::FontAssetUtilities
+{
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_UnityEngine+TextCore+Text+FontAssetUtilities")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::UnityEngine::TextCore::Text::FontAssetUtilities
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

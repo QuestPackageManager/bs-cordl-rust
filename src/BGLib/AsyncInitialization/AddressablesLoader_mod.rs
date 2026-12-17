@@ -10,6 +10,22 @@ unsafe impl quest_hook::libil2cpp::Type for crate::BGLib::AsyncInitialization::A
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "BGLib.AsyncInitialization";
     const CLASS_NAME: &'static str = "AddressablesLoader";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "BGLib.AsyncInitialization",
+                "AddressablesLoader",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "BGLib.AsyncInitialization", "AddressablesLoader"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -57,9 +73,9 @@ impl crate::BGLib::AsyncInitialization::AddressablesLoader {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -67,6 +83,7 @@ impl crate::BGLib::AsyncInitialization::AddressablesLoader {
                             >,
                             quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
                         ),
+                        (TInstantiate, TReturn),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Threading::Tasks::Task_1<TReturn>,
                         >,
@@ -78,6 +95,20 @@ impl crate::BGLib::AsyncInitialization::AddressablesLoader {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "InstantiateFromAddressableToContainer", 2usize
                         )
+                    });
+                __cordl_base_method
+                    .make_generic::<(TInstantiate, TReturn)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "InstantiateFromAddressableToContainer"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "InstantiateFromAddressableToContainer"
+                        )
                     })
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
@@ -87,11 +118,18 @@ impl crate::BGLib::AsyncInitialization::AddressablesLoader {
     }
 }
 #[cfg(feature = "cordl_class_BGLib+AsyncInitialization+AddressablesLoader")]
-impl quest_hook::libil2cpp::ObjectType for crate::BGLib::AsyncInitialization::AddressablesLoader {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::BGLib::AsyncInitialization::AddressablesLoader
+{
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_BGLib+AsyncInitialization+AddressablesLoader")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::BGLib::AsyncInitialization::AddressablesLoader
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

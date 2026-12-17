@@ -41,7 +41,19 @@ pub enum Key {
     F10 = 103i32,
     F11 = 104i32,
     F12 = 105i32,
+    F13 = 112i32,
+    F14 = 113i32,
+    F15 = 114i32,
+    F16 = 115i32,
+    F17 = 116i32,
+    F18 = 117i32,
+    F19 = 118i32,
     F2 = 95i32,
+    F20 = 119i32,
+    F21 = 120i32,
+    F22 = 121i32,
+    F23 = 122i32,
+    F24 = 123i32,
     F3 = 96i32,
     F4 = 97i32,
     F5 = 98i32,
@@ -65,6 +77,9 @@ pub enum Key {
     LeftCtrl = 55i32,
     LeftShift = 51i32,
     M = 27i32,
+    MediaForward = 126i32,
+    MediaPlayPause = 124i32,
+    MediaRewind = 125i32,
     Minus = 13i32,
     N = 28i32,
     None = 0i32,
@@ -127,6 +142,16 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::InputSystem::Key
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.InputSystem";
     const CLASS_NAME: &'static str = "Key";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("UnityEngine.InputSystem", "Key")
+                .unwrap_or_else(|| {
+                    panic!("Class {}.{} not found", "UnityEngine.InputSystem", "Key")
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -153,6 +178,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::UnityEngine::InputSystem:
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -162,6 +190,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::UnityEngine::InputSystem
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual

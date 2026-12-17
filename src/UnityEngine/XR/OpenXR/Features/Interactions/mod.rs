@@ -1,3 +1,6 @@
+// class AndroidMouseInteractionProfile_mod; export all
+mod AndroidMouseInteractionProfile_mod;
+pub use AndroidMouseInteractionProfile_mod::*;
 // class DPadInteraction_mod; export all
 mod DPadInteraction_mod;
 pub use DPadInteraction_mod::*;

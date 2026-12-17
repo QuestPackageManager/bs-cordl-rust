@@ -10,6 +10,14 @@ pub enum RTClearFlags {
     #[cfg_attr(feature = "derive_Default", default)]
     All = 7i32,
     Color = 1i32,
+    Color0 = 8i32,
+    Color1 = 16i32,
+    Color2 = 32i32,
+    Color3 = 64i32,
+    Color4 = 128i32,
+    Color5 = 256i32,
+    Color6 = 512i32,
+    Color7 = 1024i32,
     ColorDepth = 3i32,
     ColorStencil = 5i32,
     Depth = 2i32,
@@ -23,6 +31,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::Rendering::RTCle
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.Rendering";
     const CLASS_NAME: &'static str = "RTClearFlags";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("UnityEngine.Rendering", "RTClearFlags")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "UnityEngine.Rendering", "RTClearFlags"
+                    )
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -49,6 +70,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::UnityEngine::Rendering::R
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -58,6 +82,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::UnityEngine::Rendering::
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual

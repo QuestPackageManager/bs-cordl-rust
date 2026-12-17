@@ -3,6 +3,8 @@ pub mod AI;
 // class ActivePlayable_mod; export all
 mod ActivePlayable_mod;
 pub use ActivePlayable_mod::*;
+// namespace AdaptivePerformance;
+pub mod AdaptivePerformance;
 // class AddComponentMenu_mod; export all
 mod AddComponentMenu_mod;
 pub use AddComponentMenu_mod::*;
@@ -216,6 +218,9 @@ pub use AudioConfiguration_mod::*;
 // class AudioDataLoadState_mod; export all
 mod AudioDataLoadState_mod;
 pub use AudioDataLoadState_mod::*;
+// class AudioExtensions_mod; export all
+mod AudioExtensions_mod;
+pub use AudioExtensions_mod::*;
 // class AudioListener_mod; export all
 mod AudioListener_mod;
 pub use AudioListener_mod::*;
@@ -379,12 +384,6 @@ pub use ClassLibraryInitializer_mod::*;
 // class ClosestPointCommand_mod; export all
 mod ClosestPointCommand_mod;
 pub use ClosestPointCommand_mod::*;
-// class ClothSkinningCoefficient_mod; export all
-mod ClothSkinningCoefficient_mod;
-pub use ClothSkinningCoefficient_mod::*;
-// class ClothSphereColliderPair_mod; export all
-mod ClothSphereColliderPair_mod;
-pub use ClothSphereColliderPair_mod::*;
 // class Cloth_mod; export all
 mod Cloth_mod;
 pub use Cloth_mod::*;
@@ -550,6 +549,8 @@ pub use DelayedAttribute_mod::*;
 // class DepthTextureMode_mod; export all
 mod DepthTextureMode_mod;
 pub use DepthTextureMode_mod::*;
+// namespace Device;
+pub mod Device;
 // class DeviceType_mod; export all
 mod DeviceType_mod;
 pub use DeviceType_mod::*;
@@ -568,6 +569,9 @@ pub use DrivenRectTransformTracker_mod::*;
 // class DrivenTransformProperties_mod; export all
 mod DrivenTransformProperties_mod;
 pub use DrivenTransformProperties_mod::*;
+// class EntityId_mod; export all
+mod EntityId_mod;
+pub use EntityId_mod::*;
 // class EnumDataUtility_mod; export all
 mod EnumDataUtility_mod;
 pub use EnumDataUtility_mod::*;
@@ -775,6 +779,9 @@ pub use HelpURLAttribute_mod::*;
 // class HideFlags_mod; export all
 mod HideFlags_mod;
 pub use HideFlags_mod::*;
+// class HideInCallstackAttribute_mod; export all
+mod HideInCallstackAttribute_mod;
+pub use HideInCallstackAttribute_mod::*;
 // class HideInInspector_mod; export all
 mod HideInInspector_mod;
 pub use HideInInspector_mod::*;
@@ -875,6 +882,9 @@ pub use IntegratedSubsystem_mod::*;
 // class IntegrationInfo_mod; export all
 mod IntegrationInfo_mod;
 pub use IntegrationInfo_mod::*;
+// class IntegrationLimits_mod; export all
+mod IntegrationLimits_mod;
+pub use IntegrationLimits_mod::*;
 // namespace Internal;
 pub mod Internal;
 // class Internal_SubsystemDescriptors_mod; export all
@@ -885,12 +895,12 @@ mod JNINativeMethod_mod;
 pub use JNINativeMethod_mod::*;
 // namespace Jobs;
 pub mod Jobs;
-// class JointDriveMode_mod; export all
-mod JointDriveMode_mod;
-pub use JointDriveMode_mod::*;
 // class JointDrive_mod; export all
 mod JointDrive_mod;
 pub use JointDrive_mod::*;
+// class JointLimitRange_mod; export all
+mod JointLimitRange_mod;
+pub use JointLimitRange_mod::*;
 // class JointLimits_mod; export all
 mod JointLimits_mod;
 pub use JointLimits_mod::*;
@@ -921,6 +931,9 @@ pub use LODFadeMode_mod::*;
 // class LODGroup_mod; export all
 mod LODGroup_mod;
 pub use LODGroup_mod::*;
+// class LOD_mod; export all
+mod LOD_mod;
+pub use LOD_mod::*;
 // class LayerMask_mod; export all
 mod LayerMask_mod;
 pub use LayerMask_mod::*;
@@ -933,6 +946,9 @@ pub use LightAnchor_mod::*;
 // class LightBakingOutput_mod; export all
 mod LightBakingOutput_mod;
 pub use LightBakingOutput_mod::*;
+// class LightProbeOcclusion_mod; export all
+mod LightProbeOcclusion_mod;
+pub use LightProbeOcclusion_mod::*;
 // class LightProbeProxyVolume_mod; export all
 mod LightProbeProxyVolume_mod;
 pub use LightProbeProxyVolume_mod::*;
@@ -972,15 +988,9 @@ pub use LightmapsModeLegacy_mod::*;
 // class LightmapsMode_mod; export all
 mod LightmapsMode_mod;
 pub use LightmapsMode_mod::*;
-// class LineAlignment_mod; export all
-mod LineAlignment_mod;
-pub use LineAlignment_mod::*;
 // class LineRenderer_mod; export all
 mod LineRenderer_mod;
 pub use LineRenderer_mod::*;
-// class LineTextureMode_mod; export all
-mod LineTextureMode_mod;
-pub use LineTextureMode_mod::*;
 // class LogOption_mod; export all
 mod LogOption_mod;
 pub use LogOption_mod::*;
@@ -994,9 +1004,14 @@ pub use Logger_mod::*;
 pub mod LowLevel;
 // namespace LowLevelPhysics;
 pub mod LowLevelPhysics;
+// namespace LowLevelPhysics2D;
+pub mod LowLevelPhysics2D;
 // class LowerResBlitTexture_mod; export all
 mod LowerResBlitTexture_mod;
 pub use LowerResBlitTexture_mod::*;
+// class MakeSerializableAttribute_mod; export all
+mod MakeSerializableAttribute_mod;
+pub use MakeSerializableAttribute_mod::*;
 // class ManagedStreamHelpers_mod; export all
 mod ManagedStreamHelpers_mod;
 pub use ManagedStreamHelpers_mod::*;
@@ -1018,6 +1033,9 @@ pub use Material_mod::*;
 // class Mathf_mod; export all
 mod Mathf_mod;
 pub use Mathf_mod::*;
+// class Matrix3x4f_mod; export all
+mod Matrix3x4f_mod;
+pub use Matrix3x4f_mod::*;
 // class Matrix4x4_mod; export all
 mod Matrix4x4_mod;
 pub use Matrix4x4_mod::*;
@@ -1030,6 +1048,9 @@ pub use MeshCollider_mod::*;
 // class MeshFilter_mod; export all
 mod MeshFilter_mod;
 pub use MeshFilter_mod::*;
+// class MeshLodRange_mod; export all
+mod MeshLodRange_mod;
+pub use MeshLodRange_mod::*;
 // class MeshRenderer_mod; export all
 mod MeshRenderer_mod;
 pub use MeshRenderer_mod::*;
@@ -1243,6 +1264,9 @@ mod PrimitiveType_mod;
 pub use PrimitiveType_mod::*;
 // namespace ProBuilder;
 pub mod ProBuilder;
+// class ProbeSetIndex_mod; export all
+mod ProbeSetIndex_mod;
+pub use ProbeSetIndex_mod::*;
 // namespace Profiling;
 pub mod Profiling;
 // class PropertyAttribute_mod; export all
@@ -1314,6 +1338,9 @@ pub use ReflectionProbe_mod::*;
 // class RefreshRate_mod; export all
 mod RefreshRate_mod;
 pub use RefreshRate_mod::*;
+// class RejectDragAndDropMaterial_mod; export all
+mod RejectDragAndDropMaterial_mod;
+pub use RejectDragAndDropMaterial_mod::*;
 // class RenderBuffer_mod; export all
 mod RenderBuffer_mod;
 pub use RenderBuffer_mod::*;
@@ -1465,6 +1492,9 @@ pub use SerializeReference_mod::*;
 // class SetupCoroutine_mod; export all
 mod SetupCoroutine_mod;
 pub use SetupCoroutine_mod::*;
+// class ShaderVariantCollection_mod; export all
+mod ShaderVariantCollection_mod;
+pub use ShaderVariantCollection_mod::*;
 // class Shader_mod; export all
 mod Shader_mod;
 pub use Shader_mod::*;
@@ -1614,6 +1644,9 @@ pub mod TerrainUtils;
 // class Terrain_mod; export all
 mod Terrain_mod;
 pub use Terrain_mod::*;
+// class Tetrahedron_mod; export all
+mod Tetrahedron_mod;
+pub use Tetrahedron_mod::*;
 // class TextAlignment_mod; export all
 mod TextAlignment_mod;
 pub use TextAlignment_mod::*;
@@ -1725,12 +1758,21 @@ pub use TransferFunction_mod::*;
 // class TransformDispatchData_mod; export all
 mod TransformDispatchData_mod;
 pub use TransformDispatchData_mod::*;
+// class TransformHandle_mod; export all
+mod TransformHandle_mod;
+pub use TransformHandle_mod::*;
 // class Transform_mod; export all
 mod Transform_mod;
 pub use Transform_mod::*;
 // class TransparencySortMode_mod; export all
 mod TransparencySortMode_mod;
 pub use TransparencySortMode_mod::*;
+// class TreeInstance_mod; export all
+mod TreeInstance_mod;
+pub use TreeInstance_mod::*;
+// class TreePrototype_mod; export all
+mod TreePrototype_mod;
+pub use TreePrototype_mod::*;
 // class TypeDispatchData_mod; export all
 mod TypeDispatchData_mod;
 pub use TypeDispatchData_mod::*;
@@ -1767,9 +1809,6 @@ pub use UnityException_mod::*;
 // class UnityLogWriter_mod; export all
 mod UnityLogWriter_mod;
 pub use UnityLogWriter_mod::*;
-// class UnityString_mod; export all
-mod UnityString_mod;
-pub use UnityString_mod::*;
 // class UnitySynchronizationContext_mod; export all
 mod UnitySynchronizationContext_mod;
 pub use UnitySynchronizationContext_mod::*;

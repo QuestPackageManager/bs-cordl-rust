@@ -10,6 +10,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::OSCE::Web::AsyncRetry {
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "OSCE.Web";
     const CLASS_NAME: &'static str = "AsyncRetry";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("OSCE.Web", "AsyncRetry")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "OSCE.Web", "AsyncRetry"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -58,27 +66,44 @@ impl crate::OSCE::Web::AsyncRetry {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        i32,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Func_2<
-                                crate::System::Threading::CancellationToken,
-                                quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            i32,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Func_2<
+                                    crate::System::Threading::CancellationToken,
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::System::Threading::Tasks::Task,
+                                    >,
+                                >,
                             >,
-                        >,
-                        crate::System::Threading::CancellationToken,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>, 3usize>(
-                        "RetryOn",
-                    )
+                            crate::System::Threading::CancellationToken,
+                        ),
+                        (TException),
+                        quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
+                        3usize,
+                    >("RetryOn")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "RetryOn",
+                            < Self as quest_hook::libil2cpp::Type > ::class(), "RetryOn",
                             3usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(TException)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "RetryOn"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "RetryOn"
                         )
                     })
             });
@@ -88,11 +113,14 @@ impl crate::OSCE::Web::AsyncRetry {
     }
 }
 #[cfg(feature = "cordl_class_OSCE+Web+AsyncRetry")]
-impl quest_hook::libil2cpp::ObjectType for crate::OSCE::Web::AsyncRetry {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::OSCE::Web::AsyncRetry {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_OSCE+Web+AsyncRetry")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::OSCE::Web::AsyncRetry {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

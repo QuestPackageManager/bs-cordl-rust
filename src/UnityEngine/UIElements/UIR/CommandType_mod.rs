@@ -8,19 +8,16 @@
 #[repr(i32)]
 pub enum CommandType {
     #[cfg_attr(feature = "derive_Default", default)]
-    BeginDisable = 12i32,
-    BlitToPreviousRT = 9i32,
-    CutRenderChain = 14i32,
+    BeginDisable = 9i32,
+    CutRenderChain = 11i32,
     Draw = 0i32,
-    EndDisable = 13i32,
+    EndDisable = 10i32,
     Immediate = 2i32,
     ImmediateCull = 1i32,
-    PopDefaultMaterial = 11i32,
-    PopRenderTexture = 8i32,
+    PopDefaultMaterial = 8i32,
     PopScissor = 6i32,
     PopView = 4i32,
-    PushDefaultMaterial = 10i32,
-    PushRenderTexture = 7i32,
+    PushDefaultMaterial = 7i32,
     PushScissor = 5i32,
     PushView = 3i32,
 }
@@ -30,6 +27,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::UIElements::UIR:
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.UIElements.UIR";
     const CLASS_NAME: &'static str = "CommandType";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("UnityEngine.UIElements.UIR", "CommandType")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "UnityEngine.UIElements.UIR", "CommandType"
+                    )
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -56,6 +66,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::UnityEngine::UIElements::
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -65,6 +78,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::UnityEngine::UIElements:
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual

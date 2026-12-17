@@ -2,30 +2,20 @@
 #[repr(C)]
 #[cfg_attr(feature = "derive_Debug", derive(Debug))]
 pub struct MenuTransitionsHelper {
-    __cordl_parent: crate::UnityEngine::MonoBehaviour,
+    __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
     pub _appInitScenesTransitionSetupData:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::AppInitScenesTransitionSetupDataSO>,
+        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::AppInitScenesTransitionSetupData>,
     pub _standardLevelScenesTransitionSetupData:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::StandardLevelScenesTransitionSetupDataSO>,
+        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::StandardLevelScenesTransitionSetupData>,
     pub _multiplayerLevelScenesTransitionSetupData: quest_hook::libil2cpp::Gc<
-        crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupDataSO,
+        crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupData,
     >,
     pub _missionLevelScenesTransitionSetupData:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MissionLevelScenesTransitionSetupDataSO>,
+        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MissionLevelScenesTransitionSetupData>,
     pub _tutorialScenesTransitionSetupData:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::TutorialScenesTransitionSetupDataSO>,
+        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::TutorialScenesTransitionSetupData>,
     pub _creditsScenesTransitionSetupData:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::CreditsScenesTransitionSetupDataSO>,
-    pub _healthWarningScenesTransitionSetupData:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::HealthWarningScenesTransitionSetupDataSO>,
-    pub _shaderWarmupSceneSetupData:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::ShaderWarmupScenesTransitionSetupDataSO>,
-    pub _menuScenesTransitionSetupData:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MenuScenesTransitionSetupDataSO>,
-    pub _startupErrorScenesTransitionSetupData:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::StartupErrorScenesTransitionSetupDataSO>,
-    pub _recordingToolScenesTransitionSetupData:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::RecordingToolScenesTransitionSetupDataSO>,
+        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::CreditsScenesTransitionSetupData>,
     pub _gameScenesManager: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::GameScenesManager>,
     pub _beatmapDataLoader: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapDataLoader>,
     pub _beatmapLevelsEntitlementModel:
@@ -35,10 +25,12 @@ pub struct MenuTransitionsHelper {
     pub _settingsManager: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::SettingsManager>,
     pub _telemetryModel: quest_hook::libil2cpp::Gc<crate::Analytics::Model::TelemetryModel>,
     pub _beatmapLevelsModel: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapLevelsModel>,
+    pub _gameplayEventsDispatcher:
+        quest_hook::libil2cpp::Gc<crate::BeatSaber::Analytics::Gameplay::IGameplayEventsDispatcher>,
     pub _standardLevelFinishedCallback: quest_hook::libil2cpp::Gc<
         crate::System::Action_2<
             quest_hook::libil2cpp::Gc<
-                crate::GlobalNamespace::StandardLevelScenesTransitionSetupDataSO,
+                crate::GlobalNamespace::StandardLevelScenesTransitionSetupData,
             >,
             quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LevelCompletionResults>,
         >,
@@ -46,7 +38,7 @@ pub struct MenuTransitionsHelper {
     pub _standardLevelRestartedCallback: quest_hook::libil2cpp::Gc<
         crate::System::Action_2<
             quest_hook::libil2cpp::Gc<
-                crate::GlobalNamespace::StandardLevelScenesTransitionSetupDataSO,
+                crate::GlobalNamespace::StandardLevelScenesTransitionSetupData,
             >,
             quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LevelCompletionResults>,
         >,
@@ -54,7 +46,7 @@ pub struct MenuTransitionsHelper {
     pub _multiplayerLevelFinishedCallback: quest_hook::libil2cpp::Gc<
         crate::System::Action_2<
             quest_hook::libil2cpp::Gc<
-                crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupDataSO,
+                crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupData,
             >,
             quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MultiplayerResultsData>,
         >,
@@ -65,7 +57,7 @@ pub struct MenuTransitionsHelper {
     pub _missionLevelFinishedCallback: quest_hook::libil2cpp::Gc<
         crate::System::Action_2<
             quest_hook::libil2cpp::Gc<
-                crate::GlobalNamespace::MissionLevelScenesTransitionSetupDataSO,
+                crate::GlobalNamespace::MissionLevelScenesTransitionSetupData,
             >,
             quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MissionCompletionResults>,
         >,
@@ -73,18 +65,9 @@ pub struct MenuTransitionsHelper {
     pub _missionLevelRestartedCallback: quest_hook::libil2cpp::Gc<
         crate::System::Action_2<
             quest_hook::libil2cpp::Gc<
-                crate::GlobalNamespace::MissionLevelScenesTransitionSetupDataSO,
+                crate::GlobalNamespace::MissionLevelScenesTransitionSetupData,
             >,
             quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MissionCompletionResults>,
-        >,
-    >,
-    pub _beatmapEditorFinishedCallback: quest_hook::libil2cpp::Gc<crate::System::Action>,
-    pub _beatmapEditorGameplayLevelFinishedCallback: quest_hook::libil2cpp::Gc<
-        crate::System::Action_2<
-            quest_hook::libil2cpp::Gc<
-                crate::BeatmapEditor3D::BeatmapEditorStandardLevelScenesTransitionSetupDataSO,
-            >,
-            quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LevelCompletionResults>,
         >,
     >,
 }
@@ -94,6 +77,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::MenuTransiti
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "MenuTransitionsHelper";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "MenuTransitionsHelper")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "MenuTransitionsHelper"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -110,7 +101,7 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::MenuTransiti
 }
 #[cfg(feature = "MenuTransitionsHelper")]
 impl std::ops::Deref for crate::GlobalNamespace::MenuTransitionsHelper {
-    type Target = crate::UnityEngine::MonoBehaviour;
+    type Target = quest_hook::libil2cpp::Il2CppObject;
     fn deref(&self) -> &<Self as std::ops::Deref>::Target {
         unsafe { &self.__cordl_parent }
     }
@@ -123,30 +114,54 @@ impl std::ops::DerefMut for crate::GlobalNamespace::MenuTransitionsHelper {
 }
 #[cfg(feature = "MenuTransitionsHelper")]
 impl crate::GlobalNamespace::MenuTransitionsHelper {
+    pub fn Dispose(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("Dispose")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Dispose",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
+            });
+        let __cordl_ret: quest_hook::libil2cpp::Void =
+            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
+        Ok(__cordl_ret.into())
+    }
     pub fn HandleCreditsSceneDidFinish(
         &mut self,
         creditsSceneTransitionSetupData: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::CreditsScenesTransitionSetupDataSO,
+            crate::GlobalNamespace::CreditsScenesTransitionSetupData,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::CreditsScenesTransitionSetupDataSO,
-                    >), quest_hook::libil2cpp::Void, 1usize>(
-                        "HandleCreditsSceneDidFinish"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "HandleCreditsSceneDidFinish",
-                            1usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(quest_hook::libil2cpp::Gc<
+                            crate::GlobalNamespace::CreditsScenesTransitionSetupData,
+                        >), (), quest_hook::libil2cpp::Void, 1usize>(
+                            "HandleCreditsSceneDidFinish"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "HandleCreditsSceneDidFinish",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (creditsSceneTransitionSetupData))? };
@@ -155,7 +170,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
     pub fn HandleMainGameSceneDidFinish(
         &mut self,
         standardLevelScenesTransitionSetupData: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::StandardLevelScenesTransitionSetupDataSO,
+            crate::GlobalNamespace::StandardLevelScenesTransitionSetupData,
         >,
         levelCompletionResults: quest_hook::libil2cpp::Gc<
             crate::GlobalNamespace::LevelCompletionResults,
@@ -164,24 +179,28 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::StandardLevelScenesTransitionSetupDataSO,
-                        >,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LevelCompletionResults>,
-                    ), quest_hook::libil2cpp::Void, 2usize>(
-                        "HandleMainGameSceneDidFinish"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "HandleMainGameSceneDidFinish",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::StandardLevelScenesTransitionSetupData,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::LevelCompletionResults,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "HandleMainGameSceneDidFinish"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "HandleMainGameSceneDidFinish",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -197,7 +216,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
     pub fn HandleMissionLevelSceneDidFinish(
         &mut self,
         missionLevelScenesTransitionSetupData: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::MissionLevelScenesTransitionSetupDataSO,
+            crate::GlobalNamespace::MissionLevelScenesTransitionSetupData,
         >,
         missionCompletionResults: quest_hook::libil2cpp::Gc<
             crate::GlobalNamespace::MissionCompletionResults,
@@ -206,24 +225,28 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::MissionLevelScenesTransitionSetupDataSO,
-                        >,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MissionCompletionResults>,
-                    ), quest_hook::libil2cpp::Void, 2usize>(
-                        "HandleMissionLevelSceneDidFinish"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::MissionLevelScenesTransitionSetupData,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::MissionCompletionResults,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
                             "HandleMissionLevelSceneDidFinish",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "HandleMissionLevelSceneDidFinish",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -239,31 +262,33 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
     pub fn HandleMultiplayerLevelDidDisconnect(
         &mut self,
         multiplayerLevelScenesTransitionSetupData: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupDataSO,
+            crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupData,
         >,
         disconnectedReason: crate::GlobalNamespace::DisconnectedReason,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupDataSO,
-                        >,
-                        crate::GlobalNamespace::DisconnectedReason,
-                    ), quest_hook::libil2cpp::Void, 2usize>(
-                        "HandleMultiplayerLevelDidDisconnect"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupData,
+                            >,
+                            crate::GlobalNamespace::DisconnectedReason,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
                             "HandleMultiplayerLevelDidDisconnect",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "HandleMultiplayerLevelDidDisconnect",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -279,7 +304,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
     pub fn HandleMultiplayerLevelDidFinish(
         &mut self,
         multiplayerLevelScenesTransitionSetupData: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupDataSO,
+            crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupData,
         >,
         multiplayerResultsData: quest_hook::libil2cpp::Gc<
             crate::GlobalNamespace::MultiplayerResultsData,
@@ -288,24 +313,28 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupDataSO,
-                        >,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MultiplayerResultsData>,
-                    ), quest_hook::libil2cpp::Void, 2usize>(
-                        "HandleMultiplayerLevelDidFinish"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupData,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::MultiplayerResultsData,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
                             "HandleMultiplayerLevelDidFinish",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "HandleMultiplayerLevelDidFinish",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -321,22 +350,23 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
     pub fn HandleTutorialSceneDidFinish(
         &mut self,
         tutorialSceneTransitionSetupData: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::TutorialScenesTransitionSetupDataSO,
+            crate::GlobalNamespace::TutorialScenesTransitionSetupData,
         >,
-        endState: crate::GlobalNamespace::TutorialScenesTransitionSetupDataSO_TutorialEndStateType,
+        endState: crate::GlobalNamespace::TutorialScenesTransitionSetupData_TutorialEndStateType,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (
                             quest_hook::libil2cpp::Gc<
-                                crate::GlobalNamespace::TutorialScenesTransitionSetupDataSO,
+                                crate::GlobalNamespace::TutorialScenesTransitionSetupData,
                             >,
-                            crate::GlobalNamespace::TutorialScenesTransitionSetupDataSO_TutorialEndStateType,
+                            crate::GlobalNamespace::TutorialScenesTransitionSetupData_TutorialEndStateType,
                         ),
+                        (),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("HandleTutorialSceneDidFinish")
@@ -346,7 +376,8 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "HandleTutorialSceneDidFinish", 2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
@@ -354,32 +385,45 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
         };
         Ok(__cordl_ret.into())
     }
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
-        Ok(__cordl_object.into())
-    }
-    pub fn OnDestroy(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
+    pub fn IsStandardLevelSceneOnTop(&mut self) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("OnDestroy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "OnDestroy",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>("IsStandardLevelSceneOnTop")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IsStandardLevelSceneOnTop",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
+        let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
+    }
+    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
+        let __cordl_object: &mut Self =
+            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(), (), (), 0usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
+        Ok(__cordl_object.into())
     }
     pub fn RestartGame(
         &mut self,
@@ -390,41 +434,76 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::Gc<
-                        crate::System::Action_1<
-                            quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
-                        >,
-                    >), quest_hook::libil2cpp::Void, 1usize>("RestartGame")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "RestartGame",
-                            1usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(quest_hook::libil2cpp::Gc<
+                            crate::System::Action_1<
+                                quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
+                            >,
+                        >), (), quest_hook::libil2cpp::Void, 1usize>(
+                            "RestartGame"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "RestartGame",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (finishCallback))? };
+        Ok(__cordl_ret.into())
+    }
+    pub fn SetProcessCulture(
+        culture: quest_hook::libil2cpp::Gc<crate::System::Globalization::CultureInfo>,
+    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (quest_hook::libil2cpp::Gc<
+                            crate::System::Globalization::CultureInfo,
+                        >),
+                        (),
+                        quest_hook::libil2cpp::Void,
+                        1usize,
+                    >("SetProcessCulture")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "SetProcessCulture", 1usize
+                        )
+                    });
+                __cordl_base_method
+            });
+        let __cordl_ret: quest_hook::libil2cpp::Void =
+            unsafe { cordl_method_info.invoke_unchecked((), (culture))? };
         Ok(__cordl_ret.into())
     }
     pub fn ShowCredits(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("ShowCredits")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ShowCredits",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("ShowCredits")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ShowCredits",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -436,11 +515,12 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<crate::System::Action>),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("StartBeatmapEditor")
@@ -450,7 +530,8 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "StartBeatmapEditor", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (beatmapEditorFinishedCallback))? };
@@ -459,7 +540,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
     pub fn StartBeatmapEditorStandardLevel(
         &mut self,
         beatmapLevelData: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::IBeatmapLevelData>,
-        beatmapKey: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::BeatmapKey>,
+        beatmapKey: quest_hook::libil2cpp::ByRef<crate::GlobalNamespace::BeatmapKey>,
         beatmapLevel: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapLevel>,
         gameplayModifiers: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::GameplayModifiers>,
         playerSpecificSettings: quest_hook::libil2cpp::Gc<
@@ -470,9 +551,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
         environmentsListModel: quest_hook::libil2cpp::Gc<
             crate::GlobalNamespace::EnvironmentsListModel,
         >,
-        data: quest_hook::libil2cpp::ByRefMut<
-            crate::GlobalNamespace::BeatmapEditorStartTestLevelData,
-        >,
+        data: quest_hook::libil2cpp::ByRef<crate::GlobalNamespace::BeatmapEditorStartTestLevelData>,
         beforeSceneSwitchCallback: quest_hook::libil2cpp::Gc<crate::System::Action>,
         afterSceneSwitchCallback: quest_hook::libil2cpp::Gc<
             crate::System::Action_1<quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>>,
@@ -480,7 +559,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
         levelFinishedCallback: quest_hook::libil2cpp::Gc<
             crate::System::Action_2<
                 quest_hook::libil2cpp::Gc<
-                    crate::BeatmapEditor3D::BeatmapEditorStandardLevelScenesTransitionSetupDataSO,
+                    crate::BeatmapEditor3D::BeatmapEditorStandardLevelScenesTransitionSetupData,
                 >,
                 quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LevelCompletionResults>,
             >,
@@ -488,15 +567,15 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (
                             quest_hook::libil2cpp::Gc<
                                 crate::GlobalNamespace::IBeatmapLevelData,
                             >,
-                            quest_hook::libil2cpp::ByRefMut<
+                            quest_hook::libil2cpp::ByRef<
                                 crate::GlobalNamespace::BeatmapKey,
                             >,
                             quest_hook::libil2cpp::Gc<
@@ -517,7 +596,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
                             quest_hook::libil2cpp::Gc<
                                 crate::GlobalNamespace::EnvironmentsListModel,
                             >,
-                            quest_hook::libil2cpp::ByRefMut<
+                            quest_hook::libil2cpp::ByRef<
                                 crate::GlobalNamespace::BeatmapEditorStartTestLevelData,
                             >,
                             quest_hook::libil2cpp::Gc<crate::System::Action>,
@@ -529,7 +608,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
                             quest_hook::libil2cpp::Gc<
                                 crate::System::Action_2<
                                     quest_hook::libil2cpp::Gc<
-                                        crate::BeatmapEditor3D::BeatmapEditorStandardLevelScenesTransitionSetupDataSO,
+                                        crate::BeatmapEditor3D::BeatmapEditorStandardLevelScenesTransitionSetupData,
                                     >,
                                     quest_hook::libil2cpp::Gc<
                                         crate::GlobalNamespace::LevelCompletionResults,
@@ -537,6 +616,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
                                 >,
                             >,
                         ),
+                        (),
                         quest_hook::libil2cpp::Void,
                         12usize,
                     >("StartBeatmapEditorStandardLevel")
@@ -546,7 +626,8 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "StartBeatmapEditorStandardLevel", 12usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -572,7 +653,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
     pub fn StartMissionLevel(
         &mut self,
         missionId: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-        beatmapKey: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::BeatmapKey>,
+        beatmapKey: quest_hook::libil2cpp::ByRef<crate::GlobalNamespace::BeatmapKey>,
         beatmapLevel: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapLevel>,
         playerOverrideColorScheme: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::ColorScheme>,
         playerOverrideLightshowColors: bool,
@@ -592,7 +673,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
         levelFinishedCallback: quest_hook::libil2cpp::Gc<
             crate::System::Action_2<
                 quest_hook::libil2cpp::Gc<
-                    crate::GlobalNamespace::MissionLevelScenesTransitionSetupDataSO,
+                    crate::GlobalNamespace::MissionLevelScenesTransitionSetupData,
                 >,
                 quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MissionCompletionResults>,
             >,
@@ -600,7 +681,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
         levelRestartedCallback: quest_hook::libil2cpp::Gc<
             crate::System::Action_2<
                 quest_hook::libil2cpp::Gc<
-                    crate::GlobalNamespace::MissionLevelScenesTransitionSetupDataSO,
+                    crate::GlobalNamespace::MissionLevelScenesTransitionSetupData,
                 >,
                 quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MissionCompletionResults>,
             >,
@@ -608,53 +689,74 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::BeatmapKey>,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapLevel>,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::ColorScheme>,
-                        bool,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::GameplayModifiers>,
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<
-                                quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MissionObjective>,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
                             >,
-                        >,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerSpecificSettings>,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::EnvironmentsListModel>,
-                        quest_hook::libil2cpp::Gc<crate::System::Action>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Action_2<
-                                quest_hook::libil2cpp::Gc<
-                                    crate::GlobalNamespace::MissionLevelScenesTransitionSetupDataSO,
-                                >,
-                                quest_hook::libil2cpp::Gc<
-                                    crate::GlobalNamespace::MissionCompletionResults,
-                                >,
+                            quest_hook::libil2cpp::ByRef<
+                                crate::GlobalNamespace::BeatmapKey,
                             >,
-                        >,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Action_2<
-                                quest_hook::libil2cpp::Gc<
-                                    crate::GlobalNamespace::MissionLevelScenesTransitionSetupDataSO,
-                                >,
-                                quest_hook::libil2cpp::Gc<
-                                    crate::GlobalNamespace::MissionCompletionResults,
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::BeatmapLevel,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::ColorScheme,
+                            >,
+                            bool,
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::GameplayModifiers,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::GlobalNamespace::MissionObjective,
+                                    >,
                                 >,
                             >,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 12usize>("StartMissionLevel")
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::PlayerSpecificSettings,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::EnvironmentsListModel,
+                            >,
+                            quest_hook::libil2cpp::Gc<crate::System::Action>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Action_2<
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::GlobalNamespace::MissionLevelScenesTransitionSetupData,
+                                    >,
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::GlobalNamespace::MissionCompletionResults,
+                                    >,
+                                >,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Action_2<
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::GlobalNamespace::MissionLevelScenesTransitionSetupData,
+                                    >,
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::GlobalNamespace::MissionCompletionResults,
+                                    >,
+                                >,
+                            >,
+                        ),
+                        (),
+                        quest_hook::libil2cpp::Void,
+                        12usize,
+                    >("StartMissionLevel")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "StartMissionLevel",
-                            12usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "StartMissionLevel", 12usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -679,8 +781,8 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
     }
     pub fn StartMultiplayerLevel(
         &mut self,
-        gameMode: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-        beatmapKey: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::BeatmapKey>,
+        gameMode: crate::GlobalNamespace::GameMode,
+        beatmapKey: quest_hook::libil2cpp::ByRef<crate::GlobalNamespace::BeatmapKey>,
         beatmapLevel: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapLevel>,
         beatmapLevelData: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::IBeatmapLevelData>,
         overrideColorScheme: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::ColorScheme>,
@@ -698,7 +800,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
         levelFinishedCallback: quest_hook::libil2cpp::Gc<
             crate::System::Action_2<
                 quest_hook::libil2cpp::Gc<
-                    crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupDataSO,
+                    crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupData,
                 >,
                 quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MultiplayerResultsData>,
             >,
@@ -709,15 +811,13 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (
-                            quest_hook::libil2cpp::Gc<
-                                quest_hook::libil2cpp::Il2CppString,
-                            >,
-                            quest_hook::libil2cpp::ByRefMut<
+                            crate::GlobalNamespace::GameMode,
+                            quest_hook::libil2cpp::ByRef<
                                 crate::GlobalNamespace::BeatmapKey,
                             >,
                             quest_hook::libil2cpp::Gc<
@@ -749,7 +849,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
                             quest_hook::libil2cpp::Gc<
                                 crate::System::Action_2<
                                     quest_hook::libil2cpp::Gc<
-                                        crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupDataSO,
+                                        crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupData,
                                     >,
                                     quest_hook::libil2cpp::Gc<
                                         crate::GlobalNamespace::MultiplayerResultsData,
@@ -762,6 +862,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
                                 >,
                             >,
                         ),
+                        (),
                         quest_hook::libil2cpp::Void,
                         14usize,
                     >("StartMultiplayerLevel")
@@ -771,7 +872,8 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "StartMultiplayerLevel", 14usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -798,8 +900,8 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
     }
     pub fn StartStandardLevel(
         &mut self,
-        gameMode: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-        beatmapKey: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::BeatmapKey>,
+        gameMode: crate::GlobalNamespace::GameMode,
+        beatmapKey: quest_hook::libil2cpp::ByRef<crate::GlobalNamespace::BeatmapKey>,
         beatmapLevel: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapLevel>,
         overrideEnvironmentSettings: quest_hook::libil2cpp::Gc<
             crate::GlobalNamespace::OverrideEnvironmentSettings,
@@ -824,7 +926,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
         levelFinishedCallback: quest_hook::libil2cpp::Gc<
             crate::System::Action_2<
                 quest_hook::libil2cpp::Gc<
-                    crate::GlobalNamespace::StandardLevelScenesTransitionSetupDataSO,
+                    crate::GlobalNamespace::StandardLevelScenesTransitionSetupData,
                 >,
                 quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LevelCompletionResults>,
             >,
@@ -832,27 +934,22 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
         levelRestartedCallback: quest_hook::libil2cpp::Gc<
             crate::System::Action_2<
                 quest_hook::libil2cpp::Gc<
-                    crate::GlobalNamespace::StandardLevelScenesTransitionSetupDataSO,
+                    crate::GlobalNamespace::StandardLevelScenesTransitionSetupData,
                 >,
                 quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LevelCompletionResults>,
             >,
         >,
         beatmapLevelData: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::IBeatmapLevelData>,
-        recordingToolData: crate::System::Nullable_1<
-            crate::GlobalNamespace::RecordingToolManager_SetupData,
-        >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (
-                            quest_hook::libil2cpp::Gc<
-                                quest_hook::libil2cpp::Il2CppString,
-                            >,
-                            quest_hook::libil2cpp::ByRefMut<
+                            crate::GlobalNamespace::GameMode,
+                            quest_hook::libil2cpp::ByRef<
                                 crate::GlobalNamespace::BeatmapKey,
                             >,
                             quest_hook::libil2cpp::Gc<
@@ -889,7 +986,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
                             quest_hook::libil2cpp::Gc<
                                 crate::System::Action_2<
                                     quest_hook::libil2cpp::Gc<
-                                        crate::GlobalNamespace::StandardLevelScenesTransitionSetupDataSO,
+                                        crate::GlobalNamespace::StandardLevelScenesTransitionSetupData,
                                     >,
                                     quest_hook::libil2cpp::Gc<
                                         crate::GlobalNamespace::LevelCompletionResults,
@@ -899,7 +996,7 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
                             quest_hook::libil2cpp::Gc<
                                 crate::System::Action_2<
                                     quest_hook::libil2cpp::Gc<
-                                        crate::GlobalNamespace::StandardLevelScenesTransitionSetupDataSO,
+                                        crate::GlobalNamespace::StandardLevelScenesTransitionSetupData,
                                     >,
                                     quest_hook::libil2cpp::Gc<
                                         crate::GlobalNamespace::LevelCompletionResults,
@@ -909,20 +1006,19 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
                             quest_hook::libil2cpp::Gc<
                                 crate::GlobalNamespace::IBeatmapLevelData,
                             >,
-                            crate::System::Nullable_1<
-                                crate::GlobalNamespace::RecordingToolManager_SetupData,
-                            >,
                         ),
+                        (),
                         quest_hook::libil2cpp::Void,
-                        17usize,
+                        16usize,
                     >("StartStandardLevel")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "StartStandardLevel", 17usize
+                            "StartStandardLevel", 16usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -944,7 +1040,6 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
                     levelFinishedCallback,
                     levelRestartedCallback,
                     beatmapLevelData,
-                    recordingToolData,
                 ),
             )?
         };
@@ -955,368 +1050,103 @@ impl crate::GlobalNamespace::MenuTransitionsHelper {
         playerSpecificSettings: quest_hook::libil2cpp::Gc<
             crate::GlobalNamespace::PlayerSpecificSettings,
         >,
-        environmentsListModel: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::EnvironmentsListModel,
-        >,
         beforeSceneSwitchCallback: quest_hook::libil2cpp::Gc<crate::System::Action>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::PlayerSpecificSettings>,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::EnvironmentsListModel>,
-                        quest_hook::libil2cpp::Gc<crate::System::Action>,
-                    ), quest_hook::libil2cpp::Void, 3usize>("StartTutorial")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "StartTutorial",
-                            3usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::GlobalNamespace::PlayerSpecificSettings,
+                            >,
+                            quest_hook::libil2cpp::Gc<crate::System::Action>,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "StartTutorial"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "StartTutorial",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
-            cordl_method_info.invoke_unchecked(
-                self,
-                (
-                    playerSpecificSettings,
-                    environmentsListModel,
-                    beforeSceneSwitchCallback,
-                ),
-            )?
+            cordl_method_info
+                .invoke_unchecked(self, (playerSpecificSettings, beforeSceneSwitchCallback))?
         };
+        Ok(__cordl_ret.into())
+    }
+    pub fn TryStopStandardLevel(&mut self) -> quest_hook::libil2cpp::Result<bool> {
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), bool, 0usize>("TryStopStandardLevel")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TryStopStandardLevel",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
+            });
+        let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
-    pub fn get_appInitScenesTransitionSetupData(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::AppInitScenesTransitionSetupDataSO>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::AppInitScenesTransitionSetupDataSO,
-                    >, 0usize>("get_appInitScenesTransitionSetupData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_appInitScenesTransitionSetupData",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::AppInitScenesTransitionSetupDataSO,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_creditsScenesTransitionSetupData(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::CreditsScenesTransitionSetupDataSO>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::CreditsScenesTransitionSetupDataSO,
-                    >, 0usize>("get_creditsScenesTransitionSetupData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_creditsScenesTransitionSetupData",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::CreditsScenesTransitionSetupDataSO,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_healthWarningScenesTransitionSetupData(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::HealthWarningScenesTransitionSetupDataSO>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::HealthWarningScenesTransitionSetupDataSO,
-                    >, 0usize>("get_healthWarningScenesTransitionSetupData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_healthWarningScenesTransitionSetupData",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::HealthWarningScenesTransitionSetupDataSO,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_menuScenesTransitionSetupData(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MenuScenesTransitionSetupDataSO>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::MenuScenesTransitionSetupDataSO,
-                    >, 0usize>("get_menuScenesTransitionSetupData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_menuScenesTransitionSetupData",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::MenuScenesTransitionSetupDataSO,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_missionLevelScenesTransitionSetupData(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MissionLevelScenesTransitionSetupDataSO>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::MissionLevelScenesTransitionSetupDataSO,
-                    >, 0usize>("get_missionLevelScenesTransitionSetupData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_missionLevelScenesTransitionSetupData",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::MissionLevelScenesTransitionSetupDataSO,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_multiplayerLevelScenesTransitionSetupData(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupDataSO,
-        >,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupDataSO,
-                    >, 0usize>("get_multiplayerLevelScenesTransitionSetupData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_multiplayerLevelScenesTransitionSetupData",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupDataSO,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_recordingToolScenesTransitionSetupData(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::RecordingToolScenesTransitionSetupDataSO>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::RecordingToolScenesTransitionSetupDataSO,
-                    >, 0usize>("get_recordingToolScenesTransitionSetupData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_recordingToolScenesTransitionSetupData",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::RecordingToolScenesTransitionSetupDataSO,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_shaderWarmupSceneSetupData(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::ShaderWarmupScenesTransitionSetupDataSO>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::ShaderWarmupScenesTransitionSetupDataSO,
-                    >, 0usize>("get_shaderWarmupSceneSetupData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_shaderWarmupSceneSetupData",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::ShaderWarmupScenesTransitionSetupDataSO,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_standardLevelScenesTransitionSetupData(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::StandardLevelScenesTransitionSetupDataSO>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::StandardLevelScenesTransitionSetupDataSO,
-                    >, 0usize>("get_standardLevelScenesTransitionSetupData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_standardLevelScenesTransitionSetupData",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::StandardLevelScenesTransitionSetupDataSO,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_startupErrorScenesTransitionSetupData(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::StartupErrorScenesTransitionSetupDataSO>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::StartupErrorScenesTransitionSetupDataSO,
-                    >, 0usize>("get_startupErrorScenesTransitionSetupData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_startupErrorScenesTransitionSetupData",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::StartupErrorScenesTransitionSetupDataSO,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_tutorialScenesTransitionSetupData(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::TutorialScenesTransitionSetupDataSO>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::TutorialScenesTransitionSetupDataSO,
-                    >, 0usize>("get_tutorialScenesTransitionSetupData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_tutorialScenesTransitionSetupData",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::TutorialScenesTransitionSetupDataSO,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
+}
+#[cfg(feature = "cordl_class_MenuTransitionsHelper")]
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::MenuTransitionsHelper {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
 }
 #[cfg(feature = "cordl_class_MenuTransitionsHelper")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::MenuTransitionsHelper {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::MenuTransitionsHelper {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "MenuTransitionsHelper")]
+impl AsRef<crate::System::IDisposable> for crate::GlobalNamespace::MenuTransitionsHelper {
+    fn as_ref(&self) -> &crate::System::IDisposable {
+        unsafe { std::mem::transmute(self) }
+    }
+}
+#[cfg(feature = "MenuTransitionsHelper")]
+impl AsMut<crate::System::IDisposable> for crate::GlobalNamespace::MenuTransitionsHelper {
+    fn as_mut(&mut self) -> &mut crate::System::IDisposable {
+        unsafe { std::mem::transmute(self) }
     }
 }

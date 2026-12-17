@@ -10,6 +10,7 @@ pub struct TilingJob {
     pub reflectionProbes: crate::Unity::Collections::NativeArray_1<
         crate::UnityEngine::Rendering::VisibleReflectionProbe,
     >,
+    pub reflectionProbeRotation: bool,
     pub tileRanges: crate::Unity::Collections::NativeArray_1<
         crate::UnityEngine::Rendering::Universal::InclusiveRange,
     >,
@@ -37,6 +38,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::Rendering::Unive
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.Rendering.Universal";
     const CLASS_NAME: &'static str = "TilingJob";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("UnityEngine.Rendering.Universal", "TilingJob")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "UnityEngine.Rendering.Universal", "TilingJob"
+                    )
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -65,6 +79,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -76,6 +93,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -116,11 +136,11 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
     for crate::UnityEngine::Rendering::Universal::TilingJob
 {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "UnityEngine+Rendering+Universal+TilingJob")]
@@ -137,27 +157,29 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        f32,
-                        crate::Unity::Mathematics::float3,
-                        crate::Unity::Mathematics::float3,
-                        f32,
-                        crate::Unity::Mathematics::float3,
-                        crate::Unity::Mathematics::float3,
-                        f32,
-                    ), crate::Unity::Mathematics::float3, 7usize>(
-                        "EvaluateNearConic"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "EvaluateNearConic",
-                            7usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            f32,
+                            crate::Unity::Mathematics::float3,
+                            crate::Unity::Mathematics::float3,
+                            f32,
+                            crate::Unity::Mathematics::float3,
+                            crate::Unity::Mathematics::float3,
+                            f32,
+                        ), (), crate::Unity::Mathematics::float3, 7usize>(
+                            "EvaluateNearConic"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "EvaluateNearConic",
+                                7usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::float3 =
             unsafe { cordl_method_info.invoke_unchecked((), (near, o, d, r, u, v, theta))? };
@@ -170,17 +192,19 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32), quest_hook::libil2cpp::Void, 1usize>("Execute")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Execute",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32), (), quest_hook::libil2cpp::Void, 1usize>("Execute")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Execute",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (jobIndex))? };
@@ -192,11 +216,12 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::Unity::Mathematics::float3),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("ExpandOrthographic")
@@ -206,7 +231,8 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ExpandOrthographic", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (positionVS))? };
@@ -222,24 +248,26 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Rendering::Universal::InclusiveRange,
-                        >,
-                        f32,
-                    ), quest_hook::libil2cpp::Void, 2usize>(
-                        "ExpandRangeOrthographic"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExpandRangeOrthographic",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Rendering::Universal::InclusiveRange,
+                            >,
+                            f32,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExpandRangeOrthographic"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExpandRangeOrthographic",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (range, xVS))? };
@@ -251,11 +279,12 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::Unity::Mathematics::float3),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("ExpandY")
@@ -265,7 +294,8 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "ExpandY",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (positionVS))? };
@@ -281,25 +311,27 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::float2,
-                        crate::Unity::Mathematics::float2,
-                        f32,
-                        crate::Unity::Mathematics::float2,
-                        crate::Unity::Mathematics::float2,
-                    ), crate::Unity::Mathematics::float2, 5usize>(
-                        "FindNearConicTangentTheta"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::float2,
+                            crate::Unity::Mathematics::float2,
+                            f32,
+                            crate::Unity::Mathematics::float2,
+                            crate::Unity::Mathematics::float2,
+                        ), (), crate::Unity::Mathematics::float2, 5usize>(
                             "FindNearConicTangentTheta",
-                            5usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "FindNearConicTangentTheta",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::float2 =
             unsafe { cordl_method_info.invoke_unchecked((), (o, d, r, u, v))? };
@@ -317,27 +349,29 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        f32,
-                        crate::Unity::Mathematics::float3,
-                        crate::Unity::Mathematics::float3,
-                        f32,
-                        crate::Unity::Mathematics::float3,
-                        crate::Unity::Mathematics::float3,
-                        f32,
-                    ), crate::Unity::Mathematics::float2, 7usize>(
-                        "FindNearConicYTheta"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "FindNearConicYTheta",
-                            7usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            f32,
+                            crate::Unity::Mathematics::float3,
+                            crate::Unity::Mathematics::float3,
+                            f32,
+                            crate::Unity::Mathematics::float3,
+                            crate::Unity::Mathematics::float3,
+                            f32,
+                        ), (), crate::Unity::Mathematics::float2, 7usize>(
+                            "FindNearConicYTheta"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "FindNearConicYTheta",
+                                7usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::float2 =
             unsafe { cordl_method_info.invoke_unchecked((), (near, o, d, r, u, v, y))? };
@@ -354,24 +388,26 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::float3,
-                        crate::Unity::Mathematics::float3,
-                        f32,
-                        f32,
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
-                    ), bool, 6usize>("GetCircleClipPoints")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetCircleClipPoints",
-                            6usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::float3,
+                            crate::Unity::Mathematics::float3,
+                            f32,
+                            f32,
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
+                        ), (), bool, 6usize>("GetCircleClipPoints")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetCircleClipPoints",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe {
             cordl_method_info
@@ -394,30 +430,32 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::float3,
-                        crate::Unity::Mathematics::float3,
-                        f32,
-                        f32,
-                        f32,
-                        f32,
-                        crate::Unity::Mathematics::float3,
-                        crate::Unity::Mathematics::float3,
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
-                    ), quest_hook::libil2cpp::Void, 10usize>(
-                        "GetConeSideTangentPoints"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetConeSideTangentPoints",
-                            10usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::float3,
+                            crate::Unity::Mathematics::float3,
+                            f32,
+                            f32,
+                            f32,
+                            f32,
+                            crate::Unity::Mathematics::float3,
+                            crate::Unity::Mathematics::float3,
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
+                        ), (), quest_hook::libil2cpp::Void, 10usize>(
+                            "GetConeSideTangentPoints"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetConeSideTangentPoints",
+                                10usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -449,26 +487,28 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::float2,
-                        f32,
-                        crate::Unity::Mathematics::float2,
-                        crate::Unity::Mathematics::float2,
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float2>,
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float2>,
-                    ), quest_hook::libil2cpp::Void, 6usize>(
-                        "GetProjectedCircleHorizon"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetProjectedCircleHorizon",
-                            6usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::float2,
+                            f32,
+                            crate::Unity::Mathematics::float2,
+                            crate::Unity::Mathematics::float2,
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float2>,
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float2>,
+                        ), (), quest_hook::libil2cpp::Void, 6usize>(
+                            "GetProjectedCircleHorizon"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetProjectedCircleHorizon",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (center, radius, U, V, uv1, uv2))? };
@@ -485,24 +525,28 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::float2,
-                        f32,
-                        f32,
-                        f32,
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float2>,
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float2>,
-                    ), quest_hook::libil2cpp::Void, 6usize>("GetSphereHorizon")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetSphereHorizon",
-                            6usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::float2,
+                            f32,
+                            f32,
+                            f32,
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float2>,
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float2>,
+                        ), (), quest_hook::libil2cpp::Void, 6usize>(
+                            "GetSphereHorizon"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetSphereHorizon",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked((), (center, radius, near, clipRadius, p0, p1))?
@@ -521,27 +565,29 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::float3,
-                        f32,
-                        f32,
-                        f32,
-                        f32,
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
-                    ), quest_hook::libil2cpp::Void, 7usize>(
-                        "GetSphereYPlaneHorizon"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetSphereYPlaneHorizon",
-                            7usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::float3,
+                            f32,
+                            f32,
+                            f32,
+                            f32,
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
+                        ), (), quest_hook::libil2cpp::Void, 7usize>(
+                            "GetSphereYPlaneHorizon"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetSphereYPlaneHorizon",
+                                7usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
@@ -562,26 +608,28 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        f32,
-                        crate::Unity::Mathematics::float3,
-                        crate::Unity::Mathematics::float3,
-                        crate::Unity::Mathematics::float3,
-                        crate::Unity::Mathematics::float3,
-                        f32,
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
-                        quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
-                    ), bool, 8usize>("IntersectCircleYPlane")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectCircleYPlane",
-                            8usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            f32,
+                            crate::Unity::Mathematics::float3,
+                            crate::Unity::Mathematics::float3,
+                            crate::Unity::Mathematics::float3,
+                            crate::Unity::Mathematics::float3,
+                            f32,
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
+                            quest_hook::libil2cpp::ByRefMut<crate::Unity::Mathematics::float3>,
+                        ), (), bool, 8usize>("IntersectCircleYPlane")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectCircleYPlane",
+                                8usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -607,11 +655,12 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
     ) -> quest_hook::libil2cpp::Result<crate::System::ValueTuple_2<f32, f32>> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (f32, f32, crate::Unity::Mathematics::float3),
+                        (),
                         crate::System::ValueTuple_2<f32, f32>,
                         3usize,
                     >("IntersectEllipseLine")
@@ -621,7 +670,8 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "IntersectEllipseLine", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::System::ValueTuple_2<f32, f32> =
             unsafe { cordl_method_info.invoke_unchecked((), (a, b, line))? };
@@ -634,17 +684,19 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32), quest_hook::libil2cpp::Void, 1usize>("TileLight")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "TileLight",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32), (), quest_hook::libil2cpp::Void, 1usize>("TileLight")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TileLight",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (lightIndex))? };
@@ -657,19 +709,21 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32), quest_hook::libil2cpp::Void, 1usize>(
-                        "TileLightOrthographic",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32), (), quest_hook::libil2cpp::Void, 1usize>(
                             "TileLightOrthographic",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TileLightOrthographic",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (lightIndex))? };
@@ -682,19 +736,21 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32), quest_hook::libil2cpp::Void, 1usize>(
-                        "TileReflectionProbe",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32), (), quest_hook::libil2cpp::Void, 1usize>(
                             "TileReflectionProbe",
-                            1usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "TileReflectionProbe",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (index))? };
@@ -706,11 +762,12 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::float2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::Unity::Mathematics::float3),
+                        (),
                         crate::Unity::Mathematics::float2,
                         1usize,
                     >("ViewToTileSpace")
@@ -720,7 +777,8 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ViewToTileSpace", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::float2 =
             unsafe { cordl_method_info.invoke_unchecked(self, (positionVS))? };
@@ -732,11 +790,12 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Mathematics::float2> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::Unity::Mathematics::float3),
+                        (),
                         crate::Unity::Mathematics::float2,
                         1usize,
                     >("ViewToTileSpaceOrthographic")
@@ -746,101 +805,112 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ViewToTileSpaceOrthographic", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Mathematics::float2 =
             unsafe { cordl_method_info.invoke_unchecked(self, (positionVS))? };
         Ok(__cordl_ret.into())
     }
-    pub fn _TileLightOrthographic_g__SpherePointIsValid_20_0(
+    pub fn _TileLightOrthographic_g__SpherePointIsValid_21_0(
         p: crate::Unity::Mathematics::float3,
         _cordl_fixed_empty_name_whitespace: quest_hook::libil2cpp::ByRefMut<
-            quest_hook::libil2cpp::ValueTypePadding<144>,
+            quest_hook::libil2cpp::ValueTypePadding<156>,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::float3,
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::ValueTypePadding<144>,
-                        >,
-                    ), bool, 2usize>(
-                        "<TileLightOrthographic>g__SpherePointIsValid|20_0"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "<TileLightOrthographic>g__SpherePointIsValid|20_0",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::float3,
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::ValueTypePadding<156>,
+                            >,
+                        ), (), bool, 2usize>(
+                            "<TileLightOrthographic>g__SpherePointIsValid|21_0"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "<TileLightOrthographic>g__SpherePointIsValid|21_0",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked((), (p, _cordl_fixed_empty_name_whitespace))?
         };
         Ok(__cordl_ret.into())
     }
-    pub fn _TileLight_g__ConicPointIsValid_19_1(
+    pub fn _TileLight_g__ConicPointIsValid_20_1(
         p: crate::Unity::Mathematics::float3,
         _cordl_fixed_empty_name_whitespace: quest_hook::libil2cpp::ByRefMut<
-            quest_hook::libil2cpp::ValueTypePadding<148>,
+            quest_hook::libil2cpp::ValueTypePadding<160>,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::float3,
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::ValueTypePadding<148>,
-                        >,
-                    ), bool, 2usize>("<TileLight>g__ConicPointIsValid|19_1")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "<TileLight>g__ConicPointIsValid|19_1",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::float3,
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::ValueTypePadding<160>,
+                            >,
+                        ), (), bool, 2usize>(
+                            "<TileLight>g__ConicPointIsValid|20_1"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "<TileLight>g__ConicPointIsValid|20_1",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked((), (p, _cordl_fixed_empty_name_whitespace))?
         };
         Ok(__cordl_ret.into())
     }
-    pub fn _TileLight_g__SpherePointIsValid_19_0(
+    pub fn _TileLight_g__SpherePointIsValid_20_0(
         p: crate::Unity::Mathematics::float3,
         _cordl_fixed_empty_name_whitespace: quest_hook::libil2cpp::ByRefMut<
-            quest_hook::libil2cpp::ValueTypePadding<148>,
+            quest_hook::libil2cpp::ValueTypePadding<160>,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Mathematics::float3,
-                        quest_hook::libil2cpp::ByRefMut<
-                            quest_hook::libil2cpp::ValueTypePadding<148>,
-                        >,
-                    ), bool, 2usize>("<TileLight>g__SpherePointIsValid|19_0")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "<TileLight>g__SpherePointIsValid|19_0",
-                            2usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Mathematics::float3,
+                            quest_hook::libil2cpp::ByRefMut<
+                                quest_hook::libil2cpp::ValueTypePadding<160>,
+                            >,
+                        ), (), bool, 2usize>(
+                            "<TileLight>g__SpherePointIsValid|20_0"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "<TileLight>g__SpherePointIsValid|20_0",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked((), (p, _cordl_fixed_empty_name_whitespace))?
@@ -851,31 +921,37 @@ impl crate::UnityEngine::Rendering::Universal::TilingJob {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(f32), f32, 1usize>("square")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "square",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(f32), (), f32, 1usize>("square")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "square",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked((), (x))? };
         Ok(__cordl_ret.into())
     }
 }
 #[cfg(feature = "UnityEngine+Rendering+Universal+TilingJob")]
-impl AsRef<crate::Unity::Jobs::IJobFor> for crate::UnityEngine::Rendering::Universal::TilingJob {
+impl AsRef<crate::Unity::Jobs::IJobFor>
+    for quest_hook::libil2cpp::BoxedValue<crate::UnityEngine::Rendering::Universal::TilingJob>
+{
     fn as_ref(&self) -> &crate::Unity::Jobs::IJobFor {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }
 #[cfg(feature = "UnityEngine+Rendering+Universal+TilingJob")]
-impl AsMut<crate::Unity::Jobs::IJobFor> for crate::UnityEngine::Rendering::Universal::TilingJob {
+impl AsMut<crate::Unity::Jobs::IJobFor>
+    for quest_hook::libil2cpp::BoxedValue<crate::UnityEngine::Rendering::Universal::TilingJob>
+{
     fn as_mut(&mut self) -> &mut crate::Unity::Jobs::IJobFor {
-        todo!()
+        unsafe { std::mem::transmute(self) }
     }
 }

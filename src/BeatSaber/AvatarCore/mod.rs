@@ -85,9 +85,6 @@ pub use LimitAvatarPoseRestriction_mod::*;
 // class LobbyAvatarInstaller_mod; export all
 mod LobbyAvatarInstaller_mod;
 pub use LobbyAvatarInstaller_mod::*;
-// class MultiplayerAvatarAudioController_mod; export all
-mod MultiplayerAvatarAudioController_mod;
-pub use MultiplayerAvatarAudioController_mod::*;
 // class MultiplayerAvatarPoseController_mod; export all
 mod MultiplayerAvatarPoseController_mod;
 pub use MultiplayerAvatarPoseController_mod::*;

@@ -91,6 +91,9 @@ pub use IUpdateSelectedHandler_mod::*;
 // class MoveDirection_mod; export all
 mod MoveDirection_mod;
 pub use MoveDirection_mod::*;
+// class NavigationDeviceType_mod; export all
+mod NavigationDeviceType_mod;
+pub use NavigationDeviceType_mod::*;
 // class OVRInputModule_mod; export all
 mod OVRInputModule_mod;
 pub use OVRInputModule_mod::*;

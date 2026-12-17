@@ -27,6 +27,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Unity.IO.LowLevel.Unsafe";
     const CLASS_NAME: &'static str = "AsyncReadManagerMetricsFilters";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "Unity.IO.LowLevel.Unsafe",
+                "AsyncReadManagerMetricsFilters",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "Unity.IO.LowLevel.Unsafe", "AsyncReadManagerMetricsFilters"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -57,13 +73,18 @@ impl std::ops::DerefMut for crate::Unity::IO::LowLevel::Unsafe::AsyncReadManager
 #[cfg(feature = "Unity+IO+LowLevel+Unsafe+AsyncReadManagerMetricsFilters")]
 impl crate::Unity::IO::LowLevel::Unsafe::AsyncReadManagerMetricsFilters {}
 #[cfg(feature = "cordl_class_Unity+IO+LowLevel+Unsafe+AsyncReadManagerMetricsFilters")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::Unity::IO::LowLevel::Unsafe::AsyncReadManagerMetricsFilters
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Unity+IO+LowLevel+Unsafe+AsyncReadManagerMetricsFilters")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Unity::IO::LowLevel::Unsafe::AsyncReadManagerMetricsFilters
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

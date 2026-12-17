@@ -31,6 +31,3 @@ pub use PoseOffsets_mod::*;
 // class PoseSampler_mod; export all
 mod PoseSampler_mod;
 pub use PoseSampler_mod::*;
-// class Poser_mod; export all
-mod Poser_mod;
-pub use Poser_mod::*;

@@ -12,6 +12,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "BeatmapDataLoaderVersion4";
     const CLASS_NAME: &'static str = "LightTranslationBaseDataConverter";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "BeatmapDataLoaderVersion4",
+                "LightTranslationBaseDataConverter",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "BeatmapDataLoaderVersion4", "LightTranslationBaseDataConverter"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -49,11 +65,12 @@ impl crate::BeatmapDataLoaderVersion4::LightTranslationBaseDataConverter {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (f32, crate::BeatmapSaveDataVersion4::LightTranslationEvent),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::GlobalNamespace::LightTranslationBaseData,
                         >,
@@ -65,7 +82,8 @@ impl crate::BeatmapDataLoaderVersion4::LightTranslationBaseDataConverter {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Convert",
                             2usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::GlobalNamespace::LightTranslationBaseData,
@@ -74,13 +92,18 @@ impl crate::BeatmapDataLoaderVersion4::LightTranslationBaseDataConverter {
     }
 }
 #[cfg(feature = "cordl_class_BeatmapDataLoaderVersion4+LightTranslationBaseDataConverter")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::BeatmapDataLoaderVersion4::LightTranslationBaseDataConverter
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_BeatmapDataLoaderVersion4+LightTranslationBaseDataConverter")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::BeatmapDataLoaderVersion4::LightTranslationBaseDataConverter
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

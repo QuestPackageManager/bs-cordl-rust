@@ -1,6 +1,12 @@
 // class ATGTextEventHandler_mod; export all
 mod ATGTextEventHandler_mod;
 pub use ATGTextEventHandler_mod::*;
+// class ATGTextJobSystem_mod; export all
+mod ATGTextJobSystem_mod;
+pub use ATGTextJobSystem_mod::*;
+// class AbstractGenericMenu_mod; export all
+mod AbstractGenericMenu_mod;
+pub use AbstractGenericMenu_mod::*;
 // class AbstractProgressBar_mod; export all
 mod AbstractProgressBar_mod;
 pub use AbstractProgressBar_mod::*;
@@ -31,6 +37,9 @@ pub use AtlasBase_mod::*;
 // class AttachToPanelEvent_mod; export all
 mod AttachToPanelEvent_mod;
 pub use AttachToPanelEvent_mod::*;
+// class AuthoringChanges_mod; export all
+mod AuthoringChanges_mod;
+pub use AuthoringChanges_mod::*;
 // class Axis_mod; export all
 mod Axis_mod;
 pub use Axis_mod::*;
@@ -181,6 +190,12 @@ pub use Button_mod::*;
 // class CallbackEventHandler_mod; export all
 mod CallbackEventHandler_mod;
 pub use CallbackEventHandler_mod::*;
+// class CallbackOptions_mod; export all
+mod CallbackOptions_mod;
+pub use CallbackOptions_mod::*;
+// class CameraScreenRaycaster_mod; export all
+mod CameraScreenRaycaster_mod;
+pub use CameraScreenRaycaster_mod::*;
 // class CanStartDragArgs_mod; export all
 mod CanStartDragArgs_mod;
 pub use CanStartDragArgs_mod::*;
@@ -208,6 +223,9 @@ pub use CollectionVirtualizationController_mod::*;
 // class CollectionVirtualizationMethod_mod; export all
 mod CollectionVirtualizationMethod_mod;
 pub use CollectionVirtualizationMethod_mod::*;
+// class ColliderUpdateMode_mod; export all
+mod ColliderUpdateMode_mod;
+pub use ColliderUpdateMode_mod::*;
 // class ColorPage_mod; export all
 mod ColorPage_mod;
 pub use ColorPage_mod::*;
@@ -364,12 +382,12 @@ pub use DropdownMenuItem_mod::*;
 // class DropdownMenuSeparator_mod; export all
 mod DropdownMenuSeparator_mod;
 pub use DropdownMenuSeparator_mod::*;
+// class DropdownMenuSizeMode_mod; export all
+mod DropdownMenuSizeMode_mod;
+pub use DropdownMenuSizeMode_mod::*;
 // class DropdownMenu_mod; export all
 mod DropdownMenu_mod;
 pub use DropdownMenu_mod::*;
-// class DropdownUtility_mod; export all
-mod DropdownUtility_mod;
-pub use DropdownUtility_mod::*;
 // class DynamicAtlasCustomFilter_mod; export all
 mod DynamicAtlasCustomFilter_mod;
 pub use DynamicAtlasCustomFilter_mod::*;
@@ -477,6 +495,33 @@ pub mod Experimental;
 // class FieldMouseDragger_1_mod; export all
 mod FieldMouseDragger_1_mod;
 pub use FieldMouseDragger_1_mod::*;
+// class FillGradient_mod; export all
+mod FillGradient_mod;
+pub use FillGradient_mod::*;
+// class FilterFunctionDefinitionUtils_mod; export all
+mod FilterFunctionDefinitionUtils_mod;
+pub use FilterFunctionDefinitionUtils_mod::*;
+// class FilterFunctionDefinition_mod; export all
+mod FilterFunctionDefinition_mod;
+pub use FilterFunctionDefinition_mod::*;
+// class FilterFunctionType_mod; export all
+mod FilterFunctionType_mod;
+pub use FilterFunctionType_mod::*;
+// class FilterFunction_mod; export all
+mod FilterFunction_mod;
+pub use FilterFunction_mod::*;
+// class FilterParameterDeclaration_mod; export all
+mod FilterParameterDeclaration_mod;
+pub use FilterParameterDeclaration_mod::*;
+// class FilterParameterType_mod; export all
+mod FilterParameterType_mod;
+pub use FilterParameterType_mod::*;
+// class FilterParameter_mod; export all
+mod FilterParameter_mod;
+pub use FilterParameter_mod::*;
+// class FilterPassContext_mod; export all
+mod FilterPassContext_mod;
+pub use FilterPassContext_mod::*;
 // class FixedHeightVirtualizationController_1_mod; export all
 mod FixedHeightVirtualizationController_1_mod;
 pub use FixedHeightVirtualizationController_1_mod::*;
@@ -612,9 +657,6 @@ pub use IExperimentalFeatures_mod::*;
 // class IFocusRing_mod; export all
 mod IFocusRing_mod;
 pub use IFocusRing_mod::*;
-// class IGenericMenu_mod; export all
-mod IGenericMenu_mod;
-pub use IGenericMenu_mod::*;
 // class IGroupBoxOption_mod; export all
 mod IGroupBoxOption_mod;
 pub use IGroupBoxOption_mod::*;
@@ -633,6 +675,9 @@ pub use IKeyboardEvent_mod::*;
 // class IListDragAndDropArgs_mod; export all
 mod IListDragAndDropArgs_mod;
 pub use IListDragAndDropArgs_mod::*;
+// class IMEEvent_mod; export all
+mod IMEEvent_mod;
+pub use IMEEvent_mod::*;
 // class IMGUIContainer_mod; export all
 mod IMGUIContainer_mod;
 pub use IMGUIContainer_mod::*;
@@ -687,9 +732,9 @@ pub use IRuntimePanelComponent_mod::*;
 // class IRuntimePanel_mod; export all
 mod IRuntimePanel_mod;
 pub use IRuntimePanel_mod::*;
-// class IScheduler_mod; export all
-mod IScheduler_mod;
-pub use IScheduler_mod::*;
+// class IScreenRaycaster_mod; export all
+mod IScreenRaycaster_mod;
+pub use IScreenRaycaster_mod::*;
 // class ISerializableJsonDictionary_mod; export all
 mod ISerializableJsonDictionary_mod;
 pub use ISerializableJsonDictionary_mod::*;
@@ -714,9 +759,6 @@ pub use ITextEdition_mod::*;
 // class ITextSelection_mod; export all
 mod ITextSelection_mod;
 pub use ITextSelection_mod::*;
-// class ITransform_mod; export all
-mod ITransform_mod;
-pub use ITransform_mod::*;
 // class IUIElementsUtility_mod; export all
 mod IUIElementsUtility_mod;
 pub use IUIElementsUtility_mod::*;
@@ -732,6 +774,9 @@ pub use IUxmlObjectFactory_1_mod::*;
 // class IValueField_1_mod; export all
 mod IValueField_1_mod;
 pub use IValueField_1_mod::*;
+// class IVisualElementChangeProcessor_mod; export all
+mod IVisualElementChangeProcessor_mod;
+pub use IVisualElementChangeProcessor_mod::*;
 // class IVisualElementScheduledItem_mod; export all
 mod IVisualElementScheduledItem_mod;
 pub use IVisualElementScheduledItem_mod::*;
@@ -764,9 +809,6 @@ mod IntegerField_mod;
 pub use IntegerField_mod::*;
 // namespace Internal;
 pub mod Internal;
-// class InvokePolicy_mod; export all
-mod InvokePolicy_mod;
-pub use InvokePolicy_mod::*;
 // class Justify_mod; export all
 mod Justify_mod;
 pub use Justify_mod::*;
@@ -811,6 +853,9 @@ pub use LengthUnit_mod::*;
 // class Length_mod; export all
 mod Length_mod;
 pub use Length_mod::*;
+// class LibraryVisibility_mod; export all
+mod LibraryVisibility_mod;
+pub use LibraryVisibility_mod::*;
 // class ListViewController_mod; export all
 mod ListViewController_mod;
 pub use ListViewController_mod::*;
@@ -838,12 +883,27 @@ pub use LoadResourceFunction_mod::*;
 // class LongField_mod; export all
 mod LongField_mod;
 pub use LongField_mod::*;
+// class MainCameraScreenRaycaster_mod; export all
+mod MainCameraScreenRaycaster_mod;
+pub use MainCameraScreenRaycaster_mod::*;
 // class ManipulatorActivationFilter_mod; export all
 mod ManipulatorActivationFilter_mod;
 pub use ManipulatorActivationFilter_mod::*;
 // class Manipulator_mod; export all
 mod Manipulator_mod;
 pub use Manipulator_mod::*;
+// class MaterialDefinition_mod; export all
+mod MaterialDefinition_mod;
+pub use MaterialDefinition_mod::*;
+// class MaterialPropertyValueType_mod; export all
+mod MaterialPropertyValueType_mod;
+pub use MaterialPropertyValueType_mod::*;
+// class MaterialPropertyValue_mod; export all
+mod MaterialPropertyValue_mod;
+pub use MaterialPropertyValue_mod::*;
+// class MathUtils_mod; export all
+mod MathUtils_mod;
+pub use MathUtils_mod::*;
 // class MeshBuilderNative_mod; export all
 mod MeshBuilderNative_mod;
 pub use MeshBuilderNative_mod::*;
@@ -982,6 +1042,9 @@ pub use PanelClearSettings_mod::*;
 // class PanelEventHandler_mod; export all
 mod PanelEventHandler_mod;
 pub use PanelEventHandler_mod::*;
+// class PanelInputConfiguration_mod; export all
+mod PanelInputConfiguration_mod;
+pub use PanelInputConfiguration_mod::*;
 // class PanelRaycaster_mod; export all
 mod PanelRaycaster_mod;
 pub use PanelRaycaster_mod::*;
@@ -1006,9 +1069,24 @@ pub use PanelTextSettings_mod::*;
 // class Panel_mod; export all
 mod Panel_mod;
 pub use Panel_mod::*;
+// class ParameterBinding_mod; export all
+mod ParameterBinding_mod;
+pub use ParameterBinding_mod::*;
+// class PathRef_mod; export all
+mod PathRef_mod;
+pub use PathRef_mod::*;
+// class PhysicsDocumentPicker_mod; export all
+mod PhysicsDocumentPicker_mod;
+pub use PhysicsDocumentPicker_mod::*;
 // class PickingMode_mod; export all
 mod PickingMode_mod;
 pub use PickingMode_mod::*;
+// class PivotReferenceSize_mod; export all
+mod PivotReferenceSize_mod;
+pub use PivotReferenceSize_mod::*;
+// class Pivot_mod; export all
+mod Pivot_mod;
+pub use Pivot_mod::*;
 // class PointerCancelEvent_mod; export all
 mod PointerCancelEvent_mod;
 pub use PointerCancelEvent_mod::*;
@@ -1078,6 +1156,12 @@ pub use PopupWindow_mod::*;
 // class Position_mod; export all
 mod Position_mod;
 pub use Position_mod::*;
+// class PostProcessingMargins_mod; export all
+mod PostProcessingMargins_mod;
+pub use PostProcessingMargins_mod::*;
+// class PostProcessingPass_mod; export all
+mod PostProcessingPass_mod;
+pub use PostProcessingPass_mod::*;
 // class ProgressBar_mod; export all
 mod ProgressBar_mod;
 pub use ProgressBar_mod::*;
@@ -1108,6 +1192,9 @@ pub use RadioButton_mod::*;
 // class RareData_mod; export all
 mod RareData_mod;
 pub use RareData_mod::*;
+// class Ratio_mod; export all
+mod Ratio_mod;
+pub use Ratio_mod::*;
 // class ReadOnlyHierarchyViewModelList_mod; export all
 mod ReadOnlyHierarchyViewModelList_mod;
 pub use ReadOnlyHierarchyViewModelList_mod::*;
@@ -1180,6 +1267,9 @@ pub use Scale_mod::*;
 // class ScheduledItem_mod; export all
 mod ScheduledItem_mod;
 pub use ScheduledItem_mod::*;
+// class ScreenOverlayPanelPicker_mod; export all
+mod ScreenOverlayPanelPicker_mod;
+pub use ScreenOverlayPanelPicker_mod::*;
 // class ScrollViewMode_mod; export all
 mod ScrollViewMode_mod;
 pub use ScrollViewMode_mod::*;
@@ -1195,6 +1285,9 @@ pub use Scroller_mod::*;
 // class SelectionType_mod; export all
 mod SelectionType_mod;
 pub use SelectionType_mod::*;
+// class SelectorUtility_mod; export all
+mod SelectorUtility_mod;
+pub use SelectorUtility_mod::*;
 // class SerializedVirtualizationData_mod; export all
 mod SerializedVirtualizationData_mod;
 pub use SerializedVirtualizationData_mod::*;
@@ -1204,6 +1297,9 @@ pub use SetValueVisitor_1_mod::*;
 // class SetupDragAndDropArgs_mod; export all
 mod SetupDragAndDropArgs_mod;
 pub use SetupDragAndDropArgs_mod::*;
+// class SliceType_mod; export all
+mod SliceType_mod;
+pub use SliceType_mod::*;
 // class SliderDirection_mod; export all
 mod SliderDirection_mod;
 pub use SliderDirection_mod::*;
@@ -1228,6 +1324,9 @@ pub use Spacing_mod::*;
 // class StartDragArgs_mod; export all
 mod StartDragArgs_mod;
 pub use StartDragArgs_mod::*;
+// class StringUtils_mod; export all
+mod StringUtils_mod;
+pub use StringUtils_mod::*;
 // class StyleBackgroundPosition_mod; export all
 mod StyleBackgroundPosition_mod;
 pub use StyleBackgroundPosition_mod::*;
@@ -1282,6 +1381,9 @@ pub use StyleList_1_mod::*;
 // class StyleMatchingContext_mod; export all
 mod StyleMatchingContext_mod;
 pub use StyleMatchingContext_mod::*;
+// class StyleMaterialDefinition_mod; export all
+mod StyleMaterialDefinition_mod;
+pub use StyleMaterialDefinition_mod::*;
 // class StylePropertyAnimationSystem_mod; export all
 mod StylePropertyAnimationSystem_mod;
 pub use StylePropertyAnimationSystem_mod::*;
@@ -1294,6 +1396,9 @@ pub use StylePropertyName_mod::*;
 // class StyleProperty_mod; export all
 mod StyleProperty_mod;
 pub use StyleProperty_mod::*;
+// class StyleRatio_mod; export all
+mod StyleRatio_mod;
+pub use StyleRatio_mod::*;
 // class StyleRotate_mod; export all
 mod StyleRotate_mod;
 pub use StyleRotate_mod::*;
@@ -1315,11 +1420,17 @@ pub use StyleSelectorType_mod::*;
 // class StyleSelector_mod; export all
 mod StyleSelector_mod;
 pub use StyleSelector_mod::*;
+// class StyleSheetUtility_mod; export all
+mod StyleSheetUtility_mod;
+pub use StyleSheetUtility_mod::*;
 // class StyleSheet_mod; export all
 mod StyleSheet_mod;
 pub use StyleSheet_mod::*;
 // namespace StyleSheets;
 pub mod StyleSheets;
+// class StyleTextAutoSize_mod; export all
+mod StyleTextAutoSize_mod;
+pub use StyleTextAutoSize_mod::*;
 // class StyleTextShadow_mod; export all
 mod StyleTextShadow_mod;
 pub use StyleTextShadow_mod::*;
@@ -1392,6 +1503,12 @@ pub use TemplateAsset_mod::*;
 // class TemplateContainer_mod; export all
 mod TemplateContainer_mod;
 pub use TemplateContainer_mod::*;
+// class TextAutoSizeMode_mod; export all
+mod TextAutoSizeMode_mod;
+pub use TextAutoSizeMode_mod::*;
+// class TextAutoSize_mod; export all
+mod TextAutoSize_mod;
+pub use TextAutoSize_mod::*;
 // class TextEditingManipulator_mod; export all
 mod TextEditingManipulator_mod;
 pub use TextEditingManipulator_mod::*;
@@ -1410,6 +1527,9 @@ pub use TextField_mod::*;
 // class TextInputBaseField_1_mod; export all
 mod TextInputBaseField_1_mod;
 pub use TextInputBaseField_1_mod::*;
+// class TextJobSystem_mod; export all
+mod TextJobSystem_mod;
+pub use TextJobSystem_mod::*;
 // class TextOverflowPosition_mod; export all
 mod TextOverflowPosition_mod;
 pub use TextOverflowPosition_mod::*;
@@ -1434,12 +1554,21 @@ pub use TextValueField_1_mod::*;
 // class TextureId_mod; export all
 mod TextureId_mod;
 pub use TextureId_mod::*;
+// class TextureOptions_mod; export all
+mod TextureOptions_mod;
+pub use TextureOptions_mod::*;
 // class TextureRegistry_mod; export all
 mod TextureRegistry_mod;
 pub use TextureRegistry_mod::*;
+// class TextureSlotCount_mod; export all
+mod TextureSlotCount_mod;
+pub use TextureSlotCount_mod::*;
 // class ThemeStyleSheet_mod; export all
 mod ThemeStyleSheet_mod;
 pub use ThemeStyleSheet_mod::*;
+// class TimeFunction_mod; export all
+mod TimeFunction_mod;
+pub use TimeFunction_mod::*;
 // class TimeMsFunction_mod; export all
 mod TimeMsFunction_mod;
 pub use TimeMsFunction_mod::*;
@@ -1530,15 +1659,15 @@ pub use TwoPaneSplitViewResizer_mod::*;
 // class TwoPaneSplitView_mod; export all
 mod TwoPaneSplitView_mod;
 pub use TwoPaneSplitView_mod::*;
-// class TypeConverterRegistry_mod; export all
-mod TypeConverterRegistry_mod;
-pub use TypeConverterRegistry_mod::*;
 // class TypedUxmlAttributeDescription_1_mod; export all
 mod TypedUxmlAttributeDescription_1_mod;
 pub use TypedUxmlAttributeDescription_1_mod::*;
 // class UIDocumentList_mod; export all
 mod UIDocumentList_mod;
 pub use UIDocumentList_mod::*;
+// class UIDocumentRootElement_mod; export all
+mod UIDocumentRootElement_mod;
+pub use UIDocumentRootElement_mod::*;
 // class UIDocument_mod; export all
 mod UIDocument_mod;
 pub use UIDocument_mod::*;
@@ -1568,9 +1697,6 @@ pub mod UIR;
 // class UIRAtlasAllocator_mod; export all
 mod UIRAtlasAllocator_mod;
 pub use UIRAtlasAllocator_mod::*;
-// class UIRLayoutUpdater_mod; export all
-mod UIRLayoutUpdater_mod;
-pub use UIRLayoutUpdater_mod::*;
 // class UIRRepaintUpdater_mod; export all
 mod UIRRepaintUpdater_mod;
 pub use UIRRepaintUpdater_mod::*;
@@ -1586,6 +1712,12 @@ pub use UITKTextHandle_mod::*;
 // class UITKTextJobSystem_mod; export all
 mod UITKTextJobSystem_mod;
 pub use UITKTextJobSystem_mod::*;
+// class UIToolkitConverters_mod; export all
+mod UIToolkitConverters_mod;
+pub use UIToolkitConverters_mod::*;
+// class UIToolkitInteroperabilityBridge_mod; export all
+mod UIToolkitInteroperabilityBridge_mod;
+pub use UIToolkitInteroperabilityBridge_mod::*;
 // class UQueryBuilder_1_mod; export all
 mod UQueryBuilder_1_mod;
 pub use UQueryBuilder_1_mod::*;
@@ -1688,6 +1820,9 @@ pub use UxmlObjectListAttributeDescription_1_mod::*;
 // class UxmlObjectTraits_1_mod; export all
 mod UxmlObjectTraits_1_mod;
 pub use UxmlObjectTraits_1_mod::*;
+// class UxmlProperty_mod; export all
+mod UxmlProperty_mod;
+pub use UxmlProperty_mod::*;
 // class UxmlRootElementFactory_mod; export all
 mod UxmlRootElementFactory_mod;
 pub use UxmlRootElementFactory_mod::*;
@@ -1805,9 +1940,15 @@ pub use VisualElementUtils_mod::*;
 // class VisualElement_mod; export all
 mod VisualElement_mod;
 pub use VisualElement_mod::*;
+// class VisualTreeAssetUtilities_mod; export all
+mod VisualTreeAssetUtilities_mod;
+pub use VisualTreeAssetUtilities_mod::*;
 // class VisualTreeAsset_mod; export all
 mod VisualTreeAsset_mod;
 pub use VisualTreeAsset_mod::*;
+// class VisualTreeAuthoringUpdater_mod; export all
+mod VisualTreeAuthoringUpdater_mod;
+pub use VisualTreeAuthoringUpdater_mod::*;
 // class VisualTreeBindingsUpdater_mod; export all
 mod VisualTreeBindingsUpdater_mod;
 pub use VisualTreeBindingsUpdater_mod::*;
@@ -1817,6 +1958,9 @@ pub use VisualTreeDataBindingsUpdater_mod::*;
 // class VisualTreeHierarchyFlagsUpdater_mod; export all
 mod VisualTreeHierarchyFlagsUpdater_mod;
 pub use VisualTreeHierarchyFlagsUpdater_mod::*;
+// class VisualTreeLayoutUpdater_mod; export all
+mod VisualTreeLayoutUpdater_mod;
+pub use VisualTreeLayoutUpdater_mod::*;
 // class VisualTreeStyleUpdaterTraversal_mod; export all
 mod VisualTreeStyleUpdaterTraversal_mod;
 pub use VisualTreeStyleUpdaterTraversal_mod::*;
@@ -1838,12 +1982,18 @@ pub use WheelEvent_mod::*;
 // class WhiteSpace_mod; export all
 mod WhiteSpace_mod;
 pub use WhiteSpace_mod::*;
+// class WorldDocumentRaycaster_mod; export all
+mod WorldDocumentRaycaster_mod;
+pub use WorldDocumentRaycaster_mod::*;
 // class WorldSpaceDataStore_mod; export all
 mod WorldSpaceDataStore_mod;
 pub use WorldSpaceDataStore_mod::*;
 // class WorldSpaceData_mod; export all
 mod WorldSpaceData_mod;
 pub use WorldSpaceData_mod::*;
+// class WorldSpaceInput_mod; export all
+mod WorldSpaceInput_mod;
+pub use WorldSpaceInput_mod::*;
 // class Wrap_mod; export all
 mod Wrap_mod;
 pub use Wrap_mod::*;

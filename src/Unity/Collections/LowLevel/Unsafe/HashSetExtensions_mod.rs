@@ -12,6 +12,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Unity.Collections.LowLevel.Unsafe";
     const CLASS_NAME: &'static str = "HashSetExtensions";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "Unity.Collections.LowLevel.Unsafe",
+                "HashSetExtensions",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "Unity.Collections.LowLevel.Unsafe", "HashSetExtensions"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -55,20 +71,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList128Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList128Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -89,21 +122,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList128Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList128Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -125,20 +178,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList32Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList32Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -159,21 +229,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList32Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList32Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -195,20 +285,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList4096Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList4096Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -229,21 +336,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList4096Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList4096Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -265,20 +392,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList512Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList512Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -299,21 +443,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList512Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList512Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -335,20 +499,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList64Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList64Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -369,21 +550,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList64Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList64Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -405,20 +606,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeArray_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeArray_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -439,21 +657,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeArray_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeArray_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -475,20 +713,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -509,21 +764,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeHashSet_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -545,20 +820,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeHashSet_1_ReadOnly<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -579,21 +871,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeHashSet_1_ReadOnly<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -615,20 +927,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeList_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -649,21 +978,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeList_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -685,20 +1034,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -719,21 +1085,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -755,20 +1141,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeParallelHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeParallelHashSet_1_ReadOnly<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -789,21 +1192,43 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeParallelHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeParallelHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -823,20 +1248,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -858,20 +1300,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
                             crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -892,21 +1351,43 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<
+                                T,
+                            >,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -928,20 +1409,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -961,20 +1459,39 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -996,20 +1513,39 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1030,21 +1566,43 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1066,20 +1624,39 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1101,20 +1678,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1134,20 +1728,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1168,21 +1779,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1204,20 +1835,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1237,20 +1885,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1272,20 +1937,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1306,21 +1988,43 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                T,
+                            >,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("ExceptWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1342,20 +2046,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("ExceptWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "ExceptWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ExceptWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExceptWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1376,9 +2097,9 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::ByRefMut<
@@ -1390,6 +2111,7 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                                 T,
                             >,
                         ),
+                        (T),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("ExceptWith")
@@ -1398,6 +2120,20 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1416,9 +2152,9 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::ByRefMut<
@@ -1428,6 +2164,7 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                                 T,
                             >,
                         ),
+                        (T),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("ExceptWith")
@@ -1436,6 +2173,20 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1456,9 +2207,9 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::ByRefMut<
@@ -1470,6 +2221,7 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                                 T,
                             >,
                         ),
+                        (T),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("ExceptWith")
@@ -1478,6 +2230,20 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1498,9 +2264,9 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::ByRefMut<
@@ -1510,6 +2276,7 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                                 T,
                             >,
                         ),
+                        (T),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("ExceptWith")
@@ -1518,6 +2285,20 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ExceptWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ExceptWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ExceptWith"
                         )
                     })
             });
@@ -1539,20 +2320,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList128Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList128Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -1573,21 +2371,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList128Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList128Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -1609,20 +2427,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList32Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList32Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -1643,21 +2478,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList32Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList32Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -1679,20 +2534,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList4096Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList4096Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -1713,21 +2585,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList4096Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList4096Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -1749,20 +2641,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList512Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList512Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -1783,21 +2692,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList512Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList512Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -1819,20 +2748,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList64Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList64Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -1853,21 +2799,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList64Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList64Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -1889,20 +2855,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeArray_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeArray_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -1923,21 +2906,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeArray_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeArray_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -1959,20 +2962,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -1993,21 +3013,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeHashSet_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2029,20 +3069,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeHashSet_1_ReadOnly<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2063,21 +3120,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeHashSet_1_ReadOnly<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2099,20 +3176,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeList_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2133,21 +3227,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeList_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2169,20 +3283,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2203,21 +3334,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2239,20 +3390,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeParallelHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeParallelHashSet_1_ReadOnly<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2273,21 +3441,43 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeParallelHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeParallelHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2307,20 +3497,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2342,20 +3549,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
                             crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2376,21 +3600,43 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<
+                                T,
+                            >,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2412,20 +3658,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2445,20 +3708,39 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2480,20 +3762,39 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2514,21 +3815,43 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2550,20 +3873,39 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2585,20 +3927,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2618,20 +3977,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2652,21 +4028,41 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2688,20 +4084,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2721,20 +4134,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2756,20 +4186,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2790,21 +4237,43 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                T,
+                            >,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("IntersectWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2826,20 +4295,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("IntersectWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "IntersectWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "IntersectWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IntersectWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2860,9 +4346,9 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::ByRefMut<
@@ -2874,6 +4360,7 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                                 T,
                             >,
                         ),
+                        (T),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("IntersectWith")
@@ -2882,6 +4369,20 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2900,9 +4401,9 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::ByRefMut<
@@ -2912,6 +4413,7 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                                 T,
                             >,
                         ),
+                        (T),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("IntersectWith")
@@ -2920,6 +4422,20 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2940,9 +4456,9 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::ByRefMut<
@@ -2954,6 +4470,7 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                                 T,
                             >,
                         ),
+                        (T),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("IntersectWith")
@@ -2962,6 +4479,20 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -2982,9 +4513,9 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::ByRefMut<
@@ -2994,6 +4525,7 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                                 T,
                             >,
                         ),
+                        (T),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("IntersectWith")
@@ -3002,6 +4534,20 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "IntersectWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "IntersectWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "IntersectWith"
                         )
                     })
             });
@@ -3023,20 +4569,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList128Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList128Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3057,21 +4620,40 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList128Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList128Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3093,20 +4675,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList32Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList32Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3127,21 +4726,40 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList32Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList32Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3163,20 +4781,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList4096Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList4096Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3197,21 +4832,40 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList4096Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList4096Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3233,20 +4887,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList512Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList512Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3267,21 +4938,40 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList512Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList512Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3303,20 +4993,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList64Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::FixedList64Bytes_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3337,21 +5044,40 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::FixedList64Bytes_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::FixedList64Bytes_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3373,20 +5099,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeArray_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeArray_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3407,21 +5150,40 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeArray_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeArray_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3443,20 +5205,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3477,21 +5256,40 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeHashSet_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3513,20 +5311,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeHashSet_1_ReadOnly<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3547,21 +5362,40 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeHashSet_1_ReadOnly<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3583,20 +5417,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeList_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3617,21 +5468,40 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeList_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3653,20 +5523,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3687,21 +5574,40 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3723,20 +5629,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeParallelHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::NativeParallelHashSet_1_ReadOnly<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3757,21 +5680,42 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::NativeParallelHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::NativeParallelHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3791,20 +5735,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3826,20 +5787,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
                             crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3860,21 +5838,42 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<
+                                T,
+                            >,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3896,20 +5895,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3929,20 +5945,39 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3964,20 +5999,39 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -3998,21 +6052,42 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -4034,20 +6109,39 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1_ReadOnly<
+                                T,
+                            >,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -4069,20 +6163,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -4102,20 +6213,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -4136,21 +6264,40 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -4172,20 +6319,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -4205,20 +6369,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -4240,20 +6421,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -4274,21 +6472,42 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                    T,
+                                >,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<
+                                T,
+                            >,
+                        ),
+                        (T),
+                        quest_hook::libil2cpp::Void,
+                        2usize,
+                    >("UnionWith")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -4310,20 +6529,37 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeParallelHashSet_1<T>,
-                        >,
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("UnionWith")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::Unity::Collections::NativeParallelHashSet_1<T>,
+                            >,
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashSet_1<T>,
+                        ), (T), quest_hook::libil2cpp::Void, 2usize>(
+                            "UnionWith"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UnionWith",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UnionWith",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -4344,9 +6580,9 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::ByRefMut<
@@ -4358,6 +6594,7 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                                 T,
                             >,
                         ),
+                        (T),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("UnionWith")
@@ -4366,6 +6603,19 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -4384,9 +6634,9 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::ByRefMut<
@@ -4396,6 +6646,7 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                                 T,
                             >,
                         ),
+                        (T),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("UnionWith")
@@ -4404,6 +6655,19 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -4424,9 +6688,9 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::ByRefMut<
@@ -4438,6 +6702,7 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                                 T,
                             >,
                         ),
+                        (T),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("UnionWith")
@@ -4446,6 +6711,19 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "UnionWith", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
                         )
                     })
             });
@@ -4466,9 +6744,9 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::ByRefMut<
@@ -4478,6 +6756,7 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                                 T,
                             >,
                         ),
+                        (T),
                         quest_hook::libil2cpp::Void,
                         2usize,
                     >("UnionWith")
@@ -4487,6 +6766,19 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "UnionWith", 2usize
                         )
+                    });
+                __cordl_base_method
+                    .make_generic::<(T)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "UnionWith"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "UnionWith"
+                        )
                     })
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
@@ -4495,13 +6787,18 @@ impl crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions {
     }
 }
 #[cfg(feature = "cordl_class_Unity+Collections+LowLevel+Unsafe+HashSetExtensions")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Unity+Collections+LowLevel+Unsafe+HashSetExtensions")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Unity::Collections::LowLevel::Unsafe::HashSetExtensions
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

@@ -97,6 +97,9 @@ pub use InputDeviceExecuteCommandDelegate_mod::*;
 // class InputEventBuffer_mod; export all
 mod InputEventBuffer_mod;
 pub use InputEventBuffer_mod::*;
+// class InputEventHandledPolicy_mod; export all
+mod InputEventHandledPolicy_mod;
+pub use InputEventHandledPolicy_mod::*;
 // class InputEventListener_mod; export all
 mod InputEventListener_mod;
 pub use InputEventListener_mod::*;

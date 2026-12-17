@@ -14,15 +14,15 @@ pub struct InstanceCullingBatcher {
     >,
     pub m_Culler: crate::UnityEngine::Rendering::InstanceCuller,
     pub m_BatchMaterialHash: crate::Unity::Collections::NativeParallelHashMap_2<
-        i32,
+        crate::UnityEngine::EntityId,
         crate::UnityEngine::Rendering::BatchMaterialID,
     >,
     pub m_PackedMaterialHash: crate::Unity::Collections::NativeParallelHashMap_2<
-        i32,
+        crate::UnityEngine::EntityId,
         crate::UnityEngine::Rendering::GPUDrivenPackedMaterialData,
     >,
     pub m_BatchMeshHash: crate::Unity::Collections::NativeParallelHashMap_2<
-        i32,
+        crate::UnityEngine::EntityId,
         crate::UnityEngine::Rendering::BatchMeshID,
     >,
     pub m_CachedInstanceDataBufferLayoutVersion: i32,
@@ -35,6 +35,22 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::Rendering::Insta
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "UnityEngine.Rendering";
     const CLASS_NAME: &'static str = "InstanceCullingBatcher";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.Rendering",
+                "InstanceCullingBatcher",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.Rendering", "InstanceCullingBatcher"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -69,9 +85,7 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         instances: crate::Unity::Collections::NativeArray_1<
             crate::UnityEngine::Rendering::InstanceHandle,
         >,
-        usedMaterialIDs: crate::Unity::Collections::NativeArray_1<i32>,
-        usedMeshIDs: crate::Unity::Collections::NativeArray_1<i32>,
-        rendererData: quest_hook::libil2cpp::ByRefMut<
+        rendererData: quest_hook::libil2cpp::ByRef<
             crate::UnityEngine::Rendering::GPUDrivenRendererGroupData,
         >,
         registerMaterialsAndMeshes: bool,
@@ -79,39 +93,33 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        crate::Unity::Collections::NativeArray_1<
-                            crate::UnityEngine::Rendering::InstanceHandle,
-                        >,
-                        crate::Unity::Collections::NativeArray_1<i32>,
-                        crate::Unity::Collections::NativeArray_1<i32>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Rendering::GPUDrivenRendererGroupData,
-                        >,
-                        bool,
-                    ), quest_hook::libil2cpp::Void, 5usize>("BuildBatch")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "BuildBatch",
-                            5usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            crate::Unity::Collections::NativeArray_1<
+                                crate::UnityEngine::Rendering::InstanceHandle,
+                            >,
+                            quest_hook::libil2cpp::ByRef<
+                                crate::UnityEngine::Rendering::GPUDrivenRendererGroupData,
+                            >,
+                            bool,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(
+                            "BuildBatch"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "BuildBatch",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
-            cordl_method_info.invoke_unchecked(
-                self,
-                (
-                    instances,
-                    usedMaterialIDs,
-                    usedMeshIDs,
-                    rendererData,
-                    registerMaterialsAndMeshes,
-                ),
-            )?
+            cordl_method_info
+                .invoke_unchecked(self, (instances, rendererData, registerMaterialsAndMeshes))?
         };
         Ok(__cordl_ret.into())
     }
@@ -124,21 +132,23 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(crate::Unity::Collections::NativeArray_1<
-                        crate::UnityEngine::Rendering::InstanceHandle,
-                    >), quest_hook::libil2cpp::Void, 1usize>(
-                        "DestroyDrawInstances"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "DestroyDrawInstances",
-                            1usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(crate::Unity::Collections::NativeArray_1<
+                            crate::UnityEngine::Rendering::InstanceHandle,
+                        >), (), quest_hook::libil2cpp::Void, 1usize>(
+                            "DestroyDrawInstances"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "DestroyDrawInstances",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (instances))? };
@@ -146,15 +156,18 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
     }
     pub fn DestroyMaterials(
         &mut self,
-        destroyedMaterials: crate::Unity::Collections::NativeArray_1<i32>,
+        destroyedMaterials: crate::Unity::Collections::NativeArray_1<crate::UnityEngine::EntityId>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
-                        (crate::Unity::Collections::NativeArray_1<i32>),
+                        (crate::Unity::Collections::NativeArray_1<
+                            crate::UnityEngine::EntityId,
+                        >),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("DestroyMaterials")
@@ -164,7 +177,8 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "DestroyMaterials", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (destroyedMaterials))? };
@@ -172,15 +186,18 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
     }
     pub fn DestroyMeshes(
         &mut self,
-        destroyedMeshes: crate::Unity::Collections::NativeArray_1<i32>,
+        destroyedMeshes: crate::Unity::Collections::NativeArray_1<crate::UnityEngine::EntityId>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
-                        (crate::Unity::Collections::NativeArray_1<i32>),
+                        (crate::Unity::Collections::NativeArray_1<
+                            crate::UnityEngine::EntityId,
+                        >),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("DestroyMeshes")
@@ -190,7 +207,8 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "DestroyMeshes", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (destroyedMeshes))? };
@@ -200,17 +218,19 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("Dispose")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Dispose",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("Dispose")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Dispose",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -222,11 +242,12 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::BatchID> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::UnityEngine::Rendering::InstanceComponentGroup),
+                        (),
                         crate::UnityEngine::Rendering::BatchID,
                         1usize,
                     >("GetBatchID")
@@ -236,7 +257,8 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetBatchID", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Rendering::BatchID =
             unsafe { cordl_method_info.invoke_unchecked(self, (componentsOverriden))? };
@@ -248,20 +270,23 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::ParallelBitArray> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), crate::UnityEngine::Rendering::ParallelBitArray, 1usize>(
-                        "GetCompactedVisibilityMasks",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (bool),
+                        (),
+                        crate::UnityEngine::Rendering::ParallelBitArray,
+                        1usize,
+                    >("GetCompactedVisibilityMasks")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "GetCompactedVisibilityMasks",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "GetCompactedVisibilityMasks", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::UnityEngine::Rendering::ParallelBitArray =
             unsafe { cordl_method_info.invoke_unchecked(self, (syncCullingJobs))? };
@@ -275,22 +300,21 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Gc<
                             crate::UnityEngine::Rendering::CPUDrawInstanceData,
-                        >,
-                        0usize,
-                    >("GetDrawInstanceData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetDrawInstanceData", 0usize
-                        )
-                    })
+                        >, 0usize>("GetDrawInstanceData")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetDrawInstanceData",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::Rendering::CPUDrawInstanceData,
@@ -305,19 +329,21 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32, i32), quest_hook::libil2cpp::Void, 2usize>(
-                        "InstanceOccludersUpdated",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32, i32), (), quest_hook::libil2cpp::Void, 2usize>(
                             "InstanceOccludersUpdated",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "InstanceOccludersUpdated",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (viewInstanceID, subviewMask))? };
@@ -334,8 +360,32 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (batcherContext, desc, onFinishedCulling))?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(
+                    quest_hook::libil2cpp::Gc<
+                        crate::UnityEngine::Rendering::RenderersBatchersContext,
+                    >,
+                    crate::UnityEngine::Rendering::InstanceCullingBatcherDesc,
+                    quest_hook::libil2cpp::Gc<
+                        crate::UnityEngine::Rendering::BatchRendererGroup_OnFinishedCulling,
+                    >,
+                ), (), (), 3usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () = unsafe {
+            __cordl_ctor.invoke_unchecked(
+                &mut *__cordl_object,
+                (batcherContext, desc, onFinishedCulling),
+            )?
+        };
         Ok(__cordl_object.into())
     }
     pub fn OnBeginCameraRendering(
@@ -344,11 +394,12 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("OnBeginCameraRendering")
@@ -358,7 +409,8 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "OnBeginCameraRendering", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (camera))? };
@@ -370,11 +422,12 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("OnEndCameraRendering")
@@ -384,7 +437,8 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "OnEndCameraRendering", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (camera))? };
@@ -396,17 +450,21 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("OnEndContextRendering")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
                             "OnEndContextRendering",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OnEndContextRendering",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -418,20 +476,23 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(crate::System::IntPtr), quest_hook::libil2cpp::Void, 1usize>(
-                        "OnFinishedCulling",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (crate::System::IntPtr),
+                        (),
+                        quest_hook::libil2cpp::Void,
+                        1usize,
+                    >("OnFinishedCulling")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "OnFinishedCulling",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "OnFinishedCulling", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (customCullingResult))? };
@@ -447,24 +508,28 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::Rendering::BatchRendererGroup,
-                        >,
-                        crate::UnityEngine::Rendering::BatchCullingContext,
-                        crate::UnityEngine::Rendering::BatchCullingOutput,
-                        crate::System::IntPtr,
-                    ), crate::Unity::Jobs::JobHandle, 4usize>("OnPerformCulling")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "OnPerformCulling",
-                            4usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::Rendering::BatchRendererGroup,
+                            >,
+                            crate::UnityEngine::Rendering::BatchCullingContext,
+                            crate::UnityEngine::Rendering::BatchCullingOutput,
+                            crate::System::IntPtr,
+                        ), (), crate::Unity::Jobs::JobHandle, 4usize>(
+                            "OnPerformCulling"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "OnPerformCulling",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Jobs::JobHandle = unsafe {
             cordl_method_info
@@ -478,11 +543,12 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (crate::UnityEngine::Rendering::RenderRequestBatcherContext),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("PostCullBeginCameraRendering")
@@ -492,7 +558,8 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "PostCullBeginCameraRendering", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (context))? };
@@ -500,45 +567,64 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
     }
     pub fn RegisterBatchMaterials(
         &mut self,
-        usedMaterialIDs: quest_hook::libil2cpp::ByRefMut<
-            crate::Unity::Collections::NativeArray_1<i32>,
+        usedMaterialIDs: quest_hook::libil2cpp::ByRef<
+            crate::Unity::Collections::NativeArray_1<crate::UnityEngine::EntityId>,
+        >,
+        usedPackedMaterialDatas: quest_hook::libil2cpp::ByRef<
+            crate::Unity::Collections::NativeArray_1<
+                crate::UnityEngine::Rendering::GPUDrivenPackedMaterialData,
+            >,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::ByRefMut<
-                            crate::Unity::Collections::NativeArray_1<i32>,
-                        >),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("RegisterBatchMaterials")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "RegisterBatchMaterials", 1usize
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::ByRef<
+                                crate::Unity::Collections::NativeArray_1<
+                                    crate::UnityEngine::EntityId,
+                                >,
+                            >,
+                            quest_hook::libil2cpp::ByRef<
+                                crate::Unity::Collections::NativeArray_1<
+                                    crate::UnityEngine::Rendering::GPUDrivenPackedMaterialData,
+                                >,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "RegisterBatchMaterials"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "RegisterBatchMaterials",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (usedMaterialIDs))? };
+        let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
+            cordl_method_info.invoke_unchecked(self, (usedMaterialIDs, usedPackedMaterialDatas))?
+        };
         Ok(__cordl_ret.into())
     }
     pub fn RegisterBatchMeshes(
         &mut self,
-        meshIDs: crate::Unity::Collections::NativeArray_1<i32>,
+        meshIDs: crate::Unity::Collections::NativeArray_1<crate::UnityEngine::EntityId>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
-                        (crate::Unity::Collections::NativeArray_1<i32>),
+                        (crate::Unity::Collections::NativeArray_1<
+                            crate::UnityEngine::EntityId,
+                        >),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("RegisterBatchMeshes")
@@ -548,7 +634,8 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "RegisterBatchMeshes", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (meshIDs))? };
@@ -556,7 +643,7 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
     }
     pub fn SchedulePackedMaterialCacheUpdate(
         &mut self,
-        materialIDs: crate::Unity::Collections::NativeArray_1<i32>,
+        materialIDs: crate::Unity::Collections::NativeArray_1<crate::UnityEngine::EntityId>,
         packedMaterialDatas: crate::Unity::Collections::NativeArray_1<
             crate::UnityEngine::Rendering::GPUDrivenPackedMaterialData,
         >,
@@ -564,24 +651,26 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        crate::Unity::Collections::NativeArray_1<i32>,
-                        crate::Unity::Collections::NativeArray_1<
-                            crate::UnityEngine::Rendering::GPUDrivenPackedMaterialData,
-                        >,
-                    ), crate::Unity::Jobs::JobHandle, 2usize>(
-                        "SchedulePackedMaterialCacheUpdate"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            crate::Unity::Collections::NativeArray_1<crate::UnityEngine::EntityId>,
+                            crate::Unity::Collections::NativeArray_1<
+                                crate::UnityEngine::Rendering::GPUDrivenPackedMaterialData,
+                            >,
+                        ), (), crate::Unity::Jobs::JobHandle, 2usize>(
                             "SchedulePackedMaterialCacheUpdate",
-                            2usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "SchedulePackedMaterialCacheUpdate",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Jobs::JobHandle = unsafe {
             cordl_method_info.invoke_unchecked(self, (materialIDs, packedMaterialDatas))?
@@ -592,17 +681,19 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("UpdateFrame")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UpdateFrame",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("UpdateFrame")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UpdateFrame",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -614,19 +705,21 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(
-                        "UpdateInstanceDataBufferLayoutVersion",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
                             "UpdateInstanceDataBufferLayoutVersion",
-                            0usize
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "UpdateInstanceDataBufferLayoutVersion",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -645,25 +738,27 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::Rendering::RenderersBatchersContext,
-                        >,
-                        crate::UnityEngine::Rendering::InstanceCullingBatcherDesc,
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::Rendering::BatchRendererGroup_OnFinishedCulling,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 3usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            3usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::Rendering::RenderersBatchersContext,
+                            >,
+                            crate::UnityEngine::Rendering::InstanceCullingBatcherDesc,
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::Rendering::BatchRendererGroup_OnFinishedCulling,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(self, (batcherContext, desc, onFinishedCulling))?
@@ -674,30 +769,32 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<
         crate::Unity::Collections::NativeParallelHashMap_2<
-            i32,
+            crate::UnityEngine::EntityId,
             crate::UnityEngine::Rendering::BatchMaterialID,
         >,
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Collections::NativeParallelHashMap_2<
-                        i32,
-                        crate::UnityEngine::Rendering::BatchMaterialID,
-                    >, 0usize>("get_batchMaterialHash")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_batchMaterialHash",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Collections::NativeParallelHashMap_2<
+                            crate::UnityEngine::EntityId,
+                            crate::UnityEngine::Rendering::BatchMaterialID,
+                        >, 0usize>("get_batchMaterialHash")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_batchMaterialHash",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeParallelHashMap_2<
-            i32,
+            crate::UnityEngine::EntityId,
             crate::UnityEngine::Rendering::BatchMaterialID,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -710,22 +807,21 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::ByRefMut<
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::ByRefMut<
                             crate::UnityEngine::Rendering::InstanceCuller,
-                        >,
-                        0usize,
-                    >("get_culler")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_culler", 0usize
-                        )
-                    })
+                        >, 0usize>("get_culler")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_culler",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::ByRefMut<
             crate::UnityEngine::Rendering::InstanceCuller,
@@ -736,42 +832,51 @@ impl crate::UnityEngine::Rendering::InstanceCullingBatcher {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<
         crate::Unity::Collections::NativeParallelHashMap_2<
-            i32,
+            crate::UnityEngine::EntityId,
             crate::UnityEngine::Rendering::GPUDrivenPackedMaterialData,
         >,
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::Unity::Collections::NativeParallelHashMap_2<
-                        i32,
-                        crate::UnityEngine::Rendering::GPUDrivenPackedMaterialData,
-                    >, 0usize>("get_packedMaterialHash")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_packedMaterialHash",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), crate::Unity::Collections::NativeParallelHashMap_2<
+                            crate::UnityEngine::EntityId,
+                            crate::UnityEngine::Rendering::GPUDrivenPackedMaterialData,
+                        >, 0usize>("get_packedMaterialHash")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_packedMaterialHash",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: crate::Unity::Collections::NativeParallelHashMap_2<
-            i32,
+            crate::UnityEngine::EntityId,
             crate::UnityEngine::Rendering::GPUDrivenPackedMaterialData,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+InstanceCullingBatcher")]
-impl quest_hook::libil2cpp::ObjectType for crate::UnityEngine::Rendering::InstanceCullingBatcher {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::UnityEngine::Rendering::InstanceCullingBatcher
+{
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_UnityEngine+Rendering+InstanceCullingBatcher")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::UnityEngine::Rendering::InstanceCullingBatcher
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(feature = "UnityEngine+Rendering+InstanceCullingBatcher")]

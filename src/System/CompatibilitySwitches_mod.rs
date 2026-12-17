@@ -10,6 +10,16 @@ unsafe impl quest_hook::libil2cpp::Type for crate::System::CompatibilitySwitches
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "System";
     const CLASS_NAME: &'static str = "CompatibilitySwitches";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("System", "CompatibilitySwitches")
+                .unwrap_or_else(|| {
+                    panic!("Class {}.{} not found", "System", "CompatibilitySwitches")
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -40,11 +50,14 @@ impl std::ops::DerefMut for crate::System::CompatibilitySwitches {
 #[cfg(feature = "System+CompatibilitySwitches")]
 impl crate::System::CompatibilitySwitches {}
 #[cfg(feature = "cordl_class_System+CompatibilitySwitches")]
-impl quest_hook::libil2cpp::ObjectType for crate::System::CompatibilitySwitches {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::System::CompatibilitySwitches {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_System+CompatibilitySwitches")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::System::CompatibilitySwitches {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

@@ -10,6 +10,16 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::SliderMidAnc
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "SliderMidAnchorModeExtensions";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "SliderMidAnchorModeExtensions")
+                .unwrap_or_else(|| {
+                    panic!("Class {}.{} not found", "", "SliderMidAnchorModeExtensions")
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -44,11 +54,12 @@ impl crate::GlobalNamespace::SliderMidAnchorModeExtensions {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::SliderMidAnchorMode> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::GlobalNamespace::SliderMidAnchorMode),
+                        (),
                         crate::GlobalNamespace::SliderMidAnchorMode,
                         1usize,
                     >("OppositeDirection")
@@ -58,7 +69,8 @@ impl crate::GlobalNamespace::SliderMidAnchorModeExtensions {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "OppositeDirection", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::SliderMidAnchorMode =
             unsafe { cordl_method_info.invoke_unchecked((), (sliderMidAnchorMode))? };
@@ -66,11 +78,18 @@ impl crate::GlobalNamespace::SliderMidAnchorModeExtensions {
     }
 }
 #[cfg(feature = "cordl_class_SliderMidAnchorModeExtensions")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::SliderMidAnchorModeExtensions {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::GlobalNamespace::SliderMidAnchorModeExtensions
+{
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_SliderMidAnchorModeExtensions")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::GlobalNamespace::SliderMidAnchorModeExtensions
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

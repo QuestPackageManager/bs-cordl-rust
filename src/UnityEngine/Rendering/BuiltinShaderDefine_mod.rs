@@ -10,6 +10,8 @@ pub enum BuiltinShaderDefine {
     #[cfg_attr(feature = "derive_Default", default)]
     SHADER_API_DESKTOP = 18i32,
     SHADER_API_GLES30 = 31i32,
+    SHADER_API_GLES31 = 32i32,
+    SHADER_API_GLES32 = 33i32,
     SHADER_API_MOBILE = 17i32,
     UNITY_ASTC_NORMALMAP_ENCODING = 30i32,
     UNITY_COLORSPACE_GAMMA = 22i32,
@@ -26,7 +28,7 @@ pub enum BuiltinShaderDefine {
     UNITY_LIGHTMAP_RGBM_ENCODING = 26i32,
     UNITY_LIGHT_PROBE_PROXY_VOLUME = 23i32,
     UNITY_METAL_SHADOWS_USE_POINT_FILTERING = 6i32,
-    UNITY_NEEDS_RENDERPASS_FBFETCH_FALLBACK = 35i32,
+    UNITY_NEEDS_RENDERPASS_FBFETCH_FALLBACK = 37i32,
     UNITY_NO_CUBEMAP_ARRAY = 7i32,
     UNITY_NO_DXT5nm = 0i32,
     UNITY_NO_FULL_STANDARD_SHADER = 13i32,
@@ -35,13 +37,13 @@ pub enum BuiltinShaderDefine {
     UNITY_PBS_USE_BRDF1 = 10i32,
     UNITY_PBS_USE_BRDF2 = 11i32,
     UNITY_PBS_USE_BRDF3 = 12i32,
-    UNITY_PLATFORM_SUPPORTS_DEPTH_FETCH = 36i32,
-    UNITY_PLATFORM_SUPPORTS_WAVE_32 = 33i32,
-    UNITY_PLATFORM_SUPPORTS_WAVE_64 = 34i32,
+    UNITY_PLATFORM_SUPPORTS_DEPTH_FETCH = 38i32,
+    UNITY_PLATFORM_SUPPORTS_WAVE_32 = 35i32,
+    UNITY_PLATFORM_SUPPORTS_WAVE_64 = 36i32,
     UNITY_PRETRANSFORM_TO_DISPLAY_ORIENTATION = 29i32,
     UNITY_SPECCUBE_BLENDING = 15i32,
     UNITY_SPECCUBE_BOX_PROJECTION = 14i32,
-    UNITY_UNIFIED_SHADER_PRECISION_MODEL = 32i32,
+    UNITY_UNIFIED_SHADER_PRECISION_MODEL = 34i32,
     UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS = 9i32,
     UNITY_USE_NATIVE_HDR = 2i32,
     UNITY_VIRTUAL_TEXTURING = 28i32,
@@ -52,6 +54,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::Rendering::Built
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.Rendering";
     const CLASS_NAME: &'static str = "BuiltinShaderDefine";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("UnityEngine.Rendering", "BuiltinShaderDefine")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "UnityEngine.Rendering", "BuiltinShaderDefine"
+                    )
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -78,6 +93,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::UnityEngine::Rendering::B
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -89,6 +107,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual

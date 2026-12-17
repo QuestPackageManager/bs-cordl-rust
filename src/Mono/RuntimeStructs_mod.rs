@@ -10,6 +10,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Mono::RuntimeStructs {
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Mono";
     const CLASS_NAME: &'static str = "RuntimeStructs";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Mono", "RuntimeStructs")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "Mono", "RuntimeStructs"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -49,12 +57,15 @@ impl crate::Mono::RuntimeStructs {
     pub type RemoteClass = crate::Mono::RuntimeStructs_RemoteClass;
 }
 #[cfg(feature = "cordl_class_Mono+RuntimeStructs")]
-impl quest_hook::libil2cpp::ObjectType for crate::Mono::RuntimeStructs {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::Mono::RuntimeStructs {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Mono+RuntimeStructs")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::Mono::RuntimeStructs {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(feature = "cordl_class_Mono+RuntimeStructs+GPtrArray")]
@@ -73,6 +84,16 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Mono::RuntimeStructs_GPtrArra
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "Mono";
     const CLASS_NAME: &'static str = "RuntimeStructs/GPtrArray";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Mono", "RuntimeStructs/GPtrArray")
+                .unwrap_or_else(|| {
+                    panic!("Class {}.{} not found", "Mono", "RuntimeStructs/GPtrArray")
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -99,6 +120,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::Mono::RuntimeStructs_GPtr
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -108,6 +132,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::Mono::RuntimeStructs_GPt
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -144,11 +171,11 @@ unsafe impl quest_hook::libil2cpp::Return for crate::Mono::RuntimeStructs_GPtrAr
 #[cfg(feature = "cordl_class_Mono+RuntimeStructs+GPtrArray")]
 unsafe impl quest_hook::libil2cpp::ThisArgument for crate::Mono::RuntimeStructs_GPtrArray {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "Mono+RuntimeStructs+GPtrArray")]
@@ -172,6 +199,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Mono::RuntimeStructs_GenericP
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "Mono";
     const CLASS_NAME: &'static str = "RuntimeStructs/GenericParamInfo";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Mono", "RuntimeStructs/GenericParamInfo")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "Mono", "RuntimeStructs/GenericParamInfo"
+                    )
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -198,6 +238,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::Mono::RuntimeStructs_Gene
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -207,6 +250,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::Mono::RuntimeStructs_Gen
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -243,11 +289,11 @@ unsafe impl quest_hook::libil2cpp::Return for crate::Mono::RuntimeStructs_Generi
 #[cfg(feature = "cordl_class_Mono+RuntimeStructs+GenericParamInfo")]
 unsafe impl quest_hook::libil2cpp::ThisArgument for crate::Mono::RuntimeStructs_GenericParamInfo {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "Mono+RuntimeStructs+GenericParamInfo")]
@@ -265,6 +311,16 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Mono::RuntimeStructs_MonoClas
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "Mono";
     const CLASS_NAME: &'static str = "RuntimeStructs/MonoClass";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Mono", "RuntimeStructs/MonoClass")
+                .unwrap_or_else(|| {
+                    panic!("Class {}.{} not found", "Mono", "RuntimeStructs/MonoClass")
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -291,6 +347,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::Mono::RuntimeStructs_Mono
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -300,6 +359,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::Mono::RuntimeStructs_Mon
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -336,11 +398,11 @@ unsafe impl quest_hook::libil2cpp::Return for crate::Mono::RuntimeStructs_MonoCl
 #[cfg(feature = "cordl_class_Mono+RuntimeStructs+MonoClass")]
 unsafe impl quest_hook::libil2cpp::ThisArgument for crate::Mono::RuntimeStructs_MonoClass {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "Mono+RuntimeStructs+MonoClass")]
@@ -364,6 +426,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Mono::RuntimeStructs_RemoteCl
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "Mono";
     const CLASS_NAME: &'static str = "RuntimeStructs/RemoteClass";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Mono", "RuntimeStructs/RemoteClass")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "Mono", "RuntimeStructs/RemoteClass"
+                    )
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -390,6 +465,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::Mono::RuntimeStructs_Remo
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -399,6 +477,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::Mono::RuntimeStructs_Rem
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -435,11 +516,11 @@ unsafe impl quest_hook::libil2cpp::Return for crate::Mono::RuntimeStructs_Remote
 #[cfg(feature = "cordl_class_Mono+RuntimeStructs+RemoteClass")]
 unsafe impl quest_hook::libil2cpp::ThisArgument for crate::Mono::RuntimeStructs_RemoteClass {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        (self as *mut Self).cast()
     }
 }
 #[cfg(feature = "Mono+RuntimeStructs+RemoteClass")]

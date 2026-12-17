@@ -163,6 +163,9 @@ pub use IDtdParserAdapter_mod::*;
 // class IDtdParser_mod; export all
 mod IDtdParser_mod;
 pub use IDtdParser_mod::*;
+// class IStreamProvider_mod; export all
+mod IStreamProvider_mod;
+pub use IStreamProvider_mod::*;
 // class IValidationEventHandling_mod; export all
 mod IValidationEventHandling_mod;
 pub use IValidationEventHandling_mod::*;
@@ -381,9 +384,21 @@ pub use XmlBaseWriter_mod::*;
 // class XmlBinaryNodeType_mod; export all
 mod XmlBinaryNodeType_mod;
 pub use XmlBinaryNodeType_mod::*;
+// class XmlBinaryNodeWriter_mod; export all
+mod XmlBinaryNodeWriter_mod;
+pub use XmlBinaryNodeWriter_mod::*;
 // class XmlBinaryReaderSession_mod; export all
 mod XmlBinaryReaderSession_mod;
 pub use XmlBinaryReaderSession_mod::*;
+// class XmlBinaryReader_mod; export all
+mod XmlBinaryReader_mod;
+pub use XmlBinaryReader_mod::*;
+// class XmlBinaryWriterSession_mod; export all
+mod XmlBinaryWriterSession_mod;
+pub use XmlBinaryWriterSession_mod::*;
+// class XmlBinaryWriter_mod; export all
+mod XmlBinaryWriter_mod;
+pub use XmlBinaryWriter_mod::*;
 // class XmlBufferReader_mod; export all
 mod XmlBufferReader_mod;
 pub use XmlBufferReader_mod::*;

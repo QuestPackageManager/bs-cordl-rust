@@ -1,6 +1,9 @@
 // class BaseStyleMatcher_mod; export all
 mod BaseStyleMatcher_mod;
 pub use BaseStyleMatcher_mod::*;
+// class CSSSpec_mod; export all
+mod CSSSpec_mod;
+pub use CSSSpec_mod::*;
 // class Dimension_mod; export all
 mod Dimension_mod;
 pub use Dimension_mod::*;
@@ -55,9 +58,6 @@ pub use StylePropertyValue_mod::*;
 // class StyleSelectorHelper_mod; export all
 mod StyleSelectorHelper_mod;
 pub use StyleSelectorHelper_mod::*;
-// class StyleSheetCache_mod; export all
-mod StyleSheetCache_mod;
-pub use StyleSheetCache_mod::*;
 // class StyleSheetColor_mod; export all
 mod StyleSheetColor_mod;
 pub use StyleSheetColor_mod::*;

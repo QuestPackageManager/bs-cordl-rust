@@ -23,6 +23,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Mono::Net::Security::ChainVal
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Mono.Net.Security";
     const CLASS_NAME: &'static str = "ChainValidationHelper";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Mono.Net.Security", "ChainValidationHelper")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "Mono.Net.Security", "ChainValidationHelper"
+                    )
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -63,9 +76,9 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -80,6 +93,7 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                                 crate::Mono::Net::Security::MonoTlsStream,
                             >,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::Mono::Net::Security::ChainValidationHelper,
                         >,
@@ -91,7 +105,8 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(), "Create",
                             3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Mono::Net::Security::ChainValidationHelper,
@@ -118,9 +133,9 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -140,6 +155,7 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                                 >,
                             >,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Security::Cryptography::X509Certificates::X509Certificate,
                         >,
@@ -151,7 +167,8 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "DefaultSelectionCallback", 4usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Security::Cryptography::X509Certificates::X509Certificate,
@@ -177,9 +194,9 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -192,6 +209,7 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                                 crate::Mono::Security::Interface::MonoTlsSettings,
                             >,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::Mono::Net::Security::ChainValidationHelper,
                         >,
@@ -203,7 +221,8 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetInternalValidator", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Mono::Net::Security::ChainValidationHelper,
@@ -217,13 +236,14 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<
                             crate::Mono::Security::Interface::MonoTlsSettings,
                         >),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Net::ServerCertValidationCallback,
                         >,
@@ -235,7 +255,8 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "GetValidationCallback", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Net::ServerCertValidationCallback,
@@ -254,9 +275,9 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -267,6 +288,7 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                             >,
                             crate::System::Net::Security::SslPolicyErrors,
                         ),
+                        (),
                         bool,
                         3usize,
                     >("InvokeCallback")
@@ -276,7 +298,8 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "InvokeCallback", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (leaf, chain, errors))? };
@@ -291,8 +314,30 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (owner, provider, settings, cloneSettings, stream))?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(
+                    quest_hook::libil2cpp::Gc<crate::System::Net::Security::SslStream>,
+                    quest_hook::libil2cpp::Gc<crate::Mono::Net::Security::MobileTlsProvider>,
+                    quest_hook::libil2cpp::Gc<crate::Mono::Security::Interface::MonoTlsSettings>,
+                    bool,
+                    quest_hook::libil2cpp::Gc<crate::Mono::Net::Security::MonoTlsStream>,
+                ), (), (), 5usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () = unsafe {
+            __cordl_ctor.invoke_unchecked(
+                &mut *__cordl_object,
+                (owner, provider, settings, cloneSettings, stream),
+            )?
+        };
         Ok(__cordl_object.into())
     }
     pub fn SelectClientCertificate(
@@ -317,9 +362,9 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -344,6 +389,7 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                                 >,
                             >,
                         ),
+                        (),
                         bool,
                         5usize,
                     >("SelectClientCertificate")
@@ -353,7 +399,8 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "SelectClientCertificate", 5usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -384,9 +431,9 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -400,6 +447,7 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                                 crate::System::Security::Cryptography::X509Certificates::X509Chain,
                             >,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::Mono::Security::Interface::ValidationResult,
                         >,
@@ -411,7 +459,8 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ValidateCertificate", 4usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Mono::Security::Interface::ValidationResult,
@@ -439,9 +488,9 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -461,6 +510,7 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                             >,
                             crate::System::Net::Security::SslPolicyErrors,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::Mono::Security::Interface::ValidationResult,
                         >,
@@ -472,7 +522,8 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ValidateChain", 6usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Mono::Security::Interface::ValidationResult,
@@ -500,9 +551,9 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
             .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -520,6 +571,7 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                             >,
                             crate::System::Net::Security::SslPolicyErrors,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::Mono::Security::Interface::ValidationResult,
                         >,
@@ -531,7 +583,8 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ValidateChain", 6usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Mono::Security::Interface::ValidationResult,
@@ -551,25 +604,29 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::Net::Security::SslStream>,
-                        quest_hook::libil2cpp::Gc<crate::Mono::Net::Security::MobileTlsProvider>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::Mono::Security::Interface::MonoTlsSettings,
-                        >,
-                        bool,
-                        quest_hook::libil2cpp::Gc<crate::Mono::Net::Security::MonoTlsStream>,
-                    ), quest_hook::libil2cpp::Void, 5usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            5usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<crate::System::Net::Security::SslStream>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::Mono::Net::Security::MobileTlsProvider,
+                            >,
+                            quest_hook::libil2cpp::Gc<
+                                crate::Mono::Security::Interface::MonoTlsSettings,
+                            >,
+                            bool,
+                            quest_hook::libil2cpp::Gc<crate::Mono::Net::Security::MonoTlsStream>,
+                        ), (), quest_hook::libil2cpp::Void, 5usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
@@ -584,10 +641,11 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (),
                         (),
                         quest_hook::libil2cpp::Gc<
                             crate::Mono::Security::Interface::MonoTlsSettings,
@@ -600,7 +658,8 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "get_Settings", 0usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Mono::Security::Interface::MonoTlsSettings,
@@ -609,12 +668,19 @@ impl crate::Mono::Net::Security::ChainValidationHelper {
     }
 }
 #[cfg(feature = "cordl_class_Mono+Net+Security+ChainValidationHelper")]
-impl quest_hook::libil2cpp::ObjectType for crate::Mono::Net::Security::ChainValidationHelper {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Mono::Net::Security::ChainValidationHelper
+{
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Mono+Net+Security+ChainValidationHelper")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Mono::Net::Security::ChainValidationHelper
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(feature = "Mono+Net+Security+ChainValidationHelper")]

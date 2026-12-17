@@ -10,6 +10,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::Zenject::ArgConditionCopyNonL
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Zenject";
     const CLASS_NAME: &'static str = "ArgConditionCopyNonLazyBinder";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("Zenject", "ArgConditionCopyNonLazyBinder")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "Zenject", "ArgConditionCopyNonLazyBinder"
+                    )
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -44,8 +57,25 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (bindInfo))?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (quest_hook::libil2cpp::Gc<crate::Zenject::BindInfo>),
+                        (),
+                        (),
+                        1usize,
+                    >(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}", <
+                            Self as quest_hook::libil2cpp::Type > ::class()
+                        )
+                    })
+        });
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (bindInfo))? };
         Ok(__cordl_object.into())
     }
     pub fn WithArgumentsExplicit(
@@ -59,23 +89,25 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::Gc<
-                        crate::System::Collections::Generic::IEnumerable_1<
-                            crate::Zenject::TypeValuePair,
-                        >,
-                    >), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
-                    >, 1usize>("WithArgumentsExplicit")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WithArgumentsExplicit",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(quest_hook::libil2cpp::Gc<
+                            crate::System::Collections::Generic::IEnumerable_1<
+                                crate::Zenject::TypeValuePair,
+                            >,
+                        >), (), quest_hook::libil2cpp::Gc<
+                            crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
+                        >, 1usize>("WithArgumentsExplicit")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WithArgumentsExplicit",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
@@ -95,23 +127,25 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::Gc<
-                        quest_hook::libil2cpp::Il2CppArray<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
-                    >), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
-                    >, 1usize>("WithArguments")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WithArguments",
-                            1usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(quest_hook::libil2cpp::Gc<
+                            quest_hook::libil2cpp::Il2CppArray<
+                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            >,
+                        >), (), quest_hook::libil2cpp::Gc<
+                            crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
+                        >, 1usize>("WithArguments")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WithArguments",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
@@ -132,17 +166,32 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(T), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
-                    >, 1usize>("WithArguments")
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(T), (T), quest_hook::libil2cpp::Gc<
+                            crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
+                        >, 1usize>("WithArguments")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WithArguments",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WithArguments",
-                            1usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "WithArguments"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "WithArguments"
                         )
                     })
             });
@@ -168,18 +217,36 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(TParam1, TParam2), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
-                    >, 2usize>("WithArguments")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (TParam1, TParam2),
+                        (TParam1, TParam2),
+                        quest_hook::libil2cpp::Gc<
+                            crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
+                        >,
+                        2usize,
+                    >("WithArguments")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WithArguments",
-                            2usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "WithArguments", 2usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(TParam1, TParam2)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "WithArguments"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "WithArguments"
                         )
                     })
             });
@@ -209,18 +276,36 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(TParam1, TParam2, TParam3), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
-                    >, 3usize>("WithArguments")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (TParam1, TParam2, TParam3),
+                        (TParam1, TParam2, TParam3),
+                        quest_hook::libil2cpp::Gc<
+                            crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
+                        >,
+                        3usize,
+                    >("WithArguments")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WithArguments",
-                            3usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "WithArguments", 3usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(TParam1, TParam2, TParam3)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "WithArguments"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "WithArguments"
                         )
                     })
             });
@@ -254,18 +339,36 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(TParam1, TParam2, TParam3, TParam4), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
-                    >, 4usize>("WithArguments")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<
+                        (TParam1, TParam2, TParam3, TParam4),
+                        (TParam1, TParam2, TParam3, TParam4),
+                        quest_hook::libil2cpp::Gc<
+                            crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
+                        >,
+                        4usize,
+                    >("WithArguments")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WithArguments",
-                            4usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "WithArguments", 4usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(TParam1, TParam2, TParam3, TParam4)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "WithArguments"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "WithArguments"
                         )
                     })
             });
@@ -309,10 +412,11 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (TParam1, TParam2, TParam3, TParam4, TParam5),
                         (TParam1, TParam2, TParam3, TParam4, TParam5),
                         quest_hook::libil2cpp::Gc<
                             crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
@@ -324,6 +428,20 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "WithArguments", 5usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(TParam1, TParam2, TParam3, TParam4, TParam5)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "WithArguments"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "WithArguments"
                         )
                     })
             });
@@ -374,10 +492,11 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
+                        (TParam1, TParam2, TParam3, TParam4, TParam5, TParam6),
                         (TParam1, TParam2, TParam3, TParam4, TParam5, TParam6),
                         quest_hook::libil2cpp::Gc<
                             crate::Zenject::InstantiateCallbackConditionCopyNonLazyBinder,
@@ -389,6 +508,22 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "WithArguments", 6usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<
+                        (TParam1, TParam2, TParam3, TParam4, TParam5, TParam6),
+                    >()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "WithArguments"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "WithArguments"
                         )
                     })
             });
@@ -406,11 +541,12 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (quest_hook::libil2cpp::Gc<crate::Zenject::BindInfo>),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >(".ctor")
@@ -420,7 +556,8 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
                             < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
                             1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (bindInfo))? };
@@ -428,11 +565,14 @@ impl crate::Zenject::ArgConditionCopyNonLazyBinder {
     }
 }
 #[cfg(feature = "cordl_class_Zenject+ArgConditionCopyNonLazyBinder")]
-impl quest_hook::libil2cpp::ObjectType for crate::Zenject::ArgConditionCopyNonLazyBinder {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::Zenject::ArgConditionCopyNonLazyBinder {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Zenject+ArgConditionCopyNonLazyBinder")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::Zenject::ArgConditionCopyNonLazyBinder {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

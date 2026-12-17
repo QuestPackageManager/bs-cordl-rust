@@ -23,10 +23,25 @@ unsafe impl<TResult: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
             ::std::sync::OnceLock::new();
         CLASS.get_or_init(|| {
             quest_hook::libil2cpp::Il2CppClass::find("System.Threading.Tasks", "TaskFactory`1")
-                .unwrap()
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "System.Threading.Tasks", "TaskFactory`1"
+                    )
+                })
                 .make_generic::<(TResult)>()
-                .unwrap()
-                .unwrap()
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "failed to instantiate generic class {}.{}: {e:?}",
+                        "System.Threading.Tasks", "TaskFactory`1"
+                    )
+                })
+                .unwrap_or_else(|| {
+                    panic!(
+                        "generic class instantiation returned no class for {}.{}",
+                        "System.Threading.Tasks", "TaskFactory`1"
+                    )
+                })
         })
     }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -85,32 +100,38 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Func_2<
-                                quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
-                                TResult,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Func_2<
+                                    quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
+                                    TResult,
+                                >,
                             >,
-                        >,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Action_1<
-                                quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Action_1<
+                                    quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
+                                >,
                             >,
-                        >,
-                        quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task_1<TResult>>,
-                        bool,
-                    ), quest_hook::libil2cpp::Void, 5usize>("FromAsyncCoreLogic")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "FromAsyncCoreLogic",
-                            5usize
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Threading::Tasks::Task_1<TResult>,
+                            >,
+                            bool,
+                        ), (), quest_hook::libil2cpp::Void, 5usize>(
+                            "FromAsyncCoreLogic"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "FromAsyncCoreLogic",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -153,9 +174,9 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -183,6 +204,7 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             >,
                             crate::System::Threading::Tasks::TaskCreationOptions,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Threading::Tasks::Task_1<TResult>,
                         >,
@@ -194,7 +216,8 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromAsyncImpl", 5usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Threading::Tasks::Task_1<TResult>,
@@ -238,9 +261,9 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -270,6 +293,7 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             >,
                             crate::System::Threading::Tasks::TaskCreationOptions,
                         ),
+                        (TArg1),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Threading::Tasks::Task_1<TResult>,
                         >,
@@ -280,6 +304,20 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromAsyncImpl", 6usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(TArg1)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "FromAsyncImpl"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "FromAsyncImpl"
                         )
                     })
             });
@@ -337,9 +375,9 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -371,6 +409,7 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             >,
                             crate::System::Threading::Tasks::TaskCreationOptions,
                         ),
+                        (TArg1, TArg2),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Threading::Tasks::Task_1<TResult>,
                         >,
@@ -381,6 +420,20 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromAsyncImpl", 7usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(TArg1, TArg2)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "FromAsyncImpl"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "FromAsyncImpl"
                         )
                     })
             });
@@ -448,9 +501,9 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -484,6 +537,7 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             >,
                             crate::System::Threading::Tasks::TaskCreationOptions,
                         ),
+                        (TArg1, TArg2, TArg3),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Threading::Tasks::Task_1<TResult>,
                         >,
@@ -494,6 +548,20 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromAsyncImpl", 8usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(TArg1, TArg2, TArg3)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "FromAsyncImpl"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "FromAsyncImpl"
                         )
                     })
             });
@@ -537,9 +605,9 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
@@ -559,6 +627,7 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                                 crate::System::Threading::Tasks::TaskScheduler,
                             >,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Threading::Tasks::Task_1<TResult>,
                         >,
@@ -570,7 +639,8 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromAsyncImpl", 5usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Threading::Tasks::Task_1<TResult>,
@@ -624,9 +694,9 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (
                             TInstance,
@@ -650,6 +720,7 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                                 >,
                             >,
                         ),
+                        (TInstance, TArgs),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Threading::Tasks::Task_1<TResult>,
                         >,
@@ -660,6 +731,20 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromAsyncTrim", 4usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(TInstance, TArgs)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}",
+                            "FromAsyncTrim"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "FromAsyncTrim"
                         )
                     })
             });
@@ -694,9 +779,9 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -718,6 +803,7 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                                 quest_hook::libil2cpp::Il2CppObject,
                             >,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Threading::Tasks::Task_1<TResult>,
                         >,
@@ -729,7 +815,8 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromAsync", 3usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Threading::Tasks::Task_1<TResult>,
@@ -765,9 +852,9 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -791,6 +878,7 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                                 quest_hook::libil2cpp::Il2CppObject,
                             >,
                         ),
+                        (TArg1),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Threading::Tasks::Task_1<TResult>,
                         >,
@@ -801,6 +889,19 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromAsync", 4usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(TArg1)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "FromAsync"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "FromAsync"
                         )
                     })
             });
@@ -850,9 +951,9 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -880,6 +981,7 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                                 quest_hook::libil2cpp::Il2CppObject,
                             >,
                         ),
+                        (TArg1, TArg2, TArg3),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Threading::Tasks::Task_1<TResult>,
                         >,
@@ -890,6 +992,19 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "FromAsync", 6usize
+                        )
+                    });
+                __cordl_base_method
+                    .make_generic::<(TArg1, TArg2, TArg3)>()
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "failed to instantiate generic method {}: {e:?}", "FromAsync"
+                        )
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "FromAsync"
                         )
                     })
             });
@@ -910,8 +1025,20 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(), (), (), 0usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
     }
     pub fn New_CancellationToken_TaskCreationOptions_TaskContinuationOptions_TaskScheduler1(
@@ -928,15 +1055,34 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object).invoke_void(
-            ".ctor",
-            (
-                cancellationToken,
-                creationOptions,
-                continuationOptions,
-                scheduler,
-            ),
-        )?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(
+                    crate::System::Threading::CancellationToken,
+                    crate::System::Threading::Tasks::TaskCreationOptions,
+                    crate::System::Threading::Tasks::TaskContinuationOptions,
+                    quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::TaskScheduler>,
+                ), (), (), 4usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () = unsafe {
+            __cordl_ctor.invoke_unchecked(
+                &mut *__cordl_object,
+                (
+                    cancellationToken,
+                    creationOptions,
+                    continuationOptions,
+                    scheduler,
+                ),
+            )?
+        };
         Ok(__cordl_object.into())
     }
     pub fn StartNew(
@@ -962,9 +1108,9 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<
                         (
                             quest_hook::libil2cpp::Gc<
@@ -984,6 +1130,7 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                                 crate::System::Threading::Tasks::TaskScheduler,
                             >,
                         ),
+                        (),
                         quest_hook::libil2cpp::Gc<
                             crate::System::Threading::Tasks::Task_1<TResult>,
                         >,
@@ -995,7 +1142,8 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "StartNew", 5usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Threading::Tasks::Task_1<TResult>,
@@ -1023,17 +1171,19 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -1055,22 +1205,26 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        crate::System::Threading::CancellationToken,
-                        crate::System::Threading::Tasks::TaskCreationOptions,
-                        crate::System::Threading::Tasks::TaskContinuationOptions,
-                        quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::TaskScheduler>,
-                    ), quest_hook::libil2cpp::Void, 4usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            4usize
-                        )
-                    })
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            crate::System::Threading::CancellationToken,
+                            crate::System::Threading::Tasks::TaskCreationOptions,
+                            crate::System::Threading::Tasks::TaskContinuationOptions,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Threading::Tasks::TaskScheduler,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 4usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -1087,14 +1241,19 @@ impl<TResult: quest_hook::libil2cpp::Type> crate::System::Threading::Tasks::Task
     }
 }
 #[cfg(feature = "cordl_class_System+Threading+Tasks+TaskFactory_1")]
-impl<TResult: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::ObjectType
+impl<TResult: quest_hook::libil2cpp::Type> AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::System::Threading::Tasks::TaskFactory_1<TResult>
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_System+Threading+Tasks+TaskFactory_1")]
+impl<TResult: quest_hook::libil2cpp::Type> AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::System::Threading::Tasks::TaskFactory_1<TResult>
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(feature = "cordl_class_System+Threading+Tasks+TaskFactory_1+FromAsyncTrimPromise_1")]
@@ -1133,10 +1292,25 @@ unsafe impl<TResult: quest_hook::libil2cpp::Type, TInstance: quest_hook::libil2c
                 "System.Threading.Tasks",
                 "TaskFactory`1/FromAsyncTrimPromise`1",
             )
-            .unwrap()
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "System.Threading.Tasks", "TaskFactory`1/FromAsyncTrimPromise`1"
+                )
+            })
             .make_generic::<(TResult, TInstance)>()
-            .unwrap()
-            .unwrap()
+            .unwrap_or_else(|e| {
+                panic!(
+                    "failed to instantiate generic class {}.{}: {e:?}",
+                    "System.Threading.Tasks", "TaskFactory`1/FromAsyncTrimPromise`1"
+                )
+            })
+            .unwrap_or_else(|| {
+                panic!(
+                    "generic class instantiation returned no class for {}.{}",
+                    "System.Threading.Tasks", "TaskFactory`1/FromAsyncTrimPromise`1"
+                )
+            })
         })
     }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -1201,28 +1375,32 @@ impl<TResult: quest_hook::libil2cpp::Type, TInstance: quest_hook::libil2cpp::Typ
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        TInstance,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Func_3<
-                                TInstance,
-                                quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
-                                TResult,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            TInstance,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Func_3<
+                                    TInstance,
+                                    quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
+                                    TResult,
+                                >,
                             >,
-                        >,
-                        quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
-                        bool,
-                    ), quest_hook::libil2cpp::Void, 4usize>("Complete")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Complete",
-                            4usize
+                            quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
+                            bool,
+                        ), (), quest_hook::libil2cpp::Void, 4usize>(
+                            "Complete"
                         )
-                    })
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Complete",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
@@ -1247,11 +1425,12 @@ impl<TResult: quest_hook::libil2cpp::Type, TInstance: quest_hook::libil2cpp::Typ
     {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>),
+                        (),
                         quest_hook::libil2cpp::Void,
                         1usize,
                     >("CompleteFromAsyncResult")
@@ -1261,7 +1440,8 @@ impl<TResult: quest_hook::libil2cpp::Type, TInstance: quest_hook::libil2cpp::Typ
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "CompleteFromAsyncResult", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (asyncResult))? };
@@ -1289,8 +1469,29 @@ impl<TResult: quest_hook::libil2cpp::Type, TInstance: quest_hook::libil2cpp::Typ
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (thisRef, endMethod))?;
+        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+            std::sync::OnceLock::new();
+        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
+            <Self as quest_hook::libil2cpp::Type>::class()
+                .find_method::<(
+                    TInstance,
+                    quest_hook::libil2cpp::Gc<
+                        crate::System::Func_3<
+                            TInstance,
+                            quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
+                            TResult,
+                        >,
+                    >,
+                ), (), (), 2usize>(".ctor")
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "no matching constructor found for {}(...) Cause: {e:?}",
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                    )
+                })
+        });
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (thisRef, endMethod))? };
         Ok(__cordl_object.into())
     }
     pub fn _ctor(
@@ -1317,26 +1518,28 @@ impl<TResult: quest_hook::libil2cpp::Type, TInstance: quest_hook::libil2cpp::Typ
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        TInstance,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Func_3<
-                                TInstance,
-                                quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
-                                TResult,
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            TInstance,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Func_3<
+                                    TInstance,
+                                    quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
+                                    TResult,
+                                >,
                             >,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 2usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            2usize
-                        )
-                    })
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
             });
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (thisRef, endMethod))? };
@@ -1345,13 +1548,19 @@ impl<TResult: quest_hook::libil2cpp::Type, TInstance: quest_hook::libil2cpp::Typ
 }
 #[cfg(feature = "cordl_class_System+Threading+Tasks+TaskFactory_1+FromAsyncTrimPromise_1")]
 impl<TResult: quest_hook::libil2cpp::Type, TInstance: quest_hook::libil2cpp::Type>
-    quest_hook::libil2cpp::ObjectType
+    AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::System::Threading::Tasks::TaskFactory_1_FromAsyncTrimPromise_1<TResult, TInstance>
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_System+Threading+Tasks+TaskFactory_1+FromAsyncTrimPromise_1")]
+impl<TResult: quest_hook::libil2cpp::Type, TInstance: quest_hook::libil2cpp::Type>
+    AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::System::Threading::Tasks::TaskFactory_1_FromAsyncTrimPromise_1<TResult, TInstance>
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

@@ -10,6 +10,14 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::BeatmapTypeC
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "BeatmapTypeConverters";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("", "BeatmapTypeConverters")
+                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "BeatmapTypeConverters"))
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -44,11 +52,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::BasicBeatmapEventType> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataCommon::BeatmapEventType),
+                        (),
                         crate::GlobalNamespace::BasicBeatmapEventType,
                         1usize,
                     >("ConvertBasicBeatmapEventType")
@@ -58,7 +67,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertBasicBeatmapEventType", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::BasicBeatmapEventType =
             unsafe { cordl_method_info.invoke_unchecked((), (beatmapEventType))? };
@@ -71,11 +81,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     > {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataCommon::DistributionParamType),
+                        (),
                         crate::GlobalNamespace::BeatmapEventDataBox_DistributionParamType,
                         1usize,
                     >("ConvertDistributionParamType")
@@ -85,7 +96,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertDistributionParamType", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::BeatmapEventDataBox_DistributionParamType =
             unsafe { cordl_method_info.invoke_unchecked((), (distributionParamType))? };
@@ -96,11 +108,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::EaseType> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataCommon::EaseType),
+                        (),
                         crate::GlobalNamespace::EaseType,
                         1usize,
                     >("ConvertEaseType")
@@ -110,7 +123,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertEaseType", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::EaseType =
             unsafe { cordl_method_info.invoke_unchecked((), (easeType))? };
@@ -121,11 +135,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::EnvironmentColorType> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataCommon::EnvironmentColorType),
+                        (),
                         crate::GlobalNamespace::EnvironmentColorType,
                         1usize,
                     >("ConvertEnvironmentColorType")
@@ -135,7 +150,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertEnvironmentColorType", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::EnvironmentColorType =
             unsafe { cordl_method_info.invoke_unchecked((), (environmentColorType))? };
@@ -146,11 +162,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::LightAxis> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataCommon::Axis),
+                        (),
                         crate::GlobalNamespace::LightAxis,
                         1usize,
                     >("ConvertLightAxis")
@@ -160,7 +177,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertLightAxis", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::LightAxis =
             unsafe { cordl_method_info.invoke_unchecked((), (axis))? };
@@ -171,11 +189,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::LightRotationDirection> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataCommon::RotationDirection),
+                        (),
                         crate::GlobalNamespace::LightRotationDirection,
                         1usize,
                     >("ConvertLightRotationDirection")
@@ -185,7 +204,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertLightRotationDirection", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::LightRotationDirection =
             unsafe { cordl_method_info.invoke_unchecked((), (rotationDirection))? };
@@ -196,11 +216,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::ColorType> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataVersion2_6_0AndEarlier::ColorType),
+                        (),
                         crate::GlobalNamespace::ColorType,
                         1usize,
                     >("ConvertNoteColorType")
@@ -210,7 +231,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertNoteColorType", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::ColorType =
             unsafe { cordl_method_info.invoke_unchecked((), (noteType))? };
@@ -221,11 +243,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::ColorType> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataCommon::NoteColorType),
+                        (),
                         crate::GlobalNamespace::ColorType,
                         1usize,
                     >("ConvertNoteColorType")
@@ -235,7 +258,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertNoteColorType", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::ColorType =
             unsafe { cordl_method_info.invoke_unchecked((), (noteType))? };
@@ -246,11 +270,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::NoteCutDirection> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataCommon::NoteCutDirection),
+                        (),
                         crate::GlobalNamespace::NoteCutDirection,
                         1usize,
                     >("ConvertNoteCutDirection")
@@ -260,7 +285,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertNoteCutDirection", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::NoteCutDirection =
             unsafe { cordl_method_info.invoke_unchecked((), (noteCutDirection))? };
@@ -271,11 +297,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::NoteLineLayer> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataCommon::NoteLineLayer),
+                        (),
                         crate::GlobalNamespace::NoteLineLayer,
                         1usize,
                     >("ConvertNoteLineLayer")
@@ -285,7 +312,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertNoteLineLayer", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::NoteLineLayer =
             unsafe { cordl_method_info.invoke_unchecked((), (layer))? };
@@ -296,20 +324,23 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::NoteLineLayer> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(i32), crate::GlobalNamespace::NoteLineLayer, 1usize>(
-                        "ConvertNoteLineLayer",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (i32),
+                        (),
+                        crate::GlobalNamespace::NoteLineLayer,
+                        1usize,
+                    >("ConvertNoteLineLayer")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ConvertNoteLineLayer",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ConvertNoteLineLayer", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::NoteLineLayer =
             unsafe { cordl_method_info.invoke_unchecked((), (layer))? };
@@ -320,20 +351,23 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::NoteLineLayer> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(i32), crate::GlobalNamespace::NoteLineLayer, 1usize>(
-                        "ConvertObstacleLineLayer",
-                    )
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_static_method::<
+                        (i32),
+                        (),
+                        crate::GlobalNamespace::NoteLineLayer,
+                        1usize,
+                    >("ConvertObstacleLineLayer")
                     .unwrap_or_else(|e| {
                         panic!(
                             "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ConvertObstacleLineLayer",
-                            1usize
+                            < Self as quest_hook::libil2cpp::Type > ::class(),
+                            "ConvertObstacleLineLayer", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::NoteLineLayer =
             unsafe { cordl_method_info.invoke_unchecked((), (layer))? };
@@ -344,11 +378,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OffsetDirection> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataCommon::OffsetDirection),
+                        (),
                         crate::GlobalNamespace::OffsetDirection,
                         1usize,
                     >("ConvertOffsetDirection")
@@ -358,7 +393,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertOffsetDirection", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::OffsetDirection =
             unsafe { cordl_method_info.invoke_unchecked((), (offsetDirection))? };
@@ -369,11 +405,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::SliderData_Type> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataVersion3::SliderType),
+                        (),
                         crate::GlobalNamespace::SliderData_Type,
                         1usize,
                     >("ConvertSliderDataType")
@@ -383,7 +420,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertSliderDataType", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::SliderData_Type =
             unsafe { cordl_method_info.invoke_unchecked((), (sliderType))? };
@@ -394,11 +432,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::SliderMidAnchorMode> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataCommon::SliderMidAnchorMode),
+                        (),
                         crate::GlobalNamespace::SliderMidAnchorMode,
                         1usize,
                     >("ConvertSliderMidAnchorMode")
@@ -408,7 +447,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertSliderMidAnchorMode", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::SliderMidAnchorMode =
             unsafe { cordl_method_info.invoke_unchecked((), (sliderMidAnchorMode))? };
@@ -419,11 +459,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::EaseType> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataVersion3::TransitionType),
+                        (),
                         crate::GlobalNamespace::EaseType,
                         1usize,
                     >("ConvertTransitionTypeToEaseType")
@@ -433,7 +474,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertTransitionTypeToEaseType", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: crate::GlobalNamespace::EaseType =
             unsafe { cordl_method_info.invoke_unchecked((), (transitionType))? };
@@ -444,11 +486,12 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     ) -> quest_hook::libil2cpp::Result<bool> {
         static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
             std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
+            .get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                     .find_static_method::<
                         (crate::BeatmapSaveDataVersion3::TransitionType),
+                        (),
                         bool,
                         1usize,
                     >("ConvertTransitionTypeToExtension")
@@ -458,7 +501,8 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
                             < Self as quest_hook::libil2cpp::Type > ::class(),
                             "ConvertTransitionTypeToExtension", 1usize
                         )
-                    })
+                    });
+                __cordl_base_method
             });
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked((), (transitionType))? };
@@ -466,11 +510,14 @@ impl crate::GlobalNamespace::BeatmapTypeConverters {
     }
 }
 #[cfg(feature = "cordl_class_BeatmapTypeConverters")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::BeatmapTypeConverters {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::BeatmapTypeConverters {
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_BeatmapTypeConverters")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::BeatmapTypeConverters {
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

@@ -64,6 +64,9 @@ pub use DebugUIHandlerPersistentCanvas_mod::*;
 // class DebugUIHandlerProgressBar_mod; export all
 mod DebugUIHandlerProgressBar_mod;
 pub use DebugUIHandlerProgressBar_mod::*;
+// class DebugUIHandlerRenderingLayerField_mod; export all
+mod DebugUIHandlerRenderingLayerField_mod;
+pub use DebugUIHandlerRenderingLayerField_mod::*;
 // class DebugUIHandlerRow_mod; export all
 mod DebugUIHandlerRow_mod;
 pub use DebugUIHandlerRow_mod::*;

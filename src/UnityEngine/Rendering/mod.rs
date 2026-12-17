@@ -25,12 +25,12 @@ pub use AdvancedUpscalers_mod::*;
 // class AllocateBinsPerBatch_mod; export all
 mod AllocateBinsPerBatch_mod;
 pub use AllocateBinsPerBatch_mod::*;
-// class AllocateOrGetLODGroupDataInstancesJob_mod; export all
-mod AllocateOrGetLODGroupDataInstancesJob_mod;
-pub use AllocateOrGetLODGroupDataInstancesJob_mod::*;
 // class AmbientMode_mod; export all
 mod AmbientMode_mod;
 pub use AmbientMode_mod::*;
+// class AnimateCrossFadeJob_mod; export all
+mod AnimateCrossFadeJob_mod;
+pub use AnimateCrossFadeJob_mod::*;
 // class AnimationCurveParameter_mod; export all
 mod AnimationCurveParameter_mod;
 pub use AnimationCurveParameter_mod::*;
@@ -196,6 +196,9 @@ pub use CPUDrawInstanceData_mod::*;
 // class CPUInstanceData_mod; export all
 mod CPUInstanceData_mod;
 pub use CPUInstanceData_mod::*;
+// class CPUPerCameraInstanceData_mod; export all
+mod CPUPerCameraInstanceData_mod;
+pub use CPUPerCameraInstanceData_mod::*;
 // class CPUSharedInstanceData_mod; export all
 mod CPUSharedInstanceData_mod;
 pub use CPUSharedInstanceData_mod::*;
@@ -313,9 +316,6 @@ pub use CoreUnsafeUtils_mod::*;
 // class CoreUtils_mod; export all
 mod CoreUtils_mod;
 pub use CoreUtils_mod::*;
-// class CreateDrawBatchesJob_mod; export all
-mod CreateDrawBatchesJob_mod;
-pub use CreateDrawBatchesJob_mod::*;
 // class CubemapParameter_mod; export all
 mod CubemapParameter_mod;
 pub use CubemapParameter_mod::*;
@@ -418,6 +418,9 @@ pub use DefaultReflectionMode_mod::*;
 // class DefaultShaderType_mod; export all
 mod DefaultShaderType_mod;
 pub use DefaultShaderType_mod::*;
+// class DelegateHashCodeUtils_mod; export all
+mod DelegateHashCodeUtils_mod;
+pub use DelegateHashCodeUtils_mod::*;
 // class DelegateUtility_mod; export all
 mod DelegateUtility_mod;
 pub use DelegateUtility_mod::*;
@@ -520,9 +523,12 @@ pub use FindDrawInstancesJob_mod::*;
 // class FindMaterialDrawInstancesJob_mod; export all
 mod FindMaterialDrawInstancesJob_mod;
 pub use FindMaterialDrawInstancesJob_mod::*;
-// class FindNonRegisteredInstancesJob_1_mod; export all
-mod FindNonRegisteredInstancesJob_1_mod;
-pub use FindNonRegisteredInstancesJob_1_mod::*;
+// class FindNonRegisteredMaterialsJob_mod; export all
+mod FindNonRegisteredMaterialsJob_mod;
+pub use FindNonRegisteredMaterialsJob_mod::*;
+// class FindNonRegisteredMeshesJob_mod; export all
+mod FindNonRegisteredMeshesJob_mod;
+pub use FindNonRegisteredMeshesJob_mod::*;
 // class FloatParameter_mod; export all
 mod FloatParameter_mod;
 pub use FloatParameter_mod::*;
@@ -547,9 +553,6 @@ pub use FrameTimeSample_mod::*;
 // class FreeCamera_mod; export all
 mod FreeCamera_mod;
 pub use FreeCamera_mod::*;
-// class FreeLODGroupDataJob_mod; export all
-mod FreeLODGroupDataJob_mod;
-pub use FreeLODGroupDataJob_mod::*;
 // class FrustumPlaneCuller_mod; export all
 mod FrustumPlaneCuller_mod;
 pub use FrustumPlaneCuller_mod::*;
@@ -571,6 +574,9 @@ pub use GPUDrivenLODGroupDataNative_mod::*;
 // class GPUDrivenLODGroupData_mod; export all
 mod GPUDrivenLODGroupData_mod;
 pub use GPUDrivenLODGroupData_mod::*;
+// class GPUDrivenMeshLodInfo_mod; export all
+mod GPUDrivenMeshLodInfo_mod;
+pub use GPUDrivenMeshLodInfo_mod::*;
 // class GPUDrivenPackedMaterialData_mod; export all
 mod GPUDrivenPackedMaterialData_mod;
 pub use GPUDrivenPackedMaterialData_mod::*;
@@ -595,6 +601,9 @@ pub use GPUDrivenRendererGroupDataNative_mod::*;
 // class GPUDrivenRendererGroupData_mod; export all
 mod GPUDrivenRendererGroupData_mod;
 pub use GPUDrivenRendererGroupData_mod::*;
+// class GPUDrivenRendererMeshLodData_mod; export all
+mod GPUDrivenRendererMeshLodData_mod;
+pub use GPUDrivenRendererMeshLodData_mod::*;
 // class GPUInstanceComponentDesc_mod; export all
 mod GPUInstanceComponentDesc_mod;
 pub use GPUInstanceComponentDesc_mod::*;
@@ -619,6 +628,9 @@ pub use GPUPrefixSum_mod::*;
 // class GPUResidentBatcher_mod; export all
 mod GPUResidentBatcher_mod;
 pub use GPUResidentBatcher_mod::*;
+// class GPUResidentDrawerBurst_mod; export all
+mod GPUResidentDrawerBurst_mod;
+pub use GPUResidentDrawerBurst_mod::*;
 // class GPUResidentDrawerMode_mod; export all
 mod GPUResidentDrawerMode_mod;
 pub use GPUResidentDrawerMode_mod::*;
@@ -829,6 +841,9 @@ pub use InstanceAllocators_mod::*;
 // class InstanceComponentGroup_mod; export all
 mod InstanceComponentGroup_mod;
 pub use InstanceComponentGroup_mod::*;
+// class InstanceCullerBurst_mod; export all
+mod InstanceCullerBurst_mod;
+pub use InstanceCullerBurst_mod::*;
 // class InstanceCullerSplitDebugArray_mod; export all
 mod InstanceCullerSplitDebugArray_mod;
 pub use InstanceCullerSplitDebugArray_mod::*;
@@ -841,12 +856,18 @@ pub use InstanceCullerViewStats_mod::*;
 // class InstanceCuller_mod; export all
 mod InstanceCuller_mod;
 pub use InstanceCuller_mod::*;
+// class InstanceCullingBatcherBurst_mod; export all
+mod InstanceCullingBatcherBurst_mod;
+pub use InstanceCullingBatcherBurst_mod::*;
 // class InstanceCullingBatcherDesc_mod; export all
 mod InstanceCullingBatcherDesc_mod;
 pub use InstanceCullingBatcherDesc_mod::*;
 // class InstanceCullingBatcher_mod; export all
 mod InstanceCullingBatcher_mod;
 pub use InstanceCullingBatcher_mod::*;
+// class InstanceDataSystemBurst_mod; export all
+mod InstanceDataSystemBurst_mod;
+pub use InstanceDataSystemBurst_mod::*;
 // class InstanceDataSystem_mod; export all
 mod InstanceDataSystem_mod;
 pub use InstanceDataSystem_mod::*;
@@ -895,18 +916,21 @@ pub use KeyframeUtility_mod::*;
 // class LODGroupCullingData_mod; export all
 mod LODGroupCullingData_mod;
 pub use LODGroupCullingData_mod::*;
+// class LODGroupDataPoolBurst_mod; export all
+mod LODGroupDataPoolBurst_mod;
+pub use LODGroupDataPoolBurst_mod::*;
 // class LODGroupDataPool_mod; export all
 mod LODGroupDataPool_mod;
 pub use LODGroupDataPool_mod::*;
 // class LODGroupData_mod; export all
 mod LODGroupData_mod;
 pub use LODGroupData_mod::*;
-// class LODGroupRenderingUtils_mod; export all
-mod LODGroupRenderingUtils_mod;
-pub use LODGroupRenderingUtils_mod::*;
 // class LODParameters_mod; export all
 mod LODParameters_mod;
 pub use LODParameters_mod::*;
+// class LODRenderingUtils_mod; export all
+mod LODRenderingUtils_mod;
+pub use LODRenderingUtils_mod::*;
 // class LayerMaskParameter_mod; export all
 mod LayerMaskParameter_mod;
 pub use LayerMaskParameter_mod::*;
@@ -940,6 +964,9 @@ pub use LightUnitUtils_mod::*;
 // class LightUnit_mod; export all
 mod LightUnit_mod;
 pub use LightUnit_mod::*;
+// class LightmapSamplingSettings_mod; export all
+mod LightmapSamplingSettings_mod;
+pub use LightmapSamplingSettings_mod::*;
 // class Line_mod; export all
 mod Line_mod;
 pub use Line_mod::*;
@@ -1167,6 +1194,9 @@ pub use PerformDynamicRes_mod::*;
 // class PerformanceBottleneck_mod; export all
 mod PerformanceBottleneck_mod;
 pub use PerformanceBottleneck_mod::*;
+// class PipelineHelpURLAttribute_mod; export all
+mod PipelineHelpURLAttribute_mod;
+pub use PipelineHelpURLAttribute_mod::*;
 // class PowerOfTwoTextureAtlas_mod; export all
 mod PowerOfTwoTextureAtlas_mod;
 pub use PowerOfTwoTextureAtlas_mod::*;
@@ -1212,6 +1242,9 @@ pub use ProbeVolumeBakingProcessSettings_mod::*;
 // class ProbeVolumeBakingResources_mod; export all
 mod ProbeVolumeBakingResources_mod;
 pub use ProbeVolumeBakingResources_mod::*;
+// class ProbeVolumeBakingSetWeakReference_mod; export all
+mod ProbeVolumeBakingSetWeakReference_mod;
+pub use ProbeVolumeBakingSetWeakReference_mod::*;
 // class ProbeVolumeBakingSet_mod; export all
 mod ProbeVolumeBakingSet_mod;
 pub use ProbeVolumeBakingSet_mod::*;
@@ -1263,6 +1296,9 @@ pub use ProbeVolumeSystemParameters_mod::*;
 // class ProbeVolumeTextureMemoryBudget_mod; export all
 mod ProbeVolumeTextureMemoryBudget_mod;
 pub use ProbeVolumeTextureMemoryBudget_mod::*;
+// class ProbeVolumeUtil_mod; export all
+mod ProbeVolumeUtil_mod;
+pub use ProbeVolumeUtil_mod::*;
 // class ProbeVolume_mod; export all
 mod ProbeVolume_mod;
 pub use ProbeVolume_mod::*;
@@ -1299,6 +1335,8 @@ pub use RTHandle_mod::*;
 // class RTHandles_mod; export all
 mod RTHandles_mod;
 pub use RTHandles_mod::*;
+// namespace RadeonRays;
+pub mod RadeonRays;
 // class RangeKey_mod; export all
 mod RangeKey_mod;
 pub use RangeKey_mod::*;
@@ -1314,9 +1352,18 @@ pub use RayTracingAccelerationStructureBuildFlags_mod::*;
 // class RayTracingAccelerationStructure_mod; export all
 mod RayTracingAccelerationStructure_mod;
 pub use RayTracingAccelerationStructure_mod::*;
+// class RayTracingMeshInstanceConfig_mod; export all
+mod RayTracingMeshInstanceConfig_mod;
+pub use RayTracingMeshInstanceConfig_mod::*;
+// class RayTracingShaderHelpURLAttribute_mod; export all
+mod RayTracingShaderHelpURLAttribute_mod;
+pub use RayTracingShaderHelpURLAttribute_mod::*;
 // class RayTracingShader_mod; export all
 mod RayTracingShader_mod;
 pub use RayTracingShader_mod::*;
+// class RayTracingSubMeshFlags_mod; export all
+mod RayTracingSubMeshFlags_mod;
+pub use RayTracingSubMeshFlags_mod::*;
 // class ReceiverPlanes_mod; export all
 mod ReceiverPlanes_mod;
 pub use ReceiverPlanes_mod::*;
@@ -1347,18 +1394,18 @@ pub use ReflectionProbeType_mod::*;
 // class ReflectionProbeUsage_mod; export all
 mod ReflectionProbeUsage_mod;
 pub use ReflectionProbeUsage_mod::*;
-// class RegisterNewInstancesJob_1_mod; export all
-mod RegisterNewInstancesJob_1_mod;
-pub use RegisterNewInstancesJob_1_mod::*;
+// class RegisterNewMaterialsJob_mod; export all
+mod RegisterNewMaterialsJob_mod;
+pub use RegisterNewMaterialsJob_mod::*;
+// class RegisterNewMeshesJob_mod; export all
+mod RegisterNewMeshesJob_mod;
+pub use RegisterNewMeshesJob_mod::*;
 // class ReloadAttribute_mod; export all
 mod ReloadAttribute_mod;
 pub use ReloadAttribute_mod::*;
 // class ReloadGroupAttribute_mod; export all
 mod ReloadGroupAttribute_mod;
 pub use ReloadGroupAttribute_mod::*;
-// class RemoveDrawInstanceIndicesJob_mod; export all
-mod RemoveDrawInstanceIndicesJob_mod;
-pub use RemoveDrawInstanceIndicesJob_mod::*;
 // class RemoveRangeExtensions_mod; export all
 mod RemoveRangeExtensions_mod;
 pub use RemoveRangeExtensions_mod::*;
@@ -1456,15 +1503,24 @@ pub use RenderersBatchersContext_mod::*;
 // class RenderersParameters_mod; export all
 mod RenderersParameters_mod;
 pub use RenderersParameters_mod::*;
+// class RenderingDebuggerRuntimeResources_mod; export all
+mod RenderingDebuggerRuntimeResources_mod;
+pub use RenderingDebuggerRuntimeResources_mod::*;
 // class RenderingLayerMaskParameter_mod; export all
 mod RenderingLayerMaskParameter_mod;
 pub use RenderingLayerMaskParameter_mod::*;
 // class RenderingThreadingMode_mod; export all
 mod RenderingThreadingMode_mod;
 pub use RenderingThreadingMode_mod::*;
+// class ResourceFormattedPathsAttribute_mod; export all
+mod ResourceFormattedPathsAttribute_mod;
+pub use ResourceFormattedPathsAttribute_mod::*;
 // class ResourcePathAttribute_mod; export all
 mod ResourcePathAttribute_mod;
 pub use ResourcePathAttribute_mod::*;
+// class ResourcePathsAttribute_mod; export all
+mod ResourcePathsAttribute_mod;
+pub use ResourcePathsAttribute_mod::*;
 // class ResourcePathsBaseAttribute_mod; export all
 mod ResourcePathsBaseAttribute_mod;
 pub use ResourcePathsBaseAttribute_mod::*;
@@ -1489,6 +1545,8 @@ pub use SRPLensFlareType_mod::*;
 // class STP_mod; export all
 mod STP_mod;
 pub use STP_mod::*;
+// namespace Sampling;
+pub mod Sampling;
 // class ScaleFunc_mod; export all
 mod ScaleFunc_mod;
 pub use ScaleFunc_mod::*;
@@ -1558,6 +1616,21 @@ pub use ShaderVariablesProbeVolumes_mod::*;
 // class ShaderVariantLogLevel_mod; export all
 mod ShaderVariantLogLevel_mod;
 pub use ShaderVariantLogLevel_mod::*;
+// class ShadingRateCombinerStage_mod; export all
+mod ShadingRateCombinerStage_mod;
+pub use ShadingRateCombinerStage_mod::*;
+// class ShadingRateCombiner_mod; export all
+mod ShadingRateCombiner_mod;
+pub use ShadingRateCombiner_mod::*;
+// class ShadingRateFragmentSize_mod; export all
+mod ShadingRateFragmentSize_mod;
+pub use ShadingRateFragmentSize_mod::*;
+// class ShadingRateImage_mod; export all
+mod ShadingRateImage_mod;
+pub use ShadingRateImage_mod::*;
+// class ShadingRateInfo_mod; export all
+mod ShadingRateInfo_mod;
+pub use ShadingRateInfo_mod::*;
 // class ShadowCastersCullingInfos_mod; export all
 mod ShadowCastersCullingInfos_mod;
 pub use ShadowCastersCullingInfos_mod::*;
@@ -1582,9 +1655,9 @@ pub use SilhouettePlaneCache_mod::*;
 // class SinglePassStereoMode_mod; export all
 mod SinglePassStereoMode_mod;
 pub use SinglePassStereoMode_mod::*;
-// class SmallIntegerArray_mod; export all
-mod SmallIntegerArray_mod;
-pub use SmallIntegerArray_mod::*;
+// class SmallEntityIdArray_mod; export all
+mod SmallEntityIdArray_mod;
+pub use SmallEntityIdArray_mod::*;
 // class SortingCriteria_mod; export all
 mod SortingCriteria_mod;
 pub use SortingCriteria_mod::*;
@@ -1648,12 +1721,12 @@ pub use SurfaceDataAttributes_mod::*;
 // class SwapCollectionExtensions_mod; export all
 mod SwapCollectionExtensions_mod;
 pub use SwapCollectionExtensions_mod::*;
+// class SweepLineRectUtils_mod; export all
+mod SweepLineRectUtils_mod;
+pub use SweepLineRectUtils_mod::*;
 // class SynchronisationStageFlags_mod; export all
 mod SynchronisationStageFlags_mod;
 pub use SynchronisationStageFlags_mod::*;
-// class SynchronisationStage_mod; export all
-mod SynchronisationStage_mod;
-pub use SynchronisationStage_mod::*;
 // class TProfilingSampler_1_mod; export all
 mod TProfilingSampler_1_mod;
 pub use TProfilingSampler_1_mod::*;
@@ -1701,6 +1774,11 @@ pub mod UI;
 // class UISubset_mod; export all
 mod UISubset_mod;
 pub use UISubset_mod::*;
+// class URPReflectionProbeSettings_mod; export all
+mod URPReflectionProbeSettings_mod;
+pub use URPReflectionProbeSettings_mod::*;
+// namespace UnifiedRayTracing;
+pub mod UnifiedRayTracing;
 // namespace Universal;
 pub mod Universal;
 // class UnsafeCommandBuffer_mod; export all
@@ -1787,6 +1865,21 @@ pub use VolumeStack_mod::*;
 // class Volume_mod; export all
 mod Volume_mod;
 pub use Volume_mod::*;
+// class VrsLut_mod; export all
+mod VrsLut_mod;
+pub use VrsLut_mod::*;
+// class VrsRenderPipelineRuntimeResources_mod; export all
+mod VrsRenderPipelineRuntimeResources_mod;
+pub use VrsRenderPipelineRuntimeResources_mod::*;
+// class VrsResources_mod; export all
+mod VrsResources_mod;
+pub use VrsResources_mod::*;
+// class VrsShaders_mod; export all
+mod VrsShaders_mod;
+pub use VrsShaders_mod::*;
+// class Vrs_mod; export all
+mod Vrs_mod;
+pub use Vrs_mod::*;
 // class Watermark_mod; export all
 mod Watermark_mod;
 pub use Watermark_mod::*;

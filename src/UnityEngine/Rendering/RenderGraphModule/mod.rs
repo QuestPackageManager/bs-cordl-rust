@@ -25,9 +25,15 @@ pub use ComputeGraphContext_mod::*;
 // class ComputeRenderGraphPass_1_mod; export all
 mod ComputeRenderGraphPass_1_mod;
 pub use ComputeRenderGraphPass_1_mod::*;
+// class DebugMessageHandler_mod; export all
+mod DebugMessageHandler_mod;
+pub use DebugMessageHandler_mod::*;
 // class DepthAccess_mod; export all
 mod DepthAccess_mod;
 pub use DepthAccess_mod::*;
+// class ExtendedFeatureFlags_mod; export all
+mod ExtendedFeatureFlags_mod;
+pub use ExtendedFeatureFlags_mod::*;
 // class FastMemoryDesc_mod; export all
 mod FastMemoryDesc_mod;
 pub use FastMemoryDesc_mod::*;
@@ -43,6 +49,9 @@ pub use IDerivedRendergraphContext_mod::*;
 // class IRasterRenderGraphBuilder_mod; export all
 mod IRasterRenderGraphBuilder_mod;
 pub use IRasterRenderGraphBuilder_mod::*;
+// class IRenderAttachmentRenderGraphBuilder_mod; export all
+mod IRenderAttachmentRenderGraphBuilder_mod;
+pub use IRenderAttachmentRenderGraphBuilder_mod::*;
 // class IRenderGraphEnabledRenderPipeline_mod; export all
 mod IRenderGraphEnabledRenderPipeline_mod;
 pub use IRenderGraphEnabledRenderPipeline_mod::*;
@@ -66,6 +75,9 @@ mod InternalRenderGraphContext_mod;
 pub use InternalRenderGraphContext_mod::*;
 // namespace NativeRenderPassCompiler;
 pub mod NativeRenderPassCompiler;
+// class PooledResourceEntry_1_mod; export all
+mod PooledResourceEntry_1_mod;
+pub use PooledResourceEntry_1_mod::*;
 // class RasterGraphContext_mod; export all
 mod RasterGraphContext_mod;
 pub use RasterGraphContext_mod::*;
@@ -93,6 +105,9 @@ pub use RenderGraphContext_mod::*;
 // class RenderGraphDebugParams_mod; export all
 mod RenderGraphDebugParams_mod;
 pub use RenderGraphDebugParams_mod::*;
+// class RenderGraphDebugSession_mod; export all
+mod RenderGraphDebugSession_mod;
+pub use RenderGraphDebugSession_mod::*;
 // class RenderGraphDefaultResources_mod; export all
 mod RenderGraphDefaultResources_mod;
 pub use RenderGraphDefaultResources_mod::*;
@@ -135,12 +150,18 @@ pub use RenderGraphResourceType_mod::*;
 // class RenderGraphResource_2_mod; export all
 mod RenderGraphResource_2_mod;
 pub use RenderGraphResource_2_mod::*;
+// class RenderGraphState_mod; export all
+mod RenderGraphState_mod;
+pub use RenderGraphState_mod::*;
 // class RenderGraph_mod; export all
 mod RenderGraph_mod;
 pub use RenderGraph_mod::*;
 // class RenderTargetInfo_mod; export all
 mod RenderTargetInfo_mod;
 pub use RenderTargetInfo_mod::*;
+// class RenderTextureUVOriginStrategy_mod; export all
+mod RenderTextureUVOriginStrategy_mod;
+pub use RenderTextureUVOriginStrategy_mod::*;
 // class RendererListHandleType_mod; export all
 mod RendererListHandleType_mod;
 pub use RendererListHandleType_mod::*;
@@ -174,6 +195,12 @@ pub use TextureResource_mod::*;
 // class TextureSizeMode_mod; export all
 mod TextureSizeMode_mod;
 pub use TextureSizeMode_mod::*;
+// class TextureUVOriginSelection_mod; export all
+mod TextureUVOriginSelection_mod;
+pub use TextureUVOriginSelection_mod::*;
+// class TextureUVOrigin_mod; export all
+mod TextureUVOrigin_mod;
+pub use TextureUVOrigin_mod::*;
 // class UnsafeGraphContext_mod; export all
 mod UnsafeGraphContext_mod;
 pub use UnsafeGraphContext_mod::*;
