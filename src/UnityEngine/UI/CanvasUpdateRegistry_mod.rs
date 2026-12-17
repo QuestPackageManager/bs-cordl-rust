@@ -73,9 +73,9 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
     pub fn CleanInvalidItems(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -91,7 +91,8 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -99,28 +100,30 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
     pub fn DisableCanvasElementForRebuild(
         element: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::ICanvasElement,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("DisableCanvasElementForRebuild")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "DisableCanvasElementForRebuild", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::ICanvasElement,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("DisableCanvasElementForRebuild")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "DisableCanvasElementForRebuild", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (element))? };
         Ok(__cordl_ret.into())
@@ -129,28 +132,30 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
         &mut self,
         element: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::ICanvasElement,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("InternalDisableCanvasElementForGraphicRebuild")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "InternalDisableCanvasElementForGraphicRebuild", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::ICanvasElement,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("InternalDisableCanvasElementForGraphicRebuild")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "InternalDisableCanvasElementForGraphicRebuild", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (element))? };
         Ok(__cordl_ret.into())
@@ -159,28 +164,30 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
         &mut self,
         element: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::ICanvasElement,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("InternalDisableCanvasElementForLayoutRebuild")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "InternalDisableCanvasElementForLayoutRebuild", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::ICanvasElement,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("InternalDisableCanvasElementForLayoutRebuild")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "InternalDisableCanvasElementForLayoutRebuild", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (element))? };
         Ok(__cordl_ret.into())
@@ -189,28 +196,30 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
         &mut self,
         element: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::ICanvasElement,
-                        >),
-                        (),
-                        bool,
-                        1usize,
-                    >("InternalRegisterCanvasElementForGraphicRebuild")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "InternalRegisterCanvasElementForGraphicRebuild", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::ICanvasElement,
+                            >),
+                            (),
+                            bool,
+                            1usize,
+                        >("InternalRegisterCanvasElementForGraphicRebuild")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "InternalRegisterCanvasElementForGraphicRebuild", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (element))? };
         Ok(__cordl_ret.into())
     }
@@ -218,28 +227,30 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
         &mut self,
         element: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::ICanvasElement,
-                        >),
-                        (),
-                        bool,
-                        1usize,
-                    >("InternalRegisterCanvasElementForLayoutRebuild")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "InternalRegisterCanvasElementForLayoutRebuild", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::ICanvasElement,
+                            >),
+                            (),
+                            bool,
+                            1usize,
+                        >("InternalRegisterCanvasElementForLayoutRebuild")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "InternalRegisterCanvasElementForLayoutRebuild", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (element))? };
         Ok(__cordl_ret.into())
     }
@@ -247,28 +258,30 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
         &mut self,
         element: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::ICanvasElement,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("InternalUnRegisterCanvasElementForGraphicRebuild")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "InternalUnRegisterCanvasElementForGraphicRebuild", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::ICanvasElement,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("InternalUnRegisterCanvasElementForGraphicRebuild")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "InternalUnRegisterCanvasElementForGraphicRebuild", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (element))? };
         Ok(__cordl_ret.into())
@@ -277,36 +290,38 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
         &mut self,
         element: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::ICanvasElement,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("InternalUnRegisterCanvasElementForLayoutRebuild")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "InternalUnRegisterCanvasElementForLayoutRebuild", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::ICanvasElement,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("InternalUnRegisterCanvasElementForLayoutRebuild")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "InternalUnRegisterCanvasElementForLayoutRebuild", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (element))? };
         Ok(__cordl_ret.into())
     }
     pub fn IsRebuildingGraphics() -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -320,14 +335,15 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
     }
     pub fn IsRebuildingLayout() -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -341,25 +357,28 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
     }
     pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
@@ -368,61 +387,65 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
         &mut self,
         element: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::ICanvasElement,
-                        >),
-                        (),
-                        bool,
-                        1usize,
-                    >("ObjectValidForUpdate")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ObjectValidForUpdate", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::ICanvasElement,
+                            >),
+                            (),
+                            bool,
+                            1usize,
+                        >("ObjectValidForUpdate")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ObjectValidForUpdate", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (element))? };
         Ok(__cordl_ret.into())
     }
     pub fn ParentCount(
         child: quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>),
-                        (),
-                        i32,
-                        1usize,
-                    >("ParentCount")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ParentCount", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<crate::UnityEngine::Transform>),
+                            (),
+                            i32,
+                            1usize,
+                        >("ParentCount")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ParentCount", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (child))? };
         Ok(__cordl_ret.into())
     }
     pub fn PerformUpdate(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -436,7 +459,8 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -444,28 +468,30 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
     pub fn RegisterCanvasElementForGraphicRebuild(
         element: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::ICanvasElement,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("RegisterCanvasElementForGraphicRebuild")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "RegisterCanvasElementForGraphicRebuild", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::ICanvasElement,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("RegisterCanvasElementForGraphicRebuild")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "RegisterCanvasElementForGraphicRebuild", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (element))? };
         Ok(__cordl_ret.into())
@@ -473,28 +499,30 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
     pub fn RegisterCanvasElementForLayoutRebuild(
         element: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::ICanvasElement,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("RegisterCanvasElementForLayoutRebuild")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "RegisterCanvasElementForLayoutRebuild", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::ICanvasElement,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("RegisterCanvasElementForLayoutRebuild")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "RegisterCanvasElementForLayoutRebuild", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (element))? };
         Ok(__cordl_ret.into())
@@ -503,9 +531,9 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
         x: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
         y: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -522,99 +550,106 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (x, y))? };
         Ok(__cordl_ret.into())
     }
     pub fn TryRegisterCanvasElementForGraphicRebuild(
         element: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::ICanvasElement,
-                        >),
-                        (),
-                        bool,
-                        1usize,
-                    >("TryRegisterCanvasElementForGraphicRebuild")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "TryRegisterCanvasElementForGraphicRebuild", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::ICanvasElement,
+                            >),
+                            (),
+                            bool,
+                            1usize,
+                        >("TryRegisterCanvasElementForGraphicRebuild")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "TryRegisterCanvasElementForGraphicRebuild", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (element))? };
         Ok(__cordl_ret.into())
     }
     pub fn TryRegisterCanvasElementForLayoutRebuild(
         element: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::ICanvasElement,
-                        >),
-                        (),
-                        bool,
-                        1usize,
-                    >("TryRegisterCanvasElementForLayoutRebuild")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "TryRegisterCanvasElementForLayoutRebuild", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::ICanvasElement,
+                            >),
+                            (),
+                            bool,
+                            1usize,
+                        >("TryRegisterCanvasElementForLayoutRebuild")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "TryRegisterCanvasElementForLayoutRebuild", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (element))? };
         Ok(__cordl_ret.into())
     }
     pub fn UnRegisterCanvasElementForRebuild(
         element: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::ICanvasElement>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::ICanvasElement,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("UnRegisterCanvasElementForRebuild")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "UnRegisterCanvasElementForRebuild", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::ICanvasElement,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("UnRegisterCanvasElementForRebuild")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "UnRegisterCanvasElementForRebuild", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (element))? };
         Ok(__cordl_ret.into())
     }
     pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -628,7 +663,8 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -636,28 +672,30 @@ impl crate::UnityEngine::UI::CanvasUpdateRegistry {
     pub fn get_instance() -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::CanvasUpdateRegistry>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::UI::CanvasUpdateRegistry,
-                        >,
-                        0usize,
-                    >("get_instance")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_instance", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::UI::CanvasUpdateRegistry,
+                            >,
+                            0usize,
+                        >("get_instance")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_instance", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::CanvasUpdateRegistry> =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())

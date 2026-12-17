@@ -61,8 +61,8 @@ impl std::ops::DerefMut for crate::Newtonsoft::Json::Serialization::TraceJsonRea
 #[cfg(feature = "Newtonsoft+Json+Serialization+TraceJsonReader")]
 impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
     pub fn Close(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 31u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 31u16, "Close"));
@@ -75,26 +75,30 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        0usize,
-                    >("GetDeserializedJsonMessage")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetDeserializedJsonMessage", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >,
+                            0usize,
+                        >("GetDeserializedJsonMessage")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetDeserializedJsonMessage", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -104,23 +108,27 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<crate::Newtonsoft::Json::JsonReader>),
-                        (),
-                        (),
-                        1usize,
-                    >(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}", <
-                            Self as quest_hook::libil2cpp::Type > ::class()
-                        )
-                    })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::Newtonsoft::Json::JsonReader,
+                            >),
+                            (),
+                            (),
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching constructor found for {}(...) Cause: {e:?}", <
+                                Self as quest_hook::libil2cpp::Type > ::class()
+                            )
+                        })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (innerReader))? };
         Ok(__cordl_object.into())
@@ -128,9 +136,9 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
     pub fn Newtonsoft_Json_IJsonLineInfo_HasLineInfo(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -146,16 +154,17 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn Newtonsoft_Json_IJsonLineInfo_get_LineNumber(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -171,16 +180,17 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn Newtonsoft_Json_IJsonLineInfo_get_LinePosition(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -196,13 +206,14 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn Read(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 21u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 21u16, "Read"));
@@ -213,8 +224,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
     pub fn ReadAsBoolean(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<crate::System::Nullable_1<bool>> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 26u16)
             .unwrap_or_else(|| {
@@ -233,8 +244,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 24u16)
             .unwrap_or_else(|| {
@@ -251,8 +262,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
     pub fn ReadAsDateTime(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<crate::System::Nullable_1<crate::System::DateTime>> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 28u16)
             .unwrap_or_else(|| {
@@ -270,8 +281,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<crate::System::Nullable_1<crate::System::DateTimeOffset>>
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 29u16)
             .unwrap_or_else(|| {
@@ -288,8 +299,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
     pub fn ReadAsDecimal(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<crate::System::Nullable_1<crate::System::Decimal>> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 27u16)
             .unwrap_or_else(|| {
@@ -306,8 +317,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
     pub fn ReadAsDouble(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<crate::System::Nullable_1<f64>> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 25u16)
             .unwrap_or_else(|| {
@@ -322,8 +333,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
         Ok(__cordl_ret.into())
     }
     pub fn ReadAsInt32(&mut self) -> quest_hook::libil2cpp::Result<crate::System::Nullable_1<i32>> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 22u16)
             .unwrap_or_else(|| {
@@ -341,8 +352,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 23u16)
             .unwrap_or_else(|| {
@@ -359,9 +370,9 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
     pub fn WriteCurrentToken(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -377,7 +388,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -386,33 +398,37 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
         &mut self,
         innerReader: quest_hook::libil2cpp::Gc<crate::Newtonsoft::Json::JsonReader>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<crate::Newtonsoft::Json::JsonReader>),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::Newtonsoft::Json::JsonReader,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (innerReader))? };
         Ok(__cordl_ret.into())
     }
     pub fn get_Depth(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 19u16)
             .unwrap_or_else(|| {
@@ -429,8 +445,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 20u16)
             .unwrap_or_else(|| {
@@ -445,8 +461,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
         Ok(__cordl_ret.into())
     }
     pub fn get_QuoteChar(&mut self) -> quest_hook::libil2cpp::Result<char> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 14u16)
             .unwrap_or_else(|| {
@@ -462,8 +478,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
     pub fn get_TokenType(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<crate::Newtonsoft::Json::JsonToken> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 16u16)
             .unwrap_or_else(|| {
@@ -481,8 +497,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>>
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 17u16)
             .unwrap_or_else(|| {
@@ -499,8 +515,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
     pub fn get_ValueType(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Type>> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 18u16)
             .unwrap_or_else(|| {
@@ -518,8 +534,8 @@ impl crate::Newtonsoft::Json::Serialization::TraceJsonReader {
         &mut self,
         value: char,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 15u16)
             .unwrap_or_else(|| {

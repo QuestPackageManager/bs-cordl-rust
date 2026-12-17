@@ -64,8 +64,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 7u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 7u16, "Add"));
@@ -80,8 +80,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 8u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 8u16, "AddOne"));
@@ -97,8 +97,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 11u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 11u16, "Divide"));
@@ -112,8 +112,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         &mut self,
         other: quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 25u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 25u16, "Equals"));
@@ -125,8 +125,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         &mut self,
         obj: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 0u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 0u16, "Equals"));
@@ -140,8 +140,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
             crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 35u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 35u16, "Equals"));
@@ -150,8 +150,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         Ok(__cordl_ret.into())
     }
     pub fn GetHashCode(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 2u16)
             .unwrap_or_else(|| {
@@ -169,8 +169,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 27u16)
             .unwrap_or_else(|| {
@@ -190,8 +190,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 14u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 14u16, "Invert"));
@@ -207,8 +207,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 10u16)
             .unwrap_or_else(|| {
@@ -231,8 +231,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 19u16)
             .unwrap_or_else(|| {
@@ -255,8 +255,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 20u16)
             .unwrap_or_else(|| {
@@ -276,8 +276,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 12u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 12u16, "Negate"));
@@ -290,18 +290,20 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     pub fn New_1() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
@@ -311,25 +313,27 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::Org::BouncyCastle::Math::BigInteger,
-                        >),
-                        (),
-                        (),
-                        1usize,
-                    >(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}", <
-                            Self as quest_hook::libil2cpp::Type > ::class()
-                        )
-                    })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::Org::BouncyCastle::Math::BigInteger,
+                            >),
+                            (),
+                            (),
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching constructor found for {}(...) Cause: {e:?}", <
+                                Self as quest_hook::libil2cpp::Type > ::class()
+                            )
+                        })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (x))? };
         Ok(__cordl_object.into())
@@ -339,25 +343,27 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<u64>,
-                        >),
-                        (),
-                        (),
-                        1usize,
-                    >(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}", <
-                            Self as quest_hook::libil2cpp::Type > ::class()
-                        )
-                    })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<u64>,
+                            >),
+                            (),
+                            (),
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching constructor found for {}(...) Cause: {e:?}", <
+                                Self as quest_hook::libil2cpp::Type > ::class()
+                            )
+                        })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (x))? };
         Ok(__cordl_object.into())
@@ -367,8 +373,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 15u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 15u16, "Sqrt"));
@@ -383,8 +389,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 13u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 13u16, "Square"));
@@ -401,8 +407,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 21u16)
             .unwrap_or_else(|| {
@@ -424,8 +430,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 22u16)
             .unwrap_or_else(|| {
@@ -446,8 +452,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 23u16)
             .unwrap_or_else(|| {
@@ -468,8 +474,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 9u16)
             .unwrap_or_else(|| {
@@ -482,8 +488,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         Ok(__cordl_ret.into())
     }
     pub fn TestBitZero(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 24u16)
             .unwrap_or_else(|| {
@@ -501,8 +507,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::BigInteger>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 4u16)
             .unwrap_or_else(|| {
@@ -517,8 +523,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         Ok(__cordl_ret.into())
     }
     pub fn Trace(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 29u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 29u16, "Trace"));
@@ -527,9 +533,9 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         Ok(__cordl_ret.into())
     }
     pub fn _ctor_1(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -543,7 +549,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -552,28 +559,30 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         &mut self,
         x: quest_hook::libil2cpp::Gc<crate::Org::BouncyCastle::Math::BigInteger>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::Org::BouncyCastle::Math::BigInteger,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::Org::BouncyCastle::Math::BigInteger,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (x))? };
         Ok(__cordl_ret.into())
@@ -582,28 +591,30 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         &mut self,
         x: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u64>>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<u64>,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<u64>,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (x))? };
         Ok(__cordl_ret.into())
@@ -612,8 +623,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 5u16)
             .unwrap_or_else(|| {
@@ -628,8 +639,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         Ok(__cordl_ret.into())
     }
     pub fn get_FieldSize(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 6u16)
             .unwrap_or_else(|| {
@@ -643,8 +654,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         Ok(__cordl_ret.into())
     }
     pub fn get_HasFastTrace(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 28u16)
             .unwrap_or_else(|| {
@@ -658,8 +669,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         Ok(__cordl_ret.into())
     }
     pub fn get_IsOne(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 17u16)
             .unwrap_or_else(|| {
@@ -673,8 +684,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         Ok(__cordl_ret.into())
     }
     pub fn get_IsZero(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 18u16)
             .unwrap_or_else(|| {
@@ -688,8 +699,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         Ok(__cordl_ret.into())
     }
     pub fn get_K1(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 32u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 32u16, "get_K1"));
@@ -698,8 +709,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         Ok(__cordl_ret.into())
     }
     pub fn get_K2(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 33u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 33u16, "get_K2"));
@@ -708,8 +719,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         Ok(__cordl_ret.into())
     }
     pub fn get_K3(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 34u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 34u16, "get_K3"));
@@ -718,8 +729,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         Ok(__cordl_ret.into())
     }
     pub fn get_M(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 31u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 31u16, "get_M"));
@@ -728,8 +739,8 @@ impl crate::Org::BouncyCastle::Math::EC::Custom::Sec::SecT163FieldElement {
         Ok(__cordl_ret.into())
     }
     pub fn get_Representation(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 30u16)
             .unwrap_or_else(|| {

@@ -54,26 +54,28 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
         &mut self,
         configFile: crate::OVR::OpenVR::EChaperoneConfigFile,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::OVR::OpenVR::EChaperoneConfigFile),
-                        (),
-                        bool,
-                        1usize,
-                    >("CommitWorkingCopy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "CommitWorkingCopy", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::OVR::OpenVR::EChaperoneConfigFile),
+                            (),
+                            bool,
+                            1usize,
+                        >("CommitWorkingCopy")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "CommitWorkingCopy", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (configFile))? };
         Ok(__cordl_ret.into())
     }
@@ -82,9 +84,9 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
         pBuffer: quest_hook::libil2cpp::Gc<crate::System::Text::StringBuilder>,
         pnBufferLength: quest_hook::libil2cpp::ByRefMut<u32>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -101,7 +103,8 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (pBuffer, pnBufferLength))? };
         Ok(__cordl_ret.into())
@@ -114,9 +117,9 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
             >,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -134,7 +137,8 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (pQuadsBuffer))? };
         Ok(__cordl_ret.into())
@@ -145,9 +149,9 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
             quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -165,7 +169,8 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (pTagsBuffer))? };
         Ok(__cordl_ret.into())
     }
@@ -177,9 +182,9 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
             >,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -197,7 +202,8 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (pQuadsBuffer))? };
         Ok(__cordl_ret.into())
@@ -208,28 +214,30 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
             crate::OVR::OpenVR::HmdMatrix34_t,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::ByRefMut<
-                            crate::OVR::OpenVR::HmdMatrix34_t,
-                        >),
-                        (),
-                        bool,
-                        1usize,
-                    >("GetLiveSeatedZeroPoseToRawTrackingPose")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetLiveSeatedZeroPoseToRawTrackingPose", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::ByRefMut<
+                                crate::OVR::OpenVR::HmdMatrix34_t,
+                            >),
+                            (),
+                            bool,
+                            1usize,
+                        >("GetLiveSeatedZeroPoseToRawTrackingPose")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetLiveSeatedZeroPoseToRawTrackingPose", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked(self, (pmatSeatedZeroPoseToRawTrackingPose))?
         };
@@ -243,9 +251,9 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
             >,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -265,7 +273,8 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (pQuadsBuffer))? };
         Ok(__cordl_ret.into())
@@ -274,26 +283,30 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
         &mut self,
         rect: quest_hook::libil2cpp::ByRefMut<crate::OVR::OpenVR::HmdQuad_t>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::ByRefMut<crate::OVR::OpenVR::HmdQuad_t>),
-                        (),
-                        bool,
-                        1usize,
-                    >("GetWorkingPlayAreaRect")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetWorkingPlayAreaRect", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::ByRefMut<
+                                crate::OVR::OpenVR::HmdQuad_t,
+                            >),
+                            (),
+                            bool,
+                            1usize,
+                        >("GetWorkingPlayAreaRect")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetWorkingPlayAreaRect", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (rect))? };
         Ok(__cordl_ret.into())
     }
@@ -302,9 +315,9 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
         pSizeX: quest_hook::libil2cpp::ByRefMut<f32>,
         pSizeZ: quest_hook::libil2cpp::ByRefMut<f32>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -321,7 +334,8 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (pSizeX, pSizeZ))? };
         Ok(__cordl_ret.into())
@@ -332,28 +346,30 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
             crate::OVR::OpenVR::HmdMatrix34_t,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::ByRefMut<
-                            crate::OVR::OpenVR::HmdMatrix34_t,
-                        >),
-                        (),
-                        bool,
-                        1usize,
-                    >("GetWorkingSeatedZeroPoseToRawTrackingPose")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetWorkingSeatedZeroPoseToRawTrackingPose", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::ByRefMut<
+                                crate::OVR::OpenVR::HmdMatrix34_t,
+                            >),
+                            (),
+                            bool,
+                            1usize,
+                        >("GetWorkingSeatedZeroPoseToRawTrackingPose")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetWorkingSeatedZeroPoseToRawTrackingPose", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked(self, (pmatSeatedZeroPoseToRawTrackingPose))?
         };
@@ -365,28 +381,30 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
             crate::OVR::OpenVR::HmdMatrix34_t,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::ByRefMut<
-                            crate::OVR::OpenVR::HmdMatrix34_t,
-                        >),
-                        (),
-                        bool,
-                        1usize,
-                    >("GetWorkingStandingZeroPoseToRawTrackingPose")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetWorkingStandingZeroPoseToRawTrackingPose", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::ByRefMut<
+                                crate::OVR::OpenVR::HmdMatrix34_t,
+                            >),
+                            (),
+                            bool,
+                            1usize,
+                        >("GetWorkingStandingZeroPoseToRawTrackingPose")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetWorkingStandingZeroPoseToRawTrackingPose", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked(self, (pmatStandingZeroPoseToRawTrackingPose))?
         };
@@ -397,9 +415,9 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
         pBuffer: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         nImportFlags: u32,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -416,7 +434,8 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (pBuffer, nImportFlags))? };
         Ok(__cordl_ret.into())
@@ -426,18 +445,20 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(crate::System::IntPtr), (), (), 1usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(crate::System::IntPtr), (), (), 1usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (pInterface))? };
         Ok(__cordl_object.into())
@@ -446,26 +467,28 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
         &mut self,
         configFile: crate::OVR::OpenVR::EChaperoneConfigFile,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::OVR::OpenVR::EChaperoneConfigFile),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("ReloadFromDisk")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ReloadFromDisk", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::OVR::OpenVR::EChaperoneConfigFile),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("ReloadFromDisk")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ReloadFromDisk", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (configFile))? };
         Ok(__cordl_ret.into())
@@ -473,9 +496,9 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
     pub fn RevertWorkingCopy(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -491,7 +514,8 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -502,9 +526,9 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
             quest_hook::libil2cpp::Il2CppArray<crate::OVR::OpenVR::HmdQuad_t>,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -522,7 +546,8 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (pQuadsBuffer))? };
         Ok(__cordl_ret.into())
@@ -531,28 +556,30 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
         &mut self,
         pTagsBuffer: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<u8>,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("SetWorkingCollisionBoundsTagsInfo")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "SetWorkingCollisionBoundsTagsInfo", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<u8>,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("SetWorkingCollisionBoundsTagsInfo")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "SetWorkingCollisionBoundsTagsInfo", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (pTagsBuffer))? };
         Ok(__cordl_ret.into())
@@ -563,9 +590,9 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
             quest_hook::libil2cpp::Il2CppArray<crate::OVR::OpenVR::HmdQuad_t>,
         >,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -581,7 +608,8 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (pQuadsBuffer))? };
         Ok(__cordl_ret.into())
@@ -591,9 +619,9 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
         sizeX: f32,
         sizeZ: f32,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -609,7 +637,8 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (sizeX, sizeZ))? };
         Ok(__cordl_ret.into())
@@ -620,28 +649,30 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
             crate::OVR::OpenVR::HmdMatrix34_t,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::ByRefMut<
-                            crate::OVR::OpenVR::HmdMatrix34_t,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("SetWorkingSeatedZeroPoseToRawTrackingPose")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "SetWorkingSeatedZeroPoseToRawTrackingPose", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::ByRefMut<
+                                crate::OVR::OpenVR::HmdMatrix34_t,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("SetWorkingSeatedZeroPoseToRawTrackingPose")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "SetWorkingSeatedZeroPoseToRawTrackingPose", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(self, (pMatSeatedZeroPoseToRawTrackingPose))?
         };
@@ -653,28 +684,30 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
             crate::OVR::OpenVR::HmdMatrix34_t,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::ByRefMut<
-                            crate::OVR::OpenVR::HmdMatrix34_t,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("SetWorkingStandingZeroPoseToRawTrackingPose")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "SetWorkingStandingZeroPoseToRawTrackingPose", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::ByRefMut<
+                                crate::OVR::OpenVR::HmdMatrix34_t,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("SetWorkingStandingZeroPoseToRawTrackingPose")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "SetWorkingStandingZeroPoseToRawTrackingPose", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(self, (pMatStandingZeroPoseToRawTrackingPose))?
         };
@@ -684,26 +717,28 @@ impl crate::OVR::OpenVR::CVRChaperoneSetup {
         &mut self,
         pInterface: crate::System::IntPtr,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::System::IntPtr),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::System::IntPtr),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (pInterface))? };
         Ok(__cordl_ret.into())

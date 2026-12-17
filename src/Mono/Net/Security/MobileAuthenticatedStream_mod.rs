@@ -91,35 +91,37 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         enabledSslProtocols: crate::System::Security::Authentication::SslProtocols,
         checkCertificateRevocation: bool,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (
-                            quest_hook::libil2cpp::Gc<
-                                quest_hook::libil2cpp::Il2CppString,
-                            >,
-                            quest_hook::libil2cpp::Gc<
-                                crate::System::Security::Cryptography::X509Certificates::X509CertificateCollection,
-                            >,
-                            crate::System::Security::Authentication::SslProtocols,
-                            bool,
-                        ),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        4usize,
-                    >("AuthenticateAsClient")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "AuthenticateAsClient", 4usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (
+                                quest_hook::libil2cpp::Gc<
+                                    quest_hook::libil2cpp::Il2CppString,
+                                >,
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::Security::Cryptography::X509Certificates::X509CertificateCollection,
+                                >,
+                                crate::System::Security::Authentication::SslProtocols,
+                                bool,
+                            ),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            4usize,
+                        >("AuthenticateAsClient")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "AuthenticateAsClient", 4usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
                 self,
@@ -144,35 +146,39 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (
+                                quest_hook::libil2cpp::Gc<
+                                    quest_hook::libil2cpp::Il2CppString,
+                                >,
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::Security::Cryptography::X509Certificates::X509CertificateCollection,
+                                >,
+                                crate::System::Security::Authentication::SslProtocols,
+                                bool,
+                            ),
+                            (),
                             quest_hook::libil2cpp::Gc<
-                                quest_hook::libil2cpp::Il2CppString,
+                                crate::System::Threading::Tasks::Task,
                             >,
-                            quest_hook::libil2cpp::Gc<
-                                crate::System::Security::Cryptography::X509Certificates::X509CertificateCollection,
-                            >,
-                            crate::System::Security::Authentication::SslProtocols,
-                            bool,
-                        ),
-                        (),
-                        quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
-                        4usize,
-                    >("AuthenticateAsClientAsync")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "AuthenticateAsClientAsync", 4usize
-                        )
-                    });
-                __cordl_base_method
-            });
+                            4usize,
+                        >("AuthenticateAsClientAsync")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "AuthenticateAsClientAsync", 4usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task> = unsafe {
             cordl_method_info.invoke_unchecked(
                 self,
@@ -195,33 +201,35 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         enabledSslProtocols: crate::System::Security::Authentication::SslProtocols,
         checkCertificateRevocation: bool,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (
-                            quest_hook::libil2cpp::Gc<
-                                crate::System::Security::Cryptography::X509Certificates::X509Certificate,
-                            >,
-                            bool,
-                            crate::System::Security::Authentication::SslProtocols,
-                            bool,
-                        ),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        4usize,
-                    >("AuthenticateAsServer")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "AuthenticateAsServer", 4usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::Security::Cryptography::X509Certificates::X509Certificate,
+                                >,
+                                bool,
+                                crate::System::Security::Authentication::SslProtocols,
+                                bool,
+                            ),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            4usize,
+                        >("AuthenticateAsServer")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "AuthenticateAsServer", 4usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
                 self,
@@ -240,9 +248,9 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         authSuccessCheck: bool,
         shutdownCheck: bool,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -258,7 +266,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (authSuccessCheck, shutdownCheck))? };
         Ok(__cordl_ret.into())
@@ -271,8 +280,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Mono::Net::Security::MobileTlsContext>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 45u16)
             .unwrap_or_else(|| {
@@ -290,8 +299,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         &mut self,
         disposing: bool,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 22u16)
             .unwrap_or_else(|| {
@@ -303,8 +312,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         Ok(__cordl_ret.into())
     }
     pub fn Flush(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 23u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 23u16, "Flush"));
@@ -317,9 +326,9 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         e: quest_hook::libil2cpp::Gc<crate::System::Exception>,
         message: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -338,59 +347,64 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (e, message))? };
         Ok(__cordl_ret.into())
     }
     pub fn GetInternalError(
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<crate::System::Exception>,
-                        0usize,
-                    >("GetInternalError")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetInternalError", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<crate::System::Exception>,
+                            0usize,
+                        >("GetInternalError")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetInternalError", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
     }
     pub fn GetInvalidNestedCallException(
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<crate::System::Exception>,
-                        0usize,
-                    >("GetInvalidNestedCallException")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetInvalidNestedCallException", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<crate::System::Exception>,
+                            0usize,
+                        >("GetInvalidNestedCallException")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetInvalidNestedCallException", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -398,26 +412,28 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     pub fn GetSSPIException(
         e: quest_hook::libil2cpp::Gc<crate::System::Exception>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::System::Exception>),
-                        (),
-                        quest_hook::libil2cpp::Gc<crate::System::Exception>,
-                        1usize,
-                    >("GetSSPIException")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetSSPIException", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<crate::System::Exception>),
+                            (),
+                            quest_hook::libil2cpp::Gc<crate::System::Exception>,
+                            1usize,
+                        >("GetSSPIException")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetSSPIException", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (e))? };
         Ok(__cordl_ret.into())
@@ -430,28 +446,30 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task_1<i32>>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (bool, i32, crate::System::Threading::CancellationToken),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Threading::Tasks::Task_1<i32>,
-                        >,
-                        3usize,
-                    >("InnerRead")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "InnerRead", 3usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (bool, i32, crate::System::Threading::CancellationToken),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Threading::Tasks::Task_1<i32>,
+                            >,
+                            3usize,
+                        >("InnerRead")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "InnerRead", 3usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task_1<i32>> = unsafe {
             cordl_method_info.invoke_unchecked(self, (sync, requestedSize, cancellationToken))?
         };
@@ -464,26 +482,30 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (bool, crate::System::Threading::CancellationToken),
-                        (),
-                        quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
-                        2usize,
-                    >("InnerWrite")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "InnerWrite", 2usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (bool, crate::System::Threading::CancellationToken),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Threading::Tasks::Task,
+                            >,
+                            2usize,
+                        >("InnerWrite")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "InnerWrite", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task> =
             unsafe { cordl_method_info.invoke_unchecked(self, (sync, cancellationToken))? };
         Ok(__cordl_ret.into())
@@ -496,9 +518,9 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         offset: i32,
         _cordl_size: i32,
     ) -> quest_hook::libil2cpp::Result<crate::System::ValueTuple_2<i32, bool>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -522,7 +544,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::System::ValueTuple_2<i32, bool> = unsafe {
             cordl_method_info.invoke_unchecked(
                 self,
@@ -538,9 +561,9 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         _cordl_size: i32,
         outWantMore: quest_hook::libil2cpp::ByRefMut<bool>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -559,7 +582,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe {
             cordl_method_info.invoke_unchecked(self, (buffer, offset, _cordl_size, outWantMore))?
         };
@@ -573,9 +597,9 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         offset: i32,
         _cordl_size: i32,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -599,7 +623,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool = unsafe {
             cordl_method_info.invoke_unchecked(
                 self,
@@ -614,9 +639,9 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         offset: i32,
         _cordl_size: i32,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -634,7 +659,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked(self, (buffer, offset, _cordl_size))? };
         Ok(__cordl_ret.into())
@@ -648,24 +674,28 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(
-                    quest_hook::libil2cpp::Gc<crate::System::IO::Stream>,
-                    bool,
-                    quest_hook::libil2cpp::Gc<crate::System::Net::Security::SslStream>,
-                    quest_hook::libil2cpp::Gc<crate::Mono::Security::Interface::MonoTlsSettings>,
-                    quest_hook::libil2cpp::Gc<crate::Mono::Net::Security::MobileTlsProvider>,
-                ), (), (), 5usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(
+                        quest_hook::libil2cpp::Gc<crate::System::IO::Stream>,
+                        bool,
+                        quest_hook::libil2cpp::Gc<crate::System::Net::Security::SslStream>,
+                        quest_hook::libil2cpp::Gc<
+                            crate::Mono::Security::Interface::MonoTlsSettings,
+                        >,
+                        quest_hook::libil2cpp::Gc<crate::Mono::Net::Security::MobileTlsProvider>,
+                    ), (), (), 5usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () = unsafe {
             __cordl_ctor.invoke_unchecked(
                 &mut *__cordl_object,
@@ -684,32 +714,36 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (
-                            bool,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (
+                                bool,
+                                quest_hook::libil2cpp::Gc<
+                                    crate::Mono::Net::Security::MonoSslAuthenticationOptions,
+                                >,
+                                crate::System::Threading::CancellationToken,
+                            ),
+                            (),
                             quest_hook::libil2cpp::Gc<
-                                crate::Mono::Net::Security::MonoSslAuthenticationOptions,
+                                crate::System::Threading::Tasks::Task,
                             >,
-                            crate::System::Threading::CancellationToken,
-                        ),
-                        (),
-                        quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
-                        3usize,
-                    >("ProcessAuthentication")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ProcessAuthentication", 3usize
-                        )
-                    });
-                __cordl_base_method
-            });
+                            3usize,
+                        >("ProcessAuthentication")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ProcessAuthentication", 3usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task> = unsafe {
             cordl_method_info
                 .invoke_unchecked(self, (runSynchronously, options, cancellationToken))?
@@ -721,26 +755,28 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         status: crate::Mono::Net::Security::AsyncOperationStatus,
         renegotiate: bool,
     ) -> quest_hook::libil2cpp::Result<crate::Mono::Net::Security::AsyncOperationStatus> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::Mono::Net::Security::AsyncOperationStatus, bool),
-                        (),
-                        crate::Mono::Net::Security::AsyncOperationStatus,
-                        2usize,
-                    >("ProcessHandshake")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ProcessHandshake", 2usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::Mono::Net::Security::AsyncOperationStatus, bool),
+                            (),
+                            crate::Mono::Net::Security::AsyncOperationStatus,
+                            2usize,
+                        >("ProcessHandshake")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ProcessHandshake", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::Mono::Net::Security::AsyncOperationStatus =
             unsafe { cordl_method_info.invoke_unchecked(self, (status, renegotiate))? };
         Ok(__cordl_ret.into())
@@ -749,28 +785,29 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         &mut self,
         userBuffer: quest_hook::libil2cpp::Gc<crate::Mono::Net::Security::BufferOffsetSize>,
     ) -> quest_hook::libil2cpp::Result<crate::System::ValueTuple_2<i32, bool>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::Mono::Net::Security::BufferOffsetSize,
-                        >),
-                        (),
-                        crate::System::ValueTuple_2<i32, bool>,
-                        1usize,
-                    >("ProcessRead")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ProcessRead", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+            {
+                static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                    std::sync::OnceLock::new();
+                *METHOD.get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                            .find_method::<(quest_hook::libil2cpp::Gc<
+                                crate::Mono::Net::Security::BufferOffsetSize,
+                            >), (), crate::System::ValueTuple_2<i32, bool>, 1usize>(
+                                "ProcessRead"
+                            )
+                            .unwrap_or_else(|e| {
+                                panic!(
+                                    "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                    <Self as quest_hook::libil2cpp::Type>::class(),
+                                    "ProcessRead",
+                                    1usize
+                                )
+                            });
+                    __cordl_base_method
+                })
+            };
         let __cordl_ret: crate::System::ValueTuple_2<i32, bool> =
             unsafe { cordl_method_info.invoke_unchecked(self, (userBuffer))? };
         Ok(__cordl_ret.into())
@@ -779,28 +816,29 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         &mut self,
         userBuffer: quest_hook::libil2cpp::Gc<crate::Mono::Net::Security::BufferOffsetSize>,
     ) -> quest_hook::libil2cpp::Result<crate::System::ValueTuple_2<i32, bool>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::Mono::Net::Security::BufferOffsetSize,
-                        >),
-                        (),
-                        crate::System::ValueTuple_2<i32, bool>,
-                        1usize,
-                    >("ProcessWrite")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ProcessWrite", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+            {
+                static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                    std::sync::OnceLock::new();
+                *METHOD.get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                            .find_method::<(quest_hook::libil2cpp::Gc<
+                                crate::Mono::Net::Security::BufferOffsetSize,
+                            >), (), crate::System::ValueTuple_2<i32, bool>, 1usize>(
+                                "ProcessWrite"
+                            )
+                            .unwrap_or_else(|e| {
+                                panic!(
+                                    "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                    <Self as quest_hook::libil2cpp::Type>::class(),
+                                    "ProcessWrite",
+                                    1usize
+                                )
+                            });
+                    __cordl_base_method
+                })
+            };
         let __cordl_ret: crate::System::ValueTuple_2<i32, bool> =
             unsafe { cordl_method_info.invoke_unchecked(self, (userBuffer))? };
         Ok(__cordl_ret.into())
@@ -811,8 +849,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         offset: i32,
         count: i32,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 35u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 35u16, "Read"));
@@ -830,8 +868,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task_1<i32>>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 27u16)
             .unwrap_or_else(|| {
@@ -851,8 +889,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         offset: i64,
         origin: crate::System::IO::SeekOrigin,
     ) -> quest_hook::libil2cpp::Result<i64> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 33u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 33u16, "Seek"));
@@ -867,28 +905,30 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Runtime::ExceptionServices::ExceptionDispatchInfo>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<crate::System::Exception>),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Runtime::ExceptionServices::ExceptionDispatchInfo,
-                        >,
-                        1usize,
-                    >("SetException")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "SetException", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<crate::System::Exception>),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Runtime::ExceptionServices::ExceptionDispatchInfo,
+                            >,
+                            1usize,
+                        >("SetException")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "SetException", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Runtime::ExceptionServices::ExceptionDispatchInfo,
         > = unsafe { cordl_method_info.invoke_unchecked(self, (e))? };
@@ -898,8 +938,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         &mut self,
         value: i64,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 34u16)
             .unwrap_or_else(|| {
@@ -921,34 +961,36 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task_1<i32>>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (
-                            crate::Mono::Net::Security::MobileAuthenticatedStream_OperationType,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (
+                                crate::Mono::Net::Security::MobileAuthenticatedStream_OperationType,
+                                quest_hook::libil2cpp::Gc<
+                                    crate::Mono::Net::Security::AsyncProtocolRequest,
+                                >,
+                                crate::System::Threading::CancellationToken,
+                            ),
+                            (),
                             quest_hook::libil2cpp::Gc<
-                                crate::Mono::Net::Security::AsyncProtocolRequest,
+                                crate::System::Threading::Tasks::Task_1<i32>,
                             >,
-                            crate::System::Threading::CancellationToken,
-                        ),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Threading::Tasks::Task_1<i32>,
-                        >,
-                        3usize,
-                    >("StartOperation")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "StartOperation", 3usize
-                        )
-                    });
-                __cordl_base_method
-            });
+                            3usize,
+                        >("StartOperation")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "StartOperation", 3usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task_1<i32>> = unsafe {
             cordl_method_info
                 .invoke_unchecked(self, (_cordl_type, asyncRequest, cancellationToken))?
@@ -961,8 +1003,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         offset: i32,
         count: i32,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 38u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 38u16, "Write"));
@@ -980,8 +1022,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 31u16)
             .unwrap_or_else(|| {
@@ -999,9 +1041,9 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     pub fn _InnerWrite_b__67_0(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1017,7 +1059,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -1030,9 +1073,9 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         settings: quest_hook::libil2cpp::Gc<crate::Mono::Security::Interface::MonoTlsSettings>,
         provider: quest_hook::libil2cpp::Gc<crate::Mono::Net::Security::MobileTlsProvider>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1056,7 +1099,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
                 self,
@@ -1066,8 +1110,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         Ok(__cordl_ret.into())
     }
     pub fn get_CanRead(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 8u16)
             .unwrap_or_else(|| {
@@ -1081,8 +1125,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         Ok(__cordl_ret.into())
     }
     pub fn get_CanSeek(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 9u16)
             .unwrap_or_else(|| {
@@ -1096,8 +1140,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         Ok(__cordl_ret.into())
     }
     pub fn get_CanTimeout(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 10u16)
             .unwrap_or_else(|| {
@@ -1111,8 +1155,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         Ok(__cordl_ret.into())
     }
     pub fn get_CanWrite(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 11u16)
             .unwrap_or_else(|| {
@@ -1132,36 +1176,38 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
             crate::System::Security::Cryptography::X509Certificates::X509Certificate,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Security::Cryptography::X509Certificates::X509Certificate,
-                        >,
-                        0usize,
-                    >("get_InternalLocalCertificate")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_InternalLocalCertificate", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Security::Cryptography::X509Certificates::X509Certificate,
+                            >,
+                            0usize,
+                        >("get_InternalLocalCertificate")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_InternalLocalCertificate", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Security::Cryptography::X509Certificates::X509Certificate,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn get_IsAuthenticated(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 42u16)
             .unwrap_or_else(|| {
@@ -1175,8 +1221,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         Ok(__cordl_ret.into())
     }
     pub fn get_Length(&mut self) -> quest_hook::libil2cpp::Result<i64> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 12u16)
             .unwrap_or_else(|| {
@@ -1196,36 +1242,38 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
             crate::System::Security::Cryptography::X509Certificates::X509Certificate,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Security::Cryptography::X509Certificates::X509Certificate,
-                        >,
-                        0usize,
-                    >("get_LocalCertificate")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_LocalCertificate", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Security::Cryptography::X509Certificates::X509Certificate,
+                            >,
+                            0usize,
+                        >("get_LocalCertificate")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_LocalCertificate", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Security::Cryptography::X509Certificates::X509Certificate,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn get_Position(&mut self) -> quest_hook::libil2cpp::Result<i64> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 13u16)
             .unwrap_or_else(|| {
@@ -1243,35 +1291,37 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Mono::Net::Security::MobileTlsProvider>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::Mono::Net::Security::MobileTlsProvider,
-                        >,
-                        0usize,
-                    >("get_Provider")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_Provider", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::Mono::Net::Security::MobileTlsProvider,
+                            >,
+                            0usize,
+                        >("get_Provider")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_Provider", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::Mono::Net::Security::MobileTlsProvider> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn get_ReadTimeout(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 15u16)
             .unwrap_or_else(|| {
@@ -1289,28 +1339,27 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::Mono::Security::Interface::MonoTlsSettings>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::Mono::Security::Interface::MonoTlsSettings,
-                        >,
-                        0usize,
-                    >("get_Settings")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_Settings", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+            {
+                static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                    std::sync::OnceLock::new();
+                *METHOD.get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                            .find_method::<(), (), quest_hook::libil2cpp::Gc<
+                                crate::Mono::Security::Interface::MonoTlsSettings,
+                            >, 0usize>("get_Settings")
+                            .unwrap_or_else(|e| {
+                                panic!(
+                                    "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                    <Self as quest_hook::libil2cpp::Type>::class(),
+                                    "get_Settings",
+                                    0usize
+                                )
+                            });
+                    __cordl_base_method
+                })
+            };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Mono::Security::Interface::MonoTlsSettings,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -1321,28 +1370,30 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Net::Security::SslStream>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Net::Security::SslStream,
-                        >,
-                        0usize,
-                    >("get_SslStream")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_SslStream", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Net::Security::SslStream,
+                            >,
+                            0usize,
+                        >("get_SslStream")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_SslStream", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Net::Security::SslStream> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -1351,33 +1402,37 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        0usize,
-                    >("get_TargetHost")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_TargetHost", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >,
+                            0usize,
+                        >("get_TargetHost")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_TargetHost", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn get_WriteTimeout(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 17u16)
             .unwrap_or_else(|| {
@@ -1394,8 +1449,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         &mut self,
         value: i64,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 14u16)
             .unwrap_or_else(|| {
@@ -1413,8 +1468,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         &mut self,
         value: i32,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 16u16)
             .unwrap_or_else(|| {
@@ -1432,26 +1487,30 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         &mut self,
         value: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("set_TargetHost")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "set_TargetHost", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("set_TargetHost")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "set_TargetHost", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
         Ok(__cordl_ret.into())
@@ -1460,8 +1519,8 @@ impl crate::Mono::Net::Security::MobileAuthenticatedStream {
         &mut self,
         value: i32,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 18u16)
             .unwrap_or_else(|| {

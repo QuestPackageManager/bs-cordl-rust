@@ -62,8 +62,8 @@ impl crate::System::Xml::Schema::DfaContentValidator {
         &mut self,
         context: quest_hook::libil2cpp::Gc<crate::System::Xml::Schema::ValidationState>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 7u16)
             .unwrap_or_else(|| {
@@ -83,8 +83,8 @@ impl crate::System::Xml::Schema::DfaContentValidator {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Collections::ArrayList>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 8u16)
             .unwrap_or_else(|| {
@@ -106,8 +106,8 @@ impl crate::System::Xml::Schema::DfaContentValidator {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Collections::ArrayList>,
     > {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 9u16)
             .unwrap_or_else(|| {
@@ -126,8 +126,8 @@ impl crate::System::Xml::Schema::DfaContentValidator {
         &mut self,
         context: quest_hook::libil2cpp::Gc<crate::System::Xml::Schema::ValidationState>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 5u16)
             .unwrap_or_else(|| {
@@ -154,28 +154,30 @@ impl crate::System::Xml::Schema::DfaContentValidator {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(
-                    quest_hook::libil2cpp::Gc<
-                        quest_hook::libil2cpp::Il2CppArray<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<i32>>,
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(
+                        quest_hook::libil2cpp::Gc<
+                            quest_hook::libil2cpp::Il2CppArray<
+                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<i32>>,
+                            >,
                         >,
-                    >,
-                    quest_hook::libil2cpp::Gc<crate::System::Xml::Schema::SymbolsDictionary>,
-                    crate::System::Xml::Schema::XmlSchemaContentType,
-                    bool,
-                    bool,
-                ), (), (), 5usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+                        quest_hook::libil2cpp::Gc<crate::System::Xml::Schema::SymbolsDictionary>,
+                        crate::System::Xml::Schema::XmlSchemaContentType,
+                        bool,
+                        bool,
+                    ), (), (), 5usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () = unsafe {
             __cordl_ctor.invoke_unchecked(
                 &mut *__cordl_object,
@@ -191,8 +193,8 @@ impl crate::System::Xml::Schema::DfaContentValidator {
         errorCode: quest_hook::libil2cpp::ByRefMut<i32>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>>
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 6u16)
             .unwrap_or_else(|| {
@@ -218,9 +220,9 @@ impl crate::System::Xml::Schema::DfaContentValidator {
         isOpen: bool,
         isEmptiable: bool,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -248,7 +250,8 @@ impl crate::System::Xml::Schema::DfaContentValidator {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
                 self,

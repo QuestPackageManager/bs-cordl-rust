@@ -112,26 +112,28 @@ impl crate::GlobalNamespace::OVRTask {
         result: crate::GlobalNamespace::OVRPlugin_Result,
         requestId: u64,
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRTask_Builder> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::GlobalNamespace::OVRPlugin_Result, u64),
-                        (),
-                        crate::GlobalNamespace::OVRTask_Builder,
-                        2usize,
-                    >("Build")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Build",
-                            2usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::GlobalNamespace::OVRPlugin_Result, u64),
+                            (),
+                            crate::GlobalNamespace::OVRTask_Builder,
+                            2usize,
+                        >("Build")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Build",
+                                2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_Builder =
             unsafe { cordl_method_info.invoke_unchecked((), (result, requestId))? };
         Ok(__cordl_ret.into())
@@ -141,9 +143,9 @@ impl crate::GlobalNamespace::OVRTask {
         requestId: u64,
         eventType: crate::GlobalNamespace::OVRPlugin_EventType,
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRTask_Builder> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -163,7 +165,8 @@ impl crate::GlobalNamespace::OVRTask {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_Builder =
             unsafe { cordl_method_info.invoke_unchecked((), (result, requestId, eventType))? };
         Ok(__cordl_ret.into())
@@ -172,26 +175,28 @@ impl crate::GlobalNamespace::OVRTask {
         success: bool,
         requestId: u64,
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRTask_Builder> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (bool, u64),
-                        (),
-                        crate::GlobalNamespace::OVRTask_Builder,
-                        2usize,
-                    >("Build")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Build",
-                            2usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (bool, u64),
+                            (),
+                            crate::GlobalNamespace::OVRTask_Builder,
+                            2usize,
+                        >("Build")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Build",
+                                2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_Builder =
             unsafe { cordl_method_info.invoke_unchecked((), (success, requestId))? };
         Ok(__cordl_ret.into())
@@ -204,38 +209,42 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::System::Guid),
-                        (TResult),
-                        crate::GlobalNamespace::OVRTask_1<TResult>,
-                        1usize,
-                    >("Create")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Create",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TResult)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Create"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Create"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TResult)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::System::Guid),
+                            (TResult),
+                            crate::GlobalNamespace::OVRTask_1<TResult>,
+                            1usize,
+                        >("Create")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Create",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TResult)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Create"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Create"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<TResult> =
             unsafe { cordl_method_info.invoke_unchecked((), (taskId))? };
         Ok(__cordl_ret.into())
@@ -248,38 +257,42 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::System::Guid),
-                        (TResult),
-                        crate::GlobalNamespace::OVRTask_1<TResult>,
-                        1usize,
-                    >("FromGuid")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "FromGuid", 1usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TResult)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "FromGuid"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "FromGuid"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TResult)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::System::Guid),
+                            (TResult),
+                            crate::GlobalNamespace::OVRTask_1<TResult>,
+                            1usize,
+                        >("FromGuid")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "FromGuid", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TResult)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "FromGuid"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "FromGuid"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<TResult> =
             unsafe { cordl_method_info.invoke_unchecked((), (id))? };
         Ok(__cordl_ret.into())
@@ -293,39 +306,43 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (u64, crate::GlobalNamespace::OVRPlugin_EventType),
-                        (TResult),
-                        crate::GlobalNamespace::OVRTask_1<TResult>,
-                        2usize,
-                    >("FromRequest")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "FromRequest", 2usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TResult)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}",
-                            "FromRequest"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "FromRequest"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TResult)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (u64, crate::GlobalNamespace::OVRPlugin_EventType),
+                            (TResult),
+                            crate::GlobalNamespace::OVRTask_1<TResult>,
+                            2usize,
+                        >("FromRequest")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "FromRequest", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TResult)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "FromRequest"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "FromRequest"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<TResult> =
             unsafe { cordl_method_info.invoke_unchecked((), (id, eventType))? };
         Ok(__cordl_ret.into())
@@ -338,39 +355,43 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (u64),
-                        (TResult),
-                        crate::GlobalNamespace::OVRTask_1<TResult>,
-                        1usize,
-                    >("FromRequest")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "FromRequest", 1usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TResult)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}",
-                            "FromRequest"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "FromRequest"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TResult)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (u64),
+                            (TResult),
+                            crate::GlobalNamespace::OVRTask_1<TResult>,
+                            1usize,
+                        >("FromRequest")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "FromRequest", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TResult)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "FromRequest"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "FromRequest"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<TResult> =
             unsafe { cordl_method_info.invoke_unchecked((), (id))? };
         Ok(__cordl_ret.into())
@@ -383,39 +404,43 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (TResult),
-                        (TResult),
-                        crate::GlobalNamespace::OVRTask_1<TResult>,
-                        1usize,
-                    >("FromResult")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "FromResult", 1usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TResult)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}",
-                            "FromResult"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "FromResult"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TResult)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (TResult),
+                            (TResult),
+                            crate::GlobalNamespace::OVRTask_1<TResult>,
+                            1usize,
+                        >("FromResult")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "FromResult", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TResult)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "FromResult"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "FromResult"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<TResult> =
             unsafe { cordl_method_info.invoke_unchecked((), (result))? };
         Ok(__cordl_ret.into())
@@ -428,36 +453,42 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::System::Guid),
-                        (TResult),
-                        crate::GlobalNamespace::OVRTask_1<TResult>,
-                        1usize,
-                    >("Get")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Get",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TResult)>()
-                    .unwrap_or_else(|e| {
-                        panic!("failed to instantiate generic method {}: {e:?}", "Get")
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Get"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TResult)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::System::Guid),
+                            (TResult),
+                            crate::GlobalNamespace::OVRTask_1<TResult>,
+                            1usize,
+                        >("Get")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Get",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TResult)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Get"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Get"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<TResult> =
             unsafe { cordl_method_info.invoke_unchecked((), (id))? };
         Ok(__cordl_ret.into())
@@ -470,39 +501,43 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::System::Guid),
-                        (TResult),
-                        crate::GlobalNamespace::OVRTask_1<TResult>,
-                        1usize,
-                    >("GetExisting")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetExisting", 1usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TResult)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}",
-                            "GetExisting"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "GetExisting"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TResult)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::System::Guid),
+                            (TResult),
+                            crate::GlobalNamespace::OVRTask_1<TResult>,
+                            1usize,
+                        >("GetExisting")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetExisting", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TResult)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "GetExisting"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "GetExisting"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<TResult> =
             unsafe { cordl_method_info.invoke_unchecked((), (id))? };
         Ok(__cordl_ret.into())
@@ -515,39 +550,43 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (u64),
-                        (TResult),
-                        crate::GlobalNamespace::OVRTask_1<TResult>,
-                        1usize,
-                    >("GetExisting")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetExisting", 1usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TResult)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}",
-                            "GetExisting"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "GetExisting"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TResult)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (u64),
+                            (TResult),
+                            crate::GlobalNamespace::OVRTask_1<TResult>,
+                            1usize,
+                        >("GetExisting")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetExisting", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TResult)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "GetExisting"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "GetExisting"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<TResult> =
             unsafe { cordl_method_info.invoke_unchecked((), (id))? };
         Ok(__cordl_ret.into())
@@ -555,34 +594,36 @@ impl crate::GlobalNamespace::OVRTask {
     pub fn GetIdParts(
         id: crate::System::Guid,
     ) -> quest_hook::libil2cpp::Result<crate::System::ValueTuple_2<u64, u64>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::System::Guid),
-                        (),
-                        crate::System::ValueTuple_2<u64, u64>,
-                        1usize,
-                    >("GetIdParts")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetIdParts", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::System::Guid),
+                            (),
+                            crate::System::ValueTuple_2<u64, u64>,
+                            1usize,
+                        >("GetIdParts")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetIdParts", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::System::ValueTuple_2<u64, u64> =
             unsafe { cordl_method_info.invoke_unchecked((), (id))? };
         Ok(__cordl_ret.into())
     }
     pub fn GetId_Guid3(value: crate::System::Guid) -> quest_hook::libil2cpp::Result<u64> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -596,14 +637,15 @@ impl crate::GlobalNamespace::OVRTask {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: u64 = unsafe { cordl_method_info.invoke_unchecked((), (value))? };
         Ok(__cordl_ret.into())
     }
     pub fn GetId_u64_2(value: u64) -> quest_hook::libil2cpp::Result<crate::System::Guid> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -617,7 +659,8 @@ impl crate::GlobalNamespace::OVRTask {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::System::Guid =
             unsafe { cordl_method_info.invoke_unchecked((), (value))? };
         Ok(__cordl_ret.into())
@@ -626,26 +669,28 @@ impl crate::GlobalNamespace::OVRTask {
         handle: u64,
         eventType: crate::GlobalNamespace::OVRPlugin_EventType,
     ) -> quest_hook::libil2cpp::Result<crate::System::Guid> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (u64, crate::GlobalNamespace::OVRPlugin_EventType),
-                        (),
-                        crate::System::Guid,
-                        2usize,
-                    >("GetId")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "GetId",
-                            2usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (u64, crate::GlobalNamespace::OVRPlugin_EventType),
+                            (),
+                            crate::System::Guid,
+                            2usize,
+                        >("GetId")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "GetId",
+                                2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::System::Guid =
             unsafe { cordl_method_info.invoke_unchecked((), (handle, eventType))? };
         Ok(__cordl_ret.into())
@@ -654,9 +699,9 @@ impl crate::GlobalNamespace::OVRTask {
         part1: u64,
         part2: u64,
     ) -> quest_hook::libil2cpp::Result<crate::System::Guid> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -670,7 +715,8 @@ impl crate::GlobalNamespace::OVRTask {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::System::Guid =
             unsafe { cordl_method_info.invoke_unchecked((), (part1, part2))? };
         Ok(__cordl_ret.into())
@@ -681,10 +727,10 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(), (TResult), quest_hook::libil2cpp::Void, 0usize>(
@@ -712,7 +758,8 @@ impl crate::GlobalNamespace::OVRTask {
                             "RegisterType"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -726,38 +773,43 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::System::Guid, TResult),
-                        (TResult),
-                        quest_hook::libil2cpp::Void,
-                        2usize,
-                    >("SetResult")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "SetResult", 2usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TResult)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "SetResult"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "SetResult"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TResult)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::System::Guid, TResult),
+                            (TResult),
+                            quest_hook::libil2cpp::Void,
+                            2usize,
+                        >("SetResult")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "SetResult", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TResult)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "SetResult"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "SetResult"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (id, result))? };
         Ok(__cordl_ret.into())
@@ -771,38 +823,43 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (u64, TResult),
-                        (TResult),
-                        quest_hook::libil2cpp::Void,
-                        2usize,
-                    >("SetResult")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "SetResult", 2usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TResult)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "SetResult"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "SetResult"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TResult)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (u64, TResult),
+                            (TResult),
+                            quest_hook::libil2cpp::Void,
+                            2usize,
+                        >("SetResult")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "SetResult", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TResult)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "SetResult"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "SetResult"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (id, result))? };
         Ok(__cordl_ret.into())
@@ -816,10 +873,10 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -850,7 +907,8 @@ impl crate::GlobalNamespace::OVRTask {
                             "TryGetPendingTask"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (id, task))? };
         Ok(__cordl_ret.into())
     }
@@ -863,10 +921,10 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -897,7 +955,8 @@ impl crate::GlobalNamespace::OVRTask {
                             "TryGetPendingTask"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), (id, task))? };
         Ok(__cordl_ret.into())
     }
@@ -917,10 +976,10 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(quest_hook::libil2cpp::Gc<
@@ -949,7 +1008,8 @@ impl crate::GlobalNamespace::OVRTask {
                             "WhenAll"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<TResult>>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (tasks))? };
@@ -972,10 +1032,10 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -1011,7 +1071,8 @@ impl crate::GlobalNamespace::OVRTask {
                             "WhenAll"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             quest_hook::libil2cpp::Gc<crate::System::Collections::Generic::List_1<TResult>>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (tasks, results))? };
@@ -1031,43 +1092,47 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            crate::GlobalNamespace::OVRTask_1<T1>,
-                            crate::GlobalNamespace::OVRTask_1<T2>,
-                        ),
-                        (T1, T2),
-                        crate::GlobalNamespace::OVRTask_1<
-                            crate::System::ValueTuple_2<T1, T2>,
-                        >,
-                        2usize,
-                    >("WhenAll")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "WhenAll",
-                            2usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1, T2)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "WhenAll"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "WhenAll"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1, T2)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::GlobalNamespace::OVRTask_1<T1>,
+                                crate::GlobalNamespace::OVRTask_1<T2>,
+                            ),
+                            (T1, T2),
+                            crate::GlobalNamespace::OVRTask_1<
+                                crate::System::ValueTuple_2<T1, T2>,
+                            >,
+                            2usize,
+                        >("WhenAll")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "WhenAll", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1, T2)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "WhenAll"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "WhenAll"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<crate::System::ValueTuple_2<T1, T2>> =
             unsafe { cordl_method_info.invoke_unchecked((), (task1, task2))? };
         Ok(__cordl_ret.into())
@@ -1090,44 +1155,42 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            crate::GlobalNamespace::OVRTask_1<T1>,
-                            crate::GlobalNamespace::OVRTask_1<T2>,
-                            crate::GlobalNamespace::OVRTask_1<T3>,
-                        ),
-                        (T1, T2, T3),
-                        crate::GlobalNamespace::OVRTask_1<
-                            crate::System::ValueTuple_3<T1, T2, T3>,
-                        >,
-                        3usize,
-                    >("WhenAll")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "WhenAll",
-                            3usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1, T2, T3)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "WhenAll"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "WhenAll"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+            {
+                static METHOD: crate::generic_cache::GenericCache<
+                    quest_hook::libil2cpp::MethodInfo,
+                > = crate::generic_cache::GenericCache::new();
+                METHOD.get::<(Self, (T1, T2, T3))>(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                            .find_static_method::<(
+                                crate::GlobalNamespace::OVRTask_1<T1>,
+                                crate::GlobalNamespace::OVRTask_1<T2>,
+                                crate::GlobalNamespace::OVRTask_1<T3>,
+                            ), (T1, T2, T3), crate::GlobalNamespace::OVRTask_1<
+                                crate::System::ValueTuple_3<T1, T2, T3>,
+                            >, 3usize>("WhenAll")
+                            .unwrap_or_else(|e| {
+                                panic!(
+                                    "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                    <Self as quest_hook::libil2cpp::Type>::class(),
+                                    "WhenAll",
+                                    3usize
+                                )
+                            });
+                    __cordl_base_method
+                        .make_generic::<(T1, T2, T3)>()
+                        .unwrap_or_else(|e| {
+                            panic!("failed to instantiate generic method {}: {e:?}", "WhenAll")
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "WhenAll"
+                            )
+                        })
+                })
+            };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::System::ValueTuple_3<T1, T2, T3>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (task1, task2, task3))? };
@@ -1155,10 +1218,10 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3, T4))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -1188,7 +1251,8 @@ impl crate::GlobalNamespace::OVRTask {
                             "WhenAll"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::System::ValueTuple_4<T1, T2, T3, T4>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (task1, task2, task3, task4))? };
@@ -1220,10 +1284,10 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3, T4, T5))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -1254,7 +1318,8 @@ impl crate::GlobalNamespace::OVRTask {
                             "WhenAll"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::System::ValueTuple_5<T1, T2, T3, T4, T5>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (task1, task2, task3, task4, task5))? };
@@ -1297,10 +1362,10 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3, T4, T5, T6))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -1332,7 +1397,8 @@ impl crate::GlobalNamespace::OVRTask {
                             "WhenAll"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>,
         > = unsafe {
@@ -1382,10 +1448,10 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3, T4, T5, T6, T7))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -1418,7 +1484,8 @@ impl crate::GlobalNamespace::OVRTask {
                             "WhenAll"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::System::ValueTuple_7<T1, T2, T3, T4, T5, T6, T7>,
         > = unsafe {
@@ -1485,10 +1552,10 @@ impl crate::GlobalNamespace::OVRTask {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3, T4, T5, T6, T7, T8))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -1531,7 +1598,8 @@ impl crate::GlobalNamespace::OVRTask {
                             "WhenAll"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::System::ValueTuple_8<
                 T1,
@@ -1667,7 +1735,7 @@ unsafe impl quest_hook::libil2cpp::ThisArgument for crate::GlobalNamespace::OVRT
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "OVRTask+Builder")]
@@ -1678,10 +1746,10 @@ impl crate::GlobalNamespace::OVRTask_Builder {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(), (TResult), TResult, 0usize>("CastResult")
@@ -1707,7 +1775,8 @@ impl crate::GlobalNamespace::OVRTask_Builder {
                             "CastResult"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: TResult = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -1721,10 +1790,10 @@ impl crate::GlobalNamespace::OVRTask_Builder {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (TStatus))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(), (TStatus), crate::GlobalNamespace::OVRTask_1<
@@ -1752,7 +1821,8 @@ impl crate::GlobalNamespace::OVRTask_Builder {
                             "ToResultTask"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::GlobalNamespace::OVRResult_1<TStatus>,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -1763,28 +1833,27 @@ impl crate::GlobalNamespace::OVRTask_Builder {
     ) -> quest_hook::libil2cpp::Result<
         crate::GlobalNamespace::OVRTask_1<crate::GlobalNamespace::OVRPlugin_Result>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::GlobalNamespace::OVRTask_1<
-                            crate::GlobalNamespace::OVRPlugin_Result,
-                        >,
-                        0usize,
-                    >("ToTask")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "ToTask",
-                            0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+            {
+                static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                    std::sync::OnceLock::new();
+                *METHOD.get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                            .find_method::<(), (), crate::GlobalNamespace::OVRTask_1<
+                                crate::GlobalNamespace::OVRPlugin_Result,
+                            >, 0usize>("ToTask")
+                            .unwrap_or_else(|e| {
+                                panic!(
+                                    "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                    <Self as quest_hook::libil2cpp::Type>::class(),
+                                    "ToTask",
+                                    0usize
+                                )
+                            });
+                    __cordl_base_method
+                })
+            };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::GlobalNamespace::OVRPlugin_Result,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -1798,38 +1867,42 @@ impl crate::GlobalNamespace::OVRTask_Builder {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (TStatus),
-                        crate::GlobalNamespace::OVRTask_1<TStatus>,
-                        0usize,
-                    >("ToTask")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "ToTask",
-                            0usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TStatus)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "ToTask"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "ToTask"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TStatus)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (TStatus),
+                            crate::GlobalNamespace::OVRTask_1<TStatus>,
+                            0usize,
+                        >("ToTask")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "ToTask",
+                                0usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TStatus)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "ToTask"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "ToTask"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<TStatus> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -1847,10 +1920,10 @@ impl crate::GlobalNamespace::OVRTask_Builder {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (TValue, TStatus))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(), (TValue, TStatus), crate::GlobalNamespace::OVRTask_1<
@@ -1875,7 +1948,8 @@ impl crate::GlobalNamespace::OVRTask_Builder {
                             "ToTask"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::GlobalNamespace::OVRResult_2<TValue, TStatus>,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -1890,38 +1964,42 @@ impl crate::GlobalNamespace::OVRTask_Builder {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (TResult),
-                        (TResult),
-                        crate::GlobalNamespace::OVRTask_1<TResult>,
-                        1usize,
-                    >("ToTask")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "ToTask",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TResult)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "ToTask"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "ToTask"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TResult)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (TResult),
+                            (TResult),
+                            crate::GlobalNamespace::OVRTask_1<TResult>,
+                            1usize,
+                        >("ToTask")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "ToTask",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TResult)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "ToTask"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "ToTask"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<TResult> =
             unsafe { cordl_method_info.invoke_unchecked(self, (failureValue))? };
         Ok(__cordl_ret.into())
@@ -1931,9 +2009,9 @@ impl crate::GlobalNamespace::OVRTask_Builder {
         synchronousResult: crate::GlobalNamespace::OVRPlugin_Result,
         taskId: crate::System::Guid,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1950,7 +2028,8 @@ impl crate::GlobalNamespace::OVRTask_Builder {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (synchronousResult, taskId))? };
         Ok(__cordl_ret.into())
@@ -1977,9 +2056,9 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRTask/MultiTaskData`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("", "OVRTask/MultiTaskData`1")
                 .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OVRTask/MultiTaskData`1"))
                 .make_generic::<(T)>()
@@ -2040,26 +2119,30 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OVRTask_MultiTaskDa
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::System::Guid),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("AddTask")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "AddTask",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, ()),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::System::Guid),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("AddTask")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "AddTask", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (id))? };
         Ok(__cordl_ret.into())
@@ -2073,18 +2156,20 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OVRTask_MultiTaskDa
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
@@ -2098,10 +2183,10 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OVRTask_MultiTaskDa
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
@@ -2116,7 +2201,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OVRTask_MultiTaskDa
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -2130,10 +2216,10 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OVRTask_MultiTaskDa
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
@@ -2148,7 +2234,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OVRTask_MultiTaskDa
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -2163,26 +2250,30 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OVRTask_MultiTaskDa
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::System::Guid),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("OnResult")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "OnResult", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, ()),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::System::Guid),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("OnResult")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "OnResult", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (taskId))? };
         Ok(__cordl_ret.into())
@@ -2194,10 +2285,10 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OVRTask_MultiTaskDa
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
@@ -2210,7 +2301,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OVRTask_MultiTaskDa
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -2267,9 +2359,9 @@ unsafe impl<T1: quest_hook::libil2cpp::Type, T2: quest_hook::libil2cpp::Type>
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRTask/MultiTaskData`2";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("", "OVRTask/MultiTaskData`2")
                 .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OVRTask/MultiTaskData`2"))
                 .make_generic::<(T1, T2)>()
@@ -2339,31 +2431,35 @@ impl<T1: quest_hook::libil2cpp::Type, T2: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            crate::GlobalNamespace::OVRTask_1<T1>,
-                            crate::GlobalNamespace::OVRTask_1<T2>,
-                        ),
-                        (),
-                        crate::GlobalNamespace::OVRTask_1<
-                            crate::System::ValueTuple_2<T1, T2>,
-                        >,
-                        2usize,
-                    >("Get")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Get",
-                            2usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, ()),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::GlobalNamespace::OVRTask_1<T1>,
+                                crate::GlobalNamespace::OVRTask_1<T2>,
+                            ),
+                            (),
+                            crate::GlobalNamespace::OVRTask_1<
+                                crate::System::ValueTuple_2<T1, T2>,
+                            >,
+                            2usize,
+                        >("Get")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Get",
+                                2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<crate::System::ValueTuple_2<T1, T2>> =
             unsafe { cordl_method_info.invoke_unchecked((), (task1, task2))? };
         Ok(__cordl_ret.into())
@@ -2381,18 +2477,20 @@ impl<T1: quest_hook::libil2cpp::Type, T2: quest_hook::libil2cpp::Type>
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
@@ -2408,10 +2506,10 @@ impl<T1: quest_hook::libil2cpp::Type, T2: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
@@ -2424,7 +2522,8 @@ impl<T1: quest_hook::libil2cpp::Type, T2: quest_hook::libil2cpp::Type>
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -2474,9 +2573,9 @@ unsafe impl<
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRTask/MultiTaskData`3";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("", "OVRTask/MultiTaskData`3")
                 .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OVRTask/MultiTaskData`3"))
                 .make_generic::<(T1, T2, T3)>()
@@ -2560,32 +2659,32 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            crate::GlobalNamespace::OVRTask_1<T1>,
-                            crate::GlobalNamespace::OVRTask_1<T2>,
-                            crate::GlobalNamespace::OVRTask_1<T3>,
-                        ),
-                        (),
-                        crate::GlobalNamespace::OVRTask_1<
-                            crate::System::ValueTuple_3<T1, T2, T3>,
-                        >,
-                        3usize,
-                    >("Get")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Get",
-                            3usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+            {
+                static METHOD: crate::generic_cache::GenericCache<
+                    quest_hook::libil2cpp::MethodInfo,
+                > = crate::generic_cache::GenericCache::new();
+                METHOD.get::<(Self, ())>(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                            .find_static_method::<(
+                                crate::GlobalNamespace::OVRTask_1<T1>,
+                                crate::GlobalNamespace::OVRTask_1<T2>,
+                                crate::GlobalNamespace::OVRTask_1<T3>,
+                            ), (), crate::GlobalNamespace::OVRTask_1<
+                                crate::System::ValueTuple_3<T1, T2, T3>,
+                            >, 3usize>("Get")
+                            .unwrap_or_else(|e| {
+                                panic!(
+                                    "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                    <Self as quest_hook::libil2cpp::Type>::class(),
+                                    "Get",
+                                    3usize
+                                )
+                            });
+                    __cordl_base_method
+                })
+            };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::System::ValueTuple_3<T1, T2, T3>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (task1, task2, task3))? };
@@ -2608,18 +2707,20 @@ impl<
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
@@ -2639,10 +2740,10 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
@@ -2655,7 +2756,8 @@ impl<
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -2716,9 +2818,9 @@ unsafe impl<
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRTask/MultiTaskData`4";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("", "OVRTask/MultiTaskData`4")
                 .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OVRTask/MultiTaskData`4"))
                 .make_generic::<(T1, T2, T3, T4)>()
@@ -2811,10 +2913,10 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -2834,7 +2936,8 @@ impl<
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::System::ValueTuple_4<T1, T2, T3, T4>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (task1, task2, task3, task4))? };
@@ -2861,18 +2964,20 @@ impl<
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
@@ -2896,10 +3001,10 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
@@ -2912,7 +3017,8 @@ impl<
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -2978,9 +3084,9 @@ unsafe impl<
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRTask/MultiTaskData`5";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("", "OVRTask/MultiTaskData`5")
                 .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OVRTask/MultiTaskData`5"))
                 .make_generic::<(T1, T2, T3, T4, T5)>()
@@ -3081,10 +3187,10 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -3105,7 +3211,8 @@ impl<
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::System::ValueTuple_5<T1, T2, T3, T4, T5>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (task1, task2, task3, task4, task5))? };
@@ -3136,18 +3243,20 @@ impl<
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
@@ -3175,10 +3284,10 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
@@ -3191,7 +3300,8 @@ impl<
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -3262,9 +3372,9 @@ unsafe impl<
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRTask/MultiTaskData`6";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("", "OVRTask/MultiTaskData`6")
                 .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OVRTask/MultiTaskData`6"))
                 .make_generic::<(T1, T2, T3, T4, T5, T6)>()
@@ -3374,10 +3484,10 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -3399,7 +3509,8 @@ impl<
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::System::ValueTuple_6<T1, T2, T3, T4, T5, T6>,
         > = unsafe {
@@ -3436,18 +3547,20 @@ impl<
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
@@ -3479,10 +3592,10 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
@@ -3495,7 +3608,8 @@ impl<
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -3571,9 +3685,9 @@ unsafe impl<
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRTask/MultiTaskData`7";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("", "OVRTask/MultiTaskData`7")
                 .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OVRTask/MultiTaskData`7"))
                 .make_generic::<(T1, T2, T3, T4, T5, T6, T7)>()
@@ -3692,10 +3806,10 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -3718,7 +3832,8 @@ impl<
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::System::ValueTuple_7<T1, T2, T3, T4, T5, T6, T7>,
         > = unsafe {
@@ -3760,18 +3875,20 @@ impl<
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
@@ -3807,10 +3924,10 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
@@ -3823,7 +3940,8 @@ impl<
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -3904,9 +4022,9 @@ unsafe impl<
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OVRTask/MultiTaskData`8";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("", "OVRTask/MultiTaskData`8")
                 .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OVRTask/MultiTaskData`8"))
                 .make_generic::<(T1, T2, T3, T4, T5, T6, T7, T8)>()
@@ -4044,10 +4162,10 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4080,7 +4198,8 @@ impl<
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTask_1<
             crate::System::ValueTuple_8<
                 T1,
@@ -4135,18 +4254,20 @@ impl<
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
@@ -4186,10 +4307,10 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
@@ -4202,7 +4323,8 @@ impl<
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())

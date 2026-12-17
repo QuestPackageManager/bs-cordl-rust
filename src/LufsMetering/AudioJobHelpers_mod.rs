@@ -54,26 +54,28 @@ impl crate::LufsMetering::AudioJobHelpers {
         frequency: f32,
         rate: f32,
     ) -> quest_hook::libil2cpp::Result<crate::LufsMetering::FilterCoefficients> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (f32, f32, f32),
-                        (),
-                        crate::LufsMetering::FilterCoefficients,
-                        3usize,
-                    >("GetHighPassDeManCoefficients")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetHighPassDeManCoefficients", 3usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (f32, f32, f32),
+                            (),
+                            crate::LufsMetering::FilterCoefficients,
+                            3usize,
+                        >("GetHighPassDeManCoefficients")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetHighPassDeManCoefficients", 3usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::LufsMetering::FilterCoefficients =
             unsafe { cordl_method_info.invoke_unchecked((), (quality, frequency, rate))? };
         Ok(__cordl_ret.into())
@@ -84,26 +86,28 @@ impl crate::LufsMetering::AudioJobHelpers {
         frequency: f32,
         rate: f32,
     ) -> quest_hook::libil2cpp::Result<crate::LufsMetering::FilterCoefficients> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (f32, f32, f32, f32),
-                        (),
-                        crate::LufsMetering::FilterCoefficients,
-                        4usize,
-                    >("GetHighShelfDeManCoefficients")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetHighShelfDeManCoefficients", 4usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (f32, f32, f32, f32),
+                            (),
+                            crate::LufsMetering::FilterCoefficients,
+                            4usize,
+                        >("GetHighShelfDeManCoefficients")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetHighShelfDeManCoefficients", 4usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::LufsMetering::FilterCoefficients =
             unsafe { cordl_method_info.invoke_unchecked((), (gain, quality, frequency, rate))? };
         Ok(__cordl_ret.into())

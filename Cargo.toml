@@ -4,10 +4,10 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-quest_hook = { git = "https://github.com/QuestPackageManager/quest-hook-rs.git", default-features = false, features = ["util", "cache", "il2cpp_v39", "bindgen", "inline_hook", "retour"] }
+# The upstream method cache keys declaring classes by name, losing generic arguments.
+quest_hook = { git = "https://github.com/QuestPackageManager/quest-hook-rs.git", default-features = false, features = ["util", "il2cpp_v39", "bindgen", "inline_hook", "retour"] }
 
 [lib]
-
 
 [features]
 default = []
@@ -3071,7 +3071,7 @@ derive_Copy = []
 "Mono+Security+Cryptography+MD2Managed" = ["cordl_class_Mono+Security+Cryptography+MD2Managed"]
 "Mono+Security+Cryptography+MD4" = ["cordl_class_Mono+Security+Cryptography+MD4"]
 "Mono+Security+Cryptography+MD4Managed" = ["cordl_class_Mono+Security+Cryptography+MD4Managed"]
-"Mono+Security+Cryptography+PKCS1" = ["System+Security+Cryptography+HashAlgorithm", "cordl_class_Mono+Security+Cryptography+PKCS1", "cordl_class_System+Security+Cryptography+HashAlgorithm", "cordl_class_System+Security+Cryptography+RSA"]
+"Mono+Security+Cryptography+PKCS1" = ["System+Security+Cryptography+HashAlgorithm", "System+Security+Cryptography+RSA", "cordl_class_Mono+Security+Cryptography+PKCS1", "cordl_class_System+Security+Cryptography+HashAlgorithm", "cordl_class_System+Security+Cryptography+RSA"]
 "Mono+Security+Cryptography+PKCS8" = ["cordl_class_Mono+Security+Cryptography+PKCS8"]
 "Mono+Security+Cryptography+PKCS8+EncryptedPrivateKeyInfo" = ["cordl_class_Mono+Security+Cryptography+PKCS8+EncryptedPrivateKeyInfo"]
 "Mono+Security+Cryptography+PKCS8+PrivateKeyInfo" = ["System+Security+Cryptography+AsymmetricAlgorithm", "System+Security+Cryptography+DSA", "System+Security+Cryptography+RSA", "cordl_class_Mono+Security+Cryptography+PKCS8+PrivateKeyInfo", "cordl_class_System+Security+Cryptography+AsymmetricAlgorithm", "cordl_class_System+Security+Cryptography+DSA", "cordl_class_System+Security+Cryptography+DSAParameters", "cordl_class_System+Security+Cryptography+RSA"]
@@ -17446,7 +17446,7 @@ derive_Copy = []
 "UnityEngine+Rendering+VolumeComponentDeprecated" = ["cordl_class_UnityEngine+Rendering+VolumeComponentDeprecated"]
 "UnityEngine+Rendering+VolumeComponentMenu" = ["cordl_class_UnityEngine+Rendering+VolumeComponentMenu"]
 "UnityEngine+Rendering+VolumeComponentMenuForRenderPipeline" = ["System+Type", "cordl_class_System+Type", "cordl_class_UnityEngine+Rendering+VolumeComponentMenuForRenderPipeline"]
-"UnityEngine+Rendering+VolumeDebugSettings_1" = ["System+Collections+Generic+IEnumerable_1", "System+Collections+Generic+List_1", "System+Reflection+FieldInfo", "System+Type", "System+ValueTuple_2", "UnityEngine+Camera", "UnityEngine+LayerMask", "UnityEngine+Rendering+Volume", "UnityEngine+Rendering+VolumeComponent", "UnityEngine+Rendering+VolumeParameter", "UnityEngine+Rendering+VolumeStack", "UnityEngine+Vector3", "cordl_class_System+Collections+Generic+List_1", "cordl_class_System+Reflection+FieldInfo", "cordl_class_System+Type", "cordl_class_UnityEngine+Camera", "cordl_class_UnityEngine+Rendering+IVolumeDebugSettings", "cordl_class_UnityEngine+Rendering+Volume", "cordl_class_UnityEngine+Rendering+VolumeComponent", "cordl_class_UnityEngine+Rendering+VolumeDebugSettings_1", "cordl_class_UnityEngine+Vector3"]
+"UnityEngine+Rendering+VolumeDebugSettings_1" = ["System+Collections+Generic+IEnumerable_1", "System+Collections+Generic+List_1", "System+Reflection+FieldInfo", "System+Type", "System+ValueTuple_2", "UnityEngine+Camera", "UnityEngine+LayerMask", "UnityEngine+Rendering+Volume", "UnityEngine+Rendering+VolumeComponent", "UnityEngine+Rendering+VolumeParameter", "UnityEngine+Rendering+VolumeStack", "UnityEngine+Vector3", "cordl_class_System+Collections+Generic+List_1", "cordl_class_System+Reflection+FieldInfo", "cordl_class_System+Type", "cordl_class_UnityEngine+Camera", "cordl_class_UnityEngine+Rendering+IVolumeDebugSettings", "cordl_class_UnityEngine+Rendering+Volume", "cordl_class_UnityEngine+Rendering+VolumeComponent", "cordl_class_UnityEngine+Rendering+VolumeDebugSettings_1", "cordl_class_UnityEngine+Rendering+VolumeParameter", "cordl_class_UnityEngine+Vector3"]
 "UnityEngine+Rendering+VolumeIsolationScope" = ["cordl_class_System+IDisposable", "cordl_class_UnityEngine+Rendering+VolumeIsolationScope"]
 "UnityEngine+Rendering+VolumeManager" = ["System+Collections+Generic+IEnumerable_1", "System+Collections+Generic+List_1", "System+Collections+ObjectModel+ReadOnlyCollection_1", "System+Type", "System+ValueTuple_2", "UnityEngine+LayerMask", "UnityEngine+Rendering+Volume", "UnityEngine+Rendering+VolumeComponent", "UnityEngine+Rendering+VolumeProfile", "UnityEngine+Rendering+VolumeStack", "UnityEngine+Transform", "cordl_class_System+Collections+Generic+List_1", "cordl_class_System+Collections+ObjectModel+ReadOnlyCollection_1", "cordl_class_System+Type", "cordl_class_UnityEngine+Camera", "cordl_class_UnityEngine+LayerMask", "cordl_class_UnityEngine+Rendering+Volume", "cordl_class_UnityEngine+Rendering+VolumeComponent", "cordl_class_UnityEngine+Rendering+VolumeManager", "cordl_class_UnityEngine+Rendering+VolumeProfile", "cordl_class_UnityEngine+Rendering+VolumeStack", "cordl_class_UnityEngine+Transform"]
 "UnityEngine+Rendering+VolumeParameter" = ["cordl_class_System+ICloneable", "cordl_class_System+Type", "cordl_class_UnityEngine+Rendering+VolumeParameter"]
@@ -38083,7 +38083,7 @@ derive_Copy = []
 "cordl_class_UnityEngine+Rendering+VolumeComponentDeprecated" = ["System+Attribute"]
 "cordl_class_UnityEngine+Rendering+VolumeComponentMenu" = ["System+Attribute"]
 "cordl_class_UnityEngine+Rendering+VolumeComponentMenuForRenderPipeline" = ["UnityEngine+Rendering+VolumeComponentMenu", "cordl_class_System+Type"]
-"cordl_class_UnityEngine+Rendering+VolumeDebugSettings_1" = ["cordl_class_System+Collections+Generic+List_1", "cordl_class_System+Type", "cordl_class_UnityEngine+Camera", "cordl_class_UnityEngine+Rendering+Volume"]
+"cordl_class_UnityEngine+Rendering+VolumeDebugSettings_1" = ["cordl_class_System+Collections+Generic+List_1", "cordl_class_System+Type", "cordl_class_UnityEngine+Camera", "cordl_class_UnityEngine+Rendering+Volume", "cordl_class_UnityEngine+Rendering+VolumeParameter"]
 "cordl_class_UnityEngine+Rendering+VolumeIsolationScope" = []
 "cordl_class_UnityEngine+Rendering+VolumeManager" = ["cordl_class_System+Collections+Generic+List_1", "cordl_class_System+Collections+ObjectModel+ReadOnlyCollection_1", "cordl_class_System+Type", "cordl_class_UnityEngine+Rendering+VolumeCollection", "cordl_class_UnityEngine+Rendering+VolumeComponent", "cordl_class_UnityEngine+Rendering+VolumeParameter", "cordl_class_UnityEngine+Rendering+VolumeProfile", "cordl_class_UnityEngine+Rendering+VolumeStack"]
 "cordl_class_UnityEngine+Rendering+VolumeParameter" = []

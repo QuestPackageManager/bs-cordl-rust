@@ -23,9 +23,9 @@ unsafe impl<TItem: quest_hook::libil2cpp::Type, TPriority: quest_hook::libil2cpp
     const NAMESPACE: &'static str = "UnityEngine.ProBuilder.KdTree";
     const CLASS_NAME: &'static str = "ItemPriority`2";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "UnityEngine.ProBuilder.KdTree",
                 "ItemPriority`2",
@@ -147,7 +147,7 @@ unsafe impl<TItem: quest_hook::libil2cpp::Type, TPriority: quest_hook::libil2cpp
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "UnityEngine+ProBuilder+KdTree+ItemPriority_2")]

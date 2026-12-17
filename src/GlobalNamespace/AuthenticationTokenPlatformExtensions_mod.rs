@@ -58,26 +58,28 @@ impl crate::GlobalNamespace::AuthenticationTokenPlatformExtensions {
         platform: crate::GlobalNamespace::UserInfo_Platform,
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::AuthenticationToken_PlatformType>
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::GlobalNamespace::UserInfo_Platform),
-                        (),
-                        crate::GlobalNamespace::AuthenticationToken_PlatformType,
-                        1usize,
-                    >("ToAuthenticationTokenPlatform")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ToAuthenticationTokenPlatform", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::GlobalNamespace::UserInfo_Platform),
+                            (),
+                            crate::GlobalNamespace::AuthenticationToken_PlatformType,
+                            1usize,
+                        >("ToAuthenticationTokenPlatform")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ToAuthenticationTokenPlatform", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::AuthenticationToken_PlatformType =
             unsafe { cordl_method_info.invoke_unchecked((), (platform))? };
         Ok(__cordl_ret.into())

@@ -58,114 +58,120 @@ impl std::ops::DerefMut for crate::System::Linq::Expressions::Interpreter::NotEq
 #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction")]
 impl crate::System::Linq::Expressions::Interpreter::NotEqualInstruction {
     #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualBoolean")]
-    pub type NotEqualBoolean = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualBoolean;
+    pub type NotEqualBoolean =
+        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualBoolean;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualByte")]
-    pub type NotEqualByte = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualByte;
+    pub type NotEqualByte =
+        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualByte;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualByteLiftedToNull"
     )]
     pub type NotEqualByteLiftedToNull =
         crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualByteLiftedToNull;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualChar")]
-    pub type NotEqualChar = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualChar;
+    pub type NotEqualChar =
+        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualChar;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualCharLiftedToNull"
     )]
     pub type NotEqualCharLiftedToNull =
         crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualCharLiftedToNull;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualDouble")]
-    pub type NotEqualDouble = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualDouble;
+    pub type NotEqualDouble =
+        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualDouble;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualDoubleLiftedToNull"
     )]
-    pub type NotEqualDoubleLiftedToNull =
-        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualDoubleLiftedToNull;
+    pub type NotEqualDoubleLiftedToNull = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualDoubleLiftedToNull;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualInt16")]
-    pub type NotEqualInt16 = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualInt16;
+    pub type NotEqualInt16 =
+        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualInt16;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualInt16LiftedToNull"
     )]
-    pub type NotEqualInt16LiftedToNull =
-        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualInt16LiftedToNull;
+    pub type NotEqualInt16LiftedToNull = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualInt16LiftedToNull;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualInt32")]
-    pub type NotEqualInt32 = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualInt32;
+    pub type NotEqualInt32 =
+        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualInt32;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualInt32LiftedToNull"
     )]
-    pub type NotEqualInt32LiftedToNull =
-        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualInt32LiftedToNull;
+    pub type NotEqualInt32LiftedToNull = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualInt32LiftedToNull;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualInt64")]
-    pub type NotEqualInt64 = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualInt64;
+    pub type NotEqualInt64 =
+        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualInt64;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualInt64LiftedToNull"
     )]
-    pub type NotEqualInt64LiftedToNull =
-        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualInt64LiftedToNull;
+    pub type NotEqualInt64LiftedToNull = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualInt64LiftedToNull;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualReference")]
-    pub type NotEqualReference = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualReference;
+    pub type NotEqualReference =
+        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualReference;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualSByte")]
-    pub type NotEqualSByte = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualSByte;
+    pub type NotEqualSByte =
+        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualSByte;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualSByteLiftedToNull"
     )]
-    pub type NotEqualSByteLiftedToNull =
-        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualSByteLiftedToNull;
+    pub type NotEqualSByteLiftedToNull = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualSByteLiftedToNull;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualSingle")]
-    pub type NotEqualSingle = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualSingle;
+    pub type NotEqualSingle =
+        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualSingle;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualSingleLiftedToNull"
     )]
-    pub type NotEqualSingleLiftedToNull =
-        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualSingleLiftedToNull;
+    pub type NotEqualSingleLiftedToNull = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualSingleLiftedToNull;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualUInt16")]
-    pub type NotEqualUInt16 = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualUInt16;
+    pub type NotEqualUInt16 =
+        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualUInt16;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualUInt16LiftedToNull"
     )]
-    pub type NotEqualUInt16LiftedToNull =
-        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualUInt16LiftedToNull;
+    pub type NotEqualUInt16LiftedToNull = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualUInt16LiftedToNull;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualUInt32")]
-    pub type NotEqualUInt32 = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualUInt32;
+    pub type NotEqualUInt32 =
+        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualUInt32;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualUInt32LiftedToNull"
     )]
-    pub type NotEqualUInt32LiftedToNull =
-        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualUInt32LiftedToNull;
+    pub type NotEqualUInt32LiftedToNull = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualUInt32LiftedToNull;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualUInt64")]
-    pub type NotEqualUInt64 = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualUInt64;
+    pub type NotEqualUInt64 =
+        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualUInt64;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualUInt64LiftedToNull"
     )]
-    pub type NotEqualUInt64LiftedToNull =
-        crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualUInt64LiftedToNull;
+    pub type NotEqualUInt64LiftedToNull = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualUInt64LiftedToNull;
     pub fn Create(
         _cordl_type: quest_hook::libil2cpp::Gc<crate::System::Type>,
         liftedToNull: bool,
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Linq::Expressions::Interpreter::Instruction>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::System::Type>, bool),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Linq::Expressions::Interpreter::Instruction,
-                        >,
-                        2usize,
-                    >("Create")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Create",
-                            2usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<crate::System::Type>, bool),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Linq::Expressions::Interpreter::Instruction,
+                            >,
+                            2usize,
+                        >("Create")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Create",
+                                2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Linq::Expressions::Interpreter::Instruction,
         > = unsafe { cordl_method_info.invoke_unchecked((), (_cordl_type, liftedToNull))? };
@@ -174,26 +180,28 @@ impl crate::System::Linq::Expressions::Interpreter::NotEqualInstruction {
     pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
     }
     pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -207,14 +215,15 @@ impl crate::System::Linq::Expressions::Interpreter::NotEqualInstruction {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn get_ConsumedStack(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 4u16)
             .unwrap_or_else(|| {
@@ -231,8 +240,8 @@ impl crate::System::Linq::Expressions::Interpreter::NotEqualInstruction {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 9u16)
             .unwrap_or_else(|| {
@@ -247,8 +256,8 @@ impl crate::System::Linq::Expressions::Interpreter::NotEqualInstruction {
         Ok(__cordl_ret.into())
     }
     pub fn get_ProducedStack(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 5u16)
             .unwrap_or_else(|| {

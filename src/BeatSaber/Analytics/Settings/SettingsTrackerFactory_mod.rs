@@ -64,30 +64,32 @@ impl crate::BeatSaber::Analytics::Settings::SettingsTrackerFactory {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::BeatSaber::Analytics::Settings::AudioSettingsTracker>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Settings::AudioSettingsTracker,
-                        >,
-                        1usize,
-                    >("CreateAudio")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "CreateAudio", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Settings::AudioSettingsTracker,
+                            >,
+                            1usize,
+                        >("CreateAudio")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "CreateAudio", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::BeatSaber::Analytics::Settings::AudioSettingsTracker,
         > = unsafe { cordl_method_info.invoke_unchecked((), (sender))? };
@@ -100,30 +102,32 @@ impl crate::BeatSaber::Analytics::Settings::SettingsTrackerFactory {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::BeatSaber::Analytics::Settings::ColorsSettingsTracker>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Settings::ColorsSettingsTracker,
-                        >,
-                        1usize,
-                    >("CreateColors")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "CreateColors", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Settings::ColorsSettingsTracker,
+                            >,
+                            1usize,
+                        >("CreateColors")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "CreateColors", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::BeatSaber::Analytics::Settings::ColorsSettingsTracker,
         > = unsafe { cordl_method_info.invoke_unchecked((), (sender))? };
@@ -136,30 +140,32 @@ impl crate::BeatSaber::Analytics::Settings::SettingsTrackerFactory {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::BeatSaber::Analytics::Settings::ControllerSettingsTracker>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Settings::ControllerSettingsTracker,
-                        >,
-                        1usize,
-                    >("CreateController")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "CreateController", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Settings::ControllerSettingsTracker,
+                            >,
+                            1usize,
+                        >("CreateController")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "CreateController", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::BeatSaber::Analytics::Settings::ControllerSettingsTracker,
         > = unsafe { cordl_method_info.invoke_unchecked((), (sender))? };
@@ -174,30 +180,32 @@ impl crate::BeatSaber::Analytics::Settings::SettingsTrackerFactory {
             crate::BeatSaber::Analytics::Settings::EnvironmentsSettingsTracker,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Settings::EnvironmentsSettingsTracker,
-                        >,
-                        1usize,
-                    >("CreateEnvironments")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "CreateEnvironments", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Settings::EnvironmentsSettingsTracker,
+                            >,
+                            1usize,
+                        >("CreateEnvironments")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "CreateEnvironments", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::BeatSaber::Analytics::Settings::EnvironmentsSettingsTracker,
         > = unsafe { cordl_method_info.invoke_unchecked((), (sender))? };
@@ -210,30 +218,32 @@ impl crate::BeatSaber::Analytics::Settings::SettingsTrackerFactory {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::BeatSaber::Analytics::Settings::GraphicsSettingsTracker>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Settings::GraphicsSettingsTracker,
-                        >,
-                        1usize,
-                    >("CreateGraphics")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "CreateGraphics", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Settings::GraphicsSettingsTracker,
+                            >,
+                            1usize,
+                        >("CreateGraphics")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "CreateGraphics", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::BeatSaber::Analytics::Settings::GraphicsSettingsTracker,
         > = unsafe { cordl_method_info.invoke_unchecked((), (sender))? };
@@ -246,30 +256,32 @@ impl crate::BeatSaber::Analytics::Settings::SettingsTrackerFactory {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::BeatSaber::Analytics::Settings::MiscSettingsTracker>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Settings::MiscSettingsTracker,
-                        >,
-                        1usize,
-                    >("CreateMisc")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "CreateMisc", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Settings::MiscSettingsTracker,
+                            >,
+                            1usize,
+                        >("CreateMisc")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "CreateMisc", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::BeatSaber::Analytics::Settings::MiscSettingsTracker,
         > = unsafe { cordl_method_info.invoke_unchecked((), (sender))? };
@@ -282,30 +294,32 @@ impl crate::BeatSaber::Analytics::Settings::SettingsTrackerFactory {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::BeatSaber::Analytics::Settings::PlayerSettingsTracker>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
-                        >),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::BeatSaber::Analytics::Settings::PlayerSettingsTracker,
-                        >,
-                        1usize,
-                    >("CreatePlayer")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "CreatePlayer", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Gameplay::EventSenders::ISettingsEventSender,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::BeatSaber::Analytics::Settings::PlayerSettingsTracker,
+                            >,
+                            1usize,
+                        >("CreatePlayer")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "CreatePlayer", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::BeatSaber::Analytics::Settings::PlayerSettingsTracker,
         > = unsafe { cordl_method_info.invoke_unchecked((), (sender))? };

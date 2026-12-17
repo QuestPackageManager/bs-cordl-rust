@@ -60,26 +60,28 @@ impl crate::UnityEngine::UIElements::BackgroundPropertyHelper {
     pub fn ConvertScaleModeToBackgroundPosition(
         scaleMode: crate::UnityEngine::ScaleMode,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::BackgroundPosition> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::UnityEngine::ScaleMode),
-                        (),
-                        crate::UnityEngine::UIElements::BackgroundPosition,
-                        1usize,
-                    >("ConvertScaleModeToBackgroundPosition")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ConvertScaleModeToBackgroundPosition", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::UnityEngine::ScaleMode),
+                            (),
+                            crate::UnityEngine::UIElements::BackgroundPosition,
+                            1usize,
+                        >("ConvertScaleModeToBackgroundPosition")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ConvertScaleModeToBackgroundPosition", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::UnityEngine::UIElements::BackgroundPosition =
             unsafe { cordl_method_info.invoke_unchecked((), (scaleMode))? };
         Ok(__cordl_ret.into())
@@ -87,26 +89,28 @@ impl crate::UnityEngine::UIElements::BackgroundPropertyHelper {
     pub fn ConvertScaleModeToBackgroundRepeat(
         scaleMode: crate::UnityEngine::ScaleMode,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::BackgroundRepeat> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::UnityEngine::ScaleMode),
-                        (),
-                        crate::UnityEngine::UIElements::BackgroundRepeat,
-                        1usize,
-                    >("ConvertScaleModeToBackgroundRepeat")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ConvertScaleModeToBackgroundRepeat", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::UnityEngine::ScaleMode),
+                            (),
+                            crate::UnityEngine::UIElements::BackgroundRepeat,
+                            1usize,
+                        >("ConvertScaleModeToBackgroundRepeat")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ConvertScaleModeToBackgroundRepeat", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::UnityEngine::UIElements::BackgroundRepeat =
             unsafe { cordl_method_info.invoke_unchecked((), (scaleMode))? };
         Ok(__cordl_ret.into())
@@ -114,26 +118,28 @@ impl crate::UnityEngine::UIElements::BackgroundPropertyHelper {
     pub fn ConvertScaleModeToBackgroundSize(
         scaleMode: crate::UnityEngine::ScaleMode,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::BackgroundSize> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::UnityEngine::ScaleMode),
-                        (),
-                        crate::UnityEngine::UIElements::BackgroundSize,
-                        1usize,
-                    >("ConvertScaleModeToBackgroundSize")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ConvertScaleModeToBackgroundSize", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::UnityEngine::ScaleMode),
+                            (),
+                            crate::UnityEngine::UIElements::BackgroundSize,
+                            1usize,
+                        >("ConvertScaleModeToBackgroundSize")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ConvertScaleModeToBackgroundSize", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::UnityEngine::UIElements::BackgroundSize =
             unsafe { cordl_method_info.invoke_unchecked((), (scaleMode))? };
         Ok(__cordl_ret.into())
@@ -145,9 +151,9 @@ impl crate::UnityEngine::UIElements::BackgroundPropertyHelper {
         backgroundSize: crate::UnityEngine::UIElements::BackgroundSize,
         valid: quest_hook::libil2cpp::ByRefMut<bool>,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::ScaleMode> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -169,7 +175,8 @@ impl crate::UnityEngine::UIElements::BackgroundPropertyHelper {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::UnityEngine::ScaleMode = unsafe {
             cordl_method_info.invoke_unchecked(
                 (),

@@ -56,9 +56,9 @@ impl crate::Unity::IntegerTime::RationalTimeExtensions {
         _cordl_time: crate::Unity::IntegerTime::RationalTime,
         rate: crate::Unity::IntegerTime::RationalTime_TicksPerSecond,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::IntegerTime::RationalTime> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -77,7 +77,8 @@ impl crate::Unity::IntegerTime::RationalTimeExtensions {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::IntegerTime::RationalTime =
             unsafe { cordl_method_info.invoke_unchecked((), (_cordl_time, rate))? };
         Ok(__cordl_ret.into())
@@ -87,9 +88,9 @@ impl crate::Unity::IntegerTime::RationalTimeExtensions {
         rate: quest_hook::libil2cpp::ByRef<crate::Unity::IntegerTime::RationalTime_TicksPerSecond>,
         ret: quest_hook::libil2cpp::ByRefMut<crate::Unity::IntegerTime::RationalTime>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -113,7 +114,8 @@ impl crate::Unity::IntegerTime::RationalTimeExtensions {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (_cordl_time, rate, ret))? };
         Ok(__cordl_ret.into())

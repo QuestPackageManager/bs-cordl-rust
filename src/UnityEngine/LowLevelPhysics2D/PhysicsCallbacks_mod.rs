@@ -1,910 +1,3 @@
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
-)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-#[cfg_attr(feature = "derive_Clone", derive(Clone))]
-#[cfg_attr(feature = "derive_Default", derive(Default))]
-#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
-#[repr(C)]
-pub struct BodyUpdateCallbackTargets_PhysicsCallbacks_BodyUpdateTarget {
-    pub m_BodyUpdateEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent,
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Type
-for crate::UnityEngine::LowLevelPhysics2D::BodyUpdateCallbackTargets_PhysicsCallbacks_BodyUpdateTarget {
-    type Held<'a> = Self;
-    type HeldRaw = Self;
-    const NAMESPACE: &'static str = "UnityEngine.LowLevelPhysics2D";
-    const CLASS_NAME: &'static str = "PhysicsCallbacks/BodyUpdateCallbackTargets/BodyUpdateTarget";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<
-            &'static quest_hook::libil2cpp::Il2CppClass,
-        > = ::std::sync::OnceLock::new();
-        CLASS
-            .get_or_init(|| {
-                quest_hook::libil2cpp::Il2CppClass::find(
-                        "UnityEngine.LowLevelPhysics2D",
-                        "PhysicsCallbacks/BodyUpdateCallbackTargets/BodyUpdateTarget",
-                    )
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "Class {}.{} not found", "UnityEngine.LowLevelPhysics2D",
-                            "PhysicsCallbacks/BodyUpdateCallbackTargets/BodyUpdateTarget"
-                        )
-                    })
-            })
-    }
-    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class()
-                .is_assignable_from(ty.class())
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class()
-                .is_assignable_from(ty.class())
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Argument
-for crate::UnityEngine::LowLevelPhysics2D::BodyUpdateCallbackTargets_PhysicsCallbacks_BodyUpdateTarget {
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
-    }
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        <Self as quest_hook::libil2cpp::Type>::class()
-    }
-    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
-        self as *mut Self as *mut ::std::ffi::c_void
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Parameter
-for crate::UnityEngine::LowLevelPhysics2D::BodyUpdateCallbackTargets_PhysicsCallbacks_BodyUpdateTarget {
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
-    }
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        <Self as quest_hook::libil2cpp::Type>::class()
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
-        actual
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
-        self
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Returned
-for crate::UnityEngine::LowLevelPhysics2D::BodyUpdateCallbackTargets_PhysicsCallbacks_BodyUpdateTarget {
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
-    }
-    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
-        unsafe {
-            quest_hook::libil2cpp::raw::unbox(
-                quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()),
-            )
-        }
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Return
-for crate::UnityEngine::LowLevelPhysics2D::BodyUpdateCallbackTargets_PhysicsCallbacks_BodyUpdateTarget {
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
-        self
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
-        actual
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
-)]
-unsafe impl quest_hook::libil2cpp::ThisArgument
-for crate::UnityEngine::LowLevelPhysics2D::BodyUpdateCallbackTargets_PhysicsCallbacks_BodyUpdateTarget {
-    type Type = Self;
-    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
-    }
-    fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
-    }
-}
-#[cfg(
-    feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
-)]
-impl crate::UnityEngine::LowLevelPhysics2D::BodyUpdateCallbackTargets_PhysicsCallbacks_BodyUpdateTarget {
-    pub fn get_bodyTarget(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IBodyUpdateCallback,
-        >,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> = std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IBodyUpdateCallback,
-                        >,
-                        0usize,
-                    >("get_bodyTarget")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_bodyTarget", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IBodyUpdateCallback,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_bodyUpdateEvent(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> = std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent,
-                        0usize,
-                    >("get_bodyUpdateEvent")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_bodyUpdateEvent", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
-        let __cordl_ret: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent = unsafe {
-            cordl_method_info.invoke_unchecked(self, ())?
-        };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
-)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-#[cfg_attr(feature = "derive_Clone", derive(Clone))]
-#[cfg_attr(feature = "derive_Default", derive(Default))]
-#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
-#[repr(C)]
-pub struct ContactCallbackTargets_PhysicsCallbacks_ContactBeginTarget {
-    pub m_BeginEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent,
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Type
-for crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactBeginTarget {
-    type Held<'a> = Self;
-    type HeldRaw = Self;
-    const NAMESPACE: &'static str = "UnityEngine.LowLevelPhysics2D";
-    const CLASS_NAME: &'static str = "PhysicsCallbacks/ContactCallbackTargets/ContactBeginTarget";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<
-            &'static quest_hook::libil2cpp::Il2CppClass,
-        > = ::std::sync::OnceLock::new();
-        CLASS
-            .get_or_init(|| {
-                quest_hook::libil2cpp::Il2CppClass::find(
-                        "UnityEngine.LowLevelPhysics2D",
-                        "PhysicsCallbacks/ContactCallbackTargets/ContactBeginTarget",
-                    )
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "Class {}.{} not found", "UnityEngine.LowLevelPhysics2D",
-                            "PhysicsCallbacks/ContactCallbackTargets/ContactBeginTarget"
-                        )
-                    })
-            })
-    }
-    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class()
-                .is_assignable_from(ty.class())
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class()
-                .is_assignable_from(ty.class())
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Argument
-for crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactBeginTarget {
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
-    }
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        <Self as quest_hook::libil2cpp::Type>::class()
-    }
-    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
-        self as *mut Self as *mut ::std::ffi::c_void
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Parameter
-for crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactBeginTarget {
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
-    }
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        <Self as quest_hook::libil2cpp::Type>::class()
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
-        actual
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
-        self
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Returned
-for crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactBeginTarget {
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
-    }
-    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
-        unsafe {
-            quest_hook::libil2cpp::raw::unbox(
-                quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()),
-            )
-        }
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Return
-for crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactBeginTarget {
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
-        self
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
-        actual
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
-)]
-unsafe impl quest_hook::libil2cpp::ThisArgument
-for crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactBeginTarget {
-    type Type = Self;
-    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
-    }
-    fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
-    }
-}
-#[cfg(
-    feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
-)]
-impl crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactBeginTarget {
-    pub fn get_beginEvent(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> = std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent,
-                        0usize,
-                    >("get_beginEvent")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_beginEvent", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
-        let __cordl_ret: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent = unsafe {
-            cordl_method_info.invoke_unchecked(self, ())?
-        };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_shapeTargetA(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
-        >,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> = std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
-                        >,
-                        0usize,
-                    >("get_shapeTargetA")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_shapeTargetA", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_shapeTargetB(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
-        >,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> = std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
-                        >,
-                        0usize,
-                    >("get_shapeTargetB")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_shapeTargetB", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
-)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-#[cfg_attr(feature = "derive_Clone", derive(Clone))]
-#[cfg_attr(feature = "derive_Default", derive(Default))]
-#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
-#[repr(C)]
-pub struct ContactCallbackTargets_PhysicsCallbacks_ContactEndTarget {
-    pub m_EndEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent,
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Type
-for crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactEndTarget {
-    type Held<'a> = Self;
-    type HeldRaw = Self;
-    const NAMESPACE: &'static str = "UnityEngine.LowLevelPhysics2D";
-    const CLASS_NAME: &'static str = "PhysicsCallbacks/ContactCallbackTargets/ContactEndTarget";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<
-            &'static quest_hook::libil2cpp::Il2CppClass,
-        > = ::std::sync::OnceLock::new();
-        CLASS
-            .get_or_init(|| {
-                quest_hook::libil2cpp::Il2CppClass::find(
-                        "UnityEngine.LowLevelPhysics2D",
-                        "PhysicsCallbacks/ContactCallbackTargets/ContactEndTarget",
-                    )
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "Class {}.{} not found", "UnityEngine.LowLevelPhysics2D",
-                            "PhysicsCallbacks/ContactCallbackTargets/ContactEndTarget"
-                        )
-                    })
-            })
-    }
-    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class()
-                .is_assignable_from(ty.class())
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class()
-                .is_assignable_from(ty.class())
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Argument
-for crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactEndTarget {
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
-    }
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        <Self as quest_hook::libil2cpp::Type>::class()
-    }
-    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
-        self as *mut Self as *mut ::std::ffi::c_void
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Parameter
-for crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactEndTarget {
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
-    }
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        <Self as quest_hook::libil2cpp::Type>::class()
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
-        actual
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
-        self
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Returned
-for crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactEndTarget {
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
-    }
-    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
-        unsafe {
-            quest_hook::libil2cpp::raw::unbox(
-                quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()),
-            )
-        }
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Return
-for crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactEndTarget {
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
-        self
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
-        actual
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
-)]
-unsafe impl quest_hook::libil2cpp::ThisArgument
-for crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactEndTarget {
-    type Type = Self;
-    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
-    }
-    fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
-    }
-}
-#[cfg(
-    feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
-)]
-impl
-    crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactEndTarget
-{
-    pub fn get_endEvent(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent,
-                        0usize,
-                    >("get_endEvent")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_endEvent", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
-        let __cordl_ret: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_shapeTargetA(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
-        >,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
-                        >,
-                        0usize,
-                    >("get_shapeTargetA")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_shapeTargetA", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_shapeTargetB(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
-        >,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
-                        >,
-                        0usize,
-                    >("get_shapeTargetB")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_shapeTargetB", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
-)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-#[cfg_attr(feature = "derive_Clone", derive(Clone))]
-#[cfg_attr(feature = "derive_Default", derive(Default))]
-#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
-#[repr(C)]
-pub struct JointThresholdCallbackTargets_PhysicsCallbacks_JointThresholdTarget {
-    pub m_JointThresholdEvent:
-        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent,
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Type
-for crate::UnityEngine::LowLevelPhysics2D::JointThresholdCallbackTargets_PhysicsCallbacks_JointThresholdTarget {
-    type Held<'a> = Self;
-    type HeldRaw = Self;
-    const NAMESPACE: &'static str = "UnityEngine.LowLevelPhysics2D";
-    const CLASS_NAME: &'static str = "PhysicsCallbacks/JointThresholdCallbackTargets/JointThresholdTarget";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<
-            &'static quest_hook::libil2cpp::Il2CppClass,
-        > = ::std::sync::OnceLock::new();
-        CLASS
-            .get_or_init(|| {
-                quest_hook::libil2cpp::Il2CppClass::find(
-                        "UnityEngine.LowLevelPhysics2D",
-                        "PhysicsCallbacks/JointThresholdCallbackTargets/JointThresholdTarget",
-                    )
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "Class {}.{} not found", "UnityEngine.LowLevelPhysics2D",
-                            "PhysicsCallbacks/JointThresholdCallbackTargets/JointThresholdTarget"
-                        )
-                    })
-            })
-    }
-    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class()
-                .is_assignable_from(ty.class())
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class()
-                .is_assignable_from(ty.class())
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Argument
-for crate::UnityEngine::LowLevelPhysics2D::JointThresholdCallbackTargets_PhysicsCallbacks_JointThresholdTarget {
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
-    }
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        <Self as quest_hook::libil2cpp::Type>::class()
-    }
-    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
-        self as *mut Self as *mut ::std::ffi::c_void
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Parameter
-for crate::UnityEngine::LowLevelPhysics2D::JointThresholdCallbackTargets_PhysicsCallbacks_JointThresholdTarget {
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
-    }
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        <Self as quest_hook::libil2cpp::Type>::class()
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
-        actual
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
-        self
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Returned
-for crate::UnityEngine::LowLevelPhysics2D::JointThresholdCallbackTargets_PhysicsCallbacks_JointThresholdTarget {
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
-    }
-    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
-        unsafe {
-            quest_hook::libil2cpp::raw::unbox(
-                quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()),
-            )
-        }
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
-)]
-unsafe impl quest_hook::libil2cpp::Return
-for crate::UnityEngine::LowLevelPhysics2D::JointThresholdCallbackTargets_PhysicsCallbacks_JointThresholdTarget {
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
-        self
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
-        actual
-    }
-}
-#[cfg(
-    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
-)]
-unsafe impl quest_hook::libil2cpp::ThisArgument
-for crate::UnityEngine::LowLevelPhysics2D::JointThresholdCallbackTargets_PhysicsCallbacks_JointThresholdTarget {
-    type Type = Self;
-    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
-    }
-    fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
-    }
-}
-#[cfg(
-    feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
-)]
-impl crate::UnityEngine::LowLevelPhysics2D::JointThresholdCallbackTargets_PhysicsCallbacks_JointThresholdTarget {
-    pub fn get_jointTarget(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IJointThresholdCallback,
-        >,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> = std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IJointThresholdCallback,
-                        >,
-                        0usize,
-                    >("get_jointTarget")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_jointTarget", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IJointThresholdCallback,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_jointThresholdEvent(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> = std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent,
-                        0usize,
-                    >("get_jointThresholdEvent")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_jointThresholdEvent", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
-        let __cordl_ret: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent = unsafe {
-            cordl_method_info.invoke_unchecked(self, ())?
-        };
-        Ok(__cordl_ret.into())
-    }
-}
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks")]
 #[cfg_attr(feature = "derive_Debug", derive(Debug))]
 #[cfg_attr(feature = "derive_Clone", derive(Clone))]
@@ -1027,7 +120,7 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks")]
@@ -1202,7 +295,7 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets")]
@@ -1210,11 +303,11 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackT
     #[cfg(
         feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
     )]
-    pub type BodyUpdateTarget = crate::UnityEngine::LowLevelPhysics2D::BodyUpdateCallbackTargets_PhysicsCallbacks_BodyUpdateTarget;
+    pub type BodyUpdateTarget = crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackTargets_BodyUpdateTarget;
     pub fn Dispose(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1228,7 +321,8 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackT
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -1237,33 +331,35 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackT
         &mut self,
     ) -> quest_hook::libil2cpp::Result<
         crate::System::ReadOnlySpan_1<
-            crate::UnityEngine::LowLevelPhysics2D::BodyUpdateCallbackTargets_PhysicsCallbacks_BodyUpdateTarget,
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackTargets_BodyUpdateTarget,
         >,
     >{
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::System::ReadOnlySpan_1<
-                            crate::UnityEngine::LowLevelPhysics2D::BodyUpdateCallbackTargets_PhysicsCallbacks_BodyUpdateTarget,
-                        >,
-                        0usize,
-                    >("get_bodyUpdateCallbackTargets")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_bodyUpdateCallbackTargets", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::System::ReadOnlySpan_1<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackTargets_BodyUpdateTarget,
+                            >,
+                            0usize,
+                        >("get_bodyUpdateCallbackTargets")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_bodyUpdateCallbackTargets", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::System::ReadOnlySpan_1<
-            crate::UnityEngine::LowLevelPhysics2D::BodyUpdateCallbackTargets_PhysicsCallbacks_BodyUpdateTarget,
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackTargets_BodyUpdateTarget,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -1286,6 +382,223 @@ impl AsMut<crate::System::IDisposable>
 {
     fn as_mut(&mut self) -> &mut crate::System::IDisposable {
         unsafe { std::mem::transmute(self) }
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
+)]
+#[cfg_attr(feature = "derive_Debug", derive(Debug))]
+#[cfg_attr(feature = "derive_Clone", derive(Clone))]
+#[cfg_attr(feature = "derive_Default", derive(Default))]
+#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
+#[repr(C)]
+pub struct PhysicsCallbacks_BodyUpdateCallbackTargets_BodyUpdateTarget {
+    pub m_BodyUpdateEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent,
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Type
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackTargets_BodyUpdateTarget {
+    type Held<'a> = Self;
+    type HeldRaw = Self;
+    const NAMESPACE: &'static str = "UnityEngine.LowLevelPhysics2D";
+    const CLASS_NAME: &'static str = "PhysicsCallbacks/BodyUpdateCallbackTargets/BodyUpdateTarget";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<
+            &'static quest_hook::libil2cpp::Il2CppClass,
+        > = ::std::sync::OnceLock::new();
+        CLASS
+            .get_or_init(|| {
+                quest_hook::libil2cpp::Il2CppClass::find(
+                        "UnityEngine.LowLevelPhysics2D",
+                        "PhysicsCallbacks/BodyUpdateCallbackTargets/BodyUpdateTarget",
+                    )
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "Class {}.{} not found", "UnityEngine.LowLevelPhysics2D",
+                            "PhysicsCallbacks/BodyUpdateCallbackTargets/BodyUpdateTarget"
+                        )
+                    })
+            })
+    }
+    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        !ty.is_ref()
+            && ty
+                .class()
+                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
+    }
+    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        ty.is_ref()
+            && ty
+                .class()
+                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
+    }
+    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        !ty.is_ref()
+            && <Self as quest_hook::libil2cpp::Type>::class()
+                .is_assignable_from(ty.class())
+    }
+    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        ty.is_ref()
+            && <Self as quest_hook::libil2cpp::Type>::class()
+                .is_assignable_from(ty.class())
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Argument
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackTargets_BodyUpdateTarget {
+    type Type = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
+    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
+        self as *mut Self as *mut ::std::ffi::c_void
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Parameter
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackTargets_BodyUpdateTarget {
+    type Actual = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
+    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
+        actual
+    }
+    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
+        self
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Returned
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackTargets_BodyUpdateTarget {
+    type Type = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
+    }
+    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
+        unsafe {
+            quest_hook::libil2cpp::raw::unbox(
+                quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()),
+            )
+        }
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Return
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackTargets_BodyUpdateTarget {
+    type Actual = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
+    }
+    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
+        self
+    }
+    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
+        actual
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
+)]
+unsafe impl quest_hook::libil2cpp::ThisArgument
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackTargets_BodyUpdateTarget {
+    type Type = Self;
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
+    }
+    fn invokable(&mut self) -> *mut std::ffi::c_void {
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
+    }
+}
+#[cfg(
+    feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+BodyUpdateCallbackTargets+BodyUpdateTarget"
+)]
+impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_BodyUpdateCallbackTargets_BodyUpdateTarget {
+    pub fn get_bodyTarget(
+        &mut self,
+    ) -> quest_hook::libil2cpp::Result<
+        quest_hook::libil2cpp::Gc<
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IBodyUpdateCallback,
+        >,
+    > {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<
+                &'static quest_hook::libil2cpp::MethodInfo,
+            > = std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IBodyUpdateCallback,
+                            >,
+                            0usize,
+                        >("get_bodyTarget")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_bodyTarget", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
+        let __cordl_ret: quest_hook::libil2cpp::Gc<
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IBodyUpdateCallback,
+        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
+        Ok(__cordl_ret.into())
+    }
+    pub fn get_bodyUpdateEvent(
+        &mut self,
+    ) -> quest_hook::libil2cpp::Result<
+        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent,
+    > {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<
+                &'static quest_hook::libil2cpp::MethodInfo,
+            > = std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent,
+                            0usize,
+                        >("get_bodyUpdateEvent")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_bodyUpdateEvent", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
+        let __cordl_ret: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent = unsafe {
+            cordl_method_info.invoke_unchecked(self, ())?
+        };
+        Ok(__cordl_ret.into())
     }
 }
 #[cfg(
@@ -1429,7 +742,7 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets")]
@@ -1437,15 +750,15 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTarg
     #[cfg(
         feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
     )]
-    pub type ContactBeginTarget = crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactBeginTarget;
+    pub type ContactBeginTarget = crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactBeginTarget;
     #[cfg(
         feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
     )]
-    pub type ContactEndTarget = crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactEndTarget;
+    pub type ContactEndTarget = crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactEndTarget;
     pub fn Dispose(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1459,7 +772,8 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTarg
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -1468,33 +782,35 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTarg
         &mut self,
     ) -> quest_hook::libil2cpp::Result<
         crate::System::ReadOnlySpan_1<
-            crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactBeginTarget,
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactBeginTarget,
         >,
     >{
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::System::ReadOnlySpan_1<
-                            crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactBeginTarget,
-                        >,
-                        0usize,
-                    >("get_BeginCallbackTargets")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_BeginCallbackTargets", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::System::ReadOnlySpan_1<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactBeginTarget,
+                            >,
+                            0usize,
+                        >("get_BeginCallbackTargets")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_BeginCallbackTargets", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::System::ReadOnlySpan_1<
-            crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactBeginTarget,
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactBeginTarget,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -1502,33 +818,35 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTarg
         &mut self,
     ) -> quest_hook::libil2cpp::Result<
         crate::System::ReadOnlySpan_1<
-            crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactEndTarget,
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactEndTarget,
         >,
     >{
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::System::ReadOnlySpan_1<
-                            crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactEndTarget,
-                        >,
-                        0usize,
-                    >("get_EndCallbackTargets")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_EndCallbackTargets", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::System::ReadOnlySpan_1<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactEndTarget,
+                            >,
+                            0usize,
+                        >("get_EndCallbackTargets")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_EndCallbackTargets", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::System::ReadOnlySpan_1<
-            crate::UnityEngine::LowLevelPhysics2D::ContactCallbackTargets_PhysicsCallbacks_ContactEndTarget,
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactEndTarget,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -1551,6 +869,512 @@ impl AsMut<crate::System::IDisposable>
 {
     fn as_mut(&mut self) -> &mut crate::System::IDisposable {
         unsafe { std::mem::transmute(self) }
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
+)]
+#[cfg_attr(feature = "derive_Debug", derive(Debug))]
+#[cfg_attr(feature = "derive_Clone", derive(Clone))]
+#[cfg_attr(feature = "derive_Default", derive(Default))]
+#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
+#[repr(C)]
+pub struct PhysicsCallbacks_ContactCallbackTargets_ContactBeginTarget {
+    pub m_BeginEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent,
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Type
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactBeginTarget {
+    type Held<'a> = Self;
+    type HeldRaw = Self;
+    const NAMESPACE: &'static str = "UnityEngine.LowLevelPhysics2D";
+    const CLASS_NAME: &'static str = "PhysicsCallbacks/ContactCallbackTargets/ContactBeginTarget";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<
+            &'static quest_hook::libil2cpp::Il2CppClass,
+        > = ::std::sync::OnceLock::new();
+        CLASS
+            .get_or_init(|| {
+                quest_hook::libil2cpp::Il2CppClass::find(
+                        "UnityEngine.LowLevelPhysics2D",
+                        "PhysicsCallbacks/ContactCallbackTargets/ContactBeginTarget",
+                    )
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "Class {}.{} not found", "UnityEngine.LowLevelPhysics2D",
+                            "PhysicsCallbacks/ContactCallbackTargets/ContactBeginTarget"
+                        )
+                    })
+            })
+    }
+    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        !ty.is_ref()
+            && ty
+                .class()
+                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
+    }
+    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        ty.is_ref()
+            && ty
+                .class()
+                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
+    }
+    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        !ty.is_ref()
+            && <Self as quest_hook::libil2cpp::Type>::class()
+                .is_assignable_from(ty.class())
+    }
+    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        ty.is_ref()
+            && <Self as quest_hook::libil2cpp::Type>::class()
+                .is_assignable_from(ty.class())
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Argument
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactBeginTarget {
+    type Type = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
+    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
+        self as *mut Self as *mut ::std::ffi::c_void
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Parameter
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactBeginTarget {
+    type Actual = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
+    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
+        actual
+    }
+    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
+        self
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Returned
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactBeginTarget {
+    type Type = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
+    }
+    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
+        unsafe {
+            quest_hook::libil2cpp::raw::unbox(
+                quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()),
+            )
+        }
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Return
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactBeginTarget {
+    type Actual = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
+    }
+    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
+        self
+    }
+    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
+        actual
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
+)]
+unsafe impl quest_hook::libil2cpp::ThisArgument
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactBeginTarget {
+    type Type = Self;
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
+    }
+    fn invokable(&mut self) -> *mut std::ffi::c_void {
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
+    }
+}
+#[cfg(
+    feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactBeginTarget"
+)]
+impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactBeginTarget {
+    pub fn get_beginEvent(
+        &mut self,
+    ) -> quest_hook::libil2cpp::Result<
+        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent,
+    > {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<
+                &'static quest_hook::libil2cpp::MethodInfo,
+            > = std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent,
+                            0usize,
+                        >("get_beginEvent")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_beginEvent", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
+        let __cordl_ret: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent = unsafe {
+            cordl_method_info.invoke_unchecked(self, ())?
+        };
+        Ok(__cordl_ret.into())
+    }
+    pub fn get_shapeTargetA(
+        &mut self,
+    ) -> quest_hook::libil2cpp::Result<
+        quest_hook::libil2cpp::Gc<
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
+        >,
+    > {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<
+                &'static quest_hook::libil2cpp::MethodInfo,
+            > = std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
+                            >,
+                            0usize,
+                        >("get_shapeTargetA")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_shapeTargetA", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
+        let __cordl_ret: quest_hook::libil2cpp::Gc<
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
+        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
+        Ok(__cordl_ret.into())
+    }
+    pub fn get_shapeTargetB(
+        &mut self,
+    ) -> quest_hook::libil2cpp::Result<
+        quest_hook::libil2cpp::Gc<
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
+        >,
+    > {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<
+                &'static quest_hook::libil2cpp::MethodInfo,
+            > = std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
+                            >,
+                            0usize,
+                        >("get_shapeTargetB")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_shapeTargetB", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
+        let __cordl_ret: quest_hook::libil2cpp::Gc<
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
+        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
+        Ok(__cordl_ret.into())
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
+)]
+#[cfg_attr(feature = "derive_Debug", derive(Debug))]
+#[cfg_attr(feature = "derive_Clone", derive(Clone))]
+#[cfg_attr(feature = "derive_Default", derive(Default))]
+#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
+#[repr(C)]
+pub struct PhysicsCallbacks_ContactCallbackTargets_ContactEndTarget {
+    pub m_EndEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent,
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Type
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactEndTarget {
+    type Held<'a> = Self;
+    type HeldRaw = Self;
+    const NAMESPACE: &'static str = "UnityEngine.LowLevelPhysics2D";
+    const CLASS_NAME: &'static str = "PhysicsCallbacks/ContactCallbackTargets/ContactEndTarget";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<
+            &'static quest_hook::libil2cpp::Il2CppClass,
+        > = ::std::sync::OnceLock::new();
+        CLASS
+            .get_or_init(|| {
+                quest_hook::libil2cpp::Il2CppClass::find(
+                        "UnityEngine.LowLevelPhysics2D",
+                        "PhysicsCallbacks/ContactCallbackTargets/ContactEndTarget",
+                    )
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "Class {}.{} not found", "UnityEngine.LowLevelPhysics2D",
+                            "PhysicsCallbacks/ContactCallbackTargets/ContactEndTarget"
+                        )
+                    })
+            })
+    }
+    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        !ty.is_ref()
+            && ty
+                .class()
+                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
+    }
+    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        ty.is_ref()
+            && ty
+                .class()
+                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
+    }
+    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        !ty.is_ref()
+            && <Self as quest_hook::libil2cpp::Type>::class()
+                .is_assignable_from(ty.class())
+    }
+    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        ty.is_ref()
+            && <Self as quest_hook::libil2cpp::Type>::class()
+                .is_assignable_from(ty.class())
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Argument
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactEndTarget {
+    type Type = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
+    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
+        self as *mut Self as *mut ::std::ffi::c_void
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Parameter
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactEndTarget {
+    type Actual = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
+    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
+        actual
+    }
+    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
+        self
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Returned
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactEndTarget {
+    type Type = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
+    }
+    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
+        unsafe {
+            quest_hook::libil2cpp::raw::unbox(
+                quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()),
+            )
+        }
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Return
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactEndTarget {
+    type Actual = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
+    }
+    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
+        self
+    }
+    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
+        actual
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
+)]
+unsafe impl quest_hook::libil2cpp::ThisArgument
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactEndTarget {
+    type Type = Self;
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
+    }
+    fn invokable(&mut self) -> *mut std::ffi::c_void {
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
+    }
+}
+#[cfg(
+    feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ContactCallbackTargets+ContactEndTarget"
+)]
+impl
+    crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ContactCallbackTargets_ContactEndTarget
+{
+    pub fn get_endEvent(
+        &mut self,
+    ) -> quest_hook::libil2cpp::Result<
+        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent,
+    > {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent,
+                            0usize,
+                        >("get_endEvent")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_endEvent", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
+        let __cordl_ret: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent =
+            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
+        Ok(__cordl_ret.into())
+    }
+    pub fn get_shapeTargetA(
+        &mut self,
+    ) -> quest_hook::libil2cpp::Result<
+        quest_hook::libil2cpp::Gc<
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
+        >,
+    > {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
+                            >,
+                            0usize,
+                        >("get_shapeTargetA")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_shapeTargetA", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
+        let __cordl_ret: quest_hook::libil2cpp::Gc<
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
+        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
+        Ok(__cordl_ret.into())
+    }
+    pub fn get_shapeTargetB(
+        &mut self,
+    ) -> quest_hook::libil2cpp::Result<
+        quest_hook::libil2cpp::Gc<
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
+        >,
+    > {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
+                            >,
+                            0usize,
+                        >("get_shapeTargetB")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_shapeTargetB", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
+        let __cordl_ret: quest_hook::libil2cpp::Gc<
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback,
+        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
+        Ok(__cordl_ret.into())
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+IBodyUpdateCallback")]
@@ -1620,8 +1444,8 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IBodyUpdateCallback
         &mut self,
         bodyUpdateEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 0u16)
             .unwrap_or_else(|| {
@@ -1735,8 +1559,8 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback {
         &mut self,
         beginEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 0u16)
             .unwrap_or_else(|| {
@@ -1754,8 +1578,8 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactCallback {
         &mut self,
         endEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 1u16)
             .unwrap_or_else(|| {
@@ -1875,8 +1699,8 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IContactFilterCallb
         &mut self,
         contactFilterEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactFilterEvent,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 0u16)
             .unwrap_or_else(|| {
@@ -2000,8 +1824,8 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IJointThresholdCall
         &mut self,
         thresholdEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 0u16)
             .unwrap_or_else(|| {
@@ -2119,8 +1943,8 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IPreSolveCallback {
         &mut self,
         preSolveEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 0u16)
             .unwrap_or_else(|| {
@@ -2234,8 +2058,8 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback {
         &mut self,
         beginEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 0u16)
             .unwrap_or_else(|| {
@@ -2253,8 +2077,8 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback {
         &mut self,
         endEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 1u16)
             .unwrap_or_else(|| {
@@ -2443,7 +2267,7 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets")]
@@ -2451,11 +2275,11 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallb
     #[cfg(
         feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
     )]
-    pub type JointThresholdTarget = crate::UnityEngine::LowLevelPhysics2D::JointThresholdCallbackTargets_PhysicsCallbacks_JointThresholdTarget;
+    pub type JointThresholdTarget = crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallbackTargets_JointThresholdTarget;
     pub fn Dispose(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2469,7 +2293,8 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallb
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -2478,33 +2303,35 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallb
         &mut self,
     ) -> quest_hook::libil2cpp::Result<
         crate::System::ReadOnlySpan_1<
-            crate::UnityEngine::LowLevelPhysics2D::JointThresholdCallbackTargets_PhysicsCallbacks_JointThresholdTarget,
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallbackTargets_JointThresholdTarget,
         >,
     >{
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::System::ReadOnlySpan_1<
-                            crate::UnityEngine::LowLevelPhysics2D::JointThresholdCallbackTargets_PhysicsCallbacks_JointThresholdTarget,
-                        >,
-                        0usize,
-                    >("get_jointThresholdCallbackTargets")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_jointThresholdCallbackTargets", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::System::ReadOnlySpan_1<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallbackTargets_JointThresholdTarget,
+                            >,
+                            0usize,
+                        >("get_jointThresholdCallbackTargets")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_jointThresholdCallbackTargets", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::System::ReadOnlySpan_1<
-            crate::UnityEngine::LowLevelPhysics2D::JointThresholdCallbackTargets_PhysicsCallbacks_JointThresholdTarget,
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallbackTargets_JointThresholdTarget,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -2527,6 +2354,224 @@ impl AsMut<crate::System::IDisposable>
 {
     fn as_mut(&mut self) -> &mut crate::System::IDisposable {
         unsafe { std::mem::transmute(self) }
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
+)]
+#[cfg_attr(feature = "derive_Debug", derive(Debug))]
+#[cfg_attr(feature = "derive_Clone", derive(Clone))]
+#[cfg_attr(feature = "derive_Default", derive(Default))]
+#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
+#[repr(C)]
+pub struct PhysicsCallbacks_JointThresholdCallbackTargets_JointThresholdTarget {
+    pub m_JointThresholdEvent:
+        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent,
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Type
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallbackTargets_JointThresholdTarget {
+    type Held<'a> = Self;
+    type HeldRaw = Self;
+    const NAMESPACE: &'static str = "UnityEngine.LowLevelPhysics2D";
+    const CLASS_NAME: &'static str = "PhysicsCallbacks/JointThresholdCallbackTargets/JointThresholdTarget";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<
+            &'static quest_hook::libil2cpp::Il2CppClass,
+        > = ::std::sync::OnceLock::new();
+        CLASS
+            .get_or_init(|| {
+                quest_hook::libil2cpp::Il2CppClass::find(
+                        "UnityEngine.LowLevelPhysics2D",
+                        "PhysicsCallbacks/JointThresholdCallbackTargets/JointThresholdTarget",
+                    )
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "Class {}.{} not found", "UnityEngine.LowLevelPhysics2D",
+                            "PhysicsCallbacks/JointThresholdCallbackTargets/JointThresholdTarget"
+                        )
+                    })
+            })
+    }
+    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        !ty.is_ref()
+            && ty
+                .class()
+                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
+    }
+    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        ty.is_ref()
+            && ty
+                .class()
+                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
+    }
+    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        !ty.is_ref()
+            && <Self as quest_hook::libil2cpp::Type>::class()
+                .is_assignable_from(ty.class())
+    }
+    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        ty.is_ref()
+            && <Self as quest_hook::libil2cpp::Type>::class()
+                .is_assignable_from(ty.class())
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Argument
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallbackTargets_JointThresholdTarget {
+    type Type = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
+    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
+        self as *mut Self as *mut ::std::ffi::c_void
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Parameter
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallbackTargets_JointThresholdTarget {
+    type Actual = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
+    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
+        actual
+    }
+    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
+        self
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Returned
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallbackTargets_JointThresholdTarget {
+    type Type = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
+    }
+    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
+        unsafe {
+            quest_hook::libil2cpp::raw::unbox(
+                quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()),
+            )
+        }
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
+)]
+unsafe impl quest_hook::libil2cpp::Return
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallbackTargets_JointThresholdTarget {
+    type Actual = Self;
+    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
+    }
+    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
+        self
+    }
+    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
+        actual
+    }
+}
+#[cfg(
+    feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
+)]
+unsafe impl quest_hook::libil2cpp::ThisArgument
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallbackTargets_JointThresholdTarget {
+    type Type = Self;
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+        <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
+    }
+    fn invokable(&mut self) -> *mut std::ffi::c_void {
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
+    }
+}
+#[cfg(
+    feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+JointThresholdCallbackTargets+JointThresholdTarget"
+)]
+impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_JointThresholdCallbackTargets_JointThresholdTarget {
+    pub fn get_jointTarget(
+        &mut self,
+    ) -> quest_hook::libil2cpp::Result<
+        quest_hook::libil2cpp::Gc<
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IJointThresholdCallback,
+        >,
+    > {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<
+                &'static quest_hook::libil2cpp::MethodInfo,
+            > = std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IJointThresholdCallback,
+                            >,
+                            0usize,
+                        >("get_jointTarget")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_jointTarget", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
+        let __cordl_ret: quest_hook::libil2cpp::Gc<
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_IJointThresholdCallback,
+        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
+        Ok(__cordl_ret.into())
+    }
+    pub fn get_jointThresholdEvent(
+        &mut self,
+    ) -> quest_hook::libil2cpp::Result<
+        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent,
+    > {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<
+                &'static quest_hook::libil2cpp::MethodInfo,
+            > = std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent,
+                            0usize,
+                        >("get_jointThresholdEvent")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_jointThresholdEvent", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
+        let __cordl_ret: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent = unsafe {
+            cordl_method_info.invoke_unchecked(self, ())?
+        };
+        Ok(__cordl_ret.into())
     }
 }
 #[cfg(
@@ -2670,7 +2715,7 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets")]
@@ -2678,15 +2723,15 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTarg
     #[cfg(
         feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerBeginTarget"
     )]
-    pub type TriggerBeginTarget = crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerBeginTarget;
+    pub type TriggerBeginTarget = crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerBeginTarget;
     #[cfg(
         feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerEndTarget"
     )]
-    pub type TriggerEndTarget = crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerEndTarget;
+    pub type TriggerEndTarget = crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerEndTarget;
     pub fn Dispose(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2700,7 +2745,8 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTarg
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -2709,33 +2755,35 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTarg
         &mut self,
     ) -> quest_hook::libil2cpp::Result<
         crate::System::ReadOnlySpan_1<
-            crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerBeginTarget,
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerBeginTarget,
         >,
     >{
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::System::ReadOnlySpan_1<
-                            crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerBeginTarget,
-                        >,
-                        0usize,
-                    >("get_BeginCallbackTargets")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_BeginCallbackTargets", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::System::ReadOnlySpan_1<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerBeginTarget,
+                            >,
+                            0usize,
+                        >("get_BeginCallbackTargets")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_BeginCallbackTargets", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::System::ReadOnlySpan_1<
-            crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerBeginTarget,
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerBeginTarget,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -2743,33 +2791,35 @@ impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTarg
         &mut self,
     ) -> quest_hook::libil2cpp::Result<
         crate::System::ReadOnlySpan_1<
-            crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerEndTarget,
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerEndTarget,
         >,
     >{
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::System::ReadOnlySpan_1<
-                            crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerEndTarget,
-                        >,
-                        0usize,
-                    >("get_EndCallbackTargets")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_EndCallbackTargets", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::System::ReadOnlySpan_1<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerEndTarget,
+                            >,
+                            0usize,
+                        >("get_EndCallbackTargets")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_EndCallbackTargets", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::System::ReadOnlySpan_1<
-            crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerEndTarget,
+            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerEndTarget,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -2802,14 +2852,14 @@ impl AsMut<crate::System::IDisposable>
 #[cfg_attr(feature = "derive_Default", derive(Default))]
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[repr(C)]
-pub struct TriggerCallbackTargets_PhysicsCallbacks_TriggerBeginTarget {
+pub struct PhysicsCallbacks_TriggerCallbackTargets_TriggerBeginTarget {
     pub m_BeginEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent,
 }
 #[cfg(
     feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerBeginTarget"
 )]
 unsafe impl quest_hook::libil2cpp::Type
-for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerBeginTarget {
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerBeginTarget {
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.LowLevelPhysics2D";
@@ -2859,7 +2909,7 @@ for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbac
     feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerBeginTarget"
 )]
 unsafe impl quest_hook::libil2cpp::Argument
-for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerBeginTarget {
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerBeginTarget {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
@@ -2875,7 +2925,7 @@ for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbac
     feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerBeginTarget"
 )]
 unsafe impl quest_hook::libil2cpp::Parameter
-for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerBeginTarget {
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerBeginTarget {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
@@ -2894,7 +2944,7 @@ for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbac
     feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerBeginTarget"
 )]
 unsafe impl quest_hook::libil2cpp::Returned
-for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerBeginTarget {
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerBeginTarget {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
@@ -2911,7 +2961,7 @@ for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbac
     feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerBeginTarget"
 )]
 unsafe impl quest_hook::libil2cpp::Return
-for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerBeginTarget {
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerBeginTarget {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
@@ -2927,43 +2977,47 @@ for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbac
     feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerBeginTarget"
 )]
 unsafe impl quest_hook::libil2cpp::ThisArgument
-for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerBeginTarget {
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerBeginTarget {
     type Type = Self;
     fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(
     feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerBeginTarget"
 )]
-impl crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerBeginTarget {
+impl crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerBeginTarget {
     pub fn get_beginEvent(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<
         crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> = std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent,
-                        0usize,
-                    >("get_beginEvent")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_beginEvent", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<
+                &'static quest_hook::libil2cpp::MethodInfo,
+            > = std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent,
+                            0usize,
+                        >("get_beginEvent")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_beginEvent", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent = unsafe {
             cordl_method_info.invoke_unchecked(self, ())?
         };
@@ -2976,27 +3030,31 @@ impl crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallba
             crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> = std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
-                        >,
-                        0usize,
-                    >("get_triggerShapeTarget")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_triggerShapeTarget", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<
+                &'static quest_hook::libil2cpp::MethodInfo,
+            > = std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
+                            >,
+                            0usize,
+                        >("get_triggerShapeTarget")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_triggerShapeTarget", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -3009,27 +3067,31 @@ impl crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallba
             crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> = std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
-                        >,
-                        0usize,
-                    >("get_visitorShapeTarget")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_visitorShapeTarget", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<
+                &'static quest_hook::libil2cpp::MethodInfo,
+            > = std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
+                            >,
+                            0usize,
+                        >("get_visitorShapeTarget")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_visitorShapeTarget", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -3044,14 +3106,14 @@ impl crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallba
 #[cfg_attr(feature = "derive_Default", derive(Default))]
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[repr(C)]
-pub struct TriggerCallbackTargets_PhysicsCallbacks_TriggerEndTarget {
+pub struct PhysicsCallbacks_TriggerCallbackTargets_TriggerEndTarget {
     pub m_EndEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent,
 }
 #[cfg(
     feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerEndTarget"
 )]
 unsafe impl quest_hook::libil2cpp::Type
-for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerEndTarget {
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerEndTarget {
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.LowLevelPhysics2D";
@@ -3101,7 +3163,7 @@ for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbac
     feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerEndTarget"
 )]
 unsafe impl quest_hook::libil2cpp::Argument
-for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerEndTarget {
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerEndTarget {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
@@ -3117,7 +3179,7 @@ for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbac
     feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerEndTarget"
 )]
 unsafe impl quest_hook::libil2cpp::Parameter
-for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerEndTarget {
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerEndTarget {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
@@ -3136,7 +3198,7 @@ for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbac
     feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerEndTarget"
 )]
 unsafe impl quest_hook::libil2cpp::Returned
-for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerEndTarget {
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerEndTarget {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
@@ -3153,7 +3215,7 @@ for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbac
     feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerEndTarget"
 )]
 unsafe impl quest_hook::libil2cpp::Return
-for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerEndTarget {
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerEndTarget {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
@@ -3169,46 +3231,48 @@ for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbac
     feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerEndTarget"
 )]
 unsafe impl quest_hook::libil2cpp::ThisArgument
-for crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerEndTarget {
+for crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerEndTarget {
     type Type = Self;
     fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(
     feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+TriggerCallbackTargets+TriggerEndTarget"
 )]
 impl
-    crate::UnityEngine::LowLevelPhysics2D::TriggerCallbackTargets_PhysicsCallbacks_TriggerEndTarget
+    crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_TriggerCallbackTargets_TriggerEndTarget
 {
     pub fn get_endEvent(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<
         crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent,
-                        0usize,
-                    >("get_endEvent")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_endEvent", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent,
+                            0usize,
+                        >("get_endEvent")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_endEvent", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -3220,28 +3284,30 @@ impl
             crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
-                        >,
-                        0usize,
-                    >("get_triggerShapeTarget")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_triggerShapeTarget", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
+                            >,
+                            0usize,
+                        >("get_triggerShapeTarget")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_triggerShapeTarget", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
@@ -3254,28 +3320,30 @@ impl
             crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
-                        >,
-                        0usize,
-                    >("get_visitorShapeTarget")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_visitorShapeTarget", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
+                            >,
+                            0usize,
+                        >("get_visitorShapeTarget")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_visitorShapeTarget", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::UnityEngine::LowLevelPhysics2D::PhysicsCallbacks_ITriggerCallback,
         > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };

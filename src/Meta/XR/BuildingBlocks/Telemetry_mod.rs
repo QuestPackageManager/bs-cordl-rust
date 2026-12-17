@@ -56,9 +56,9 @@ impl crate::Meta::XR::BuildingBlocks::Telemetry {
         marker: crate::GlobalNamespace::OVRTelemetryMarker,
         block: quest_hook::libil2cpp::Gc<crate::Meta::XR::BuildingBlocks::BuildingBlock>,
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRTelemetryMarker> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -79,7 +79,8 @@ impl crate::Meta::XR::BuildingBlocks::Telemetry {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTelemetryMarker =
             unsafe { cordl_method_info.invoke_unchecked((), (marker, block))? };
         Ok(__cordl_ret.into())
@@ -88,9 +89,9 @@ impl crate::Meta::XR::BuildingBlocks::Telemetry {
         marker: crate::GlobalNamespace::OVRTelemetryMarker,
         block: quest_hook::libil2cpp::Gc<crate::Meta::XR::BuildingBlocks::BuildingBlock>,
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRTelemetryMarker> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -111,7 +112,8 @@ impl crate::Meta::XR::BuildingBlocks::Telemetry {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTelemetryMarker =
             unsafe { cordl_method_info.invoke_unchecked((), (marker, block))? };
         Ok(__cordl_ret.into())
@@ -122,9 +124,9 @@ impl crate::Meta::XR::BuildingBlocks::Telemetry {
             crate::Meta::XR::BuildingBlocks::InstallationRoutineCheckpoint,
         >,
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRTelemetryMarker> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -145,7 +147,8 @@ impl crate::Meta::XR::BuildingBlocks::Telemetry {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTelemetryMarker =
             unsafe { cordl_method_info.invoke_unchecked((), (marker, checkpoint))? };
         Ok(__cordl_ret.into())
@@ -154,9 +157,9 @@ impl crate::Meta::XR::BuildingBlocks::Telemetry {
         marker: crate::GlobalNamespace::OVRTelemetryMarker,
         scene: crate::UnityEngine::SceneManagement::Scene,
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::OVRTelemetryMarker> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -175,7 +178,8 @@ impl crate::Meta::XR::BuildingBlocks::Telemetry {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::OVRTelemetryMarker =
             unsafe { cordl_method_info.invoke_unchecked((), (marker, scene))? };
         Ok(__cordl_ret.into())

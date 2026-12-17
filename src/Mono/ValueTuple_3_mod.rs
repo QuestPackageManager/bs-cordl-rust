@@ -28,9 +28,9 @@ unsafe impl<
     const NAMESPACE: &'static str = "Mono";
     const CLASS_NAME: &'static str = "ValueTuple`3";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("Mono", "ValueTuple`3")
                 .unwrap_or_else(|| panic!("Class {}.{} not found", "Mono", "ValueTuple`3"))
                 .make_generic::<(T1, T2, T3)>()
@@ -154,7 +154,7 @@ unsafe impl<
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "Mono+ValueTuple_3")]

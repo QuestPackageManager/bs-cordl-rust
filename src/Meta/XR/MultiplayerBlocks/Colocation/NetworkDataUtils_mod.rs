@@ -67,9 +67,9 @@ impl crate::Meta::XR::MultiplayerBlocks::Colocation::NetworkDataUtils {
             >,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -87,7 +87,8 @@ impl crate::Meta::XR::MultiplayerBlocks::Colocation::NetworkDataUtils {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Collections::Generic::List_1<
                 crate::Meta::XR::MultiplayerBlocks::Colocation::Player,
@@ -104,9 +105,9 @@ impl crate::Meta::XR::MultiplayerBlocks::Colocation::NetworkDataUtils {
             >,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -124,7 +125,8 @@ impl crate::Meta::XR::MultiplayerBlocks::Colocation::NetworkDataUtils {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Collections::Generic::List_1<
                 crate::Meta::XR::MultiplayerBlocks::Colocation::Player,
@@ -135,9 +137,9 @@ impl crate::Meta::XR::MultiplayerBlocks::Colocation::NetworkDataUtils {
     pub fn GetOculusIdOfColocatedGroupOwnerFromColocationGroupId(
         colocationGroupId: u32,
     ) -> quest_hook::libil2cpp::Result<crate::System::Nullable_1<u64>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -153,7 +155,8 @@ impl crate::Meta::XR::MultiplayerBlocks::Colocation::NetworkDataUtils {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::System::Nullable_1<u64> =
             unsafe { cordl_method_info.invoke_unchecked((), (colocationGroupId))? };
         Ok(__cordl_ret.into())
@@ -163,9 +166,9 @@ impl crate::Meta::XR::MultiplayerBlocks::Colocation::NetworkDataUtils {
     ) -> quest_hook::libil2cpp::Result<
         crate::System::Nullable_1<crate::Meta::XR::MultiplayerBlocks::Colocation::Player>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -181,7 +184,8 @@ impl crate::Meta::XR::MultiplayerBlocks::Colocation::NetworkDataUtils {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::System::Nullable_1<
             crate::Meta::XR::MultiplayerBlocks::Colocation::Player,
         > = unsafe { cordl_method_info.invoke_unchecked((), (oculusId))? };

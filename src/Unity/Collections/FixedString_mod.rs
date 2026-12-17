@@ -53,9 +53,9 @@ impl crate::Unity::Collections::FixedString {
         formatString: crate::Unity::Collections::FixedString128Bytes,
         arg0: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -74,7 +74,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0))? };
         Ok(__cordl_ret.into())
@@ -84,9 +85,9 @@ impl crate::Unity::Collections::FixedString {
         arg0: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg1: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -106,7 +107,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -117,9 +119,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -140,7 +142,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -156,10 +159,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -189,7 +192,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -200,9 +204,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg2: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -223,7 +227,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -234,9 +239,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg2: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -257,7 +262,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -272,10 +278,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -304,7 +310,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -320,10 +327,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -353,7 +360,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -372,10 +380,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -405,7 +413,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -421,10 +430,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -454,7 +463,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -470,10 +480,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -503,7 +513,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -513,9 +524,9 @@ impl crate::Unity::Collections::FixedString {
         arg0: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg1: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -535,7 +546,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -546,9 +558,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: f32,
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -569,7 +581,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -585,10 +598,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -618,7 +631,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -629,9 +643,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: f32,
         arg2: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -652,7 +666,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -663,9 +678,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: f32,
         arg2: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -686,7 +701,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -696,9 +712,9 @@ impl crate::Unity::Collections::FixedString {
         arg0: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg1: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -718,7 +734,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -729,9 +746,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: i32,
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -752,7 +769,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -768,10 +786,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -801,7 +819,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -812,9 +831,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: i32,
         arg2: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -835,7 +854,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -846,9 +866,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: i32,
         arg2: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -869,7 +889,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -883,38 +904,42 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, T1),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        2usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            2usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::FixedString128Bytes, T1),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            2usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                2usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0))? };
         Ok(__cordl_ret.into())
@@ -929,10 +954,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -961,7 +986,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -977,10 +1003,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -1010,7 +1036,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1029,10 +1056,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -1062,7 +1089,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1078,10 +1106,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -1111,7 +1139,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1127,10 +1156,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -1160,7 +1189,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1178,38 +1208,42 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, T1, T2),
-                        (T1, T2),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        3usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            3usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1, T2)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1, T2)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::FixedString128Bytes, T1, T2),
+                            (T1, T2),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            3usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                3usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1, T2)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -1228,10 +1262,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -1261,7 +1295,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1283,38 +1318,42 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, T1, T2, T3),
-                        (T1, T2, T3),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1, T2, T3)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1, T2, T3)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::FixedString128Bytes, T1, T2, T3),
+                            (T1, T2, T3),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1, T2, T3)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1333,38 +1372,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, T1, T2, f32),
-                        (T1, T2),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1, T2)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1, T2)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                T1,
+                                T2,
+                                f32,
+                            ),
+                            (T1, T2),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1, T2)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1383,38 +1431,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, T1, T2, i32),
-                        (T1, T2),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1, T2)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1, T2)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                T1,
+                                T2,
+                                i32,
+                            ),
+                            (T1, T2),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1, T2)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1429,38 +1486,42 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, T1, f32),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        3usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            3usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::FixedString128Bytes, T1, f32),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            3usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                3usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -1476,10 +1537,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -1509,7 +1570,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1528,38 +1590,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, T1, f32, T2),
-                        (T1, T2),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1, T2)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1, T2)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                T1,
+                                f32,
+                                T2,
+                            ),
+                            (T1, T2),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1, T2)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1575,38 +1646,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, T1, f32, f32),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                T1,
+                                f32,
+                                f32,
+                            ),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1622,38 +1702,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, T1, f32, i32),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                T1,
+                                f32,
+                                i32,
+                            ),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1668,38 +1757,42 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, T1, i32),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        3usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            3usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::FixedString128Bytes, T1, i32),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            3usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                3usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -1715,10 +1808,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -1748,7 +1841,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1767,38 +1861,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, T1, i32, T2),
-                        (T1, T2),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1, T2)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1, T2)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                T1,
+                                i32,
+                                T2,
+                            ),
+                            (T1, T2),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1, T2)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1814,38 +1917,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, T1, i32, f32),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                T1,
+                                i32,
+                                f32,
+                            ),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1861,38 +1973,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, T1, i32, i32),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                T1,
+                                i32,
+                                i32,
+                            ),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -1901,26 +2022,28 @@ impl crate::Unity::Collections::FixedString {
         formatString: crate::Unity::Collections::FixedString128Bytes,
         arg0: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, f32),
-                        (),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        2usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            2usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::FixedString128Bytes, f32),
+                            (),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            2usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0))? };
         Ok(__cordl_ret.into())
@@ -1930,9 +2053,9 @@ impl crate::Unity::Collections::FixedString {
         arg0: f32,
         arg1: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1952,7 +2075,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -1963,9 +2087,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1986,7 +2110,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2002,10 +2127,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -2035,7 +2160,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2046,9 +2172,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg2: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2069,7 +2195,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2080,9 +2207,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg2: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2103,7 +2230,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2118,38 +2246,42 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, f32, T1),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        3usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            3usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::FixedString128Bytes, f32, T1),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            3usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                3usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -2165,10 +2297,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -2198,7 +2330,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2217,38 +2350,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, f32, T1, T2),
-                        (T1, T2),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1, T2)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1, T2)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                f32,
+                                T1,
+                                T2,
+                            ),
+                            (T1, T2),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1, T2)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2264,38 +2406,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, f32, T1, f32),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                f32,
+                                T1,
+                                f32,
+                            ),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2311,38 +2462,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, f32, T1, i32),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                f32,
+                                T1,
+                                i32,
+                            ),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2352,26 +2512,28 @@ impl crate::Unity::Collections::FixedString {
         arg0: f32,
         arg1: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, f32, f32),
-                        (),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        3usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            3usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::FixedString128Bytes, f32, f32),
+                            (),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            3usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                3usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -2382,9 +2544,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: f32,
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2405,7 +2567,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2421,38 +2584,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, f32, f32, T1),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                f32,
+                                f32,
+                                T1,
+                            ),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2463,9 +2635,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: f32,
         arg2: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2486,7 +2658,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2497,9 +2670,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: f32,
         arg2: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2520,7 +2693,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2530,26 +2704,28 @@ impl crate::Unity::Collections::FixedString {
         arg0: f32,
         arg1: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, f32, i32),
-                        (),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        3usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            3usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::FixedString128Bytes, f32, i32),
+                            (),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            3usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                3usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -2560,9 +2736,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: i32,
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2583,7 +2759,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2599,38 +2776,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, f32, i32, T1),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                f32,
+                                i32,
+                                T1,
+                            ),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2641,9 +2827,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: i32,
         arg2: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2664,7 +2850,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2675,9 +2862,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: i32,
         arg2: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2698,7 +2885,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2707,26 +2895,28 @@ impl crate::Unity::Collections::FixedString {
         formatString: crate::Unity::Collections::FixedString128Bytes,
         arg0: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, i32),
-                        (),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        2usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            2usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::FixedString128Bytes, i32),
+                            (),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            2usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0))? };
         Ok(__cordl_ret.into())
@@ -2736,9 +2926,9 @@ impl crate::Unity::Collections::FixedString {
         arg0: i32,
         arg1: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2758,7 +2948,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -2769,9 +2960,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2792,7 +2983,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2808,10 +3000,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -2841,7 +3033,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2852,9 +3045,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg2: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2875,7 +3068,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2886,9 +3080,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg2: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2909,7 +3103,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -2924,38 +3119,42 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, i32, T1),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        3usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            3usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::FixedString128Bytes, i32, T1),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            3usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                3usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -2971,10 +3170,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -3004,7 +3203,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -3023,38 +3223,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, i32, T1, T2),
-                        (T1, T2),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1, T2)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1, T2)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                i32,
+                                T1,
+                                T2,
+                            ),
+                            (T1, T2),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1, T2)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -3070,38 +3279,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, i32, T1, f32),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                i32,
+                                T1,
+                                f32,
+                            ),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -3117,38 +3335,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, i32, T1, i32),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                i32,
+                                T1,
+                                i32,
+                            ),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -3158,26 +3385,28 @@ impl crate::Unity::Collections::FixedString {
         arg0: i32,
         arg1: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, i32, f32),
-                        (),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        3usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            3usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::FixedString128Bytes, i32, f32),
+                            (),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            3usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                3usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -3188,9 +3417,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: f32,
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3211,7 +3440,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -3227,38 +3457,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, i32, f32, T1),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                i32,
+                                f32,
+                                T1,
+                            ),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -3269,9 +3508,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: f32,
         arg2: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3292,7 +3531,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -3303,9 +3543,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: f32,
         arg2: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3326,7 +3566,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -3336,26 +3577,28 @@ impl crate::Unity::Collections::FixedString {
         arg0: i32,
         arg1: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, i32, i32),
-                        (),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        3usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            3usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::FixedString128Bytes, i32, i32),
+                            (),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            3usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                3usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1))? };
         Ok(__cordl_ret.into())
@@ -3366,9 +3609,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: i32,
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3389,7 +3632,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -3405,38 +3649,47 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString128Bytes, i32, i32, T1),
-                        (T1),
-                        crate::Unity::Collections::FixedString128Bytes,
-                        4usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            4usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString128Bytes,
+                                i32,
+                                i32,
+                                T1,
+                            ),
+                            (T1),
+                            crate::Unity::Collections::FixedString128Bytes,
+                            4usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                4usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -3447,9 +3700,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: i32,
         arg2: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3470,7 +3723,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -3481,9 +3735,9 @@ impl crate::Unity::Collections::FixedString {
         arg1: i32,
         arg2: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString128Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3504,7 +3758,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString128Bytes =
             unsafe { cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2))? };
         Ok(__cordl_ret.into())
@@ -3516,9 +3771,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3540,7 +3795,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -3558,10 +3814,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -3592,7 +3848,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -3605,9 +3862,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3629,7 +3886,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -3642,9 +3900,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3666,7 +3924,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -3684,10 +3943,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -3718,7 +3977,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -3739,10 +3999,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -3773,7 +4033,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -3791,10 +4052,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -3825,7 +4086,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -3843,10 +4105,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -3877,7 +4139,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -3890,9 +4153,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3914,7 +4177,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -3932,10 +4196,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -3966,7 +4230,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -3979,9 +4244,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4003,7 +4268,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4016,9 +4282,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4040,7 +4306,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4053,9 +4320,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4077,7 +4344,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4095,10 +4363,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4129,7 +4397,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4142,9 +4411,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4166,7 +4435,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4179,9 +4449,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4203,7 +4473,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4221,10 +4492,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4255,7 +4526,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4276,10 +4548,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4310,7 +4582,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4328,10 +4601,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4362,7 +4635,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4380,10 +4654,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4414,7 +4688,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4435,10 +4710,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4469,7 +4744,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4493,10 +4769,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4527,7 +4803,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4548,10 +4825,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4582,7 +4859,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4603,10 +4881,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4637,7 +4915,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4655,10 +4934,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4689,7 +4968,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4710,10 +4990,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4744,7 +5024,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4762,10 +5043,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4796,7 +5077,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4814,10 +5096,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4848,7 +5130,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4866,10 +5149,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4900,7 +5183,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4921,10 +5205,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -4955,7 +5239,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -4973,10 +5258,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -5007,7 +5292,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5025,10 +5311,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -5059,7 +5345,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5072,9 +5359,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5096,7 +5383,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5114,10 +5402,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -5148,7 +5436,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5161,9 +5450,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5185,7 +5474,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5198,9 +5488,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5222,7 +5512,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5240,10 +5531,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -5274,7 +5565,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5295,10 +5587,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -5329,7 +5621,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5347,10 +5640,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -5381,7 +5674,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5399,10 +5693,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -5433,7 +5727,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5446,9 +5741,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5470,7 +5765,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5488,10 +5784,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -5522,7 +5818,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5535,9 +5832,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5559,7 +5856,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5572,9 +5870,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5596,7 +5894,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5609,9 +5908,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5633,7 +5932,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5651,10 +5951,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -5685,7 +5985,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5698,9 +5999,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5722,7 +6023,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5735,9 +6037,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5759,7 +6061,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5772,9 +6075,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5796,7 +6099,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5814,10 +6118,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -5848,7 +6152,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5861,9 +6166,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5885,7 +6190,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5898,9 +6204,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5922,7 +6228,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5940,10 +6247,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -5974,7 +6281,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -5995,10 +6303,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6029,7 +6337,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6047,10 +6356,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6081,7 +6390,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6099,10 +6409,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6133,7 +6443,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6146,9 +6457,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -6170,7 +6481,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6188,10 +6500,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6222,7 +6534,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6235,9 +6548,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -6259,7 +6572,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6272,9 +6586,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -6296,7 +6610,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6309,9 +6624,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -6333,7 +6648,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6351,10 +6667,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6385,7 +6701,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6398,9 +6715,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -6422,7 +6739,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6435,9 +6753,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -6459,7 +6777,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6477,10 +6796,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6511,7 +6830,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6532,10 +6852,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6566,7 +6886,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6584,10 +6905,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6618,7 +6939,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6636,10 +6958,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6670,7 +6992,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6691,10 +7014,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6725,7 +7048,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6749,10 +7073,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6783,7 +7107,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6804,10 +7129,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6838,7 +7163,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6859,10 +7185,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6893,7 +7219,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6911,10 +7238,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -6945,7 +7272,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -6966,10 +7294,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7000,7 +7328,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7018,10 +7347,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7052,7 +7381,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7070,10 +7400,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7104,7 +7434,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7122,10 +7453,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7156,7 +7487,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7177,10 +7509,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7211,7 +7543,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7229,10 +7562,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7263,7 +7596,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7281,10 +7615,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7315,7 +7649,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7336,10 +7671,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7370,7 +7705,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7394,10 +7730,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7428,7 +7764,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7449,10 +7786,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7483,7 +7820,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7504,10 +7842,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7538,7 +7876,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7562,10 +7901,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7596,7 +7935,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7623,38 +7963,48 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::FixedString512Bytes, T1, T2, T3, T4),
-                        (T1, T2, T3, T4),
-                        crate::Unity::Collections::FixedString512Bytes,
-                        5usize,
-                    >("Format")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
-                            5usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T1, T2, T3, T4)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "Format"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "Format"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T1, T2, T3, T4)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::FixedString512Bytes,
+                                T1,
+                                T2,
+                                T3,
+                                T4,
+                            ),
+                            (T1, T2, T3, T4),
+                            crate::Unity::Collections::FixedString512Bytes,
+                            5usize,
+                        >("Format")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Format",
+                                5usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T1, T2, T3, T4)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Format"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Format"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7678,10 +8028,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7712,7 +8062,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7736,10 +8087,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7770,7 +8121,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7791,10 +8143,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7825,7 +8177,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7849,10 +8202,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7883,7 +8236,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7904,10 +8258,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7938,7 +8292,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -7959,10 +8314,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -7993,7 +8348,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8014,10 +8370,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8048,7 +8404,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8072,10 +8429,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8106,7 +8463,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8127,10 +8485,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8161,7 +8519,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8182,10 +8541,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8216,7 +8575,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8234,10 +8594,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8268,7 +8628,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8289,10 +8650,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8323,7 +8684,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8341,10 +8703,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8375,7 +8737,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8393,10 +8756,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8427,7 +8790,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8448,10 +8812,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8482,7 +8846,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8506,10 +8871,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8540,7 +8905,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8561,10 +8927,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8595,7 +8961,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8616,10 +8983,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8650,7 +9017,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8668,10 +9036,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8702,7 +9070,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8723,10 +9092,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8757,7 +9126,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8775,10 +9145,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8809,7 +9179,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8827,10 +9198,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8861,7 +9232,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8879,10 +9251,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8913,7 +9285,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8934,10 +9307,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -8968,7 +9341,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -8986,10 +9360,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9020,7 +9394,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9038,10 +9413,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9072,7 +9447,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9090,10 +9466,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9124,7 +9500,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9145,10 +9522,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9179,7 +9556,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9197,10 +9575,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9231,7 +9609,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9249,10 +9628,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9283,7 +9662,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9304,10 +9684,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9338,7 +9718,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9362,10 +9743,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9396,7 +9777,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9417,10 +9799,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9451,7 +9833,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9472,10 +9855,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9506,7 +9889,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9524,10 +9908,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9558,7 +9942,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9579,10 +9964,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9613,7 +9998,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9631,10 +10017,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9665,7 +10051,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9683,10 +10070,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9717,7 +10104,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9735,10 +10123,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9769,7 +10157,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9790,10 +10179,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9824,7 +10213,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9842,10 +10232,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9876,7 +10266,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9894,10 +10285,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -9928,7 +10319,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9941,9 +10333,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -9965,7 +10357,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -9983,10 +10376,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -10017,7 +10410,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10030,9 +10424,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -10054,7 +10448,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10067,9 +10462,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -10091,7 +10486,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10109,10 +10505,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -10143,7 +10539,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10164,10 +10561,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -10198,7 +10595,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10216,10 +10614,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -10250,7 +10648,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10268,10 +10667,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -10302,7 +10701,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10315,9 +10715,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -10339,7 +10739,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10357,10 +10758,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -10391,7 +10792,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10404,9 +10806,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -10428,7 +10830,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10441,9 +10844,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -10465,7 +10868,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10478,9 +10882,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -10502,7 +10906,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10520,10 +10925,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -10554,7 +10959,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10567,9 +10973,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -10591,7 +10997,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10604,9 +11011,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -10628,7 +11035,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10646,10 +11054,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -10680,7 +11088,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10701,10 +11110,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -10735,7 +11144,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10753,10 +11163,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -10787,7 +11197,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10805,10 +11216,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -10839,7 +11250,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10860,10 +11272,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -10894,7 +11306,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10918,10 +11331,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -10952,7 +11365,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -10973,10 +11387,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11007,7 +11421,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11028,10 +11443,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11062,7 +11477,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11080,10 +11496,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11114,7 +11530,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11135,10 +11552,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11169,7 +11586,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11187,10 +11605,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11221,7 +11639,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11239,10 +11658,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11273,7 +11692,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11291,10 +11711,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11325,7 +11745,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11346,10 +11767,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11380,7 +11801,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11398,10 +11820,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11432,7 +11854,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11450,10 +11873,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11484,7 +11907,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11497,9 +11921,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -11521,7 +11945,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11539,10 +11964,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11573,7 +11998,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11586,9 +12012,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -11610,7 +12036,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11623,9 +12050,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -11647,7 +12074,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11665,10 +12093,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11699,7 +12127,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11720,10 +12149,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11754,7 +12183,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11772,10 +12202,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11806,7 +12236,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11824,10 +12255,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11858,7 +12289,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11871,9 +12303,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -11895,7 +12327,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11913,10 +12346,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -11947,7 +12380,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11960,9 +12394,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -11984,7 +12418,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -11997,9 +12432,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12021,7 +12456,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12034,9 +12470,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12058,7 +12494,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12076,10 +12513,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -12110,7 +12547,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12123,9 +12561,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12147,7 +12585,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12160,9 +12599,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12184,7 +12623,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12197,9 +12637,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12221,7 +12661,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12239,10 +12680,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -12273,7 +12714,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12286,9 +12728,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12310,7 +12752,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12323,9 +12766,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12347,7 +12790,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12365,10 +12809,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -12399,7 +12843,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12420,10 +12865,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -12454,7 +12899,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12472,10 +12918,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -12506,7 +12952,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12524,10 +12971,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -12558,7 +13005,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12571,9 +13019,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12595,7 +13043,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12613,10 +13062,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -12647,7 +13096,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12660,9 +13110,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12684,7 +13134,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12697,9 +13148,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12721,7 +13172,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12734,9 +13186,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12758,7 +13210,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12776,10 +13229,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -12810,7 +13263,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12823,9 +13277,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12847,7 +13301,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12860,9 +13315,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12884,7 +13339,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12897,9 +13353,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -12921,7 +13377,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12939,10 +13396,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -12973,7 +13430,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -12986,9 +13444,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -13010,7 +13468,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13023,9 +13482,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -13047,7 +13506,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13065,10 +13525,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -13099,7 +13559,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13120,10 +13581,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -13154,7 +13615,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13172,10 +13634,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -13206,7 +13668,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13224,10 +13687,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -13258,7 +13721,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13271,9 +13735,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -13295,7 +13759,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13313,10 +13778,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -13347,7 +13812,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13360,9 +13826,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -13384,7 +13850,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13397,9 +13864,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -13421,7 +13888,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13434,9 +13902,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -13458,7 +13926,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13476,10 +13945,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -13510,7 +13979,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13523,9 +13993,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -13547,7 +14017,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13560,9 +14031,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -13584,7 +14055,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13602,10 +14074,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -13636,7 +14108,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13657,10 +14130,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -13691,7 +14164,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13709,10 +14183,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -13743,7 +14217,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13761,10 +14236,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -13795,7 +14270,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13816,10 +14292,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -13850,7 +14326,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13874,10 +14351,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2, T3))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -13908,7 +14385,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13929,10 +14407,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -13963,7 +14441,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -13984,10 +14463,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14018,7 +14497,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14036,10 +14516,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14070,7 +14550,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14091,10 +14572,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14125,7 +14606,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14143,10 +14625,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14177,7 +14659,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14195,10 +14678,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14229,7 +14712,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14247,10 +14731,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14281,7 +14765,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14302,10 +14787,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14336,7 +14821,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14354,10 +14840,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14388,7 +14874,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14406,10 +14893,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14440,7 +14927,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14453,9 +14941,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -14477,7 +14965,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14495,10 +14984,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14529,7 +15018,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14542,9 +15032,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -14566,7 +15056,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14579,9 +15070,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -14603,7 +15094,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14621,10 +15113,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14655,7 +15147,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14676,10 +15169,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14710,7 +15203,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14728,10 +15222,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14762,7 +15256,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14780,10 +15275,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14814,7 +15309,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14827,9 +15323,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -14851,7 +15347,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14869,10 +15366,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -14903,7 +15400,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14916,9 +15414,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -14940,7 +15438,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14953,9 +15452,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -14977,7 +15476,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -14990,9 +15490,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -15014,7 +15514,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15032,10 +15533,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -15066,7 +15567,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15079,9 +15581,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -15103,7 +15605,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15116,9 +15619,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -15140,7 +15643,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15153,9 +15657,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -15177,7 +15681,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15195,10 +15700,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -15229,7 +15734,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15242,9 +15748,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -15266,7 +15772,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15279,9 +15786,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -15303,7 +15810,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15321,10 +15829,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -15355,7 +15863,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15376,10 +15885,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1, T2))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -15410,7 +15919,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15428,10 +15938,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -15462,7 +15972,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15480,10 +15991,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -15514,7 +16025,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15527,9 +16039,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -15551,7 +16063,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15569,10 +16082,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -15603,7 +16116,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15616,9 +16130,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -15640,7 +16154,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15653,9 +16168,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: f32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -15677,7 +16192,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15690,9 +16206,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -15714,7 +16230,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15732,10 +16249,10 @@ impl crate::Unity::Collections::FixedString {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T1))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -15766,7 +16283,8 @@ impl crate::Unity::Collections::FixedString {
                             "Format"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15779,9 +16297,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: f32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -15803,7 +16321,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };
@@ -15816,9 +16335,9 @@ impl crate::Unity::Collections::FixedString {
         arg2: i32,
         arg3: i32,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::FixedString512Bytes> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -15840,7 +16359,8 @@ impl crate::Unity::Collections::FixedString {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Collections::FixedString512Bytes = unsafe {
             cordl_method_info.invoke_unchecked((), (formatString, arg0, arg1, arg2, arg3))?
         };

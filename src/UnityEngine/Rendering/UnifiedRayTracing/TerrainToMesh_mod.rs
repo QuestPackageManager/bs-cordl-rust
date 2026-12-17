@@ -62,26 +62,28 @@ impl crate::UnityEngine::Rendering::UnifiedRayTracing::TerrainToMesh {
     ) -> quest_hook::libil2cpp::Result<
         crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::UnityEngine::Terrain>),
-                        (),
-                        crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest,
-                        1usize,
-                    >("ConvertAsync")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ConvertAsync", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<crate::UnityEngine::Terrain>),
+                            (),
+                            crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest,
+                            1usize,
+                        >("ConvertAsync")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ConvertAsync", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest = unsafe {
             cordl_method_info.invoke_unchecked((), (terrain))?
         };
@@ -98,38 +100,40 @@ impl crate::UnityEngine::Rendering::UnifiedRayTracing::TerrainToMesh {
     ) -> quest_hook::libil2cpp::Result<
         crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            i32,
-                            i32,
-                            quest_hook::libil2cpp::Gc<
-                                quest_hook::libil2cpp::Il2CppArray<i16>,
-                            >,
-                            crate::UnityEngine::Vector3,
-                            i32,
-                            i32,
-                            quest_hook::libil2cpp::Gc<
-                                quest_hook::libil2cpp::Il2CppArray<u8>,
-                            >,
-                        ),
-                        (),
-                        crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest,
-                        7usize,
-                    >("ConvertAsync")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ConvertAsync", 7usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                i32,
+                                i32,
+                                quest_hook::libil2cpp::Gc<
+                                    quest_hook::libil2cpp::Il2CppArray<i16>,
+                                >,
+                                crate::UnityEngine::Vector3,
+                                i32,
+                                i32,
+                                quest_hook::libil2cpp::Gc<
+                                    quest_hook::libil2cpp::Il2CppArray<u8>,
+                                >,
+                            ),
+                            (),
+                            crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest,
+                            7usize,
+                        >("ConvertAsync")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ConvertAsync", 7usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest = unsafe {
             cordl_method_info
                 .invoke_unchecked(
@@ -150,26 +154,28 @@ impl crate::UnityEngine::Rendering::UnifiedRayTracing::TerrainToMesh {
     pub fn Convert_Terrain0(
         terrain: quest_hook::libil2cpp::Gc<crate::UnityEngine::Terrain>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::UnityEngine::Terrain>),
-                        (),
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
-                        1usize,
-                    >("Convert")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Convert",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<crate::UnityEngine::Terrain>),
+                            (),
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>,
+                            1usize,
+                        >("Convert")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "Convert", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh> =
             unsafe { cordl_method_info.invoke_unchecked((), (terrain))? };
         Ok(__cordl_ret.into())
@@ -183,9 +189,9 @@ impl crate::UnityEngine::Rendering::UnifiedRayTracing::TerrainToMesh {
         holeHeight: i32,
         holedata: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -209,7 +215,8 @@ impl crate::UnityEngine::Rendering::UnifiedRayTracing::TerrainToMesh {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::Mesh> = unsafe {
             cordl_method_info.invoke_unchecked(
                 (),
@@ -230,41 +237,39 @@ impl crate::UnityEngine::Rendering::UnifiedRayTracing::TerrainToMesh {
         width: i32,
         height: i32,
         heightmapScale: crate::UnityEngine::Vector3,
-        heightmap: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-        holes: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+        heightmap: quest_hook::libil2cpp::Gc<crate::RankedArray<f32, 2>>,
+        holes: quest_hook::libil2cpp::Gc<crate::RankedArray<bool, 2>>,
     ) -> quest_hook::libil2cpp::Result<
         crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            i32,
-                            i32,
-                            crate::UnityEngine::Vector3,
-                            quest_hook::libil2cpp::Gc<
-                                quest_hook::libil2cpp::Il2CppObject,
-                            >,
-                            quest_hook::libil2cpp::Gc<
-                                quest_hook::libil2cpp::Il2CppObject,
-                            >,
-                        ),
-                        (),
-                        crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest,
-                        5usize,
-                    >("MakeAsyncTerrainToMeshRequest")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "MakeAsyncTerrainToMeshRequest", 5usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                i32,
+                                i32,
+                                crate::UnityEngine::Vector3,
+                                quest_hook::libil2cpp::Gc<crate::RankedArray<f32, 2>>,
+                                quest_hook::libil2cpp::Gc<crate::RankedArray<bool, 2>>,
+                            ),
+                            (),
+                            crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest,
+                            5usize,
+                        >("MakeAsyncTerrainToMeshRequest")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "MakeAsyncTerrainToMeshRequest", 5usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest = unsafe {
             cordl_method_info
                 .invoke_unchecked((), (width, height, heightmapScale, heightmap, holes))?

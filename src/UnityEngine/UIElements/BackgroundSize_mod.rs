@@ -109,7 +109,7 @@ unsafe impl quest_hook::libil2cpp::ThisArgument for crate::UnityEngine::UIElemen
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "UnityEngine+UIElements+BackgroundSize")]
@@ -120,26 +120,28 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
         &mut self,
         other: crate::UnityEngine::UIElements::BackgroundSize,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::UnityEngine::UIElements::BackgroundSize),
-                        (),
-                        bool,
-                        1usize,
-                    >("Equals")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Equals",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::UnityEngine::UIElements::BackgroundSize),
+                            (),
+                            bool,
+                            1usize,
+                        >("Equals")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Equals",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (other))? };
         Ok(__cordl_ret.into())
     }
@@ -147,8 +149,8 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
         &mut self,
         obj: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = __cordl_declaring_class;
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 0u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 0u16, "Equals"));
@@ -157,8 +159,8 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
         Ok(__cordl_ret.into())
     }
     pub fn GetHashCode(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = __cordl_declaring_class;
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 2u16)
             .unwrap_or_else(|| {
@@ -173,26 +175,28 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
     }
     pub fn Initial() -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::BackgroundSize>
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (),
-                        (),
-                        crate::UnityEngine::UIElements::BackgroundSize,
-                        0usize,
-                    >("Initial")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Initial",
-                            0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (),
+                            (),
+                            crate::UnityEngine::UIElements::BackgroundSize,
+                            0usize,
+                        >("Initial")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "Initial", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::UnityEngine::UIElements::BackgroundSize =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -201,8 +205,8 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = __cordl_declaring_class;
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 3u16)
             .unwrap_or_else(|| {
@@ -217,26 +221,28 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
         &mut self,
         sizeType: crate::UnityEngine::UIElements::BackgroundSizeType,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::UnityEngine::UIElements::BackgroundSizeType),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::UnityEngine::UIElements::BackgroundSizeType),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (sizeType))? };
         Ok(__cordl_ret.into())
@@ -246,9 +252,9 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
         sizeX: crate::UnityEngine::UIElements::Length,
         sizeY: crate::UnityEngine::UIElements::Length,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -265,7 +271,8 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (sizeX, sizeY))? };
         Ok(__cordl_ret.into())
@@ -273,26 +280,28 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
     pub fn get_sizeType(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::BackgroundSizeType> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        crate::UnityEngine::UIElements::BackgroundSizeType,
-                        0usize,
-                    >("get_sizeType")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_sizeType", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::UnityEngine::UIElements::BackgroundSizeType,
+                            0usize,
+                        >("get_sizeType")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_sizeType", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::UnityEngine::UIElements::BackgroundSizeType =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -300,9 +309,9 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
     pub fn get_x(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::Length> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -318,7 +327,8 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::UnityEngine::UIElements::Length =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -326,9 +336,9 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
     pub fn get_y(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::Length> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -344,7 +354,8 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::UnityEngine::UIElements::Length =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -353,9 +364,9 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
         style1: crate::UnityEngine::UIElements::BackgroundSize,
         style2: crate::UnityEngine::UIElements::BackgroundSize,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -372,7 +383,8 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked((), (style1, style2))? };
         Ok(__cordl_ret.into())
@@ -381,9 +393,9 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
         style1: crate::UnityEngine::UIElements::BackgroundSize,
         style2: crate::UnityEngine::UIElements::BackgroundSize,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -400,7 +412,8 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked((), (style1, style2))? };
         Ok(__cordl_ret.into())
@@ -409,26 +422,28 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
         &mut self,
         value: crate::UnityEngine::UIElements::BackgroundSizeType,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::UnityEngine::UIElements::BackgroundSizeType),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("set_sizeType")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "set_sizeType", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::UnityEngine::UIElements::BackgroundSizeType),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("set_sizeType")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "set_sizeType", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
         Ok(__cordl_ret.into())
@@ -437,26 +452,28 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
         &mut self,
         value: crate::UnityEngine::UIElements::Length,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::UnityEngine::UIElements::Length),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("set_x")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "set_x",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::UnityEngine::UIElements::Length),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("set_x")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "set_x",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
         Ok(__cordl_ret.into())
@@ -465,26 +482,28 @@ impl crate::UnityEngine::UIElements::BackgroundSize {
         &mut self,
         value: crate::UnityEngine::UIElements::Length,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::UnityEngine::UIElements::Length),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("set_y")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "set_y",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::UnityEngine::UIElements::Length),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("set_y")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "set_y",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
         Ok(__cordl_ret.into())
@@ -575,34 +594,36 @@ impl std::ops::DerefMut for crate::UnityEngine::UIElements::BackgroundSize_Prope
 impl crate::UnityEngine::UIElements::BackgroundSize_PropertyBag {
     #[cfg(feature = "UnityEngine+UIElements+BackgroundSize+PropertyBag+SizeTypeProperty")]
     pub type SizeTypeProperty =
-        crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_SizeTypeProperty;
+        crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_SizeTypeProperty;
     #[cfg(feature = "UnityEngine+UIElements+BackgroundSize+PropertyBag+XProperty")]
-    pub type XProperty = crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_XProperty;
+    pub type XProperty = crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_XProperty;
     #[cfg(feature = "UnityEngine+UIElements+BackgroundSize+PropertyBag+YProperty")]
-    pub type YProperty = crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_YProperty;
+    pub type YProperty = crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_YProperty;
     pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
     }
     pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -616,7 +637,8 @@ impl crate::UnityEngine::UIElements::BackgroundSize_PropertyBag {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -641,7 +663,7 @@ impl AsMut<quest_hook::libil2cpp::Il2CppObject>
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BackgroundSize+PropertyBag+SizeTypeProperty")]
 #[repr(C)]
 #[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct PropertyBag_BackgroundSize_SizeTypeProperty {
+pub struct BackgroundSize_PropertyBag_SizeTypeProperty {
     __cordl_parent: crate::Unity::Properties::Property_2<
         crate::UnityEngine::UIElements::BackgroundSize,
         crate::UnityEngine::UIElements::BackgroundSizeType,
@@ -651,7 +673,7 @@ pub struct PropertyBag_BackgroundSize_SizeTypeProperty {
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BackgroundSize+PropertyBag+SizeTypeProperty")]
 unsafe impl quest_hook::libil2cpp::Type
-    for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_SizeTypeProperty
+    for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_SizeTypeProperty
 {
     type Held<'a> = ::std::option::Option<&'a mut Self>;
     type HeldRaw = *mut Self;
@@ -689,7 +711,7 @@ unsafe impl quest_hook::libil2cpp::Type
 }
 #[cfg(feature = "UnityEngine+UIElements+BackgroundSize+PropertyBag+SizeTypeProperty")]
 impl std::ops::Deref
-    for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_SizeTypeProperty
+    for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_SizeTypeProperty
 {
     type Target = crate::Unity::Properties::Property_2<
         crate::UnityEngine::UIElements::BackgroundSize,
@@ -701,20 +723,20 @@ impl std::ops::Deref
 }
 #[cfg(feature = "UnityEngine+UIElements+BackgroundSize+PropertyBag+SizeTypeProperty")]
 impl std::ops::DerefMut
-    for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_SizeTypeProperty
+    for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_SizeTypeProperty
 {
     fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
         unsafe { &mut self.__cordl_parent }
     }
 }
 #[cfg(feature = "UnityEngine+UIElements+BackgroundSize+PropertyBag+SizeTypeProperty")]
-impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_SizeTypeProperty {
+impl crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_SizeTypeProperty {
     pub fn GetValue(
         &mut self,
         container: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::UIElements::BackgroundSize>,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::BackgroundSizeType> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 14u16)
             .unwrap_or_else(|| {
@@ -731,18 +753,20 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_SizeTypeProperty
     pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
@@ -752,8 +776,8 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_SizeTypeProperty
         container: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::UIElements::BackgroundSize>,
         value: crate::UnityEngine::UIElements::BackgroundSizeType,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 15u16)
             .unwrap_or_else(|| {
@@ -768,9 +792,9 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_SizeTypeProperty
         Ok(__cordl_ret.into())
     }
     pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -784,14 +808,15 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_SizeTypeProperty
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn get_IsReadOnly(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 13u16)
             .unwrap_or_else(|| {
@@ -808,8 +833,8 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_SizeTypeProperty
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 12u16)
             .unwrap_or_else(|| {
@@ -826,7 +851,7 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_SizeTypeProperty
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BackgroundSize+PropertyBag+SizeTypeProperty")]
 impl AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_SizeTypeProperty
+    for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_SizeTypeProperty
 {
     fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
         AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
@@ -834,7 +859,7 @@ impl AsRef<quest_hook::libil2cpp::Il2CppObject>
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BackgroundSize+PropertyBag+SizeTypeProperty")]
 impl AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_SizeTypeProperty
+    for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_SizeTypeProperty
 {
     fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
         AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
@@ -843,7 +868,7 @@ impl AsMut<quest_hook::libil2cpp::Il2CppObject>
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BackgroundSize+PropertyBag+XProperty")]
 #[repr(C)]
 #[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct PropertyBag_BackgroundSize_XProperty {
+pub struct BackgroundSize_PropertyBag_XProperty {
     __cordl_parent: crate::Unity::Properties::Property_2<
         crate::UnityEngine::UIElements::BackgroundSize,
         crate::UnityEngine::UIElements::Length,
@@ -853,7 +878,7 @@ pub struct PropertyBag_BackgroundSize_XProperty {
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BackgroundSize+PropertyBag+XProperty")]
 unsafe impl quest_hook::libil2cpp::Type
-    for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_XProperty
+    for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_XProperty
 {
     type Held<'a> = ::std::option::Option<&'a mut Self>;
     type HeldRaw = *mut Self;
@@ -890,7 +915,7 @@ unsafe impl quest_hook::libil2cpp::Type
     }
 }
 #[cfg(feature = "UnityEngine+UIElements+BackgroundSize+PropertyBag+XProperty")]
-impl std::ops::Deref for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_XProperty {
+impl std::ops::Deref for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_XProperty {
     type Target = crate::Unity::Properties::Property_2<
         crate::UnityEngine::UIElements::BackgroundSize,
         crate::UnityEngine::UIElements::Length,
@@ -900,19 +925,19 @@ impl std::ops::Deref for crate::UnityEngine::UIElements::PropertyBag_BackgroundS
     }
 }
 #[cfg(feature = "UnityEngine+UIElements+BackgroundSize+PropertyBag+XProperty")]
-impl std::ops::DerefMut for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_XProperty {
+impl std::ops::DerefMut for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_XProperty {
     fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
         unsafe { &mut self.__cordl_parent }
     }
 }
 #[cfg(feature = "UnityEngine+UIElements+BackgroundSize+PropertyBag+XProperty")]
-impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_XProperty {
+impl crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_XProperty {
     pub fn GetValue(
         &mut self,
         container: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::UIElements::BackgroundSize>,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::Length> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 14u16)
             .unwrap_or_else(|| {
@@ -929,18 +954,20 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_XProperty {
     pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
@@ -950,8 +977,8 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_XProperty {
         container: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::UIElements::BackgroundSize>,
         value: crate::UnityEngine::UIElements::Length,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 15u16)
             .unwrap_or_else(|| {
@@ -966,9 +993,9 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_XProperty {
         Ok(__cordl_ret.into())
     }
     pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -982,14 +1009,15 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_XProperty {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn get_IsReadOnly(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 13u16)
             .unwrap_or_else(|| {
@@ -1006,8 +1034,8 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_XProperty {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 12u16)
             .unwrap_or_else(|| {
@@ -1024,7 +1052,7 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_XProperty {
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BackgroundSize+PropertyBag+XProperty")]
 impl AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_XProperty
+    for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_XProperty
 {
     fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
         AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
@@ -1032,7 +1060,7 @@ impl AsRef<quest_hook::libil2cpp::Il2CppObject>
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BackgroundSize+PropertyBag+XProperty")]
 impl AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_XProperty
+    for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_XProperty
 {
     fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
         AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
@@ -1041,7 +1069,7 @@ impl AsMut<quest_hook::libil2cpp::Il2CppObject>
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BackgroundSize+PropertyBag+YProperty")]
 #[repr(C)]
 #[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct PropertyBag_BackgroundSize_YProperty {
+pub struct BackgroundSize_PropertyBag_YProperty {
     __cordl_parent: crate::Unity::Properties::Property_2<
         crate::UnityEngine::UIElements::BackgroundSize,
         crate::UnityEngine::UIElements::Length,
@@ -1051,7 +1079,7 @@ pub struct PropertyBag_BackgroundSize_YProperty {
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BackgroundSize+PropertyBag+YProperty")]
 unsafe impl quest_hook::libil2cpp::Type
-    for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_YProperty
+    for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_YProperty
 {
     type Held<'a> = ::std::option::Option<&'a mut Self>;
     type HeldRaw = *mut Self;
@@ -1088,7 +1116,7 @@ unsafe impl quest_hook::libil2cpp::Type
     }
 }
 #[cfg(feature = "UnityEngine+UIElements+BackgroundSize+PropertyBag+YProperty")]
-impl std::ops::Deref for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_YProperty {
+impl std::ops::Deref for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_YProperty {
     type Target = crate::Unity::Properties::Property_2<
         crate::UnityEngine::UIElements::BackgroundSize,
         crate::UnityEngine::UIElements::Length,
@@ -1098,19 +1126,19 @@ impl std::ops::Deref for crate::UnityEngine::UIElements::PropertyBag_BackgroundS
     }
 }
 #[cfg(feature = "UnityEngine+UIElements+BackgroundSize+PropertyBag+YProperty")]
-impl std::ops::DerefMut for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_YProperty {
+impl std::ops::DerefMut for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_YProperty {
     fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
         unsafe { &mut self.__cordl_parent }
     }
 }
 #[cfg(feature = "UnityEngine+UIElements+BackgroundSize+PropertyBag+YProperty")]
-impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_YProperty {
+impl crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_YProperty {
     pub fn GetValue(
         &mut self,
         container: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::UIElements::BackgroundSize>,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::Length> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 14u16)
             .unwrap_or_else(|| {
@@ -1127,18 +1155,20 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_YProperty {
     pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(), (), (), 0usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
@@ -1148,8 +1178,8 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_YProperty {
         container: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::UIElements::BackgroundSize>,
         value: crate::UnityEngine::UIElements::Length,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 15u16)
             .unwrap_or_else(|| {
@@ -1164,9 +1194,9 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_YProperty {
         Ok(__cordl_ret.into())
     }
     pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1180,14 +1210,15 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_YProperty {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn get_IsReadOnly(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 13u16)
             .unwrap_or_else(|| {
@@ -1204,8 +1235,8 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_YProperty {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 12u16)
             .unwrap_or_else(|| {
@@ -1222,7 +1253,7 @@ impl crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_YProperty {
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BackgroundSize+PropertyBag+YProperty")]
 impl AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_YProperty
+    for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_YProperty
 {
     fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
         AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
@@ -1230,7 +1261,7 @@ impl AsRef<quest_hook::libil2cpp::Il2CppObject>
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BackgroundSize+PropertyBag+YProperty")]
 impl AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::UnityEngine::UIElements::PropertyBag_BackgroundSize_YProperty
+    for crate::UnityEngine::UIElements::BackgroundSize_PropertyBag_YProperty
 {
     fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
         AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)

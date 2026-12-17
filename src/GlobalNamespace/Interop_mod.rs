@@ -64,9 +64,9 @@ impl crate::GlobalNamespace::Interop {
             >,
         >,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -90,7 +90,8 @@ impl crate::GlobalNamespace::Interop {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe {
             cordl_method_info.invoke_unchecked((), (result, path, isDirectory, errorRewriter))?
         };
@@ -107,9 +108,9 @@ impl crate::GlobalNamespace::Interop {
             >,
         >,
     ) -> quest_hook::libil2cpp::Result<i64> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -133,7 +134,8 @@ impl crate::GlobalNamespace::Interop {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i64 = unsafe {
             cordl_method_info.invoke_unchecked((), (result, path, isDirectory, errorRewriter))?
         };
@@ -144,9 +146,9 @@ impl crate::GlobalNamespace::Interop {
         path: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         isDirectory: bool,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -166,7 +168,8 @@ impl crate::GlobalNamespace::Interop {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (errorInfo, path, isDirectory))? };
         Ok(__cordl_ret.into())
@@ -174,26 +177,28 @@ impl crate::GlobalNamespace::Interop {
     pub fn GetIOException(
         errorInfo: crate::GlobalNamespace::Interop_ErrorInfo,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Exception>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::GlobalNamespace::Interop_ErrorInfo),
-                        (),
-                        quest_hook::libil2cpp::Gc<crate::System::Exception>,
-                        1usize,
-                    >("GetIOException")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetIOException", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::GlobalNamespace::Interop_ErrorInfo),
+                            (),
+                            quest_hook::libil2cpp::Gc<crate::System::Exception>,
+                            1usize,
+                        >("GetIOException")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetIOException", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Exception> =
             unsafe { cordl_method_info.invoke_unchecked((), (errorInfo))? };
         Ok(__cordl_ret.into())
@@ -202,9 +207,9 @@ impl crate::GlobalNamespace::Interop {
         buffer: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
         length: i32,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -223,7 +228,8 @@ impl crate::GlobalNamespace::Interop {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (buffer, length))? };
         Ok(__cordl_ret.into())
@@ -239,9 +245,9 @@ impl crate::GlobalNamespace::Interop {
             >,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -267,7 +273,8 @@ impl crate::GlobalNamespace::Interop {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked((), (errorInfo, path, isDirectory, errorRewriter))?
         };
@@ -569,7 +576,7 @@ unsafe impl quest_hook::libil2cpp::ThisArgument for crate::GlobalNamespace::Inte
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "Interop+ErrorInfo")]
@@ -578,26 +585,30 @@ impl crate::GlobalNamespace::Interop_ErrorInfo {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        (),
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        0usize,
-                    >("GetErrorMessage")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetErrorMessage", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >,
+                            0usize,
+                        >("GetErrorMessage")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetErrorMessage", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -606,8 +617,8 @@ impl crate::GlobalNamespace::Interop_ErrorInfo {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        let __cordl_self_class = <Self as quest_hook::libil2cpp::Type>::class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = __cordl_declaring_class;
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 3u16)
             .unwrap_or_else(|| {
@@ -622,26 +633,28 @@ impl crate::GlobalNamespace::Interop_ErrorInfo {
         &mut self,
         error: crate::GlobalNamespace::Interop_Error,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::GlobalNamespace::Interop_Error),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::GlobalNamespace::Interop_Error),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (error))? };
         Ok(__cordl_ret.into())
@@ -650,9 +663,9 @@ impl crate::GlobalNamespace::Interop_ErrorInfo {
         &mut self,
         _cordl_errno: i32,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -666,7 +679,8 @@ impl crate::GlobalNamespace::Interop_ErrorInfo {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (_cordl_errno))? };
         Ok(__cordl_ret.into())
@@ -674,9 +688,9 @@ impl crate::GlobalNamespace::Interop_ErrorInfo {
     pub fn get_Error(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::Interop_Error> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -692,15 +706,16 @@ impl crate::GlobalNamespace::Interop_ErrorInfo {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::GlobalNamespace::Interop_Error =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
     pub fn get_RawErrno(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -714,7 +729,8 @@ impl crate::GlobalNamespace::Interop_ErrorInfo {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -769,19 +785,19 @@ impl std::ops::DerefMut for crate::GlobalNamespace::Interop_Sys {
 #[cfg(feature = "Interop+Sys")]
 impl crate::GlobalNamespace::Interop_Sys {
     #[cfg(feature = "Interop+Sys+DirectoryEntry")]
-    pub type DirectoryEntry = crate::GlobalNamespace::Sys_Interop_DirectoryEntry;
+    pub type DirectoryEntry = crate::GlobalNamespace::Interop_Sys_DirectoryEntry;
     #[cfg(feature = "Interop+Sys+FileStatus")]
-    pub type FileStatus = crate::GlobalNamespace::Sys_Interop_FileStatus;
+    pub type FileStatus = crate::GlobalNamespace::Interop_Sys_FileStatus;
     #[cfg(feature = "Interop+Sys+FileStatusFlags")]
-    pub type FileStatusFlags = crate::GlobalNamespace::Sys_Interop_FileStatusFlags;
+    pub type FileStatusFlags = crate::GlobalNamespace::Interop_Sys_FileStatusFlags;
     #[cfg(feature = "Interop+Sys+NodeType")]
-    pub type NodeType = crate::GlobalNamespace::Sys_Interop_NodeType;
+    pub type NodeType = crate::GlobalNamespace::Interop_Sys_NodeType;
     #[cfg(feature = "Interop+Sys+Permissions")]
-    pub type Permissions = crate::GlobalNamespace::Sys_Interop_Permissions;
+    pub type Permissions = crate::GlobalNamespace::Interop_Sys_Permissions;
     pub fn CloseDir(dir: crate::System::IntPtr) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -795,59 +811,64 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (dir))? };
         Ok(__cordl_ret.into())
     }
     pub fn ConvertErrorPalToPlatform(
         error: crate::GlobalNamespace::Interop_Error,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::GlobalNamespace::Interop_Error),
-                        (),
-                        i32,
-                        1usize,
-                    >("ConvertErrorPalToPlatform")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ConvertErrorPalToPlatform", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::GlobalNamespace::Interop_Error),
+                            (),
+                            i32,
+                            1usize,
+                        >("ConvertErrorPalToPlatform")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ConvertErrorPalToPlatform", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (error))? };
         Ok(__cordl_ret.into())
     }
     pub fn ConvertErrorPlatformToPal(
         platformErrno: i32,
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::Interop_Error> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (i32),
-                        (),
-                        crate::GlobalNamespace::Interop_Error,
-                        1usize,
-                    >("ConvertErrorPlatformToPal")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ConvertErrorPlatformToPal", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (i32),
+                            (),
+                            crate::GlobalNamespace::Interop_Error,
+                            1usize,
+                        >("ConvertErrorPlatformToPal")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ConvertErrorPlatformToPal", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::Interop_Error =
             unsafe { cordl_method_info.invoke_unchecked((), (platformErrno))? };
         Ok(__cordl_ret.into())
@@ -858,9 +879,9 @@ impl crate::GlobalNamespace::Interop_Sys {
             crate::Microsoft::Win32::SafeHandles::SafeFileHandle,
         >,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -881,7 +902,8 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 =
             unsafe { cordl_method_info.invoke_unchecked((), (source, destination))? };
         Ok(__cordl_ret.into())
@@ -892,9 +914,9 @@ impl crate::GlobalNamespace::Interop_Sys {
         buffer: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
         bufferLength: i32,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -913,16 +935,17 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe {
             cordl_method_info.invoke_unchecked((), (value, format, buffer, bufferLength))?
         };
         Ok(__cordl_ret.into())
     }
     pub fn GetEGid() -> quest_hook::libil2cpp::Result<u32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -936,14 +959,15 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: u32 = unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
     }
     pub fn GetEUid() -> quest_hook::libil2cpp::Result<u32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -957,32 +981,35 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: u32 = unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
     }
     pub fn GetLastErrorInfo(
     ) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::Interop_ErrorInfo> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (),
-                        (),
-                        crate::GlobalNamespace::Interop_ErrorInfo,
-                        0usize,
-                    >("GetLastErrorInfo")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetLastErrorInfo", 0usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (),
+                            (),
+                            crate::GlobalNamespace::Interop_ErrorInfo,
+                            0usize,
+                        >("GetLastErrorInfo")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetLastErrorInfo", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::GlobalNamespace::Interop_ErrorInfo =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -991,9 +1018,9 @@ impl crate::GlobalNamespace::Interop_Sys {
         buffer: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
         length: i32,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1012,15 +1039,16 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (buffer, length))? };
         Ok(__cordl_ret.into())
     }
     pub fn GetReadDirRBufferSize() -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1034,14 +1062,15 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
     }
     pub fn LChflagsCanSetHiddenFlag() -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1055,24 +1084,25 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
     }
     pub fn LStat_ByRefMut1(
         path: quest_hook::libil2cpp::ByRefMut<u8>,
-        output: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::Sys_Interop_FileStatus>,
+        output: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
                             quest_hook::libil2cpp::ByRefMut<u8>,
                             quest_hook::libil2cpp::ByRefMut<
-                                crate::GlobalNamespace::Sys_Interop_FileStatus,
+                                crate::GlobalNamespace::Interop_Sys_FileStatus,
                             >,
                         ), (), i32, 2usize>("LStat")
                         .unwrap_or_else(|e| {
@@ -1084,24 +1114,25 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (path, output))? };
         Ok(__cordl_ret.into())
     }
     pub fn LStat_Il2CppString0(
         path: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-        output: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::Sys_Interop_FileStatus>,
+        output: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
                             quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                             quest_hook::libil2cpp::ByRefMut<
-                                crate::GlobalNamespace::Sys_Interop_FileStatus,
+                                crate::GlobalNamespace::Interop_Sys_FileStatus,
                             >,
                         ), (), i32, 2usize>("LStat")
                         .unwrap_or_else(|e| {
@@ -1113,24 +1144,25 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (path, output))? };
         Ok(__cordl_ret.into())
     }
     pub fn LStat_ReadOnlySpan_1_2(
         path: crate::System::ReadOnlySpan_1<char>,
-        output: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::Sys_Interop_FileStatus>,
+        output: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
                             crate::System::ReadOnlySpan_1<char>,
                             quest_hook::libil2cpp::ByRefMut<
-                                crate::GlobalNamespace::Sys_Interop_FileStatus,
+                                crate::GlobalNamespace::Interop_Sys_FileStatus,
                             >,
                         ), (), i32, 2usize>("LStat")
                         .unwrap_or_else(|e| {
@@ -1142,7 +1174,8 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (path, output))? };
         Ok(__cordl_ret.into())
     }
@@ -1150,9 +1183,9 @@ impl crate::GlobalNamespace::Interop_Sys {
         source: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         link: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1169,7 +1202,8 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (source, link))? };
         Ok(__cordl_ret.into())
     }
@@ -1177,9 +1211,9 @@ impl crate::GlobalNamespace::Interop_Sys {
         path: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         mode: i32,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1196,33 +1230,38 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (path, mode))? };
         Ok(__cordl_ret.into())
     }
     pub fn OpenDir(
         path: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<crate::System::IntPtr> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
-                        (),
-                        crate::System::IntPtr,
-                        1usize,
-                    >("OpenDir")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "OpenDir",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >),
+                            (),
+                            crate::System::IntPtr,
+                            1usize,
+                        >("OpenDir")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "OpenDir", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::System::IntPtr =
             unsafe { cordl_method_info.invoke_unchecked((), (path))? };
         Ok(__cordl_ret.into())
@@ -1232,12 +1271,12 @@ impl crate::GlobalNamespace::Interop_Sys {
         buffer: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
         bufferSize: i32,
         outputEntry: quest_hook::libil2cpp::ByRefMut<
-            crate::GlobalNamespace::Sys_Interop_DirectoryEntry,
+            crate::GlobalNamespace::Interop_Sys_DirectoryEntry,
         >,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1246,7 +1285,7 @@ impl crate::GlobalNamespace::Interop_Sys {
                             quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
                             i32,
                             quest_hook::libil2cpp::ByRefMut<
-                                crate::GlobalNamespace::Sys_Interop_DirectoryEntry,
+                                crate::GlobalNamespace::Interop_Sys_DirectoryEntry,
                             >,
                         ), (), i32, 4usize>("ReadDirR")
                         .unwrap_or_else(|e| {
@@ -1258,7 +1297,8 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe {
             cordl_method_info.invoke_unchecked((), (dir, buffer, bufferSize, outputEntry))?
         };
@@ -1269,9 +1309,9 @@ impl crate::GlobalNamespace::Interop_Sys {
         buffer: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
         bufferSize: i32,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1289,7 +1329,8 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 =
             unsafe { cordl_method_info.invoke_unchecked((), (path, buffer, bufferSize))? };
         Ok(__cordl_ret.into())
@@ -1298,26 +1339,32 @@ impl crate::GlobalNamespace::Interop_Sys {
         path: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
-                        (),
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        1usize,
-                    >("ReadLink")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ReadLink", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >,
+                            1usize,
+                        >("ReadLink")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ReadLink", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (path))? };
         Ok(__cordl_ret.into())
@@ -1326,9 +1373,9 @@ impl crate::GlobalNamespace::Interop_Sys {
         oldPath: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         newPath: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1345,7 +1392,8 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 =
             unsafe { cordl_method_info.invoke_unchecked((), (oldPath, newPath))? };
         Ok(__cordl_ret.into())
@@ -1353,43 +1401,47 @@ impl crate::GlobalNamespace::Interop_Sys {
     pub fn RmDir(
         path: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
-                        (),
-                        i32,
-                        1usize,
-                    >("RmDir")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "RmDir",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >),
+                            (),
+                            i32,
+                            1usize,
+                        >("RmDir")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "RmDir",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (path))? };
         Ok(__cordl_ret.into())
     }
     pub fn Stat_ByRefMut1(
         path: quest_hook::libil2cpp::ByRefMut<u8>,
-        output: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::Sys_Interop_FileStatus>,
+        output: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
                             quest_hook::libil2cpp::ByRefMut<u8>,
                             quest_hook::libil2cpp::ByRefMut<
-                                crate::GlobalNamespace::Sys_Interop_FileStatus,
+                                crate::GlobalNamespace::Interop_Sys_FileStatus,
                             >,
                         ), (), i32, 2usize>("Stat")
                         .unwrap_or_else(|e| {
@@ -1401,24 +1453,25 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (path, output))? };
         Ok(__cordl_ret.into())
     }
     pub fn Stat_Il2CppString0(
         path: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-        output: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::Sys_Interop_FileStatus>,
+        output: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
                             quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
                             quest_hook::libil2cpp::ByRefMut<
-                                crate::GlobalNamespace::Sys_Interop_FileStatus,
+                                crate::GlobalNamespace::Interop_Sys_FileStatus,
                             >,
                         ), (), i32, 2usize>("Stat")
                         .unwrap_or_else(|e| {
@@ -1430,24 +1483,25 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (path, output))? };
         Ok(__cordl_ret.into())
     }
     pub fn Stat_ReadOnlySpan_1_2(
         path: crate::System::ReadOnlySpan_1<char>,
-        output: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::Sys_Interop_FileStatus>,
+        output: quest_hook::libil2cpp::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
                             crate::System::ReadOnlySpan_1<char>,
                             quest_hook::libil2cpp::ByRefMut<
-                                crate::GlobalNamespace::Sys_Interop_FileStatus,
+                                crate::GlobalNamespace::Interop_Sys_FileStatus,
                             >,
                         ), (), i32, 2usize>("Stat")
                         .unwrap_or_else(|e| {
@@ -1459,7 +1513,8 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (path, output))? };
         Ok(__cordl_ret.into())
     }
@@ -1467,26 +1522,30 @@ impl crate::GlobalNamespace::Interop_Sys {
         platformErrno: i32,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (i32),
-                        (),
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        1usize,
-                    >("StrError")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "StrError", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (i32),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >,
+                            1usize,
+                        >("StrError")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "StrError", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
             unsafe { cordl_method_info.invoke_unchecked((), (platformErrno))? };
         Ok(__cordl_ret.into())
@@ -1497,32 +1556,36 @@ impl crate::GlobalNamespace::Interop_Sys {
         bufferSize: i32,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>>
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            i32,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                i32,
+                                quest_hook::libil2cpp::Gc<
+                                    quest_hook::libil2cpp::Il2CppObject,
+                                >,
+                                i32,
+                            ),
+                            (),
                             quest_hook::libil2cpp::Gc<
                                 quest_hook::libil2cpp::Il2CppObject,
                             >,
-                            i32,
-                        ),
-                        (),
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        3usize,
-                    >("StrErrorR")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "StrErrorR", 3usize
-                        )
-                    });
-                __cordl_base_method
-            });
+                            3usize,
+                        >("StrErrorR")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "StrErrorR", 3usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject> =
             unsafe { cordl_method_info.invoke_unchecked((), (platformErrno, buffer, bufferSize))? };
         Ok(__cordl_ret.into())
@@ -1531,9 +1594,9 @@ impl crate::GlobalNamespace::Interop_Sys {
         target: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         linkPath: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1550,7 +1613,8 @@ impl crate::GlobalNamespace::Interop_Sys {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: i32 =
             unsafe { cordl_method_info.invoke_unchecked((), (target, linkPath))? };
         Ok(__cordl_ret.into())
@@ -1558,26 +1622,30 @@ impl crate::GlobalNamespace::Interop_Sys {
     pub fn Unlink(
         pathname: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
     ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
-                        (),
-                        i32,
-                        1usize,
-                    >("Unlink")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Unlink",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppString,
+                            >),
+                            (),
+                            i32,
+                            1usize,
+                        >("Unlink")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Unlink",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (pathname))? };
         Ok(__cordl_ret.into())
     }
@@ -1600,13 +1668,13 @@ impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::Inte
 #[cfg_attr(feature = "derive_Default", derive(Default))]
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[repr(C)]
-pub struct Sys_Interop_DirectoryEntry {
+pub struct Interop_Sys_DirectoryEntry {
     pub Name: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
     pub NameLength: i32,
-    pub InodeType: crate::GlobalNamespace::Sys_Interop_NodeType,
+    pub InodeType: crate::GlobalNamespace::Interop_Sys_NodeType,
 }
 #[cfg(feature = "cordl_class_Interop+Sys+DirectoryEntry")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Sys_Interop_DirectoryEntry {
+unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Interop_Sys_DirectoryEntry {
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
@@ -1642,7 +1710,7 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Sys_Interop_
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+DirectoryEntry")]
-unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::Sys_Interop_DirectoryEntry {
+unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::Interop_Sys_DirectoryEntry {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
@@ -1656,7 +1724,7 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::Sys_Inte
 }
 #[cfg(feature = "cordl_class_Interop+Sys+DirectoryEntry")]
 unsafe impl quest_hook::libil2cpp::Parameter
-    for crate::GlobalNamespace::Sys_Interop_DirectoryEntry
+    for crate::GlobalNamespace::Interop_Sys_DirectoryEntry
 {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -1673,7 +1741,7 @@ unsafe impl quest_hook::libil2cpp::Parameter
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+DirectoryEntry")]
-unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::Sys_Interop_DirectoryEntry {
+unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::Interop_Sys_DirectoryEntry {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
@@ -1685,7 +1753,7 @@ unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::Sys_Inte
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+DirectoryEntry")]
-unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Sys_Interop_DirectoryEntry {
+unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Interop_Sys_DirectoryEntry {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
@@ -1699,42 +1767,44 @@ unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Sys_Intero
 }
 #[cfg(feature = "cordl_class_Interop+Sys+DirectoryEntry")]
 unsafe impl quest_hook::libil2cpp::ThisArgument
-    for crate::GlobalNamespace::Sys_Interop_DirectoryEntry
+    for crate::GlobalNamespace::Interop_Sys_DirectoryEntry
 {
     type Type = Self;
     fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "Interop+Sys+DirectoryEntry")]
-impl crate::GlobalNamespace::Sys_Interop_DirectoryEntry {
+impl crate::GlobalNamespace::Interop_Sys_DirectoryEntry {
     pub fn GetName(
         &mut self,
         buffer: crate::System::Span_1<char>,
     ) -> quest_hook::libil2cpp::Result<crate::System::ReadOnlySpan_1<char>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::System::Span_1<char>),
-                        (),
-                        crate::System::ReadOnlySpan_1<char>,
-                        1usize,
-                    >("GetName")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "GetName",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::System::Span_1<char>),
+                            (),
+                            crate::System::ReadOnlySpan_1<char>,
+                            1usize,
+                        >("GetName")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetName", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::System::ReadOnlySpan_1<char> =
             unsafe { cordl_method_info.invoke_unchecked(self, (buffer))? };
         Ok(__cordl_ret.into())
@@ -1746,8 +1816,8 @@ impl crate::GlobalNamespace::Sys_Interop_DirectoryEntry {
 #[cfg_attr(feature = "derive_Default", derive(Default))]
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[repr(C)]
-pub struct Sys_Interop_FileStatus {
-    pub Flags: crate::GlobalNamespace::Sys_Interop_FileStatusFlags,
+pub struct Interop_Sys_FileStatus {
+    pub Flags: crate::GlobalNamespace::Interop_Sys_FileStatusFlags,
     pub Mode: i32,
     pub Uid: u32,
     pub Gid: u32,
@@ -1765,7 +1835,7 @@ pub struct Sys_Interop_FileStatus {
     pub UserFlags: u32,
 }
 #[cfg(feature = "cordl_class_Interop+Sys+FileStatus")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Sys_Interop_FileStatus {
+unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Interop_Sys_FileStatus {
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
@@ -1799,7 +1869,7 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Sys_Interop_
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+FileStatus")]
-unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::Sys_Interop_FileStatus {
+unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::Interop_Sys_FileStatus {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
@@ -1812,7 +1882,7 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::Sys_Inte
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+FileStatus")]
-unsafe impl quest_hook::libil2cpp::Parameter for crate::GlobalNamespace::Sys_Interop_FileStatus {
+unsafe impl quest_hook::libil2cpp::Parameter for crate::GlobalNamespace::Interop_Sys_FileStatus {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
@@ -1828,7 +1898,7 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::GlobalNamespace::Sys_Int
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+FileStatus")]
-unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::Sys_Interop_FileStatus {
+unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::Interop_Sys_FileStatus {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
@@ -1840,7 +1910,7 @@ unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::Sys_Inte
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+FileStatus")]
-unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Sys_Interop_FileStatus {
+unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Interop_Sys_FileStatus {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
@@ -1853,17 +1923,17 @@ unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Sys_Intero
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+FileStatus")]
-unsafe impl quest_hook::libil2cpp::ThisArgument for crate::GlobalNamespace::Sys_Interop_FileStatus {
+unsafe impl quest_hook::libil2cpp::ThisArgument for crate::GlobalNamespace::Interop_Sys_FileStatus {
     type Type = Self;
     fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "Interop+Sys+FileStatus")]
-impl crate::GlobalNamespace::Sys_Interop_FileStatus {}
+impl crate::GlobalNamespace::Interop_Sys_FileStatus {}
 #[cfg(feature = "cordl_class_Interop+Sys+FileStatusFlags")]
 #[cfg_attr(feature = "derive_Debug", derive(Debug))]
 #[cfg_attr(feature = "derive_Clone", derive(Clone))]
@@ -1872,13 +1942,13 @@ impl crate::GlobalNamespace::Sys_Interop_FileStatus {}
 #[cfg_attr(feature = "derive_Eq", derive(Eq))]
 #[cfg_attr(feature = "derive_Default", derive(Default))]
 #[repr(i32)]
-pub enum Sys_Interop_FileStatusFlags {
+pub enum Interop_Sys_FileStatusFlags {
     #[cfg_attr(feature = "derive_Default", default)]
     HasBirthTime = 1i32,
     None = 0i32,
 }
 #[cfg(feature = "cordl_class_Interop+Sys+FileStatusFlags")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Sys_Interop_FileStatusFlags {
+unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Interop_Sys_FileStatusFlags {
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
@@ -1915,7 +1985,7 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Sys_Interop_
 }
 #[cfg(feature = "cordl_class_Interop+Sys+FileStatusFlags")]
 unsafe impl quest_hook::libil2cpp::Argument
-    for crate::GlobalNamespace::Sys_Interop_FileStatusFlags
+    for crate::GlobalNamespace::Interop_Sys_FileStatusFlags
 {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -1930,7 +2000,7 @@ unsafe impl quest_hook::libil2cpp::Argument
 }
 #[cfg(feature = "cordl_class_Interop+Sys+FileStatusFlags")]
 unsafe impl quest_hook::libil2cpp::Parameter
-    for crate::GlobalNamespace::Sys_Interop_FileStatusFlags
+    for crate::GlobalNamespace::Interop_Sys_FileStatusFlags
 {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -1948,7 +2018,7 @@ unsafe impl quest_hook::libil2cpp::Parameter
 }
 #[cfg(feature = "cordl_class_Interop+Sys+FileStatusFlags")]
 unsafe impl quest_hook::libil2cpp::Returned
-    for crate::GlobalNamespace::Sys_Interop_FileStatusFlags
+    for crate::GlobalNamespace::Interop_Sys_FileStatusFlags
 {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -1961,7 +2031,7 @@ unsafe impl quest_hook::libil2cpp::Returned
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+FileStatusFlags")]
-unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Sys_Interop_FileStatusFlags {
+unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Interop_Sys_FileStatusFlags {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
@@ -1981,7 +2051,7 @@ unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Sys_Intero
 #[cfg_attr(feature = "derive_Eq", derive(Eq))]
 #[cfg_attr(feature = "derive_Default", derive(Default))]
 #[repr(i32)]
-pub enum Sys_Interop_NodeType {
+pub enum Interop_Sys_NodeType {
     #[cfg_attr(feature = "derive_Default", default)]
     DT_BLK = 6i32,
     DT_CHR = 2i32,
@@ -1994,7 +2064,7 @@ pub enum Sys_Interop_NodeType {
     DT_WHT = 14i32,
 }
 #[cfg(feature = "cordl_class_Interop+Sys+NodeType")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Sys_Interop_NodeType {
+unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Interop_Sys_NodeType {
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
@@ -2028,7 +2098,7 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Sys_Interop_
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+NodeType")]
-unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::Sys_Interop_NodeType {
+unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::Interop_Sys_NodeType {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
@@ -2041,7 +2111,7 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::Sys_Inte
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+NodeType")]
-unsafe impl quest_hook::libil2cpp::Parameter for crate::GlobalNamespace::Sys_Interop_NodeType {
+unsafe impl quest_hook::libil2cpp::Parameter for crate::GlobalNamespace::Interop_Sys_NodeType {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
@@ -2057,7 +2127,7 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::GlobalNamespace::Sys_Int
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+NodeType")]
-unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::Sys_Interop_NodeType {
+unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::Interop_Sys_NodeType {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
@@ -2069,7 +2139,7 @@ unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::Sys_Inte
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+NodeType")]
-unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Sys_Interop_NodeType {
+unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Interop_Sys_NodeType {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
@@ -2089,7 +2159,7 @@ unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Sys_Intero
 #[cfg_attr(feature = "derive_Eq", derive(Eq))]
 #[cfg_attr(feature = "derive_Default", derive(Default))]
 #[repr(i32)]
-pub enum Sys_Interop_Permissions {
+pub enum Interop_Sys_Permissions {
     #[cfg_attr(feature = "derive_Default", default)]
     Mask = 511i32,
     S_IRGRP = 32i32,
@@ -2106,7 +2176,7 @@ pub enum Sys_Interop_Permissions {
     S_IXUSR = 64i32,
 }
 #[cfg(feature = "cordl_class_Interop+Sys+Permissions")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Sys_Interop_Permissions {
+unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Interop_Sys_Permissions {
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
@@ -2140,7 +2210,7 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::Sys_Interop_
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+Permissions")]
-unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::Sys_Interop_Permissions {
+unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::Interop_Sys_Permissions {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
@@ -2153,7 +2223,7 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::Sys_Inte
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+Permissions")]
-unsafe impl quest_hook::libil2cpp::Parameter for crate::GlobalNamespace::Sys_Interop_Permissions {
+unsafe impl quest_hook::libil2cpp::Parameter for crate::GlobalNamespace::Interop_Sys_Permissions {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
@@ -2169,7 +2239,7 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::GlobalNamespace::Sys_Int
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+Permissions")]
-unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::Sys_Interop_Permissions {
+unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::Interop_Sys_Permissions {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
@@ -2181,7 +2251,7 @@ unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::Sys_Inte
     }
 }
 #[cfg(feature = "cordl_class_Interop+Sys+Permissions")]
-unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Sys_Interop_Permissions {
+unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::Interop_Sys_Permissions {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_return(ty)

@@ -71,10 +71,10 @@ impl crate::System::Collections::Generic::CollectionExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (TKey, TValue))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -110,7 +110,8 @@ impl crate::System::Collections::Generic::CollectionExtensions {
                             "GetValueOrDefault"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: TValue =
             unsafe { cordl_method_info.invoke_unchecked((), (dictionary, key))? };
         Ok(__cordl_ret.into())
@@ -130,10 +131,10 @@ impl crate::System::Collections::Generic::CollectionExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (TKey, TValue))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -170,7 +171,8 @@ impl crate::System::Collections::Generic::CollectionExtensions {
                             "GetValueOrDefault"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: TValue =
             unsafe { cordl_method_info.invoke_unchecked((), (dictionary, key, defaultValue))? };
         Ok(__cordl_ret.into())

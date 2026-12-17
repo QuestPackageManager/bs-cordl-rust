@@ -66,9 +66,9 @@ impl crate::Unity::Collections::LowLevel::Unsafe::UnsafeTextExtensions {
             crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<u8>,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -86,7 +86,8 @@ impl crate::Unity::Collections::LowLevel::Unsafe::UnsafeTextExtensions {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::ByRefMut<
             crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<u8>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (text))? };
@@ -96,26 +97,30 @@ impl crate::Unity::Collections::LowLevel::Unsafe::UnsafeTextExtensions {
         text: crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<u8>>
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::LowLevel::Unsafe::UnsafeText),
-                        (),
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<u8>,
-                        1usize,
-                    >("AsUnsafeListOfBytesRO")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "AsUnsafeListOfBytesRO", 1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::LowLevel::Unsafe::UnsafeText),
+                            (),
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<
+                                u8,
+                            >,
+                            1usize,
+                        >("AsUnsafeListOfBytesRO")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "AsUnsafeListOfBytesRO", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<u8> =
             unsafe { cordl_method_info.invoke_unchecked((), (text))? };
         Ok(__cordl_ret.into())

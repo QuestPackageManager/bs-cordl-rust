@@ -58,9 +58,9 @@ impl crate::UnityEngine::Rendering::AsyncGPUReadback {
             crate::System::Action_1<crate::UnityEngine::Rendering::AsyncGPUReadbackRequest>,
         >,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::AsyncGPUReadbackRequest> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -83,7 +83,8 @@ impl crate::UnityEngine::Rendering::AsyncGPUReadback {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::UnityEngine::Rendering::AsyncGPUReadbackRequest =
             unsafe { cordl_method_info.invoke_unchecked((), (src, callback))? };
         Ok(__cordl_ret.into())
@@ -92,9 +93,9 @@ impl crate::UnityEngine::Rendering::AsyncGPUReadback {
         buffer: quest_hook::libil2cpp::Gc<crate::UnityEngine::GraphicsBuffer>,
         data: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::AsyncGPUReadbackRequest> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -113,7 +114,8 @@ impl crate::UnityEngine::Rendering::AsyncGPUReadback {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::UnityEngine::Rendering::AsyncGPUReadbackRequest =
             unsafe { cordl_method_info.invoke_unchecked((), (buffer, data))? };
         Ok(__cordl_ret.into())
@@ -125,9 +127,9 @@ impl crate::UnityEngine::Rendering::AsyncGPUReadback {
             crate::UnityEngine::Rendering::AsyncGPUReadbackRequest,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -149,7 +151,8 @@ impl crate::UnityEngine::Rendering::AsyncGPUReadback {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (buffer, data, ret))? };
         Ok(__cordl_ret.into())
@@ -160,9 +163,9 @@ impl crate::UnityEngine::Rendering::AsyncGPUReadback {
         offset: i32,
         data: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::AsyncGPUReadbackRequest> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -183,7 +186,8 @@ impl crate::UnityEngine::Rendering::AsyncGPUReadback {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::UnityEngine::Rendering::AsyncGPUReadbackRequest =
             unsafe { cordl_method_info.invoke_unchecked((), (src, _cordl_size, offset, data))? };
         Ok(__cordl_ret.into())
@@ -197,9 +201,9 @@ impl crate::UnityEngine::Rendering::AsyncGPUReadback {
             crate::UnityEngine::Rendering::AsyncGPUReadbackRequest,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -223,7 +227,8 @@ impl crate::UnityEngine::Rendering::AsyncGPUReadback {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked((), (src, _cordl_size, offset, data, ret))?
         };
@@ -237,9 +242,9 @@ impl crate::UnityEngine::Rendering::AsyncGPUReadback {
             crate::System::Action_1<crate::UnityEngine::Rendering::AsyncGPUReadbackRequest>,
         >,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::AsyncGPUReadbackRequest> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -264,7 +269,8 @@ impl crate::UnityEngine::Rendering::AsyncGPUReadback {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: crate::UnityEngine::Rendering::AsyncGPUReadbackRequest = unsafe {
             cordl_method_info.invoke_unchecked((), (src, _cordl_size, offset, callback))?
         };

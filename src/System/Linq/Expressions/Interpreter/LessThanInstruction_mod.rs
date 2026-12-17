@@ -59,55 +59,68 @@ impl std::ops::DerefMut for crate::System::Linq::Expressions::Interpreter::LessT
 #[cfg(feature = "System+Linq+Expressions+Interpreter+LessThanInstruction")]
 impl crate::System::Linq::Expressions::Interpreter::LessThanInstruction {
     #[cfg(feature = "System+Linq+Expressions+Interpreter+LessThanInstruction+LessThanByte")]
-    pub type LessThanByte = crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanByte;
+    pub type LessThanByte =
+        crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanByte;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+LessThanInstruction+LessThanChar")]
-    pub type LessThanChar = crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanChar;
+    pub type LessThanChar =
+        crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanChar;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+LessThanInstruction+LessThanDouble")]
-    pub type LessThanDouble = crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanDouble;
+    pub type LessThanDouble =
+        crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanDouble;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+LessThanInstruction+LessThanInt16")]
-    pub type LessThanInt16 = crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanInt16;
+    pub type LessThanInt16 =
+        crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanInt16;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+LessThanInstruction+LessThanInt32")]
-    pub type LessThanInt32 = crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanInt32;
+    pub type LessThanInt32 =
+        crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanInt32;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+LessThanInstruction+LessThanInt64")]
-    pub type LessThanInt64 = crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanInt64;
+    pub type LessThanInt64 =
+        crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanInt64;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+LessThanInstruction+LessThanSByte")]
-    pub type LessThanSByte = crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanSByte;
+    pub type LessThanSByte =
+        crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanSByte;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+LessThanInstruction+LessThanSingle")]
-    pub type LessThanSingle = crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanSingle;
+    pub type LessThanSingle =
+        crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanSingle;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+LessThanInstruction+LessThanUInt16")]
-    pub type LessThanUInt16 = crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanUInt16;
+    pub type LessThanUInt16 =
+        crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanUInt16;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+LessThanInstruction+LessThanUInt32")]
-    pub type LessThanUInt32 = crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanUInt32;
+    pub type LessThanUInt32 =
+        crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanUInt32;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+LessThanInstruction+LessThanUInt64")]
-    pub type LessThanUInt64 = crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanUInt64;
+    pub type LessThanUInt64 =
+        crate::System::Linq::Expressions::Interpreter::LessThanInstruction_LessThanUInt64;
     pub fn Create(
         _cordl_type: quest_hook::libil2cpp::Gc<crate::System::Type>,
         liftedToNull: bool,
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Linq::Expressions::Interpreter::Instruction>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::System::Type>, bool),
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Linq::Expressions::Interpreter::Instruction,
-                        >,
-                        2usize,
-                    >("Create")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Create",
-                            2usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<crate::System::Type>, bool),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Linq::Expressions::Interpreter::Instruction,
+                            >,
+                            2usize,
+                        >("Create")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Create",
+                                2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Linq::Expressions::Interpreter::Instruction,
         > = unsafe { cordl_method_info.invoke_unchecked((), (_cordl_type, liftedToNull))? };
@@ -118,23 +131,27 @@ impl crate::System::Linq::Expressions::Interpreter::LessThanInstruction {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>),
-                        (),
-                        (),
-                        1usize,
-                    >(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}", <
-                            Self as quest_hook::libil2cpp::Type > ::class()
-                        )
-                    })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppObject,
+                            >),
+                            (),
+                            (),
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching constructor found for {}(...) Cause: {e:?}", <
+                                Self as quest_hook::libil2cpp::Type > ::class()
+                            )
+                        })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (nullValue))? };
         Ok(__cordl_object.into())
@@ -143,33 +160,37 @@ impl crate::System::Linq::Expressions::Interpreter::LessThanInstruction {
         &mut self,
         nullValue: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
-                            1usize
-                        )
-                    });
-                __cordl_base_method
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppObject,
+                            >),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (nullValue))? };
         Ok(__cordl_ret.into())
     }
     pub fn get_ConsumedStack(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 4u16)
             .unwrap_or_else(|| {
@@ -186,8 +207,8 @@ impl crate::System::Linq::Expressions::Interpreter::LessThanInstruction {
         &mut self,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 9u16)
             .unwrap_or_else(|| {
@@ -202,8 +223,8 @@ impl crate::System::Linq::Expressions::Interpreter::LessThanInstruction {
         Ok(__cordl_ret.into())
     }
     pub fn get_ProducedStack(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 5u16)
             .unwrap_or_else(|| {

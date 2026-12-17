@@ -50,8 +50,8 @@ impl std::ops::DerefMut for crate::UnityEngine::UI::ILayoutIgnorer {
 #[cfg(feature = "UnityEngine+UI+ILayoutIgnorer")]
 impl crate::UnityEngine::UI::ILayoutIgnorer {
     pub fn get_ignoreLayout(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 0u16)
             .unwrap_or_else(|| {

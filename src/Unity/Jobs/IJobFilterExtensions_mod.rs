@@ -61,10 +61,10 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(), (T), quest_hook::libil2cpp::Void, 0usize>(
@@ -92,7 +92,8 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
                             "EarlyJobInit"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -103,10 +104,10 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(), (T), crate::System::IntPtr, 0usize>(
@@ -134,7 +135,8 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
                             "GetReflectionData"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::System::IntPtr =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -149,38 +151,43 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (T, crate::Unity::Collections::NativeList_1<i32>, i32),
-                        (T),
-                        quest_hook::libil2cpp::Void,
-                        3usize,
-                    >("RunAppend")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "RunAppend", 3usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "RunAppend"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "RunAppend"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (T, crate::Unity::Collections::NativeList_1<i32>, i32),
+                            (T),
+                            quest_hook::libil2cpp::Void,
+                            3usize,
+                        >("RunAppend")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "RunAppend", 3usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "RunAppend"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "RunAppend"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (jobData, indices, arrayLength))? };
         Ok(__cordl_ret.into())
@@ -195,10 +202,10 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -230,7 +237,8 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
                             "RunAppendByRef"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (jobData, indices, arrayLength))? };
         Ok(__cordl_ret.into())
@@ -244,38 +252,43 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (T, crate::Unity::Collections::NativeList_1<i32>),
-                        (T),
-                        quest_hook::libil2cpp::Void,
-                        2usize,
-                    >("RunFilter")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "RunFilter", 2usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(T)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}", "RunFilter"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "RunFilter"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (T, crate::Unity::Collections::NativeList_1<i32>),
+                            (T),
+                            quest_hook::libil2cpp::Void,
+                            2usize,
+                        >("RunFilter")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "RunFilter", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "RunFilter"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "RunFilter"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (jobData, indices))? };
         Ok(__cordl_ret.into())
@@ -289,10 +302,10 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -323,7 +336,8 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
                             "RunFilterByRef"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (jobData, indices))? };
         Ok(__cordl_ret.into())
@@ -339,10 +353,10 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -375,7 +389,8 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
                             "ScheduleAppend"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Jobs::JobHandle = unsafe {
             cordl_method_info.invoke_unchecked((), (jobData, indices, arrayLength, dependsOn))?
         };
@@ -392,10 +407,10 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -428,7 +443,8 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
                             "ScheduleAppendByRef"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Jobs::JobHandle = unsafe {
             cordl_method_info.invoke_unchecked((), (jobData, indices, arrayLength, dependsOn))?
         };
@@ -444,10 +460,10 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -479,7 +495,8 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
                             "ScheduleFilter"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Jobs::JobHandle =
             unsafe { cordl_method_info.invoke_unchecked((), (jobData, indices, dependsOn))? };
         Ok(__cordl_ret.into())
@@ -494,10 +511,10 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, (T))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(
@@ -529,7 +546,8 @@ impl crate::Unity::Jobs::IJobFilterExtensions {
                             "ScheduleFilterByRef"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: crate::Unity::Jobs::JobHandle =
             unsafe { cordl_method_info.invoke_unchecked((), (jobData, indices, dependsOn))? };
         Ok(__cordl_ret.into())
@@ -565,9 +583,9 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "Unity.Jobs";
     const CLASS_NAME: &'static str = "IJobFilterExtensions/JobFilterProducer`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "Unity.Jobs",
                 "IJobFilterExtensions/JobFilterProducer`1",
@@ -684,7 +702,7 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::ThisArgument
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1")]
@@ -693,13 +711,13 @@ impl<T: quest_hook::libil2cpp::Type>
 {
     #[cfg(feature = "Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+ExecuteJobFunction")]
     pub type ExecuteJobFunction =
-        crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_ExecuteJobFunction<T>;
+        crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_ExecuteJobFunction<T>;
     #[cfg(feature = "Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+JobWrapper")]
     pub type JobWrapper =
-        crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>;
+        crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>;
     pub fn Execute(
         jobWrapper: quest_hook::libil2cpp::ByRefMut<
-            crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>,
+            crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>,
         >,
         additionalPtr: crate::System::IntPtr,
         bufferRangePatchData: crate::System::IntPtr,
@@ -712,38 +730,42 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            quest_hook::libil2cpp::ByRefMut<
-                                crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<
-                                    T,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, ()),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                quest_hook::libil2cpp::ByRefMut<
+                                    crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<
+                                        T,
+                                    >,
                                 >,
-                            >,
-                            crate::System::IntPtr,
-                            crate::System::IntPtr,
-                            quest_hook::libil2cpp::ByRefMut<
-                                crate::Unity::Jobs::LowLevel::Unsafe::JobRanges,
-                            >,
-                            i32,
-                        ),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        5usize,
-                    >("Execute")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Execute",
-                            5usize
-                        )
-                    });
-                __cordl_base_method
-            });
+                                crate::System::IntPtr,
+                                crate::System::IntPtr,
+                                quest_hook::libil2cpp::ByRefMut<
+                                    crate::Unity::Jobs::LowLevel::Unsafe::JobRanges,
+                                >,
+                                i32,
+                            ),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            5usize,
+                        >("Execute")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "Execute", 5usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
                 (),
@@ -760,7 +782,7 @@ impl<T: quest_hook::libil2cpp::Type>
     }
     pub fn ExecuteAppend(
         jobWrapper: quest_hook::libil2cpp::ByRefMut<
-            crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>,
+            crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>,
         >,
         bufferRangePatchData: crate::System::IntPtr,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void>
@@ -770,40 +792,44 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            quest_hook::libil2cpp::ByRefMut<
-                                crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<
-                                    T,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, ()),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                quest_hook::libil2cpp::ByRefMut<
+                                    crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<
+                                        T,
+                                    >,
                                 >,
-                            >,
-                            crate::System::IntPtr,
-                        ),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        2usize,
-                    >("ExecuteAppend")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ExecuteAppend", 2usize
-                        )
-                    });
-                __cordl_base_method
-            });
+                                crate::System::IntPtr,
+                            ),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            2usize,
+                        >("ExecuteAppend")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ExecuteAppend", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (jobWrapper, bufferRangePatchData))? };
         Ok(__cordl_ret.into())
     }
     pub fn ExecuteFilter(
         jobWrapper: quest_hook::libil2cpp::ByRefMut<
-            crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>,
+            crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>,
         >,
         bufferRangePatchData: crate::System::IntPtr,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void>
@@ -813,33 +839,37 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            quest_hook::libil2cpp::ByRefMut<
-                                crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<
-                                    T,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, ()),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                quest_hook::libil2cpp::ByRefMut<
+                                    crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<
+                                        T,
+                                    >,
                                 >,
-                            >,
-                            crate::System::IntPtr,
-                        ),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        2usize,
-                    >("ExecuteFilter")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ExecuteFilter", 2usize
-                        )
-                    });
-                __cordl_base_method
-            });
+                                crate::System::IntPtr,
+                            ),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            2usize,
+                        >("ExecuteFilter")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ExecuteFilter", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (jobWrapper, bufferRangePatchData))? };
         Ok(__cordl_ret.into())
@@ -851,10 +881,10 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
@@ -869,7 +899,8 @@ impl<T: quest_hook::libil2cpp::Type>
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -880,7 +911,7 @@ impl<T: quest_hook::libil2cpp::Type>
 )]
 #[repr(C)]
 #[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct JobFilterProducer_1_IJobFilterExtensions_ExecuteJobFunction<
+pub struct IJobFilterExtensions_JobFilterProducer_1_ExecuteJobFunction<
     T: quest_hook::libil2cpp::Type,
 > {
     __cordl_parent: crate::System::MulticastDelegate,
@@ -890,16 +921,16 @@ pub struct JobFilterProducer_1_IJobFilterExtensions_ExecuteJobFunction<
     feature = "cordl_class_Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+ExecuteJobFunction"
 )]
 unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
-    for crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_ExecuteJobFunction<T>
+    for crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_ExecuteJobFunction<T>
 {
     type Held<'a> = ::std::option::Option<&'a mut Self>;
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Unity.Jobs";
     const CLASS_NAME: &'static str = "IJobFilterExtensions/JobFilterProducer`1/ExecuteJobFunction";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "Unity.Jobs",
                 "IJobFilterExtensions/JobFilterProducer`1/ExecuteJobFunction",
@@ -941,7 +972,7 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
 }
 #[cfg(feature = "Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+ExecuteJobFunction")]
 impl<T: quest_hook::libil2cpp::Type> std::ops::Deref
-    for crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_ExecuteJobFunction<T>
+    for crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_ExecuteJobFunction<T>
 {
     type Target = crate::System::MulticastDelegate;
     fn deref(&self) -> &<Self as std::ops::Deref>::Target {
@@ -950,7 +981,7 @@ impl<T: quest_hook::libil2cpp::Type> std::ops::Deref
 }
 #[cfg(feature = "Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+ExecuteJobFunction")]
 impl<T: quest_hook::libil2cpp::Type> std::ops::DerefMut
-    for crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_ExecuteJobFunction<T>
+    for crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_ExecuteJobFunction<T>
 {
     fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
         unsafe { &mut self.__cordl_parent }
@@ -958,12 +989,12 @@ impl<T: quest_hook::libil2cpp::Type> std::ops::DerefMut
 }
 #[cfg(feature = "Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+ExecuteJobFunction")]
 impl<T: quest_hook::libil2cpp::Type>
-    crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_ExecuteJobFunction<T>
+    crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_ExecuteJobFunction<T>
 {
     pub fn BeginInvoke(
         &mut self,
         jobWrapper: quest_hook::libil2cpp::ByRefMut<
-            crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>,
+            crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>,
         >,
         additionalPtr: crate::System::IntPtr,
         bufferRangePatchData: crate::System::IntPtr,
@@ -978,8 +1009,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 14u16)
             .unwrap_or_else(|| {
@@ -1008,7 +1039,7 @@ impl<T: quest_hook::libil2cpp::Type>
     pub fn EndInvoke(
         &mut self,
         jobWrapper: quest_hook::libil2cpp::ByRefMut<
-            crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>,
+            crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>,
         >,
         ranges: quest_hook::libil2cpp::ByRefMut<crate::Unity::Jobs::LowLevel::Unsafe::JobRanges>,
         result: quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
@@ -1019,8 +1050,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 15u16)
             .unwrap_or_else(|| {
@@ -1037,7 +1068,7 @@ impl<T: quest_hook::libil2cpp::Type>
     pub fn Invoke(
         &mut self,
         jobWrapper: quest_hook::libil2cpp::ByRefMut<
-            crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>,
+            crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>,
         >,
         additionalPtr: crate::System::IntPtr,
         bufferRangePatchData: crate::System::IntPtr,
@@ -1050,8 +1081,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 13u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 13u16, "Invoke"));
@@ -1082,21 +1113,23 @@ impl<T: quest_hook::libil2cpp::Type>
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(
-                    quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                    crate::System::IntPtr,
-                ), (), (), 2usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(
+                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                        crate::System::IntPtr,
+                    ), (), (), 2usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (object, method))? };
         Ok(__cordl_object.into())
@@ -1112,10 +1145,10 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(
@@ -1131,7 +1164,8 @@ impl<T: quest_hook::libil2cpp::Type>
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (object, method))? };
         Ok(__cordl_ret.into())
@@ -1141,7 +1175,7 @@ impl<T: quest_hook::libil2cpp::Type>
     feature = "cordl_class_Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+ExecuteJobFunction"
 )]
 impl<T: quest_hook::libil2cpp::Type> AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_ExecuteJobFunction<T>
+    for crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_ExecuteJobFunction<T>
 {
     fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
         AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
@@ -1151,7 +1185,7 @@ impl<T: quest_hook::libil2cpp::Type> AsRef<quest_hook::libil2cpp::Il2CppObject>
     feature = "cordl_class_Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+ExecuteJobFunction"
 )]
 impl<T: quest_hook::libil2cpp::Type> AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_ExecuteJobFunction<T>
+    for crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_ExecuteJobFunction<T>
 {
     fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
         AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
@@ -1163,7 +1197,7 @@ impl<T: quest_hook::libil2cpp::Type> AsMut<quest_hook::libil2cpp::Il2CppObject>
 #[cfg_attr(feature = "derive_Default", derive(Default))]
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[repr(C)]
-pub struct JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T: quest_hook::libil2cpp::Type> {
+pub struct IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T: quest_hook::libil2cpp::Type> {
     pub outputIndices: crate::Unity::Collections::NativeList_1<i32>,
     pub appendCount: i32,
     pub JobData: T,
@@ -1171,16 +1205,16 @@ pub struct JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T: quest_hook::li
 }
 #[cfg(feature = "cordl_class_Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+JobWrapper")]
 unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
-    for crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>
+    for crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>
 {
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "Unity.Jobs";
     const CLASS_NAME: &'static str = "IJobFilterExtensions/JobFilterProducer`1/JobWrapper";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "Unity.Jobs",
                 "IJobFilterExtensions/JobFilterProducer`1/JobWrapper",
@@ -1228,7 +1262,7 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
 }
 #[cfg(feature = "cordl_class_Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+JobWrapper")]
 unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Argument
-    for crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>
+    for crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>
 {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -1243,7 +1277,7 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Argument
 }
 #[cfg(feature = "cordl_class_Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+JobWrapper")]
 unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Parameter
-    for crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>
+    for crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>
 {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -1261,7 +1295,7 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Parameter
 }
 #[cfg(feature = "cordl_class_Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+JobWrapper")]
 unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Returned
-    for crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>
+    for crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>
 {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -1275,7 +1309,7 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Returned
 }
 #[cfg(feature = "cordl_class_Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+JobWrapper")]
 unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Return
-    for crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>
+    for crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>
 {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -1290,18 +1324,18 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Return
 }
 #[cfg(feature = "cordl_class_Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+JobWrapper")]
 unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::ThisArgument
-    for crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>
+    for crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>
 {
     type Type = Self;
     fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1+JobWrapper")]
 impl<T: quest_hook::libil2cpp::Type>
-    crate::Unity::Jobs::JobFilterProducer_1_IJobFilterExtensions_JobWrapper<T>
+    crate::Unity::Jobs::IJobFilterExtensions_JobFilterProducer_1_JobWrapper<T>
 {
 }

@@ -71,46 +71,48 @@ impl crate::BGLib::AsyncInitialization::AddressablesLoader {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            quest_hook::libil2cpp::Gc<
-                                crate::UnityEngine::AddressableAssets::AssetReferenceGameObject,
-                            >,
-                            quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
-                        ),
-                        (TInstantiate, TReturn),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Threading::Tasks::Task_1<TReturn>,
-                        >,
-                        2usize,
-                    >("InstantiateFromAddressableToContainer")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "InstantiateFromAddressableToContainer", 2usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TInstantiate, TReturn)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}",
-                            "InstantiateFromAddressableToContainer"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "InstantiateFromAddressableToContainer"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+            {
+                static METHOD: crate::generic_cache::GenericCache<
+                    quest_hook::libil2cpp::MethodInfo,
+                > = crate::generic_cache::GenericCache::new();
+                METHOD.get::<(Self, (TInstantiate, TReturn))>(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                            .find_static_method::<(
+                                quest_hook::libil2cpp::Gc<
+                                    crate::UnityEngine::AddressableAssets::AssetReferenceGameObject,
+                                >,
+                                quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
+                            ), (TInstantiate, TReturn), quest_hook::libil2cpp::Gc<
+                                crate::System::Threading::Tasks::Task_1<TReturn>,
+                            >, 2usize>(
+                                "InstantiateFromAddressableToContainer"
+                            )
+                            .unwrap_or_else(|e| {
+                                panic!(
+                                    "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                    <Self as quest_hook::libil2cpp::Type>::class(),
+                                    "InstantiateFromAddressableToContainer",
+                                    2usize
+                                )
+                            });
+                    __cordl_base_method
+                        .make_generic::<(TInstantiate, TReturn)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "InstantiateFromAddressableToContainer"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "InstantiateFromAddressableToContainer"
+                            )
+                        })
+                })
+            };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Threading::Tasks::Task_1<TReturn>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (prefab, container))? };

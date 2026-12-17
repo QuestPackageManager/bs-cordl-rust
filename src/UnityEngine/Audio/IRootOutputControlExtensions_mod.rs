@@ -75,39 +75,43 @@ impl crate::UnityEngine::Audio::IRootOutputControlExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (),
-                        (TUserControl, TUserProcessor),
-                        crate::System::IntPtr,
-                        0usize,
-                    >("GetReflectionData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetReflectionData", 0usize
-                        )
-                    });
-                __cordl_base_method
-                    .make_generic::<(TUserControl, TUserProcessor)>()
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "failed to instantiate generic method {}: {e:?}",
-                            "GetReflectionData"
-                        )
-                    })
-                    .unwrap_or_else(|| {
-                        panic!(
-                            "generic method instantiation returned no method for {}",
-                            "GetReflectionData"
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TUserControl, TUserProcessor)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (),
+                            (TUserControl, TUserProcessor),
+                            crate::System::IntPtr,
+                            0usize,
+                        >("GetReflectionData")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetReflectionData", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TUserControl, TUserProcessor)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "GetReflectionData"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "GetReflectionData"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::System::IntPtr =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -155,9 +159,9 @@ unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hoo
     const NAMESPACE: &'static str = "UnityEngine.Audio";
     const CLASS_NAME: &'static str = "IRootOutputControlExtensions/JobStruct`2";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "UnityEngine.Audio",
                 "IRootOutputControlExtensions/JobStruct`2",
@@ -294,7 +298,7 @@ unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hoo
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "UnityEngine+Audio+IRootOutputControlExtensions+JobStruct_2")]
@@ -306,7 +310,7 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
 {
     #[cfg(feature = "UnityEngine+Audio+IRootOutputControlExtensions+JobStruct_2+ControlStorage")]
     pub type ControlStorage =
-        crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ControlStorage<
+        crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ControlStorage<
             TUserControl,
             TUserProcessor,
         >;
@@ -314,13 +318,13 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
         feature = "UnityEngine+Audio+IRootOutputControlExtensions+JobStruct_2+ExecuteJobFunction"
     )]
     pub type ExecuteJobFunction =
-        crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ExecuteJobFunction<
+        crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ExecuteJobFunction<
             TUserControl,
             TUserProcessor,
         >;
     pub fn Execute(
         storage: quest_hook::libil2cpp::ByRefMut<
-            crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ControlStorage<
+            crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ControlStorage<
                 TUserControl,
                 TUserProcessor,
             >,
@@ -340,39 +344,43 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = *METHOD
-            .get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            quest_hook::libil2cpp::ByRefMut<
-                                crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ControlStorage<
-                                    TUserControl,
-                                    TUserProcessor,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, ()),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                quest_hook::libil2cpp::ByRefMut<
+                                    crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ControlStorage<
+                                        TUserControl,
+                                        TUserProcessor,
+                                    >,
                                 >,
-                            >,
-                            crate::System::IntPtr,
-                            crate::System::IntPtr,
-                            quest_hook::libil2cpp::ByRefMut<
-                                crate::Unity::Jobs::LowLevel::Unsafe::JobRanges,
-                            >,
-                            i32,
-                        ),
-                        (),
-                        quest_hook::libil2cpp::Void,
-                        5usize,
-                    >("Execute")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Execute",
-                            5usize
-                        )
-                    });
-                __cordl_base_method
-            });
+                                crate::System::IntPtr,
+                                crate::System::IntPtr,
+                                quest_hook::libil2cpp::ByRefMut<
+                                    crate::Unity::Jobs::LowLevel::Unsafe::JobRanges,
+                                >,
+                                i32,
+                            ),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            5usize,
+                        >("Execute")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "Execute", 5usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
                 (),
@@ -392,10 +400,10 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_static_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
@@ -410,7 +418,8 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -424,12 +433,12 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
 #[cfg_attr(feature = "derive_Default", derive(Default))]
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[repr(C)]
-pub struct JobStruct_2_IRootOutputControlExtensions_ControlStorage<
+pub struct IRootOutputControlExtensions_JobStruct_2_ControlStorage<
     TUserControl: quest_hook::libil2cpp::Type,
     TUserProcessor: quest_hook::libil2cpp::Type,
 > {
     pub HeaderAndProcessor:
-        crate::UnityEngine::Audio::JobStruct_1_IRootOutputProcessorExtensions_Storage<
+        crate::UnityEngine::Audio::IRootOutputProcessorExtensions_JobStruct_1_Storage<
             TUserProcessor,
         >,
     pub UserControl: TUserControl,
@@ -441,7 +450,7 @@ pub struct JobStruct_2_IRootOutputControlExtensions_ControlStorage<
 )]
 unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libil2cpp::Type>
     quest_hook::libil2cpp::Type
-    for crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ControlStorage<
+    for crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ControlStorage<
         TUserControl,
         TUserProcessor,
     >
@@ -451,9 +460,9 @@ unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hoo
     const NAMESPACE: &'static str = "UnityEngine.Audio";
     const CLASS_NAME: &'static str = "IRootOutputControlExtensions/JobStruct`2/ControlStorage";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "UnityEngine.Audio",
                 "IRootOutputControlExtensions/JobStruct`2/ControlStorage",
@@ -504,7 +513,7 @@ unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hoo
 )]
 unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libil2cpp::Type>
     quest_hook::libil2cpp::Argument
-    for crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ControlStorage<
+    for crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ControlStorage<
         TUserControl,
         TUserProcessor,
     >
@@ -525,7 +534,7 @@ unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hoo
 )]
 unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libil2cpp::Type>
     quest_hook::libil2cpp::Parameter
-    for crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ControlStorage<
+    for crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ControlStorage<
         TUserControl,
         TUserProcessor,
     >
@@ -549,7 +558,7 @@ unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hoo
 )]
 unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libil2cpp::Type>
     quest_hook::libil2cpp::Returned
-    for crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ControlStorage<
+    for crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ControlStorage<
         TUserControl,
         TUserProcessor,
     >
@@ -569,7 +578,7 @@ unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hoo
 )]
 unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libil2cpp::Type>
     quest_hook::libil2cpp::Return
-    for crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ControlStorage<
+    for crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ControlStorage<
         TUserControl,
         TUserProcessor,
     >
@@ -590,7 +599,7 @@ unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hoo
 )]
 unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libil2cpp::Type>
     quest_hook::libil2cpp::ThisArgument
-    for crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ControlStorage<
+    for crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ControlStorage<
         TUserControl,
         TUserProcessor,
     >
@@ -600,12 +609,12 @@ unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hoo
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        (self as *mut Self).cast()
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "UnityEngine+Audio+IRootOutputControlExtensions+JobStruct_2+ControlStorage")]
 impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libil2cpp::Type>
-    crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ControlStorage<
+    crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ControlStorage<
         TUserControl,
         TUserProcessor,
     >
@@ -616,7 +625,7 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
 )]
 #[repr(C)]
 #[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct JobStruct_2_IRootOutputControlExtensions_ExecuteJobFunction<
+pub struct IRootOutputControlExtensions_JobStruct_2_ExecuteJobFunction<
     TUserControl: quest_hook::libil2cpp::Type,
     TUserProcessor: quest_hook::libil2cpp::Type,
 > {
@@ -629,7 +638,7 @@ pub struct JobStruct_2_IRootOutputControlExtensions_ExecuteJobFunction<
 )]
 unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libil2cpp::Type>
     quest_hook::libil2cpp::Type
-    for crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ExecuteJobFunction<
+    for crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ExecuteJobFunction<
         TUserControl,
         TUserProcessor,
     >
@@ -639,9 +648,9 @@ unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hoo
     const NAMESPACE: &'static str = "UnityEngine.Audio";
     const CLASS_NAME: &'static str = "IRootOutputControlExtensions/JobStruct`2/ExecuteJobFunction";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            crate::generic_cache::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "UnityEngine.Audio",
                 "IRootOutputControlExtensions/JobStruct`2/ExecuteJobFunction",
@@ -687,7 +696,7 @@ unsafe impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hoo
 #[cfg(feature = "UnityEngine+Audio+IRootOutputControlExtensions+JobStruct_2+ExecuteJobFunction")]
 impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libil2cpp::Type>
     std::ops::Deref
-    for crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ExecuteJobFunction<
+    for crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ExecuteJobFunction<
         TUserControl,
         TUserProcessor,
     >
@@ -700,7 +709,7 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
 #[cfg(feature = "UnityEngine+Audio+IRootOutputControlExtensions+JobStruct_2+ExecuteJobFunction")]
 impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libil2cpp::Type>
     std::ops::DerefMut
-    for crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ExecuteJobFunction<
+    for crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ExecuteJobFunction<
         TUserControl,
         TUserProcessor,
     >
@@ -711,7 +720,7 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
 }
 #[cfg(feature = "UnityEngine+Audio+IRootOutputControlExtensions+JobStruct_2+ExecuteJobFunction")]
 impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libil2cpp::Type>
-    crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ExecuteJobFunction<
+    crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ExecuteJobFunction<
         TUserControl,
         TUserProcessor,
     >
@@ -719,7 +728,7 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
     pub fn BeginInvoke(
         &mut self,
         storage: quest_hook::libil2cpp::ByRefMut<
-            crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ControlStorage<
+            crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ControlStorage<
                 TUserControl,
                 TUserProcessor,
             >,
@@ -741,8 +750,8 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 14u16)
             .unwrap_or_else(|| {
@@ -771,7 +780,7 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
     pub fn EndInvoke(
         &mut self,
         storage: quest_hook::libil2cpp::ByRefMut<
-            crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ControlStorage<
+            crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ControlStorage<
                 TUserControl,
                 TUserProcessor,
             >,
@@ -789,8 +798,8 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 15u16)
             .unwrap_or_else(|| {
@@ -807,7 +816,7 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
     pub fn Invoke(
         &mut self,
         storage: quest_hook::libil2cpp::ByRefMut<
-            crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ControlStorage<
+            crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ControlStorage<
                 TUserControl,
                 TUserProcessor,
             >,
@@ -827,8 +836,8 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 13u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 13u16, "Invoke"));
@@ -857,21 +866,23 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(
-                    quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                    crate::System::IntPtr,
-                ), (), (), 2usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(
+                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                        crate::System::IntPtr,
+                    ), (), (), 2usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (object, method))? };
         Ok(__cordl_object.into())
@@ -891,10 +902,10 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            *METHOD.get_or_init(|| {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                crate::generic_cache::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(
@@ -910,7 +921,8 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (object, method))? };
         Ok(__cordl_ret.into())
@@ -921,7 +933,7 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
 )]
 impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libil2cpp::Type>
     AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ExecuteJobFunction<
+    for crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ExecuteJobFunction<
         TUserControl,
         TUserProcessor,
     >
@@ -935,7 +947,7 @@ impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libi
 )]
 impl<TUserControl: quest_hook::libil2cpp::Type, TUserProcessor: quest_hook::libil2cpp::Type>
     AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::UnityEngine::Audio::JobStruct_2_IRootOutputControlExtensions_ExecuteJobFunction<
+    for crate::UnityEngine::Audio::IRootOutputControlExtensions_JobStruct_2_ExecuteJobFunction<
         TUserControl,
         TUserProcessor,
     >

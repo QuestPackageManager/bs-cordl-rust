@@ -60,40 +60,50 @@ impl std::ops::DerefMut
 #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction")]
 impl crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction {
     #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+ImmutableBox")]
-    pub type ImmutableBox = crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_ImmutableBox;
+    pub type ImmutableBox =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_ImmutableBox;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+ImmutableRefBox"
     )]
-    pub type ImmutableRefBox = crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_ImmutableRefBox;
+    pub type ImmutableRefBox =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_ImmutableRefBox;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+ImmutableValue"
     )]
-    pub type ImmutableValue = crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_ImmutableValue;
+    pub type ImmutableValue =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_ImmutableValue;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+MutableBox")]
-    pub type MutableBox = crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_MutableBox;
+    pub type MutableBox =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_MutableBox;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+MutableValue")]
-    pub type MutableValue = crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_MutableValue;
+    pub type MutableValue =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_MutableValue;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+Parameter")]
-    pub type Parameter = crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_Parameter;
+    pub type Parameter =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_Parameter;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+ParameterBox")]
-    pub type ParameterBox = crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_ParameterBox;
+    pub type ParameterBox =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_ParameterBox;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+Reference")]
-    pub type Reference = crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_Reference;
+    pub type Reference =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_Reference;
     pub fn New(index: i32) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let __cordl_ctor: &'static quest_hook::libil2cpp::MethodInfo = *METHOD.get_or_init(|| {
-            <Self as quest_hook::libil2cpp::Type>::class()
-                .find_method::<(i32), (), (), 1usize>(".ctor")
-                .unwrap_or_else(|e| {
-                    panic!(
-                        "no matching constructor found for {}(...) Cause: {e:?}",
-                        <Self as quest_hook::libil2cpp::Type>::class()
-                    )
-                })
-        });
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(i32), (), (), 1usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
         let _cordl_ctor_ret: () =
             unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (index))? };
         Ok(__cordl_object.into())
@@ -102,9 +112,9 @@ impl crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction {
         &mut self,
         index: i32,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
             *METHOD.get_or_init(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -118,7 +128,8 @@ impl crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction {
                             )
                         });
                 __cordl_base_method
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (index))? };
         Ok(__cordl_ret.into())

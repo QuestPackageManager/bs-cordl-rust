@@ -53,8 +53,8 @@ impl std::ops::DerefMut for crate::UnityEngine::Playables::INotification {
 #[cfg(feature = "UnityEngine+Playables+INotification")]
 impl crate::UnityEngine::Playables::INotification {
     pub fn get_id(&mut self) -> quest_hook::libil2cpp::Result<crate::UnityEngine::PropertyName> {
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
         let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
             .find_method_by_vtable(__cordl_declaring_class, 0u16)
             .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 0u16, "get_id"));
