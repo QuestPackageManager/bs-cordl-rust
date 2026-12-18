@@ -330,8 +330,8 @@ unsafe impl<TRealtime: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "UnityEngine.Audio";
     const CLASS_NAME: &'static str = "RootOutputInstance/IControl`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "UnityEngine.Audio",

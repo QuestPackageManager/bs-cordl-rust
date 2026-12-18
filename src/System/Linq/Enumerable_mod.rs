@@ -90,8 +90,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TAccumulate))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -146,8 +146,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -194,8 +194,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -241,8 +241,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -287,8 +287,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -340,8 +340,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -419,8 +419,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, (TResult)),
@@ -474,8 +474,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, (TResult)),
@@ -531,8 +531,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, (TSource)),
@@ -598,8 +598,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, (TSource, TMiddle, TResult)),
@@ -663,8 +663,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -720,8 +720,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -776,8 +776,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -826,8 +826,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -877,8 +877,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -924,8 +924,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -970,8 +970,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1026,8 +1026,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1084,8 +1084,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1141,8 +1141,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1193,8 +1193,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1246,8 +1246,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1294,8 +1294,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1344,8 +1344,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1404,8 +1404,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1463,8 +1463,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1513,8 +1513,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1560,8 +1560,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1607,8 +1607,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1660,8 +1660,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TKey))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1721,8 +1721,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1784,8 +1784,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1842,8 +1842,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1886,8 +1886,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1936,8 +1936,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1983,8 +1983,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2034,8 +2034,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2133,8 +2133,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2180,8 +2180,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2279,8 +2279,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2322,8 +2322,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, (TResult)),
@@ -2377,8 +2377,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, (TResult)),
@@ -2439,8 +2439,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TKey))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2499,8 +2499,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TKey))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2558,8 +2558,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TKey))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2672,8 +2672,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2721,8 +2721,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2777,8 +2777,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2840,8 +2840,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2913,8 +2913,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -2976,8 +2976,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3033,8 +3033,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3089,8 +3089,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3139,8 +3139,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3186,8 +3186,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3233,8 +3233,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3279,8 +3279,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3332,8 +3332,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3386,8 +3386,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3488,8 +3488,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3541,8 +3541,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3598,8 +3598,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TKey))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3650,8 +3650,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, (TSource)),
@@ -3716,8 +3716,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TKey, TElement))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3787,8 +3787,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TKey, TElement))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3853,8 +3853,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource, TKey))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3908,8 +3908,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -3963,8 +3963,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4020,8 +4020,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4072,8 +4072,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4132,8 +4132,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4193,8 +4193,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TSource))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4255,8 +4255,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TFirst, TSecond, TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4322,8 +4322,8 @@ impl crate::System::Linq::Enumerable {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (TFirst, TSecond, TResult))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4401,8 +4401,8 @@ unsafe impl<TSource: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "System.Linq";
     const CLASS_NAME: &'static str = "Enumerable/Iterator`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("System.Linq", "Enumerable/Iterator`1")
                 .unwrap_or_else(|| {
@@ -4512,8 +4512,8 @@ impl<TSource: quest_hook::libil2cpp::Type> crate::System::Linq::Enumerable_Itera
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4567,8 +4567,8 @@ impl<TSource: quest_hook::libil2cpp::Type> crate::System::Linq::Enumerable_Itera
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(), (), (), 0usize>(".ctor")
@@ -4630,8 +4630,8 @@ impl<TSource: quest_hook::libil2cpp::Type> crate::System::Linq::Enumerable_Itera
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -4669,8 +4669,8 @@ impl<TSource: quest_hook::libil2cpp::Type> crate::System::Linq::Enumerable_Itera
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4702,8 +4702,8 @@ impl<TSource: quest_hook::libil2cpp::Type> crate::System::Linq::Enumerable_Itera
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -4762,8 +4762,8 @@ impl<TSource: quest_hook::libil2cpp::Type> crate::System::Linq::Enumerable_Itera
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4791,8 +4791,8 @@ impl<TSource: quest_hook::libil2cpp::Type> crate::System::Linq::Enumerable_Itera
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -4931,8 +4931,8 @@ unsafe impl<TSource: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "System.Linq";
     const CLASS_NAME: &'static str = "Enumerable/WhereArrayIterator`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "System.Linq",
@@ -5050,8 +5050,8 @@ impl<TSource: quest_hook::libil2cpp::Type>
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(
@@ -5139,8 +5139,8 @@ impl<TSource: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5201,8 +5201,8 @@ unsafe impl<TSource: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "System.Linq";
     const CLASS_NAME: &'static str = "Enumerable/WhereEnumerableIterator`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "System.Linq",
@@ -5341,8 +5341,8 @@ impl<TSource: quest_hook::libil2cpp::Type>
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(
@@ -5434,8 +5434,8 @@ impl<TSource: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5496,8 +5496,8 @@ unsafe impl<TSource: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "System.Linq";
     const CLASS_NAME: &'static str = "Enumerable/WhereListIterator`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "System.Linq",
@@ -5615,8 +5615,8 @@ impl<TSource: quest_hook::libil2cpp::Type>
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(
@@ -5706,8 +5706,8 @@ impl<TSource: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -5774,8 +5774,8 @@ unsafe impl<TSource: quest_hook::libil2cpp::Type, TResult: quest_hook::libil2cpp
     const NAMESPACE: &'static str = "System.Linq";
     const CLASS_NAME: &'static str = "Enumerable/WhereSelectArrayIterator`2";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "System.Linq",
@@ -5906,8 +5906,8 @@ impl<TSource: quest_hook::libil2cpp::Type, TResult: quest_hook::libil2cpp::Type>
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(
@@ -6010,8 +6010,8 @@ impl<TSource: quest_hook::libil2cpp::Type, TResult: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -6081,8 +6081,8 @@ unsafe impl<TSource: quest_hook::libil2cpp::Type, TResult: quest_hook::libil2cpp
     const NAMESPACE: &'static str = "System.Linq";
     const CLASS_NAME: &'static str = "Enumerable/WhereSelectEnumerableIterator`2";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "System.Linq",
@@ -6238,8 +6238,8 @@ impl<TSource: quest_hook::libil2cpp::Type, TResult: quest_hook::libil2cpp::Type>
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(
@@ -6346,8 +6346,8 @@ impl<TSource: quest_hook::libil2cpp::Type, TResult: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -6417,8 +6417,8 @@ unsafe impl<TSource: quest_hook::libil2cpp::Type, TResult: quest_hook::libil2cpp
     const NAMESPACE: &'static str = "System.Linq";
     const CLASS_NAME: &'static str = "Enumerable/WhereSelectListIterator`2";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "System.Linq",
@@ -6549,8 +6549,8 @@ impl<TSource: quest_hook::libil2cpp::Type, TResult: quest_hook::libil2cpp::Type>
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(
@@ -6655,8 +6655,8 @@ impl<TSource: quest_hook::libil2cpp::Type, TResult: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()

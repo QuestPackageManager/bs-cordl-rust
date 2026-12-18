@@ -25,8 +25,8 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "System.Buffers";
     const CLASS_NAME: &'static str = "TlsOverPerCoreLockedStacksArrayPool`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "System.Buffers",
@@ -93,7 +93,7 @@ impl<T: quest_hook::libil2cpp::Type>
         crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_LockedStack<T>;
     #[cfg(feature = "System+Buffers+TlsOverPerCoreLockedStacksArrayPool_1+MemoryPressure")]
     pub type MemoryPressure =
-        crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure;
+        crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<T>;
     #[cfg(feature = "System+Buffers+TlsOverPerCoreLockedStacksArrayPool_1+PerCoreLockedStacks")]
     pub type PerCoreLockedStacks =
         crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_PerCoreLockedStacks<T>;
@@ -112,8 +112,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -154,8 +154,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -183,7 +183,7 @@ impl<T: quest_hook::libil2cpp::Type>
         Ok(__cordl_ret.into())
     }
     pub fn GetMemoryPressure() -> quest_hook::libil2cpp::Result<
-        crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure,
+        crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<T>,
     >
     where
         T: quest_hook::libil2cpp::Type
@@ -192,8 +192,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -202,7 +202,9 @@ impl<T: quest_hook::libil2cpp::Type>
                         .find_static_method::<
                             (),
                             (),
-                            crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure,
+                            crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<
+                                T,
+                            >,
                             0usize,
                         >("GetMemoryPressure")
                         .unwrap_or_else(|e| {
@@ -215,9 +217,9 @@ impl<T: quest_hook::libil2cpp::Type>
                     __cordl_base_method
                 })
         };
-        let __cordl_ret: crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure = unsafe {
-            cordl_method_info.invoke_unchecked((), ())?
-        };
+        let __cordl_ret: crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<
+            T,
+        > = unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
     }
     pub fn GetTrimBuffers() -> quest_hook::libil2cpp::Result<bool>
@@ -228,8 +230,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -258,8 +260,8 @@ impl<T: quest_hook::libil2cpp::Type>
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(), (), (), 0usize>(".ctor")
@@ -326,8 +328,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -354,8 +356,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -383,8 +385,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -443,8 +445,8 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "System.Buffers";
     const CLASS_NAME: &'static str = "TlsOverPerCoreLockedStacksArrayPool`1/LockedStack";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "System.Buffers",
@@ -516,8 +518,8 @@ impl<T: quest_hook::libil2cpp::Type>
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(), (), (), 0usize>(".ctor")
@@ -537,7 +539,7 @@ impl<T: quest_hook::libil2cpp::Type>
         &mut self,
         tickCount: u32,
         id: i32,
-        pressure: crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure,
+        pressure: crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<T>,
         bucketSize: i32,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void>
     where
@@ -547,8 +549,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -558,7 +560,9 @@ impl<T: quest_hook::libil2cpp::Type>
                             (
                                 u32,
                                 i32,
-                                crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure,
+                                crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<
+                                    T,
+                                >,
                                 i32,
                             ),
                             (),
@@ -592,8 +596,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -632,8 +636,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -668,8 +672,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -713,25 +717,31 @@ impl<T: quest_hook::libil2cpp::Type> AsMut<quest_hook::libil2cpp::Il2CppObject>
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[cfg_attr(feature = "derive_Eq", derive(Eq))]
 #[cfg_attr(feature = "derive_Default", derive(Default))]
-#[repr(i32)]
-pub enum TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure {
-    #[cfg_attr(feature = "derive_Default", default)]
-    High = 2i32,
-    Low = 0i32,
-    Medium = 1i32,
+#[repr(transparent)]
+pub struct TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<T: quest_hook::libil2cpp::Type>(
+    pub i32,
+    pub std::marker::PhantomData<fn() -> (T,)>,
+);
+#[cfg(feature = "cordl_class_System+Buffers+TlsOverPerCoreLockedStacksArrayPool_1+MemoryPressure")]
+impl<T: quest_hook::libil2cpp::Type>
+    crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<T>
+{
+    pub const High: Self = Self(2i32, std::marker::PhantomData);
+    pub const Low: Self = Self(0i32, std::marker::PhantomData);
+    pub const Medium: Self = Self(1i32, std::marker::PhantomData);
 }
 #[cfg(feature = "cordl_class_System+Buffers+TlsOverPerCoreLockedStacksArrayPool_1+MemoryPressure")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
+    for crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<T>
 {
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "System.Buffers";
     const CLASS_NAME: &'static str = "TlsOverPerCoreLockedStacksArrayPool`1/MemoryPressure";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "System.Buffers",
                 "TlsOverPerCoreLockedStacksArrayPool`1/MemoryPressure",
@@ -739,6 +749,19 @@ unsafe impl quest_hook::libil2cpp::Type
             .unwrap_or_else(|| {
                 panic!(
                     "Class {}.{} not found",
+                    "System.Buffers", "TlsOverPerCoreLockedStacksArrayPool`1/MemoryPressure"
+                )
+            })
+            .make_generic::<(T)>()
+            .unwrap_or_else(|e| {
+                panic!(
+                    "failed to instantiate generic class {}.{}: {e:?}",
+                    "System.Buffers", "TlsOverPerCoreLockedStacksArrayPool`1/MemoryPressure"
+                )
+            })
+            .unwrap_or_else(|| {
+                panic!(
+                    "generic class instantiation returned no class for {}.{}",
                     "System.Buffers", "TlsOverPerCoreLockedStacksArrayPool`1/MemoryPressure"
                 )
             })
@@ -765,8 +788,8 @@ unsafe impl quest_hook::libil2cpp::Type
     }
 }
 #[cfg(feature = "cordl_class_System+Buffers+TlsOverPerCoreLockedStacksArrayPool_1+MemoryPressure")]
-unsafe impl quest_hook::libil2cpp::Argument
-    for crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Argument
+    for crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<T>
 {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -780,8 +803,8 @@ unsafe impl quest_hook::libil2cpp::Argument
     }
 }
 #[cfg(feature = "cordl_class_System+Buffers+TlsOverPerCoreLockedStacksArrayPool_1+MemoryPressure")]
-unsafe impl quest_hook::libil2cpp::Parameter
-    for crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Parameter
+    for crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<T>
 {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -798,8 +821,8 @@ unsafe impl quest_hook::libil2cpp::Parameter
     }
 }
 #[cfg(feature = "cordl_class_System+Buffers+TlsOverPerCoreLockedStacksArrayPool_1+MemoryPressure")]
-unsafe impl quest_hook::libil2cpp::Returned
-    for crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Returned
+    for crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<T>
 {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -812,8 +835,8 @@ unsafe impl quest_hook::libil2cpp::Returned
     }
 }
 #[cfg(feature = "cordl_class_System+Buffers+TlsOverPerCoreLockedStacksArrayPool_1+MemoryPressure")]
-unsafe impl quest_hook::libil2cpp::Return
-    for crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Return
+    for crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<T>
 {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -854,8 +877,8 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "System.Buffers";
     const CLASS_NAME: &'static str = "TlsOverPerCoreLockedStacksArrayPool`1/PerCoreLockedStacks";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "System.Buffers",
@@ -927,8 +950,8 @@ impl<T: quest_hook::libil2cpp::Type>
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(), (), (), 0usize>(".ctor")
@@ -948,7 +971,7 @@ impl<T: quest_hook::libil2cpp::Type>
         &mut self,
         tickCount: u32,
         id: i32,
-        pressure: crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure,
+        pressure: crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<T>,
         bucketSizes: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<i32>>,
     ) -> quest_hook::libil2cpp::Result<bool>
     where
@@ -958,8 +981,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -969,7 +992,9 @@ impl<T: quest_hook::libil2cpp::Type>
                             (
                                 u32,
                                 i32,
-                                crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure,
+                                crate::System::Buffers::TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<
+                                    T,
+                                >,
                                 quest_hook::libil2cpp::Gc<
                                     quest_hook::libil2cpp::Il2CppArray<i32>,
                                 >,
@@ -1005,8 +1030,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -1045,8 +1070,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -1082,8 +1107,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()

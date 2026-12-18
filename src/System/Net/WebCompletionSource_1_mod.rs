@@ -21,8 +21,8 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "System.Net";
     const CLASS_NAME: &'static str = "WebCompletionSource`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("System.Net", "WebCompletionSource`1")
                 .unwrap_or_else(|| {
@@ -82,7 +82,7 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1<T
     #[cfg(feature = "System+Net+WebCompletionSource_1+Result")]
     pub type Result = crate::System::Net::WebCompletionSource_1_Result<T>;
     #[cfg(feature = "System+Net+WebCompletionSource_1+Status")]
-    pub type Status = crate::System::Net::WebCompletionSource_1_Status;
+    pub type Status = crate::System::Net::WebCompletionSource_1_Status<T>;
     pub fn New(runAsync: bool) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>>
     where
         T: quest_hook::libil2cpp::Type
@@ -93,8 +93,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1<T
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(bool), (), (), 1usize>(".ctor")
@@ -118,8 +118,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1<T
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -147,8 +147,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1<T
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -178,8 +178,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1<T
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -214,8 +214,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1<T
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -242,8 +242,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1<T
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -273,8 +273,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1<T
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -311,8 +311,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1<T
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -351,8 +351,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1<T
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -384,8 +384,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1<T
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -420,8 +420,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1<T
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -471,7 +471,7 @@ impl<T: quest_hook::libil2cpp::Type> AsMut<quest_hook::libil2cpp::Il2CppObject>
 #[cfg_attr(feature = "derive_Debug", derive(Debug))]
 pub struct WebCompletionSource_1_Result<T: quest_hook::libil2cpp::Type> {
     __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
-    pub _Status_k__BackingField: crate::System::Net::WebCompletionSource_1_Status,
+    pub _Status_k__BackingField: crate::System::Net::WebCompletionSource_1_Status<T>,
     pub _Error_k__BackingField:
         quest_hook::libil2cpp::Gc<crate::System::Runtime::ExceptionServices::ExceptionDispatchInfo>,
     pub _Argument_k__BackingField: T,
@@ -486,8 +486,8 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "System.Net";
     const CLASS_NAME: &'static str = "WebCompletionSource`1/Result";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("System.Net", "WebCompletionSource`1/Result")
                 .unwrap_or_else(|| {
@@ -554,8 +554,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_R
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(T), (), (), 1usize>(".ctor")
@@ -572,7 +572,7 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_R
         Ok(__cordl_object.into())
     }
     pub fn New_WebCompletionSource_1_Status_ExceptionDispatchInfo1(
-        state: crate::System::Net::WebCompletionSource_1_Status,
+        state: crate::System::Net::WebCompletionSource_1_Status<T>,
         error: quest_hook::libil2cpp::Gc<
             crate::System::Runtime::ExceptionServices::ExceptionDispatchInfo,
         >,
@@ -586,12 +586,12 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_R
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(
-                        crate::System::Net::WebCompletionSource_1_Status,
+                        crate::System::Net::WebCompletionSource_1_Status<T>,
                         quest_hook::libil2cpp::Gc<
                             crate::System::Runtime::ExceptionServices::ExceptionDispatchInfo,
                         >,
@@ -619,8 +619,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_R
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -642,7 +642,7 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_R
     }
     pub fn _ctor_WebCompletionSource_1_Status_ExceptionDispatchInfo1(
         &mut self,
-        state: crate::System::Net::WebCompletionSource_1_Status,
+        state: crate::System::Net::WebCompletionSource_1_Status<T>,
         error: quest_hook::libil2cpp::Gc<
             crate::System::Runtime::ExceptionServices::ExceptionDispatchInfo,
         >,
@@ -654,13 +654,13 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_R
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(
-                            crate::System::Net::WebCompletionSource_1_Status,
+                            crate::System::Net::WebCompletionSource_1_Status<T>,
                             quest_hook::libil2cpp::Gc<
                                 crate::System::Runtime::ExceptionServices::ExceptionDispatchInfo,
                             >,
@@ -688,8 +688,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_R
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -720,8 +720,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_R
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -746,7 +746,7 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_R
     }
     pub fn get_Status(
         &mut self,
-    ) -> quest_hook::libil2cpp::Result<crate::System::Net::WebCompletionSource_1_Status>
+    ) -> quest_hook::libil2cpp::Result<crate::System::Net::WebCompletionSource_1_Status<T>>
     where
         T: quest_hook::libil2cpp::Type
             + quest_hook::libil2cpp::Type
@@ -754,8 +754,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_R
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -764,7 +764,7 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_R
                         .find_method::<
                             (),
                             (),
-                            crate::System::Net::WebCompletionSource_1_Status,
+                            crate::System::Net::WebCompletionSource_1_Status<T>,
                             0usize,
                         >("get_Status")
                         .unwrap_or_else(|e| {
@@ -777,7 +777,7 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_R
                     __cordl_base_method
                 })
         };
-        let __cordl_ret: crate::System::Net::WebCompletionSource_1_Status =
+        let __cordl_ret: crate::System::Net::WebCompletionSource_1_Status<T> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -789,8 +789,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_R
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -833,28 +833,47 @@ impl<T: quest_hook::libil2cpp::Type> AsMut<quest_hook::libil2cpp::Il2CppObject>
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[cfg_attr(feature = "derive_Eq", derive(Eq))]
 #[cfg_attr(feature = "derive_Default", derive(Default))]
-#[repr(i32)]
-pub enum WebCompletionSource_1_Status {
-    #[cfg_attr(feature = "derive_Default", default)]
-    Canceled = 2i32,
-    Completed = 1i32,
-    Faulted = 3i32,
-    Running = 0i32,
+#[repr(transparent)]
+pub struct WebCompletionSource_1_Status<T: quest_hook::libil2cpp::Type>(
+    pub i32,
+    pub std::marker::PhantomData<fn() -> (T,)>,
+);
+#[cfg(feature = "cordl_class_System+Net+WebCompletionSource_1+Status")]
+impl<T: quest_hook::libil2cpp::Type> crate::System::Net::WebCompletionSource_1_Status<T> {
+    pub const Canceled: Self = Self(2i32, std::marker::PhantomData);
+    pub const Completed: Self = Self(1i32, std::marker::PhantomData);
+    pub const Faulted: Self = Self(3i32, std::marker::PhantomData);
+    pub const Running: Self = Self(0i32, std::marker::PhantomData);
 }
 #[cfg(feature = "cordl_class_System+Net+WebCompletionSource_1+Status")]
-unsafe impl quest_hook::libil2cpp::Type for crate::System::Net::WebCompletionSource_1_Status {
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
+    for crate::System::Net::WebCompletionSource_1_Status<T>
+{
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "System.Net";
     const CLASS_NAME: &'static str = "WebCompletionSource`1/Status";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("System.Net", "WebCompletionSource`1/Status")
                 .unwrap_or_else(|| {
                     panic!(
                         "Class {}.{} not found",
+                        "System.Net", "WebCompletionSource`1/Status"
+                    )
+                })
+                .make_generic::<(T)>()
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "failed to instantiate generic class {}.{}: {e:?}",
+                        "System.Net", "WebCompletionSource`1/Status"
+                    )
+                })
+                .unwrap_or_else(|| {
+                    panic!(
+                        "generic class instantiation returned no class for {}.{}",
                         "System.Net", "WebCompletionSource`1/Status"
                     )
                 })
@@ -881,7 +900,9 @@ unsafe impl quest_hook::libil2cpp::Type for crate::System::Net::WebCompletionSou
     }
 }
 #[cfg(feature = "cordl_class_System+Net+WebCompletionSource_1+Status")]
-unsafe impl quest_hook::libil2cpp::Argument for crate::System::Net::WebCompletionSource_1_Status {
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Argument
+    for crate::System::Net::WebCompletionSource_1_Status<T>
+{
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
@@ -894,7 +915,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::System::Net::WebCompletio
     }
 }
 #[cfg(feature = "cordl_class_System+Net+WebCompletionSource_1+Status")]
-unsafe impl quest_hook::libil2cpp::Parameter for crate::System::Net::WebCompletionSource_1_Status {
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Parameter
+    for crate::System::Net::WebCompletionSource_1_Status<T>
+{
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
@@ -910,7 +933,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::System::Net::WebCompleti
     }
 }
 #[cfg(feature = "cordl_class_System+Net+WebCompletionSource_1+Status")]
-unsafe impl quest_hook::libil2cpp::Returned for crate::System::Net::WebCompletionSource_1_Status {
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Returned
+    for crate::System::Net::WebCompletionSource_1_Status<T>
+{
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
@@ -922,7 +947,9 @@ unsafe impl quest_hook::libil2cpp::Returned for crate::System::Net::WebCompletio
     }
 }
 #[cfg(feature = "cordl_class_System+Net+WebCompletionSource_1+Status")]
-unsafe impl quest_hook::libil2cpp::Return for crate::System::Net::WebCompletionSource_1_Status {
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Return
+    for crate::System::Net::WebCompletionSource_1_Status<T>
+{
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_return(ty)

@@ -47,7 +47,7 @@ impl std::ops::DerefMut for crate::ModestTree::Util::ValuePair {
 }
 #[cfg(feature = "ModestTree+Util+ValuePair")]
 impl crate::ModestTree::Util::ValuePair {
-    pub fn New_T1_T2_0<T1, T2>(
+    pub fn _New_T1_T2_0<T1, T2>(
         first: T1,
         second: T2,
     ) -> quest_hook::libil2cpp::Result<
@@ -62,8 +62,8 @@ impl crate::ModestTree::Util::ValuePair {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, (T1, T2)),
@@ -103,7 +103,7 @@ impl crate::ModestTree::Util::ValuePair {
             unsafe { cordl_method_info.invoke_unchecked((), (first, second))? };
         Ok(__cordl_ret.into())
     }
-    pub fn New_T3_1<T1, T2, T3>(
+    pub fn _New_T3_1<T1, T2, T3>(
         first: T1,
         second: T2,
         third: T3,
@@ -122,8 +122,8 @@ impl crate::ModestTree::Util::ValuePair {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, (T1, T2, T3)),
@@ -164,7 +164,7 @@ impl crate::ModestTree::Util::ValuePair {
         > = unsafe { cordl_method_info.invoke_unchecked((), (first, second, third))? };
         Ok(__cordl_ret.into())
     }
-    pub fn New_T3_T4_2<T1, T2, T3, T4>(
+    pub fn _New_T3_T4_2<T1, T2, T3, T4>(
         first: T1,
         second: T2,
         third: T3,
@@ -187,8 +187,8 @@ impl crate::ModestTree::Util::ValuePair {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, (T1, T2, T3, T4)),

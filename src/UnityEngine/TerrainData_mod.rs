@@ -131,7 +131,9 @@ impl crate::UnityEngine::TerrainData {
         yBase: i32,
         width: i32,
         height: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::RankedArray<f32, 2>>> {
+    ) -> quest_hook::libil2cpp::Result<
+        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<f32, 2>>,
+    > {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
             static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
                 std::sync::OnceLock::new();
@@ -141,7 +143,9 @@ impl crate::UnityEngine::TerrainData {
                         .find_method::<
                             (i32, i32, i32, i32),
                             (),
-                            quest_hook::libil2cpp::Gc<crate::RankedArray<f32, 2>>,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::RankedArray<f32, 2>,
+                            >,
                             4usize,
                         >("GetHeights")
                         .unwrap_or_else(|e| {
@@ -154,7 +158,7 @@ impl crate::UnityEngine::TerrainData {
                     __cordl_base_method
                 })
         };
-        let __cordl_ret: quest_hook::libil2cpp::Gc<crate::RankedArray<f32, 2>> =
+        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<f32, 2>> =
             unsafe { cordl_method_info.invoke_unchecked(self, (xBase, yBase, width, height))? };
         Ok(__cordl_ret.into())
     }
@@ -164,7 +168,9 @@ impl crate::UnityEngine::TerrainData {
         yBase: i32,
         width: i32,
         height: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::RankedArray<bool, 2>>> {
+    ) -> quest_hook::libil2cpp::Result<
+        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<bool, 2>>,
+    > {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
             static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
                 std::sync::OnceLock::new();
@@ -174,7 +180,9 @@ impl crate::UnityEngine::TerrainData {
                         .find_method::<
                             (i32, i32, i32, i32),
                             (),
-                            quest_hook::libil2cpp::Gc<crate::RankedArray<bool, 2>>,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::RankedArray<bool, 2>,
+                            >,
                             4usize,
                         >("GetHoles")
                         .unwrap_or_else(|e| {
@@ -187,7 +195,7 @@ impl crate::UnityEngine::TerrainData {
                     __cordl_base_method
                 })
         };
-        let __cordl_ret: quest_hook::libil2cpp::Gc<crate::RankedArray<bool, 2>> =
+        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<bool, 2>> =
             unsafe { cordl_method_info.invoke_unchecked(self, (xBase, yBase, width, height))? };
         Ok(__cordl_ret.into())
     }
@@ -197,7 +205,9 @@ impl crate::UnityEngine::TerrainData {
         yBase: i32,
         width: i32,
         height: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::RankedArray<f32, 2>>> {
+    ) -> quest_hook::libil2cpp::Result<
+        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<f32, 2>>,
+    > {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
             static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
                 std::sync::OnceLock::new();
@@ -207,7 +217,9 @@ impl crate::UnityEngine::TerrainData {
                         .find_method::<
                             (i32, i32, i32, i32),
                             (),
-                            quest_hook::libil2cpp::Gc<crate::RankedArray<f32, 2>>,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::RankedArray<f32, 2>,
+                            >,
                             4usize,
                         >("Internal_GetHeights")
                         .unwrap_or_else(|e| {
@@ -220,7 +232,7 @@ impl crate::UnityEngine::TerrainData {
                     __cordl_base_method
                 })
         };
-        let __cordl_ret: quest_hook::libil2cpp::Gc<crate::RankedArray<f32, 2>> =
+        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<f32, 2>> =
             unsafe { cordl_method_info.invoke_unchecked(self, (xBase, yBase, width, height))? };
         Ok(__cordl_ret.into())
     }
@@ -230,7 +242,9 @@ impl crate::UnityEngine::TerrainData {
         yBase: i32,
         width: i32,
         height: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::RankedArray<f32, 2>>> {
+    ) -> quest_hook::libil2cpp::Result<
+        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<f32, 2>>,
+    > {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
             static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
                 std::sync::OnceLock::new();
@@ -240,7 +254,9 @@ impl crate::UnityEngine::TerrainData {
                         .find_static_method::<
                             (crate::System::IntPtr, i32, i32, i32, i32),
                             (),
-                            quest_hook::libil2cpp::Gc<crate::RankedArray<f32, 2>>,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::RankedArray<f32, 2>,
+                            >,
                             5usize,
                         >("Internal_GetHeights_Injected")
                         .unwrap_or_else(|e| {
@@ -253,7 +269,7 @@ impl crate::UnityEngine::TerrainData {
                     __cordl_base_method
                 })
         };
-        let __cordl_ret: quest_hook::libil2cpp::Gc<crate::RankedArray<f32, 2>> = unsafe {
+        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<f32, 2>> = unsafe {
             cordl_method_info.invoke_unchecked((), (_unity_self, xBase, yBase, width, height))?
         };
         Ok(__cordl_ret.into())
@@ -264,7 +280,9 @@ impl crate::UnityEngine::TerrainData {
         yBase: i32,
         width: i32,
         height: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::RankedArray<bool, 2>>> {
+    ) -> quest_hook::libil2cpp::Result<
+        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<bool, 2>>,
+    > {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
             static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
                 std::sync::OnceLock::new();
@@ -274,7 +292,9 @@ impl crate::UnityEngine::TerrainData {
                         .find_method::<
                             (i32, i32, i32, i32),
                             (),
-                            quest_hook::libil2cpp::Gc<crate::RankedArray<bool, 2>>,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::RankedArray<bool, 2>,
+                            >,
                             4usize,
                         >("Internal_GetHoles")
                         .unwrap_or_else(|e| {
@@ -287,7 +307,7 @@ impl crate::UnityEngine::TerrainData {
                     __cordl_base_method
                 })
         };
-        let __cordl_ret: quest_hook::libil2cpp::Gc<crate::RankedArray<bool, 2>> =
+        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<bool, 2>> =
             unsafe { cordl_method_info.invoke_unchecked(self, (xBase, yBase, width, height))? };
         Ok(__cordl_ret.into())
     }
@@ -297,7 +317,9 @@ impl crate::UnityEngine::TerrainData {
         yBase: i32,
         width: i32,
         height: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::RankedArray<bool, 2>>> {
+    ) -> quest_hook::libil2cpp::Result<
+        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<bool, 2>>,
+    > {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
             static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
                 std::sync::OnceLock::new();
@@ -307,7 +329,9 @@ impl crate::UnityEngine::TerrainData {
                         .find_static_method::<
                             (crate::System::IntPtr, i32, i32, i32, i32),
                             (),
-                            quest_hook::libil2cpp::Gc<crate::RankedArray<bool, 2>>,
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::RankedArray<bool, 2>,
+                            >,
                             5usize,
                         >("Internal_GetHoles_Injected")
                         .unwrap_or_else(|e| {
@@ -320,7 +344,7 @@ impl crate::UnityEngine::TerrainData {
                     __cordl_base_method
                 })
         };
-        let __cordl_ret: quest_hook::libil2cpp::Gc<crate::RankedArray<bool, 2>> = unsafe {
+        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<bool, 2>> = unsafe {
             cordl_method_info.invoke_unchecked((), (_unity_self, xBase, yBase, width, height))?
         };
         Ok(__cordl_ret.into())

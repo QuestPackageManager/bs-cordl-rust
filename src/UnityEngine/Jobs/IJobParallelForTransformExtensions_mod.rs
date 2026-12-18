@@ -70,8 +70,8 @@ impl crate::UnityEngine::Jobs::IJobParallelForTransformExtensions {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (T))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -117,8 +117,8 @@ impl crate::UnityEngine::Jobs::IJobParallelForTransformExtensions {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (T))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -166,8 +166,8 @@ impl crate::UnityEngine::Jobs::IJobParallelForTransformExtensions {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, (T))>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -250,9 +250,9 @@ for crate::UnityEngine::Jobs::IJobParallelForTransformExtensions_TransformParall
     const NAMESPACE: &'static str = "UnityEngine.Jobs";
     const CLASS_NAME: &'static str = "IJobParallelForTransformExtensions/TransformParallelForLoopStruct`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<
+        static CLASS: quest_hook::libil2cpp::GenericCache<
             quest_hook::libil2cpp::Il2CppClass,
-        > = crate::generic_cache::GenericCache::new();
+        > = quest_hook::libil2cpp::GenericCache::new();
         CLASS
             .get::<
                 Self,
@@ -430,8 +430,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -473,8 +473,8 @@ impl<T: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -520,9 +520,9 @@ for crate::UnityEngine::Jobs::IJobParallelForTransformExtensions_TransformParall
     const NAMESPACE: &'static str = "UnityEngine.Jobs";
     const CLASS_NAME: &'static str = "IJobParallelForTransformExtensions/TransformParallelForLoopStruct`1/ExecuteJobFunction";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<
+        static CLASS: quest_hook::libil2cpp::GenericCache<
             quest_hook::libil2cpp::Il2CppClass,
-        > = crate::generic_cache::GenericCache::new();
+        > = quest_hook::libil2cpp::GenericCache::new();
         CLASS
             .get::<
                 Self,
@@ -640,9 +640,9 @@ impl<
         let __cordl_object: &mut Self = <Self as quest_hook::libil2cpp::Type>::class()
             .instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<
+            static METHOD: quest_hook::libil2cpp::GenericCache<
                 quest_hook::libil2cpp::MethodInfo,
-            > = crate::generic_cache::GenericCache::new();
+            > = quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -682,9 +682,9 @@ impl<
             + quest_hook::libil2cpp::Argument + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<
+            static METHOD: quest_hook::libil2cpp::GenericCache<
                 quest_hook::libil2cpp::MethodInfo,
-            > = crate::generic_cache::GenericCache::new();
+            > = quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -766,9 +766,9 @@ for crate::UnityEngine::Jobs::IJobParallelForTransformExtensions_TransformParall
     const NAMESPACE: &'static str = "UnityEngine.Jobs";
     const CLASS_NAME: &'static str = "IJobParallelForTransformExtensions/TransformParallelForLoopStruct`1/TransformJobData";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<
+        static CLASS: quest_hook::libil2cpp::GenericCache<
             quest_hook::libil2cpp::Il2CppClass,
-        > = crate::generic_cache::GenericCache::new();
+        > = quest_hook::libil2cpp::GenericCache::new();
         CLASS
             .get::<
                 Self,

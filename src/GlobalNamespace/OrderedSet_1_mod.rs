@@ -4,7 +4,7 @@
 pub struct OrderedSet_1<T: quest_hook::libil2cpp::Type> {
     __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
     pub _comparison: quest_hook::libil2cpp::Gc<crate::System::Comparison_1<T>>,
-    pub _processOrder: crate::GlobalNamespace::OrderedSet_1_ProcessOrder,
+    pub _processOrder: crate::GlobalNamespace::OrderedSet_1_ProcessOrder<T>,
     pub _sortIndices: quest_hook::libil2cpp::Gc<
         crate::System::Collections::Generic::Dictionary_2<
             T,
@@ -25,8 +25,8 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OrderedSet`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("", "OrderedSet`1")
                 .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OrderedSet`1"))
@@ -79,7 +79,7 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
     #[cfg(feature = "OrderedSet_1+Node")]
     pub type Node = crate::GlobalNamespace::OrderedSet_1_Node<T>;
     #[cfg(feature = "OrderedSet_1+ProcessOrder")]
-    pub type ProcessOrder = crate::GlobalNamespace::OrderedSet_1_ProcessOrder;
+    pub type ProcessOrder = crate::GlobalNamespace::OrderedSet_1_ProcessOrder<T>;
     pub fn Add(&mut self, item: T) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void>
     where
         T: quest_hook::libil2cpp::Type
@@ -88,8 +88,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -121,9 +121,9 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
             {
-                static METHOD: crate::generic_cache::GenericCache<
+                static METHOD: quest_hook::libil2cpp::GenericCache<
                     quest_hook::libil2cpp::MethodInfo,
-                > = crate::generic_cache::GenericCache::new();
+                > = quest_hook::libil2cpp::GenericCache::new();
                 METHOD.get::<(Self, ())>(|| {
                     let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                         <Self as quest_hook::libil2cpp::Type>::class()
@@ -159,9 +159,9 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
             {
-                static METHOD: crate::generic_cache::GenericCache<
+                static METHOD: quest_hook::libil2cpp::GenericCache<
                     quest_hook::libil2cpp::MethodInfo,
-                > = crate::generic_cache::GenericCache::new();
+                > = quest_hook::libil2cpp::GenericCache::new();
                 METHOD.get::<(Self, ())>(|| {
                     let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                         <Self as quest_hook::libil2cpp::Type>::class()
@@ -193,8 +193,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -222,8 +222,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -254,8 +254,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -286,8 +286,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -308,7 +308,7 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
     }
     pub fn New(
         comparison: quest_hook::libil2cpp::Gc<crate::System::Comparison_1<T>>,
-        processOrder: crate::GlobalNamespace::OrderedSet_1_ProcessOrder,
+        processOrder: crate::GlobalNamespace::OrderedSet_1_ProcessOrder<T>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>>
     where
         T: quest_hook::libil2cpp::Type
@@ -319,13 +319,13 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(
                         quest_hook::libil2cpp::Gc<crate::System::Comparison_1<T>>,
-                        crate::GlobalNamespace::OrderedSet_1_ProcessOrder,
+                        crate::GlobalNamespace::OrderedSet_1_ProcessOrder<T>,
                     ), (), (), 2usize>(".ctor")
                     .unwrap_or_else(|e| {
                         panic!(
@@ -352,9 +352,9 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
             {
-                static METHOD: crate::generic_cache::GenericCache<
+                static METHOD: quest_hook::libil2cpp::GenericCache<
                     quest_hook::libil2cpp::MethodInfo,
-                > = crate::generic_cache::GenericCache::new();
+                > = quest_hook::libil2cpp::GenericCache::new();
                 METHOD.get::<(Self, ())>(|| {
                     let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                         <Self as quest_hook::libil2cpp::Type>::class()
@@ -390,9 +390,9 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
             {
-                static METHOD: crate::generic_cache::GenericCache<
+                static METHOD: quest_hook::libil2cpp::GenericCache<
                     quest_hook::libil2cpp::MethodInfo,
-                > = crate::generic_cache::GenericCache::new();
+                > = quest_hook::libil2cpp::GenericCache::new();
                 METHOD.get::<(Self, ())>(|| {
                     let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                         <Self as quest_hook::libil2cpp::Type>::class()
@@ -424,8 +424,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -456,9 +456,9 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
             {
-                static METHOD: crate::generic_cache::GenericCache<
+                static METHOD: quest_hook::libil2cpp::GenericCache<
                     quest_hook::libil2cpp::MethodInfo,
-                > = crate::generic_cache::GenericCache::new();
+                > = quest_hook::libil2cpp::GenericCache::new();
                 METHOD.get::<(Self, ())>(|| {
                     let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                         <Self as quest_hook::libil2cpp::Type>::class()
@@ -494,8 +494,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -532,8 +532,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -572,8 +572,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -606,9 +606,9 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
             {
-                static METHOD: crate::generic_cache::GenericCache<
+                static METHOD: quest_hook::libil2cpp::GenericCache<
                     quest_hook::libil2cpp::MethodInfo,
-                > = crate::generic_cache::GenericCache::new();
+                > = quest_hook::libil2cpp::GenericCache::new();
                 METHOD.get::<(Self, ())>(|| {
                     let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                         <Self as quest_hook::libil2cpp::Type>::class()
@@ -643,8 +643,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -669,7 +669,7 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
     pub fn _ctor(
         &mut self,
         comparison: quest_hook::libil2cpp::Gc<crate::System::Comparison_1<T>>,
-        processOrder: crate::GlobalNamespace::OrderedSet_1_ProcessOrder,
+        processOrder: crate::GlobalNamespace::OrderedSet_1_ProcessOrder<T>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void>
     where
         T: quest_hook::libil2cpp::Type
@@ -678,14 +678,14 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<(
                             quest_hook::libil2cpp::Gc<crate::System::Comparison_1<T>>,
-                            crate::GlobalNamespace::OrderedSet_1_ProcessOrder,
+                            crate::GlobalNamespace::OrderedSet_1_ProcessOrder<T>,
                         ), (), quest_hook::libil2cpp::Void, 2usize>(".ctor")
                         .unwrap_or_else(|e| {
                             panic!(
@@ -710,8 +710,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1<T> {
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -800,8 +800,8 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OrderedSet`1/Node";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("", "OrderedSet`1/Node")
                 .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OrderedSet`1/Node"))
@@ -866,8 +866,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1_Node<T
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(T, i32), (), (), 2usize>(".ctor")
@@ -895,8 +895,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1_Node<T
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -940,25 +940,44 @@ impl<T: quest_hook::libil2cpp::Type> AsMut<quest_hook::libil2cpp::Il2CppObject>
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[cfg_attr(feature = "derive_Eq", derive(Eq))]
 #[cfg_attr(feature = "derive_Default", derive(Default))]
-#[repr(i32)]
-pub enum OrderedSet_1_ProcessOrder {
-    #[cfg_attr(feature = "derive_Default", default)]
-    DontCare = 2i32,
-    Fifo = 1i32,
-    Lifo = 0i32,
+#[repr(transparent)]
+pub struct OrderedSet_1_ProcessOrder<T: quest_hook::libil2cpp::Type>(
+    pub i32,
+    pub std::marker::PhantomData<fn() -> (T,)>,
+);
+#[cfg(feature = "cordl_class_OrderedSet_1+ProcessOrder")]
+impl<T: quest_hook::libil2cpp::Type> crate::GlobalNamespace::OrderedSet_1_ProcessOrder<T> {
+    pub const DontCare: Self = Self(2i32, std::marker::PhantomData);
+    pub const Fifo: Self = Self(1i32, std::marker::PhantomData);
+    pub const Lifo: Self = Self(0i32, std::marker::PhantomData);
 }
 #[cfg(feature = "cordl_class_OrderedSet_1+ProcessOrder")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::OrderedSet_1_ProcessOrder {
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
+    for crate::GlobalNamespace::OrderedSet_1_ProcessOrder<T>
+{
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "OrderedSet`1/ProcessOrder";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("", "OrderedSet`1/ProcessOrder")
                 .unwrap_or_else(|| panic!("Class {}.{} not found", "", "OrderedSet`1/ProcessOrder"))
+                .make_generic::<(T)>()
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "failed to instantiate generic class {}.{}: {e:?}",
+                        "", "OrderedSet`1/ProcessOrder"
+                    )
+                })
+                .unwrap_or_else(|| {
+                    panic!(
+                        "generic class instantiation returned no class for {}.{}",
+                        "", "OrderedSet`1/ProcessOrder"
+                    )
+                })
         })
     }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -982,7 +1001,9 @@ unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::OrderedSet_1
     }
 }
 #[cfg(feature = "cordl_class_OrderedSet_1+ProcessOrder")]
-unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::OrderedSet_1_ProcessOrder {
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Argument
+    for crate::GlobalNamespace::OrderedSet_1_ProcessOrder<T>
+{
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
@@ -995,7 +1016,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::GlobalNamespace::OrderedS
     }
 }
 #[cfg(feature = "cordl_class_OrderedSet_1+ProcessOrder")]
-unsafe impl quest_hook::libil2cpp::Parameter for crate::GlobalNamespace::OrderedSet_1_ProcessOrder {
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Parameter
+    for crate::GlobalNamespace::OrderedSet_1_ProcessOrder<T>
+{
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
@@ -1011,7 +1034,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::GlobalNamespace::Ordered
     }
 }
 #[cfg(feature = "cordl_class_OrderedSet_1+ProcessOrder")]
-unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::OrderedSet_1_ProcessOrder {
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Returned
+    for crate::GlobalNamespace::OrderedSet_1_ProcessOrder<T>
+{
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
@@ -1023,7 +1048,9 @@ unsafe impl quest_hook::libil2cpp::Returned for crate::GlobalNamespace::OrderedS
     }
 }
 #[cfg(feature = "cordl_class_OrderedSet_1+ProcessOrder")]
-unsafe impl quest_hook::libil2cpp::Return for crate::GlobalNamespace::OrderedSet_1_ProcessOrder {
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Return
+    for crate::GlobalNamespace::OrderedSet_1_ProcessOrder<T>
+{
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_return(ty)

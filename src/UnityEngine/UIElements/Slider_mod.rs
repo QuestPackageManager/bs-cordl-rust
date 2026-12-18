@@ -76,7 +76,7 @@ impl crate::UnityEngine::UIElements::Slider {
     }
     pub fn ComputeValueFromKey(
         &mut self,
-        sliderKey: crate::UnityEngine::UIElements::BaseSlider_1_SliderKey,
+        sliderKey: crate::UnityEngine::UIElements::BaseSlider_1_SliderKey<f32>,
         isShift: bool,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
         let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();

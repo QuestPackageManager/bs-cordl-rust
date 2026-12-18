@@ -5,7 +5,7 @@
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[repr(C)]
 pub struct PropertyCollection_1<TContainer: quest_hook::libil2cpp::Type> {
-    pub m_Type: crate::Unity::Properties::PropertyCollection_1_EnumeratorType,
+    pub m_Type: crate::Unity::Properties::PropertyCollection_1_EnumeratorType<TContainer>,
     pub m_Enumerable: quest_hook::libil2cpp::Gc<
         crate::System::Collections::Generic::IEnumerable_1<
             quest_hook::libil2cpp::Gc<crate::Unity::Properties::IProperty_1<TContainer>>,
@@ -29,8 +29,8 @@ unsafe impl<TContainer: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "Unity.Properties";
     const CLASS_NAME: &'static str = "PropertyCollection`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("Unity.Properties", "PropertyCollection`1")
                 .unwrap_or_else(|| {
@@ -155,7 +155,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
     #[cfg(feature = "Unity+Properties+PropertyCollection_1+Enumerator")]
     pub type Enumerator = crate::Unity::Properties::PropertyCollection_1_Enumerator<TContainer>;
     #[cfg(feature = "Unity+Properties+PropertyCollection_1+EnumeratorType")]
-    pub type EnumeratorType = crate::Unity::Properties::PropertyCollection_1_EnumeratorType;
+    pub type EnumeratorType =
+        crate::Unity::Properties::PropertyCollection_1_EnumeratorType<TContainer>;
     pub fn GetEnumerator(
         &mut self,
     ) -> quest_hook::libil2cpp::Result<
@@ -168,8 +169,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -213,8 +214,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -264,8 +265,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -308,8 +309,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -346,8 +347,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -390,8 +391,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -426,8 +427,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -519,7 +520,7 @@ impl<TContainer: quest_hook::libil2cpp::Type> AsMut<crate::System::Collections::
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[repr(C)]
 pub struct PropertyCollection_1_Enumerator<TContainer: quest_hook::libil2cpp::Type> {
-    pub m_Type: crate::Unity::Properties::PropertyCollection_1_EnumeratorType,
+    pub m_Type: crate::Unity::Properties::PropertyCollection_1_EnumeratorType<TContainer>,
     pub m_Enumerator: quest_hook::libil2cpp::Gc<
         crate::System::Collections::Generic::IEnumerator_1<
             quest_hook::libil2cpp::Gc<crate::Unity::Properties::IProperty_1<TContainer>>,
@@ -543,8 +544,8 @@ unsafe impl<TContainer: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "Unity.Properties";
     const CLASS_NAME: &'static str = "PropertyCollection`1/Enumerator";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "Unity.Properties",
@@ -677,8 +678,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -706,8 +707,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -734,8 +735,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -765,8 +766,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -809,8 +810,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -847,8 +848,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -889,8 +890,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -927,9 +928,9 @@ impl<TContainer: quest_hook::libil2cpp::Type>
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
             {
-                static METHOD: crate::generic_cache::GenericCache<
+                static METHOD: quest_hook::libil2cpp::GenericCache<
                     quest_hook::libil2cpp::MethodInfo,
-                > = crate::generic_cache::GenericCache::new();
+                > = quest_hook::libil2cpp::GenericCache::new();
                 METHOD.get::<(Self, ())>(|| {
                     let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                         <Self as quest_hook::libil2cpp::Type>::class()
@@ -963,8 +964,8 @@ impl<TContainer: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -1074,26 +1075,32 @@ impl<TContainer: quest_hook::libil2cpp::Type> AsMut<crate::System::IDisposable>
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[cfg_attr(feature = "derive_Eq", derive(Eq))]
 #[cfg_attr(feature = "derive_Default", derive(Default))]
-#[repr(i32)]
-pub enum PropertyCollection_1_EnumeratorType {
-    #[cfg_attr(feature = "derive_Default", default)]
-    Empty = 0i32,
-    Enumerable = 1i32,
-    IndexedCollectionPropertyBag = 3i32,
-    List = 2i32,
+#[repr(transparent)]
+pub struct PropertyCollection_1_EnumeratorType<TContainer: quest_hook::libil2cpp::Type>(
+    pub i32,
+    pub std::marker::PhantomData<fn() -> (TContainer,)>,
+);
+#[cfg(feature = "cordl_class_Unity+Properties+PropertyCollection_1+EnumeratorType")]
+impl<TContainer: quest_hook::libil2cpp::Type>
+    crate::Unity::Properties::PropertyCollection_1_EnumeratorType<TContainer>
+{
+    pub const Empty: Self = Self(0i32, std::marker::PhantomData);
+    pub const Enumerable: Self = Self(1i32, std::marker::PhantomData);
+    pub const IndexedCollectionPropertyBag: Self = Self(3i32, std::marker::PhantomData);
+    pub const List: Self = Self(2i32, std::marker::PhantomData);
 }
 #[cfg(feature = "cordl_class_Unity+Properties+PropertyCollection_1+EnumeratorType")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::Unity::Properties::PropertyCollection_1_EnumeratorType
+unsafe impl<TContainer: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
+    for crate::Unity::Properties::PropertyCollection_1_EnumeratorType<TContainer>
 {
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "Unity.Properties";
     const CLASS_NAME: &'static str = "PropertyCollection`1/EnumeratorType";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "Unity.Properties",
                 "PropertyCollection`1/EnumeratorType",
@@ -1101,6 +1108,19 @@ unsafe impl quest_hook::libil2cpp::Type
             .unwrap_or_else(|| {
                 panic!(
                     "Class {}.{} not found",
+                    "Unity.Properties", "PropertyCollection`1/EnumeratorType"
+                )
+            })
+            .make_generic::<(TContainer)>()
+            .unwrap_or_else(|e| {
+                panic!(
+                    "failed to instantiate generic class {}.{}: {e:?}",
+                    "Unity.Properties", "PropertyCollection`1/EnumeratorType"
+                )
+            })
+            .unwrap_or_else(|| {
+                panic!(
+                    "generic class instantiation returned no class for {}.{}",
                     "Unity.Properties", "PropertyCollection`1/EnumeratorType"
                 )
             })
@@ -1127,8 +1147,8 @@ unsafe impl quest_hook::libil2cpp::Type
     }
 }
 #[cfg(feature = "cordl_class_Unity+Properties+PropertyCollection_1+EnumeratorType")]
-unsafe impl quest_hook::libil2cpp::Argument
-    for crate::Unity::Properties::PropertyCollection_1_EnumeratorType
+unsafe impl<TContainer: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Argument
+    for crate::Unity::Properties::PropertyCollection_1_EnumeratorType<TContainer>
 {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -1142,8 +1162,8 @@ unsafe impl quest_hook::libil2cpp::Argument
     }
 }
 #[cfg(feature = "cordl_class_Unity+Properties+PropertyCollection_1+EnumeratorType")]
-unsafe impl quest_hook::libil2cpp::Parameter
-    for crate::Unity::Properties::PropertyCollection_1_EnumeratorType
+unsafe impl<TContainer: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Parameter
+    for crate::Unity::Properties::PropertyCollection_1_EnumeratorType<TContainer>
 {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -1160,8 +1180,8 @@ unsafe impl quest_hook::libil2cpp::Parameter
     }
 }
 #[cfg(feature = "cordl_class_Unity+Properties+PropertyCollection_1+EnumeratorType")]
-unsafe impl quest_hook::libil2cpp::Returned
-    for crate::Unity::Properties::PropertyCollection_1_EnumeratorType
+unsafe impl<TContainer: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Returned
+    for crate::Unity::Properties::PropertyCollection_1_EnumeratorType<TContainer>
 {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -1174,8 +1194,8 @@ unsafe impl quest_hook::libil2cpp::Returned
     }
 }
 #[cfg(feature = "cordl_class_Unity+Properties+PropertyCollection_1+EnumeratorType")]
-unsafe impl quest_hook::libil2cpp::Return
-    for crate::Unity::Properties::PropertyCollection_1_EnumeratorType
+unsafe impl<TContainer: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Return
+    for crate::Unity::Properties::PropertyCollection_1_EnumeratorType<TContainer>
 {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {

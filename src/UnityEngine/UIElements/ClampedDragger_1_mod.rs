@@ -6,7 +6,7 @@ pub struct ClampedDragger_1<T: quest_hook::libil2cpp::Type> {
     pub dragging: quest_hook::libil2cpp::Gc<crate::System::Action>,
     pub draggingEnded: quest_hook::libil2cpp::Gc<crate::System::Action>,
     pub _dragDirection_k__BackingField:
-        crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection,
+        crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection<T>,
     pub _slider_k__BackingField:
         quest_hook::libil2cpp::Gc<crate::UnityEngine::UIElements::BaseSlider_1<T>>,
     pub _startMousePosition_k__BackingField: crate::UnityEngine::Vector2,
@@ -21,8 +21,8 @@ unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "UnityEngine.UIElements";
     const CLASS_NAME: &'static str = "ClampedDragger`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("UnityEngine.UIElements", "ClampedDragger`1")
                 .unwrap_or_else(|| {
@@ -80,7 +80,7 @@ impl<T: quest_hook::libil2cpp::Type> std::ops::DerefMut
 #[cfg(feature = "UnityEngine+UIElements+ClampedDragger_1")]
 impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDragger_1<T> {
     #[cfg(feature = "UnityEngine+UIElements+ClampedDragger_1+DragDirection")]
-    pub type DragDirection = crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection;
+    pub type DragDirection = crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection<T>;
     pub fn New(
         slider: quest_hook::libil2cpp::Gc<crate::UnityEngine::UIElements::BaseSlider_1<T>>,
         clickHandler: quest_hook::libil2cpp::Gc<crate::System::Action>,
@@ -95,8 +95,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(
@@ -211,8 +211,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -250,8 +250,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -288,8 +288,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -323,8 +323,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -346,7 +346,9 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
     }
     pub fn get_dragDirection(
         &mut self,
-    ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection>
+    ) -> quest_hook::libil2cpp::Result<
+        crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection<T>,
+    >
     where
         T: quest_hook::libil2cpp::Type
             + quest_hook::libil2cpp::Type
@@ -354,8 +356,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -364,7 +366,9 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
                         .find_method::<
                             (),
                             (),
-                            crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection,
+                            crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection<
+                                T,
+                            >,
                             0usize,
                         >("get_dragDirection")
                         .unwrap_or_else(|e| {
@@ -377,7 +381,7 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
                     __cordl_base_method
                 })
         };
-        let __cordl_ret: crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection =
+        let __cordl_ret: crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection<T> =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
@@ -391,8 +395,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -425,8 +429,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -463,8 +467,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -492,7 +496,7 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
     }
     pub fn set_dragDirection(
         &mut self,
-        value: crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection,
+        value: crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection<T>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void>
     where
         T: quest_hook::libil2cpp::Type
@@ -501,15 +505,17 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
                 >(|| {
                     let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
                         .find_method::<
-                            (crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection),
+                            (crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection<
+                                T,
+                            >),
                             (),
                             quest_hook::libil2cpp::Void,
                             1usize,
@@ -540,9 +546,9 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
             {
-                static METHOD: crate::generic_cache::GenericCache<
+                static METHOD: quest_hook::libil2cpp::GenericCache<
                     quest_hook::libil2cpp::MethodInfo,
-                > = crate::generic_cache::GenericCache::new();
+                > = quest_hook::libil2cpp::GenericCache::new();
                 METHOD.get::<(Self, ())>(|| {
                     let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                         <Self as quest_hook::libil2cpp::Type>::class()
@@ -577,8 +583,8 @@ impl<T: quest_hook::libil2cpp::Type> crate::UnityEngine::UIElements::ClampedDrag
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -628,26 +634,32 @@ impl<T: quest_hook::libil2cpp::Type> AsMut<quest_hook::libil2cpp::Il2CppObject>
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[cfg_attr(feature = "derive_Eq", derive(Eq))]
 #[cfg_attr(feature = "derive_Default", derive(Default))]
-#[repr(i32)]
-pub enum ClampedDragger_1_DragDirection {
-    #[cfg_attr(feature = "derive_Default", default)]
-    Free = 4i32,
-    HighToLow = 2i32,
-    LowToHigh = 1i32,
-    None = 0i32,
+#[repr(transparent)]
+pub struct ClampedDragger_1_DragDirection<T: quest_hook::libil2cpp::Type>(
+    pub i32,
+    pub std::marker::PhantomData<fn() -> (T,)>,
+);
+#[cfg(feature = "cordl_class_UnityEngine+UIElements+ClampedDragger_1+DragDirection")]
+impl<T: quest_hook::libil2cpp::Type>
+    crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection<T>
+{
+    pub const Free: Self = Self(4i32, std::marker::PhantomData);
+    pub const HighToLow: Self = Self(2i32, std::marker::PhantomData);
+    pub const LowToHigh: Self = Self(1i32, std::marker::PhantomData);
+    pub const None: Self = Self(0i32, std::marker::PhantomData);
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+ClampedDragger_1+DragDirection")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
+    for crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection<T>
 {
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.UIElements";
     const CLASS_NAME: &'static str = "ClampedDragger`1/DragDirection";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "UnityEngine.UIElements",
                 "ClampedDragger`1/DragDirection",
@@ -655,6 +667,19 @@ unsafe impl quest_hook::libil2cpp::Type
             .unwrap_or_else(|| {
                 panic!(
                     "Class {}.{} not found",
+                    "UnityEngine.UIElements", "ClampedDragger`1/DragDirection"
+                )
+            })
+            .make_generic::<(T)>()
+            .unwrap_or_else(|e| {
+                panic!(
+                    "failed to instantiate generic class {}.{}: {e:?}",
+                    "UnityEngine.UIElements", "ClampedDragger`1/DragDirection"
+                )
+            })
+            .unwrap_or_else(|| {
+                panic!(
+                    "generic class instantiation returned no class for {}.{}",
                     "UnityEngine.UIElements", "ClampedDragger`1/DragDirection"
                 )
             })
@@ -681,8 +706,8 @@ unsafe impl quest_hook::libil2cpp::Type
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+ClampedDragger_1+DragDirection")]
-unsafe impl quest_hook::libil2cpp::Argument
-    for crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Argument
+    for crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection<T>
 {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -696,8 +721,8 @@ unsafe impl quest_hook::libil2cpp::Argument
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+ClampedDragger_1+DragDirection")]
-unsafe impl quest_hook::libil2cpp::Parameter
-    for crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Parameter
+    for crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection<T>
 {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -714,8 +739,8 @@ unsafe impl quest_hook::libil2cpp::Parameter
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+ClampedDragger_1+DragDirection")]
-unsafe impl quest_hook::libil2cpp::Returned
-    for crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Returned
+    for crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection<T>
 {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -728,8 +753,8 @@ unsafe impl quest_hook::libil2cpp::Returned
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+ClampedDragger_1+DragDirection")]
-unsafe impl quest_hook::libil2cpp::Return
-    for crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection
+unsafe impl<T: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Return
+    for crate::UnityEngine::UIElements::ClampedDragger_1_DragDirection<T>
 {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {

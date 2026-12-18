@@ -34,8 +34,8 @@ unsafe impl<TProfileId: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "UnityEngine.Rendering";
     const CLASS_NAME: &'static str = "DebugDisplayStats`1";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("UnityEngine.Rendering", "DebugDisplayStats`1")
                 .unwrap_or_else(|| {
@@ -100,7 +100,7 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
         crate::UnityEngine::Rendering::DebugDisplayStats_1_AccumulatedTiming<TProfileId>;
     #[cfg(feature = "UnityEngine+Rendering+DebugDisplayStats_1+DebugProfilingType")]
     pub type DebugProfilingType =
-        crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType;
+        crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType<TProfileId>;
     pub fn BuildDetailedStatsList(
         &mut self,
         title: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
@@ -117,8 +117,8 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -172,8 +172,8 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -264,8 +264,8 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -292,7 +292,9 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
         &mut self,
         samplerId: TProfileId,
         sampler: quest_hook::libil2cpp::Gc<crate::UnityEngine::Rendering::ProfilingSampler>,
-        _cordl_type: crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType,
+        _cordl_type: crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType<
+            TProfileId,
+        >,
     ) -> quest_hook::libil2cpp::Result<f32>
     where
         TProfileId: quest_hook::libil2cpp::Type
@@ -301,8 +303,8 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -311,7 +313,9 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
                             quest_hook::libil2cpp::Gc<
                                 crate::UnityEngine::Rendering::ProfilingSampler,
                             >,
-                            crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType,
+                            crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType<
+                                TProfileId,
+                            >,
                         ), (), f32, 3usize>("GetSamplerTiming")
                         .unwrap_or_else(|e| {
                             panic!(
@@ -338,8 +342,8 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(), (), (), 0usize>(".ctor")
@@ -414,8 +418,8 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -453,8 +457,8 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -485,7 +489,9 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
         &mut self,
         samplerId: TProfileId,
         sampler: quest_hook::libil2cpp::Gc<crate::UnityEngine::Rendering::ProfilingSampler>,
-        _cordl_type: crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType,
+        _cordl_type: crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType<
+            TProfileId,
+        >,
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::UnityEngine::Rendering::DebugUI_Value>,
     >
@@ -496,8 +502,8 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD
                 .get::<
                     (Self, ()),
@@ -509,7 +515,9 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
                                 quest_hook::libil2cpp::Gc<
                                     crate::UnityEngine::Rendering::ProfilingSampler,
                                 >,
-                                crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType,
+                                crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType<
+                                    TProfileId,
+                                >,
                             ),
                             (),
                             quest_hook::libil2cpp::Gc<
@@ -542,8 +550,8 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -598,8 +606,8 @@ unsafe impl<TProfileId: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str = "UnityEngine.Rendering";
     const CLASS_NAME: &'static str = "DebugDisplayStats`1/AccumulatedTiming";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "UnityEngine.Rendering",
@@ -671,8 +679,8 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
         let __cordl_ctor = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 <Self as quest_hook::libil2cpp::Type>::class()
                     .find_method::<(), (), (), 0usize>(".ctor")
@@ -699,8 +707,8 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -730,8 +738,8 @@ impl<TProfileId: quest_hook::libil2cpp::Type>
             + quest_hook::libil2cpp::Returned,
     {
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: crate::generic_cache::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                crate::generic_cache::GenericCache::new();
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
             METHOD.get::<(Self, ())>(|| {
                 let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
                     <Self as quest_hook::libil2cpp::Type>::class()
@@ -775,25 +783,31 @@ impl<TProfileId: quest_hook::libil2cpp::Type> AsMut<quest_hook::libil2cpp::Il2Cp
 #[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
 #[cfg_attr(feature = "derive_Eq", derive(Eq))]
 #[cfg_attr(feature = "derive_Default", derive(Default))]
-#[repr(i32)]
-pub enum DebugDisplayStats_1_DebugProfilingType {
-    #[cfg_attr(feature = "derive_Default", default)]
-    CPU = 0i32,
-    GPU = 2i32,
-    InlineCPU = 1i32,
+#[repr(transparent)]
+pub struct DebugDisplayStats_1_DebugProfilingType<TProfileId: quest_hook::libil2cpp::Type>(
+    pub i32,
+    pub std::marker::PhantomData<fn() -> (TProfileId,)>,
+);
+#[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugDisplayStats_1+DebugProfilingType")]
+impl<TProfileId: quest_hook::libil2cpp::Type>
+    crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType<TProfileId>
+{
+    pub const CPU: Self = Self(0i32, std::marker::PhantomData);
+    pub const GPU: Self = Self(2i32, std::marker::PhantomData);
+    pub const InlineCPU: Self = Self(1i32, std::marker::PhantomData);
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugDisplayStats_1+DebugProfilingType")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType
+unsafe impl<TProfileId: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Type
+    for crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType<TProfileId>
 {
     type Held<'a> = Self;
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.Rendering";
     const CLASS_NAME: &'static str = "DebugDisplayStats`1/DebugProfilingType";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "UnityEngine.Rendering",
                 "DebugDisplayStats`1/DebugProfilingType",
@@ -801,6 +815,19 @@ unsafe impl quest_hook::libil2cpp::Type
             .unwrap_or_else(|| {
                 panic!(
                     "Class {}.{} not found",
+                    "UnityEngine.Rendering", "DebugDisplayStats`1/DebugProfilingType"
+                )
+            })
+            .make_generic::<(TProfileId)>()
+            .unwrap_or_else(|e| {
+                panic!(
+                    "failed to instantiate generic class {}.{}: {e:?}",
+                    "UnityEngine.Rendering", "DebugDisplayStats`1/DebugProfilingType"
+                )
+            })
+            .unwrap_or_else(|| {
+                panic!(
+                    "generic class instantiation returned no class for {}.{}",
                     "UnityEngine.Rendering", "DebugDisplayStats`1/DebugProfilingType"
                 )
             })
@@ -827,8 +854,8 @@ unsafe impl quest_hook::libil2cpp::Type
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugDisplayStats_1+DebugProfilingType")]
-unsafe impl quest_hook::libil2cpp::Argument
-    for crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType
+unsafe impl<TProfileId: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Argument
+    for crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType<TProfileId>
 {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -842,8 +869,8 @@ unsafe impl quest_hook::libil2cpp::Argument
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugDisplayStats_1+DebugProfilingType")]
-unsafe impl quest_hook::libil2cpp::Parameter
-    for crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType
+unsafe impl<TProfileId: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Parameter
+    for crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType<TProfileId>
 {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -860,8 +887,8 @@ unsafe impl quest_hook::libil2cpp::Parameter
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugDisplayStats_1+DebugProfilingType")]
-unsafe impl quest_hook::libil2cpp::Returned
-    for crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType
+unsafe impl<TProfileId: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Returned
+    for crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType<TProfileId>
 {
     type Type = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -874,8 +901,8 @@ unsafe impl quest_hook::libil2cpp::Returned
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugDisplayStats_1+DebugProfilingType")]
-unsafe impl quest_hook::libil2cpp::Return
-    for crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType
+unsafe impl<TProfileId: quest_hook::libil2cpp::Type> quest_hook::libil2cpp::Return
+    for crate::UnityEngine::Rendering::DebugDisplayStats_1_DebugProfilingType<TProfileId>
 {
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {

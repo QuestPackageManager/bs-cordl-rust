@@ -343,7 +343,68 @@ impl crate::System::Reflection::RuntimeParameterInfo {
         };
         Ok(__cordl_object.into())
     }
-    pub fn New_ParameterInfo0(
+    pub fn New_ParameterInfo_MemberInfo1(
+        pinfo: quest_hook::libil2cpp::Gc<crate::System::Reflection::ParameterInfo>,
+        member: quest_hook::libil2cpp::Gc<crate::System::Reflection::MemberInfo>,
+    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
+        let __cordl_object: &mut Self =
+            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(
+                        quest_hook::libil2cpp::Gc<crate::System::Reflection::ParameterInfo>,
+                        quest_hook::libil2cpp::Gc<crate::System::Reflection::MemberInfo>,
+                    ), (), (), 2usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (pinfo, member))? };
+        Ok(__cordl_object.into())
+    }
+    pub fn New_Type_MemberInfo_MarshalAsAttribute2(
+        _cordl_type: quest_hook::libil2cpp::Gc<crate::System::Type>,
+        member: quest_hook::libil2cpp::Gc<crate::System::Reflection::MemberInfo>,
+        marshalAs: quest_hook::libil2cpp::Gc<
+            crate::System::Runtime::InteropServices::MarshalAsAttribute,
+        >,
+    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
+        let __cordl_object: &mut Self =
+            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(
+                        quest_hook::libil2cpp::Gc<crate::System::Type>,
+                        quest_hook::libil2cpp::Gc<crate::System::Reflection::MemberInfo>,
+                        quest_hook::libil2cpp::Gc<
+                            crate::System::Runtime::InteropServices::MarshalAsAttribute,
+                        >,
+                    ), (), (), 3usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
+        let _cordl_ctor_ret: () = unsafe {
+            __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (_cordl_type, member, marshalAs))?
+        };
+        Ok(__cordl_object.into())
+    }
+    pub fn _New_ParameterInfo0(
         pinfo: quest_hook::libil2cpp::Gc<crate::System::Reflection::ParameterInfo>,
         member: quest_hook::libil2cpp::Gc<crate::System::Reflection::MemberInfo>,
     ) -> quest_hook::libil2cpp::Result<
@@ -384,34 +445,7 @@ impl crate::System::Reflection::RuntimeParameterInfo {
             unsafe { cordl_method_info.invoke_unchecked((), (pinfo, member))? };
         Ok(__cordl_ret.into())
     }
-    pub fn New_ParameterInfo_MemberInfo1(
-        pinfo: quest_hook::libil2cpp::Gc<crate::System::Reflection::ParameterInfo>,
-        member: quest_hook::libil2cpp::Gc<crate::System::Reflection::MemberInfo>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        let __cordl_ctor = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::Reflection::ParameterInfo>,
-                        quest_hook::libil2cpp::Gc<crate::System::Reflection::MemberInfo>,
-                    ), (), (), 2usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class()
-                        )
-                    })
-            })
-        };
-        let _cordl_ctor_ret: () =
-            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (pinfo, member))? };
-        Ok(__cordl_object.into())
-    }
-    pub fn New_Type_MarshalAsAttribute1(
+    pub fn _New_Type_MarshalAsAttribute1(
         _cordl_type: quest_hook::libil2cpp::Gc<crate::System::Type>,
         member: quest_hook::libil2cpp::Gc<crate::System::Reflection::MemberInfo>,
         marshalAs: quest_hook::libil2cpp::Gc<
@@ -455,40 +489,6 @@ impl crate::System::Reflection::RuntimeParameterInfo {
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Reflection::ParameterInfo> =
             unsafe { cordl_method_info.invoke_unchecked((), (_cordl_type, member, marshalAs))? };
         Ok(__cordl_ret.into())
-    }
-    pub fn New_Type_MemberInfo_MarshalAsAttribute2(
-        _cordl_type: quest_hook::libil2cpp::Gc<crate::System::Type>,
-        member: quest_hook::libil2cpp::Gc<crate::System::Reflection::MemberInfo>,
-        marshalAs: quest_hook::libil2cpp::Gc<
-            crate::System::Runtime::InteropServices::MarshalAsAttribute,
-        >,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        let __cordl_ctor = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::Type>,
-                        quest_hook::libil2cpp::Gc<crate::System::Reflection::MemberInfo>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Runtime::InteropServices::MarshalAsAttribute,
-                        >,
-                    ), (), (), 3usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class()
-                        )
-                    })
-            })
-        };
-        let _cordl_ctor_ret: () = unsafe {
-            __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (_cordl_type, member, marshalAs))?
-        };
-        Ok(__cordl_object.into())
     }
     pub fn _ctor_Il2CppString_Type_i32_i32_Il2CppObject_MemberInfo_MarshalAsAttribute0(
         &mut self,

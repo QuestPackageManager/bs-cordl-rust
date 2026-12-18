@@ -237,8 +237,8 @@ impl crate::UnityEngine::Rendering::UnifiedRayTracing::TerrainToMesh {
         width: i32,
         height: i32,
         heightmapScale: crate::UnityEngine::Vector3,
-        heightmap: quest_hook::libil2cpp::Gc<crate::RankedArray<f32, 2>>,
-        holes: quest_hook::libil2cpp::Gc<crate::RankedArray<bool, 2>>,
+        heightmap: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<f32, 2>>,
+        holes: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::RankedArray<bool, 2>>,
     ) -> quest_hook::libil2cpp::Result<
         crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest,
     > {
@@ -253,8 +253,12 @@ impl crate::UnityEngine::Rendering::UnifiedRayTracing::TerrainToMesh {
                                 i32,
                                 i32,
                                 crate::UnityEngine::Vector3,
-                                quest_hook::libil2cpp::Gc<crate::RankedArray<f32, 2>>,
-                                quest_hook::libil2cpp::Gc<crate::RankedArray<bool, 2>>,
+                                quest_hook::libil2cpp::Gc<
+                                    quest_hook::libil2cpp::RankedArray<f32, 2>,
+                                >,
+                                quest_hook::libil2cpp::Gc<
+                                    quest_hook::libil2cpp::RankedArray<bool, 2>,
+                                >,
                             ),
                             (),
                             crate::UnityEngine::Rendering::UnifiedRayTracing::AsyncTerrainToMeshRequest,

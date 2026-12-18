@@ -22,8 +22,8 @@ unsafe impl<TMessageType: quest_hook::libil2cpp::Type, TConnectedPlayer: quest_h
     const NAMESPACE: &'static str = "";
     const CLASS_NAME: &'static str = "IMultiplayerSessionMessageProcessor`2";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: crate::generic_cache::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            crate::generic_cache::GenericCache::new();
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
         CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("", "IMultiplayerSessionMessageProcessor`2")
                 .unwrap_or_else(|| {
