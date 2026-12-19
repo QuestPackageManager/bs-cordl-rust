@@ -12,6 +12,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "UnityEngine.Experimental.GlobalIllumination";
     const CLASS_NAME: &'static str = "LightmapperUtils";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.Experimental.GlobalIllumination",
+                "LightmapperUtils",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.Experimental.GlobalIllumination", "LightmapperUtils"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -47,28 +63,31 @@ impl crate::UnityEngine::Experimental::GlobalIllumination::LightmapperUtils {
             crate::UnityEngine::Experimental::GlobalIllumination::LinearColor,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::Color,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Experimental::GlobalIllumination::LinearColor,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 2usize>(
-                        "ApplyColorTemperature"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ApplyColorTemperature",
-                            2usize
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::UnityEngine::Color,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Experimental::GlobalIllumination::LinearColor,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "ApplyColorTemperature"
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ApplyColorTemperature",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (cct, lightColor))? };
         Ok(__cordl_ret.into())
@@ -76,24 +95,28 @@ impl crate::UnityEngine::Experimental::GlobalIllumination::LightmapperUtils {
     pub fn ExtractColorTemperature(
         l: quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Color> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>),
-                        crate::UnityEngine::Color,
-                        1usize,
-                    >("ExtractColorTemperature")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ExtractColorTemperature", 1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>),
+                            (),
+                            crate::UnityEngine::Color,
+                            1usize,
+                        >("ExtractColorTemperature")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ExtractColorTemperature", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::UnityEngine::Color =
             unsafe { cordl_method_info.invoke_unchecked((), (l))? };
         Ok(__cordl_ret.into())
@@ -103,24 +126,28 @@ impl crate::UnityEngine::Experimental::GlobalIllumination::LightmapperUtils {
     ) -> quest_hook::libil2cpp::Result<
         crate::UnityEngine::Experimental::GlobalIllumination::LinearColor,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>),
-                        crate::UnityEngine::Experimental::GlobalIllumination::LinearColor,
-                        1usize,
-                    >("ExtractIndirect")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ExtractIndirect", 1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>),
+                            (),
+                            crate::UnityEngine::Experimental::GlobalIllumination::LinearColor,
+                            1usize,
+                        >("ExtractIndirect")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ExtractIndirect", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::UnityEngine::Experimental::GlobalIllumination::LinearColor =
             unsafe { cordl_method_info.invoke_unchecked((), (l))? };
         Ok(__cordl_ret.into())
@@ -128,24 +155,28 @@ impl crate::UnityEngine::Experimental::GlobalIllumination::LightmapperUtils {
     pub fn ExtractInnerCone(
         l: quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
     ) -> quest_hook::libil2cpp::Result<f32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>),
-                        f32,
-                        1usize,
-                    >("ExtractInnerCone")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ExtractInnerCone", 1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>),
+                            (),
+                            f32,
+                            1usize,
+                        >("ExtractInnerCone")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ExtractInnerCone", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked((), (l))? };
         Ok(__cordl_ret.into())
     }
@@ -155,26 +186,33 @@ impl crate::UnityEngine::Experimental::GlobalIllumination::LightmapperUtils {
             crate::UnityEngine::Experimental::GlobalIllumination::DirectionalLight,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Experimental::GlobalIllumination::DirectionalLight,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 2usize>("Extract")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Extract",
-                            2usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
+                                quest_hook::libil2cpp::ByRefMut<
+                                    crate::UnityEngine::Experimental::GlobalIllumination::DirectionalLight,
+                                >,
+                            ),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            2usize,
+                        >("Extract")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "Extract", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (l, dir))? };
         Ok(__cordl_ret.into())
@@ -185,26 +223,31 @@ impl crate::UnityEngine::Experimental::GlobalIllumination::LightmapperUtils {
             crate::UnityEngine::Experimental::GlobalIllumination::PointLight,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Experimental::GlobalIllumination::PointLight,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 2usize>("Extract")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Extract",
-                            2usize
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Experimental::GlobalIllumination::PointLight,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "Extract"
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Extract",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (l, point))? };
         Ok(__cordl_ret.into())
@@ -215,26 +258,31 @@ impl crate::UnityEngine::Experimental::GlobalIllumination::LightmapperUtils {
             crate::UnityEngine::Experimental::GlobalIllumination::SpotLight,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Experimental::GlobalIllumination::SpotLight,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 2usize>("Extract")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Extract",
-                            2usize
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Experimental::GlobalIllumination::SpotLight,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "Extract"
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Extract",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (l, spot))? };
         Ok(__cordl_ret.into())
@@ -245,26 +293,33 @@ impl crate::UnityEngine::Experimental::GlobalIllumination::LightmapperUtils {
             crate::UnityEngine::Experimental::GlobalIllumination::RectangleLight,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Experimental::GlobalIllumination::RectangleLight,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 2usize>("Extract")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Extract",
-                            2usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
+                                quest_hook::libil2cpp::ByRefMut<
+                                    crate::UnityEngine::Experimental::GlobalIllumination::RectangleLight,
+                                >,
+                            ),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            2usize,
+                        >("Extract")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "Extract", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (l, rect))? };
         Ok(__cordl_ret.into())
@@ -275,26 +330,31 @@ impl crate::UnityEngine::Experimental::GlobalIllumination::LightmapperUtils {
             crate::UnityEngine::Experimental::GlobalIllumination::DiscLight,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Experimental::GlobalIllumination::DiscLight,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 2usize>("Extract")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Extract",
-                            2usize
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Experimental::GlobalIllumination::DiscLight,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "Extract"
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Extract",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (l, disc))? };
         Ok(__cordl_ret.into())
@@ -305,26 +365,31 @@ impl crate::UnityEngine::Experimental::GlobalIllumination::LightmapperUtils {
             crate::UnityEngine::Experimental::GlobalIllumination::Cookie,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Experimental::GlobalIllumination::Cookie,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 2usize>("Extract")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Extract",
-                            2usize
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::Light>,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Experimental::GlobalIllumination::Cookie,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "Extract"
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Extract",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (l, cookie))? };
         Ok(__cordl_ret.into())
@@ -334,37 +399,46 @@ impl crate::UnityEngine::Experimental::GlobalIllumination::LightmapperUtils {
     ) -> quest_hook::libil2cpp::Result<
         crate::UnityEngine::Experimental::GlobalIllumination::LightMode,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::UnityEngine::LightmapBakeType),
-                        crate::UnityEngine::Experimental::GlobalIllumination::LightMode,
-                        1usize,
-                    >("Extract")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Extract",
-                            1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::UnityEngine::LightmapBakeType),
+                            (),
+                            crate::UnityEngine::Experimental::GlobalIllumination::LightMode,
+                            1usize,
+                        >("Extract")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "Extract", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::UnityEngine::Experimental::GlobalIllumination::LightMode =
             unsafe { cordl_method_info.invoke_unchecked((), (baketype))? };
         Ok(__cordl_ret.into())
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Experimental+GlobalIllumination+LightmapperUtils")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::UnityEngine::Experimental::GlobalIllumination::LightmapperUtils
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_UnityEngine+Experimental+GlobalIllumination+LightmapperUtils")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::UnityEngine::Experimental::GlobalIllumination::LightmapperUtils
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

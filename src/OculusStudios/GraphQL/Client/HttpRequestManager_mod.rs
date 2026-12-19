@@ -3,7 +3,7 @@
 #[cfg_attr(feature = "derive_Debug", derive(Debug))]
 pub struct HttpRequestManager {
     __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
-    pub sessionConfig_: crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig,
+    pub _sessionConfig: crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig,
 }
 #[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+HttpRequestManager")]
 unsafe impl quest_hook::libil2cpp::Type
@@ -13,6 +13,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "OculusStudios.GraphQL.Client";
     const CLASS_NAME: &'static str = "HttpRequestManager";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "OculusStudios.GraphQL.Client",
+                "HttpRequestManager",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "OculusStudios.GraphQL.Client", "HttpRequestManager"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -46,7 +62,6 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
     pub const FAST_FALLBACK_TEST_PORT: i32 = 443i32;
     pub const FAST_FALLBACK_TEST_THRESHOLD_MS: i32 = 200i32;
     pub const FAST_FALLBACK_TEST_WAIT_INTERVAL_MS: i32 = 200i32;
-    pub const QUERY_TIMEOUT: f32 = 30f32;
     #[cfg(feature = "OculusStudios+GraphQL+Client+HttpRequestManager+ByteArrayResultCallback")]
     pub type ByteArrayResultCallback =
         crate::OculusStudios::GraphQL::Client::HttpRequestManager_ByteArrayResultCallback;
@@ -64,27 +79,30 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
         retryCount: i32,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Net::IPEndPoint>>
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::Net::ServicePoint>,
-                        quest_hook::libil2cpp::Gc<crate::System::Net::IPEndPoint>,
-                        i32,
-                    ), quest_hook::libil2cpp::Gc<crate::System::Net::IPEndPoint>, 3usize>(
-                        "BindTo"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::System::Net::ServicePoint>,
+                            quest_hook::libil2cpp::Gc<crate::System::Net::IPEndPoint>,
+                            i32,
+                        ), (), quest_hook::libil2cpp::Gc<crate::System::Net::IPEndPoint>, 3usize>(
                             "BindTo",
-                            3usize
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "BindTo",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Net::IPEndPoint> = unsafe {
             cordl_method_info.invoke_unchecked((), (servicePoint, remoteEndPoint, retryCount))?
         };
@@ -95,24 +113,30 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::System::Uri>),
-                        quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
-                        1usize,
-                    >("CheckAndConsiderFastFallbackAsync")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "CheckAndConsiderFastFallbackAsync", 1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<crate::System::Uri>),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Threading::Tasks::Task,
+                            >,
+                            1usize,
+                        >("CheckAndConsiderFastFallbackAsync")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "CheckAndConsiderFastFallbackAsync", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task> =
             unsafe { cordl_method_info.invoke_unchecked((), (uri))? };
         Ok(__cordl_ret.into())
@@ -120,46 +144,55 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
     pub fn CheckFastFallbackAsync() -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task>,
-                        0usize,
-                    >("CheckFastFallbackAsync")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "CheckFastFallbackAsync", 0usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (),
+                            (),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Threading::Tasks::Task,
+                            >,
+                            0usize,
+                        >("CheckFastFallbackAsync")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "CheckFastFallbackAsync", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task> =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
     }
     pub fn CheckFastFallbackNoWait() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), quest_hook::libil2cpp::Void, 0usize>(
-                        "CheckFastFallbackNoWait",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
                             "CheckFastFallbackNoWait",
-                            0usize
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CheckFastFallbackNoWait",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -167,24 +200,28 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
     pub fn ConsiderFastFallback(
         uri: quest_hook::libil2cpp::Gc<crate::System::Uri>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::System::Uri>),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("ConsiderFastFallback")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ConsiderFastFallback", 1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<crate::System::Uri>),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("ConsiderFastFallback")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "ConsiderFastFallback", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (uri))? };
         Ok(__cordl_ret.into())
@@ -199,63 +236,70 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Net::Http::HttpRequestMessage>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::Net::Http::HttpMethod,
+                                >,
+                                quest_hook::libil2cpp::Gc<crate::System::Uri>,
+                                quest_hook::libil2cpp::Gc<
+                                    quest_hook::libil2cpp::Il2CppString,
+                                >,
+                                quest_hook::libil2cpp::Gc<
+                                    quest_hook::libil2cpp::Il2CppString,
+                                >,
+                                quest_hook::libil2cpp::Gc<
+                                    quest_hook::libil2cpp::Il2CppArray<u8>,
+                                >,
+                            ),
+                            (),
                             quest_hook::libil2cpp::Gc<
-                                crate::System::Net::Http::HttpMethod,
+                                crate::System::Net::Http::HttpRequestMessage,
                             >,
-                            quest_hook::libil2cpp::Gc<crate::System::Uri>,
-                            quest_hook::libil2cpp::Gc<
-                                quest_hook::libil2cpp::Il2CppString,
-                            >,
-                            quest_hook::libil2cpp::Gc<
-                                quest_hook::libil2cpp::Il2CppString,
-                            >,
-                            quest_hook::libil2cpp::Gc<
-                                quest_hook::libil2cpp::Il2CppArray<u8>,
-                            >,
-                        ),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Net::Http::HttpRequestMessage,
-                        >,
-                        5usize,
-                    >("CreateByteArrayRequest")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "CreateByteArrayRequest", 5usize
-                        )
-                    })
-            });
+                            5usize,
+                        >("CreateByteArrayRequest")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "CreateByteArrayRequest", 5usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Net::Http::HttpRequestMessage> = unsafe {
             cordl_method_info.invoke_unchecked(self, (method, uri, accept, contentType, content))?
         };
         Ok(__cordl_ret.into())
     }
     pub fn CreateHttpClient() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), quest_hook::libil2cpp::Void, 0usize>(
-                        "CreateHttpClient",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
                             "CreateHttpClient",
-                            0usize
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CreateHttpClient",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -267,31 +311,35 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
     ) -> quest_hook::libil2cpp::Result<
         quest_hook::libil2cpp::Gc<crate::System::Net::Http::HttpRequestMessage>,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::Net::Http::HttpMethod,
+                                >,
+                                quest_hook::libil2cpp::Gc<crate::System::Uri>,
+                            ),
+                            (),
                             quest_hook::libil2cpp::Gc<
-                                crate::System::Net::Http::HttpMethod,
+                                crate::System::Net::Http::HttpRequestMessage,
                             >,
-                            quest_hook::libil2cpp::Gc<crate::System::Uri>,
-                        ),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Net::Http::HttpRequestMessage,
-                        >,
-                        2usize,
-                    >("CreateRequest")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "CreateRequest", 2usize
-                        )
-                    })
-            });
+                            2usize,
+                        >("CreateRequest")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "CreateRequest", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Net::Http::HttpRequestMessage> =
             unsafe { cordl_method_info.invoke_unchecked(self, (method, uri))? };
         Ok(__cordl_ret.into())
@@ -306,35 +354,39 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
         >,
         error: crate::System::Net::Security::SslPolicyErrors,
     ) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
-            .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            quest_hook::libil2cpp::Gc<
-                                quest_hook::libil2cpp::Il2CppObject,
-                            >,
-                            quest_hook::libil2cpp::Gc<
-                                crate::System::Security::Cryptography::X509Certificates::X509Certificate,
-                            >,
-                            quest_hook::libil2cpp::Gc<
-                                crate::System::Security::Cryptography::X509Certificates::X509Chain,
-                            >,
-                            crate::System::Net::Security::SslPolicyErrors,
-                        ),
-                        bool,
-                        4usize,
-                    >("MyCertHandler")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "MyCertHandler", 4usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                quest_hook::libil2cpp::Gc<
+                                    quest_hook::libil2cpp::Il2CppObject,
+                                >,
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::Security::Cryptography::X509Certificates::X509Certificate,
+                                >,
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::Security::Cryptography::X509Certificates::X509Chain,
+                                >,
+                                crate::System::Net::Security::SslPolicyErrors,
+                            ),
+                            (),
+                            bool,
+                            4usize,
+                        >("MyCertHandler")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "MyCertHandler", 4usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: bool =
             unsafe { cordl_method_info.invoke_unchecked((), (sender, certificate, chain, error))? };
         Ok(__cordl_ret.into())
@@ -342,8 +394,22 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
     pub fn New_0() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(), (), (), 0usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
         Ok(__cordl_object.into())
     }
     pub fn New_HttpMessageHandler2(
@@ -351,8 +417,29 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (handler))?;
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::System::Net::Http::HttpMessageHandler,
+                            >),
+                            (),
+                            (),
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching constructor found for {}(...) Cause: {e:?}", <
+                                Self as quest_hook::libil2cpp::Type > ::class()
+                            )
+                        })
+            })
+        };
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (handler))? };
         Ok(__cordl_object.into())
     }
     pub fn New_HttpRequestManager_SessionConfig1(
@@ -360,8 +447,28 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (config))?;
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig),
+                            (),
+                            (),
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching constructor found for {}(...) Cause: {e:?}", <
+                                Self as quest_hook::libil2cpp::Type > ::class()
+                            )
+                        })
+                })
+        };
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (config))? };
         Ok(__cordl_object.into())
     }
     pub fn OpenPersistentStream(
@@ -374,32 +481,33 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
             >,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::System::Net::Http::HttpRequestMessage,
-                        >),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Threading::Tasks::Task_1<
-                                quest_hook::libil2cpp::Gc<
-                                    crate::System::Net::Http::HttpResponseMessage,
+            {
+                static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                    std::sync::OnceLock::new();
+                *METHOD.get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                            .find_method::<(quest_hook::libil2cpp::Gc<
+                                crate::System::Net::Http::HttpRequestMessage,
+                            >), (), quest_hook::libil2cpp::Gc<
+                                crate::System::Threading::Tasks::Task_1<
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::System::Net::Http::HttpResponseMessage,
+                                    >,
                                 >,
-                            >,
-                        >,
-                        1usize,
-                    >("OpenPersistentStream")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "OpenPersistentStream", 1usize
-                        )
-                    })
-            });
+                            >, 1usize>("OpenPersistentStream")
+                            .unwrap_or_else(|e| {
+                                panic!(
+                                    "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                    <Self as quest_hook::libil2cpp::Type>::class(),
+                                    "OpenPersistentStream",
+                                    1usize
+                                )
+                            });
+                    __cordl_base_method
+                })
+            };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Threading::Tasks::Task_1<
                 quest_hook::libil2cpp::Gc<crate::System::Net::Http::HttpResponseMessage>,
@@ -408,23 +516,26 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
         Ok(__cordl_ret.into())
     }
     pub fn ResetFastFallback() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), quest_hook::libil2cpp::Void, 0usize>(
-                        "ResetFastFallback",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
                             "ResetFastFallback",
-                            0usize
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ResetFastFallback",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -439,32 +550,33 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
             >,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::System::Net::Http::HttpRequestMessage,
-                        >),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Threading::Tasks::Task_1<
-                                quest_hook::libil2cpp::Gc<
-                                    crate::System::Net::Http::HttpResponseMessage,
+            {
+                static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                    std::sync::OnceLock::new();
+                *METHOD.get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                            .find_method::<(quest_hook::libil2cpp::Gc<
+                                crate::System::Net::Http::HttpRequestMessage,
+                            >), (), quest_hook::libil2cpp::Gc<
+                                crate::System::Threading::Tasks::Task_1<
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::System::Net::Http::HttpResponseMessage,
+                                    >,
                                 >,
-                            >,
-                        >,
-                        1usize,
-                    >("SendAsync")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "SendAsync", 1usize
-                        )
-                    })
-            });
+                            >, 1usize>("SendAsync")
+                            .unwrap_or_else(|e| {
+                                panic!(
+                                    "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                    <Self as quest_hook::libil2cpp::Type>::class(),
+                                    "SendAsync",
+                                    1usize
+                                )
+                            });
+                    __cordl_base_method
+                })
+            };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Threading::Tasks::Task_1<
                 quest_hook::libil2cpp::Gc<crate::System::Net::Http::HttpResponseMessage>,
@@ -482,32 +594,33 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
             >,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::System::Net::Http::HttpRequestMessage,
-                        >),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Threading::Tasks::Task_1<
-                                quest_hook::libil2cpp::Gc<
-                                    crate::System::Net::Http::HttpResponseMessage,
+            {
+                static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                    std::sync::OnceLock::new();
+                *METHOD.get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                            .find_method::<(quest_hook::libil2cpp::Gc<
+                                crate::System::Net::Http::HttpRequestMessage,
+                            >), (), quest_hook::libil2cpp::Gc<
+                                crate::System::Threading::Tasks::Task_1<
+                                    quest_hook::libil2cpp::Gc<
+                                        crate::System::Net::Http::HttpResponseMessage,
+                                    >,
                                 >,
-                            >,
-                        >,
-                        1usize,
-                    >("SendAsyncInternal")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "SendAsyncInternal", 1usize
-                        )
-                    })
-            });
+                            >, 1usize>("SendAsyncInternal")
+                            .unwrap_or_else(|e| {
+                                panic!(
+                                    "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                    <Self as quest_hook::libil2cpp::Type>::class(),
+                                    "SendAsyncInternal",
+                                    1usize
+                                )
+                            });
+                    __cordl_base_method
+                })
+            };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Threading::Tasks::Task_1<
                 quest_hook::libil2cpp::Gc<crate::System::Net::Http::HttpResponseMessage>,
@@ -522,56 +635,93 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
             crate::OculusStudios::GraphQL::Client::HttpRequestManager_ByteArrayResultCallback,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
-            .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (
-                            quest_hook::libil2cpp::Gc<
-                                crate::System::Net::Http::HttpRequestMessage,
-                            >,
-                            quest_hook::libil2cpp::Gc<
-                                crate::OculusStudios::GraphQL::Client::HttpRequestManager_ByteArrayResultCallback,
-                            >,
-                        ),
-                        quest_hook::libil2cpp::Void,
-                        2usize,
-                    >("SendAsyncReceiveByteArray")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "SendAsyncReceiveByteArray", 2usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::Net::Http::HttpRequestMessage,
+                                >,
+                                quest_hook::libil2cpp::Gc<
+                                    crate::OculusStudios::GraphQL::Client::HttpRequestManager_ByteArrayResultCallback,
+                                >,
+                            ),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            2usize,
+                        >("SendAsyncReceiveByteArray")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "SendAsyncReceiveByteArray", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (request, callback))? };
+        Ok(__cordl_ret.into())
+    }
+    pub fn SetQueryTimeout(
+        timeout: crate::System::TimeSpan,
+    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::System::TimeSpan),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("SetQueryTimeout")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "SetQueryTimeout", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
+        let __cordl_ret: quest_hook::libil2cpp::Void =
+            unsafe { cordl_method_info.invoke_unchecked((), (timeout))? };
         Ok(__cordl_ret.into())
     }
     pub fn UpdateGlobalConfig(
         config: crate::OculusStudios::GraphQL::Client::HttpRequestManager_GlobalConfig,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::OculusStudios::GraphQL::Client::HttpRequestManager_GlobalConfig),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("UpdateGlobalConfig")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "UpdateGlobalConfig", 1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::OculusStudios::GraphQL::Client::HttpRequestManager_GlobalConfig),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("UpdateGlobalConfig")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "UpdateGlobalConfig", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (config))? };
         Ok(__cordl_ret.into())
@@ -580,44 +730,51 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
         &mut self,
         config: crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("UpdateSessionConfig")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "UpdateSessionConfig", 1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >("UpdateSessionConfig")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "UpdateSessionConfig", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (config))? };
         Ok(__cordl_ret.into())
     }
     pub fn _ctor_0(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
@@ -626,26 +783,29 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
         &mut self,
         handler: quest_hook::libil2cpp::Gc<crate::System::Net::Http::HttpMessageHandler>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
         let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::System::Net::Http::HttpMessageHandler,
-                        >),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
-                            1usize
-                        )
-                    })
-            });
+            {
+                static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                    std::sync::OnceLock::new();
+                *METHOD.get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                        <Self as quest_hook::libil2cpp::Type>::class()
+                            .find_method::<(quest_hook::libil2cpp::Gc<
+                                crate::System::Net::Http::HttpMessageHandler,
+                            >), (), quest_hook::libil2cpp::Void, 1usize>(
+                                ".ctor"
+                            )
+                            .unwrap_or_else(|e| {
+                                panic!(
+                                    "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                    <Self as quest_hook::libil2cpp::Type>::class(),
+                                    ".ctor",
+                                    1usize
+                                )
+                            });
+                    __cordl_base_method
+                })
+            };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (handler))? };
         Ok(__cordl_ret.into())
@@ -654,24 +814,28 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
         &mut self,
         config: crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
-                            1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            1usize,
+                        >(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (config))? };
         Ok(__cordl_ret.into())
@@ -679,69 +843,80 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
     pub fn get_currentFastFallbackState() -> quest_hook::libil2cpp::Result<
         crate::OculusStudios::GraphQL::Client::HttpRequestManager_fastFallbackState,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (),
-                        crate::OculusStudios::GraphQL::Client::HttpRequestManager_fastFallbackState,
-                        0usize,
-                    >("get_currentFastFallbackState")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_currentFastFallbackState", 0usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (),
+                            (),
+                            crate::OculusStudios::GraphQL::Client::HttpRequestManager_fastFallbackState,
+                            0usize,
+                        >("get_currentFastFallbackState")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_currentFastFallbackState", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::OculusStudios::GraphQL::Client::HttpRequestManager_fastFallbackState = unsafe {
             cordl_method_info.invoke_unchecked((), ())?
         };
         Ok(__cordl_ret.into())
     }
     pub fn get_fastFallbackChecked() -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(), bool, 0usize>("get_fastFallbackChecked")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_fastFallbackChecked",
-                            0usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(), (), bool, 0usize>("get_fastFallbackChecked")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "get_fastFallbackChecked",
+                                0usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
     }
     pub fn get_globalConfig() -> quest_hook::libil2cpp::Result<
         crate::OculusStudios::GraphQL::Client::HttpRequestManager_GlobalConfig,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (),
-                        crate::OculusStudios::GraphQL::Client::HttpRequestManager_GlobalConfig,
-                        0usize,
-                    >("get_globalConfig")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_globalConfig", 0usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (),
+                            (),
+                            crate::OculusStudios::GraphQL::Client::HttpRequestManager_GlobalConfig,
+                            0usize,
+                        >("get_globalConfig")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_globalConfig", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::OculusStudios::GraphQL::Client::HttpRequestManager_GlobalConfig =
             unsafe { cordl_method_info.invoke_unchecked((), ())? };
         Ok(__cordl_ret.into())
@@ -751,38 +926,47 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager {
     ) -> quest_hook::libil2cpp::Result<
         crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig,
-                        0usize,
-                    >("get_sessionConfig")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_sessionConfig", 0usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (),
+                            (),
+                            crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig,
+                            0usize,
+                        >("get_sessionConfig")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "get_sessionConfig", 0usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig =
             unsafe { cordl_method_info.invoke_unchecked(self, ())? };
         Ok(__cordl_ret.into())
     }
 }
 #[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+HttpRequestManager")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::OculusStudios::GraphQL::Client::HttpRequestManager
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+HttpRequestManager")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::OculusStudios::GraphQL::Client::HttpRequestManager
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(
@@ -803,6 +987,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "OculusStudios.GraphQL.Client";
     const CLASS_NAME: &'static str = "HttpRequestManager/ByteArrayResultCallback";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "OculusStudios.GraphQL.Client",
+                "HttpRequestManager/ByteArrayResultCallback",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "OculusStudios.GraphQL.Client", "HttpRequestManager/ByteArrayResultCallback"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -845,30 +1045,17 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager_ByteArrayResultCa
         callback: quest_hook::libil2cpp::Gc<crate::System::AsyncCallback>,
         object: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-                        crate::System::Net::HttpStatusCode,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<crate::System::Exception>,
-                        quest_hook::libil2cpp::Gc<crate::System::AsyncCallback>,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>, 6usize>(
-                        "BeginInvoke",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "BeginInvoke",
-                            6usize
-                        )
-                    })
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 14u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    14u16, "BeginInvoke"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::IAsyncResult> = unsafe {
             cordl_method_info.invoke_unchecked(
                 self,
@@ -888,24 +1075,17 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager_ByteArrayResultCa
         &mut self,
         result: quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<crate::System::IAsyncResult>),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("EndInvoke")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "EndInvoke", 1usize
-                        )
-                    })
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 15u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    15u16, "EndInvoke"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (result))? };
         Ok(__cordl_ret.into())
@@ -917,26 +1097,12 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager_ByteArrayResultCa
         reasonPhrase: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
         exception: quest_hook::libil2cpp::Gc<crate::System::Exception>,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-                        crate::System::Net::HttpStatusCode,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        quest_hook::libil2cpp::Gc<crate::System::Exception>,
-                    ), quest_hook::libil2cpp::Void, 4usize>("Invoke")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Invoke",
-                            4usize
-                        )
-                    })
-            });
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 13u16)
+            .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 13u16, "Invoke"));
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info
                 .invoke_unchecked(self, (result, statusCode, reasonPhrase, exception))?
@@ -949,8 +1115,25 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager_ByteArrayResultCa
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (object, method))?;
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(
+                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                        crate::System::IntPtr,
+                    ), (), (), 2usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (object, method))? };
         Ok(__cordl_object.into())
     }
     pub fn _ctor(
@@ -958,24 +1141,27 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager_ByteArrayResultCa
         object: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
         method: crate::System::IntPtr,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        crate::System::IntPtr,
-                    ), quest_hook::libil2cpp::Void, 2usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            2usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            crate::System::IntPtr,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (object, method))? };
         Ok(__cordl_ret.into())
@@ -984,14 +1170,21 @@ impl crate::OculusStudios::GraphQL::Client::HttpRequestManager_ByteArrayResultCa
 #[cfg(
     feature = "cordl_class_OculusStudios+GraphQL+Client+HttpRequestManager+ByteArrayResultCallback"
 )]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::OculusStudios::GraphQL::Client::HttpRequestManager_ByteArrayResultCallback
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(
+    feature = "cordl_class_OculusStudios+GraphQL+Client+HttpRequestManager+ByteArrayResultCallback"
+)]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::OculusStudios::GraphQL::Client::HttpRequestManager_ByteArrayResultCallback
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+HttpRequestManager+GlobalConfig")]
@@ -1013,6 +1206,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "OculusStudios.GraphQL.Client";
     const CLASS_NAME: &'static str = "HttpRequestManager/GlobalConfig";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "OculusStudios.GraphQL.Client",
+                "HttpRequestManager/GlobalConfig",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "OculusStudios.GraphQL.Client", "HttpRequestManager/GlobalConfig"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -1041,6 +1250,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -1052,6 +1264,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -1094,11 +1309,11 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
     for crate::OculusStudios::GraphQL::Client::HttpRequestManager_GlobalConfig
 {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "OculusStudios+GraphQL+Client+HttpRequestManager+GlobalConfig")]
@@ -1121,6 +1336,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "OculusStudios.GraphQL.Client";
     const CLASS_NAME: &'static str = "HttpRequestManager/SessionConfig";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "OculusStudios.GraphQL.Client",
+                "HttpRequestManager/SessionConfig",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "OculusStudios.GraphQL.Client", "HttpRequestManager/SessionConfig"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -1149,6 +1380,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -1160,6 +1394,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -1202,11 +1439,11 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
     for crate::OculusStudios::GraphQL::Client::HttpRequestManager_SessionConfig
 {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "OculusStudios+GraphQL+Client+HttpRequestManager+SessionConfig")]
@@ -1238,6 +1475,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "OculusStudios.GraphQL.Client";
     const CLASS_NAME: &'static str = "HttpRequestManager/fastFallbackState";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "OculusStudios.GraphQL.Client",
+                "HttpRequestManager/fastFallbackState",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "OculusStudios.GraphQL.Client", "HttpRequestManager/fastFallbackState"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -1266,6 +1519,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -1277,6 +1533,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual

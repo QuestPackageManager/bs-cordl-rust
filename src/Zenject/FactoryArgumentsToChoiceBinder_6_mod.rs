@@ -47,14 +47,29 @@ unsafe impl<
     const NAMESPACE: &'static str = "Zenject";
     const CLASS_NAME: &'static str = "FactoryArgumentsToChoiceBinder`6";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find("Zenject", "FactoryArgumentsToChoiceBinder`6")
-                .unwrap()
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "Zenject", "FactoryArgumentsToChoiceBinder`6"
+                    )
+                })
                 .make_generic::<(TParam1, TParam2, TParam3, TParam4, TParam5, TContract)>()
-                .unwrap()
-                .unwrap()
+                .unwrap_or_else(|e| {
+                    panic!(
+                        "failed to instantiate generic class {}.{}: {e:?}",
+                        "Zenject", "FactoryArgumentsToChoiceBinder`6"
+                    )
+                })
+                .unwrap_or_else(|| {
+                    panic!(
+                        "generic class instantiation returned no class for {}.{}",
+                        "Zenject", "FactoryArgumentsToChoiceBinder`6"
+                    )
+                })
         })
     }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -174,8 +189,30 @@ impl<
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (bindContainer, bindInfo, factoryBindInfo))?;
+        let __cordl_ctor = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(
+                        quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
+                        quest_hook::libil2cpp::Gc<crate::Zenject::BindInfo>,
+                        quest_hook::libil2cpp::Gc<crate::Zenject::FactoryBindInfo>,
+                    ), (), (), 3usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
+        let _cordl_ctor_ret: () = unsafe {
+            __cordl_ctor.invoke_unchecked(
+                &mut *__cordl_object,
+                (bindContainer, bindInfo, factoryBindInfo),
+            )?
+        };
         Ok(__cordl_object.into())
     }
     pub fn WithFactoryArgumentsExplicit(
@@ -221,34 +258,37 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::Gc<
-                        crate::System::Collections::Generic::IEnumerable_1<
-                            crate::Zenject::TypeValuePair,
-                        >,
-                    >), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::FactoryToChoiceBinder_6<
-                            TParam1,
-                            TParam2,
-                            TParam3,
-                            TParam4,
-                            TParam5,
-                            TContract,
-                        >,
-                    >, 1usize>("WithFactoryArgumentsExplicit")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WithFactoryArgumentsExplicit",
-                            1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(quest_hook::libil2cpp::Gc<
+                            crate::System::Collections::Generic::IEnumerable_1<
+                                crate::Zenject::TypeValuePair,
+                            >,
+                        >), (), quest_hook::libil2cpp::Gc<
+                            crate::Zenject::FactoryToChoiceBinder_6<
+                                TParam1,
+                                TParam2,
+                                TParam3,
+                                TParam4,
+                                TParam5,
+                                TContract,
+                            >,
+                        >, 1usize>("WithFactoryArgumentsExplicit")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WithFactoryArgumentsExplicit",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Zenject::FactoryToChoiceBinder_6<
                 TParam1,
@@ -306,34 +346,37 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::Gc<
-                        quest_hook::libil2cpp::Il2CppArray<
-                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        >,
-                    >), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::FactoryToChoiceBinder_6<
-                            TParam1,
-                            TParam2,
-                            TParam3,
-                            TParam4,
-                            TParam5,
-                            TContract,
-                        >,
-                    >, 1usize>("WithFactoryArguments")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WithFactoryArguments",
-                            1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(quest_hook::libil2cpp::Gc<
+                            quest_hook::libil2cpp::Il2CppArray<
+                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
+                            >,
+                        >), (), quest_hook::libil2cpp::Gc<
+                            crate::Zenject::FactoryToChoiceBinder_6<
+                                TParam1,
+                                TParam2,
+                                TParam3,
+                                TParam4,
+                                TParam5,
+                                TContract,
+                            >,
+                        >, 1usize>("WithFactoryArguments")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WithFactoryArguments",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Zenject::FactoryToChoiceBinder_6<
                 TParam1,
@@ -390,30 +433,46 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(T), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::FactoryToChoiceBinder_6<
-                            TParam1,
-                            TParam2,
-                            TParam3,
-                            TParam4,
-                            TParam5,
-                            TContract,
-                        >,
-                    >, 1usize>("WithFactoryArguments")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, (T))>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(T), (T), quest_hook::libil2cpp::Gc<
+                            crate::Zenject::FactoryToChoiceBinder_6<
+                                TParam1,
+                                TParam2,
+                                TParam3,
+                                TParam4,
+                                TParam5,
+                                TContract,
+                            >,
+                        >, 1usize>("WithFactoryArguments")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WithFactoryArguments",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WithFactoryArguments",
-                            1usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "WithFactoryArguments"
                         )
                     })
-            });
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "WithFactoryArguments"
+                        )
+                    })
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Zenject::FactoryToChoiceBinder_6<
                 TParam1,
@@ -474,30 +533,52 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(TFactoryParam1, TFactoryParam2), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::FactoryToChoiceBinder_6<
-                            TParam1,
-                            TParam2,
-                            TParam3,
-                            TParam4,
-                            TParam5,
-                            TContract,
-                        >,
-                    >, 2usize>("WithFactoryArguments")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WithFactoryArguments",
-                            2usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TFactoryParam1, TFactoryParam2)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (TFactoryParam1, TFactoryParam2),
+                            (TFactoryParam1, TFactoryParam2),
+                            quest_hook::libil2cpp::Gc<
+                                crate::Zenject::FactoryToChoiceBinder_6<
+                                    TParam1,
+                                    TParam2,
+                                    TParam3,
+                                    TParam4,
+                                    TParam5,
+                                    TContract,
+                                >,
+                            >,
+                            2usize,
+                        >("WithFactoryArguments")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "WithFactoryArguments", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TFactoryParam1, TFactoryParam2)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "WithFactoryArguments"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "WithFactoryArguments"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Zenject::FactoryToChoiceBinder_6<
                 TParam1,
@@ -566,33 +647,54 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (TFactoryParam1, TFactoryParam2, TFactoryParam3),
-                        quest_hook::libil2cpp::Gc<
-                            crate::Zenject::FactoryToChoiceBinder_6<
-                                TParam1,
-                                TParam2,
-                                TParam3,
-                                TParam4,
-                                TParam5,
-                                TContract,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TFactoryParam1, TFactoryParam2, TFactoryParam3)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<
+                            (TFactoryParam1, TFactoryParam2, TFactoryParam3),
+                            (TFactoryParam1, TFactoryParam2, TFactoryParam3),
+                            quest_hook::libil2cpp::Gc<
+                                crate::Zenject::FactoryToChoiceBinder_6<
+                                    TParam1,
+                                    TParam2,
+                                    TParam3,
+                                    TParam4,
+                                    TParam5,
+                                    TContract,
+                                >,
                             >,
-                        >,
-                        3usize,
-                    >("WithFactoryArguments")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "WithFactoryArguments", 3usize
-                        )
-                    })
-            });
+                            3usize,
+                        >("WithFactoryArguments")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "WithFactoryArguments", 3usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<
+                            (TFactoryParam1, TFactoryParam2, TFactoryParam3),
+                        >()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "WithFactoryArguments"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "WithFactoryArguments"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Zenject::FactoryToChoiceBinder_6<
                 TParam1,
@@ -666,35 +768,69 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(
+                Self,
+                (
+                    TFactoryParam1,
+                    TFactoryParam2,
+                    TFactoryParam3,
+                    TFactoryParam4,
+                ),
+            )>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            TFactoryParam1,
+                            TFactoryParam2,
+                            TFactoryParam3,
+                            TFactoryParam4,
+                        ), (
+                            TFactoryParam1,
+                            TFactoryParam2,
+                            TFactoryParam3,
+                            TFactoryParam4,
+                        ), quest_hook::libil2cpp::Gc<
+                            crate::Zenject::FactoryToChoiceBinder_6<
+                                TParam1,
+                                TParam2,
+                                TParam3,
+                                TParam4,
+                                TParam5,
+                                TContract,
+                            >,
+                        >, 4usize>("WithFactoryArguments")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WithFactoryArguments",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(
                         TFactoryParam1,
                         TFactoryParam2,
                         TFactoryParam3,
                         TFactoryParam4,
-                    ), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::FactoryToChoiceBinder_6<
-                            TParam1,
-                            TParam2,
-                            TParam3,
-                            TParam4,
-                            TParam5,
-                            TContract,
-                        >,
-                    >, 4usize>("WithFactoryArguments")
+                    )>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WithFactoryArguments",
-                            4usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "WithFactoryArguments"
                         )
                     })
-            });
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "WithFactoryArguments"
+                        )
+                    })
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Zenject::FactoryToChoiceBinder_6<
                 TParam1,
@@ -773,36 +909,73 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(
+                Self,
+                (
+                    TFactoryParam1,
+                    TFactoryParam2,
+                    TFactoryParam3,
+                    TFactoryParam4,
+                    TFactoryParam5,
+                ),
+            )>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            TFactoryParam1,
+                            TFactoryParam2,
+                            TFactoryParam3,
+                            TFactoryParam4,
+                            TFactoryParam5,
+                        ), (
+                            TFactoryParam1,
+                            TFactoryParam2,
+                            TFactoryParam3,
+                            TFactoryParam4,
+                            TFactoryParam5,
+                        ), quest_hook::libil2cpp::Gc<
+                            crate::Zenject::FactoryToChoiceBinder_6<
+                                TParam1,
+                                TParam2,
+                                TParam3,
+                                TParam4,
+                                TParam5,
+                                TContract,
+                            >,
+                        >, 5usize>("WithFactoryArguments")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WithFactoryArguments",
+                                5usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(
                         TFactoryParam1,
                         TFactoryParam2,
                         TFactoryParam3,
                         TFactoryParam4,
                         TFactoryParam5,
-                    ), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::FactoryToChoiceBinder_6<
-                            TParam1,
-                            TParam2,
-                            TParam3,
-                            TParam4,
-                            TParam5,
-                            TContract,
-                        >,
-                    >, 5usize>("WithFactoryArguments")
+                    )>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WithFactoryArguments",
-                            5usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "WithFactoryArguments"
                         )
                     })
-            });
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "WithFactoryArguments"
+                        )
+                    })
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Zenject::FactoryToChoiceBinder_6<
                 TParam1,
@@ -888,37 +1061,77 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(
+                Self,
+                (
+                    TFactoryParam1,
+                    TFactoryParam2,
+                    TFactoryParam3,
+                    TFactoryParam4,
+                    TFactoryParam5,
+                    TFactoryParam6,
+                ),
+            )>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            TFactoryParam1,
+                            TFactoryParam2,
+                            TFactoryParam3,
+                            TFactoryParam4,
+                            TFactoryParam5,
+                            TFactoryParam6,
+                        ), (
+                            TFactoryParam1,
+                            TFactoryParam2,
+                            TFactoryParam3,
+                            TFactoryParam4,
+                            TFactoryParam5,
+                            TFactoryParam6,
+                        ), quest_hook::libil2cpp::Gc<
+                            crate::Zenject::FactoryToChoiceBinder_6<
+                                TParam1,
+                                TParam2,
+                                TParam3,
+                                TParam4,
+                                TParam5,
+                                TContract,
+                            >,
+                        >, 6usize>("WithFactoryArguments")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WithFactoryArguments",
+                                6usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(
                         TFactoryParam1,
                         TFactoryParam2,
                         TFactoryParam3,
                         TFactoryParam4,
                         TFactoryParam5,
                         TFactoryParam6,
-                    ), quest_hook::libil2cpp::Gc<
-                        crate::Zenject::FactoryToChoiceBinder_6<
-                            TParam1,
-                            TParam2,
-                            TParam3,
-                            TParam4,
-                            TParam5,
-                            TContract,
-                        >,
-                    >, 6usize>("WithFactoryArguments")
+                    )>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WithFactoryArguments",
-                            6usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "WithFactoryArguments"
                         )
                     })
-            });
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "WithFactoryArguments"
+                        )
+                    })
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::Zenject::FactoryToChoiceBinder_6<
                 TParam1,
@@ -966,25 +1179,28 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
-                        quest_hook::libil2cpp::Gc<crate::Zenject::BindInfo>,
-                        quest_hook::libil2cpp::Gc<crate::Zenject::FactoryBindInfo>,
-                    ), quest_hook::libil2cpp::Void, 3usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            3usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
+                            quest_hook::libil2cpp::Gc<crate::Zenject::BindInfo>,
+                            quest_hook::libil2cpp::Gc<crate::Zenject::FactoryBindInfo>,
+                        ), (), quest_hook::libil2cpp::Void, 3usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(self, (bindContainer, bindInfo, factoryBindInfo))?
         };
@@ -999,7 +1215,7 @@ impl<
         TParam4: quest_hook::libil2cpp::Type,
         TParam5: quest_hook::libil2cpp::Type,
         TContract: quest_hook::libil2cpp::Type,
-    > quest_hook::libil2cpp::ObjectType
+    > AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::Zenject::FactoryArgumentsToChoiceBinder_6<
         TParam1,
         TParam2,
@@ -1009,10 +1225,29 @@ impl<
         TContract,
     >
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Zenject+FactoryArgumentsToChoiceBinder_6")]
+impl<
+        TParam1: quest_hook::libil2cpp::Type,
+        TParam2: quest_hook::libil2cpp::Type,
+        TParam3: quest_hook::libil2cpp::Type,
+        TParam4: quest_hook::libil2cpp::Type,
+        TParam5: quest_hook::libil2cpp::Type,
+        TContract: quest_hook::libil2cpp::Type,
+    > AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Zenject::FactoryArgumentsToChoiceBinder_6<
+        TParam1,
+        TParam2,
+        TParam3,
+        TParam4,
+        TParam5,
+        TContract,
+    >
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

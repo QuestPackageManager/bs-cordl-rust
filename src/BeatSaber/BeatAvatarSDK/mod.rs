@@ -7,6 +7,9 @@ pub use AvatarData_mod::*;
 // class AvatarMeshPartSO_mod; export all
 mod AvatarMeshPartSO_mod;
 pub use AvatarMeshPartSO_mod::*;
+// class AvatarOrigin_mod; export all
+mod AvatarOrigin_mod;
+pub use AvatarOrigin_mod::*;
 // class AvatarPartCollection_1_mod; export all
 mod AvatarPartCollection_1_mod;
 pub use AvatarPartCollection_1_mod::*;

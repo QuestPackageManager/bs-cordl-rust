@@ -32,17 +32,32 @@ unsafe impl<
     const NAMESPACE: &'static str = "Zenject";
     const CLASS_NAME: &'static str = "SubContainerCreatorByNewPrefabMethod`3";
     fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
+        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
+            quest_hook::libil2cpp::GenericCache::new();
+        CLASS.get::<Self>(|| {
             quest_hook::libil2cpp::Il2CppClass::find(
                 "Zenject",
                 "SubContainerCreatorByNewPrefabMethod`3",
             )
-            .unwrap()
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "Zenject", "SubContainerCreatorByNewPrefabMethod`3"
+                )
+            })
             .make_generic::<(TParam1, TParam2, TParam3)>()
-            .unwrap()
-            .unwrap()
+            .unwrap_or_else(|e| {
+                panic!(
+                    "failed to instantiate generic class {}.{}: {e:?}",
+                    "Zenject", "SubContainerCreatorByNewPrefabMethod`3"
+                )
+            })
+            .unwrap_or_else(|| {
+                panic!(
+                    "generic class instantiation returned no class for {}.{}",
+                    "Zenject", "SubContainerCreatorByNewPrefabMethod`3"
+                )
+            })
         })
     }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
@@ -112,28 +127,17 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Collections::Generic::List_1<
-                                crate::Zenject::TypeValuePair,
-                            >,
-                        >,
-                        quest_hook::libil2cpp::Gc<crate::Zenject::GameObjectContext>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("AddInstallers")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AddInstallers",
-                            2usize
-                        )
-                    })
+        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
+        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
+        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
+            .find_method_by_vtable(__cordl_declaring_class, 5u16)
+            .unwrap_or_else(|| {
+                panic!(
+                    "no vtable method found for slot {} of {}",
+                    5u16, "AddInstallers"
+                )
             });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (args, context))? };
         Ok(__cordl_ret.into())
@@ -167,15 +171,43 @@ impl<
     {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object).invoke_void(
-            ".ctor",
-            (
-                container,
-                prefabProvider,
-                gameObjectBindInfo,
-                installerMethod,
-            ),
-        )?;
+        let __cordl_ctor = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(
+                        quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
+                        quest_hook::libil2cpp::Gc<crate::Zenject::IPrefabProvider>,
+                        quest_hook::libil2cpp::Gc<crate::Zenject::GameObjectCreationParameters>,
+                        quest_hook::libil2cpp::Gc<
+                            crate::System::Action_4<
+                                quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
+                                TParam1,
+                                TParam2,
+                                TParam3,
+                            >,
+                        >,
+                    ), (), (), 4usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
+        let _cordl_ctor_ret: () = unsafe {
+            __cordl_ctor.invoke_unchecked(
+                &mut *__cordl_object,
+                (
+                    container,
+                    prefabProvider,
+                    gameObjectBindInfo,
+                    installerMethod,
+                ),
+            )?
+        };
         Ok(__cordl_object.into())
     }
     pub fn _ctor(
@@ -206,33 +238,36 @@ impl<
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
-                        quest_hook::libil2cpp::Gc<crate::Zenject::IPrefabProvider>,
-                        quest_hook::libil2cpp::Gc<crate::Zenject::GameObjectCreationParameters>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Action_4<
-                                quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
-                                TParam1,
-                                TParam2,
-                                TParam3,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, ())>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(
+                            quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
+                            quest_hook::libil2cpp::Gc<crate::Zenject::IPrefabProvider>,
+                            quest_hook::libil2cpp::Gc<crate::Zenject::GameObjectCreationParameters>,
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::Action_4<
+                                    quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
+                                    TParam1,
+                                    TParam2,
+                                    TParam3,
+                                >,
                             >,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 4usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            4usize
-                        )
-                    })
-            });
+                        ), (), quest_hook::libil2cpp::Void, 4usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                4usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
                 self,
@@ -252,13 +287,22 @@ impl<
         TParam1: quest_hook::libil2cpp::Type,
         TParam2: quest_hook::libil2cpp::Type,
         TParam3: quest_hook::libil2cpp::Type,
-    > quest_hook::libil2cpp::ObjectType
+    > AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::Zenject::SubContainerCreatorByNewPrefabMethod_3<TParam1, TParam2, TParam3>
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Zenject+SubContainerCreatorByNewPrefabMethod_3")]
+impl<
+        TParam1: quest_hook::libil2cpp::Type,
+        TParam2: quest_hook::libil2cpp::Type,
+        TParam3: quest_hook::libil2cpp::Type,
+    > AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Zenject::SubContainerCreatorByNewPrefabMethod_3<TParam1, TParam2, TParam3>
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

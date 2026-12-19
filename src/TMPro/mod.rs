@@ -133,6 +133,9 @@ pub use Mesh_Extents_mod::*;
 // class MultipleSubstitutionRecord_mod; export all
 mod MultipleSubstitutionRecord_mod;
 pub use MultipleSubstitutionRecord_mod::*;
+// class ObjectUtilsBridge_mod; export all
+mod ObjectUtilsBridge_mod;
+pub use ObjectUtilsBridge_mod::*;
 // class RichTextTagAttribute_mod; export all
 mod RichTextTagAttribute_mod;
 pub use RichTextTagAttribute_mod::*;

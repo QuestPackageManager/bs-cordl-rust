@@ -12,6 +12,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Unity.Collections.LowLevel.Unsafe";
     const CLASS_NAME: &'static str = "UnsafeTextExtensions";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "Unity.Collections.LowLevel.Unsafe",
+                "UnsafeTextExtensions",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "Unity.Collections.LowLevel.Unsafe", "UnsafeTextExtensions"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -50,25 +66,28 @@ impl crate::Unity::Collections::LowLevel::Unsafe::UnsafeTextExtensions {
             crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<u8>,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::ByRefMut<
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
-                    >), quest_hook::libil2cpp::ByRefMut<
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<u8>,
-                    >, 1usize>("AsUnsafeListOfBytes")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AsUnsafeListOfBytes",
-                            1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::ByRefMut<
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
+                        >), (), quest_hook::libil2cpp::ByRefMut<
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<u8>,
+                        >, 1usize>("AsUnsafeListOfBytes")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "AsUnsafeListOfBytes",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::ByRefMut<
             crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<u8>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (text))? };
@@ -78,37 +97,48 @@ impl crate::Unity::Collections::LowLevel::Unsafe::UnsafeTextExtensions {
         text: crate::Unity::Collections::LowLevel::Unsafe::UnsafeText,
     ) -> quest_hook::libil2cpp::Result<crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<u8>>
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::LowLevel::Unsafe::UnsafeText),
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<u8>,
-                        1usize,
-                    >("AsUnsafeListOfBytesRO")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "AsUnsafeListOfBytesRO", 1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::LowLevel::Unsafe::UnsafeText),
+                            (),
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<
+                                u8,
+                            >,
+                            1usize,
+                        >("AsUnsafeListOfBytesRO")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "AsUnsafeListOfBytesRO", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1<u8> =
             unsafe { cordl_method_info.invoke_unchecked((), (text))? };
         Ok(__cordl_ret.into())
     }
 }
 #[cfg(feature = "cordl_class_Unity+Collections+LowLevel+Unsafe+UnsafeTextExtensions")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::Unity::Collections::LowLevel::Unsafe::UnsafeTextExtensions
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Unity+Collections+LowLevel+Unsafe+UnsafeTextExtensions")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Unity::Collections::LowLevel::Unsafe::UnsafeTextExtensions
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

@@ -10,6 +10,22 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::InputSystem::Uti
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "UnityEngine.InputSystem.Utilities";
     const CLASS_NAME: &'static str = "Observable";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.InputSystem.Utilities",
+                "Observable",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.InputSystem.Utilities", "Observable"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -48,26 +64,39 @@ impl crate::UnityEngine::InputSystem::Utilities::Observable {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TValue>>,
-                        quest_hook::libil2cpp::Gc<crate::System::Action_1<TValue>>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::IDisposable>, 2usize>(
-                        "Call"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, (TValue))>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TValue>>,
+                            quest_hook::libil2cpp::Gc<crate::System::Action_1<TValue>>,
+                        ), (TValue), quest_hook::libil2cpp::Gc<crate::System::IDisposable>, 2usize>(
                             "Call",
-                            2usize
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Call",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(TValue)>()
+                    .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Call")
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "Call"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::IDisposable> =
             unsafe { cordl_method_info.invoke_unchecked((), (source, action))? };
         Ok(__cordl_ret.into())
@@ -81,26 +110,39 @@ impl crate::UnityEngine::InputSystem::Utilities::Observable {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TValue>>,
-                        quest_hook::libil2cpp::Gc<crate::System::Action_1<TValue>>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::IDisposable>, 2usize>(
-                        "CallOnce"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, (TValue))>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TValue>>,
+                            quest_hook::libil2cpp::Gc<crate::System::Action_1<TValue>>,
+                        ), (TValue), quest_hook::libil2cpp::Gc<crate::System::IDisposable>, 2usize>(
                             "CallOnce",
-                            2usize
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "CallOnce",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(TValue)>()
+                    .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "CallOnce")
+                    })
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "CallOnce"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::IDisposable> =
             unsafe { cordl_method_info.invoke_unchecked((), (source, action))? };
         Ok(__cordl_ret.into())
@@ -119,29 +161,45 @@ impl crate::UnityEngine::InputSystem::Utilities::Observable {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(quest_hook::libil2cpp::Gc<
-                        crate::System::IObservable_1<
-                            crate::UnityEngine::InputSystem::LowLevel::InputEventPtr,
-                        >,
-                    >), quest_hook::libil2cpp::Gc<
-                        crate::System::IObservable_1<
-                            crate::UnityEngine::InputSystem::LowLevel::InputEventPtr,
-                        >,
-                    >, 1usize>("ForDevice")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, (TDevice))>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::Gc<
+                            crate::System::IObservable_1<
+                                crate::UnityEngine::InputSystem::LowLevel::InputEventPtr,
+                            >,
+                        >), (TDevice), quest_hook::libil2cpp::Gc<
+                            crate::System::IObservable_1<
+                                crate::UnityEngine::InputSystem::LowLevel::InputEventPtr,
+                            >,
+                        >, 1usize>("ForDevice")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ForDevice",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(TDevice)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ForDevice",
-                            1usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "ForDevice"
                         )
                     })
-            });
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "ForDevice"
+                        )
+                    })
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::IObservable_1<crate::UnityEngine::InputSystem::LowLevel::InputEventPtr>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (source))? };
@@ -157,32 +215,35 @@ impl crate::UnityEngine::InputSystem::Utilities::Observable {
             crate::System::IObservable_1<crate::UnityEngine::InputSystem::LowLevel::InputEventPtr>,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::IObservable_1<
+                                    crate::UnityEngine::InputSystem::LowLevel::InputEventPtr,
+                                >,
+                            >,
+                            quest_hook::libil2cpp::Gc<crate::UnityEngine::InputSystem::InputDevice>,
+                        ), (), quest_hook::libil2cpp::Gc<
                             crate::System::IObservable_1<
                                 crate::UnityEngine::InputSystem::LowLevel::InputEventPtr,
                             >,
-                        >,
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::InputSystem::InputDevice>,
-                    ), quest_hook::libil2cpp::Gc<
-                        crate::System::IObservable_1<
-                            crate::UnityEngine::InputSystem::LowLevel::InputEventPtr,
-                        >,
-                    >, 2usize>("ForDevice")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ForDevice",
-                            2usize
-                        )
-                    })
-            });
+                        >, 2usize>("ForDevice")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "ForDevice",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::IObservable_1<crate::UnityEngine::InputSystem::LowLevel::InputEventPtr>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (source, device))? };
@@ -202,26 +263,51 @@ impl crate::UnityEngine::InputSystem::Utilities::Observable {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TSource>>,
-                        quest_hook::libil2cpp::Gc<crate::System::Func_2<TSource, TResult>>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TResult>>, 2usize>(
-                        "Select",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Select",
-                            2usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TSource, TResult)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::IObservable_1<TSource>,
+                                >,
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::Func_2<TSource, TResult>,
+                                >,
+                            ),
+                            (TSource, TResult),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::IObservable_1<TResult>,
+                            >,
+                            2usize,
+                        >("Select")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Select",
+                                2usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TSource, TResult)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Select"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Select"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TResult>> =
             unsafe { cordl_method_info.invoke_unchecked((), (source, filter))? };
         Ok(__cordl_ret.into())
@@ -247,33 +333,57 @@ impl crate::UnityEngine::InputSystem::Utilities::Observable {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TSource>>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Func_2<
-                                TSource,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TSource, TResult)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
                                 quest_hook::libil2cpp::Gc<
-                                    crate::System::Collections::Generic::IEnumerable_1<TResult>,
+                                    crate::System::IObservable_1<TSource>,
                                 >,
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::Func_2<
+                                        TSource,
+                                        quest_hook::libil2cpp::Gc<
+                                            crate::System::Collections::Generic::IEnumerable_1<TResult>,
+                                        >,
+                                    >,
+                                >,
+                            ),
+                            (TSource, TResult),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::IObservable_1<TResult>,
                             >,
-                        >,
-                    ), quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TResult>>, 2usize>(
-                        "SelectMany",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "SelectMany",
-                            2usize
-                        )
-                    })
-            });
+                            2usize,
+                        >("SelectMany")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "SelectMany", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TSource, TResult)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "SelectMany"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "SelectMany"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TResult>> =
             unsafe { cordl_method_info.invoke_unchecked((), (source, filter))? };
         Ok(__cordl_ret.into())
@@ -289,26 +399,49 @@ impl crate::UnityEngine::InputSystem::Utilities::Observable {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TValue>>,
-                        i32,
-                    ), quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TValue>>, 2usize>(
-                        "Take",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Take",
-                            2usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TValue)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::IObservable_1<TValue>,
+                                >,
+                                i32,
+                            ),
+                            (TValue),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::IObservable_1<TValue>,
+                            >,
+                            2usize,
+                        >("Take")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Take",
+                                2usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TValue)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Take"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Take"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TValue>> =
             unsafe { cordl_method_info.invoke_unchecked((), (source, count))? };
         Ok(__cordl_ret.into())
@@ -324,37 +457,69 @@ impl crate::UnityEngine::InputSystem::Utilities::Observable {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TValue>>,
-                        quest_hook::libil2cpp::Gc<crate::System::Func_2<TValue, bool>>,
-                    ), quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TValue>>, 2usize>(
-                        "Where",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Where",
-                            2usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TValue)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::IObservable_1<TValue>,
+                                >,
+                                quest_hook::libil2cpp::Gc<
+                                    crate::System::Func_2<TValue, bool>,
+                                >,
+                            ),
+                            (TValue),
+                            quest_hook::libil2cpp::Gc<
+                                crate::System::IObservable_1<TValue>,
+                            >,
+                            2usize,
+                        >("Where")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Where",
+                                2usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TValue)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Where"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Where"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::IObservable_1<TValue>> =
             unsafe { cordl_method_info.invoke_unchecked((), (source, predicate))? };
         Ok(__cordl_ret.into())
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+Utilities+Observable")]
-impl quest_hook::libil2cpp::ObjectType for crate::UnityEngine::InputSystem::Utilities::Observable {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::UnityEngine::InputSystem::Utilities::Observable
+{
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_UnityEngine+InputSystem+Utilities+Observable")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::UnityEngine::InputSystem::Utilities::Observable
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

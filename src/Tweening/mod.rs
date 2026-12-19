@@ -4,12 +4,6 @@ pub use ColorTween_mod::*;
 // class FloatTween_mod; export all
 mod FloatTween_mod;
 pub use FloatTween_mod::*;
-// class FrameParityExtensions_mod; export all
-mod FrameParityExtensions_mod;
-pub use FrameParityExtensions_mod::*;
-// class FrameParity_mod; export all
-mod FrameParity_mod;
-pub use FrameParity_mod::*;
 // class IntTween_mod; export all
 mod IntTween_mod;
 pub use IntTween_mod::*;

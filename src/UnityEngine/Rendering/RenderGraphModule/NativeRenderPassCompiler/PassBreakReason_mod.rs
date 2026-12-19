@@ -10,16 +10,22 @@
 #[repr(i32)]
 pub enum PassBreakReason {
     #[cfg_attr(feature = "derive_Default", default)]
-    AttachmentLimitReached = 5i32,
-    Count = 10i32,
-    DifferentDepthTextures = 4i32,
-    EndOfGraph = 7i32,
-    FRStateMismatch = 8i32,
-    Merged = 9i32,
+    AttachmentLimitReached = 6i32,
+    Count = 16i32,
+    DifferentDepthTextures = 5i32,
+    DifferentShadingRateImages = 10i32,
+    DifferentShadingRateStates = 11i32,
+    EndOfGraph = 8i32,
+    ExtendedFeatureFlagsIncompatible = 13i32,
+    FRStateMismatch = 9i32,
+    Merged = 15i32,
+    MultisampledShaderResolveMustBeLastPass = 12i32,
     NextPassReadsTexture = 2i32,
-    NonRasterPass = 3i32,
+    NextPassTargetsTexture = 3i32,
+    NonRasterPass = 4i32,
     NotOptimized = 0i32,
-    SubPassLimitReached = 6i32,
+    PassMergingDisabled = 14i32,
+    SubPassLimitReached = 7i32,
     TargetSizeMismatch = 1i32,
 }
 #[cfg(
@@ -33,6 +39,23 @@ unsafe impl quest_hook::libil2cpp::Type
     const NAMESPACE: &'static str =
         "UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler";
     const CLASS_NAME: &'static str = "PassBreakReason";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler",
+                "PassBreakReason",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler",
+                    "PassBreakReason"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -63,6 +86,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -76,6 +102,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual

@@ -12,6 +12,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "Unity.Collections";
     const CLASS_NAME: &'static str = "NativeParallelHashMapExtensions";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "Unity.Collections",
+                "NativeParallelHashMapExtensions",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "Unity.Collections", "NativeParallelHashMapExtensions"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -55,33 +71,43 @@ impl crate::Unity::Collections::NativeParallelHashMapExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            crate::Unity::Collections::NativeParallelMultiHashMap_2<
-                                TKey,
-                                TValue,
-                            >,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, (TKey, TValue))>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Collections::NativeParallelMultiHashMap_2<TKey, TValue>,
                             crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                        ),
-                        crate::System::ValueTuple_2<
+                        ), (TKey, TValue), crate::System::ValueTuple_2<
                             crate::Unity::Collections::NativeArray_1<TKey>,
                             i32,
-                        >,
-                        2usize,
-                    >("GetUniqueKeyArray")
+                        >, 2usize>("GetUniqueKeyArray")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "GetUniqueKeyArray",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(TKey, TValue)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetUniqueKeyArray", 2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "GetUniqueKeyArray"
                         )
                     })
-            });
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "GetUniqueKeyArray"
+                        )
+                    })
+            })
+        };
         let __cordl_ret: crate::System::ValueTuple_2<
             crate::Unity::Collections::NativeArray_1<TKey>,
             i32,
@@ -105,33 +131,52 @@ impl crate::Unity::Collections::NativeParallelHashMapExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
-            .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (
-                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelMultiHashMap_2<
-                                TKey,
-                                TValue,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TKey, TValue)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelMultiHashMap_2<
+                                    TKey,
+                                    TValue,
+                                >,
+                                crate::Unity::Collections::AllocatorManager_AllocatorHandle,
+                            ),
+                            (TKey, TValue),
+                            crate::System::ValueTuple_2<
+                                crate::Unity::Collections::NativeArray_1<TKey>,
+                                i32,
                             >,
-                            crate::Unity::Collections::AllocatorManager_AllocatorHandle,
-                        ),
-                        crate::System::ValueTuple_2<
-                            crate::Unity::Collections::NativeArray_1<TKey>,
-                            i32,
-                        >,
-                        2usize,
-                    >("GetUniqueKeyArray")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetUniqueKeyArray", 2usize
-                        )
-                    })
-            });
+                            2usize,
+                        >("GetUniqueKeyArray")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetUniqueKeyArray", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TKey, TValue)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "GetUniqueKeyArray"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "GetUniqueKeyArray"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::System::ValueTuple_2<
             crate::Unity::Collections::NativeArray_1<TKey>,
             i32,
@@ -151,27 +196,46 @@ impl crate::Unity::Collections::NativeParallelHashMapExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
-            .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::NativeParallelHashMap_2<
-                            TKey,
-                            TValue,
-                        >),
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashMapBucketData,
-                        1usize,
-                    >("GetUnsafeBucketData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetUnsafeBucketData", 1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TKey, TValue)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::NativeParallelHashMap_2<
+                                TKey,
+                                TValue,
+                            >),
+                            (TKey, TValue),
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashMapBucketData,
+                            1usize,
+                        >("GetUnsafeBucketData")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetUnsafeBucketData", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TKey, TValue)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "GetUnsafeBucketData"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "GetUnsafeBucketData"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashMapBucketData = unsafe {
             cordl_method_info.invoke_unchecked((), (container))?
         };
@@ -190,27 +254,46 @@ impl crate::Unity::Collections::NativeParallelHashMapExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = METHOD
-            .get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::NativeParallelMultiHashMap_2<
-                            TKey,
-                            TValue,
-                        >),
-                        crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashMapBucketData,
-                        1usize,
-                    >("GetUnsafeBucketData")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetUnsafeBucketData", 1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (TKey, TValue)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::NativeParallelMultiHashMap_2<
+                                TKey,
+                                TValue,
+                            >),
+                            (TKey, TValue),
+                            crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashMapBucketData,
+                            1usize,
+                        >("GetUnsafeBucketData")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetUnsafeBucketData", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(TKey, TValue)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "GetUnsafeBucketData"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "GetUnsafeBucketData"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::Unity::Collections::LowLevel::Unsafe::UnsafeParallelHashMapBucketData = unsafe {
             cordl_method_info.invoke_unchecked((), (container))?
         };
@@ -229,25 +312,40 @@ impl crate::Unity::Collections::NativeParallelHashMapExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::Unity::Collections::NativeParallelMultiHashMap_2<TKey, TValue>,
-                        TKey,
-                        TValue,
-                    ), quest_hook::libil2cpp::Void, 3usize>("Remove")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, (TKey, TValue))>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            crate::Unity::Collections::NativeParallelMultiHashMap_2<TKey, TValue>,
+                            TKey,
+                            TValue,
+                        ), (TKey, TValue), quest_hook::libil2cpp::Void, 3usize>(
+                            "Remove"
+                        )
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "Remove",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(TKey, TValue)>()
                     .unwrap_or_else(|e| {
+                        panic!("failed to instantiate generic method {}: {e:?}", "Remove")
+                    })
+                    .unwrap_or_else(|| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Remove",
-                            3usize
+                            "generic method instantiation returned no method for {}",
+                            "Remove"
                         )
                     })
-            });
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked((), (container, key, value))? };
         Ok(__cordl_ret.into())
@@ -260,36 +358,59 @@ impl crate::Unity::Collections::NativeParallelHashMapExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (crate::Unity::Collections::NativeArray_1<T>),
-                        i32,
-                        1usize,
-                    >("Unique")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Unique",
-                            1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (crate::Unity::Collections::NativeArray_1<T>),
+                            (T),
+                            i32,
+                            1usize,
+                        >("Unique")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(), "Unique",
+                                1usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}", "Unique"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "Unique"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (array))? };
         Ok(__cordl_ret.into())
     }
 }
 #[cfg(feature = "cordl_class_Unity+Collections+NativeParallelHashMapExtensions")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::Unity::Collections::NativeParallelHashMapExtensions
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_Unity+Collections+NativeParallelHashMapExtensions")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::Unity::Collections::NativeParallelHashMapExtensions
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

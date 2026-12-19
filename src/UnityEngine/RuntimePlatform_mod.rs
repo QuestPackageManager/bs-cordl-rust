@@ -19,6 +19,8 @@ pub enum RuntimePlatform {
     GameCoreXboxOne = 37i32,
     GameCoreXboxSeries = 36i32,
     IPhonePlayer = 8i32,
+    KeplerArm64 = 52i32,
+    KeplerX64 = 53i32,
     LinuxEditor = 16i32,
     LinuxHeadlessSimulation = 35i32,
     LinuxPlayer = 13i32,
@@ -42,10 +44,10 @@ pub enum RuntimePlatform {
     QNXArm64 = 47i32,
     QNXX64 = 48i32,
     QNXX86 = 49i32,
-    ReservedCFE = 51i32,
     SamsungTVPlayer = 28i32,
     Stadia = 34i32,
     Switch = 32i32,
+    Switch2 = 51i32,
     TizenPlayer = 23i32,
     VisionOS = 50i32,
     WP8Player = 21i32,
@@ -65,6 +67,16 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::RuntimePlatform 
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine";
     const CLASS_NAME: &'static str = "RuntimePlatform";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("UnityEngine", "RuntimePlatform")
+                .unwrap_or_else(|| {
+                    panic!("Class {}.{} not found", "UnityEngine", "RuntimePlatform")
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -91,6 +103,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::UnityEngine::RuntimePlatf
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -100,6 +115,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::UnityEngine::RuntimePlat
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual

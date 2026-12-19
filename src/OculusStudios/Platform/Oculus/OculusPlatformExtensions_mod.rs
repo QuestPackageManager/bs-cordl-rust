@@ -12,6 +12,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "OculusStudios.Platform.Oculus";
     const CLASS_NAME: &'static str = "OculusPlatformExtensions";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "OculusStudios.Platform.Oculus",
+                "OculusPlatformExtensions",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "OculusStudios.Platform.Oculus", "OculusPlatformExtensions"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -48,26 +64,32 @@ impl crate::OculusStudios::Platform::Oculus::OculusPlatformExtensions {
             quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Message>,
         >,
     > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Request>),
-                        crate::System::Runtime::CompilerServices::TaskAwaiter_1<
-                            quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Message>,
-                        >,
-                        1usize,
-                    >("GetAwaiter")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetAwaiter", 1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::Oculus::Platform::Request,
+                            >),
+                            (),
+                            crate::System::Runtime::CompilerServices::TaskAwaiter_1<
+                                quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Message>,
+                            >,
+                            1usize,
+                        >("GetAwaiter")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetAwaiter", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: crate::System::Runtime::CompilerServices::TaskAwaiter_1<
             quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Message>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (oculusRequest))? };
@@ -85,30 +107,49 @@ impl crate::OculusStudios::Platform::Oculus::OculusPlatformExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::Oculus::Platform::Request_1<T>,
-                        >),
-                        crate::System::Runtime::CompilerServices::TaskAwaiter_1<
-                            quest_hook::libil2cpp::Gc<
-                                crate::Oculus::Platform::Message_1<T>,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD
+                .get::<
+                    (Self, (T)),
+                >(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (quest_hook::libil2cpp::Gc<
+                                crate::Oculus::Platform::Request_1<T>,
+                            >),
+                            (T),
+                            crate::System::Runtime::CompilerServices::TaskAwaiter_1<
+                                quest_hook::libil2cpp::Gc<
+                                    crate::Oculus::Platform::Message_1<T>,
+                                >,
                             >,
-                        >,
-                        1usize,
-                    >("GetAwaiter")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetAwaiter", 1usize
-                        )
-                    })
-            });
+                            1usize,
+                        >("GetAwaiter")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "GetAwaiter", 1usize
+                            )
+                        });
+                    __cordl_base_method
+                        .make_generic::<(T)>()
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "failed to instantiate generic method {}: {e:?}",
+                                "GetAwaiter"
+                            )
+                        })
+                        .unwrap_or_else(|| {
+                            panic!(
+                                "generic method instantiation returned no method for {}",
+                                "GetAwaiter"
+                            )
+                        })
+                })
+        };
         let __cordl_ret: crate::System::Runtime::CompilerServices::TaskAwaiter_1<
             quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Message_1<T>>,
         > = unsafe { cordl_method_info.invoke_unchecked((), (oculusRequest))? };
@@ -129,28 +170,44 @@ impl crate::OculusStudios::Platform::Oculus::OculusPlatformExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Request_1<T>>,
-                        crate::System::Threading::CancellationToken,
-                    ), quest_hook::libil2cpp::Gc<
-                        crate::System::Threading::Tasks::Task_1<
-                            quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Message_1<T>>,
-                        >,
-                    >, 2usize>("WaitAsync")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, (T))>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Request_1<T>>,
+                            crate::System::Threading::CancellationToken,
+                        ), (T), quest_hook::libil2cpp::Gc<
+                            crate::System::Threading::Tasks::Task_1<
+                                quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Message_1<T>>,
+                            >,
+                        >, 2usize>("WaitAsync")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WaitAsync",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WaitAsync",
-                            2usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "WaitAsync"
                         )
                     })
-            });
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "WaitAsync"
+                        )
+                    })
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Threading::Tasks::Task_1<
                 quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Message_1<T>>,
@@ -174,29 +231,45 @@ impl crate::OculusStudios::Platform::Oculus::OculusPlatformExtensions {
             + quest_hook::libil2cpp::Argument
             + quest_hook::libil2cpp::Returned,
     {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Request_1<T>>,
-                        crate::System::TimeSpan,
-                        crate::System::Threading::CancellationToken,
-                    ), quest_hook::libil2cpp::Gc<
-                        crate::System::Threading::Tasks::Task_1<
-                            quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Message_1<T>>,
-                        >,
-                    >, 3usize>("WaitWithTimeoutAsync")
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
+                quest_hook::libil2cpp::GenericCache::new();
+            METHOD.get::<(Self, (T))>(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Request_1<T>>,
+                            crate::System::TimeSpan,
+                            crate::System::Threading::CancellationToken,
+                        ), (T), quest_hook::libil2cpp::Gc<
+                            crate::System::Threading::Tasks::Task_1<
+                                quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Message_1<T>>,
+                            >,
+                        >, 3usize>("WaitWithTimeoutAsync")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "WaitWithTimeoutAsync",
+                                3usize
+                            )
+                        });
+                __cordl_base_method
+                    .make_generic::<(T)>()
                     .unwrap_or_else(|e| {
                         panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "WaitWithTimeoutAsync",
-                            3usize
+                            "failed to instantiate generic method {}: {e:?}",
+                            "WaitWithTimeoutAsync"
                         )
                     })
-            });
+                    .unwrap_or_else(|| {
+                        panic!(
+                            "generic method instantiation returned no method for {}",
+                            "WaitWithTimeoutAsync"
+                        )
+                    })
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Gc<
             crate::System::Threading::Tasks::Task_1<
                 quest_hook::libil2cpp::Gc<crate::Oculus::Platform::Message_1<T>>,
@@ -208,13 +281,18 @@ impl crate::OculusStudios::Platform::Oculus::OculusPlatformExtensions {
     }
 }
 #[cfg(feature = "cordl_class_OculusStudios+Platform+Oculus+OculusPlatformExtensions")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::OculusStudios::Platform::Oculus::OculusPlatformExtensions
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_OculusStudios+Platform+Oculus+OculusPlatformExtensions")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::OculusStudios::Platform::Oculus::OculusPlatformExtensions
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

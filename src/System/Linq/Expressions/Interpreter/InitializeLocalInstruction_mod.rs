@@ -12,6 +12,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "System.Linq.Expressions.Interpreter";
     const CLASS_NAME: &'static str = "InitializeLocalInstruction";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "System.Linq.Expressions.Interpreter",
+                "InitializeLocalInstruction",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "System.Linq.Expressions.Interpreter", "InitializeLocalInstruction"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -44,64 +60,94 @@ impl std::ops::DerefMut
 #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction")]
 impl crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction {
     #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+ImmutableBox")]
-    pub type ImmutableBox = crate::GlobalNamespace::InitializeLocalInstruction_ImmutableBox;
+    pub type ImmutableBox =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_ImmutableBox;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+ImmutableRefBox"
     )]
-    pub type ImmutableRefBox = crate::GlobalNamespace::InitializeLocalInstruction_ImmutableRefBox;
+    pub type ImmutableRefBox =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_ImmutableRefBox;
     #[cfg(
         feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+ImmutableValue"
     )]
-    pub type ImmutableValue = crate::GlobalNamespace::InitializeLocalInstruction_ImmutableValue;
+    pub type ImmutableValue =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_ImmutableValue;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+MutableBox")]
-    pub type MutableBox = crate::GlobalNamespace::InitializeLocalInstruction_MutableBox;
+    pub type MutableBox =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_MutableBox;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+MutableValue")]
-    pub type MutableValue = crate::GlobalNamespace::InitializeLocalInstruction_MutableValue;
+    pub type MutableValue =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_MutableValue;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+Parameter")]
-    pub type Parameter = crate::GlobalNamespace::InitializeLocalInstruction_Parameter;
+    pub type Parameter =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_Parameter;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+ParameterBox")]
-    pub type ParameterBox = crate::GlobalNamespace::InitializeLocalInstruction_ParameterBox;
+    pub type ParameterBox =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_ParameterBox;
     #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+Reference")]
-    pub type Reference = crate::GlobalNamespace::InitializeLocalInstruction_Reference;
+    pub type Reference =
+        crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_Reference;
     pub fn New(index: i32) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
         let __cordl_object: &mut Self =
             <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (index))?;
+        let __cordl_ctor = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                <Self as quest_hook::libil2cpp::Type>::class()
+                    .find_method::<(i32), (), (), 1usize>(".ctor")
+                    .unwrap_or_else(|e| {
+                        panic!(
+                            "no matching constructor found for {}(...) Cause: {e:?}",
+                            <Self as quest_hook::libil2cpp::Type>::class()
+                        )
+                    })
+            })
+        };
+        let _cordl_ctor_ret: () =
+            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, (index))? };
         Ok(__cordl_object.into())
     }
     pub fn _ctor(
         &mut self,
         index: i32,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32), quest_hook::libil2cpp::Void, 1usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            1usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_method::<(i32), (), quest_hook::libil2cpp::Void, 1usize>(".ctor")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                ".ctor",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
             unsafe { cordl_method_info.invoke_unchecked(self, (index))? };
         Ok(__cordl_ret.into())
     }
 }
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+InitializeLocalInstruction")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+InitializeLocalInstruction")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

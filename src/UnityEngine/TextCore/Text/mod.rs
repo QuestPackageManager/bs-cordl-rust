@@ -94,9 +94,6 @@ pub use OTL_FeatureTag_mod::*;
 // class Offset_mod; export all
 mod Offset_mod;
 pub use Offset_mod::*;
-// class PageInfo_mod; export all
-mod PageInfo_mod;
-pub use PageInfo_mod::*;
 // class RenderedText_mod; export all
 mod RenderedText_mod;
 pub use RenderedText_mod::*;
@@ -127,6 +124,12 @@ pub use TextAsset_mod::*;
 // class TextBackingContainer_mod; export all
 mod TextBackingContainer_mod;
 pub use TextBackingContainer_mod::*;
+// class TextCacheEntryNodeExtensions_mod; export all
+mod TextCacheEntryNodeExtensions_mod;
+pub use TextCacheEntryNodeExtensions_mod::*;
+// class TextCacheEntry_mod; export all
+mod TextCacheEntry_mod;
+pub use TextCacheEntry_mod::*;
 // class TextColorGradient_mod; export all
 mod TextColorGradient_mod;
 pub use TextColorGradient_mod::*;
@@ -172,9 +175,6 @@ pub use TextHandle_mod::*;
 // class TextInfo_mod; export all
 mod TextInfo_mod;
 pub use TextInfo_mod::*;
-// class TextInputSource_mod; export all
-mod TextInputSource_mod;
-pub use TextInputSource_mod::*;
 // class TextLib_mod; export all
 mod TextLib_mod;
 pub use TextLib_mod::*;
@@ -217,18 +217,9 @@ pub use TextVertex_mod::*;
 // class TextWrappingMode_mod; export all
 mod TextWrappingMode_mod;
 pub use TextWrappingMode_mod::*;
-// class TextureMapping_mod; export all
-mod TextureMapping_mod;
-pub use TextureMapping_mod::*;
 // class UnicodeLineBreakingRules_mod; export all
 mod UnicodeLineBreakingRules_mod;
 pub use UnicodeLineBreakingRules_mod::*;
-// class VertexDataLayout_mod; export all
-mod VertexDataLayout_mod;
-pub use VertexDataLayout_mod::*;
-// class VertexSortingOrder_mod; export all
-mod VertexSortingOrder_mod;
-pub use VertexSortingOrder_mod::*;
 // class WordInfo_mod; export all
 mod WordInfo_mod;
 pub use WordInfo_mod::*;

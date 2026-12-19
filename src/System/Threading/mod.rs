@@ -10,6 +10,12 @@ pub use AsyncLocal_1_mod::*;
 // class AutoResetEvent_mod; export all
 mod AutoResetEvent_mod;
 pub use AutoResetEvent_mod::*;
+// class BarrierPostPhaseException_mod; export all
+mod BarrierPostPhaseException_mod;
+pub use BarrierPostPhaseException_mod::*;
+// class Barrier_mod; export all
+mod Barrier_mod;
+pub use Barrier_mod::*;
 // class CancellationCallbackCoreWorkArguments_mod; export all
 mod CancellationCallbackCoreWorkArguments_mod;
 pub use CancellationCallbackCoreWorkArguments_mod::*;

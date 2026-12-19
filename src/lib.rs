@@ -9,10 +9,8 @@
 #![allow(bad_style)]
 #![allow(clippy::module_name_repetitions)]
 #![allow(clippy::similar_names)]
-#![allow(clippy::case_sensitive_file_name)]
 #![allow(clippy::enum_variant_names)]
 #![allow(clippy::large_enum_variant)]
-
 // namespace AOT;
 pub mod AOT;
 // namespace AYellowpaper;
@@ -49,6 +47,8 @@ pub mod BeatmapSaveDataVersion2_6_0AndEarlier;
 pub mod BeatmapSaveDataVersion3;
 // namespace BeatmapSaveDataVersion4;
 pub mod BeatmapSaveDataVersion4;
+// namespace DataModels;
+pub mod DataModels;
 // namespace ENet;
 pub mod ENet;
 // namespace Environments;
@@ -69,22 +69,18 @@ pub mod Internal;
 pub mod IntervalTree;
 // namespace JetBrains;
 pub mod JetBrains;
-// namespace LIV;
-pub mod LIV;
-// namespace Libraries;
-pub mod Libraries;
 // namespace LiteNetLib;
 pub mod LiteNetLib;
 // namespace LufsMetering;
 pub mod LufsMetering;
 // namespace MS;
 pub mod MS;
+// namespace Main;
+pub mod Main;
 // namespace Meta;
 pub mod Meta;
 // namespace Microsoft;
 pub mod Microsoft;
-// namespace MidiParser;
-pub mod MidiParser;
 // namespace ModestTree;
 pub mod ModestTree;
 // namespace Mono;
@@ -107,8 +103,6 @@ pub mod OculusStudios;
 pub mod Org;
 // namespace Priority_Queue;
 pub mod Priority_Queue;
-// namespace SFB;
-pub mod SFB;
 // namespace StyledUITemplates;
 pub mod StyledUITemplates;
 // namespace System;
@@ -129,8 +123,6 @@ pub mod UnityEditor;
 pub mod UnityEngine;
 // namespace UnityEngineInternal;
 pub mod UnityEngineInternal;
-// namespace UnityOpus;
-pub mod UnityOpus;
 // namespace Utility;
 pub mod Utility;
 // namespace VRUIControls;

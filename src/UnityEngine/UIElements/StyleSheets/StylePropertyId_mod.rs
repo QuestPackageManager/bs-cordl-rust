@@ -12,6 +12,7 @@ pub enum StylePropertyId {
     AlignItems = 131073i32,
     AlignSelf = 131074i32,
     All = 262144i32,
+    AspectRatio = 131075i32,
     BackgroundColor = 458752i32,
     BackgroundImage = 458753i32,
     BackgroundPosition = 262145i32,
@@ -22,57 +23,58 @@ pub enum StylePropertyId {
     BorderBottomColor = 458758i32,
     BorderBottomLeftRadius = 458759i32,
     BorderBottomRightRadius = 458760i32,
-    BorderBottomWidth = 131075i32,
+    BorderBottomWidth = 131076i32,
     BorderColor = 262146i32,
     BorderLeftColor = 458761i32,
-    BorderLeftWidth = 131076i32,
+    BorderLeftWidth = 131077i32,
     BorderRadius = 262147i32,
     BorderRightColor = 458762i32,
-    BorderRightWidth = 131077i32,
+    BorderRightWidth = 131078i32,
     BorderTopColor = 458763i32,
     BorderTopLeftRadius = 458764i32,
     BorderTopRightRadius = 458765i32,
-    BorderTopWidth = 131078i32,
+    BorderTopWidth = 131079i32,
     BorderWidth = 262148i32,
-    Bottom = 131079i32,
+    Bottom = 131080i32,
     Color = 65536i32,
     Cursor = 196608i32,
     Custom = -1i32,
-    Display = 131080i32,
+    Display = 131081i32,
+    Filter = 458766i32,
     Flex = 262149i32,
-    FlexBasis = 131081i32,
-    FlexDirection = 131082i32,
-    FlexGrow = 131083i32,
-    FlexShrink = 131084i32,
-    FlexWrap = 131085i32,
+    FlexBasis = 131082i32,
+    FlexDirection = 131083i32,
+    FlexGrow = 131084i32,
+    FlexShrink = 131085i32,
+    FlexWrap = 131086i32,
     FontSize = 65537i32,
-    Height = 131086i32,
-    JustifyContent = 131087i32,
-    Left = 131088i32,
+    Height = 131087i32,
+    JustifyContent = 131088i32,
+    Left = 131089i32,
     LetterSpacing = 65538i32,
     Margin = 262150i32,
-    MarginBottom = 131089i32,
-    MarginLeft = 131090i32,
-    MarginRight = 131091i32,
-    MarginTop = 131092i32,
-    MaxHeight = 131093i32,
-    MaxWidth = 131094i32,
-    MinHeight = 131095i32,
-    MinWidth = 131096i32,
-    Opacity = 458766i32,
-    Overflow = 458767i32,
+    MarginBottom = 131090i32,
+    MarginLeft = 131091i32,
+    MarginRight = 131092i32,
+    MarginTop = 131093i32,
+    MaxHeight = 131094i32,
+    MaxWidth = 131095i32,
+    MinHeight = 131096i32,
+    MinWidth = 131097i32,
+    Opacity = 458767i32,
+    Overflow = 458768i32,
     Padding = 262151i32,
-    PaddingBottom = 131097i32,
-    PaddingLeft = 131098i32,
-    PaddingRight = 131099i32,
-    PaddingTop = 131100i32,
-    Position = 131101i32,
-    Right = 131102i32,
+    PaddingBottom = 131098i32,
+    PaddingLeft = 131099i32,
+    PaddingRight = 131100i32,
+    PaddingTop = 131101i32,
+    Position = 131102i32,
+    Right = 131103i32,
     Rotate = 327680i32,
     Scale = 327681i32,
     TextOverflow = 196609i32,
     TextShadow = 65539i32,
-    Top = 131103i32,
+    Top = 131104i32,
     TransformOrigin = 327682i32,
     Transition = 262152i32,
     TransitionDelay = 393216i32,
@@ -86,24 +88,27 @@ pub enum StylePropertyId {
     UnityFont = 65541i32,
     UnityFontDefinition = 65542i32,
     UnityFontStyleAndWeight = 65543i32,
+    UnityMaterial = 65544i32,
     UnityOverflowClipBox = 196611i32,
-    UnityParagraphSpacing = 65544i32,
+    UnityParagraphSpacing = 65545i32,
     UnitySliceBottom = 196612i32,
     UnitySliceLeft = 196613i32,
     UnitySliceRight = 196614i32,
     UnitySliceScale = 196615i32,
     UnitySliceTop = 196616i32,
-    UnityTextAlign = 65545i32,
-    UnityTextGenerator = 65546i32,
+    UnitySliceType = 196617i32,
+    UnityTextAlign = 65546i32,
+    UnityTextAutoSize = 65547i32,
+    UnityTextGenerator = 65548i32,
     UnityTextOutline = 262154i32,
-    UnityTextOutlineColor = 65547i32,
-    UnityTextOutlineWidth = 65548i32,
-    UnityTextOverflowPosition = 196617i32,
+    UnityTextOutlineColor = 65549i32,
+    UnityTextOutlineWidth = 65550i32,
+    UnityTextOverflowPosition = 196618i32,
     Unknown = 0i32,
-    Visibility = 65549i32,
-    WhiteSpace = 65550i32,
-    Width = 131104i32,
-    WordSpacing = 65551i32,
+    Visibility = 65551i32,
+    WhiteSpace = 65552i32,
+    Width = 131105i32,
+    WordSpacing = 65553i32,
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+StyleSheets+StylePropertyId")]
 unsafe impl quest_hook::libil2cpp::Type
@@ -113,6 +118,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.UIElements.StyleSheets";
     const CLASS_NAME: &'static str = "StylePropertyId";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.UIElements.StyleSheets",
+                "StylePropertyId",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.UIElements.StyleSheets", "StylePropertyId"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -141,6 +162,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -152,6 +176,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual

@@ -12,6 +12,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "UnityEngine.Rendering.Universal";
     const CLASS_NAME: &'static str = "ShaderKeywordStrings";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.Rendering.Universal",
+                "ShaderKeywordStrings",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.Rendering.Universal", "ShaderKeywordStrings"
+                )
+            })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -52,6 +68,7 @@ impl crate::UnityEngine::Rendering::Universal::ShaderKeywordStrings {
     pub const BloomLQDirt: &'static str = "_BLOOM_LQ_DIRT";
     pub const CastingPunctualLightShadow: &'static str = "_CASTING_PUNCTUAL_LIGHT_SHADOW";
     pub const ChromaticAberration: &'static str = "_CHROMATIC_ABERRATION";
+    pub const ClusterLightLoop: &'static str = "_CLUSTER_LIGHT_LOOP";
     pub const DBufferMRT1: &'static str = "_DBUFFER_MRT1";
     pub const DBufferMRT2: &'static str = "_DBUFFER_MRT2";
     pub const DBufferMRT3: &'static str = "_DBUFFER_MRT3";
@@ -87,6 +104,7 @@ impl crate::UnityEngine::Rendering::Universal::ShaderKeywordStrings {
     pub const HDRGrading: &'static str = "_HDR_GRADING";
     pub const HDROverlay: &'static str = "_HDR_OVERLAY";
     pub const HighQualitySampling: &'static str = "_HIGH_QUALITY_SAMPLING";
+    pub const LIGHTMAP_BICUBIC_SAMPLING: &'static str = "LIGHTMAP_BICUBIC_SAMPLING";
     pub const LIGHTMAP_ON: &'static str = "LIGHTMAP_ON";
     pub const LOD_FADE_CROSSFADE: &'static str = "LOD_FADE_CROSSFADE";
     pub const LightCookies: &'static str = "_LIGHT_COOKIES";
@@ -97,16 +115,21 @@ impl crate::UnityEngine::Rendering::Universal::ShaderKeywordStrings {
     pub const MainLightShadowScreen: &'static str = "_MAIN_LIGHT_SHADOWS_SCREEN";
     pub const MainLightShadows: &'static str = "_MAIN_LIGHT_SHADOWS";
     pub const MixedLightingSubtractive: &'static str = "_MIXED_LIGHTING_SUBTRACTIVE";
+    pub const Msaa2: &'static str = "_MSAA_2";
+    pub const Msaa4: &'static str = "_MSAA_4";
     pub const PaniniGeneric: &'static str = "_GENERIC";
     pub const PaniniUnitDistance: &'static str = "_UNIT_DISTANCE";
     pub const PointSampling: &'static str = "_POINT_SAMPLING";
     pub const ProbeVolumeL1: &'static str = "PROBE_VOLUMES_L1";
     pub const ProbeVolumeL2: &'static str = "PROBE_VOLUMES_L2";
     pub const Rcas: &'static str = "_RCAS";
+    pub const ReflectionProbeAtlas: &'static str = "_REFLECTION_PROBE_ATLAS";
     pub const ReflectionProbeBlending: &'static str = "_REFLECTION_PROBE_BLENDING";
     pub const ReflectionProbeBoxProjection: &'static str = "_REFLECTION_PROBE_BOX_PROJECTION";
+    pub const ReflectionProbeRotation: &'static str = "REFLECTION_PROBE_ROTATION";
     pub const RenderPassEnabled: &'static str = "_RENDER_PASS_ENABLED";
     pub const SCREEN_COORD_OVERRIDE: &'static str = "SCREEN_COORD_OVERRIDE";
+    pub const ScreenSpaceIrradiance: &'static str = "_SCREEN_SPACE_IRRADIANCE";
     pub const ScreenSpaceOcclusion: &'static str = "_SCREEN_SPACE_OCCLUSION";
     pub const ShadowsShadowMask: &'static str = "SHADOWS_SHADOWMASK";
     pub const SmaaHigh: &'static str = "_SMAA_PRESET_HIGH";
@@ -147,13 +170,18 @@ impl crate::UnityEngine::Rendering::Universal::ShaderKeywordStrings {
     pub const _SURFACE_TYPE_TRANSPARENT: &'static str = "_SURFACE_TYPE_TRANSPARENT";
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ShaderKeywordStrings")]
-impl quest_hook::libil2cpp::ObjectType
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
     for crate::UnityEngine::Rendering::Universal::ShaderKeywordStrings
 {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ShaderKeywordStrings")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::UnityEngine::Rendering::Universal::ShaderKeywordStrings
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }

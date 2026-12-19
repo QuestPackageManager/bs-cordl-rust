@@ -31,6 +31,9 @@ pub use GlyphPackingMode_mod::*;
 // class GlyphPairAdjustmentRecord_mod; export all
 mod GlyphPairAdjustmentRecord_mod;
 pub use GlyphPairAdjustmentRecord_mod::*;
+// class GlyphRasterModes_mod; export all
+mod GlyphRasterModes_mod;
+pub use GlyphRasterModes_mod::*;
 // class GlyphRenderMode_mod; export all
 mod GlyphRenderMode_mod;
 pub use GlyphRenderMode_mod::*;

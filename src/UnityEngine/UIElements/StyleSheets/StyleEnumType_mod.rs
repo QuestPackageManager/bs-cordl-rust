@@ -25,14 +25,16 @@ pub enum StyleEnumType {
     Repeat = 14i32,
     RepeatXY = 15i32,
     ScaleMode = 16i32,
-    TextAnchor = 17i32,
-    TextGeneratorType = 18i32,
-    TextOverflow = 19i32,
-    TextOverflowPosition = 20i32,
-    TransformOriginOffset = 21i32,
-    Visibility = 22i32,
-    WhiteSpace = 23i32,
-    Wrap = 24i32,
+    SliceType = 17i32,
+    TextAnchor = 18i32,
+    TextAutoSizeMode = 19i32,
+    TextGeneratorType = 20i32,
+    TextOverflow = 21i32,
+    TextOverflowPosition = 22i32,
+    TransformOriginOffset = 23i32,
+    Visibility = 24i32,
+    WhiteSpace = 25i32,
+    Wrap = 26i32,
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+StyleSheets+StyleEnumType")]
 unsafe impl quest_hook::libil2cpp::Type
@@ -42,6 +44,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.UIElements.StyleSheets";
     const CLASS_NAME: &'static str = "StyleEnumType";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.UIElements.StyleSheets",
+                "StyleEnumType",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.UIElements.StyleSheets", "StyleEnumType"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -70,6 +88,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -81,6 +102,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual

@@ -10,6 +10,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::UIElements::Mesh
     type HeldRaw = *mut Self;
     const NAMESPACE: &'static str = "UnityEngine.UIElements";
     const CLASS_NAME: &'static str = "MeshBuilderNative";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("UnityEngine.UIElements", "MeshBuilderNative")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "UnityEngine.UIElements", "MeshBuilderNative"
+                    )
+                })
+        })
+    }
     fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         ty.class()
             .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
@@ -47,201 +60,215 @@ impl crate::UnityEngine::UIElements::MeshBuilderNative {
     #[cfg(feature = "UnityEngine+UIElements+MeshBuilderNative+NativeRectParams")]
     pub type NativeRectParams = crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams;
     pub fn MakeBorder(
-        borderParams: crate::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams,
-        posZ: f32,
+        borderParams: quest_hook::libil2cpp::ByRefMut<
+            crate::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams,
+        >,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::MeshWriteDataInterface> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams,
-                        f32,
-                    ), crate::UnityEngine::UIElements::MeshWriteDataInterface, 2usize>(
-                        "MakeBorder"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::ByRefMut<
+                            crate::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams,
+                        >), (), crate::UnityEngine::UIElements::MeshWriteDataInterface, 1usize>(
                             "MakeBorder",
-                            2usize
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "MakeBorder",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: crate::UnityEngine::UIElements::MeshWriteDataInterface =
-            unsafe { cordl_method_info.invoke_unchecked((), (borderParams, posZ))? };
+            unsafe { cordl_method_info.invoke_unchecked((), (borderParams))? };
         Ok(__cordl_ret.into())
     }
     pub fn MakeBorder_Injected(
         borderParams: quest_hook::libil2cpp::ByRefMut<
             crate::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams,
         >,
-        posZ: f32,
         ret: quest_hook::libil2cpp::ByRefMut<
             crate::UnityEngine::UIElements::MeshWriteDataInterface,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams,
-                        >,
-                        f32,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::UIElements::MeshWriteDataInterface,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 3usize>(
-                        "MakeBorder_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "MakeBorder_Injected",
-                            3usize
-                        )
-                    })
-            });
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD
+                .get_or_init(|| {
+                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<
+                            (
+                                quest_hook::libil2cpp::ByRefMut<
+                                    crate::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams,
+                                >,
+                                quest_hook::libil2cpp::ByRefMut<
+                                    crate::UnityEngine::UIElements::MeshWriteDataInterface,
+                                >,
+                            ),
+                            (),
+                            quest_hook::libil2cpp::Void,
+                            2usize,
+                        >("MakeBorder_Injected")
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                < Self as quest_hook::libil2cpp::Type > ::class(),
+                                "MakeBorder_Injected", 2usize
+                            )
+                        });
+                    __cordl_base_method
+                })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked((), (borderParams, posZ, ret))? };
+            unsafe { cordl_method_info.invoke_unchecked((), (borderParams, ret))? };
         Ok(__cordl_ret.into())
     }
     pub fn MakeSolidRect(
-        rectParams: crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
-        posZ: f32,
+        rectParams: quest_hook::libil2cpp::ByRefMut<
+            crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
+        >,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::MeshWriteDataInterface> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
-                        f32,
-                    ), crate::UnityEngine::UIElements::MeshWriteDataInterface, 2usize>(
-                        "MakeSolidRect",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::ByRefMut<
+                            crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
+                        >), (), crate::UnityEngine::UIElements::MeshWriteDataInterface, 1usize>(
                             "MakeSolidRect",
-                            2usize
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "MakeSolidRect",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: crate::UnityEngine::UIElements::MeshWriteDataInterface =
-            unsafe { cordl_method_info.invoke_unchecked((), (rectParams, posZ))? };
+            unsafe { cordl_method_info.invoke_unchecked((), (rectParams))? };
         Ok(__cordl_ret.into())
     }
     pub fn MakeSolidRect_Injected(
         rectParams: quest_hook::libil2cpp::ByRefMut<
             crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
         >,
-        posZ: f32,
         ret: quest_hook::libil2cpp::ByRefMut<
             crate::UnityEngine::UIElements::MeshWriteDataInterface,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
-                        >,
-                        f32,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::UIElements::MeshWriteDataInterface,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 3usize>(
-                        "MakeSolidRect_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "MakeSolidRect_Injected",
-                            3usize
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::UIElements::MeshWriteDataInterface,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "MakeSolidRect_Injected"
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "MakeSolidRect_Injected",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked((), (rectParams, posZ, ret))? };
+            unsafe { cordl_method_info.invoke_unchecked((), (rectParams, ret))? };
         Ok(__cordl_ret.into())
     }
     pub fn MakeTexturedRect(
-        rectParams: crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
-        posZ: f32,
+        rectParams: quest_hook::libil2cpp::ByRefMut<
+            crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
+        >,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::MeshWriteDataInterface> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
-                        f32,
-                    ), crate::UnityEngine::UIElements::MeshWriteDataInterface, 2usize>(
-                        "MakeTexturedRect",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(quest_hook::libil2cpp::ByRefMut<
+                            crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
+                        >), (), crate::UnityEngine::UIElements::MeshWriteDataInterface, 1usize>(
                             "MakeTexturedRect",
-                            2usize
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "MakeTexturedRect",
+                                1usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: crate::UnityEngine::UIElements::MeshWriteDataInterface =
-            unsafe { cordl_method_info.invoke_unchecked((), (rectParams, posZ))? };
+            unsafe { cordl_method_info.invoke_unchecked((), (rectParams))? };
         Ok(__cordl_ret.into())
     }
     pub fn MakeTexturedRect_Injected(
         rectParams: quest_hook::libil2cpp::ByRefMut<
             crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
         >,
-        posZ: f32,
         ret: quest_hook::libil2cpp::ByRefMut<
             crate::UnityEngine::UIElements::MeshWriteDataInterface,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
-                        >,
-                        f32,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::UIElements::MeshWriteDataInterface,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 3usize>(
-                        "MakeTexturedRect_Injected"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "MakeTexturedRect_Injected",
-                            3usize
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::UIElements::MeshWriteDataInterface,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 2usize>(
+                            "MakeTexturedRect_Injected"
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "MakeTexturedRect_Injected",
+                                2usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked((), (rectParams, posZ, ret))? };
+            unsafe { cordl_method_info.invoke_unchecked((), (rectParams, ret))? };
         Ok(__cordl_ret.into())
     }
     pub fn MakeVectorGraphics9SliceBackground(
@@ -256,36 +283,39 @@ impl crate::UnityEngine::UIElements::MeshBuilderNative {
         tint: crate::UnityEngine::Color,
         colorPage: crate::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::MeshWriteDataInterface> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<
-                                crate::UnityEngine::UIElements::Vertex,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<
+                                    crate::UnityEngine::UIElements::Vertex,
+                                >,
                             >,
-                        >,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u16>>,
-                        f32,
-                        f32,
-                        crate::UnityEngine::Rect,
-                        crate::UnityEngine::Vector4,
-                        crate::UnityEngine::Color,
-                        crate::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage,
-                    ), crate::UnityEngine::UIElements::MeshWriteDataInterface, 8usize>(
-                        "MakeVectorGraphics9SliceBackground",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u16>>,
+                            f32,
+                            f32,
+                            crate::UnityEngine::Rect,
+                            crate::UnityEngine::Vector4,
+                            crate::UnityEngine::Color,
+                            crate::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage,
+                        ), (), crate::UnityEngine::UIElements::MeshWriteDataInterface, 8usize>(
                             "MakeVectorGraphics9SliceBackground",
-                            8usize
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "MakeVectorGraphics9SliceBackground",
+                                8usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: crate::UnityEngine::UIElements::MeshWriteDataInterface = unsafe {
             cordl_method_info.invoke_unchecked(
                 (),
@@ -312,51 +342,54 @@ impl crate::UnityEngine::UIElements::MeshBuilderNative {
         >,
         svgWidth: f32,
         svgHeight: f32,
-        targetRect: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Rect>,
-        sliceLTRB: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector4>,
-        tint: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Color>,
-        colorPage: quest_hook::libil2cpp::ByRefMut<
+        targetRect: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Rect>,
+        sliceLTRB: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector4>,
+        tint: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Color>,
+        colorPage: quest_hook::libil2cpp::ByRef<
             crate::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage,
         >,
         ret: quest_hook::libil2cpp::ByRefMut<
             crate::UnityEngine::UIElements::MeshWriteDataInterface,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Bindings::ManagedSpanWrapper,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Bindings::ManagedSpanWrapper,
-                        >,
-                        f32,
-                        f32,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Rect>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Vector4>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Color>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::UIElements::MeshWriteDataInterface,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 9usize>(
-                        "MakeVectorGraphics9SliceBackground_Injected",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Bindings::ManagedSpanWrapper,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Bindings::ManagedSpanWrapper,
+                            >,
+                            f32,
+                            f32,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Rect>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Vector4>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Color>,
+                            quest_hook::libil2cpp::ByRef<
+                                crate::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::UIElements::MeshWriteDataInterface,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 9usize>(
                             "MakeVectorGraphics9SliceBackground_Injected",
-                            9usize
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "MakeVectorGraphics9SliceBackground_Injected",
+                                9usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
                 (),
@@ -388,37 +421,40 @@ impl crate::UnityEngine::UIElements::MeshBuilderNative {
         tint: crate::UnityEngine::Color,
         colorPage: crate::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage,
     ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::UIElements::MeshWriteDataInterface> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<
-                                crate::UnityEngine::UIElements::Vertex,
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::Gc<
+                                quest_hook::libil2cpp::Il2CppArray<
+                                    crate::UnityEngine::UIElements::Vertex,
+                                >,
                             >,
-                        >,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u16>>,
-                        f32,
-                        f32,
-                        crate::UnityEngine::Rect,
-                        crate::UnityEngine::Rect,
-                        crate::UnityEngine::ScaleMode,
-                        crate::UnityEngine::Color,
-                        crate::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage,
-                    ), crate::UnityEngine::UIElements::MeshWriteDataInterface, 9usize>(
-                        "MakeVectorGraphicsStretchBackground",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+                            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u16>>,
+                            f32,
+                            f32,
+                            crate::UnityEngine::Rect,
+                            crate::UnityEngine::Rect,
+                            crate::UnityEngine::ScaleMode,
+                            crate::UnityEngine::Color,
+                            crate::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage,
+                        ), (), crate::UnityEngine::UIElements::MeshWriteDataInterface, 9usize>(
                             "MakeVectorGraphicsStretchBackground",
-                            9usize
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "MakeVectorGraphicsStretchBackground",
+                                9usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: crate::UnityEngine::UIElements::MeshWriteDataInterface = unsafe {
             cordl_method_info.invoke_unchecked(
                 (),
@@ -446,53 +482,56 @@ impl crate::UnityEngine::UIElements::MeshBuilderNative {
         >,
         svgWidth: f32,
         svgHeight: f32,
-        targetRect: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Rect>,
-        sourceUV: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Rect>,
+        targetRect: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Rect>,
+        sourceUV: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Rect>,
         scaleMode: crate::UnityEngine::ScaleMode,
-        tint: quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Color>,
-        colorPage: quest_hook::libil2cpp::ByRefMut<
+        tint: quest_hook::libil2cpp::ByRef<crate::UnityEngine::Color>,
+        colorPage: quest_hook::libil2cpp::ByRef<
             crate::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage,
         >,
         ret: quest_hook::libil2cpp::ByRefMut<
             crate::UnityEngine::UIElements::MeshWriteDataInterface,
         >,
     ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<(
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Bindings::ManagedSpanWrapper,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::Bindings::ManagedSpanWrapper,
-                        >,
-                        f32,
-                        f32,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Rect>,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Rect>,
-                        crate::UnityEngine::ScaleMode,
-                        quest_hook::libil2cpp::ByRefMut<crate::UnityEngine::Color>,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage,
-                        >,
-                        quest_hook::libil2cpp::ByRefMut<
-                            crate::UnityEngine::UIElements::MeshWriteDataInterface,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 10usize>(
-                        "MakeVectorGraphicsStretchBackground_Injected",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
+        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
+            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
+                std::sync::OnceLock::new();
+            *METHOD.get_or_init(|| {
+                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
+                    <Self as quest_hook::libil2cpp::Type>::class()
+                        .find_static_method::<(
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Bindings::ManagedSpanWrapper,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::Bindings::ManagedSpanWrapper,
+                            >,
+                            f32,
+                            f32,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Rect>,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Rect>,
+                            crate::UnityEngine::ScaleMode,
+                            quest_hook::libil2cpp::ByRef<crate::UnityEngine::Color>,
+                            quest_hook::libil2cpp::ByRef<
+                                crate::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage,
+                            >,
+                            quest_hook::libil2cpp::ByRefMut<
+                                crate::UnityEngine::UIElements::MeshWriteDataInterface,
+                            >,
+                        ), (), quest_hook::libil2cpp::Void, 10usize>(
                             "MakeVectorGraphicsStretchBackground_Injected",
-                            10usize
                         )
-                    })
-            });
+                        .unwrap_or_else(|e| {
+                            panic!(
+                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
+                                <Self as quest_hook::libil2cpp::Type>::class(),
+                                "MakeVectorGraphicsStretchBackground_Injected",
+                                10usize
+                            )
+                        });
+                __cordl_base_method
+            })
+        };
         let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
             cordl_method_info.invoke_unchecked(
                 (),
@@ -514,12 +553,19 @@ impl crate::UnityEngine::UIElements::MeshBuilderNative {
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+MeshBuilderNative")]
-impl quest_hook::libil2cpp::ObjectType for crate::UnityEngine::UIElements::MeshBuilderNative {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
+impl AsRef<quest_hook::libil2cpp::Il2CppObject>
+    for crate::UnityEngine::UIElements::MeshBuilderNative
+{
+    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
+        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
     }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+}
+#[cfg(feature = "cordl_class_UnityEngine+UIElements+MeshBuilderNative")]
+impl AsMut<quest_hook::libil2cpp::Il2CppObject>
+    for crate::UnityEngine::UIElements::MeshBuilderNative
+{
+    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
+        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+MeshBuilderNative+NativeBorderParams")]
@@ -555,6 +601,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.UIElements";
     const CLASS_NAME: &'static str = "MeshBuilderNative/NativeBorderParams";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.UIElements",
+                "MeshBuilderNative/NativeBorderParams",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.UIElements", "MeshBuilderNative/NativeBorderParams"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -583,6 +645,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -594,6 +659,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -636,11 +704,11 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
     for crate::UnityEngine::UIElements::MeshBuilderNative_NativeBorderParams
 {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "UnityEngine+UIElements+MeshBuilderNative+NativeBorderParams")]
@@ -663,6 +731,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.UIElements";
     const CLASS_NAME: &'static str = "MeshBuilderNative/NativeColorPage";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.UIElements",
+                "MeshBuilderNative/NativeColorPage",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.UIElements", "MeshBuilderNative/NativeColorPage"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -691,6 +775,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -702,6 +789,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -744,11 +834,11 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
     for crate::UnityEngine::UIElements::MeshBuilderNative_NativeColorPage
 {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "UnityEngine+UIElements+MeshBuilderNative+NativeColorPage")]
@@ -801,6 +891,22 @@ unsafe impl quest_hook::libil2cpp::Type
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "UnityEngine.UIElements";
     const CLASS_NAME: &'static str = "MeshBuilderNative/NativeRectParams";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find(
+                "UnityEngine.UIElements",
+                "MeshBuilderNative/NativeRectParams",
+            )
+            .unwrap_or_else(|| {
+                panic!(
+                    "Class {}.{} not found",
+                    "UnityEngine.UIElements", "MeshBuilderNative/NativeRectParams"
+                )
+            })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -829,6 +935,9 @@ unsafe impl quest_hook::libil2cpp::Argument
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -840,6 +949,9 @@ unsafe impl quest_hook::libil2cpp::Parameter
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual
@@ -882,11 +994,11 @@ unsafe impl quest_hook::libil2cpp::ThisArgument
     for crate::UnityEngine::UIElements::MeshBuilderNative_NativeRectParams
 {
     type Type = Self;
-    fn matches(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
+    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
     }
     fn invokable(&mut self) -> *mut std::ffi::c_void {
-        unsafe { quest_hook::libil2cpp::value_box(self) as *mut std::ffi::c_void }
+        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
     }
 }
 #[cfg(feature = "UnityEngine+UIElements+MeshBuilderNative+NativeRectParams")]

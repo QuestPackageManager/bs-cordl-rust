@@ -7,6 +7,9 @@ pub use LoadSceneParameters_mod::*;
 // class LocalPhysicsMode_mod; export all
 mod LocalPhysicsMode_mod;
 pub use LocalPhysicsMode_mod::*;
+// class SceneHandle_mod; export all
+mod SceneHandle_mod;
+pub use SceneHandle_mod::*;
 // class SceneManagerAPIInternal_mod; export all
 mod SceneManagerAPIInternal_mod;
 pub use SceneManagerAPIInternal_mod::*;

@@ -276,6 +276,9 @@ pub use Triangle_mod::*;
 // class TriggerBehaviour_mod; export all
 mod TriggerBehaviour_mod;
 pub use TriggerBehaviour_mod::*;
+// class URPSelectionPickerPass_mod; export all
+mod URPSelectionPickerPass_mod;
+pub use URPSelectionPickerPass_mod::*;
 // class UnwrapParameters_mod; export all
 mod UnwrapParameters_mod;
 pub use UnwrapParameters_mod::*;

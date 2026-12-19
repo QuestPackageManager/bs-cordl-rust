@@ -2,6 +2,8 @@
 pub mod AppFlow;
 // namespace AsyncInitialization;
 pub mod AsyncInitialization;
+// namespace Attributes;
+pub mod Attributes;
 // namespace DotnetExtension;
 pub mod DotnetExtension;
 // namespace JsonExtension;

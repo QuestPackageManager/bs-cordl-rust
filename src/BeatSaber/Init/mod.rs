@@ -1,6 +1,9 @@
 // class BSRuntimePlatform_mod; export all
 mod BSRuntimePlatform_mod;
 pub use BSRuntimePlatform_mod::*;
+// class BuildInfoDiagnostic_mod; export all
+mod BuildInfoDiagnostic_mod;
+pub use BuildInfoDiagnostic_mod::*;
 // class GameVersionProvider_mod; export all
 mod GameVersionProvider_mod;
 pub use GameVersionProvider_mod::*;

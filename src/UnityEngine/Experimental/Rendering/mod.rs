@@ -19,6 +19,9 @@ pub use GraphicsFormat_mod::*;
 // class IScriptableRuntimeReflectionSystem_mod; export all
 mod IScriptableRuntimeReflectionSystem_mod;
 pub use IScriptableRuntimeReflectionSystem_mod::*;
+// class RayTracingMode_mod; export all
+mod RayTracingMode_mod;
+pub use RayTracingMode_mod::*;
 // class ScriptableRuntimeReflectionSystemSettings_mod; export all
 mod ScriptableRuntimeReflectionSystemSettings_mod;
 pub use ScriptableRuntimeReflectionSystemSettings_mod::*;
@@ -58,3 +61,6 @@ pub use XRSystem_mod::*;
 // class XRView_mod; export all
 mod XRView_mod;
 pub use XRView_mod::*;
+// class XRVisibleMesh_mod; export all
+mod XRVisibleMesh_mod;
+pub use XRVisibleMesh_mod::*;

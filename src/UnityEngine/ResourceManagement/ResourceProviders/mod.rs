@@ -19,6 +19,9 @@ pub use BinaryDataProvider_mod::*;
 // class BundledAssetProvider_mod; export all
 mod BundledAssetProvider_mod;
 pub use BundledAssetProvider_mod::*;
+// class CachedFileProvider_mod; export all
+mod CachedFileProvider_mod;
+pub use CachedFileProvider_mod::*;
 // class DownloadOnlyLocation_mod; export all
 mod DownloadOnlyLocation_mod;
 pub use DownloadOnlyLocation_mod::*;

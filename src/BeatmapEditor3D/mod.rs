@@ -1,3 +1,3 @@
-// class BeatmapEditorStandardLevelScenesTransitionSetupDataSO_mod; export all
-mod BeatmapEditorStandardLevelScenesTransitionSetupDataSO_mod;
-pub use BeatmapEditorStandardLevelScenesTransitionSetupDataSO_mod::*;
+// class BeatmapEditorStandardLevelScenesTransitionSetupData_mod; export all
+mod BeatmapEditorStandardLevelScenesTransitionSetupData_mod;
+pub use BeatmapEditorStandardLevelScenesTransitionSetupData_mod::*;

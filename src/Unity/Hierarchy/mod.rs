@@ -4,9 +4,9 @@ pub use DefaultHierarchySearchQueryParser_mod::*;
 // class HierarchyCommandList_mod; export all
 mod HierarchyCommandList_mod;
 pub use HierarchyCommandList_mod::*;
-// class HierarchyFlattenedNodeChildren_mod; export all
-mod HierarchyFlattenedNodeChildren_mod;
-pub use HierarchyFlattenedNodeChildren_mod::*;
+// class HierarchyFlattenedChildrenEnumerable_mod; export all
+mod HierarchyFlattenedChildrenEnumerable_mod;
+pub use HierarchyFlattenedChildrenEnumerable_mod::*;
 // class HierarchyFlattenedNode_mod; export all
 mod HierarchyFlattenedNode_mod;
 pub use HierarchyFlattenedNode_mod::*;
@@ -55,12 +55,15 @@ pub use HierarchySearchFilter_mod::*;
 // class HierarchySearchQueryDescriptor_mod; export all
 mod HierarchySearchQueryDescriptor_mod;
 pub use HierarchySearchQueryDescriptor_mod::*;
+// class HierarchyTraversalDirection_mod; export all
+mod HierarchyTraversalDirection_mod;
+pub use HierarchyTraversalDirection_mod::*;
+// class HierarchyViewModelNodesEnumerable_mod; export all
+mod HierarchyViewModelNodesEnumerable_mod;
+pub use HierarchyViewModelNodesEnumerable_mod::*;
 // class HierarchyViewModel_mod; export all
 mod HierarchyViewModel_mod;
 pub use HierarchyViewModel_mod::*;
-// class HierarchyViewNodesEnumerable_mod; export all
-mod HierarchyViewNodesEnumerable_mod;
-pub use HierarchyViewNodesEnumerable_mod::*;
 // class Hierarchy_mod; export all
 mod Hierarchy_mod;
 pub use Hierarchy_mod::*;
@@ -70,3 +73,6 @@ pub use IHierarchyProperty_1_mod::*;
 // class IHierarchySearchQueryParser_mod; export all
 mod IHierarchySearchQueryParser_mod;
 pub use IHierarchySearchQueryParser_mod::*;
+// class ReadOnlyNativeVector_1_mod; export all
+mod ReadOnlyNativeVector_1_mod;
+pub use ReadOnlyNativeVector_1_mod::*;

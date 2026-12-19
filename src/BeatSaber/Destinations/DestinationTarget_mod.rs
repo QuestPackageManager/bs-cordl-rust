@@ -8,15 +8,14 @@
 #[repr(i32)]
 pub enum DestinationTarget {
     #[cfg_attr(feature = "derive_Default", default)]
-    Credits = 8i32,
-    LaunchRecordingTool = 10i32,
-    MainMenu = 1i32,
-    MissionLevel = 6i32,
-    MultiplayerLevel = 5i32,
-    RecordingTool = 9i32,
-    StandardLevel = 4i32,
-    StartupError = 3i32,
-    Tutorial = 7i32,
+    Credits = 7i32,
+    LaunchTerminalStartup = 8i32,
+    MainMenu = 0i32,
+    MissionLevel = 5i32,
+    MultiplayerLevel = 4i32,
+    StandardLevel = 3i32,
+    StartupError = 2i32,
+    Tutorial = 6i32,
 }
 #[cfg(feature = "cordl_class_BeatSaber+Destinations+DestinationTarget")]
 unsafe impl quest_hook::libil2cpp::Type for crate::BeatSaber::Destinations::DestinationTarget {
@@ -24,6 +23,19 @@ unsafe impl quest_hook::libil2cpp::Type for crate::BeatSaber::Destinations::Dest
     type HeldRaw = Self;
     const NAMESPACE: &'static str = "BeatSaber.Destinations";
     const CLASS_NAME: &'static str = "DestinationTarget";
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
+            ::std::sync::OnceLock::new();
+        CLASS.get_or_init(|| {
+            quest_hook::libil2cpp::Il2CppClass::find("BeatSaber.Destinations", "DestinationTarget")
+                .unwrap_or_else(|| {
+                    panic!(
+                        "Class {}.{} not found",
+                        "BeatSaber.Destinations", "DestinationTarget"
+                    )
+                })
+        })
+    }
     fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         !ty.is_ref()
             && ty
@@ -50,6 +62,9 @@ unsafe impl quest_hook::libil2cpp::Argument for crate::BeatSaber::Destinations::
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
     }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
+    }
     fn invokable(&mut self) -> *mut ::std::ffi::c_void {
         self as *mut Self as *mut ::std::ffi::c_void
     }
@@ -59,6 +74,9 @@ unsafe impl quest_hook::libil2cpp::Parameter for crate::BeatSaber::Destinations:
     type Actual = Self;
     fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
         <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
+    }
+    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
+        <Self as quest_hook::libil2cpp::Type>::class()
     }
     fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
         actual

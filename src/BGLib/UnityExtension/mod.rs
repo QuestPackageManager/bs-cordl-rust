@@ -18,6 +18,12 @@ pub use InfoBoxAttribute_mod::*;
 // class LogHelper_mod; export all
 mod LogHelper_mod;
 pub use LogHelper_mod::*;
+// class PoseExtensions_mod; export all
+mod PoseExtensions_mod;
+pub use PoseExtensions_mod::*;
+// class SceneShaderWarmup_mod; export all
+mod SceneShaderWarmup_mod;
+pub use SceneShaderWarmup_mod::*;
 // class SerializableDictionaryBase_3_mod; export all
 mod SerializableDictionaryBase_3_mod;
 pub use SerializableDictionaryBase_3_mod::*;

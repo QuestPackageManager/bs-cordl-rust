@@ -1,3 +1,6 @@
+// class DisplayInternal_mod; export all
+mod DisplayInternal_mod;
+pub use DisplayInternal_mod::*;
 // class GenericStack_mod; export all
 mod GenericStack_mod;
 pub use GenericStack_mod::*;

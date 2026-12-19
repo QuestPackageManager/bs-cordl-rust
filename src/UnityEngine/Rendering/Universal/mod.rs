@@ -10,6 +10,12 @@ pub use AntialiasingQuality_mod::*;
 // class BloomDownscaleMode_mod; export all
 mod BloomDownscaleMode_mod;
 pub use BloomDownscaleMode_mod::*;
+// class BloomFilterModeParameter_mod; export all
+mod BloomFilterModeParameter_mod;
+pub use BloomFilterModeParameter_mod::*;
+// class BloomFilterMode_mod; export all
+mod BloomFilterMode_mod;
+pub use BloomFilterMode_mod::*;
 // class Bloom_mod; export all
 mod Bloom_mod;
 pub use Bloom_mod::*;
@@ -64,6 +70,9 @@ pub use ComponentUtility_mod::*;
 // class CopyDepthMode_mod; export all
 mod CopyDepthMode_mod;
 pub use CopyDepthMode_mod::*;
+// class CullContextData_mod; export all
+mod CullContextData_mod;
+pub use CullContextData_mod::*;
 // class DBufferCopyDepthPass_mod; export all
 mod DBufferCopyDepthPass_mod;
 pub use DBufferCopyDepthPass_mod::*;
@@ -295,6 +304,9 @@ pub use ForwardRendererData_mod::*;
 // class FramebufferFetchEvent_mod; export all
 mod FramebufferFetchEvent_mod;
 pub use FramebufferFetchEvent_mod::*;
+// class FullScreenPassRendererFeature_mod; export all
+mod FullScreenPassRendererFeature_mod;
+pub use FullScreenPassRendererFeature_mod::*;
 // class HDRACESPresetParameter_mod; export all
 mod HDRACESPresetParameter_mod;
 pub use HDRACESPresetParameter_mod::*;
@@ -399,6 +411,9 @@ pub use NeutralRangeReductionModeParameter_mod::*;
 // class NeutralRangeReductionMode_mod; export all
 mod NeutralRangeReductionMode_mod;
 pub use NeutralRangeReductionMode_mod::*;
+// class OnTilePostProcessResource_mod; export all
+mod OnTilePostProcessResource_mod;
+pub use OnTilePostProcessResource_mod::*;
 // class PaniniProjection_mod; export all
 mod PaniniProjection_mod;
 pub use PaniniProjection_mod::*;
@@ -417,15 +432,12 @@ pub use PlatformAutoDetect_mod::*;
 // class PostProcessData_mod; export all
 mod PostProcessData_mod;
 pub use PostProcessData_mod::*;
-// class PostProcessParams_mod; export all
-mod PostProcessParams_mod;
-pub use PostProcessParams_mod::*;
-// class PostProcessPass_mod; export all
-mod PostProcessPass_mod;
-pub use PostProcessPass_mod::*;
-// class PostProcessPasses_mod; export all
-mod PostProcessPasses_mod;
-pub use PostProcessPasses_mod::*;
+// class PostProcessMaterialLibrary_mod; export all
+mod PostProcessMaterialLibrary_mod;
+pub use PostProcessMaterialLibrary_mod::*;
+// class PostProcessPassRenderGraph_mod; export all
+mod PostProcessPassRenderGraph_mod;
+pub use PostProcessPassRenderGraph_mod::*;
 // class PostProcessUtils_mod; export all
 mod PostProcessUtils_mod;
 pub use PostProcessUtils_mod::*;
@@ -510,9 +522,15 @@ pub use RenderingUtils_mod::*;
 // class SampleCount_mod; export all
 mod SampleCount_mod;
 pub use SampleCount_mod::*;
+// class ScreenSpaceAmbientOcclusionDynamicResources_mod; export all
+mod ScreenSpaceAmbientOcclusionDynamicResources_mod;
+pub use ScreenSpaceAmbientOcclusionDynamicResources_mod::*;
 // class ScreenSpaceAmbientOcclusionPass_mod; export all
 mod ScreenSpaceAmbientOcclusionPass_mod;
 pub use ScreenSpaceAmbientOcclusionPass_mod::*;
+// class ScreenSpaceAmbientOcclusionPersistentResources_mod; export all
+mod ScreenSpaceAmbientOcclusionPersistentResources_mod;
+pub use ScreenSpaceAmbientOcclusionPersistentResources_mod::*;
 // class ScreenSpaceAmbientOcclusionSettings_mod; export all
 mod ScreenSpaceAmbientOcclusionSettings_mod;
 pub use ScreenSpaceAmbientOcclusionSettings_mod::*;
@@ -624,6 +642,9 @@ pub use SpaceFillingCurves_mod::*;
 // class SplitToning_mod; export all
 mod SplitToning_mod;
 pub use SplitToning_mod::*;
+// class StencilCrossFadeRenderPass_mod; export all
+mod StencilCrossFadeRenderPass_mod;
+pub use StencilCrossFadeRenderPass_mod::*;
 // class StencilStateData_mod; export all
 mod StencilStateData_mod;
 pub use StencilStateData_mod::*;
@@ -690,6 +711,9 @@ pub use URPProfileId_mod::*;
 // class URPShaderStrippingSetting_mod; export all
 mod URPShaderStrippingSetting_mod;
 pub use URPShaderStrippingSetting_mod::*;
+// class URPTerrainShaderSetting_mod; export all
+mod URPTerrainShaderSetting_mod;
+pub use URPTerrainShaderSetting_mod::*;
 // class Universal2DResourceData_mod; export all
 mod Universal2DResourceData_mod;
 pub use Universal2DResourceData_mod::*;
@@ -699,6 +723,9 @@ pub use UniversalAdditionalCameraData_mod::*;
 // class UniversalAdditionalLightData_mod; export all
 mod UniversalAdditionalLightData_mod;
 pub use UniversalAdditionalLightData_mod::*;
+// class UniversalCameraDataExtension_mod; export all
+mod UniversalCameraDataExtension_mod;
+pub use UniversalCameraDataExtension_mod::*;
 // class UniversalCameraData_mod; export all
 mod UniversalCameraData_mod;
 pub use UniversalCameraData_mod::*;
@@ -732,6 +759,9 @@ pub use UniversalRenderPipelineGlobalSettings_mod::*;
 // class UniversalRenderPipelineRuntimeShaders_mod; export all
 mod UniversalRenderPipelineRuntimeShaders_mod;
 pub use UniversalRenderPipelineRuntimeShaders_mod::*;
+// class UniversalRenderPipelineRuntimeTerrainShaders_mod; export all
+mod UniversalRenderPipelineRuntimeTerrainShaders_mod;
+pub use UniversalRenderPipelineRuntimeTerrainShaders_mod::*;
 // class UniversalRenderPipelineRuntimeTextures_mod; export all
 mod UniversalRenderPipelineRuntimeTextures_mod;
 pub use UniversalRenderPipelineRuntimeTextures_mod::*;
@@ -750,6 +780,9 @@ pub use UniversalRendererData_mod::*;
 // class UniversalRendererResources_mod; export all
 mod UniversalRendererResources_mod;
 pub use UniversalRendererResources_mod::*;
+// class UniversalRendererStencilRef_mod; export all
+mod UniversalRendererStencilRef_mod;
+pub use UniversalRendererStencilRef_mod::*;
 // class UniversalRenderer_mod; export all
 mod UniversalRenderer_mod;
 pub use UniversalRenderer_mod::*;

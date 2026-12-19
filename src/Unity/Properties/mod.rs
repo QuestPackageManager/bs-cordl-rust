@@ -13,6 +13,12 @@ pub use ContainerPropertyBag_1_mod::*;
 // class ConversionRegistry_mod; export all
 mod ConversionRegistry_mod;
 pub use ConversionRegistry_mod::*;
+// class ConverterKeyComparer_mod; export all
+mod ConverterKeyComparer_mod;
+pub use ConverterKeyComparer_mod::*;
+// class ConverterKey_mod; export all
+mod ConverterKey_mod;
+pub use ConverterKey_mod::*;
 // class CreatePropertyAttribute_mod; export all
 mod CreatePropertyAttribute_mod;
 pub use CreatePropertyAttribute_mod::*;
@@ -213,9 +219,6 @@ pub use TypeConverter_2_mod::*;
 // class TypeGenerationOptions_mod; export all
 mod TypeGenerationOptions_mod;
 pub use TypeGenerationOptions_mod::*;
-// class TypeTraits_1_mod; export all
-mod TypeTraits_1_mod;
-pub use TypeTraits_1_mod::*;
 // class TypeTraits_mod; export all
 mod TypeTraits_mod;
 pub use TypeTraits_mod::*;

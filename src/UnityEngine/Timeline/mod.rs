@@ -40,6 +40,9 @@ pub use AudioTrack_mod::*;
 // class BasicPlayableBehaviour_mod; export all
 mod BasicPlayableBehaviour_mod;
 pub use BasicPlayableBehaviour_mod::*;
+// class BlendUtility_mod; export all
+mod BlendUtility_mod;
+pub use BlendUtility_mod::*;
 // class ClipCaps_mod; export all
 mod ClipCaps_mod;
 pub use ClipCaps_mod::*;
@@ -49,6 +52,9 @@ pub use ControlPlayableAsset_mod::*;
 // class ControlTrack_mod; export all
 mod ControlTrack_mod;
 pub use ControlTrack_mod::*;
+// class CurveEditUtility_mod; export all
+mod CurveEditUtility_mod;
+pub use CurveEditUtility_mod::*;
 // class CustomSignalEventDrawer_mod; export all
 mod CustomSignalEventDrawer_mod;
 pub use CustomSignalEventDrawer_mod::*;
@@ -145,6 +151,9 @@ pub use NotificationFlags_mod::*;
 // class NotificationUtilities_mod; export all
 mod NotificationUtilities_mod;
 pub use NotificationUtilities_mod::*;
+// class ObjectId_mod; export all
+mod ObjectId_mod;
+pub use ObjectId_mod::*;
 // class ParticleControlPlayable_mod; export all
 mod ParticleControlPlayable_mod;
 pub use ParticleControlPlayable_mod::*;
@@ -166,6 +175,9 @@ pub use RuntimeElement_mod::*;
 // class ScheduleRuntimeClip_mod; export all
 mod ScheduleRuntimeClip_mod;
 pub use ScheduleRuntimeClip_mod::*;
+// class SelectionExtensions_mod; export all
+mod SelectionExtensions_mod;
+pub use SelectionExtensions_mod::*;
 // class SignalAsset_mod; export all
 mod SignalAsset_mod;
 pub use SignalAsset_mod::*;

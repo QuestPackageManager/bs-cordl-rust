@@ -16,6 +16,9 @@ pub use IPropertyBagRegister_mod::*;
 // class PropertiesInitialization_mod; export all
 mod PropertiesInitialization_mod;
 pub use PropertiesInitialization_mod::*;
+// class PropertyBagLazyInitialization_mod; export all
+mod PropertyBagLazyInitialization_mod;
+pub use PropertyBagLazyInitialization_mod::*;
 // class PropertyBagStore_mod; export all
 mod PropertyBagStore_mod;
 pub use PropertyBagStore_mod::*;

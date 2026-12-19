@@ -1,3 +1,5 @@
+// namespace Audio;
+pub mod Audio;
 // namespace Burst;
 pub mod Burst;
 // namespace Collections;
@@ -14,12 +16,16 @@ pub mod IntegerTime;
 pub mod Jobs;
 // namespace Mathematics;
 pub mod Mathematics;
+// namespace Multiplayer;
+pub mod Multiplayer;
 // namespace Profiling;
 pub mod Profiling;
 // namespace Properties;
 pub mod Properties;
 // namespace RenderPipelines;
 pub mod RenderPipelines;
+// namespace Scripting;
+pub mod Scripting;
 // class ThrowStub_mod; export all
 mod ThrowStub_mod;
 pub use ThrowStub_mod::*;

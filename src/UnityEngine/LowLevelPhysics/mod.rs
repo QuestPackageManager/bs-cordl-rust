@@ -7,3 +7,6 @@ pub use GeometryType_mod::*;
 // class IGeometry_mod; export all
 mod IGeometry_mod;
 pub use IGeometry_mod::*;
+// class PhysXGeometryHolderExtension_mod; export all
+mod PhysXGeometryHolderExtension_mod;
+pub use PhysXGeometryHolderExtension_mod::*;

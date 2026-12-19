@@ -34,6 +34,9 @@ pub use AndroidGame_mod::*;
 // class AndroidHardwareKeyboardHidden_mod; export all
 mod AndroidHardwareKeyboardHidden_mod;
 pub use AndroidHardwareKeyboardHidden_mod::*;
+// class AndroidInsets_mod; export all
+mod AndroidInsets_mod;
+pub use AndroidInsets_mod::*;
 // class AndroidKeyboardHidden_mod; export all
 mod AndroidKeyboardHidden_mod;
 pub use AndroidKeyboardHidden_mod::*;

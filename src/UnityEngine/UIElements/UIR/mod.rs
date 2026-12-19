@@ -31,6 +31,12 @@ pub use ChainBuilderStats_mod::*;
 // class ClipMethod_mod; export all
 mod ClipMethod_mod;
 pub use ClipMethod_mod::*;
+// class CommandFlags_mod; export all
+mod CommandFlags_mod;
+pub use CommandFlags_mod::*;
+// class CommandListManager_mod; export all
+mod CommandListManager_mod;
+pub use CommandListManager_mod::*;
 // class CommandList_mod; export all
 mod CommandList_mod;
 pub use CommandList_mod::*;
@@ -49,6 +55,9 @@ pub use CopyMeshJobData_mod::*;
 // class DefaultElementBuilder_mod; export all
 mod DefaultElementBuilder_mod;
 pub use DefaultElementBuilder_mod::*;
+// class DepthOrderedDirtyTracking_mod; export all
+mod DepthOrderedDirtyTracking_mod;
+pub use DepthOrderedDirtyTracking_mod::*;
 // class DetachedAllocator_mod; export all
 mod DetachedAllocator_mod;
 pub use DetachedAllocator_mod::*;
@@ -79,9 +88,9 @@ pub use EntryType_mod::*;
 // class Entry_mod; export all
 mod Entry_mod;
 pub use Entry_mod::*;
-// class ExtraRenderChainVEData_mod; export all
-mod ExtraRenderChainVEData_mod;
-pub use ExtraRenderChainVEData_mod::*;
+// class ExtraRenderData_mod; export all
+mod ExtraRenderData_mod;
+pub use ExtraRenderData_mod::*;
 // class GCHandlePool_mod; export all
 mod GCHandlePool_mod;
 pub use GCHandlePool_mod::*;
@@ -100,6 +109,9 @@ pub use GradientRemap_mod::*;
 // class GradientSettingsAtlas_mod; export all
 mod GradientSettingsAtlas_mod;
 pub use GradientSettingsAtlas_mod::*;
+// class GraphicEntry_mod; export all
+mod GraphicEntry_mod;
+pub use GraphicEntry_mod::*;
 // class IMeshGenerator_mod; export all
 mod IMeshGenerator_mod;
 pub use IMeshGenerator_mod::*;
@@ -157,12 +169,6 @@ pub use Page_mod::*;
 // class RenderChainCommand_mod; export all
 mod RenderChainCommand_mod;
 pub use RenderChainCommand_mod::*;
-// class RenderChainVEData_mod; export all
-mod RenderChainVEData_mod;
-pub use RenderChainVEData_mod::*;
-// class RenderChain_mod; export all
-mod RenderChain_mod;
-pub use RenderChain_mod::*;
 // class RenderDataDirtyTypeClasses_mod; export all
 mod RenderDataDirtyTypeClasses_mod;
 pub use RenderDataDirtyTypeClasses_mod::*;
@@ -172,9 +178,24 @@ pub use RenderDataDirtyTypes_mod::*;
 // class RenderDataFlags_mod; export all
 mod RenderDataFlags_mod;
 pub use RenderDataFlags_mod::*;
+// class RenderData_mod; export all
+mod RenderData_mod;
+pub use RenderData_mod::*;
 // class RenderEvents_mod; export all
 mod RenderEvents_mod;
 pub use RenderEvents_mod::*;
+// class RenderTreeAtlas_mod; export all
+mod RenderTreeAtlas_mod;
+pub use RenderTreeAtlas_mod::*;
+// class RenderTreeCompositor_mod; export all
+mod RenderTreeCompositor_mod;
+pub use RenderTreeCompositor_mod::*;
+// class RenderTreeManager_mod; export all
+mod RenderTreeManager_mod;
+pub use RenderTreeManager_mod::*;
+// class RenderTree_mod; export all
+mod RenderTree_mod;
+pub use RenderTree_mod::*;
 // class SerializedCommandType_mod; export all
 mod SerializedCommandType_mod;
 pub use SerializedCommandType_mod::*;
@@ -190,9 +211,6 @@ pub use ShaderInfoStorage_1_mod::*;
 // class Shaders_mod; export all
 mod Shaders_mod;
 pub use Shaders_mod::*;
-// class State_mod; export all
-mod State_mod;
-pub use State_mod::*;
 // class TempAllocator_1_mod; export all
 mod TempAllocator_1_mod;
 pub use TempAllocator_1_mod::*;
@@ -205,9 +223,6 @@ pub use TextCoreSettings_mod::*;
 // class TextureBlitter_mod; export all
 mod TextureBlitter_mod;
 pub use TextureBlitter_mod::*;
-// class TextureEntry_mod; export all
-mod TextureEntry_mod;
-pub use TextureEntry_mod::*;
 // class TextureSlotManager_mod; export all
 mod TextureSlotManager_mod;
 pub use TextureSlotManager_mod::*;

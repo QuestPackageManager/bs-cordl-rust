@@ -70,3 +70,6 @@ pub use StallSummaryAnalytic_mod::*;
 // class TestAnalytic_mod; export all
 mod TestAnalytic_mod;
 pub use TestAnalytic_mod::*;
+// class VCProviderAnalytics_mod; export all
+mod VCProviderAnalytics_mod;
+pub use VCProviderAnalytics_mod::*;

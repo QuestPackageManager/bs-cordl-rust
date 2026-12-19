@@ -1,5 +1,8 @@
 // namespace API;
 pub mod API;
+// class ApiLayers_mod; export all
+mod ApiLayers_mod;
+pub use ApiLayers_mod::*;
 // class Constants_mod; export all
 mod Constants_mod;
 pub use Constants_mod::*;
@@ -10,11 +13,17 @@ pub use DiagnosticReport_mod::*;
 pub mod Features;
 // namespace Input;
 pub mod Input;
+// class InternalConstants_mod; export all
+mod InternalConstants_mod;
+pub use InternalConstants_mod::*;
 // namespace NativeTypes;
 pub mod NativeTypes;
 // class OpenXRAnalytics_mod; export all
 mod OpenXRAnalytics_mod;
 pub use OpenXRAnalytics_mod::*;
+// class OpenXRApiVersion_mod; export all
+mod OpenXRApiVersion_mod;
+pub use OpenXRApiVersion_mod::*;
 // class OpenXRLoaderBase_mod; export all
 mod OpenXRLoaderBase_mod;
 pub use OpenXRLoaderBase_mod::*;

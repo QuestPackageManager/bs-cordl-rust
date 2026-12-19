@@ -22,6 +22,3 @@ pub use IProfilerEmitter_mod::*;
 // class ProfilerFrameData_2_mod; export all
 mod ProfilerFrameData_2_mod;
 pub use ProfilerFrameData_2_mod::*;
-// class ProfilerRuntime_mod; export all
-mod ProfilerRuntime_mod;
-pub use ProfilerRuntime_mod::*;

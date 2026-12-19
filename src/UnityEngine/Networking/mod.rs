@@ -10,6 +10,9 @@ pub use DownloadHandlerAudioClip_mod::*;
 // class DownloadHandlerBuffer_mod; export all
 mod DownloadHandlerBuffer_mod;
 pub use DownloadHandlerBuffer_mod::*;
+// class DownloadHandlerFile_mod; export all
+mod DownloadHandlerFile_mod;
+pub use DownloadHandlerFile_mod::*;
 // class DownloadHandlerTexture_mod; export all
 mod DownloadHandlerTexture_mod;
 pub use DownloadHandlerTexture_mod::*;
