@@ -1,3 +1,7 @@
+[hints]
+# THIS IS REQUIRED FOR REASONABLE COMPILE TIMES
+mostly-unused = true
+
 [package]
 name = "bs_cordl"
 version = "0.1.0"
