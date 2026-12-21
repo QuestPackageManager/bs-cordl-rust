@@ -1,129 +1,15 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SteamGameDlcProductSO")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct SteamGameDlcProductSO {
-    __cordl_parent: crate::GlobalNamespace::GameDlcProductSO,
-    pub _appId: u32,
-}
-#[cfg(feature = "cordl_class_SteamGameDlcProductSO")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::SteamGameDlcProductSO {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "SteamGameDlcProductSO";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
-            quest_hook::libil2cpp::Il2CppClass::find("", "SteamGameDlcProductSO")
-                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "SteamGameDlcProductSO"))
-        })
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "SteamGameDlcProductSO")]
-impl std::ops::Deref for crate::GlobalNamespace::SteamGameDlcProductSO {
-    type Target = crate::GlobalNamespace::GameDlcProductSO;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "SteamGameDlcProductSO")]
-impl std::ops::DerefMut for crate::GlobalNamespace::SteamGameDlcProductSO {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "SteamGameDlcProductSO")]
-impl crate::GlobalNamespace::SteamGameDlcProductSO {
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        let __cordl_ctor = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), (), (), 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class()
-                        )
-                    })
-            })
-        };
-        let _cordl_ctor_ret: () =
-            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                <Self as quest_hook::libil2cpp::Type>::class(),
-                                ".ctor",
-                                0usize
-                            )
-                        });
-                __cordl_base_method
-            })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_appId(&mut self) -> quest_hook::libil2cpp::Result<u32> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<(), (), u32, 0usize>("get_appId")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                <Self as quest_hook::libil2cpp::Type>::class(),
-                                "get_appId",
-                                0usize
-                            )
-                        });
-                __cordl_base_method
-            })
-        };
-        let __cordl_ret: u32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_SteamGameDlcProductSO")]
-impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::SteamGameDlcProductSO {
-    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
-    }
-}
-#[cfg(feature = "cordl_class_SteamGameDlcProductSO")]
-impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::SteamGameDlcProductSO {
-    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("", "SteamGameDlcProductSO", feature = "SteamGameDlcProductSO")]
+    class SteamGameDlcProductSO: crate::GlobalNamespace::GameDlcProductSO {
+        fields {
+            pub _appId: u32,
+        }
+        methods {
+            ctor fn New();
+            inst fn _ctor() = ".ctor";
+            inst fn get_appId() -> u32;
+        }
     }
 }

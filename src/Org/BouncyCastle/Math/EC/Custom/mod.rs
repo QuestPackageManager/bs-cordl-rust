@@ -1,6 +1,9 @@
 // namespace Djb;
+#[cfg(feature = "ns_Org+BouncyCastle+Math+EC+Custom+Djb")]
 pub mod Djb;
 // namespace GM;
+#[cfg(feature = "ns_Org+BouncyCastle+Math+EC+Custom+GM")]
 pub mod GM;
 // namespace Sec;
+#[cfg(feature = "ns_Org+BouncyCastle+Math+EC+Custom+Sec")]
 pub mod Sec;

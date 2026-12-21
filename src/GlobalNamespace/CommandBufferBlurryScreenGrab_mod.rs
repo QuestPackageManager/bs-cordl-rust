@@ -1,185 +1,20 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CommandBufferBlurryScreenGrab")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct CommandBufferBlurryScreenGrab {
-    __cordl_parent: crate::GlobalNamespace::CommandBufferGOCore,
-    pub _kawaseBlurRenderer:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::KawaseBlurRendererSO>,
-    pub _kernelSize: crate::GlobalNamespace::KawaseBlurRendererSO_KernelSize,
-    pub _cameraEvent: crate::UnityEngine::Rendering::CameraEvent,
-    pub _downsample: i32,
-}
-#[cfg(feature = "cordl_class_CommandBufferBlurryScreenGrab")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::CommandBufferBlurryScreenGrab {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "CommandBufferBlurryScreenGrab";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
-            quest_hook::libil2cpp::Il2CppClass::find("", "CommandBufferBlurryScreenGrab")
-                .unwrap_or_else(|| {
-                    panic!("Class {}.{} not found", "", "CommandBufferBlurryScreenGrab")
-                })
-        })
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "CommandBufferBlurryScreenGrab")]
-impl std::ops::Deref for crate::GlobalNamespace::CommandBufferBlurryScreenGrab {
-    type Target = crate::GlobalNamespace::CommandBufferGOCore;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "CommandBufferBlurryScreenGrab")]
-impl std::ops::DerefMut for crate::GlobalNamespace::CommandBufferBlurryScreenGrab {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "CommandBufferBlurryScreenGrab")]
-impl crate::GlobalNamespace::CommandBufferBlurryScreenGrab {
-    pub fn CamerasDict(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<
-            crate::System::Collections::Generic::Dictionary_2<
-                quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                quest_hook::libil2cpp::Gc<crate::GlobalNamespace::CommandBufferOwners>,
-            >,
-        >,
-    > {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 7u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    7u16, "CamerasDict"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::System::Collections::Generic::Dictionary_2<
-                quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-                quest_hook::libil2cpp::Gc<crate::GlobalNamespace::CommandBufferOwners>,
-            >,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn CommandBufferCameraEvent(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::CameraEvent> {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 5u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    5u16, "CommandBufferCameraEvent"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: crate::UnityEngine::Rendering::CameraEvent =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn CreateCommandBuffer(
-        &mut self,
-        camera: quest_hook::libil2cpp::Gc<crate::UnityEngine::Camera>,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::UnityEngine::Rendering::CommandBuffer>,
-    > {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 6u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    6u16, "CreateCommandBuffer"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::Rendering::CommandBuffer> =
-            unsafe { cordl_method_info.invoke_unchecked(self, (camera))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        let __cordl_ctor = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), (), (), 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class()
-                        )
-                    })
-            })
-        };
-        let _cordl_ctor_ret: () =
-            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                <Self as quest_hook::libil2cpp::Type>::class(),
-                                ".ctor",
-                                0usize
-                            )
-                        });
-                __cordl_base_method
-            })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_CommandBufferBlurryScreenGrab")]
-impl AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::GlobalNamespace::CommandBufferBlurryScreenGrab
-{
-    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
-    }
-}
-#[cfg(feature = "cordl_class_CommandBufferBlurryScreenGrab")]
-impl AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::GlobalNamespace::CommandBufferBlurryScreenGrab
-{
-    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("", "CommandBufferBlurryScreenGrab", feature = "CommandBufferBlurryScreenGrab")]
+    class CommandBufferBlurryScreenGrab: crate::GlobalNamespace::CommandBufferGOCore {
+        fields {
+            pub _kawaseBlurRenderer: __il::Gc<crate::GlobalNamespace::KawaseBlurRendererSO>,
+            pub _kernelSize: crate::GlobalNamespace::KawaseBlurRendererSO_KernelSize,
+            pub _cameraEvent: crate::UnityEngine::Rendering::CameraEvent,
+            pub _downsample: i32,
+        }
+        methods {
+            virtual(7) fn CamerasDict() -> __il::Gc<crate::System::Collections::Generic::Dictionary_2<__il::Gc<crate::UnityEngine::Camera>, __il::Gc<crate::GlobalNamespace::CommandBufferOwners>>>;
+            virtual(5) fn CommandBufferCameraEvent() -> crate::UnityEngine::Rendering::CameraEvent;
+            virtual(6) fn CreateCommandBuffer(camera: __il::Gc<crate::UnityEngine::Camera>) -> __il::Gc<crate::UnityEngine::Rendering::CommandBuffer>;
+            ctor fn New();
+            inst fn _ctor() = ".ctor";
+        }
     }
 }

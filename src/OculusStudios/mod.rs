@@ -1,8 +1,12 @@
 // namespace GraphQL;
+#[cfg(feature = "ns_OculusStudios+GraphQL")]
 pub mod GraphQL;
 // namespace HierarchyIcons;
+#[cfg(feature = "ns_OculusStudios+HierarchyIcons")]
 pub mod HierarchyIcons;
 // namespace MetaNetworking;
+#[cfg(feature = "ns_OculusStudios+MetaNetworking")]
 pub mod MetaNetworking;
 // namespace Platform;
+#[cfg(feature = "ns_OculusStudios+Platform")]
 pub mod Platform;

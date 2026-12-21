@@ -1,6 +1,9 @@
 // namespace GoogleVr;
+#[cfg(feature = "ns_Unity+XR+GoogleVr")]
 pub mod GoogleVr;
 // namespace Oculus;
+#[cfg(feature = "ns_Unity+XR+Oculus")]
 pub mod Oculus;
 // namespace OpenVR;
+#[cfg(feature = "ns_Unity+XR+OpenVR")]
 pub mod OpenVR;

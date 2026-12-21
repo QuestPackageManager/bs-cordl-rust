@@ -1,111 +1,14 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Unity+Properties+VisitReturnCode")]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-#[cfg_attr(feature = "derive_Clone", derive(Clone))]
-#[cfg_attr(feature = "derive_Copy", derive(Copy))]
-#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
-#[cfg_attr(feature = "derive_Eq", derive(Eq))]
-#[cfg_attr(feature = "derive_Default", derive(Default))]
-#[repr(i32)]
-pub enum VisitReturnCode {
-    #[cfg_attr(feature = "derive_Default", default)]
-    AccessViolation = 6i32,
-    InvalidCast = 5i32,
-    InvalidContainerType = 2i32,
-    InvalidPath = 4i32,
-    MissingPropertyBag = 3i32,
-    NullContainer = 1i32,
-    _cordl_Ok = 0i32,
-}
-#[cfg(feature = "cordl_class_Unity+Properties+VisitReturnCode")]
-unsafe impl quest_hook::libil2cpp::Type for crate::Unity::Properties::VisitReturnCode {
-    type Held<'a> = Self;
-    type HeldRaw = Self;
-    const NAMESPACE: &'static str = "Unity.Properties";
-    const CLASS_NAME: &'static str = "VisitReturnCode";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
-            quest_hook::libil2cpp::Il2CppClass::find("Unity.Properties", "VisitReturnCode")
-                .unwrap_or_else(|| {
-                    panic!(
-                        "Class {}.{} not found",
-                        "Unity.Properties", "VisitReturnCode"
-                    )
-                })
-        })
-    }
-    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref() && <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-}
-#[cfg(feature = "cordl_class_Unity+Properties+VisitReturnCode")]
-unsafe impl quest_hook::libil2cpp::Argument for crate::Unity::Properties::VisitReturnCode {
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
-    }
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        <Self as quest_hook::libil2cpp::Type>::class()
-    }
-    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
-        self as *mut Self as *mut ::std::ffi::c_void
-    }
-}
-#[cfg(feature = "cordl_class_Unity+Properties+VisitReturnCode")]
-unsafe impl quest_hook::libil2cpp::Parameter for crate::Unity::Properties::VisitReturnCode {
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
-    }
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        <Self as quest_hook::libil2cpp::Type>::class()
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
-        actual
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
-        self
-    }
-}
-#[cfg(feature = "cordl_class_Unity+Properties+VisitReturnCode")]
-unsafe impl quest_hook::libil2cpp::Returned for crate::Unity::Properties::VisitReturnCode {
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
-    }
-    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
-        unsafe {
-            quest_hook::libil2cpp::raw::unbox(quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()))
-        }
-    }
-}
-#[cfg(feature = "cordl_class_Unity+Properties+VisitReturnCode")]
-unsafe impl quest_hook::libil2cpp::Return for crate::Unity::Properties::VisitReturnCode {
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
-        self
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
-        actual
+cordl_type! {
+    #[il2cpp("Unity.Properties", "VisitReturnCode")]
+    enum VisitReturnCode: i32 {
+        AccessViolation = 6i32,
+        InvalidCast = 5i32,
+        InvalidContainerType = 2i32,
+        InvalidPath = 4i32,
+        MissingPropertyBag = 3i32,
+        NullContainer = 1i32,
+        _cordl_Ok = 0i32,
     }
 }

@@ -1,6 +1,9 @@
 // namespace Cryptography;
+#[cfg(feature = "ns_Internal+Cryptography")]
 pub mod Cryptography;
 // namespace Runtime;
+#[cfg(feature = "ns_Internal+Runtime")]
 pub mod Runtime;
 // namespace Threading;
+#[cfg(feature = "ns_Internal+Threading")]
 pub mod Threading;

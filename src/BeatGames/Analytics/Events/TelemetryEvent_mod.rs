@@ -1,207 +1,32 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatGames+Analytics+Events+TelemetryEvent")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct TelemetryEvent {
-    __cordl_parent: crate::OSCE::Analytics::BaseAnalyticsEvent,
-    pub event: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-    pub event_time: i64,
-    pub event_family: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-    pub duration_ms: i64,
-    pub value_string: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-    pub value_int: i64,
-    pub device_type: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-    pub vros_major_version: i32,
-    pub runtime_platform: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-    pub client_version: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-    pub game_client_session_id: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-    pub session_time: i64,
-    pub session_order: i64,
-    pub time_since_session_start: i64,
-    pub tags: quest_hook::libil2cpp::Gc<
-        quest_hook::libil2cpp::Il2CppArray<
-            quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-        >,
-    >,
-}
-#[cfg(feature = "cordl_class_BeatGames+Analytics+Events+TelemetryEvent")]
-unsafe impl quest_hook::libil2cpp::Type for crate::BeatGames::Analytics::Events::TelemetryEvent {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "BeatGames.Analytics.Events";
-    const CLASS_NAME: &'static str = "TelemetryEvent";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
-            quest_hook::libil2cpp::Il2CppClass::find("BeatGames.Analytics.Events", "TelemetryEvent")
-                .unwrap_or_else(|| {
-                    panic!(
-                        "Class {}.{} not found",
-                        "BeatGames.Analytics.Events", "TelemetryEvent"
-                    )
-                })
-        })
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "BeatGames+Analytics+Events+TelemetryEvent")]
-impl std::ops::Deref for crate::BeatGames::Analytics::Events::TelemetryEvent {
-    type Target = crate::OSCE::Analytics::BaseAnalyticsEvent;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "BeatGames+Analytics+Events+TelemetryEvent")]
-impl std::ops::DerefMut for crate::BeatGames::Analytics::Events::TelemetryEvent {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "BeatGames+Analytics+Events+TelemetryEvent")]
-impl crate::BeatGames::Analytics::Events::TelemetryEvent {
-    pub fn ApplyBasicFields(
-        &mut self,
-        manager: quest_hook::libil2cpp::Gc<crate::OSCE::Analytics::AnalyticsManager>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 13u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    13u16, "ApplyBasicFields"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (manager))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn ApplyTime(
-        &mut self,
-        manager: quest_hook::libil2cpp::Gc<crate::OSCE::Analytics::AnalyticsManager>,
-        timestamp: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 12u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    12u16, "ApplyTime"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (manager, timestamp))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn GetIDType(&mut self) -> quest_hook::libil2cpp::Result<crate::GlobalNamespace::IDType> {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 7u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    7u16, "GetIDType"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: crate::GlobalNamespace::IDType =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        let __cordl_ctor = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), (), (), 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class()
-                        )
-                    })
-            })
-        };
-        let _cordl_ctor_ret: () =
-            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
-        Ok(__cordl_object.into())
-    }
-    pub fn ReturnEventToPool(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 10u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    10u16, "ReturnEventToPool"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                <Self as quest_hook::libil2cpp::Type>::class(),
-                                ".ctor",
-                                0usize
-                            )
-                        });
-                __cordl_base_method
-            })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_BeatGames+Analytics+Events+TelemetryEvent")]
-impl AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::BeatGames::Analytics::Events::TelemetryEvent
-{
-    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
-    }
-}
-#[cfg(feature = "cordl_class_BeatGames+Analytics+Events+TelemetryEvent")]
-impl AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::BeatGames::Analytics::Events::TelemetryEvent
-{
-    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("BeatGames.Analytics.Events", "TelemetryEvent", feature = "BeatGames+Analytics+Events+TelemetryEvent")]
+    class TelemetryEvent: crate::OSCE::Analytics::BaseAnalyticsEvent {
+        fields {
+            pub event: __il::Gc<__il::Il2CppString>,
+            pub event_time: i64,
+            pub event_family: __il::Gc<__il::Il2CppString>,
+            pub duration_ms: i64,
+            pub value_string: __il::Gc<__il::Il2CppString>,
+            pub value_int: i64,
+            pub device_type: __il::Gc<__il::Il2CppString>,
+            pub vros_major_version: i32,
+            pub runtime_platform: __il::Gc<__il::Il2CppString>,
+            pub client_version: __il::Gc<__il::Il2CppString>,
+            pub game_client_session_id: __il::Gc<__il::Il2CppString>,
+            pub session_time: i64,
+            pub session_order: i64,
+            pub time_since_session_start: i64,
+            pub tags: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>,
+        }
+        methods {
+            virtual(13) fn ApplyBasicFields(manager: __il::Gc<crate::OSCE::Analytics::AnalyticsManager>);
+            virtual(12) fn ApplyTime(manager: __il::Gc<crate::OSCE::Analytics::AnalyticsManager>, timestamp: i32);
+            virtual(7) fn GetIDType() -> crate::GlobalNamespace::IDType;
+            ctor fn New();
+            virtual(10) fn ReturnEventToPool();
+            inst fn _ctor() = ".ctor";
+        }
     }
 }

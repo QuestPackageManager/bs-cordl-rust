@@ -1,217 +1,25 @@
+use crate::__cordl::prelude::*;
+// The parent, `crate::UnityEngine::UIElements::BaseFieldTraits_2<TValueType, TValueUxmlAttributeType>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+TextValueFieldTraits_2")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct TextValueFieldTraits_2<
-    TValueType: quest_hook::libil2cpp::Type,
-    TValueUxmlAttributeType: quest_hook::libil2cpp::Type,
-> {
-    __cordl_parent:
-        crate::UnityEngine::UIElements::BaseFieldTraits_2<TValueType, TValueUxmlAttributeType>,
-    pub m_PlaceholderText:
-        quest_hook::libil2cpp::Gc<crate::UnityEngine::UIElements::UxmlStringAttributeDescription>,
-    pub m_HidePlaceholderOnFocus:
-        quest_hook::libil2cpp::Gc<crate::UnityEngine::UIElements::UxmlBoolAttributeDescription>,
-    pub m_IsReadOnly:
-        quest_hook::libil2cpp::Gc<crate::UnityEngine::UIElements::UxmlBoolAttributeDescription>,
-    pub m_IsDelayed:
-        quest_hook::libil2cpp::Gc<crate::UnityEngine::UIElements::UxmlBoolAttributeDescription>,
-    __cordl_phantom_TValueType: std::marker::PhantomData<TValueType>,
-    __cordl_phantom_TValueUxmlAttributeType: std::marker::PhantomData<TValueUxmlAttributeType>,
-}
-#[cfg(feature = "cordl_class_UnityEngine+UIElements+TextValueFieldTraits_2")]
-unsafe impl<
-        TValueType: quest_hook::libil2cpp::Type,
-        TValueUxmlAttributeType: quest_hook::libil2cpp::Type,
-    > quest_hook::libil2cpp::Type
-    for crate::UnityEngine::UIElements::TextValueFieldTraits_2<TValueType, TValueUxmlAttributeType>
-{
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "UnityEngine.UIElements";
-    const CLASS_NAME: &'static str = "TextValueFieldTraits`2";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::Il2CppClass> =
-            quest_hook::libil2cpp::GenericCache::new();
-        CLASS.get::<Self>(|| {
-            quest_hook::libil2cpp::Il2CppClass::find(
-                "UnityEngine.UIElements",
-                "TextValueFieldTraits`2",
-            )
-            .unwrap_or_else(|| {
-                panic!(
-                    "Class {}.{} not found",
-                    "UnityEngine.UIElements", "TextValueFieldTraits`2"
-                )
-            })
-            .make_generic::<(TValueType, TValueUxmlAttributeType)>()
-            .unwrap_or_else(|e| {
-                panic!(
-                    "failed to instantiate generic class {}.{}: {e:?}",
-                    "UnityEngine.UIElements", "TextValueFieldTraits`2"
-                )
-            })
-            .unwrap_or_else(|| {
-                panic!(
-                    "generic class instantiation returned no class for {}.{}",
-                    "UnityEngine.UIElements", "TextValueFieldTraits`2"
-                )
-            })
-        })
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "UnityEngine+UIElements+TextValueFieldTraits_2")]
-impl<
-        TValueType: quest_hook::libil2cpp::Type,
-        TValueUxmlAttributeType: quest_hook::libil2cpp::Type,
-    > std::ops::Deref
-    for crate::UnityEngine::UIElements::TextValueFieldTraits_2<TValueType, TValueUxmlAttributeType>
-{
-    type Target =
-        crate::UnityEngine::UIElements::BaseFieldTraits_2<TValueType, TValueUxmlAttributeType>;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "UnityEngine+UIElements+TextValueFieldTraits_2")]
-impl<
-        TValueType: quest_hook::libil2cpp::Type,
-        TValueUxmlAttributeType: quest_hook::libil2cpp::Type,
-    > std::ops::DerefMut
-    for crate::UnityEngine::UIElements::TextValueFieldTraits_2<TValueType, TValueUxmlAttributeType>
-{
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "UnityEngine+UIElements+TextValueFieldTraits_2")]
-impl<
-        TValueType: quest_hook::libil2cpp::Type,
-        TValueUxmlAttributeType: quest_hook::libil2cpp::Type,
-    > crate::UnityEngine::UIElements::TextValueFieldTraits_2<TValueType, TValueUxmlAttributeType>
-{
-    pub fn Init(
-        &mut self,
-        ve: quest_hook::libil2cpp::Gc<crate::UnityEngine::UIElements::VisualElement>,
-        bag: quest_hook::libil2cpp::Gc<crate::UnityEngine::UIElements::IUxmlAttributes>,
-        cc: crate::UnityEngine::UIElements::CreationContext,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void>
-    where
-        TValueType: quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Argument
-            + quest_hook::libil2cpp::Returned,
-        TValueUxmlAttributeType: quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Argument
-            + quest_hook::libil2cpp::Returned,
-    {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 4u16)
-            .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 4u16, "Init"));
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (ve, bag, cc))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>>
-    where
-        TValueType: quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Argument
-            + quest_hook::libil2cpp::Returned,
-        TValueUxmlAttributeType: quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Argument
-            + quest_hook::libil2cpp::Returned,
-    {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        let __cordl_ctor = {
-            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                quest_hook::libil2cpp::GenericCache::new();
-            METHOD.get::<(Self, ())>(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), (), (), 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class()
-                        )
-                    })
-            })
-        };
-        let _cordl_ctor_ret: () =
-            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void>
-    where
-        TValueType: quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Argument
-            + quest_hook::libil2cpp::Returned,
-        TValueUxmlAttributeType: quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Argument
-            + quest_hook::libil2cpp::Returned,
-    {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: quest_hook::libil2cpp::GenericCache<quest_hook::libil2cpp::MethodInfo> =
-                quest_hook::libil2cpp::GenericCache::new();
-            METHOD.get::<(Self, ())>(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                <Self as quest_hook::libil2cpp::Type>::class(),
-                                ".ctor",
-                                0usize
-                            )
-                        });
-                __cordl_base_method
-            })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_UnityEngine+UIElements+TextValueFieldTraits_2")]
-impl<
-        TValueType: quest_hook::libil2cpp::Type,
-        TValueUxmlAttributeType: quest_hook::libil2cpp::Type,
-    > AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::UnityEngine::UIElements::TextValueFieldTraits_2<TValueType, TValueUxmlAttributeType>
-{
-    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
-    }
-}
-#[cfg(feature = "cordl_class_UnityEngine+UIElements+TextValueFieldTraits_2")]
-impl<
-        TValueType: quest_hook::libil2cpp::Type,
-        TValueUxmlAttributeType: quest_hook::libil2cpp::Type,
-    > AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::UnityEngine::UIElements::TextValueFieldTraits_2<TValueType, TValueUxmlAttributeType>
-{
-    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("UnityEngine.UIElements", "TextValueFieldTraits`2", feature = "UnityEngine+UIElements+TextValueFieldTraits_2")]
+    class TextValueFieldTraits_2<TValueType, TValueUxmlAttributeType>: crate::UnityEngine::UIElements::BaseFieldTraits_2<TValueType, TValueUxmlAttributeType>, parent_fields = 0x90 {
+        __cordl_parent_m_Label: __il::Gc<crate::UnityEngine::UIElements::UxmlStringAttributeDescription>,
+        __cordl_parent_m_Value: TValueUxmlAttributeType,
+    } {
+        fields {
+            pub m_PlaceholderText: __il::Gc<crate::UnityEngine::UIElements::UxmlStringAttributeDescription>,
+            pub m_HidePlaceholderOnFocus: __il::Gc<crate::UnityEngine::UIElements::UxmlBoolAttributeDescription>,
+            pub m_IsReadOnly: __il::Gc<crate::UnityEngine::UIElements::UxmlBoolAttributeDescription>,
+            pub m_IsDelayed: __il::Gc<crate::UnityEngine::UIElements::UxmlBoolAttributeDescription>,
+        }
+        methods {
+            virtual(4) fn Init(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, bag: __il::Gc<crate::UnityEngine::UIElements::IUxmlAttributes>, cc: crate::UnityEngine::UIElements::CreationContext);
+            ctor fn New();
+            inst fn _ctor() = ".ctor";
+        }
     }
 }
