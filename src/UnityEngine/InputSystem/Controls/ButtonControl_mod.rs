@@ -1,277 +1,31 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+Controls+ButtonControl")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct ButtonControl {
-    __cordl_parent: crate::UnityEngine::InputSystem::Controls::AxisControl,
-    pub m_NeedsToCheckFramePress: bool,
-    pub m_UpdateCountLastPressed: u32,
-    pub m_UpdateCountLastReleased: u32,
-    pub m_LastUpdateWasPress: bool,
-    pub _needsToCheckFramePress_k__BackingField: bool,
-    pub pressPoint: f32,
-}
-#[cfg(feature = "cordl_class_UnityEngine+InputSystem+Controls+ButtonControl")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::UnityEngine::InputSystem::Controls::ButtonControl
-{
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "UnityEngine.InputSystem.Controls";
-    const CLASS_NAME: &'static str = "ButtonControl";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "UnityEngine+InputSystem+Controls+ButtonControl")]
-impl std::ops::Deref for crate::UnityEngine::InputSystem::Controls::ButtonControl {
-    type Target = crate::UnityEngine::InputSystem::Controls::AxisControl;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "UnityEngine+InputSystem+Controls+ButtonControl")]
-impl std::ops::DerefMut for crate::UnityEngine::InputSystem::Controls::ButtonControl {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "UnityEngine+InputSystem+Controls+ButtonControl")]
-impl crate::UnityEngine::InputSystem::Controls::ButtonControl {
-    pub const kMinButtonPressPoint: f32 = 0.0001f32;
-    pub fn BeginTestingForFramePresses(
-        &mut self,
-        currentlyPressed: bool,
-        pressedLastFrame: bool,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool, bool), quest_hook::libil2cpp::Void, 2usize>(
-                        "BeginTestingForFramePresses",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "BeginTestingForFramePresses",
-                            2usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
-            cordl_method_info.invoke_unchecked(self, (currentlyPressed, pressedLastFrame))?
-        };
-        Ok(__cordl_ret.into())
-    }
-    pub fn IsValueConsideredPressed(&mut self, value: f32) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(f32), bool, 1usize>("IsValueConsideredPressed")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "IsValueConsideredPressed",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
-        Ok(__cordl_object.into())
-    }
-    pub fn UpdateWasPressed(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("UpdateWasPressed")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "UpdateWasPressed",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_isPressed(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("get_isPressed")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_isPressed",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_needsToCheckFramePress(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("get_needsToCheckFramePress")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_needsToCheckFramePress",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_pressPointOrDefault(&mut self) -> quest_hook::libil2cpp::Result<f32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f32, 0usize>("get_pressPointOrDefault")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_pressPointOrDefault",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_wasPressedThisFrame(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("get_wasPressedThisFrame")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_wasPressedThisFrame",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_wasReleasedThisFrame(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("get_wasReleasedThisFrame")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_wasReleasedThisFrame",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn set_needsToCheckFramePress(
-        &mut self,
-        value: bool,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "set_needsToCheckFramePress",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "set_needsToCheckFramePress",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_UnityEngine+InputSystem+Controls+ButtonControl")]
-impl quest_hook::libil2cpp::ObjectType
-    for crate::UnityEngine::InputSystem::Controls::ButtonControl
-{
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("UnityEngine.InputSystem.Controls", "ButtonControl", feature = "UnityEngine+InputSystem+Controls+ButtonControl")]
+    class ButtonControl: crate::UnityEngine::InputSystem::Controls::AxisControl, fields_at = 0x12c {
+        fields {
+            pub m_NeedsToCheckFramePress: bool,
+            pub m_UpdateCountLastPressed: u32,
+            pub m_UpdateCountLastReleased: u32,
+            pub m_LastUpdateWasPress: bool,
+            pub _needsToCheckFramePress_k__BackingField: bool,
+            pub pressPoint: f32,
+        }
+        consts {
+            kMinButtonPressPoint: f32 = 0.0001f32;
+        }
+        methods {
+            inst fn BeginTestingForFramePresses(currentlyPressed: bool, pressedLastFrame: bool);
+            inst fn IsValueConsideredPressed(value: f32) -> bool;
+            ctor fn New();
+            inst fn UpdateWasPressed();
+            inst fn _ctor() = ".ctor";
+            inst fn get_isPressed() -> bool;
+            inst fn get_needsToCheckFramePress() -> bool;
+            inst fn get_pressPointOrDefault() -> f32;
+            inst fn get_wasPressedThisFrame() -> bool;
+            inst fn get_wasReleasedThisFrame() -> bool;
+            inst fn set_needsToCheckFramePress(value: bool);
+        }
     }
 }

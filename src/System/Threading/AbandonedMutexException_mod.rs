@@ -1,183 +1,20 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Threading+AbandonedMutexException")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct AbandonedMutexException {
-    __cordl_parent: crate::System::SystemException,
-    pub _mutexIndex: i32,
-    pub _mutex: quest_hook::libil2cpp::Gc<crate::System::Threading::Mutex>,
-}
-#[cfg(feature = "cordl_class_System+Threading+AbandonedMutexException")]
-unsafe impl quest_hook::libil2cpp::Type for crate::System::Threading::AbandonedMutexException {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "System.Threading";
-    const CLASS_NAME: &'static str = "AbandonedMutexException";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "System+Threading+AbandonedMutexException")]
-impl std::ops::Deref for crate::System::Threading::AbandonedMutexException {
-    type Target = crate::System::SystemException;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "System+Threading+AbandonedMutexException")]
-impl std::ops::DerefMut for crate::System::Threading::AbandonedMutexException {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "System+Threading+AbandonedMutexException")]
-impl crate::System::Threading::AbandonedMutexException {
-    pub fn New_0() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
-        Ok(__cordl_object.into())
-    }
-    pub fn New_SerializationInfo_StreamingContext2(
-        info: quest_hook::libil2cpp::Gc<crate::System::Runtime::Serialization::SerializationInfo>,
-        context: crate::System::Runtime::Serialization::StreamingContext,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (info, context))?;
-        Ok(__cordl_object.into())
-    }
-    pub fn New_i32_WaitHandle1(
-        location: i32,
-        handle: quest_hook::libil2cpp::Gc<crate::System::Threading::WaitHandle>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (location, handle))?;
-        Ok(__cordl_object.into())
-    }
-    pub fn SetupException(
-        &mut self,
-        location: i32,
-        handle: quest_hook::libil2cpp::Gc<crate::System::Threading::WaitHandle>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::System::Threading::WaitHandle>,
-                    ), quest_hook::libil2cpp::Void, 2usize>("SetupException")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "SetupException",
-                            2usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (location, handle))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor_0(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor_SerializationInfo_StreamingContext2(
-        &mut self,
-        info: quest_hook::libil2cpp::Gc<crate::System::Runtime::Serialization::SerializationInfo>,
-        context: crate::System::Runtime::Serialization::StreamingContext,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Runtime::Serialization::SerializationInfo,
-                        >,
-                        crate::System::Runtime::Serialization::StreamingContext,
-                    ), quest_hook::libil2cpp::Void, 2usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            2usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (info, context))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor_i32_WaitHandle1(
-        &mut self,
-        location: i32,
-        handle: quest_hook::libil2cpp::Gc<crate::System::Threading::WaitHandle>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        i32,
-                        quest_hook::libil2cpp::Gc<crate::System::Threading::WaitHandle>,
-                    ), quest_hook::libil2cpp::Void, 2usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            2usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (location, handle))? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_System+Threading+AbandonedMutexException")]
-impl quest_hook::libil2cpp::ObjectType for crate::System::Threading::AbandonedMutexException {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("System.Threading", "AbandonedMutexException", feature = "System+Threading+AbandonedMutexException")]
+    class AbandonedMutexException: crate::System::SystemException, fields_at = 0x8c {
+        fields {
+            pub _mutexIndex: i32,
+            pub _mutex: __il::Gc<crate::System::Threading::Mutex>,
+        }
+        methods {
+            ctor fn New_0();
+            ctor fn New_SerializationInfo_StreamingContext2(info: __il::Gc<crate::System::Runtime::Serialization::SerializationInfo>, context: crate::System::Runtime::Serialization::StreamingContext);
+            ctor fn New_i32_WaitHandle1(location: i32, handle: __il::Gc<crate::System::Threading::WaitHandle>);
+            inst fn SetupException(location: i32, handle: __il::Gc<crate::System::Threading::WaitHandle>);
+            inst fn _ctor_0() = ".ctor";
+            inst fn _ctor_SerializationInfo_StreamingContext2(info: __il::Gc<crate::System::Runtime::Serialization::SerializationInfo>, context: crate::System::Runtime::Serialization::StreamingContext) = ".ctor";
+            inst fn _ctor_i32_WaitHandle1(location: i32, handle: __il::Gc<crate::System::Threading::WaitHandle>) = ".ctor";
+        }
     }
 }

@@ -1,134 +1,19 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_WhiteColorOrAlphaGroupEffectManager")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct WhiteColorOrAlphaGroupEffectManager {
-    __cordl_parent: crate::UnityEngine::MonoBehaviour,
-    pub _lightGroup: quest_hook::libil2cpp::Gc<
-        quest_hook::libil2cpp::Il2CppArray<
-            quest_hook::libil2cpp::Gc<crate::GlobalNamespace::LightGroup>,
-        >,
-    >,
-    pub _color: crate::UnityEngine::Color,
-    pub _container: quest_hook::libil2cpp::Gc<crate::Zenject::DiContainer>,
-    pub _whiteColorOrAlphaEffects: quest_hook::libil2cpp::Gc<
-        crate::System::Collections::Generic::List_1<
-            quest_hook::libil2cpp::Gc<crate::GlobalNamespace::WhiteColorOrAlphaGroupEffect>,
-        >,
-    >,
-}
-#[cfg(feature = "cordl_class_WhiteColorOrAlphaGroupEffectManager")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::GlobalNamespace::WhiteColorOrAlphaGroupEffectManager
-{
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "WhiteColorOrAlphaGroupEffectManager";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "WhiteColorOrAlphaGroupEffectManager")]
-impl std::ops::Deref for crate::GlobalNamespace::WhiteColorOrAlphaGroupEffectManager {
-    type Target = crate::UnityEngine::MonoBehaviour;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "WhiteColorOrAlphaGroupEffectManager")]
-impl std::ops::DerefMut for crate::GlobalNamespace::WhiteColorOrAlphaGroupEffectManager {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "WhiteColorOrAlphaGroupEffectManager")]
-impl crate::GlobalNamespace::WhiteColorOrAlphaGroupEffectManager {
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
-        Ok(__cordl_object.into())
-    }
-    pub fn OnDestroy(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("OnDestroy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "OnDestroy",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn Start(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("Start")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Start",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_WhiteColorOrAlphaGroupEffectManager")]
-impl quest_hook::libil2cpp::ObjectType
-    for crate::GlobalNamespace::WhiteColorOrAlphaGroupEffectManager
-{
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("", "WhiteColorOrAlphaGroupEffectManager", feature = "WhiteColorOrAlphaGroupEffectManager")]
+    class WhiteColorOrAlphaGroupEffectManager: crate::UnityEngine::MonoBehaviour {
+        fields {
+            pub _lightGroup: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::LightGroup>>>,
+            pub _color: crate::UnityEngine::Color,
+            pub _container: __il::Gc<crate::Zenject::DiContainer>,
+            pub _whiteColorOrAlphaEffects: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::WhiteColorOrAlphaGroupEffect>>>,
+        }
+        methods {
+            ctor fn New();
+            inst fn OnDestroy();
+            inst fn Start();
+            inst fn _ctor() = ".ctor";
+        }
     }
 }

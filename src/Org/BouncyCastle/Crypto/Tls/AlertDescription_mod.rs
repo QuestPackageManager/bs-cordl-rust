@@ -1,163 +1,46 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+AlertDescription")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct AlertDescription {
-    __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
-}
-#[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+AlertDescription")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::Org::BouncyCastle::Crypto::Tls::AlertDescription
-{
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "Org.BouncyCastle.Crypto.Tls";
-    const CLASS_NAME: &'static str = "AlertDescription";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "Org+BouncyCastle+Crypto+Tls+AlertDescription")]
-impl std::ops::Deref for crate::Org::BouncyCastle::Crypto::Tls::AlertDescription {
-    type Target = quest_hook::libil2cpp::Il2CppObject;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "Org+BouncyCastle+Crypto+Tls+AlertDescription")]
-impl std::ops::DerefMut for crate::Org::BouncyCastle::Crypto::Tls::AlertDescription {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "Org+BouncyCastle+Crypto+Tls+AlertDescription")]
-impl crate::Org::BouncyCastle::Crypto::Tls::AlertDescription {
-    pub const access_denied: u8 = 49u8;
-    pub const bad_certificate: u8 = 42u8;
-    pub const bad_certificate_hash_value: u8 = 114u8;
-    pub const bad_certificate_status_response: u8 = 113u8;
-    pub const bad_record_mac: u8 = 20u8;
-    pub const certificate_expired: u8 = 45u8;
-    pub const certificate_revoked: u8 = 44u8;
-    pub const certificate_unknown: u8 = 46u8;
-    pub const certificate_unobtainable: u8 = 111u8;
-    pub const close_notify: u8 = 0u8;
-    pub const decode_error: u8 = 50u8;
-    pub const decompression_failure: u8 = 30u8;
-    pub const decrypt_error: u8 = 51u8;
-    pub const decryption_failed: u8 = 21u8;
-    pub const export_restriction: u8 = 60u8;
-    pub const handshake_failure: u8 = 40u8;
-    pub const illegal_parameter: u8 = 47u8;
-    pub const inappropriate_fallback: u8 = 86u8;
-    pub const insufficient_security: u8 = 71u8;
-    pub const internal_error: u8 = 80u8;
-    pub const no_certificate: u8 = 41u8;
-    pub const no_renegotiation: u8 = 100u8;
-    pub const protocol_version: u8 = 70u8;
-    pub const record_overflow: u8 = 22u8;
-    pub const unexpected_message: u8 = 10u8;
-    pub const unknown_ca: u8 = 48u8;
-    pub const unknown_psk_identity: u8 = 115u8;
-    pub const unrecognized_name: u8 = 112u8;
-    pub const unsupported_certificate: u8 = 43u8;
-    pub const unsupported_extension: u8 = 110u8;
-    pub const user_canceled: u8 = 90u8;
-    pub fn GetName(
-        alertDescription: u8,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
-    {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (u8),
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        1usize,
-                    >("GetName")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "GetName",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
-            unsafe { cordl_method_info.invoke_unchecked((), (alertDescription))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn GetText(
-        alertDescription: u8,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
-    {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (u8),
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        1usize,
-                    >("GetText")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "GetText",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
-            unsafe { cordl_method_info.invoke_unchecked((), (alertDescription))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+AlertDescription")]
-impl quest_hook::libil2cpp::ObjectType for crate::Org::BouncyCastle::Crypto::Tls::AlertDescription {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("Org.BouncyCastle.Crypto.Tls", "AlertDescription", feature = "Org+BouncyCastle+Crypto+Tls+AlertDescription")]
+    class AlertDescription: __il::Il2CppObject {
+        consts {
+            access_denied: u8 = 49u8;
+            bad_certificate: u8 = 42u8;
+            bad_certificate_hash_value: u8 = 114u8;
+            bad_certificate_status_response: u8 = 113u8;
+            bad_record_mac: u8 = 20u8;
+            certificate_expired: u8 = 45u8;
+            certificate_revoked: u8 = 44u8;
+            certificate_unknown: u8 = 46u8;
+            certificate_unobtainable: u8 = 111u8;
+            close_notify: u8 = 0u8;
+            decode_error: u8 = 50u8;
+            decompression_failure: u8 = 30u8;
+            decrypt_error: u8 = 51u8;
+            decryption_failed: u8 = 21u8;
+            export_restriction: u8 = 60u8;
+            handshake_failure: u8 = 40u8;
+            illegal_parameter: u8 = 47u8;
+            inappropriate_fallback: u8 = 86u8;
+            insufficient_security: u8 = 71u8;
+            internal_error: u8 = 80u8;
+            no_certificate: u8 = 41u8;
+            no_renegotiation: u8 = 100u8;
+            protocol_version: u8 = 70u8;
+            record_overflow: u8 = 22u8;
+            unexpected_message: u8 = 10u8;
+            unknown_ca: u8 = 48u8;
+            unknown_psk_identity: u8 = 115u8;
+            unrecognized_name: u8 = 112u8;
+            unsupported_certificate: u8 = 43u8;
+            unsupported_extension: u8 = 110u8;
+            user_canceled: u8 = 90u8;
+        }
+        methods {
+            static fn GetName(alertDescription: u8) -> __il::Gc<__il::Il2CppString>;
+            static fn GetText(alertDescription: u8) -> __il::Gc<__il::Il2CppString>;
+            ctor fn New();
+            inst fn _ctor() = ".ctor";
+        }
     }
 }

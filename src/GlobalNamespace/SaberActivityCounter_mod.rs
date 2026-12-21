@@ -1,396 +1,45 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SaberActivityCounter")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct SaberActivityCounter {
-    __cordl_parent: crate::UnityEngine::MonoBehaviour,
-    pub _averageWindowDuration: f32,
-    pub _valuesPerSecond: f32,
-    pub _increaseSpeed: f32,
-    pub _decreaseSpeed: f32,
-    pub _movementSensitivityThreshold: f32,
-    pub _saberManager: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::SaberManager>,
-    pub _gamePause: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::IGamePause>,
-    pub totalDistanceDidChangeEvent: quest_hook::libil2cpp::Gc<crate::System::Action_1<f32>>,
-    pub _prevLeftSaberTipPos: crate::UnityEngine::Vector3,
-    pub _prevRightSaberTipPos: crate::UnityEngine::Vector3,
-    pub _prevLeftHandPos: crate::UnityEngine::Vector3,
-    pub _prevRightHandPos: crate::UnityEngine::Vector3,
-    pub _hasPrevPos: bool,
-    pub _leftSaberMovementDistance: f32,
-    pub _rightSaberMovementDistance: f32,
-    pub _leftHandMovementDistance: f32,
-    pub _rightHandMovementDistance: f32,
-    pub _saberMovementHistoryRecorder:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MovementHistoryRecorder>,
-    pub _handMovementHistoryRecorder:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MovementHistoryRecorder>,
-}
-#[cfg(feature = "cordl_class_SaberActivityCounter")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::SaberActivityCounter {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "SaberActivityCounter";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "SaberActivityCounter")]
-impl std::ops::Deref for crate::GlobalNamespace::SaberActivityCounter {
-    type Target = crate::UnityEngine::MonoBehaviour;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "SaberActivityCounter")]
-impl std::ops::DerefMut for crate::GlobalNamespace::SaberActivityCounter {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "SaberActivityCounter")]
-impl crate::GlobalNamespace::SaberActivityCounter {
-    pub fn Awake(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("Awake")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Awake",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn HandleDidPauseEvent(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("HandleDidPauseEvent")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "HandleDidPauseEvent",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn HandleSaberPositionsWereUpdated(
-        &mut self,
-        leftSaber: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::Saber>,
-        rightSaber: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::Saber>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::Saber>,
-                        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::Saber>,
-                    ), quest_hook::libil2cpp::Void, 2usize>(
-                        "HandleSaberPositionsWereUpdated"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "HandleSaberPositionsWereUpdated",
-                            2usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (leftSaber, rightSaber))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
-        Ok(__cordl_object.into())
-    }
-    pub fn OnDestroy(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("OnDestroy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "OnDestroy",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn Start(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("Start")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Start",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn add_totalDistanceDidChangeEvent(
-        &mut self,
-        value: quest_hook::libil2cpp::Gc<crate::System::Action_1<f32>>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<crate::System::Action_1<f32>>),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("add_totalDistanceDidChangeEvent")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "add_totalDistanceDidChangeEvent", 1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_handMovementAveragingValueRecorder(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::AveragingValueRecorder>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::AveragingValueRecorder,
-                        >,
-                        0usize,
-                    >("get_handMovementAveragingValueRecorder")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_handMovementAveragingValueRecorder", 0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::AveragingValueRecorder> =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_leftHandMovementDistance(&mut self) -> quest_hook::libil2cpp::Result<f32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f32, 0usize>("get_leftHandMovementDistance")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_leftHandMovementDistance",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_leftSaberMovementDistance(&mut self) -> quest_hook::libil2cpp::Result<f32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f32, 0usize>("get_leftSaberMovementDistance")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_leftSaberMovementDistance",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_rightHandMovementDistance(&mut self) -> quest_hook::libil2cpp::Result<f32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f32, 0usize>("get_rightHandMovementDistance")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_rightHandMovementDistance",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_rightSaberMovementDistance(&mut self) -> quest_hook::libil2cpp::Result<f32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), f32, 0usize>("get_rightSaberMovementDistance")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_rightSaberMovementDistance",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: f32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_saberMovementAveragingValueRecorder(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::AveragingValueRecorder>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::AveragingValueRecorder,
-                        >,
-                        0usize,
-                    >("get_saberMovementAveragingValueRecorder")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_saberMovementAveragingValueRecorder", 0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::AveragingValueRecorder> =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn remove_totalDistanceDidChangeEvent(
-        &mut self,
-        value: quest_hook::libil2cpp::Gc<crate::System::Action_1<f32>>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<crate::System::Action_1<f32>>),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("remove_totalDistanceDidChangeEvent")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "remove_totalDistanceDidChangeEvent", 1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_SaberActivityCounter")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::SaberActivityCounter {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("", "SaberActivityCounter", feature = "SaberActivityCounter")]
+    class SaberActivityCounter: crate::UnityEngine::MonoBehaviour {
+        fields {
+            pub _averageWindowDuration: f32,
+            pub _valuesPerSecond: f32,
+            pub _increaseSpeed: f32,
+            pub _decreaseSpeed: f32,
+            pub _movementSensitivityThreshold: f32,
+            pub _saberManager: __il::Gc<crate::GlobalNamespace::SaberManager>,
+            pub _gamePause: __il::Gc<crate::GlobalNamespace::IGamePause>,
+            pub totalDistanceDidChangeEvent: __il::Gc<crate::System::Action_1<f32>>,
+            pub _prevLeftSaberTipPos: crate::UnityEngine::Vector3,
+            pub _prevRightSaberTipPos: crate::UnityEngine::Vector3,
+            pub _prevLeftHandPos: crate::UnityEngine::Vector3,
+            pub _prevRightHandPos: crate::UnityEngine::Vector3,
+            pub _hasPrevPos: bool,
+            pub _leftSaberMovementDistance: f32,
+            pub _rightSaberMovementDistance: f32,
+            pub _leftHandMovementDistance: f32,
+            pub _rightHandMovementDistance: f32,
+            pub _saberMovementHistoryRecorder: __il::Gc<crate::GlobalNamespace::MovementHistoryRecorder>,
+            pub _handMovementHistoryRecorder: __il::Gc<crate::GlobalNamespace::MovementHistoryRecorder>,
+        }
+        methods {
+            inst fn Awake();
+            inst fn HandleDidPauseEvent();
+            inst fn HandleSaberPositionsWereUpdated(leftSaber: __il::Gc<crate::GlobalNamespace::Saber>, rightSaber: __il::Gc<crate::GlobalNamespace::Saber>);
+            ctor fn New();
+            inst fn OnDestroy();
+            inst fn Start();
+            inst fn _ctor() = ".ctor";
+            inst fn add_totalDistanceDidChangeEvent(value: __il::Gc<crate::System::Action_1<f32>>);
+            inst fn get_handMovementAveragingValueRecorder() -> __il::Gc<crate::GlobalNamespace::AveragingValueRecorder>;
+            inst fn get_leftHandMovementDistance() -> f32;
+            inst fn get_leftSaberMovementDistance() -> f32;
+            inst fn get_rightHandMovementDistance() -> f32;
+            inst fn get_rightSaberMovementDistance() -> f32;
+            inst fn get_saberMovementAveragingValueRecorder() -> __il::Gc<crate::GlobalNamespace::AveragingValueRecorder>;
+            inst fn remove_totalDistanceDidChangeEvent(value: __il::Gc<crate::System::Action_1<f32>>);
+        }
     }
 }

@@ -1,185 +1,22 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLobbyCenterScreenLayoutAnimator")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct MultiplayerLobbyCenterScreenLayoutAnimator {
-    __cordl_parent: crate::UnityEngine::MonoBehaviour,
-    pub _nextLevelTransform: quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
-    pub _nextLevelBasePosition: quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
-    pub _nextLevelCountdownPosition: quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
-    pub _transitionDuration: f32,
-    pub _tweeningManager: quest_hook::libil2cpp::Gc<crate::Tweening::TimeTweeningManager>,
-}
-#[cfg(feature = "cordl_class_MultiplayerLobbyCenterScreenLayoutAnimator")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::GlobalNamespace::MultiplayerLobbyCenterScreenLayoutAnimator
-{
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "MultiplayerLobbyCenterScreenLayoutAnimator";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "MultiplayerLobbyCenterScreenLayoutAnimator")]
-impl std::ops::Deref for crate::GlobalNamespace::MultiplayerLobbyCenterScreenLayoutAnimator {
-    type Target = crate::UnityEngine::MonoBehaviour;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "MultiplayerLobbyCenterScreenLayoutAnimator")]
-impl std::ops::DerefMut for crate::GlobalNamespace::MultiplayerLobbyCenterScreenLayoutAnimator {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "MultiplayerLobbyCenterScreenLayoutAnimator")]
-impl crate::GlobalNamespace::MultiplayerLobbyCenterScreenLayoutAnimator {
-    pub fn Move(
-        &mut self,
-        from: crate::UnityEngine::Vector3,
-        to: crate::UnityEngine::Vector3,
-        duration: f32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        crate::UnityEngine::Vector3,
-                        crate::UnityEngine::Vector3,
-                        f32,
-                    ), quest_hook::libil2cpp::Void, 3usize>("Move")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Move",
-                            3usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (from, to, duration))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
-        Ok(__cordl_object.into())
-    }
-    pub fn StartCountdown(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("StartCountdown")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "StartCountdown",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn StopCountdown(
-        &mut self,
-        instant: bool,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>("StopCountdown")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "StopCountdown",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (instant))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _Move_b__7_0(
-        &mut self,
-        pos: crate::UnityEngine::Vector3,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::UnityEngine::Vector3),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("<Move>b__7_0")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "<Move>b__7_0", 1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (pos))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_MultiplayerLobbyCenterScreenLayoutAnimator")]
-impl quest_hook::libil2cpp::ObjectType
-    for crate::GlobalNamespace::MultiplayerLobbyCenterScreenLayoutAnimator
-{
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("", "MultiplayerLobbyCenterScreenLayoutAnimator", feature = "MultiplayerLobbyCenterScreenLayoutAnimator")]
+    class MultiplayerLobbyCenterScreenLayoutAnimator: crate::UnityEngine::MonoBehaviour {
+        fields {
+            pub _nextLevelTransform: __il::Gc<crate::UnityEngine::RectTransform>,
+            pub _nextLevelBasePosition: __il::Gc<crate::UnityEngine::RectTransform>,
+            pub _nextLevelCountdownPosition: __il::Gc<crate::UnityEngine::RectTransform>,
+            pub _transitionDuration: f32,
+            pub _tweeningManager: __il::Gc<crate::Tweening::TimeTweeningManager>,
+        }
+        methods {
+            inst fn Move(from: crate::UnityEngine::Vector3, to: crate::UnityEngine::Vector3, duration: f32);
+            ctor fn New();
+            inst fn StartCountdown();
+            inst fn StopCountdown(instant: bool);
+            inst fn _Move_b__7_0(pos: crate::UnityEngine::Vector3) = "<Move>b__7_0";
+            inst fn _ctor() = ".ctor";
+        }
     }
 }

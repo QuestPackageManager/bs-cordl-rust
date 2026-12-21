@@ -1,6 +1,9 @@
 // namespace CSharp;
+#[cfg(feature = "ns_Microsoft+CSharp")]
 pub mod CSharp;
 // namespace CodeAnalysis;
+#[cfg(feature = "ns_Microsoft+CodeAnalysis")]
 pub mod CodeAnalysis;
 // namespace Win32;
+#[cfg(feature = "ns_Microsoft+Win32")]
 pub mod Win32;

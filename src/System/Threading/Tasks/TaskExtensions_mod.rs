@@ -1,96 +1,10 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Threading+Tasks+TaskExtensions")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct TaskExtensions {
-    __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
-}
-#[cfg(feature = "cordl_class_System+Threading+Tasks+TaskExtensions")]
-unsafe impl quest_hook::libil2cpp::Type for crate::System::Threading::Tasks::TaskExtensions {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "System.Threading.Tasks";
-    const CLASS_NAME: &'static str = "TaskExtensions";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "System+Threading+Tasks+TaskExtensions")]
-impl std::ops::Deref for crate::System::Threading::Tasks::TaskExtensions {
-    type Target = quest_hook::libil2cpp::Il2CppObject;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "System+Threading+Tasks+TaskExtensions")]
-impl std::ops::DerefMut for crate::System::Threading::Tasks::TaskExtensions {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "System+Threading+Tasks+TaskExtensions")]
-impl crate::System::Threading::Tasks::TaskExtensions {
-    pub fn Unwrap<TResult>(
-        task: quest_hook::libil2cpp::Gc<
-            crate::System::Threading::Tasks::Task_1<
-                quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task_1<TResult>>,
-            >,
-        >,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::System::Threading::Tasks::Task_1<TResult>>,
-    >
-    where
-        TResult: quest_hook::libil2cpp::Type
-            + quest_hook::libil2cpp::Argument
-            + quest_hook::libil2cpp::Returned,
-    {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::System::Threading::Tasks::Task_1<
-                                quest_hook::libil2cpp::Gc<
-                                    crate::System::Threading::Tasks::Task_1<TResult>,
-                                >,
-                            >,
-                        >),
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Threading::Tasks::Task_1<TResult>,
-                        >,
-                        1usize,
-                    >("Unwrap")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(), "Unwrap",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::System::Threading::Tasks::Task_1<TResult>,
-        > = unsafe { cordl_method_info.invoke_unchecked((), (task))? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_System+Threading+Tasks+TaskExtensions")]
-impl quest_hook::libil2cpp::ObjectType for crate::System::Threading::Tasks::TaskExtensions {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("System.Threading.Tasks", "TaskExtensions", feature = "System+Threading+Tasks+TaskExtensions")]
+    class TaskExtensions: __il::Il2CppObject {
+        methods {
+            static fn Unwrap<TResult>(task: __il::Gc<crate::System::Threading::Tasks::Task_1<__il::Gc<crate::System::Threading::Tasks::Task_1<TResult>>>>) -> __il::Gc<crate::System::Threading::Tasks::Task_1<TResult>>;
+        }
     }
 }

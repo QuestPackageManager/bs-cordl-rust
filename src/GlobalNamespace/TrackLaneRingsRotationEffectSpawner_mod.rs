@@ -1,267 +1,39 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TrackLaneRingsRotationEffectSpawner")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct TrackLaneRingsRotationEffectSpawner {
-    __cordl_parent: crate::UnityEngine::MonoBehaviour,
-    pub _trackLaneRingsRotationEffect:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::TrackLaneRingsRotationEffect>,
-    pub _beatmapEventType: crate::GlobalNamespace::BasicBeatmapEventType,
-    pub _rotation: f32,
-    pub _rotationStep: f32,
-    pub _rotationStepType:
-        crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner_RotationStepType,
-    pub _rotationPropagationSpeed: i32,
-    pub _rotationFlexySpeed: f32,
-    pub _beatmapCallbacksController:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapCallbacksController>,
-    pub _random: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::IRandom>,
-    pub _beatmapDataCallbackWrapper:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::BeatmapDataCallbackWrapper>,
-}
-#[cfg(feature = "cordl_class_TrackLaneRingsRotationEffectSpawner")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner
-{
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "TrackLaneRingsRotationEffectSpawner";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "TrackLaneRingsRotationEffectSpawner")]
-impl std::ops::Deref for crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner {
-    type Target = crate::UnityEngine::MonoBehaviour;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "TrackLaneRingsRotationEffectSpawner")]
-impl std::ops::DerefMut for crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "TrackLaneRingsRotationEffectSpawner")]
-impl crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner {
-    #[cfg(feature = "TrackLaneRingsRotationEffectSpawner+RotationStepType")]
-    pub type RotationStepType =
-        crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner_RotationStepType;
-    pub fn HandleBeatmapEvent(
-        &mut self,
-        basicBeatmapEventData: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::BasicBeatmapEventData,
-        >,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::BasicBeatmapEventData,
-                        >),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("HandleBeatmapEvent")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "HandleBeatmapEvent", 1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (basicBeatmapEventData))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
-        Ok(__cordl_object.into())
-    }
-    pub fn OnDestroy(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("OnDestroy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "OnDestroy",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn Start(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("Start")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Start",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_TrackLaneRingsRotationEffectSpawner")]
-impl quest_hook::libil2cpp::ObjectType
-    for crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner
-{
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
-    }
-}
-#[cfg(feature = "cordl_class_TrackLaneRingsRotationEffectSpawner+RotationStepType")]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-#[cfg_attr(feature = "derive_Clone", derive(Clone))]
-#[cfg_attr(feature = "derive_Copy", derive(Copy))]
-#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
-#[cfg_attr(feature = "derive_Eq", derive(Eq))]
-#[cfg_attr(feature = "derive_Default", derive(Default))]
-#[repr(i32)]
-pub enum TrackLaneRingsRotationEffectSpawner_RotationStepType {
-    #[cfg_attr(feature = "derive_Default", default)]
-    MaxOr0 = 2i32,
-    Range = 1i32,
-    Range0ToMax = 0i32,
-}
-#[cfg(feature = "cordl_class_TrackLaneRingsRotationEffectSpawner+RotationStepType")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner_RotationStepType
-{
-    type Held<'a> = Self;
-    type HeldRaw = Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "TrackLaneRingsRotationEffectSpawner/RotationStepType";
-    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref() && <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-}
-#[cfg(feature = "cordl_class_TrackLaneRingsRotationEffectSpawner+RotationStepType")]
-unsafe impl quest_hook::libil2cpp::Argument
-    for crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner_RotationStepType
-{
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
-    }
-    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
-        self as *mut Self as *mut ::std::ffi::c_void
-    }
-}
-#[cfg(feature = "cordl_class_TrackLaneRingsRotationEffectSpawner+RotationStepType")]
-unsafe impl quest_hook::libil2cpp::Parameter
-    for crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner_RotationStepType
-{
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
-        actual
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
-        self
-    }
-}
-#[cfg(feature = "cordl_class_TrackLaneRingsRotationEffectSpawner+RotationStepType")]
-unsafe impl quest_hook::libil2cpp::Returned
-    for crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner_RotationStepType
-{
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
-    }
-    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
-        unsafe {
-            quest_hook::libil2cpp::raw::unbox(quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()))
+cordl_type! {
+    #[il2cpp("", "TrackLaneRingsRotationEffectSpawner", feature = "TrackLaneRingsRotationEffectSpawner")]
+    class TrackLaneRingsRotationEffectSpawner: crate::UnityEngine::MonoBehaviour {
+        fields {
+            pub _trackLaneRingsRotationEffect: __il::Gc<crate::GlobalNamespace::TrackLaneRingsRotationEffect>,
+            pub _beatmapEventType: crate::GlobalNamespace::BasicBeatmapEventType,
+            pub _rotation: f32,
+            pub _rotationStep: f32,
+            pub _rotationStepType: crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner_RotationStepType,
+            pub _rotationPropagationSpeed: i32,
+            pub _rotationFlexySpeed: f32,
+            pub _beatmapCallbacksController: __il::Gc<crate::GlobalNamespace::BeatmapCallbacksController>,
+            pub _random: __il::Gc<crate::GlobalNamespace::IRandom>,
+            pub _beatmapDataCallbackWrapper: __il::Gc<crate::GlobalNamespace::BeatmapDataCallbackWrapper>,
+        }
+        types {
+            #[cfg(feature = "TrackLaneRingsRotationEffectSpawner+RotationStepType")]
+            pub RotationStepType = crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner_RotationStepType;
+        }
+        methods {
+            inst fn HandleBeatmapEvent(basicBeatmapEventData: __il::Gc<crate::GlobalNamespace::BasicBeatmapEventData>);
+            ctor fn New();
+            inst fn OnDestroy();
+            inst fn Start();
+            inst fn _ctor() = ".ctor";
         }
     }
 }
 #[cfg(feature = "cordl_class_TrackLaneRingsRotationEffectSpawner+RotationStepType")]
-unsafe impl quest_hook::libil2cpp::Return
-    for crate::GlobalNamespace::TrackLaneRingsRotationEffectSpawner_RotationStepType
-{
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
-        self
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
-        actual
+cordl_type! {
+    #[il2cpp("", "TrackLaneRingsRotationEffectSpawner/RotationStepType")]
+    enum TrackLaneRingsRotationEffectSpawner_RotationStepType: i32 {
+        MaxOr0 = 2i32,
+        Range = 1i32,
+        Range0ToMax = 0i32,
     }
 }

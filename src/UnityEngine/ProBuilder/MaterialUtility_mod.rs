@@ -1,102 +1,11 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+MaterialUtility")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct MaterialUtility {
-    __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
-}
-#[cfg(feature = "cordl_class_UnityEngine+ProBuilder+MaterialUtility")]
-unsafe impl quest_hook::libil2cpp::Type for crate::UnityEngine::ProBuilder::MaterialUtility {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "UnityEngine.ProBuilder";
-    const CLASS_NAME: &'static str = "MaterialUtility";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "UnityEngine+ProBuilder+MaterialUtility")]
-impl std::ops::Deref for crate::UnityEngine::ProBuilder::MaterialUtility {
-    type Target = quest_hook::libil2cpp::Il2CppObject;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "UnityEngine+ProBuilder+MaterialUtility")]
-impl std::ops::DerefMut for crate::UnityEngine::ProBuilder::MaterialUtility {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "UnityEngine+ProBuilder+MaterialUtility")]
-impl crate::UnityEngine::ProBuilder::MaterialUtility {
-    pub fn GetMaterialCount(
-        renderer: quest_hook::libil2cpp::Gc<crate::UnityEngine::Renderer>,
-    ) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::UnityEngine::Renderer>),
-                        i32,
-                        1usize,
-                    >("GetMaterialCount")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetMaterialCount", 1usize
-                        )
-                    })
-            });
-        let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked((), (renderer))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn GetSharedMaterial(
-        renderer: quest_hook::libil2cpp::Gc<crate::UnityEngine::Renderer>,
-        index: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>>
-    {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<crate::UnityEngine::Renderer>, i32),
-                        quest_hook::libil2cpp::Gc<crate::UnityEngine::Material>,
-                        2usize,
-                    >("GetSharedMaterial")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "GetSharedMaterial", 2usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::Material> =
-            unsafe { cordl_method_info.invoke_unchecked((), (renderer, index))? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_UnityEngine+ProBuilder+MaterialUtility")]
-impl quest_hook::libil2cpp::ObjectType for crate::UnityEngine::ProBuilder::MaterialUtility {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("UnityEngine.ProBuilder", "MaterialUtility", feature = "UnityEngine+ProBuilder+MaterialUtility")]
+    class MaterialUtility: __il::Il2CppObject {
+        methods {
+            static fn GetMaterialCount(renderer: __il::Gc<crate::UnityEngine::Renderer>) -> i32;
+            static fn GetSharedMaterial(renderer: __il::Gc<crate::UnityEngine::Renderer>, index: i32) -> __il::Gc<crate::UnityEngine::Material>;
+        }
     }
 }

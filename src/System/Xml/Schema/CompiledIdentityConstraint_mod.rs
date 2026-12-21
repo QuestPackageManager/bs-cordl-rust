@@ -1,318 +1,36 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Schema+CompiledIdentityConstraint")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct CompiledIdentityConstraint {
-    __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
-    pub name: quest_hook::libil2cpp::Gc<crate::System::Xml::XmlQualifiedName>,
-    pub role: crate::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole,
-    pub selector: quest_hook::libil2cpp::Gc<crate::System::Xml::Schema::Asttree>,
-    pub fields: quest_hook::libil2cpp::Gc<
-        quest_hook::libil2cpp::Il2CppArray<
-            quest_hook::libil2cpp::Gc<crate::System::Xml::Schema::Asttree>,
-        >,
-    >,
-    pub refer: quest_hook::libil2cpp::Gc<crate::System::Xml::XmlQualifiedName>,
-}
-#[cfg(feature = "cordl_class_System+Xml+Schema+CompiledIdentityConstraint")]
-unsafe impl quest_hook::libil2cpp::Type for crate::System::Xml::Schema::CompiledIdentityConstraint {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "System.Xml.Schema";
-    const CLASS_NAME: &'static str = "CompiledIdentityConstraint";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "System+Xml+Schema+CompiledIdentityConstraint")]
-impl std::ops::Deref for crate::System::Xml::Schema::CompiledIdentityConstraint {
-    type Target = quest_hook::libil2cpp::Il2CppObject;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "System+Xml+Schema+CompiledIdentityConstraint")]
-impl std::ops::DerefMut for crate::System::Xml::Schema::CompiledIdentityConstraint {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "System+Xml+Schema+CompiledIdentityConstraint")]
-impl crate::System::Xml::Schema::CompiledIdentityConstraint {
-    #[cfg(feature = "System+Xml+Schema+CompiledIdentityConstraint+ConstraintRole")]
-    pub type ConstraintRole = crate::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole;
-    pub fn New_0() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
-        Ok(__cordl_object.into())
-    }
-    pub fn New_XmlSchemaIdentityConstraint_XmlNamespaceManager1(
-        constraint: quest_hook::libil2cpp::Gc<
-            crate::System::Xml::Schema::XmlSchemaIdentityConstraint,
-        >,
-        nsmgr: quest_hook::libil2cpp::Gc<crate::System::Xml::XmlNamespaceManager>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (constraint, nsmgr))?;
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor_0(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor_XmlSchemaIdentityConstraint_XmlNamespaceManager1(
-        &mut self,
-        constraint: quest_hook::libil2cpp::Gc<
-            crate::System::Xml::Schema::XmlSchemaIdentityConstraint,
-        >,
-        nsmgr: quest_hook::libil2cpp::Gc<crate::System::Xml::XmlNamespaceManager>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Xml::Schema::XmlSchemaIdentityConstraint,
-                        >,
-                        quest_hook::libil2cpp::Gc<crate::System::Xml::XmlNamespaceManager>,
-                    ), quest_hook::libil2cpp::Void, 2usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            2usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (constraint, nsmgr))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_Fields(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<
-            quest_hook::libil2cpp::Il2CppArray<
-                quest_hook::libil2cpp::Gc<crate::System::Xml::Schema::Asttree>,
-            >,
-        >,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        quest_hook::libil2cpp::Il2CppArray<
-                            quest_hook::libil2cpp::Gc<crate::System::Xml::Schema::Asttree>,
-                        >,
-                    >, 0usize>("get_Fields")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_Fields",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            quest_hook::libil2cpp::Il2CppArray<
-                quest_hook::libil2cpp::Gc<crate::System::Xml::Schema::Asttree>,
-            >,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_Role(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        crate::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        crate::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole,
-                        0usize,
-                    >("get_Role")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_Role", 0usize
-                        )
-                    })
-            });
-        let __cordl_ret: crate::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_Selector(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::System::Xml::Schema::Asttree>>
-    {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<crate::System::Xml::Schema::Asttree>,
-                        0usize,
-                    >("get_Selector")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_Selector", 0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<crate::System::Xml::Schema::Asttree> =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_System+Xml+Schema+CompiledIdentityConstraint")]
-impl quest_hook::libil2cpp::ObjectType for crate::System::Xml::Schema::CompiledIdentityConstraint {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
-    }
-}
-#[cfg(feature = "cordl_class_System+Xml+Schema+CompiledIdentityConstraint+ConstraintRole")]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-#[cfg_attr(feature = "derive_Clone", derive(Clone))]
-#[cfg_attr(feature = "derive_Copy", derive(Copy))]
-#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
-#[cfg_attr(feature = "derive_Eq", derive(Eq))]
-#[cfg_attr(feature = "derive_Default", derive(Default))]
-#[repr(i32)]
-pub enum CompiledIdentityConstraint_ConstraintRole {
-    #[cfg_attr(feature = "derive_Default", default)]
-    Key = 1i32,
-    Keyref = 2i32,
-    Unique = 0i32,
-}
-#[cfg(feature = "cordl_class_System+Xml+Schema+CompiledIdentityConstraint+ConstraintRole")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole
-{
-    type Held<'a> = Self;
-    type HeldRaw = Self;
-    const NAMESPACE: &'static str = "System.Xml.Schema";
-    const CLASS_NAME: &'static str = "CompiledIdentityConstraint/ConstraintRole";
-    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref() && <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-}
-#[cfg(feature = "cordl_class_System+Xml+Schema+CompiledIdentityConstraint+ConstraintRole")]
-unsafe impl quest_hook::libil2cpp::Argument
-    for crate::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole
-{
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
-    }
-    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
-        self as *mut Self as *mut ::std::ffi::c_void
-    }
-}
-#[cfg(feature = "cordl_class_System+Xml+Schema+CompiledIdentityConstraint+ConstraintRole")]
-unsafe impl quest_hook::libil2cpp::Parameter
-    for crate::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole
-{
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
-        actual
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
-        self
-    }
-}
-#[cfg(feature = "cordl_class_System+Xml+Schema+CompiledIdentityConstraint+ConstraintRole")]
-unsafe impl quest_hook::libil2cpp::Returned
-    for crate::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole
-{
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
-    }
-    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
-        unsafe {
-            quest_hook::libil2cpp::raw::unbox(quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()))
+cordl_type! {
+    #[il2cpp("System.Xml.Schema", "CompiledIdentityConstraint", feature = "System+Xml+Schema+CompiledIdentityConstraint")]
+    class CompiledIdentityConstraint: __il::Il2CppObject {
+        fields {
+            pub name: __il::Gc<crate::System::Xml::XmlQualifiedName>,
+            pub role: crate::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole,
+            pub selector: __il::Gc<crate::System::Xml::Schema::Asttree>,
+            pub fields: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Xml::Schema::Asttree>>>,
+            pub refer: __il::Gc<crate::System::Xml::XmlQualifiedName>,
+        }
+        types {
+            #[cfg(feature = "System+Xml+Schema+CompiledIdentityConstraint+ConstraintRole")]
+            pub ConstraintRole = crate::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole;
+        }
+        methods {
+            ctor fn New_0();
+            ctor fn New_XmlSchemaIdentityConstraint_XmlNamespaceManager1(constraint: __il::Gc<crate::System::Xml::Schema::XmlSchemaIdentityConstraint>, nsmgr: __il::Gc<crate::System::Xml::XmlNamespaceManager>);
+            inst fn _ctor_0() = ".ctor";
+            inst fn _ctor_XmlSchemaIdentityConstraint_XmlNamespaceManager1(constraint: __il::Gc<crate::System::Xml::Schema::XmlSchemaIdentityConstraint>, nsmgr: __il::Gc<crate::System::Xml::XmlNamespaceManager>) = ".ctor";
+            inst fn get_Fields() -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Xml::Schema::Asttree>>>;
+            inst fn get_Role() -> crate::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole;
+            inst fn get_Selector() -> __il::Gc<crate::System::Xml::Schema::Asttree>;
         }
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+Schema+CompiledIdentityConstraint+ConstraintRole")]
-unsafe impl quest_hook::libil2cpp::Return
-    for crate::System::Xml::Schema::CompiledIdentityConstraint_ConstraintRole
-{
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
-        self
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
-        actual
+cordl_type! {
+    #[il2cpp("System.Xml.Schema", "CompiledIdentityConstraint/ConstraintRole")]
+    enum CompiledIdentityConstraint_ConstraintRole: i32 {
+        Key = 1i32,
+        Keyref = 2i32,
+        Unique = 0i32,
     }
 }

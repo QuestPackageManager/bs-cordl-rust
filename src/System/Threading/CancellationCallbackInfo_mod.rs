@@ -1,185 +1,23 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Threading+CancellationCallbackInfo")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct CancellationCallbackInfo {
-    __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
-    pub Callback: quest_hook::libil2cpp::Gc<
-        crate::System::Action_1<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>>,
-    >,
-    pub StateForCallback: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-    pub TargetExecutionContext:
-        quest_hook::libil2cpp::Gc<crate::System::Threading::ExecutionContext>,
-    pub CancellationTokenSource:
-        quest_hook::libil2cpp::Gc<crate::System::Threading::CancellationTokenSource>,
-}
-#[cfg(feature = "cordl_class_System+Threading+CancellationCallbackInfo")]
-unsafe impl quest_hook::libil2cpp::Type for crate::System::Threading::CancellationCallbackInfo {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "System.Threading";
-    const CLASS_NAME: &'static str = "CancellationCallbackInfo";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "System+Threading+CancellationCallbackInfo")]
-impl std::ops::Deref for crate::System::Threading::CancellationCallbackInfo {
-    type Target = quest_hook::libil2cpp::Il2CppObject;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "System+Threading+CancellationCallbackInfo")]
-impl std::ops::DerefMut for crate::System::Threading::CancellationCallbackInfo {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "System+Threading+CancellationCallbackInfo")]
-impl crate::System::Threading::CancellationCallbackInfo {
-    #[cfg(feature = "System+Threading+CancellationCallbackInfo+WithSyncContext")]
-    pub type WithSyncContext = crate::GlobalNamespace::CancellationCallbackInfo_WithSyncContext;
-    pub fn ExecuteCallback(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("ExecuteCallback")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "ExecuteCallback",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn ExecutionContextCallback(
-        obj: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("ExecutionContextCallback")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "ExecutionContextCallback", 1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked((), (obj))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New(
-        callback: quest_hook::libil2cpp::Gc<
-            crate::System::Action_1<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>>,
-        >,
-        stateForCallback: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-        targetExecutionContext: quest_hook::libil2cpp::Gc<
-            crate::System::Threading::ExecutionContext,
-        >,
-        cancellationTokenSource: quest_hook::libil2cpp::Gc<
-            crate::System::Threading::CancellationTokenSource,
-        >,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object).invoke_void(
-            ".ctor",
-            (
-                callback,
-                stateForCallback,
-                targetExecutionContext,
-                cancellationTokenSource,
-            ),
-        )?;
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(
-        &mut self,
-        callback: quest_hook::libil2cpp::Gc<
-            crate::System::Action_1<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>>,
-        >,
-        stateForCallback: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-        targetExecutionContext: quest_hook::libil2cpp::Gc<
-            crate::System::Threading::ExecutionContext,
-        >,
-        cancellationTokenSource: quest_hook::libil2cpp::Gc<
-            crate::System::Threading::CancellationTokenSource,
-        >,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Action_1<
-                                quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                            >,
-                        >,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppObject>,
-                        quest_hook::libil2cpp::Gc<crate::System::Threading::ExecutionContext>,
-                        quest_hook::libil2cpp::Gc<
-                            crate::System::Threading::CancellationTokenSource,
-                        >,
-                    ), quest_hook::libil2cpp::Void, 4usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            4usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
-            cordl_method_info.invoke_unchecked(
-                self,
-                (
-                    callback,
-                    stateForCallback,
-                    targetExecutionContext,
-                    cancellationTokenSource,
-                ),
-            )?
-        };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_System+Threading+CancellationCallbackInfo")]
-impl quest_hook::libil2cpp::ObjectType for crate::System::Threading::CancellationCallbackInfo {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("System.Threading", "CancellationCallbackInfo", feature = "System+Threading+CancellationCallbackInfo")]
+    class CancellationCallbackInfo: __il::Il2CppObject {
+        fields {
+            pub Callback: __il::Gc<crate::System::Action_1<__il::Gc<__il::Il2CppObject>>>,
+            pub StateForCallback: __il::Gc<__il::Il2CppObject>,
+            pub TargetExecutionContext: __il::Gc<crate::System::Threading::ExecutionContext>,
+            pub CancellationTokenSource: __il::Gc<crate::System::Threading::CancellationTokenSource>,
+        }
+        types {
+            #[cfg(feature = "System+Threading+CancellationCallbackInfo+WithSyncContext")]
+            pub WithSyncContext = crate::System::Threading::CancellationCallbackInfo_WithSyncContext;
+        }
+        methods {
+            inst fn ExecuteCallback();
+            static fn ExecutionContextCallback(obj: __il::Gc<__il::Il2CppObject>);
+            ctor fn New(callback: __il::Gc<crate::System::Action_1<__il::Gc<__il::Il2CppObject>>>, stateForCallback: __il::Gc<__il::Il2CppObject>, targetExecutionContext: __il::Gc<crate::System::Threading::ExecutionContext>, cancellationTokenSource: __il::Gc<crate::System::Threading::CancellationTokenSource>);
+            inst fn _ctor(callback: __il::Gc<crate::System::Action_1<__il::Gc<__il::Il2CppObject>>>, stateForCallback: __il::Gc<__il::Il2CppObject>, targetExecutionContext: __il::Gc<crate::System::Threading::ExecutionContext>, cancellationTokenSource: __il::Gc<crate::System::Threading::CancellationTokenSource>) = ".ctor";
+        }
     }
 }

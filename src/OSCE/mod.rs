@@ -1,6 +1,9 @@
 // namespace Analytics;
+#[cfg(feature = "ns_OSCE+Analytics")]
 pub mod Analytics;
 // namespace Networking;
+#[cfg(feature = "ns_OSCE+Networking")]
 pub mod Networking;
 // namespace Web;
+#[cfg(feature = "ns_OSCE+Web")]
 pub mod Web;

@@ -1,520 +1,59 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerScoreDiffText")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct MultiplayerScoreDiffText {
-    __cordl_parent: crate::UnityEngine::MonoBehaviour,
-    pub _activeTextColor: crate::UnityEngine::Color,
-    pub _normalBackgroundColor: crate::UnityEngine::Color,
-    pub _leadingBackgroundColor: crate::UnityEngine::Color,
-    pub _useAutomaticLeadPlayerSelection: bool,
-    pub _onPlatformText: quest_hook::libil2cpp::Gc<crate::TMPro::TextMeshPro>,
-    pub _backgroundSpriteRenderer: quest_hook::libil2cpp::Gc<crate::UnityEngine::SpriteRenderer>,
-    pub _tweeningManager: quest_hook::libil2cpp::Gc<crate::Tweening::TimeTweeningManager>,
-    pub _connectedPlayer:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::IBeatSaberConnectedPlayer>,
-    pub _leadPlayerProvider:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::MultiplayerLeadPlayerProvider>,
-    pub _currentBackgroundColor: crate::UnityEngine::Color,
-    pub _state: crate::GlobalNamespace::MultiplayerScoreDiffText_State,
-    pub _onPlatformTextAlphaTween: quest_hook::libil2cpp::Gc<crate::Tweening::FloatTween>,
-}
-#[cfg(feature = "cordl_class_MultiplayerScoreDiffText")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::MultiplayerScoreDiffText {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "MultiplayerScoreDiffText";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "MultiplayerScoreDiffText")]
-impl std::ops::Deref for crate::GlobalNamespace::MultiplayerScoreDiffText {
-    type Target = crate::UnityEngine::MonoBehaviour;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "MultiplayerScoreDiffText")]
-impl std::ops::DerefMut for crate::GlobalNamespace::MultiplayerScoreDiffText {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "MultiplayerScoreDiffText")]
-impl crate::GlobalNamespace::MultiplayerScoreDiffText {
-    #[cfg(feature = "MultiplayerScoreDiffText+HorizontalPosition")]
-    pub type HorizontalPosition =
-        crate::GlobalNamespace::MultiplayerScoreDiffText_HorizontalPosition;
-    #[cfg(feature = "MultiplayerScoreDiffText+State")]
-    pub type State = crate::GlobalNamespace::MultiplayerScoreDiffText_State;
-    pub fn AnimateHide(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("AnimateHide")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AnimateHide",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn AnimateIsLeadPlayer(
-        &mut self,
-        isLeader: bool,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "AnimateIsLeadPlayer",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AnimateIsLeadPlayer",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (isLeader))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn AnimateScoreDiff(
-        &mut self,
-        scoreDiff: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(i32), quest_hook::libil2cpp::Void, 1usize>("AnimateScoreDiff")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "AnimateScoreDiff",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (scoreDiff))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn HandleNewLeaderWasSelected(
-        &mut self,
-        userId: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("HandleNewLeaderWasSelected")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "HandleNewLeaderWasSelected", 1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (userId))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
-        Ok(__cordl_object.into())
-    }
-    pub fn OnDestroy(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("OnDestroy")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "OnDestroy",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn SetHorizontalPositionRelativeToLocalPlayer(
-        &mut self,
-        relativePosition: crate::GlobalNamespace::MultiplayerScoreDiffText_HorizontalPosition,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::GlobalNamespace::MultiplayerScoreDiffText_HorizontalPosition),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("SetHorizontalPositionRelativeToLocalPlayer")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "SetHorizontalPositionRelativeToLocalPlayer", 1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (relativePosition))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn Start(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("Start")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Start",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _AnimateHide_b__18_0(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("<AnimateHide>b__18_0")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "<AnimateHide>b__18_0",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _AnimateScoreDiff_b__17_0(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(
-                        "<AnimateScoreDiff>b__17_0",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "<AnimateScoreDiff>b__17_0",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _Start_b__14_0(
-        &mut self,
-        val: f32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(f32), quest_hook::libil2cpp::Void, 1usize>("<Start>b__14_0")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "<Start>b__14_0",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (val))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_MultiplayerScoreDiffText")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::MultiplayerScoreDiffText {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
-    }
-}
-#[cfg(feature = "cordl_class_MultiplayerScoreDiffText+HorizontalPosition")]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-#[cfg_attr(feature = "derive_Clone", derive(Clone))]
-#[cfg_attr(feature = "derive_Copy", derive(Copy))]
-#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
-#[cfg_attr(feature = "derive_Eq", derive(Eq))]
-#[cfg_attr(feature = "derive_Default", derive(Default))]
-#[repr(i32)]
-pub enum MultiplayerScoreDiffText_HorizontalPosition {
-    #[cfg_attr(feature = "derive_Default", default)]
-    Left = 0i32,
-    Right = 1i32,
-}
-#[cfg(feature = "cordl_class_MultiplayerScoreDiffText+HorizontalPosition")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::GlobalNamespace::MultiplayerScoreDiffText_HorizontalPosition
-{
-    type Held<'a> = Self;
-    type HeldRaw = Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "MultiplayerScoreDiffText/HorizontalPosition";
-    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref() && <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-}
-#[cfg(feature = "cordl_class_MultiplayerScoreDiffText+HorizontalPosition")]
-unsafe impl quest_hook::libil2cpp::Argument
-    for crate::GlobalNamespace::MultiplayerScoreDiffText_HorizontalPosition
-{
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
-    }
-    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
-        self as *mut Self as *mut ::std::ffi::c_void
-    }
-}
-#[cfg(feature = "cordl_class_MultiplayerScoreDiffText+HorizontalPosition")]
-unsafe impl quest_hook::libil2cpp::Parameter
-    for crate::GlobalNamespace::MultiplayerScoreDiffText_HorizontalPosition
-{
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
-        actual
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
-        self
-    }
-}
-#[cfg(feature = "cordl_class_MultiplayerScoreDiffText+HorizontalPosition")]
-unsafe impl quest_hook::libil2cpp::Returned
-    for crate::GlobalNamespace::MultiplayerScoreDiffText_HorizontalPosition
-{
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
-    }
-    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
-        unsafe {
-            quest_hook::libil2cpp::raw::unbox(quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()))
+cordl_type! {
+    #[il2cpp("", "MultiplayerScoreDiffText", feature = "MultiplayerScoreDiffText")]
+    class MultiplayerScoreDiffText: crate::UnityEngine::MonoBehaviour {
+        fields {
+            pub _activeTextColor: crate::UnityEngine::Color,
+            pub _normalBackgroundColor: crate::UnityEngine::Color,
+            pub _leadingBackgroundColor: crate::UnityEngine::Color,
+            pub _useAutomaticLeadPlayerSelection: bool,
+            pub _onPlatformText: __il::Gc<crate::TMPro::TextMeshPro>,
+            pub _backgroundSpriteRenderer: __il::Gc<crate::UnityEngine::SpriteRenderer>,
+            pub _tweeningManager: __il::Gc<crate::Tweening::TimeTweeningManager>,
+            pub _connectedPlayer: __il::Gc<crate::GlobalNamespace::IBeatSaberConnectedPlayer>,
+            pub _leadPlayerProvider: __il::Gc<crate::GlobalNamespace::MultiplayerLeadPlayerProvider>,
+            pub _currentBackgroundColor: crate::UnityEngine::Color,
+            pub _state: crate::GlobalNamespace::MultiplayerScoreDiffText_State,
+            pub _onPlatformTextAlphaTween: __il::Gc<crate::Tweening::FloatTween>,
+        }
+        types {
+            #[cfg(feature = "MultiplayerScoreDiffText+HorizontalPosition")]
+            pub HorizontalPosition = crate::GlobalNamespace::MultiplayerScoreDiffText_HorizontalPosition;
+            #[cfg(feature = "MultiplayerScoreDiffText+State")]
+            pub State = crate::GlobalNamespace::MultiplayerScoreDiffText_State;
+        }
+        methods {
+            inst fn AnimateHide();
+            inst fn AnimateIsLeadPlayer(isLeader: bool);
+            inst fn AnimateScoreDiff(scoreDiff: i32);
+            inst fn HandleNewLeaderWasSelected(userId: __il::Gc<__il::Il2CppString>);
+            ctor fn New();
+            inst fn OnDestroy();
+            inst fn SetHorizontalPositionRelativeToLocalPlayer(relativePosition: crate::GlobalNamespace::MultiplayerScoreDiffText_HorizontalPosition);
+            inst fn Start();
+            inst fn _AnimateHide_b__18_0() = "<AnimateHide>b__18_0";
+            inst fn _AnimateScoreDiff_b__17_0() = "<AnimateScoreDiff>b__17_0";
+            inst fn _Start_b__14_0(val: f32) = "<Start>b__14_0";
+            inst fn _ctor() = ".ctor";
         }
     }
 }
 #[cfg(feature = "cordl_class_MultiplayerScoreDiffText+HorizontalPosition")]
-unsafe impl quest_hook::libil2cpp::Return
-    for crate::GlobalNamespace::MultiplayerScoreDiffText_HorizontalPosition
-{
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
-        self
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
-        actual
+cordl_type! {
+    #[il2cpp("", "MultiplayerScoreDiffText/HorizontalPosition")]
+    enum MultiplayerScoreDiffText_HorizontalPosition: i32 {
+        Left = 0i32,
+        Right = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_MultiplayerScoreDiffText+State")]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-#[cfg_attr(feature = "derive_Clone", derive(Clone))]
-#[cfg_attr(feature = "derive_Copy", derive(Copy))]
-#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
-#[cfg_attr(feature = "derive_Eq", derive(Eq))]
-#[cfg_attr(feature = "derive_Default", derive(Default))]
-#[repr(i32)]
-pub enum MultiplayerScoreDiffText_State {
-    #[cfg_attr(feature = "derive_Default", default)]
-    AnimatingDisplay = 2i32,
-    AnimatingHide = 3i32,
-    Displayed = 1i32,
-    Hidden = 0i32,
-}
-#[cfg(feature = "cordl_class_MultiplayerScoreDiffText+State")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::MultiplayerScoreDiffText_State {
-    type Held<'a> = Self;
-    type HeldRaw = Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "MultiplayerScoreDiffText/State";
-    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref() && <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-}
-#[cfg(feature = "cordl_class_MultiplayerScoreDiffText+State")]
-unsafe impl quest_hook::libil2cpp::Argument
-    for crate::GlobalNamespace::MultiplayerScoreDiffText_State
-{
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
-    }
-    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
-        self as *mut Self as *mut ::std::ffi::c_void
-    }
-}
-#[cfg(feature = "cordl_class_MultiplayerScoreDiffText+State")]
-unsafe impl quest_hook::libil2cpp::Parameter
-    for crate::GlobalNamespace::MultiplayerScoreDiffText_State
-{
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
-        actual
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
-        self
-    }
-}
-#[cfg(feature = "cordl_class_MultiplayerScoreDiffText+State")]
-unsafe impl quest_hook::libil2cpp::Returned
-    for crate::GlobalNamespace::MultiplayerScoreDiffText_State
-{
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
-    }
-    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
-        unsafe {
-            quest_hook::libil2cpp::raw::unbox(quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()))
-        }
-    }
-}
-#[cfg(feature = "cordl_class_MultiplayerScoreDiffText+State")]
-unsafe impl quest_hook::libil2cpp::Return
-    for crate::GlobalNamespace::MultiplayerScoreDiffText_State
-{
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
-        self
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
-        actual
+cordl_type! {
+    #[il2cpp("", "MultiplayerScoreDiffText/State")]
+    enum MultiplayerScoreDiffText_State: i32 {
+        AnimatingDisplay = 2i32,
+        AnimatingHide = 3i32,
+        Displayed = 1i32,
+        Hidden = 0i32,
     }
 }

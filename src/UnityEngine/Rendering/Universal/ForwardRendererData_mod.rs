@@ -1,523 +1,69 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ForwardRendererData")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct ForwardRendererData {
-    __cordl_parent: crate::UnityEngine::Rendering::Universal::ScriptableRendererData,
-    pub shaders: quest_hook::libil2cpp::Gc<
-        crate::UnityEngine::Rendering::Universal::ForwardRendererData_ShaderResources,
-    >,
-    pub postProcessData:
-        quest_hook::libil2cpp::Gc<crate::UnityEngine::Rendering::Universal::PostProcessData>,
-    pub xrSystemData:
-        quest_hook::libil2cpp::Gc<crate::UnityEngine::Rendering::Universal::XRSystemData>,
-    pub m_OpaqueLayerMask: crate::UnityEngine::LayerMask,
-    pub m_TransparentLayerMask: crate::UnityEngine::LayerMask,
-    pub m_DefaultStencilState:
-        quest_hook::libil2cpp::Gc<crate::UnityEngine::Rendering::Universal::StencilStateData>,
-    pub m_ShadowTransparentReceive: bool,
-    pub m_RenderingMode: crate::UnityEngine::Rendering::Universal::RenderingMode,
-    pub m_DepthPrimingMode: crate::UnityEngine::Rendering::Universal::DepthPrimingMode,
-    pub m_AccurateGbufferNormals: bool,
-    pub m_ClusteredRendering: bool,
-    pub m_TileSize: crate::UnityEngine::Rendering::Universal::TileSize,
-}
-#[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ForwardRendererData")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::UnityEngine::Rendering::Universal::ForwardRendererData
-{
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "UnityEngine.Rendering.Universal";
-    const CLASS_NAME: &'static str = "ForwardRendererData";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "UnityEngine+Rendering+Universal+ForwardRendererData")]
-impl std::ops::Deref for crate::UnityEngine::Rendering::Universal::ForwardRendererData {
-    type Target = crate::UnityEngine::Rendering::Universal::ScriptableRendererData;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "UnityEngine+Rendering+Universal+ForwardRendererData")]
-impl std::ops::DerefMut for crate::UnityEngine::Rendering::Universal::ForwardRendererData {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "UnityEngine+Rendering+Universal+ForwardRendererData")]
-impl crate::UnityEngine::Rendering::Universal::ForwardRendererData {
-    pub const k_ErrorMessage: &'static str =
-        "ForwardRendererData has been deprecated. Use UniversalRendererData instead";
-    #[cfg(feature = "UnityEngine+Rendering+Universal+ForwardRendererData+ShaderResources")]
-    pub type ShaderResources =
-        crate::UnityEngine::Rendering::Universal::ForwardRendererData_ShaderResources;
-    pub fn Create(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::UnityEngine::Rendering::Universal::ScriptableRenderer>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::UnityEngine::Rendering::Universal::ScriptableRenderer,
-                    >, 0usize>("Create")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Create",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::Rendering::Universal::ScriptableRenderer,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_accurateGbufferNormals(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("get_accurateGbufferNormals")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_accurateGbufferNormals",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_defaultStencilState(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::UnityEngine::Rendering::Universal::StencilStateData>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Gc<
-                        crate::UnityEngine::Rendering::Universal::StencilStateData,
-                    >, 0usize>("get_defaultStencilState")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_defaultStencilState",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::Rendering::Universal::StencilStateData,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_opaqueLayerMask(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::LayerMask> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::UnityEngine::LayerMask, 0usize>("get_opaqueLayerMask")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_opaqueLayerMask",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: crate::UnityEngine::LayerMask =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_renderingMode(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::Rendering::Universal::RenderingMode>
-    {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        crate::UnityEngine::Rendering::Universal::RenderingMode,
-                        0usize,
-                    >("get_renderingMode")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_renderingMode", 0usize
-                        )
-                    })
-            });
-        let __cordl_ret: crate::UnityEngine::Rendering::Universal::RenderingMode =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_shadowTransparentReceive(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), bool, 0usize>("get_shadowTransparentReceive")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_shadowTransparentReceive",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_transparentLayerMask(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<crate::UnityEngine::LayerMask> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), crate::UnityEngine::LayerMask, 0usize>(
-                        "get_transparentLayerMask",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_transparentLayerMask",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: crate::UnityEngine::LayerMask =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn set_accurateGbufferNormals(
-        &mut self,
-        value: bool,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "set_accurateGbufferNormals",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "set_accurateGbufferNormals",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn set_defaultStencilState(
-        &mut self,
-        value: quest_hook::libil2cpp::Gc<
-            crate::UnityEngine::Rendering::Universal::StencilStateData,
-        >,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::Gc<
-                        crate::UnityEngine::Rendering::Universal::StencilStateData,
-                    >), quest_hook::libil2cpp::Void, 1usize>(
-                        "set_defaultStencilState"
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "set_defaultStencilState",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn set_opaqueLayerMask(
-        &mut self,
-        value: crate::UnityEngine::LayerMask,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::UnityEngine::LayerMask),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("set_opaqueLayerMask")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "set_opaqueLayerMask", 1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn set_renderingMode(
-        &mut self,
-        value: crate::UnityEngine::Rendering::Universal::RenderingMode,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::UnityEngine::Rendering::Universal::RenderingMode),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("set_renderingMode")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "set_renderingMode", 1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn set_shadowTransparentReceive(
-        &mut self,
-        value: bool,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool), quest_hook::libil2cpp::Void, 1usize>(
-                        "set_shadowTransparentReceive",
-                    )
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "set_shadowTransparentReceive",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn set_transparentLayerMask(
-        &mut self,
-        value: crate::UnityEngine::LayerMask,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (crate::UnityEngine::LayerMask),
-                        quest_hook::libil2cpp::Void,
-                        1usize,
-                    >("set_transparentLayerMask")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "set_transparentLayerMask", 1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ForwardRendererData")]
-impl quest_hook::libil2cpp::ObjectType
-    for crate::UnityEngine::Rendering::Universal::ForwardRendererData
-{
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("UnityEngine.Rendering.Universal", "ForwardRendererData", feature = "UnityEngine+Rendering+Universal+ForwardRendererData")]
+    class ForwardRendererData: crate::UnityEngine::Rendering::Universal::ScriptableRendererData {
+        fields {
+            pub shaders: __il::Gc<crate::UnityEngine::Rendering::Universal::ForwardRendererData_ShaderResources>,
+            pub postProcessData: __il::Gc<crate::UnityEngine::Rendering::Universal::PostProcessData>,
+            pub xrSystemData: __il::Gc<crate::UnityEngine::Rendering::Universal::XRSystemData>,
+            pub m_OpaqueLayerMask: crate::UnityEngine::LayerMask,
+            pub m_TransparentLayerMask: crate::UnityEngine::LayerMask,
+            pub m_DefaultStencilState: __il::Gc<crate::UnityEngine::Rendering::Universal::StencilStateData>,
+            pub m_ShadowTransparentReceive: bool,
+            pub m_RenderingMode: crate::UnityEngine::Rendering::Universal::RenderingMode,
+            pub m_DepthPrimingMode: crate::UnityEngine::Rendering::Universal::DepthPrimingMode,
+            pub m_AccurateGbufferNormals: bool,
+            pub m_ClusteredRendering: bool,
+            pub m_TileSize: crate::UnityEngine::Rendering::Universal::TileSize,
+        }
+        consts {
+            k_ErrorMessage: &'static str = "ForwardRendererData has been deprecated. Use UniversalRendererData instead";
+        }
+        types {
+            #[cfg(feature = "UnityEngine+Rendering+Universal+ForwardRendererData+ShaderResources")]
+            pub ShaderResources = crate::UnityEngine::Rendering::Universal::ForwardRendererData_ShaderResources;
+        }
+        methods {
+            virtual(4) fn Create() -> __il::Gc<crate::UnityEngine::Rendering::Universal::ScriptableRenderer>;
+            ctor fn New();
+            inst fn _ctor() = ".ctor";
+            inst fn get_accurateGbufferNormals() -> bool;
+            inst fn get_defaultStencilState() -> __il::Gc<crate::UnityEngine::Rendering::Universal::StencilStateData>;
+            inst fn get_opaqueLayerMask() -> crate::UnityEngine::LayerMask;
+            inst fn get_renderingMode() -> crate::UnityEngine::Rendering::Universal::RenderingMode;
+            inst fn get_shadowTransparentReceive() -> bool;
+            inst fn get_transparentLayerMask() -> crate::UnityEngine::LayerMask;
+            inst fn set_accurateGbufferNormals(value: bool);
+            inst fn set_defaultStencilState(value: __il::Gc<crate::UnityEngine::Rendering::Universal::StencilStateData>);
+            inst fn set_opaqueLayerMask(value: crate::UnityEngine::LayerMask);
+            inst fn set_renderingMode(value: crate::UnityEngine::Rendering::Universal::RenderingMode);
+            inst fn set_shadowTransparentReceive(value: bool);
+            inst fn set_transparentLayerMask(value: crate::UnityEngine::LayerMask);
+        }
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ForwardRendererData+ShaderResources")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct ForwardRendererData_ShaderResources {
-    __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
-    pub blitPS: quest_hook::libil2cpp::Gc<crate::UnityEngine::Shader>,
-    pub copyDepthPS: quest_hook::libil2cpp::Gc<crate::UnityEngine::Shader>,
-    pub screenSpaceShadowPS: quest_hook::libil2cpp::Gc<crate::UnityEngine::Shader>,
-    pub samplingPS: quest_hook::libil2cpp::Gc<crate::UnityEngine::Shader>,
-    pub stencilDeferredPS: quest_hook::libil2cpp::Gc<crate::UnityEngine::Shader>,
-    pub fallbackErrorPS: quest_hook::libil2cpp::Gc<crate::UnityEngine::Shader>,
-    pub fallbackLoadingPS: quest_hook::libil2cpp::Gc<crate::UnityEngine::Shader>,
-    pub materialErrorPS: quest_hook::libil2cpp::Gc<crate::UnityEngine::Shader>,
-    pub coreBlitPS: quest_hook::libil2cpp::Gc<crate::UnityEngine::Shader>,
-    pub coreBlitColorAndDepthPS: quest_hook::libil2cpp::Gc<crate::UnityEngine::Shader>,
-    pub cameraMotionVector: quest_hook::libil2cpp::Gc<crate::UnityEngine::Shader>,
-    pub objectMotionVector: quest_hook::libil2cpp::Gc<crate::UnityEngine::Shader>,
-}
-#[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ForwardRendererData+ShaderResources")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::UnityEngine::Rendering::Universal::ForwardRendererData_ShaderResources
-{
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "UnityEngine.Rendering.Universal";
-    const CLASS_NAME: &'static str = "ForwardRendererData/ShaderResources";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "UnityEngine+Rendering+Universal+ForwardRendererData+ShaderResources")]
-impl std::ops::Deref
-    for crate::UnityEngine::Rendering::Universal::ForwardRendererData_ShaderResources
-{
-    type Target = quest_hook::libil2cpp::Il2CppObject;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "UnityEngine+Rendering+Universal+ForwardRendererData+ShaderResources")]
-impl std::ops::DerefMut
-    for crate::UnityEngine::Rendering::Universal::ForwardRendererData_ShaderResources
-{
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "UnityEngine+Rendering+Universal+ForwardRendererData+ShaderResources")]
-impl crate::UnityEngine::Rendering::Universal::ForwardRendererData_ShaderResources {
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ForwardRendererData+ShaderResources")]
-impl quest_hook::libil2cpp::ObjectType
-    for crate::UnityEngine::Rendering::Universal::ForwardRendererData_ShaderResources
-{
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("UnityEngine.Rendering.Universal", "ForwardRendererData/ShaderResources", feature = "UnityEngine+Rendering+Universal+ForwardRendererData+ShaderResources")]
+    class ForwardRendererData_ShaderResources: __il::Il2CppObject {
+        fields {
+            pub blitPS: __il::Gc<crate::UnityEngine::Shader>,
+            pub copyDepthPS: __il::Gc<crate::UnityEngine::Shader>,
+            pub screenSpaceShadowPS: __il::Gc<crate::UnityEngine::Shader>,
+            pub samplingPS: __il::Gc<crate::UnityEngine::Shader>,
+            pub stencilDeferredPS: __il::Gc<crate::UnityEngine::Shader>,
+            pub fallbackErrorPS: __il::Gc<crate::UnityEngine::Shader>,
+            pub fallbackLoadingPS: __il::Gc<crate::UnityEngine::Shader>,
+            pub materialErrorPS: __il::Gc<crate::UnityEngine::Shader>,
+            pub coreBlitPS: __il::Gc<crate::UnityEngine::Shader>,
+            pub coreBlitColorAndDepthPS: __il::Gc<crate::UnityEngine::Shader>,
+            pub cameraMotionVector: __il::Gc<crate::UnityEngine::Shader>,
+            pub objectMotionVector: __il::Gc<crate::UnityEngine::Shader>,
+        }
+        methods {
+            ctor fn New();
+            inst fn _ctor() = ".ctor";
+        }
     }
 }

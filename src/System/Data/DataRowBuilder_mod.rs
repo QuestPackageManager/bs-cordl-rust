@@ -1,90 +1,15 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Data+DataRowBuilder")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct DataRowBuilder {
-    __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
-    pub _table: quest_hook::libil2cpp::Gc<crate::System::Data::DataTable>,
-    pub _record: i32,
-}
-#[cfg(feature = "cordl_class_System+Data+DataRowBuilder")]
-unsafe impl quest_hook::libil2cpp::Type for crate::System::Data::DataRowBuilder {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "System.Data";
-    const CLASS_NAME: &'static str = "DataRowBuilder";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "System+Data+DataRowBuilder")]
-impl std::ops::Deref for crate::System::Data::DataRowBuilder {
-    type Target = quest_hook::libil2cpp::Il2CppObject;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "System+Data+DataRowBuilder")]
-impl std::ops::DerefMut for crate::System::Data::DataRowBuilder {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "System+Data+DataRowBuilder")]
-impl crate::System::Data::DataRowBuilder {
-    pub fn New(
-        table: quest_hook::libil2cpp::Gc<crate::System::Data::DataTable>,
-        record: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (table, record))?;
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(
-        &mut self,
-        table: quest_hook::libil2cpp::Gc<crate::System::Data::DataTable>,
-        record: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<crate::System::Data::DataTable>,
-                        i32,
-                    ), quest_hook::libil2cpp::Void, 2usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            2usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (table, record))? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_System+Data+DataRowBuilder")]
-impl quest_hook::libil2cpp::ObjectType for crate::System::Data::DataRowBuilder {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("System.Data", "DataRowBuilder", feature = "System+Data+DataRowBuilder")]
+    class DataRowBuilder: __il::Il2CppObject {
+        fields {
+            pub _table: __il::Gc<crate::System::Data::DataTable>,
+            pub _record: i32,
+        }
+        methods {
+            ctor fn New(table: __il::Gc<crate::System::Data::DataTable>, record: i32);
+            inst fn _ctor(table: __il::Gc<crate::System::Data::DataTable>, record: i32) = ".ctor";
+        }
     }
 }

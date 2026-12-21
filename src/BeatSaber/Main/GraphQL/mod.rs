@@ -1,10 +1,15 @@
 // namespace Enums;
+#[cfg(feature = "ns_BeatSaber+Main+GraphQL+Enums")]
 pub mod Enums;
 // namespace InputTypes;
+#[cfg(feature = "ns_BeatSaber+Main+GraphQL+InputTypes")]
 pub mod InputTypes;
 // namespace Models;
+#[cfg(feature = "ns_BeatSaber+Main+GraphQL+Models")]
 pub mod Models;
 // namespace Mutations;
+#[cfg(feature = "ns_BeatSaber+Main+GraphQL+Mutations")]
 pub mod Mutations;
 // namespace Queries;
+#[cfg(feature = "ns_BeatSaber+Main+GraphQL+Queries")]
 pub mod Queries;

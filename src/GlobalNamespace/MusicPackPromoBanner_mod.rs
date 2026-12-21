@@ -1,221 +1,30 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MusicPackPromoBanner")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct MusicPackPromoBanner {
-    __cordl_parent: crate::UnityEngine::MonoBehaviour,
-    pub _promoBannerGo: quest_hook::libil2cpp::Gc<crate::UnityEngine::GameObject>,
-    pub _loadingIndicator: quest_hook::libil2cpp::Gc<crate::UnityEngine::GameObject>,
-    pub _promoBannerTransform: quest_hook::libil2cpp::Gc<crate::UnityEngine::RectTransform>,
-    pub _promoText: quest_hook::libil2cpp::Gc<crate::TMPro::TextMeshProUGUI>,
-    pub _backgroundImage: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::Image>,
-    pub _goButton: quest_hook::libil2cpp::Gc<crate::UnityEngine::UI::Button>,
-    pub _promoInfo_k__BackingField:
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::DlcPromoPanelModel_PromoInfo>,
-    pub _text: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-}
-#[cfg(feature = "cordl_class_MusicPackPromoBanner")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::MusicPackPromoBanner {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "MusicPackPromoBanner";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "MusicPackPromoBanner")]
-impl std::ops::Deref for crate::GlobalNamespace::MusicPackPromoBanner {
-    type Target = crate::UnityEngine::MonoBehaviour;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "MusicPackPromoBanner")]
-impl std::ops::DerefMut for crate::GlobalNamespace::MusicPackPromoBanner {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "MusicPackPromoBanner")]
-impl crate::GlobalNamespace::MusicPackPromoBanner {
-    pub const kGetNow: &'static str = "PROMO_GET_NOW_LABEL";
-    pub const kPlayNow: &'static str = "PROMO_BANNER_PLAY_NOW_LABEL";
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", ())?;
-        Ok(__cordl_object.into())
-    }
-    pub fn Setup(
-        &mut self,
-        newPromoInfo: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::DlcPromoPanelModel_PromoInfo,
-        >,
-        probablyOwned: bool,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::DlcPromoPanelModel_PromoInfo,
-                        >,
-                        bool,
-                    ), quest_hook::libil2cpp::Void, 2usize>("Setup")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "Setup",
-                            2usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (newPromoInfo, probablyOwned))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn StartLoading(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>("StartLoading")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "StartLoading",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_promoButtonText(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>>
-    {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-                        0usize,
-                    >("get_promoButtonText")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_promoButtonText", 0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString> =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_promoInfo(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<crate::GlobalNamespace::DlcPromoPanelModel_PromoInfo>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<
-                        (),
-                        quest_hook::libil2cpp::Gc<
-                            crate::GlobalNamespace::DlcPromoPanelModel_PromoInfo,
-                        >,
-                        0usize,
-                    >("get_promoInfo")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "get_promoInfo", 0usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<
-            crate::GlobalNamespace::DlcPromoPanelModel_PromoInfo,
-        > = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn set_promoInfo(
-        &mut self,
-        value: quest_hook::libil2cpp::Gc<crate::GlobalNamespace::DlcPromoPanelModel_PromoInfo>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(quest_hook::libil2cpp::Gc<
-                        crate::GlobalNamespace::DlcPromoPanelModel_PromoInfo,
-                    >), quest_hook::libil2cpp::Void, 1usize>("set_promoInfo")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "set_promoInfo",
-                            1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (value))? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_MusicPackPromoBanner")]
-impl quest_hook::libil2cpp::ObjectType for crate::GlobalNamespace::MusicPackPromoBanner {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("", "MusicPackPromoBanner", feature = "MusicPackPromoBanner")]
+    class MusicPackPromoBanner: crate::UnityEngine::MonoBehaviour {
+        fields {
+            pub _promoBannerGo: __il::Gc<crate::UnityEngine::GameObject>,
+            pub _loadingIndicator: __il::Gc<crate::UnityEngine::GameObject>,
+            pub _promoBannerTransform: __il::Gc<crate::UnityEngine::RectTransform>,
+            pub _promoText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
+            pub _backgroundImage: __il::Gc<crate::UnityEngine::UI::Image>,
+            pub _goButton: __il::Gc<crate::UnityEngine::UI::Button>,
+            pub _promoInfo_k__BackingField: __il::Gc<crate::GlobalNamespace::DlcPromoPanelModel_PromoInfo>,
+            pub _text: __il::Gc<__il::Il2CppString>,
+        }
+        consts {
+            kGetNow: &'static str = "PROMO_GET_NOW_LABEL";
+            kPlayNow: &'static str = "PROMO_BANNER_PLAY_NOW_LABEL";
+        }
+        methods {
+            ctor fn New();
+            inst fn Setup(newPromoInfo: __il::Gc<crate::GlobalNamespace::DlcPromoPanelModel_PromoInfo>, probablyOwned: bool);
+            inst fn StartLoading();
+            inst fn _ctor() = ".ctor";
+            inst fn get_promoButtonText() -> __il::Gc<__il::Il2CppString>;
+            inst fn get_promoInfo() -> __il::Gc<crate::GlobalNamespace::DlcPromoPanelModel_PromoInfo>;
+            inst fn set_promoInfo(value: __il::Gc<crate::GlobalNamespace::DlcPromoPanelModel_PromoInfo>);
+        }
     }
 }

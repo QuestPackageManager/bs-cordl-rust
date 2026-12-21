@@ -1,180 +1,24 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Bcpg+Sig+KeyFlags")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct KeyFlags {
-    __cordl_parent: crate::Org::BouncyCastle::Bcpg::SignatureSubpacket,
-}
-#[cfg(feature = "cordl_class_Org+BouncyCastle+Bcpg+Sig+KeyFlags")]
-unsafe impl quest_hook::libil2cpp::Type for crate::Org::BouncyCastle::Bcpg::Sig::KeyFlags {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "Org.BouncyCastle.Bcpg.Sig";
-    const CLASS_NAME: &'static str = "KeyFlags";
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "Org+BouncyCastle+Bcpg+Sig+KeyFlags")]
-impl std::ops::Deref for crate::Org::BouncyCastle::Bcpg::Sig::KeyFlags {
-    type Target = crate::Org::BouncyCastle::Bcpg::SignatureSubpacket;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "Org+BouncyCastle+Bcpg+Sig+KeyFlags")]
-impl std::ops::DerefMut for crate::Org::BouncyCastle::Bcpg::Sig::KeyFlags {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "Org+BouncyCastle+Bcpg+Sig+KeyFlags")]
-impl crate::Org::BouncyCastle::Bcpg::Sig::KeyFlags {
-    pub const Authentication: i32 = 32i32;
-    pub const CertifyOther: i32 = 1i32;
-    pub const EncryptComms: i32 = 4i32;
-    pub const EncryptStorage: i32 = 8i32;
-    pub const Shared: i32 = 128i32;
-    pub const SignData: i32 = 2i32;
-    pub const Split: i32 = 16i32;
-    pub fn IntToByteArray(
-        v: i32,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    > {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_static_method::<
-                        (i32),
-                        quest_hook::libil2cpp::Gc<
-                            quest_hook::libil2cpp::Il2CppArray<u8>,
-                        >,
-                        1usize,
-                    >("IntToByteArray")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            < Self as quest_hook::libil2cpp::Type > ::class(),
-                            "IntToByteArray", 1usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>> =
-            unsafe { cordl_method_info.invoke_unchecked((), (v))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New__cordl_bool_Il2CppArray0(
-        critical: bool,
-        isLongLength: bool,
-        data: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (critical, isLongLength, data))?;
-        Ok(__cordl_object.into())
-    }
-    pub fn New_i32_1(
-        critical: bool,
-        flags: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        quest_hook::libil2cpp::ObjectType::as_object_mut(__cordl_object)
-            .invoke_void(".ctor", (critical, flags))?;
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor__cordl_bool_Il2CppArray0(
-        &mut self,
-        critical: bool,
-        isLongLength: bool,
-        data: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(
-                        bool,
-                        bool,
-                        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-                    ), quest_hook::libil2cpp::Void, 3usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            3usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (critical, isLongLength, data))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor_i32_1(
-        &mut self,
-        critical: bool,
-        flags: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(bool, i32), quest_hook::libil2cpp::Void, 2usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            ".ctor",
-                            2usize
-                        )
-                    })
-            });
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (critical, flags))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_Flags(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-            std::sync::OnceLock::new();
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo =
-            METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), i32, 0usize>("get_Flags")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class(),
-                            "get_Flags",
-                            0usize
-                        )
-                    })
-            });
-        let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_Org+BouncyCastle+Bcpg+Sig+KeyFlags")]
-impl quest_hook::libil2cpp::ObjectType for crate::Org::BouncyCastle::Bcpg::Sig::KeyFlags {
-    fn as_object(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object(&self.__cordl_parent)
-    }
-    fn as_object_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        quest_hook::libil2cpp::ObjectType::as_object_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("Org.BouncyCastle.Bcpg.Sig", "KeyFlags", feature = "Org+BouncyCastle+Bcpg+Sig+KeyFlags")]
+    class KeyFlags: crate::Org::BouncyCastle::Bcpg::SignatureSubpacket {
+        consts {
+            Authentication: i32 = 32i32;
+            CertifyOther: i32 = 1i32;
+            EncryptComms: i32 = 4i32;
+            EncryptStorage: i32 = 8i32;
+            Shared: i32 = 128i32;
+            SignData: i32 = 2i32;
+            Split: i32 = 16i32;
+        }
+        methods {
+            static fn IntToByteArray(v: i32) -> __il::Gc<__il::Il2CppArray<u8>>;
+            ctor fn New__cordl_bool_Il2CppArray0(critical: bool, isLongLength: bool, data: __il::Gc<__il::Il2CppArray<u8>>);
+            ctor fn New_i32_1(critical: bool, flags: i32);
+            inst fn _ctor__cordl_bool_Il2CppArray0(critical: bool, isLongLength: bool, data: __il::Gc<__il::Il2CppArray<u8>>) = ".ctor";
+            inst fn _ctor_i32_1(critical: bool, flags: i32) = ".ctor";
+            inst fn get_Flags() -> i32;
+        }
     }
 }
