@@ -69,7 +69,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+NativeSortExtension+DefaultComparer_1")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "NativeSortExtension/DefaultComparer`1", feature = "Unity+Collections+NativeSortExtension+DefaultComparer_1")]
-    struct NativeSortExtension_DefaultComparer_1<T> {
+    struct NativeSortExtension_DefaultComparer_1<T>, default = zeroed {
         implements {
             crate::System::Collections::Generic::IComparer_1<T>,
         }

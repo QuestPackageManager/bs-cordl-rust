@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Unity+Collections+Unicode")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "Unicode", feature = "Unity+Collections+Unicode")]
-    struct Unicode {
+    struct Unicode, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

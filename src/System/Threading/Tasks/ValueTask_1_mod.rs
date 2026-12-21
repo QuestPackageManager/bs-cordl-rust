@@ -35,10 +35,16 @@ cordl_type! {
         }
     }
 }
+// The parent, `crate::System::Threading::Tasks::Task_1<TResult>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_System+Threading+Tasks+ValueTask_1+ValueTaskSourceAsTask")]
 cordl_type! {
     #[il2cpp("System.Threading.Tasks", "ValueTask`1/ValueTaskSourceAsTask", feature = "System+Threading+Tasks+ValueTask_1+ValueTaskSourceAsTask")]
-    class ValueTask_1_ValueTaskSourceAsTask<TResult>: crate::System::Threading::Tasks::Task_1<TResult> {
+    class ValueTask_1_ValueTaskSourceAsTask<TResult>: crate::System::Threading::Tasks::Task_1<TResult>, parent_fields = 0x50 {
+        __cordl_parent_m_result: TResult,
+    } {
         fields {
             pub _source: __il::Gc<crate::System::Threading::Tasks::Sources::IValueTaskSource_1<TResult>>,
             pub _token: i16,

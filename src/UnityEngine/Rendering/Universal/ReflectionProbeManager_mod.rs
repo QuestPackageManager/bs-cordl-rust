@@ -70,7 +70,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ReflectionProbeManager/CachedProbe/<dataIndices>e__FixedBuffer", feature = "UnityEngine+Rendering+Universal+ReflectionProbeManager+CachedProbe+_dataIndices_e__FixedBuffer")]
-    struct ReflectionProbeManager_CachedProbe__dataIndices_e__FixedBuffer {
+    struct ReflectionProbeManager_CachedProbe__dataIndices_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: i32,
             __cordl_padding: crate::__cordl::Padding<24, u8>,
@@ -82,7 +82,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ReflectionProbeManager/CachedProbe/<levels>e__FixedBuffer", feature = "UnityEngine+Rendering+Universal+ReflectionProbeManager+CachedProbe+_levels_e__FixedBuffer")]
-    struct ReflectionProbeManager_CachedProbe__levels_e__FixedBuffer {
+    struct ReflectionProbeManager_CachedProbe__levels_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: i32,
             __cordl_padding: crate::__cordl::Padding<24, u8>,

@@ -18,7 +18,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Jobs", "IJobParallelForTransformExtensions/TransformParallelForLoopStruct`1", feature = "UnityEngine+Jobs+IJobParallelForTransformExtensions+TransformParallelForLoopStruct_1")]
-    struct IJobParallelForTransformExtensions_TransformParallelForLoopStruct_1<T> {
+    struct IJobParallelForTransformExtensions_TransformParallelForLoopStruct_1<T>, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

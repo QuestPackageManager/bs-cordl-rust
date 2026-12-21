@@ -628,7 +628,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Mono+Unity+UnityTls+unitytls_key")]
 cordl_type! {
     #[il2cpp("Mono.Unity", "UnityTls/unitytls_key", feature = "Mono+Unity+UnityTls+unitytls_key")]
-    struct UnityTls_unitytls_key {
+    struct UnityTls_unitytls_key, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -668,7 +668,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Mono+Unity+UnityTls+unitytls_tlsctx")]
 cordl_type! {
     #[il2cpp("Mono.Unity", "UnityTls/unitytls_tlsctx", feature = "Mono+Unity+UnityTls+unitytls_tlsctx")]
-    struct UnityTls_unitytls_tlsctx {
+    struct UnityTls_unitytls_tlsctx, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -762,7 +762,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Mono+Unity+UnityTls+unitytls_x509list")]
 cordl_type! {
     #[il2cpp("Mono.Unity", "UnityTls/unitytls_x509list", feature = "Mono+Unity+UnityTls+unitytls_x509list")]
-    struct UnityTls_unitytls_x509list {
+    struct UnityTls_unitytls_x509list, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -780,7 +780,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Mono+Unity+UnityTls+unitytls_x509name")]
 cordl_type! {
     #[il2cpp("Mono.Unity", "UnityTls/unitytls_x509name", feature = "Mono+Unity+UnityTls+unitytls_x509name")]
-    struct UnityTls_unitytls_x509name {
+    struct UnityTls_unitytls_x509name, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

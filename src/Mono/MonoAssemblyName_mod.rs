@@ -27,7 +27,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Mono+MonoAssemblyName+_public_key_token_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("Mono", "MonoAssemblyName/<public_key_token>e__FixedBuffer", feature = "Mono+MonoAssemblyName+_public_key_token_e__FixedBuffer")]
-    struct MonoAssemblyName__public_key_token_e__FixedBuffer {
+    struct MonoAssemblyName__public_key_token_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<16, u8>,

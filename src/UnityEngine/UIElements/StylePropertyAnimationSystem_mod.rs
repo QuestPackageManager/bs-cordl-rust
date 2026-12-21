@@ -277,10 +277,20 @@ cordl_type! {
         }
     }
 }
+// The parent, `crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1<T>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+StylePropertyAnimationSystem+ValuesDiscrete_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "StylePropertyAnimationSystem/ValuesDiscrete`1", feature = "UnityEngine+UIElements+StylePropertyAnimationSystem+ValuesDiscrete_1")]
-    class StylePropertyAnimationSystem_ValuesDiscrete_1<T>: crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1<T> {
+    class StylePropertyAnimationSystem_ValuesDiscrete_1<T>: crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1<T>, parent_fields = 0x10 {
+        __cordl_parent_m_CurrentTimeMs: i64,
+        __cordl_parent_m_CurrentFrameEventsState: __il::Gc<crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1_TransitionEventsFrameState<T>>,
+        __cordl_parent_m_NextFrameEventsState: __il::Gc<crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1_TransitionEventsFrameState<T>>,
+        __cordl_parent_running: crate::UnityEngine::UIElements::StylePropertyAnimationSystem_AnimationDataSet_2<crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1_TimingData<T>, crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1_StyleData<T>>,
+        __cordl_parent_completed: crate::UnityEngine::UIElements::StylePropertyAnimationSystem_AnimationDataSet_2<crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1_EmptyData<T>, T>,
+    } {
         fields {
             pub _SameFunc_k__BackingField: __il::Gc<crate::System::Func_3<T, T, bool>>,
         }
@@ -533,7 +543,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "StylePropertyAnimationSystem/Values`1/EmptyData", feature = "UnityEngine+UIElements+StylePropertyAnimationSystem+Values_1+EmptyData")]
-    struct StylePropertyAnimationSystem_Values_1_EmptyData<T> {
+    struct StylePropertyAnimationSystem_Values_1_EmptyData<T>, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

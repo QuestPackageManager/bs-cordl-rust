@@ -255,7 +255,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+String+ProbabilisticMap")]
 cordl_type! {
     #[il2cpp("System", "String/ProbabilisticMap", feature = "System+String+ProbabilisticMap")]
-    struct String_ProbabilisticMap {
+    struct String_ProbabilisticMap, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<32, u8>,
         }

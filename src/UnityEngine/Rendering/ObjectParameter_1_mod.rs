@@ -1,8 +1,14 @@
 use crate::__cordl::prelude::*;
+// The parent, `crate::UnityEngine::Rendering::VolumeParameter_1<T>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+ObjectParameter_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ObjectParameter`1", feature = "UnityEngine+Rendering+ObjectParameter_1")]
-    class ObjectParameter_1<T>: crate::UnityEngine::Rendering::VolumeParameter_1<T> {
+    class ObjectParameter_1<T>: crate::UnityEngine::Rendering::VolumeParameter_1<T>, parent_fields = 0x11 {
+        __cordl_parent_m_Value: T,
+    } {
         fields {
             pub _parameters_k__BackingField: __il::Gc<crate::System::Collections::ObjectModel::ReadOnlyCollection_1<__il::Gc<crate::UnityEngine::Rendering::VolumeParameter>>>,
         }

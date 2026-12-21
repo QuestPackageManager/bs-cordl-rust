@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+VolumeIsolationScope")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "VolumeIsolationScope", feature = "UnityEngine+Rendering+VolumeIsolationScope")]
-    struct VolumeIsolationScope {
+    struct VolumeIsolationScope, default = zeroed {
         implements {
             crate::System::IDisposable,
         }

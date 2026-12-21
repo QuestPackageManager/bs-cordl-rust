@@ -23,7 +23,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+ArticulationReducedSpace+_x_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("UnityEngine", "ArticulationReducedSpace/<x>e__FixedBuffer", feature = "UnityEngine+ArticulationReducedSpace+_x_e__FixedBuffer")]
-    struct ArticulationReducedSpace__x_e__FixedBuffer {
+    struct ArticulationReducedSpace__x_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<8, u8>,

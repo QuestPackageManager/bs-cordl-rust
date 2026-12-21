@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+SetIMECursorPositionCommand")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "SetIMECursorPositionCommand", feature = "UnityEngine+InputSystem+LowLevel+SetIMECursorPositionCommand")]
-    struct SetIMECursorPositionCommand {
+    struct SetIMECursorPositionCommand, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo,
         }

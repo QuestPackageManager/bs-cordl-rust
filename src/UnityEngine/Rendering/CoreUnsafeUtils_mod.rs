@@ -48,7 +48,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+CoreUnsafeUtils+DefaultKeyGetter_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "CoreUnsafeUtils/DefaultKeyGetter`1", feature = "UnityEngine+Rendering+CoreUnsafeUtils+DefaultKeyGetter_1")]
-    struct CoreUnsafeUtils_DefaultKeyGetter_1<T> {
+    struct CoreUnsafeUtils_DefaultKeyGetter_1<T>, default = zeroed {
         implements {
             crate::UnityEngine::Rendering::CoreUnsafeUtils_IKeyGetter_2<T, T>,
         }
@@ -94,7 +94,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+CoreUnsafeUtils+UintKeyGetter")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "CoreUnsafeUtils/UintKeyGetter", feature = "UnityEngine+Rendering+CoreUnsafeUtils+UintKeyGetter")]
-    struct CoreUnsafeUtils_UintKeyGetter {
+    struct CoreUnsafeUtils_UintKeyGetter, default = zeroed {
         implements {
             crate::UnityEngine::Rendering::CoreUnsafeUtils_IKeyGetter_2<u32, u32>,
         }
@@ -109,7 +109,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+CoreUnsafeUtils+UlongKeyGetter")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "CoreUnsafeUtils/UlongKeyGetter", feature = "UnityEngine+Rendering+CoreUnsafeUtils+UlongKeyGetter")]
-    struct CoreUnsafeUtils_UlongKeyGetter {
+    struct CoreUnsafeUtils_UlongKeyGetter, default = zeroed {
         implements {
             crate::UnityEngine::Rendering::CoreUnsafeUtils_IKeyGetter_2<u64, u64>,
         }

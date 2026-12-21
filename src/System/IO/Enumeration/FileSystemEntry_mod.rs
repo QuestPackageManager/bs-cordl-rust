@@ -40,7 +40,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("System.IO.Enumeration", "FileSystemEntry/<_fileNameBuffer>e__FixedBuffer", feature = "System+IO+Enumeration+FileSystemEntry+__fileNameBuffer_e__FixedBuffer")]
-    struct FileSystemEntry___fileNameBuffer_e__FixedBuffer {
+    struct FileSystemEntry___fileNameBuffer_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u16,
             __cordl_padding: crate::__cordl::Padding<510, u8>,

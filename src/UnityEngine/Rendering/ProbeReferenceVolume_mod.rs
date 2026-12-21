@@ -746,7 +746,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+ProbeReferenceVolume+ExtraDataActionInput")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeReferenceVolume/ExtraDataActionInput", feature = "UnityEngine+Rendering+ProbeReferenceVolume+ExtraDataActionInput")]
-    struct ProbeReferenceVolume_ExtraDataActionInput {
+    struct ProbeReferenceVolume_ExtraDataActionInput, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

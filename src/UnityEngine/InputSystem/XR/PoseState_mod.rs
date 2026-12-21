@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+XR+PoseState")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.XR", "PoseState", feature = "UnityEngine+InputSystem+XR+PoseState")]
-    struct PoseState {
+    struct PoseState, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputStateTypeInfo,
         }

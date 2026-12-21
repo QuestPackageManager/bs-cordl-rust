@@ -54,7 +54,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("Unity.Collections", "StreamCompressionModel/<bucketOffsets>e__FixedBuffer", feature = "Unity+Collections+StreamCompressionModel+_bucketOffsets_e__FixedBuffer")]
-    struct StreamCompressionModel__bucketOffsets_e__FixedBuffer {
+    struct StreamCompressionModel__bucketOffsets_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u32,
             __cordl_padding: crate::__cordl::Padding<60, u8>,
@@ -64,7 +64,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+StreamCompressionModel+_bucketSizes_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "StreamCompressionModel/<bucketSizes>e__FixedBuffer", feature = "Unity+Collections+StreamCompressionModel+_bucketSizes_e__FixedBuffer")]
-    struct StreamCompressionModel__bucketSizes_e__FixedBuffer {
+    struct StreamCompressionModel__bucketSizes_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<15, u8>,
@@ -74,7 +74,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+StreamCompressionModel+_decodeTable_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "StreamCompressionModel/<decodeTable>e__FixedBuffer", feature = "Unity+Collections+StreamCompressionModel+_decodeTable_e__FixedBuffer")]
-    struct StreamCompressionModel__decodeTable_e__FixedBuffer {
+    struct StreamCompressionModel__decodeTable_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u16,
             __cordl_padding: crate::__cordl::Padding<126, u8>,
@@ -84,7 +84,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+StreamCompressionModel+_encodeTable_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "StreamCompressionModel/<encodeTable>e__FixedBuffer", feature = "Unity+Collections+StreamCompressionModel+_encodeTable_e__FixedBuffer")]
-    struct StreamCompressionModel__encodeTable_e__FixedBuffer {
+    struct StreamCompressionModel__encodeTable_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u16,
             __cordl_padding: crate::__cordl::Padding<30, u8>,

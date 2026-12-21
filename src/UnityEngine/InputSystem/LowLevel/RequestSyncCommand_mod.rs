@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+RequestSyncCommand")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "RequestSyncCommand", feature = "UnityEngine+InputSystem+LowLevel+RequestSyncCommand")]
-    struct RequestSyncCommand {
+    struct RequestSyncCommand, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo,
         }

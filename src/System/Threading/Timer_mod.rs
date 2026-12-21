@@ -70,7 +70,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Threading+Timer+TimerComparer")]
 cordl_type! {
     #[il2cpp("System.Threading", "Timer/TimerComparer", feature = "System+Threading+Timer+TimerComparer")]
-    struct Timer_TimerComparer {
+    struct Timer_TimerComparer, default = zeroed {
         implements {
             crate::System::Collections::Generic::IComparer_1<__il::Gc<crate::System::Threading::Timer>>,
             crate::System::Collections::IComparer,

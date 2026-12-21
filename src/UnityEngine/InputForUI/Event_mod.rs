@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputForUI+Event")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "Event", feature = "UnityEngine+InputForUI+Event")]
-    struct Event {
+    struct Event, default = zeroed {
         implements {
             crate::UnityEngine::InputForUI::IEventProperties,
         }
@@ -58,7 +58,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputForUI+Event+MapAsEventModifiers")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "Event/MapAsEventModifiers", feature = "UnityEngine+InputForUI+Event+MapAsEventModifiers")]
-    struct Event_MapAsEventModifiers {
+    struct Event_MapAsEventModifiers, default = zeroed {
         implements {
             crate::UnityEngine::InputForUI::Event_IMapFn_1<crate::UnityEngine::InputForUI::EventModifiers>,
         }
@@ -73,7 +73,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputForUI+Event+MapAsEventSource")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "Event/MapAsEventSource", feature = "UnityEngine+InputForUI+Event+MapAsEventSource")]
-    struct Event_MapAsEventSource {
+    struct Event_MapAsEventSource, default = zeroed {
         implements {
             crate::UnityEngine::InputForUI::Event_IMapFn_1<crate::UnityEngine::InputForUI::EventSource>,
         }
@@ -88,7 +88,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputForUI+Event+MapAsObject")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "Event/MapAsObject", feature = "UnityEngine+InputForUI+Event+MapAsObject")]
-    struct Event_MapAsObject {
+    struct Event_MapAsObject, default = zeroed {
         implements {
             crate::UnityEngine::InputForUI::Event_IMapFn_1<__il::Gc<crate::UnityEngine::InputForUI::IEventProperties>>,
         }

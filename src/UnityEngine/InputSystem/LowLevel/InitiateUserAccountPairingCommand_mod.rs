@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+InitiateUserAccountPairingCommand")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "InitiateUserAccountPairingCommand", feature = "UnityEngine+InputSystem+LowLevel+InitiateUserAccountPairingCommand")]
-    struct InitiateUserAccountPairingCommand {
+    struct InitiateUserAccountPairingCommand, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo,
         }

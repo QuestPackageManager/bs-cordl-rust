@@ -1,8 +1,14 @@
 use crate::__cordl::prelude::*;
+// The parent, `crate::Meta::XR::ImmersiveDebugger::Hierarchy::Item_1<TargetType>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+Hierarchy+ItemWithChildren_3")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.Hierarchy", "ItemWithChildren`3", feature = "Meta+XR+ImmersiveDebugger+Hierarchy+ItemWithChildren_3")]
-    class ItemWithChildren_3<TargetType, ChildType, ChildTargetType>: crate::Meta::XR::ImmersiveDebugger::Hierarchy::Item_1<TargetType> {
+    class ItemWithChildren_3<TargetType, ChildType, ChildTargetType>: crate::Meta::XR::ImmersiveDebugger::Hierarchy::Item_1<TargetType>, parent_fields = 0x39 {
+        __cordl_parent__owner: TargetType,
+    } {
         fields {
             pub _children: __il::Gc<crate::System::Collections::Generic::List_1<ChildType>>,
         }

@@ -34,7 +34,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "OccluderDepthPyramidConstants/<_InvViewProjMatrix>e__FixedBuffer", feature = "UnityEngine+Rendering+OccluderDepthPyramidConstants+__InvViewProjMatrix_e__FixedBuffer")]
-    struct OccluderDepthPyramidConstants___InvViewProjMatrix_e__FixedBuffer {
+    struct OccluderDepthPyramidConstants___InvViewProjMatrix_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<380, u8>,
@@ -46,7 +46,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "OccluderDepthPyramidConstants/<_MipOffsetAndSize>e__FixedBuffer", feature = "UnityEngine+Rendering+OccluderDepthPyramidConstants+__MipOffsetAndSize_e__FixedBuffer")]
-    struct OccluderDepthPyramidConstants___MipOffsetAndSize_e__FixedBuffer {
+    struct OccluderDepthPyramidConstants___MipOffsetAndSize_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u32,
             __cordl_padding: crate::__cordl::Padding<76, u8>,
@@ -58,7 +58,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "OccluderDepthPyramidConstants/<_SilhouettePlanes>e__FixedBuffer", feature = "UnityEngine+Rendering+OccluderDepthPyramidConstants+__SilhouettePlanes_e__FixedBuffer")]
-    struct OccluderDepthPyramidConstants___SilhouettePlanes_e__FixedBuffer {
+    struct OccluderDepthPyramidConstants___SilhouettePlanes_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<92, u8>,
@@ -70,7 +70,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "OccluderDepthPyramidConstants/<_SrcOffset>e__FixedBuffer", feature = "UnityEngine+Rendering+OccluderDepthPyramidConstants+__SrcOffset_e__FixedBuffer")]
-    struct OccluderDepthPyramidConstants___SrcOffset_e__FixedBuffer {
+    struct OccluderDepthPyramidConstants___SrcOffset_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u32,
             __cordl_padding: crate::__cordl::Padding<92, u8>,

@@ -15,7 +15,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_IgnoranceThirdparty+Volatile+PaddedLong")]
 cordl_type! {
     #[il2cpp("IgnoranceThirdparty", "Volatile/PaddedLong", feature = "IgnoranceThirdparty+Volatile+PaddedLong")]
-    struct Volatile_PaddedLong {
+    struct Volatile_PaddedLong, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<128, u64>,
         }

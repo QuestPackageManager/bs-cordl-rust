@@ -73,7 +73,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Input+OpenXRInput+GetInternalDeviceIdCommand")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Input", "OpenXRInput/GetInternalDeviceIdCommand", feature = "UnityEngine+XR+OpenXR+Input+OpenXRInput+GetInternalDeviceIdCommand")]
-    struct OpenXRInput_GetInternalDeviceIdCommand {
+    struct OpenXRInput_GetInternalDeviceIdCommand, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo,
         }
@@ -114,7 +114,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Input+OpenXRInput+SerializedGuid")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Input", "OpenXRInput/SerializedGuid", feature = "UnityEngine+XR+OpenXR+Input+OpenXRInput+SerializedGuid")]
-    struct OpenXRInput_SerializedGuid {
+    struct OpenXRInput_SerializedGuid, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }

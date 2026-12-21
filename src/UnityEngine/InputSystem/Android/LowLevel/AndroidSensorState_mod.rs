@@ -24,7 +24,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Android.LowLevel", "AndroidSensorState/<data>e__FixedBuffer", feature = "UnityEngine+InputSystem+Android+LowLevel+AndroidSensorState+_data_e__FixedBuffer")]
-    struct AndroidSensorState__data_e__FixedBuffer {
+    struct AndroidSensorState__data_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<60, u8>,

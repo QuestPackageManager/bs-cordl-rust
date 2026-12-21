@@ -1,8 +1,14 @@
 use crate::__cordl::prelude::*;
+// The parent, `crate::GlobalNamespace::BaseStateTransition_1<T>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_ColorStateTransition_1")]
 cordl_type! {
     #[il2cpp("", "ColorStateTransition`1", feature = "ColorStateTransition_1")]
-    class ColorStateTransition_1<T>: crate::GlobalNamespace::BaseStateTransition_1<T> {
+    class ColorStateTransition_1<T>: crate::GlobalNamespace::BaseStateTransition_1<T>, parent_fields = 0x2c {
+        __cordl_parent__component: T,
+    } {
         fields {
             pub _transition: __il::Gc<crate::GlobalNamespace::ColorTransitionSO>,
         }

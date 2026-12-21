@@ -28,7 +28,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("Unity.Jobs", "IJobParallelForBatchExtensions/JobParallelForBatchProducer`1", feature = "Unity+Jobs+IJobParallelForBatchExtensions+JobParallelForBatchProducer_1")]
-    struct IJobParallelForBatchExtensions_JobParallelForBatchProducer_1<T> {
+    struct IJobParallelForBatchExtensions_JobParallelForBatchProducer_1<T>, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

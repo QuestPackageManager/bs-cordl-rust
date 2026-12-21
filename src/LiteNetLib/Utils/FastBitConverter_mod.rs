@@ -27,7 +27,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_LiteNetLib+Utils+FastBitConverter+ConverterHelperDouble")]
 cordl_type! {
     #[il2cpp("LiteNetLib.Utils", "FastBitConverter/ConverterHelperDouble", feature = "LiteNetLib+Utils+FastBitConverter+ConverterHelperDouble")]
-    struct FastBitConverter_ConverterHelperDouble {
+    struct FastBitConverter_ConverterHelperDouble, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
@@ -36,7 +36,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_LiteNetLib+Utils+FastBitConverter+ConverterHelperFloat")]
 cordl_type! {
     #[il2cpp("LiteNetLib.Utils", "FastBitConverter/ConverterHelperFloat", feature = "LiteNetLib+Utils+FastBitConverter+ConverterHelperFloat")]
-    struct FastBitConverter_ConverterHelperFloat {
+    struct FastBitConverter_ConverterHelperFloat, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<4, u32>,
         }

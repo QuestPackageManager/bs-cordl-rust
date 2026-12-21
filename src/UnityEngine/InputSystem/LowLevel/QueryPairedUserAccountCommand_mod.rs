@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+QueryPairedUserAccountCommand")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "QueryPairedUserAccountCommand", feature = "UnityEngine+InputSystem+LowLevel+QueryPairedUserAccountCommand")]
-    struct QueryPairedUserAccountCommand {
+    struct QueryPairedUserAccountCommand, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo,
         }
@@ -50,7 +50,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "QueryPairedUserAccountCommand/<idBuffer>e__FixedBuffer", feature = "UnityEngine+InputSystem+LowLevel+QueryPairedUserAccountCommand+_idBuffer_e__FixedBuffer")]
-    struct QueryPairedUserAccountCommand__idBuffer_e__FixedBuffer {
+    struct QueryPairedUserAccountCommand__idBuffer_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<511, u8>,
@@ -62,7 +62,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "QueryPairedUserAccountCommand/<nameBuffer>e__FixedBuffer", feature = "UnityEngine+InputSystem+LowLevel+QueryPairedUserAccountCommand+_nameBuffer_e__FixedBuffer")]
-    struct QueryPairedUserAccountCommand__nameBuffer_e__FixedBuffer {
+    struct QueryPairedUserAccountCommand__nameBuffer_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<511, u8>,

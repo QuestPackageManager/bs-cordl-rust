@@ -58,10 +58,18 @@ cordl_type! {
         }
     }
 }
+// The parent, `crate::Priority_Queue::GenericPriorityQueueNode_1<TPriority>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_Priority_Queue+SimplePriorityQueue_2+SimpleNode")]
 cordl_type! {
     #[il2cpp("Priority_Queue", "SimplePriorityQueue`2/SimpleNode", feature = "Priority_Queue+SimplePriorityQueue_2+SimpleNode")]
-    class SimplePriorityQueue_2_SimpleNode<TItem, TPriority>: crate::Priority_Queue::GenericPriorityQueueNode_1<TPriority> {
+    class SimplePriorityQueue_2_SimpleNode<TItem, TPriority>: crate::Priority_Queue::GenericPriorityQueueNode_1<TPriority>, parent_fields = 0x10 {
+        __cordl_parent__Priority_k__BackingField: TPriority,
+        __cordl_parent__QueueIndex_k__BackingField: i32,
+        __cordl_parent__InsertionIndex_k__BackingField: i64,
+    } {
         fields {
             pub _Data_k__BackingField: TItem,
         }

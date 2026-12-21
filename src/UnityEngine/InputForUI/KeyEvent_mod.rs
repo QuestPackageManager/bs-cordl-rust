@@ -59,7 +59,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputForUI+KeyEvent+ButtonsState+_buttons_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "KeyEvent/ButtonsState/<buttons>e__FixedBuffer", feature = "UnityEngine+InputForUI+KeyEvent+ButtonsState+_buttons_e__FixedBuffer")]
-    struct KeyEvent_ButtonsState__buttons_e__FixedBuffer {
+    struct KeyEvent_ButtonsState__buttons_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<39, u8>,

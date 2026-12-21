@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Unity+Profiling+ProfilerMarker_3")]
 cordl_type! {
     #[il2cpp("Unity.Profiling", "ProfilerMarker`3", feature = "Unity+Profiling+ProfilerMarker_3")]
-    struct ProfilerMarker_3<TP1, TP2, TP3> {
+    struct ProfilerMarker_3<TP1, TP2, TP3>, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -22,7 +22,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Profiling+ProfilerMarker_3+AutoScope")]
 cordl_type! {
     #[il2cpp("Unity.Profiling", "ProfilerMarker`3/AutoScope", feature = "Unity+Profiling+ProfilerMarker_3+AutoScope")]
-    struct ProfilerMarker_3_AutoScope<TP1, TP2, TP3> {
+    struct ProfilerMarker_3_AutoScope<TP1, TP2, TP3>, default = zeroed {
         implements {
             crate::System::IDisposable,
         }

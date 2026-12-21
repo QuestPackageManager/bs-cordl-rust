@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+QueryKeyNameCommand")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "QueryKeyNameCommand", feature = "UnityEngine+InputSystem+LowLevel+QueryKeyNameCommand")]
-    struct QueryKeyNameCommand {
+    struct QueryKeyNameCommand, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo,
         }
@@ -30,7 +30,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "QueryKeyNameCommand/<nameBuffer>e__FixedBuffer", feature = "UnityEngine+InputSystem+LowLevel+QueryKeyNameCommand+_nameBuffer_e__FixedBuffer")]
-    struct QueryKeyNameCommand__nameBuffer_e__FixedBuffer {
+    struct QueryKeyNameCommand__nameBuffer_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<255, u8>,

@@ -21,7 +21,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "SpeedTreeWindParamsBufferIterator/<uintParamOffsets>e__FixedBuffer", feature = "UnityEngine+Rendering+SpeedTreeWindParamsBufferIterator+_uintParamOffsets_e__FixedBuffer")]
-    struct SpeedTreeWindParamsBufferIterator__uintParamOffsets_e__FixedBuffer {
+    struct SpeedTreeWindParamsBufferIterator__uintParamOffsets_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: i32,
             __cordl_padding: crate::__cordl::Padding<60, u8>,

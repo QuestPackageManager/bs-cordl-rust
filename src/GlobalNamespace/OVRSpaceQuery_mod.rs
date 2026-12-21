@@ -75,7 +75,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRSpaceQuery+QueryInfoUnion")]
 cordl_type! {
     #[il2cpp("", "OVRSpaceQuery/QueryInfoUnion", feature = "OVRSpaceQuery+QueryInfoUnion")]
-    struct OVRSpaceQuery_QueryInfoUnion {
+    struct OVRSpaceQuery_QueryInfoUnion, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<80, u64>,
         }

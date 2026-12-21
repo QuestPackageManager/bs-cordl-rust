@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate", feature = "UnityEngine+PlayerLoop+PreLateUpdate")]
-    struct PreLateUpdate {
+    struct PreLateUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -43,7 +43,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+AIUpdatePostScript")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/AIUpdatePostScript", feature = "UnityEngine+PlayerLoop+PreLateUpdate+AIUpdatePostScript")]
-    struct PreLateUpdate_AIUpdatePostScript {
+    struct PreLateUpdate_AIUpdatePostScript, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -52,7 +52,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+AccessibilityUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/AccessibilityUpdate", feature = "UnityEngine+PlayerLoop+PreLateUpdate+AccessibilityUpdate")]
-    struct PreLateUpdate_AccessibilityUpdate {
+    struct PreLateUpdate_AccessibilityUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -61,7 +61,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+ConstraintManagerUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/ConstraintManagerUpdate", feature = "UnityEngine+PlayerLoop+PreLateUpdate+ConstraintManagerUpdate")]
-    struct PreLateUpdate_ConstraintManagerUpdate {
+    struct PreLateUpdate_ConstraintManagerUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -70,7 +70,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+DirectorDeferredEvaluate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/DirectorDeferredEvaluate", feature = "UnityEngine+PlayerLoop+PreLateUpdate+DirectorDeferredEvaluate")]
-    struct PreLateUpdate_DirectorDeferredEvaluate {
+    struct PreLateUpdate_DirectorDeferredEvaluate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -79,7 +79,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+DirectorUpdateAnimationBegin")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/DirectorUpdateAnimationBegin", feature = "UnityEngine+PlayerLoop+PreLateUpdate+DirectorUpdateAnimationBegin")]
-    struct PreLateUpdate_DirectorUpdateAnimationBegin {
+    struct PreLateUpdate_DirectorUpdateAnimationBegin, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -88,7 +88,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+DirectorUpdateAnimationEnd")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/DirectorUpdateAnimationEnd", feature = "UnityEngine+PlayerLoop+PreLateUpdate+DirectorUpdateAnimationEnd")]
-    struct PreLateUpdate_DirectorUpdateAnimationEnd {
+    struct PreLateUpdate_DirectorUpdateAnimationEnd, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -99,7 +99,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/EndGraphicsJobsAfterScriptUpdate", feature = "UnityEngine+PlayerLoop+PreLateUpdate+EndGraphicsJobsAfterScriptUpdate")]
-    struct PreLateUpdate_EndGraphicsJobsAfterScriptUpdate {
+    struct PreLateUpdate_EndGraphicsJobsAfterScriptUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -108,7 +108,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+LegacyAnimationUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/LegacyAnimationUpdate", feature = "UnityEngine+PlayerLoop+PreLateUpdate+LegacyAnimationUpdate")]
-    struct PreLateUpdate_LegacyAnimationUpdate {
+    struct PreLateUpdate_LegacyAnimationUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -117,7 +117,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+ParticleSystemBeginUpdateAll")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/ParticleSystemBeginUpdateAll", feature = "UnityEngine+PlayerLoop+PreLateUpdate+ParticleSystemBeginUpdateAll")]
-    struct PreLateUpdate_ParticleSystemBeginUpdateAll {
+    struct PreLateUpdate_ParticleSystemBeginUpdateAll, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -126,7 +126,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+Physics2DLateUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/Physics2DLateUpdate", feature = "UnityEngine+PlayerLoop+PreLateUpdate+Physics2DLateUpdate")]
-    struct PreLateUpdate_Physics2DLateUpdate {
+    struct PreLateUpdate_Physics2DLateUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -135,7 +135,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+PhysicsLateUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/PhysicsLateUpdate", feature = "UnityEngine+PlayerLoop+PreLateUpdate+PhysicsLateUpdate")]
-    struct PreLateUpdate_PhysicsLateUpdate {
+    struct PreLateUpdate_PhysicsLateUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -144,7 +144,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+ScriptRunBehaviourLateUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/ScriptRunBehaviourLateUpdate", feature = "UnityEngine+PlayerLoop+PreLateUpdate+ScriptRunBehaviourLateUpdate")]
-    struct PreLateUpdate_ScriptRunBehaviourLateUpdate {
+    struct PreLateUpdate_ScriptRunBehaviourLateUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -153,7 +153,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+UIElementsUpdatePanels")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/UIElementsUpdatePanels", feature = "UnityEngine+PlayerLoop+PreLateUpdate+UIElementsUpdatePanels")]
-    struct PreLateUpdate_UIElementsUpdatePanels {
+    struct PreLateUpdate_UIElementsUpdatePanels, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -162,7 +162,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+UpdateMasterServerInterface")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/UpdateMasterServerInterface", feature = "UnityEngine+PlayerLoop+PreLateUpdate+UpdateMasterServerInterface")]
-    struct PreLateUpdate_UpdateMasterServerInterface {
+    struct PreLateUpdate_UpdateMasterServerInterface, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -171,7 +171,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PreLateUpdate+UpdateNetworkManager")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PreLateUpdate/UpdateNetworkManager", feature = "UnityEngine+PlayerLoop+PreLateUpdate+UpdateNetworkManager")]
-    struct PreLateUpdate_UpdateNetworkManager {
+    struct PreLateUpdate_UpdateNetworkManager, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

@@ -177,7 +177,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+xxHash3+StreamingState+StreamingStateData")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "xxHash3/StreamingState/StreamingStateData", feature = "Unity+Collections+xxHash3+StreamingState+StreamingStateData")]
-    struct xxHash3_StreamingState_StreamingStateData {
+    struct xxHash3_StreamingState_StreamingStateData, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<544, u64>,
         }

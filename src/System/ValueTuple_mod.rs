@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+ValueTuple")]
 cordl_type! {
     #[il2cpp("System", "ValueTuple", feature = "System+ValueTuple")]
-    struct ValueTuple {
+    struct ValueTuple, default = zeroed {
         implements {
             crate::System::Collections::IStructuralComparable,
             crate::System::Collections::IStructuralEquatable,

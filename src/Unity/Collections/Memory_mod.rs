@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Unity+Collections+Memory")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "Memory", feature = "Unity+Collections+Memory")]
-    struct Memory {
+    struct Memory, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -23,7 +23,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+Memory+Array")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "Memory/Array", feature = "Unity+Collections+Memory+Array")]
-    struct Memory_Array {
+    struct Memory_Array, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -37,7 +37,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+Memory+Unmanaged")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "Memory/Unmanaged", feature = "Unity+Collections+Memory+Unmanaged")]
-    struct Memory_Unmanaged {
+    struct Memory_Unmanaged, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -56,7 +56,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+Memory+Unmanaged+Array")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "Memory/Unmanaged/Array", feature = "Unity+Collections+Memory+Unmanaged+Array")]
-    struct Memory_Unmanaged_Array {
+    struct Memory_Unmanaged_Array, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

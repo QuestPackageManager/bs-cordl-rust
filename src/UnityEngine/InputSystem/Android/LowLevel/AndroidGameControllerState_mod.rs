@@ -53,7 +53,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Android.LowLevel", "AndroidGameControllerState/<axis>e__FixedBuffer", feature = "UnityEngine+InputSystem+Android+LowLevel+AndroidGameControllerState+_axis_e__FixedBuffer")]
-    struct AndroidGameControllerState__axis_e__FixedBuffer {
+    struct AndroidGameControllerState__axis_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<188, u8>,
@@ -65,7 +65,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Android.LowLevel", "AndroidGameControllerState/<buttons>e__FixedBuffer", feature = "UnityEngine+InputSystem+Android+LowLevel+AndroidGameControllerState+_buttons_e__FixedBuffer")]
-    struct AndroidGameControllerState__buttons_e__FixedBuffer {
+    struct AndroidGameControllerState__buttons_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u32,
             __cordl_padding: crate::__cordl::Padding<24, u8>,

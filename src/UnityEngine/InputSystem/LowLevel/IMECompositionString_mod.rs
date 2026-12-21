@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+IMECompositionString")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "IMECompositionString", feature = "UnityEngine+InputSystem+LowLevel+IMECompositionString")]
-    struct IMECompositionString {
+    struct IMECompositionString, default = zeroed {
         implements {
             crate::System::Collections::Generic::IEnumerable_1<char>,
             crate::System::Collections::IEnumerable,
@@ -55,7 +55,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "IMECompositionString/<buffer>e__FixedBuffer", feature = "UnityEngine+InputSystem+LowLevel+IMECompositionString+_buffer_e__FixedBuffer")]
-    struct IMECompositionString__buffer_e__FixedBuffer {
+    struct IMECompositionString__buffer_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u16,
             __cordl_padding: crate::__cordl::Padding<126, u8>,

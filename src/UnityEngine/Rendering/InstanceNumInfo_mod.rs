@@ -23,7 +23,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+InstanceNumInfo+_InstanceNums_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "InstanceNumInfo/<InstanceNums>e__FixedBuffer", feature = "UnityEngine+Rendering+InstanceNumInfo+_InstanceNums_e__FixedBuffer")]
-    struct InstanceNumInfo__InstanceNums_e__FixedBuffer {
+    struct InstanceNumInfo__InstanceNums_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: i32,
             __cordl_padding: crate::__cordl::Padding<4, u8>,

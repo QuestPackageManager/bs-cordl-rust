@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+QueryDimensionsCommand")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "QueryDimensionsCommand", feature = "UnityEngine+InputSystem+LowLevel+QueryDimensionsCommand")]
-    struct QueryDimensionsCommand {
+    struct QueryDimensionsCommand, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo,
         }

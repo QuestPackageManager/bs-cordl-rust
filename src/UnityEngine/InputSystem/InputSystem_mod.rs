@@ -152,7 +152,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputSystem/DeltaStateEventBuffer/<data>e__FixedBuffer", feature = "UnityEngine+InputSystem+InputSystem+DeltaStateEventBuffer+_data_e__FixedBuffer")]
-    struct InputSystem_DeltaStateEventBuffer__data_e__FixedBuffer {
+    struct InputSystem_DeltaStateEventBuffer__data_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<510, u8>,
@@ -181,7 +181,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputSystem/StateEventBuffer/<data>e__FixedBuffer", feature = "UnityEngine+InputSystem+InputSystem+StateEventBuffer+_data_e__FixedBuffer")]
-    struct InputSystem_StateEventBuffer__data_e__FixedBuffer {
+    struct InputSystem_StateEventBuffer__data_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<510, u8>,

@@ -30,7 +30,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+KeyboardState+_keys_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "KeyboardState/<keys>e__FixedBuffer", feature = "UnityEngine+InputSystem+LowLevel+KeyboardState+_keys_e__FixedBuffer")]
-    struct KeyboardState__keys_e__FixedBuffer {
+    struct KeyboardState__keys_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<13, u8>,

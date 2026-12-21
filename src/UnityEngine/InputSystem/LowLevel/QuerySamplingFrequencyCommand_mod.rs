@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+QuerySamplingFrequencyCommand")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "QuerySamplingFrequencyCommand", feature = "UnityEngine+InputSystem+LowLevel+QuerySamplingFrequencyCommand")]
-    struct QuerySamplingFrequencyCommand {
+    struct QuerySamplingFrequencyCommand, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo,
         }

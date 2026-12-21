@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+PenState")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "PenState", feature = "UnityEngine+InputSystem+LowLevel+PenState")]
-    struct PenState {
+    struct PenState, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputStateTypeInfo,
         }

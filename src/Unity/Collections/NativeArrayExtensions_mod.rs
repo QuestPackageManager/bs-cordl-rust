@@ -29,7 +29,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+NativeArrayExtensions+NativeArrayStaticId_1")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "NativeArrayExtensions/NativeArrayStaticId`1", feature = "Unity+Collections+NativeArrayExtensions+NativeArrayStaticId_1")]
-    struct NativeArrayExtensions_NativeArrayStaticId_1<T> {
+    struct NativeArrayExtensions_NativeArrayStaticId_1<T>, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

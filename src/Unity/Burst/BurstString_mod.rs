@@ -197,7 +197,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Burst+BurstString+tBigInt+_m_blocks_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("Unity.Burst", "BurstString/tBigInt/<m_blocks>e__FixedBuffer", feature = "Unity+Burst+BurstString+tBigInt+_m_blocks_e__FixedBuffer")]
-    struct BurstString_tBigInt__m_blocks_e__FixedBuffer {
+    struct BurstString_tBigInt__m_blocks_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u32,
             __cordl_padding: crate::__cordl::Padding<136, u8>,
@@ -207,7 +207,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Burst+BurstString+tFloatUnion32")]
 cordl_type! {
     #[il2cpp("Unity.Burst", "BurstString/tFloatUnion32", feature = "Unity+Burst+BurstString+tFloatUnion32")]
-    struct BurstString_tFloatUnion32 {
+    struct BurstString_tFloatUnion32, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<4, u32>,
         }
@@ -221,7 +221,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Burst+BurstString+tFloatUnion64")]
 cordl_type! {
     #[il2cpp("Unity.Burst", "BurstString/tFloatUnion64", feature = "Unity+Burst+BurstString+tFloatUnion64")]
-    struct BurstString_tFloatUnion64 {
+    struct BurstString_tFloatUnion64, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }

@@ -44,10 +44,17 @@ cordl_type! {
         }
     }
 }
+// The parent, `crate::GlobalNamespace::OVRTaskBuilder_1_PooledStateMachine<T>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_OVRTaskBuilder_1+PooledStateMachine_1")]
 cordl_type! {
     #[il2cpp("", "OVRTaskBuilder`1/PooledStateMachine`1", feature = "OVRTaskBuilder_1+PooledStateMachine_1")]
-    class OVRTaskBuilder_1_PooledStateMachine_1<T, TStateMachine>: crate::GlobalNamespace::OVRTaskBuilder_1_PooledStateMachine<T> {
+    class OVRTaskBuilder_1_PooledStateMachine_1<T, TStateMachine>: crate::GlobalNamespace::OVRTaskBuilder_1_PooledStateMachine<T>, parent_fields = 0x10 {
+        __cordl_parent_Task: crate::System::Nullable_1<crate::GlobalNamespace::OVRTask_1<T>>,
+        __cordl_parent_MoveNext: __il::Gc<crate::System::Action>,
+    } {
         implements {
             crate::GlobalNamespace::OVRObjectPool_IPoolObject,
         }

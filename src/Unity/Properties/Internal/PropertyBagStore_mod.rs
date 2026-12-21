@@ -20,7 +20,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Properties+Internal+PropertyBagStore+TypedStore_1")]
 cordl_type! {
     #[il2cpp("Unity.Properties.Internal", "PropertyBagStore/TypedStore`1", feature = "Unity+Properties+Internal+PropertyBagStore+TypedStore_1")]
-    struct PropertyBagStore_TypedStore_1<TContainer> {
+    struct PropertyBagStore_TypedStore_1<TContainer>, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

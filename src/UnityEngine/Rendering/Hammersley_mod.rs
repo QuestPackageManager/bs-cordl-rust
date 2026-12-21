@@ -37,7 +37,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "Hammersley/Hammersley2dSeq16/<hammersley2dSeq16>e__FixedBuffer", feature = "UnityEngine+Rendering+Hammersley+Hammersley2dSeq16+_hammersley2dSeq16_e__FixedBuffer")]
-    struct Hammersley_Hammersley2dSeq16__hammersley2dSeq16_e__FixedBuffer {
+    struct Hammersley_Hammersley2dSeq16__hammersley2dSeq16_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<252, u8>,
@@ -62,7 +62,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "Hammersley/Hammersley2dSeq256/<hammersley2dSeq256>e__FixedBuffer", feature = "UnityEngine+Rendering+Hammersley+Hammersley2dSeq256+_hammersley2dSeq256_e__FixedBuffer")]
-    struct Hammersley_Hammersley2dSeq256__hammersley2dSeq256_e__FixedBuffer {
+    struct Hammersley_Hammersley2dSeq256__hammersley2dSeq256_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<4092, u8>,
@@ -87,7 +87,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "Hammersley/Hammersley2dSeq32/<hammersley2dSeq32>e__FixedBuffer", feature = "UnityEngine+Rendering+Hammersley+Hammersley2dSeq32+_hammersley2dSeq32_e__FixedBuffer")]
-    struct Hammersley_Hammersley2dSeq32__hammersley2dSeq32_e__FixedBuffer {
+    struct Hammersley_Hammersley2dSeq32__hammersley2dSeq32_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<508, u8>,
@@ -112,7 +112,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "Hammersley/Hammersley2dSeq64/<hammersley2dSeq64>e__FixedBuffer", feature = "UnityEngine+Rendering+Hammersley+Hammersley2dSeq64+_hammersley2dSeq64_e__FixedBuffer")]
-    struct Hammersley_Hammersley2dSeq64__hammersley2dSeq64_e__FixedBuffer {
+    struct Hammersley_Hammersley2dSeq64__hammersley2dSeq64_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<1020, u8>,

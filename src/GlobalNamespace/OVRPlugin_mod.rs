@@ -4821,7 +4821,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRPlugin+Qpl+Variant")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/Qpl/Variant", feature = "OVRPlugin+Qpl+Variant")]
-    struct OVRPlugin_Qpl_Variant {
+    struct OVRPlugin_Qpl_Variant, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }
@@ -5063,7 +5063,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRPlugin+ShareSpacesRecipientInfoBase")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/ShareSpacesRecipientInfoBase", feature = "OVRPlugin+ShareSpacesRecipientInfoBase")]
-    struct OVRPlugin_ShareSpacesRecipientInfoBase {
+    struct OVRPlugin_ShareSpacesRecipientInfoBase, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -5895,7 +5895,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRPlugin+VirtualKeyboardCreateInfo")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/VirtualKeyboardCreateInfo", feature = "OVRPlugin+VirtualKeyboardCreateInfo")]
-    struct OVRPlugin_VirtualKeyboardCreateInfo {
+    struct OVRPlugin_VirtualKeyboardCreateInfo, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

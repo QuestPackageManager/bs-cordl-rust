@@ -67,7 +67,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "CameraProperties/<layerCullDistances>e__FixedBuffer", feature = "UnityEngine+Rendering+CameraProperties+_layerCullDistances_e__FixedBuffer")]
-    struct CameraProperties__layerCullDistances_e__FixedBuffer {
+    struct CameraProperties__layerCullDistances_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<124, u8>,
@@ -79,7 +79,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "CameraProperties/<m_CameraCullPlanes>e__FixedBuffer", feature = "UnityEngine+Rendering+CameraProperties+_m_CameraCullPlanes_e__FixedBuffer")]
-    struct CameraProperties__m_CameraCullPlanes_e__FixedBuffer {
+    struct CameraProperties__m_CameraCullPlanes_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<95, u8>,
@@ -91,7 +91,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "CameraProperties/<m_ShadowCullPlanes>e__FixedBuffer", feature = "UnityEngine+Rendering+CameraProperties+_m_ShadowCullPlanes_e__FixedBuffer")]
-    struct CameraProperties__m_ShadowCullPlanes_e__FixedBuffer {
+    struct CameraProperties__m_ShadowCullPlanes_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<95, u8>,

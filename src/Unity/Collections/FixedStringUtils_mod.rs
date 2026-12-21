@@ -16,7 +16,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+FixedStringUtils+UintFloatUnion")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "FixedStringUtils/UintFloatUnion", feature = "Unity+Collections+FixedStringUtils+UintFloatUnion")]
-    struct FixedStringUtils_UintFloatUnion {
+    struct FixedStringUtils_UintFloatUnion, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<4, u32>,
         }

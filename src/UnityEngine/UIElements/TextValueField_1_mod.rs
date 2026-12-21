@@ -1,8 +1,29 @@
 use crate::__cordl::prelude::*;
+// The parent, `crate::UnityEngine::UIElements::TextInputBaseField_1<TValueType>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+TextValueField_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "TextValueField`1", feature = "UnityEngine+UIElements+TextValueField_1")]
-    class TextValueField_1<TValueType>: crate::UnityEngine::UIElements::TextInputBaseField_1<TValueType> {
+    class TextValueField_1<TValueType>: crate::UnityEngine::UIElements::TextInputBaseField_1<TValueType>, parent_fields = 0x4b8 {
+        __cordl_parent_m_LabelWidthRatio: f32,
+        __cordl_parent_m_LabelExtraPadding: f32,
+        __cordl_parent_m_LabelBaseMinWidth: f32,
+        __cordl_parent_m_VisualInput: __il::Gc<crate::UnityEngine::UIElements::VisualElement>,
+        __cordl_parent_m_Value: TValueType,
+        __cordl_parent_onValidateValue: __il::Gc<crate::System::Func_2<TValueType, TValueType>>,
+        __cordl_parent__dispatchMode_k__BackingField: crate::UnityEngine::UIElements::DispatchMode,
+        __cordl_parent__labelElement_k__BackingField: __il::Gc<crate::UnityEngine::UIElements::Label>,
+        __cordl_parent_m_ShowMixedValue: bool,
+        __cordl_parent_m_MixedValueLabel: __il::Gc<crate::UnityEngine::UIElements::Label>,
+        __cordl_parent_m_SkipValidation: bool,
+        __cordl_parent_m_CachedContextWidthElement: __il::Gc<crate::UnityEngine::UIElements::VisualElement>,
+        __cordl_parent_m_CachedInspectorElement: __il::Gc<crate::UnityEngine::UIElements::VisualElement>,
+        __cordl_parent__UnityEngine_UIElements_IEditableElement_editingStarted_k__BackingField: __il::Gc<crate::System::Action>,
+        __cordl_parent__UnityEngine_UIElements_IEditableElement_editingEnded_k__BackingField: __il::Gc<crate::System::Action>,
+        __cordl_parent_m_TextInputBase: __il::Gc<crate::UnityEngine::UIElements::TextInputBaseField_1_TextInputBase<TValueType>>,
+    } {
         implements {
             crate::UnityEngine::UIElements::IValueField_1<TValueType>,
         }

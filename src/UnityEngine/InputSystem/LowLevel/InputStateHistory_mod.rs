@@ -149,7 +149,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+InputStateHistory+RecordHeader")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "InputStateHistory/RecordHeader", feature = "UnityEngine+InputSystem+LowLevel+InputStateHistory+RecordHeader")]
-    struct InputStateHistory_RecordHeader {
+    struct InputStateHistory_RecordHeader, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<24, u64>,
         }

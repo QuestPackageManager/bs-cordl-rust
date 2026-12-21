@@ -56,7 +56,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+Layouts+InputDeviceBuilder+RefInstance")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Layouts", "InputDeviceBuilder/RefInstance", feature = "UnityEngine+InputSystem+Layouts+InputDeviceBuilder+RefInstance")]
-    struct InputDeviceBuilder_RefInstance {
+    struct InputDeviceBuilder_RefInstance, default = zeroed {
         implements {
             crate::System::IDisposable,
         }

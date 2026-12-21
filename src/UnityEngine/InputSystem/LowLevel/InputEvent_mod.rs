@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+InputEvent")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "InputEvent", feature = "UnityEngine+InputSystem+LowLevel+InputEvent")]
-    struct InputEvent {
+    struct InputEvent, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<20, u8>,
         }

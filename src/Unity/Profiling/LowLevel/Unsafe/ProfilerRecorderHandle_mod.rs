@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Unity+Profiling+LowLevel+Unsafe+ProfilerRecorderHandle")]
 cordl_type! {
     #[il2cpp("Unity.Profiling.LowLevel.Unsafe", "ProfilerRecorderHandle", feature = "Unity+Profiling+LowLevel+Unsafe+ProfilerRecorderHandle")]
-    struct ProfilerRecorderHandle {
+    struct ProfilerRecorderHandle, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+DualMotorRumbleCommand")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "DualMotorRumbleCommand", feature = "UnityEngine+InputSystem+LowLevel+DualMotorRumbleCommand")]
-    struct DualMotorRumbleCommand {
+    struct DualMotorRumbleCommand, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo,
         }

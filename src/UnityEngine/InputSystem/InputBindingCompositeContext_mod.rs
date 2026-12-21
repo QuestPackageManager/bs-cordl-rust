@@ -32,7 +32,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputBindingCompositeContext/DefaultComparer`1", feature = "UnityEngine+InputSystem+InputBindingCompositeContext+DefaultComparer_1")]
-    struct InputBindingCompositeContext_DefaultComparer_1<TValue> {
+    struct InputBindingCompositeContext_DefaultComparer_1<TValue>, default = zeroed {
         implements {
             crate::System::Collections::Generic::IComparer_1<TValue>,
         }

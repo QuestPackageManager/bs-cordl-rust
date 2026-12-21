@@ -77,7 +77,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Xml+Schema+XmlAtomicValue+Union")]
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "XmlAtomicValue/Union", feature = "System+Xml+Schema+XmlAtomicValue+Union")]
-    struct XmlAtomicValue_Union {
+    struct XmlAtomicValue_Union, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }

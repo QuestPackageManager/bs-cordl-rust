@@ -26,7 +26,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "CountingBloomFilter/<m_Counters>e__FixedBuffer", feature = "UnityEngine+UIElements+CountingBloomFilter+_m_Counters_e__FixedBuffer")]
-    struct CountingBloomFilter__m_Counters_e__FixedBuffer {
+    struct CountingBloomFilter__m_Counters_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<16383, u8>,

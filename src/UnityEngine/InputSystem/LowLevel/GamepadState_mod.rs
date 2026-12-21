@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+GamepadState")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "GamepadState", feature = "UnityEngine+InputSystem+LowLevel+GamepadState")]
-    struct GamepadState {
+    struct GamepadState, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputStateTypeInfo,
         }

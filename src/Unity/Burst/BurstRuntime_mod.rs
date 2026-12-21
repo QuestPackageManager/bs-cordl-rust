@@ -31,7 +31,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Burst+BurstRuntime+HashCode32_1")]
 cordl_type! {
     #[il2cpp("Unity.Burst", "BurstRuntime/HashCode32`1", feature = "Unity+Burst+BurstRuntime+HashCode32_1")]
-    struct BurstRuntime_HashCode32_1<T> {
+    struct BurstRuntime_HashCode32_1<T>, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -40,7 +40,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Burst+BurstRuntime+HashCode64_1")]
 cordl_type! {
     #[il2cpp("Unity.Burst", "BurstRuntime/HashCode64`1", feature = "Unity+Burst+BurstRuntime+HashCode64_1")]
-    struct BurstRuntime_HashCode64_1<T> {
+    struct BurstRuntime_HashCode64_1<T>, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

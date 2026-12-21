@@ -34,10 +34,27 @@ cordl_type! {
         }
     }
 }
+// The parent, `crate::System::IO::Enumeration::FileSystemEnumerator_1<TResult>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_System+IO+Enumeration+FileSystemEnumerable_1+DelegateEnumerator")]
 cordl_type! {
     #[il2cpp("System.IO.Enumeration", "FileSystemEnumerable`1/DelegateEnumerator", feature = "System+IO+Enumeration+FileSystemEnumerable_1+DelegateEnumerator")]
-    class FileSystemEnumerable_1_DelegateEnumerator<TResult>: crate::System::IO::Enumeration::FileSystemEnumerator_1<TResult> {
+    class FileSystemEnumerable_1_DelegateEnumerator<TResult>: crate::System::IO::Enumeration::FileSystemEnumerator_1<TResult>, parent_fields = 0x10 {
+        __cordl_parent__originalRootDirectory: __il::Gc<__il::Il2CppString>,
+        __cordl_parent__rootDirectory: __il::Gc<__il::Il2CppString>,
+        __cordl_parent__options: __il::Gc<crate::System::IO::EnumerationOptions>,
+        __cordl_parent__lock: __il::Gc<__il::Il2CppObject>,
+        __cordl_parent__currentPath: __il::Gc<__il::Il2CppString>,
+        __cordl_parent__directoryHandle: crate::System::IntPtr,
+        __cordl_parent__lastEntryFound: bool,
+        __cordl_parent__pending: __il::Gc<crate::System::Collections::Generic::Queue_1<__il::Gc<__il::Il2CppString>>>,
+        __cordl_parent__entry: crate::GlobalNamespace::Interop_Sys_DirectoryEntry,
+        __cordl_parent__current: TResult,
+        __cordl_parent__pathBuffer: __il::Gc<__il::Il2CppArray<char>>,
+        __cordl_parent__entryBuffer: __il::Gc<__il::Il2CppArray<u8>>,
+    } {
         fields {
             pub _enumerable: __il::Gc<crate::System::IO::Enumeration::FileSystemEnumerable_1<TResult>>,
         }

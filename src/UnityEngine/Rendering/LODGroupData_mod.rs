@@ -26,7 +26,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "LODGroupData/<fadeTransitionWidth>e__FixedBuffer", feature = "UnityEngine+Rendering+LODGroupData+_fadeTransitionWidth_e__FixedBuffer")]
-    struct LODGroupData__fadeTransitionWidth_e__FixedBuffer {
+    struct LODGroupData__fadeTransitionWidth_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<28, u8>,
@@ -38,7 +38,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "LODGroupData/<screenRelativeTransitionHeights>e__FixedBuffer", feature = "UnityEngine+Rendering+LODGroupData+_screenRelativeTransitionHeights_e__FixedBuffer")]
-    struct LODGroupData__screenRelativeTransitionHeights_e__FixedBuffer {
+    struct LODGroupData__screenRelativeTransitionHeights_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<28, u8>,

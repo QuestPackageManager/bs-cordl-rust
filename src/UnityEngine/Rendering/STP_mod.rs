@@ -275,7 +275,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "STP/StpConstantBufferData/<_StpSetupPerViewConstants>e__FixedBuffer", feature = "UnityEngine+Rendering+STP+StpConstantBufferData+__StpSetupPerViewConstants_e__FixedBuffer")]
-    struct STP_StpConstantBufferData___StpSetupPerViewConstants_e__FixedBuffer {
+    struct STP_StpConstantBufferData___StpSetupPerViewConstants_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<252, u8>,

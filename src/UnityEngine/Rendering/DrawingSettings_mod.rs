@@ -47,7 +47,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DrawingSettings/<shaderPassNames>e__FixedBuffer", feature = "UnityEngine+Rendering+DrawingSettings+_shaderPassNames_e__FixedBuffer")]
-    struct DrawingSettings__shaderPassNames_e__FixedBuffer {
+    struct DrawingSettings__shaderPassNames_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: i32,
             __cordl_padding: crate::__cordl::Padding<60, u8>,

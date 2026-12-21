@@ -34,7 +34,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Runtime+Interop+UnsafeNativeMethods+EventData")]
 cordl_type! {
     #[il2cpp("System.Runtime.Interop", "UnsafeNativeMethods/EventData", feature = "System+Runtime+Interop+UnsafeNativeMethods+EventData")]
-    struct UnsafeNativeMethods_EventData {
+    struct UnsafeNativeMethods_EventData, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }

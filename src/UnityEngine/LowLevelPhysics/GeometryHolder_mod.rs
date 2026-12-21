@@ -22,7 +22,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics+GeometryHolder+_m_Blob_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics", "GeometryHolder/<m_Blob>e__FixedBuffer", feature = "UnityEngine+LowLevelPhysics+GeometryHolder+_m_Blob_e__FixedBuffer")]
-    struct GeometryHolder__m_Blob_e__FixedBuffer {
+    struct GeometryHolder__m_Blob_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u32,
             __cordl_padding: crate::__cordl::Padding<20, u8>,

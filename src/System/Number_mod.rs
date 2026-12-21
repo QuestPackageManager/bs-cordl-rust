@@ -127,7 +127,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Number+NumberBuffer+DigitsAndNullTerminator")]
 cordl_type! {
     #[il2cpp("System", "Number/NumberBuffer/DigitsAndNullTerminator", feature = "System+Number+NumberBuffer+DigitsAndNullTerminator")]
-    struct Number_NumberBuffer_DigitsAndNullTerminator {
+    struct Number_NumberBuffer_DigitsAndNullTerminator, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<102, u8>,
         }

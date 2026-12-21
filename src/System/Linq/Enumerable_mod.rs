@@ -136,10 +136,18 @@ cordl_type! {
         }
     }
 }
+// The parent, `crate::System::Linq::Enumerable_Iterator_1<TSource>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_System+Linq+Enumerable+WhereArrayIterator_1")]
 cordl_type! {
     #[il2cpp("System.Linq", "Enumerable/WhereArrayIterator`1", feature = "System+Linq+Enumerable+WhereArrayIterator_1")]
-    class Enumerable_WhereArrayIterator_1<TSource>: crate::System::Linq::Enumerable_Iterator_1<TSource> {
+    class Enumerable_WhereArrayIterator_1<TSource>: crate::System::Linq::Enumerable_Iterator_1<TSource>, parent_fields = 0x10 {
+        __cordl_parent_threadId: i32,
+        __cordl_parent_state: i32,
+        __cordl_parent_current: TSource,
+    } {
         fields {
             pub source: __il::Gc<__il::Il2CppArray<TSource>>,
             pub predicate: __il::Gc<crate::System::Func_2<TSource, bool>>,
@@ -155,10 +163,18 @@ cordl_type! {
         }
     }
 }
+// The parent, `crate::System::Linq::Enumerable_Iterator_1<TSource>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_System+Linq+Enumerable+WhereEnumerableIterator_1")]
 cordl_type! {
     #[il2cpp("System.Linq", "Enumerable/WhereEnumerableIterator`1", feature = "System+Linq+Enumerable+WhereEnumerableIterator_1")]
-    class Enumerable_WhereEnumerableIterator_1<TSource>: crate::System::Linq::Enumerable_Iterator_1<TSource> {
+    class Enumerable_WhereEnumerableIterator_1<TSource>: crate::System::Linq::Enumerable_Iterator_1<TSource>, parent_fields = 0x10 {
+        __cordl_parent_threadId: i32,
+        __cordl_parent_state: i32,
+        __cordl_parent_current: TSource,
+    } {
         fields {
             pub source: __il::Gc<crate::System::Collections::Generic::IEnumerable_1<TSource>>,
             pub predicate: __il::Gc<crate::System::Func_2<TSource, bool>>,
@@ -175,10 +191,18 @@ cordl_type! {
         }
     }
 }
+// The parent, `crate::System::Linq::Enumerable_Iterator_1<TSource>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_System+Linq+Enumerable+WhereListIterator_1")]
 cordl_type! {
     #[il2cpp("System.Linq", "Enumerable/WhereListIterator`1", feature = "System+Linq+Enumerable+WhereListIterator_1")]
-    class Enumerable_WhereListIterator_1<TSource>: crate::System::Linq::Enumerable_Iterator_1<TSource> {
+    class Enumerable_WhereListIterator_1<TSource>: crate::System::Linq::Enumerable_Iterator_1<TSource>, parent_fields = 0x10 {
+        __cordl_parent_threadId: i32,
+        __cordl_parent_state: i32,
+        __cordl_parent_current: TSource,
+    } {
         fields {
             pub source: __il::Gc<crate::System::Collections::Generic::List_1<TSource>>,
             pub predicate: __il::Gc<crate::System::Func_2<TSource, bool>>,
@@ -194,10 +218,18 @@ cordl_type! {
         }
     }
 }
+// The parent, `crate::System::Linq::Enumerable_Iterator_1<TResult>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_System+Linq+Enumerable+WhereSelectArrayIterator_2")]
 cordl_type! {
     #[il2cpp("System.Linq", "Enumerable/WhereSelectArrayIterator`2", feature = "System+Linq+Enumerable+WhereSelectArrayIterator_2")]
-    class Enumerable_WhereSelectArrayIterator_2<TSource, TResult>: crate::System::Linq::Enumerable_Iterator_1<TResult> {
+    class Enumerable_WhereSelectArrayIterator_2<TSource, TResult>: crate::System::Linq::Enumerable_Iterator_1<TResult>, parent_fields = 0x10 {
+        __cordl_parent_threadId: i32,
+        __cordl_parent_state: i32,
+        __cordl_parent_current: TResult,
+    } {
         fields {
             pub source: __il::Gc<__il::Il2CppArray<TSource>>,
             pub predicate: __il::Gc<crate::System::Func_2<TSource, bool>>,
@@ -214,10 +246,18 @@ cordl_type! {
         }
     }
 }
+// The parent, `crate::System::Linq::Enumerable_Iterator_1<TResult>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_System+Linq+Enumerable+WhereSelectEnumerableIterator_2")]
 cordl_type! {
     #[il2cpp("System.Linq", "Enumerable/WhereSelectEnumerableIterator`2", feature = "System+Linq+Enumerable+WhereSelectEnumerableIterator_2")]
-    class Enumerable_WhereSelectEnumerableIterator_2<TSource, TResult>: crate::System::Linq::Enumerable_Iterator_1<TResult> {
+    class Enumerable_WhereSelectEnumerableIterator_2<TSource, TResult>: crate::System::Linq::Enumerable_Iterator_1<TResult>, parent_fields = 0x10 {
+        __cordl_parent_threadId: i32,
+        __cordl_parent_state: i32,
+        __cordl_parent_current: TResult,
+    } {
         fields {
             pub source: __il::Gc<crate::System::Collections::Generic::IEnumerable_1<TSource>>,
             pub predicate: __il::Gc<crate::System::Func_2<TSource, bool>>,
@@ -235,10 +275,18 @@ cordl_type! {
         }
     }
 }
+// The parent, `crate::System::Linq::Enumerable_Iterator_1<TResult>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_System+Linq+Enumerable+WhereSelectListIterator_2")]
 cordl_type! {
     #[il2cpp("System.Linq", "Enumerable/WhereSelectListIterator`2", feature = "System+Linq+Enumerable+WhereSelectListIterator_2")]
-    class Enumerable_WhereSelectListIterator_2<TSource, TResult>: crate::System::Linq::Enumerable_Iterator_1<TResult> {
+    class Enumerable_WhereSelectListIterator_2<TSource, TResult>: crate::System::Linq::Enumerable_Iterator_1<TResult>, parent_fields = 0x10 {
+        __cordl_parent_threadId: i32,
+        __cordl_parent_state: i32,
+        __cordl_parent_current: TResult,
+    } {
         fields {
             pub source: __il::Gc<crate::System::Collections::Generic::List_1<TSource>>,
             pub predicate: __il::Gc<crate::System::Func_2<TSource, bool>>,

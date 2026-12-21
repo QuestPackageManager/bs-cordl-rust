@@ -68,7 +68,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+LowLevel+Unsafe+UnsafeUtility+TypeFlagsCache_1")]
 cordl_type! {
     #[il2cpp("Unity.Collections.LowLevel.Unsafe", "UnsafeUtility/TypeFlagsCache`1", feature = "Unity+Collections+LowLevel+Unsafe+UnsafeUtility+TypeFlagsCache_1")]
-    struct UnsafeUtility_TypeFlagsCache_1<T> {
+    struct UnsafeUtility_TypeFlagsCache_1<T>, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

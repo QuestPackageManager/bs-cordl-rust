@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.Experimental", "EventDebuggerLogExecuteDefaultAction", feature = "UnityEngine+UIElements+Experimental+EventDebuggerLogExecuteDefaultAction")]
-    struct EventDebuggerLogExecuteDefaultAction {
+    struct EventDebuggerLogExecuteDefaultAction, default = zeroed {
         implements {
             crate::System::IDisposable,
         }

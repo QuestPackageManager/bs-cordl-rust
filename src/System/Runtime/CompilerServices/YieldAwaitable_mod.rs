@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+CompilerServices+YieldAwaitable")]
 cordl_type! {
     #[il2cpp("System.Runtime.CompilerServices", "YieldAwaitable", feature = "System+Runtime+CompilerServices+YieldAwaitable")]
-    struct YieldAwaitable {
+    struct YieldAwaitable, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -18,7 +18,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Runtime+CompilerServices+YieldAwaitable+YieldAwaiter")]
 cordl_type! {
     #[il2cpp("System.Runtime.CompilerServices", "YieldAwaitable/YieldAwaiter", feature = "System+Runtime+CompilerServices+YieldAwaitable+YieldAwaiter")]
-    struct YieldAwaitable_YieldAwaiter {
+    struct YieldAwaitable_YieldAwaiter, default = zeroed {
         implements {
             crate::System::Runtime::CompilerServices::ICriticalNotifyCompletion,
             crate::System::Runtime::CompilerServices::INotifyCompletion,

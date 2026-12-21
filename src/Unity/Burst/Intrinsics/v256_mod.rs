@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Unity+Burst+Intrinsics+v256")]
 cordl_type! {
     #[il2cpp("Unity.Burst.Intrinsics", "v256", feature = "Unity+Burst+Intrinsics+v256")]
-    struct v256 {
+    struct v256, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<32, u64>,
         }

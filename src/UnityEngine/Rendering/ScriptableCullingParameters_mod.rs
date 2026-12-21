@@ -69,7 +69,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ScriptableCullingParameters/<m_CullingPlanes>e__FixedBuffer", feature = "UnityEngine+Rendering+ScriptableCullingParameters+_m_CullingPlanes_e__FixedBuffer")]
-    struct ScriptableCullingParameters__m_CullingPlanes_e__FixedBuffer {
+    struct ScriptableCullingParameters__m_CullingPlanes_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<159, u8>,
@@ -81,7 +81,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ScriptableCullingParameters/<m_LayerFarCullDistances>e__FixedBuffer", feature = "UnityEngine+Rendering+ScriptableCullingParameters+_m_LayerFarCullDistances_e__FixedBuffer")]
-    struct ScriptableCullingParameters__m_LayerFarCullDistances_e__FixedBuffer {
+    struct ScriptableCullingParameters__m_LayerFarCullDistances_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<124, u8>,

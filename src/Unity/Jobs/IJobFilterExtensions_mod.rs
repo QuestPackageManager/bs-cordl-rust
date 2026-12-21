@@ -24,7 +24,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1")]
 cordl_type! {
     #[il2cpp("Unity.Jobs", "IJobFilterExtensions/JobFilterProducer`1", feature = "Unity+Jobs+IJobFilterExtensions+JobFilterProducer_1")]
-    struct IJobFilterExtensions_JobFilterProducer_1<T> {
+    struct IJobFilterExtensions_JobFilterProducer_1<T>, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

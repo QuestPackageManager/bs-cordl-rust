@@ -44,7 +44,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Properties+TypeUtility+Cache_1")]
 cordl_type! {
     #[il2cpp("Unity.Properties", "TypeUtility/Cache`1", feature = "Unity+Properties+TypeUtility+Cache_1")]
-    struct TypeUtility_Cache_1<T> {
+    struct TypeUtility_Cache_1<T>, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

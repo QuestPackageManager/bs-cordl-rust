@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Unity+Profiling+ProfilerCategory")]
 cordl_type! {
     #[il2cpp("Unity.Profiling", "ProfilerCategory", feature = "Unity+Profiling+ProfilerCategory")]
-    struct ProfilerCategory {
+    struct ProfilerCategory, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<2, u16>,
         }

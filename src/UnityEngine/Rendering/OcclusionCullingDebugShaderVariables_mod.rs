@@ -22,7 +22,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "OcclusionCullingDebugShaderVariables/<_OccluderMipBounds>e__FixedBuffer", feature = "UnityEngine+Rendering+OcclusionCullingDebugShaderVariables+__OccluderMipBounds_e__FixedBuffer")]
-    struct OcclusionCullingDebugShaderVariables___OccluderMipBounds_e__FixedBuffer {
+    struct OcclusionCullingDebugShaderVariables___OccluderMipBounds_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u32,
             __cordl_padding: crate::__cordl::Padding<124, u8>,

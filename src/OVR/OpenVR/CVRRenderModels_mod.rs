@@ -40,7 +40,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVR+OpenVR+CVRRenderModels+GetComponentStateUnion")]
 cordl_type! {
     #[il2cpp("OVR.OpenVR", "CVRRenderModels/GetComponentStateUnion", feature = "OVR+OpenVR+CVRRenderModels+GetComponentStateUnion")]
-    struct CVRRenderModels_GetComponentStateUnion {
+    struct CVRRenderModels_GetComponentStateUnion, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }

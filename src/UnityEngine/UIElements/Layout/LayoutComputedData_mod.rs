@@ -45,7 +45,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.Layout", "LayoutComputedData/<Border>e__FixedBuffer", feature = "UnityEngine+UIElements+Layout+LayoutComputedData+_Border_e__FixedBuffer")]
-    struct LayoutComputedData__Border_e__FixedBuffer {
+    struct LayoutComputedData__Border_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<20, u8>,
@@ -57,7 +57,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.Layout", "LayoutComputedData/<Dimensions>e__FixedBuffer", feature = "UnityEngine+UIElements+Layout+LayoutComputedData+_Dimensions_e__FixedBuffer")]
-    struct LayoutComputedData__Dimensions_e__FixedBuffer {
+    struct LayoutComputedData__Dimensions_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<4, u8>,
@@ -69,7 +69,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.Layout", "LayoutComputedData/<Margin>e__FixedBuffer", feature = "UnityEngine+UIElements+Layout+LayoutComputedData+_Margin_e__FixedBuffer")]
-    struct LayoutComputedData__Margin_e__FixedBuffer {
+    struct LayoutComputedData__Margin_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<20, u8>,
@@ -81,7 +81,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.Layout", "LayoutComputedData/<MeasuredDimensions>e__FixedBuffer", feature = "UnityEngine+UIElements+Layout+LayoutComputedData+_MeasuredDimensions_e__FixedBuffer")]
-    struct LayoutComputedData__MeasuredDimensions_e__FixedBuffer {
+    struct LayoutComputedData__MeasuredDimensions_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<4, u8>,
@@ -93,7 +93,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.Layout", "LayoutComputedData/<Padding>e__FixedBuffer", feature = "UnityEngine+UIElements+Layout+LayoutComputedData+_Padding_e__FixedBuffer")]
-    struct LayoutComputedData__Padding_e__FixedBuffer {
+    struct LayoutComputedData__Padding_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<20, u8>,
@@ -105,7 +105,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.Layout", "LayoutComputedData/<Position>e__FixedBuffer", feature = "UnityEngine+UIElements+Layout+LayoutComputedData+_Position_e__FixedBuffer")]
-    struct LayoutComputedData__Position_e__FixedBuffer {
+    struct LayoutComputedData__Position_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<12, u8>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+IMECompositionEvent")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "IMECompositionEvent", feature = "UnityEngine+InputSystem+LowLevel+IMECompositionEvent")]
-    struct IMECompositionEvent {
+    struct IMECompositionEvent, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputEventTypeInfo,
         }

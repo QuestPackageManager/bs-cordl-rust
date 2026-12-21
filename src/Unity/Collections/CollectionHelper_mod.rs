@@ -49,7 +49,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+CollectionHelper+DummyJob")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "CollectionHelper/DummyJob", feature = "Unity+Collections+CollectionHelper+DummyJob")]
-    struct CollectionHelper_DummyJob {
+    struct CollectionHelper_DummyJob, default = zeroed {
         implements {
             crate::Unity::Jobs::IJob,
         }
@@ -64,7 +64,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+CollectionHelper+LongDoubleUnion")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "CollectionHelper/LongDoubleUnion", feature = "Unity+Collections+CollectionHelper+LongDoubleUnion")]
-    struct CollectionHelper_LongDoubleUnion {
+    struct CollectionHelper_LongDoubleUnion, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Net+NetworkInformation+AixStructs+ifreq_mtu")]
 cordl_type! {
     #[il2cpp("System.Net.NetworkInformation.AixStructs", "ifreq_mtu", feature = "System+Net+NetworkInformation+AixStructs+ifreq_mtu")]
-    struct ifreq_mtu {
+    struct ifreq_mtu, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<20, u32>,
         }
@@ -17,7 +17,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("System.Net.NetworkInformation.AixStructs", "ifreq_mtu/<ifr_name>e__FixedBuffer", feature = "System+Net+NetworkInformation+AixStructs+ifreq_mtu+_ifr_name_e__FixedBuffer")]
-    struct ifreq_mtu__ifr_name_e__FixedBuffer {
+    struct ifreq_mtu__ifr_name_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<15, u8>,

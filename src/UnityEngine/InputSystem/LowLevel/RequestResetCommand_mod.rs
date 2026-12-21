@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+RequestResetCommand")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "RequestResetCommand", feature = "UnityEngine+InputSystem+LowLevel+RequestResetCommand")]
-    struct RequestResetCommand {
+    struct RequestResetCommand, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo,
         }

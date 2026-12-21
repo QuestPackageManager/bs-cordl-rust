@@ -145,7 +145,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRSceneManager+LogForwarder")]
 cordl_type! {
     #[il2cpp("", "OVRSceneManager/LogForwarder", feature = "OVRSceneManager+LogForwarder")]
-    struct OVRSceneManager_LogForwarder {
+    struct OVRSceneManager_LogForwarder, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

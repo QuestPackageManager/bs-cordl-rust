@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+EnableDeviceCommand")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "EnableDeviceCommand", feature = "UnityEngine+InputSystem+LowLevel+EnableDeviceCommand")]
-    struct EnableDeviceCommand {
+    struct EnableDeviceCommand, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo,
         }

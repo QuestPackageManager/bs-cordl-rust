@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+ProfilingScope")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProfilingScope", feature = "UnityEngine+Rendering+ProfilingScope")]
-    struct ProfilingScope {
+    struct ProfilingScope, default = zeroed {
         implements {
             crate::System::IDisposable,
         }

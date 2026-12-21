@@ -203,7 +203,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRAnchor+FilterUnion")]
 cordl_type! {
     #[il2cpp("", "OVRAnchor/FilterUnion", feature = "OVRAnchor+FilterUnion")]
-    struct OVRAnchor_FilterUnion {
+    struct OVRAnchor_FilterUnion, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }

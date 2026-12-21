@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Unity+Collections+LowLevel+Unsafe+UnsafeParallelHashMapData")]
 cordl_type! {
     #[il2cpp("Unity.Collections.LowLevel.Unsafe", "UnsafeParallelHashMapData", feature = "Unity+Collections+LowLevel+Unsafe+UnsafeParallelHashMapData")]
-    struct UnsafeParallelHashMapData {
+    struct UnsafeParallelHashMapData, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<48, u64>,
         }

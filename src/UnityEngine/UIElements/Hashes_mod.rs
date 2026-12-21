@@ -18,7 +18,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+Hashes+_hashes_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "Hashes/<hashes>e__FixedBuffer", feature = "UnityEngine+UIElements+Hashes+_hashes_e__FixedBuffer")]
-    struct Hashes__hashes_e__FixedBuffer {
+    struct Hashes__hashes_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: i32,
             __cordl_padding: crate::__cordl::Padding<12, u8>,

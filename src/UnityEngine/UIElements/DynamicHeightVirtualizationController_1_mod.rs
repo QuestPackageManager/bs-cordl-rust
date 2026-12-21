@@ -1,8 +1,25 @@
 use crate::__cordl::prelude::*;
+// The parent, `crate::UnityEngine::UIElements::VerticalVirtualizationController_1<T>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+DynamicHeightVirtualizationController_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "DynamicHeightVirtualizationController`1", feature = "UnityEngine+UIElements+DynamicHeightVirtualizationController_1")]
-    class DynamicHeightVirtualizationController_1<T>: crate::UnityEngine::UIElements::VerticalVirtualizationController_1<T> {
+    class DynamicHeightVirtualizationController_1<T>: crate::UnityEngine::UIElements::VerticalVirtualizationController_1<T>, parent_fields = 0x18 {
+        __cordl_parent_m_Pool: __il::Gc<crate::UnityEngine::Pool::ObjectPool_1<T>>,
+        __cordl_parent_m_CollectionView: __il::Gc<crate::UnityEngine::UIElements::BaseVerticalCollectionView>,
+        __cordl_parent_m_ActiveItems: __il::Gc<crate::System::Collections::Generic::List_1<T>>,
+        __cordl_parent_m_DraggedItem: T,
+        __cordl_parent_m_DeferredScrollToItemIndex: crate::System::Nullable_1<i32>,
+        __cordl_parent_m_PerformDeferredScrollToItem: __il::Gc<crate::System::Action>,
+        __cordl_parent_m_ScheduleDeferredScrollToItem: __il::Gc<crate::UnityEngine::UIElements::IVisualElementScheduledItem>,
+        __cordl_parent_m_LastFocusedElementIndex: i32,
+        __cordl_parent_m_LastFocusedElementTreeChildIndexes: __il::Gc<crate::System::Collections::Generic::List_1<i32>>,
+        __cordl_parent_m_VisibleItemPredicateDelegate: __il::Gc<crate::System::Func_2<T, bool>>,
+        __cordl_parent_m_ScrollInsertionList: __il::Gc<crate::System::Collections::Generic::List_1<T>>,
+        __cordl_parent_m_EmptyRows: __il::Gc<crate::UnityEngine::UIElements::VisualElement>,
+    } {
         fields {
             pub m_HighestCachedIndex: i32,
             pub m_ItemHeightCache: __il::Gc<crate::System::Collections::Generic::Dictionary_2<i32, f32>>,

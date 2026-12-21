@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+InputEventListener")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "InputEventListener", feature = "UnityEngine+InputSystem+LowLevel+InputEventListener")]
-    struct InputEventListener {
+    struct InputEventListener, default = zeroed {
         implements {
             crate::System::IObservable_1<crate::UnityEngine::InputSystem::LowLevel::InputEventPtr>,
         }

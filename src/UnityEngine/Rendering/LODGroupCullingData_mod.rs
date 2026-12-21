@@ -26,7 +26,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "LODGroupCullingData/<percentageFlags>e__FixedBuffer", feature = "UnityEngine+Rendering+LODGroupCullingData+_percentageFlags_e__FixedBuffer")]
-    struct LODGroupCullingData__percentageFlags_e__FixedBuffer {
+    struct LODGroupCullingData__percentageFlags_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: bool,
             __cordl_padding: crate::__cordl::Padding<7, u8>,
@@ -38,7 +38,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "LODGroupCullingData/<sqrDistances>e__FixedBuffer", feature = "UnityEngine+Rendering+LODGroupCullingData+_sqrDistances_e__FixedBuffer")]
-    struct LODGroupCullingData__sqrDistances_e__FixedBuffer {
+    struct LODGroupCullingData__sqrDistances_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<28, u8>,
@@ -50,7 +50,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "LODGroupCullingData/<transitionDistances>e__FixedBuffer", feature = "UnityEngine+Rendering+LODGroupCullingData+_transitionDistances_e__FixedBuffer")]
-    struct LODGroupCullingData__transitionDistances_e__FixedBuffer {
+    struct LODGroupCullingData__transitionDistances_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<28, u8>,

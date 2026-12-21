@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+XR+Haptics+SendBufferedHapticCommand")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.XR.Haptics", "SendBufferedHapticCommand", feature = "UnityEngine+InputSystem+XR+Haptics+SendBufferedHapticCommand")]
-    struct SendBufferedHapticCommand {
+    struct SendBufferedHapticCommand, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo,
         }
@@ -29,7 +29,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.XR.Haptics", "SendBufferedHapticCommand/<buffer>e__FixedBuffer", feature = "UnityEngine+InputSystem+XR+Haptics+SendBufferedHapticCommand+_buffer_e__FixedBuffer")]
-    struct SendBufferedHapticCommand__buffer_e__FixedBuffer {
+    struct SendBufferedHapticCommand__buffer_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<1023, u8>,

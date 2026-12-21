@@ -103,7 +103,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVR+OpenVR+CVROverlay+PollNextOverlayEventUnion")]
 cordl_type! {
     #[il2cpp("OVR.OpenVR", "CVROverlay/PollNextOverlayEventUnion", feature = "OVR+OpenVR+CVROverlay+PollNextOverlayEventUnion")]
-    struct CVROverlay_PollNextOverlayEventUnion {
+    struct CVROverlay_PollNextOverlayEventUnion, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }

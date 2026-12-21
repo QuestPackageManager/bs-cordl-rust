@@ -116,7 +116,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("", "OVRDeserialize/ColocationSessionDiscoveryResultData/<AdvertisementMetadata>e__FixedBuffer", feature = "OVRDeserialize+ColocationSessionDiscoveryResultData+_AdvertisementMetadata_e__FixedBuffer")]
-    struct OVRDeserialize_ColocationSessionDiscoveryResultData__AdvertisementMetadata_e__FixedBuffer {
+    struct OVRDeserialize_ColocationSessionDiscoveryResultData__AdvertisementMetadata_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<1023, u8>,

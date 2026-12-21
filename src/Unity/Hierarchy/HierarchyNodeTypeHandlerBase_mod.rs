@@ -58,7 +58,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Hierarchy+HierarchyNodeTypeHandlerBase+ConstructorScope")]
 cordl_type! {
     #[il2cpp("Unity.Hierarchy", "HierarchyNodeTypeHandlerBase/ConstructorScope", feature = "Unity+Hierarchy+HierarchyNodeTypeHandlerBase+ConstructorScope")]
-    struct HierarchyNodeTypeHandlerBase_ConstructorScope {
+    struct HierarchyNodeTypeHandlerBase_ConstructorScope, default = zeroed {
         implements {
             crate::System::IDisposable,
         }

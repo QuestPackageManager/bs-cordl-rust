@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+TextEvent")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "TextEvent", feature = "UnityEngine+InputSystem+LowLevel+TextEvent")]
-    struct TextEvent {
+    struct TextEvent, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputEventTypeInfo,
         }

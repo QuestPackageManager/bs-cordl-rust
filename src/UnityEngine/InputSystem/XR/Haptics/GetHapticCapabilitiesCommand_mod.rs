@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+XR+Haptics+GetHapticCapabilitiesCommand")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.XR.Haptics", "GetHapticCapabilitiesCommand", feature = "UnityEngine+InputSystem+XR+Haptics+GetHapticCapabilitiesCommand")]
-    struct GetHapticCapabilitiesCommand {
+    struct GetHapticCapabilitiesCommand, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputDeviceCommandInfo,
         }

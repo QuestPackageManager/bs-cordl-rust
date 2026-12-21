@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Android+Permission")]
 cordl_type! {
     #[il2cpp("UnityEngine.Android", "Permission", feature = "UnityEngine+Android+Permission")]
-    struct Permission {
+    struct Permission, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

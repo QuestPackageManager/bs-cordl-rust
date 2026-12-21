@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+Diagnostics+EventDescriptor")]
 cordl_type! {
     #[il2cpp("System.Runtime.Diagnostics", "EventDescriptor", feature = "System+Runtime+Diagnostics+EventDescriptor")]
-    struct EventDescriptor {
+    struct EventDescriptor, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }

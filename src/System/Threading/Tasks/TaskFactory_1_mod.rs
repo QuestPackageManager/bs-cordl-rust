@@ -32,10 +32,16 @@ cordl_type! {
         }
     }
 }
+// The parent, `crate::System::Threading::Tasks::Task_1<TResult>`,
+// stores a type parameter, so where it ends is different for each type.
+// IL2CPP puts the fields of this class right after that. `parent_fields`
+// repeats the ones of the parent for Rust to find the same offsets.
 #[cfg(feature = "cordl_class_System+Threading+Tasks+TaskFactory_1+FromAsyncTrimPromise_1")]
 cordl_type! {
     #[il2cpp("System.Threading.Tasks", "TaskFactory`1/FromAsyncTrimPromise`1", feature = "System+Threading+Tasks+TaskFactory_1+FromAsyncTrimPromise_1")]
-    class TaskFactory_1_FromAsyncTrimPromise_1<TResult, TInstance>: crate::System::Threading::Tasks::Task_1<TResult> {
+    class TaskFactory_1_FromAsyncTrimPromise_1<TResult, TInstance>: crate::System::Threading::Tasks::Task_1<TResult>, parent_fields = 0x50 {
+        __cordl_parent_m_result: TResult,
+    } {
         fields {
             pub m_thisRef: TInstance,
             pub m_endMethod: __il::Gc<crate::System::Func_3<TInstance, __il::Gc<crate::System::IAsyncResult>, TResult>>,

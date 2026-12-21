@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Unity+Collections+Bitwise")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "Bitwise", feature = "Unity+Collections+Bitwise")]
-    struct Bitwise {
+    struct Bitwise, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

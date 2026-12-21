@@ -24,7 +24,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+SpookyHash+U")]
 cordl_type! {
     #[il2cpp("UnityEngine", "SpookyHash/U", feature = "UnityEngine+SpookyHash+U")]
-    struct SpookyHash_U {
+    struct SpookyHash_U, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }

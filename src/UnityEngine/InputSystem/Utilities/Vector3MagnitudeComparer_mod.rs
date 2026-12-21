@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+Utilities+Vector3MagnitudeComparer")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Utilities", "Vector3MagnitudeComparer", feature = "UnityEngine+InputSystem+Utilities+Vector3MagnitudeComparer")]
-    struct Vector3MagnitudeComparer {
+    struct Vector3MagnitudeComparer, default = zeroed {
         implements {
             crate::System::Collections::Generic::IComparer_1<crate::UnityEngine::Vector3>,
         }

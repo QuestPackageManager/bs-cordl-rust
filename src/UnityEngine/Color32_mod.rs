@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Color32")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Color32", feature = "UnityEngine+Color32")]
-    struct Color32 {
+    struct Color32, default = zeroed {
         implements {
             crate::System::IEquatable_1<crate::UnityEngine::Color32>,
             crate::System::IFormattable,

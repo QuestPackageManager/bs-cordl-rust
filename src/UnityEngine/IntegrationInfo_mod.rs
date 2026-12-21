@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+IntegrationInfo")]
 cordl_type! {
     #[il2cpp("UnityEngine", "IntegrationInfo", feature = "UnityEngine+IntegrationInfo")]
-    struct IntegrationInfo {
+    struct IntegrationInfo, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<256, u32>,
         }
@@ -44,7 +44,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+IntegrationInfo+_IntegrationVersion_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("UnityEngine", "IntegrationInfo/<IntegrationVersion>e__FixedBuffer", feature = "UnityEngine+IntegrationInfo+_IntegrationVersion_e__FixedBuffer")]
-    struct IntegrationInfo__IntegrationVersion_e__FixedBuffer {
+    struct IntegrationInfo__IntegrationVersion_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u16,
             __cordl_padding: crate::__cordl::Padding<4, u8>,
@@ -54,7 +54,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+IntegrationInfo+_SdkVersion_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("UnityEngine", "IntegrationInfo/<SdkVersion>e__FixedBuffer", feature = "UnityEngine+IntegrationInfo+_SdkVersion_e__FixedBuffer")]
-    struct IntegrationInfo__SdkVersion_e__FixedBuffer {
+    struct IntegrationInfo__SdkVersion_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u16,
             __cordl_padding: crate::__cordl::Padding<4, u8>,
@@ -64,7 +64,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+IntegrationInfo+_m_Desc_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("UnityEngine", "IntegrationInfo/<m_Desc>e__FixedBuffer", feature = "UnityEngine+IntegrationInfo+_m_Desc_e__FixedBuffer")]
-    struct IntegrationInfo__m_Desc_e__FixedBuffer {
+    struct IntegrationInfo__m_Desc_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<219, u8>,
@@ -74,7 +74,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+IntegrationInfo+_m_Name_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("UnityEngine", "IntegrationInfo/<m_Name>e__FixedBuffer", feature = "UnityEngine+IntegrationInfo+_m_Name_e__FixedBuffer")]
-    struct IntegrationInfo__m_Name_e__FixedBuffer {
+    struct IntegrationInfo__m_Name_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<15, u8>,

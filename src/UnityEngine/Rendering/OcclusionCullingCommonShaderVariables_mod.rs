@@ -42,7 +42,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "OcclusionCullingCommonShaderVariables/<_FacingDirWorldSpace>e__FixedBuffer", feature = "UnityEngine+Rendering+OcclusionCullingCommonShaderVariables+__FacingDirWorldSpace_e__FixedBuffer")]
-    struct OcclusionCullingCommonShaderVariables___FacingDirWorldSpace_e__FixedBuffer {
+    struct OcclusionCullingCommonShaderVariables___FacingDirWorldSpace_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<92, u8>,
@@ -54,7 +54,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "OcclusionCullingCommonShaderVariables/<_OccluderMipBounds>e__FixedBuffer", feature = "UnityEngine+Rendering+OcclusionCullingCommonShaderVariables+__OccluderMipBounds_e__FixedBuffer")]
-    struct OcclusionCullingCommonShaderVariables___OccluderMipBounds_e__FixedBuffer {
+    struct OcclusionCullingCommonShaderVariables___OccluderMipBounds_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u32,
             __cordl_padding: crate::__cordl::Padding<124, u8>,
@@ -66,7 +66,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "OcclusionCullingCommonShaderVariables/<_RadialDirWorldSpace>e__FixedBuffer", feature = "UnityEngine+Rendering+OcclusionCullingCommonShaderVariables+__RadialDirWorldSpace_e__FixedBuffer")]
-    struct OcclusionCullingCommonShaderVariables___RadialDirWorldSpace_e__FixedBuffer {
+    struct OcclusionCullingCommonShaderVariables___RadialDirWorldSpace_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<92, u8>,
@@ -78,7 +78,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "OcclusionCullingCommonShaderVariables/<_ViewOriginWorldSpace>e__FixedBuffer", feature = "UnityEngine+Rendering+OcclusionCullingCommonShaderVariables+__ViewOriginWorldSpace_e__FixedBuffer")]
-    struct OcclusionCullingCommonShaderVariables___ViewOriginWorldSpace_e__FixedBuffer {
+    struct OcclusionCullingCommonShaderVariables___ViewOriginWorldSpace_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<92, u8>,
@@ -90,7 +90,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "OcclusionCullingCommonShaderVariables/<_ViewProjMatrix>e__FixedBuffer", feature = "UnityEngine+Rendering+OcclusionCullingCommonShaderVariables+__ViewProjMatrix_e__FixedBuffer")]
-    struct OcclusionCullingCommonShaderVariables___ViewProjMatrix_e__FixedBuffer {
+    struct OcclusionCullingCommonShaderVariables___ViewProjMatrix_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: f32,
             __cordl_padding: crate::__cordl::Padding<380, u8>,

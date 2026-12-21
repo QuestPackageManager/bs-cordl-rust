@@ -22,7 +22,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("Unity.Jobs", "IJobParallelForDeferExtensions/JobParallelForDeferProducer`1", feature = "Unity+Jobs+IJobParallelForDeferExtensions+JobParallelForDeferProducer_1")]
-    struct IJobParallelForDeferExtensions_JobParallelForDeferProducer_1<T> {
+    struct IJobParallelForDeferExtensions_JobParallelForDeferProducer_1<T>, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

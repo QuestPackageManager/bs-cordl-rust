@@ -610,7 +610,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Burst+Intrinsics+X86+Fma+Union")]
 cordl_type! {
     #[il2cpp("Unity.Burst.Intrinsics", "X86/Fma/Union", feature = "Unity+Burst+Intrinsics+X86+Fma+Union")]
-    struct X86_Fma_Union {
+    struct X86_Fma_Union, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<4, u32>,
         }
@@ -1158,7 +1158,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Burst+Intrinsics+X86+Sse4_2+StrBoolArray+_Bits_e__FixedBuffer")]
 cordl_type! {
     #[il2cpp("Unity.Burst.Intrinsics", "X86/Sse4_2/StrBoolArray/<Bits>e__FixedBuffer", feature = "Unity+Burst+Intrinsics+X86+Sse4_2+StrBoolArray+_Bits_e__FixedBuffer")]
-    struct X86_Sse4_2_StrBoolArray__Bits_e__FixedBuffer {
+    struct X86_Sse4_2_StrBoolArray__Bits_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u16,
             __cordl_padding: crate::__cordl::Padding<30, u8>,

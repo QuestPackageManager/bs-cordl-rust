@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate", feature = "UnityEngine+PlayerLoop+PostLateUpdate")]
-    struct PostLateUpdate {
+    struct PostLateUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -111,7 +111,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+BatchModeUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/BatchModeUpdate", feature = "UnityEngine+PlayerLoop+PostLateUpdate+BatchModeUpdate")]
-    struct PostLateUpdate_BatchModeUpdate {
+    struct PostLateUpdate_BatchModeUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -120,7 +120,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+ClearImmediateRenderers")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/ClearImmediateRenderers", feature = "UnityEngine+PlayerLoop+PostLateUpdate+ClearImmediateRenderers")]
-    struct PostLateUpdate_ClearImmediateRenderers {
+    struct PostLateUpdate_ClearImmediateRenderers, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -129,7 +129,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+DirectorLateUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/DirectorLateUpdate", feature = "UnityEngine+PlayerLoop+PostLateUpdate+DirectorLateUpdate")]
-    struct PostLateUpdate_DirectorLateUpdate {
+    struct PostLateUpdate_DirectorLateUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -138,7 +138,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+DirectorRenderImage")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/DirectorRenderImage", feature = "UnityEngine+PlayerLoop+PostLateUpdate+DirectorRenderImage")]
-    struct PostLateUpdate_DirectorRenderImage {
+    struct PostLateUpdate_DirectorRenderImage, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -149,7 +149,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/EndGraphicsJobsAfterScriptLateUpdate", feature = "UnityEngine+PlayerLoop+PostLateUpdate+EndGraphicsJobsAfterScriptLateUpdate")]
-    struct PostLateUpdate_EndGraphicsJobsAfterScriptLateUpdate {
+    struct PostLateUpdate_EndGraphicsJobsAfterScriptLateUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -158,7 +158,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+EnlightenRuntimeUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/EnlightenRuntimeUpdate", feature = "UnityEngine+PlayerLoop+PostLateUpdate+EnlightenRuntimeUpdate")]
-    struct PostLateUpdate_EnlightenRuntimeUpdate {
+    struct PostLateUpdate_EnlightenRuntimeUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -167,7 +167,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+ExecuteGameCenterCallbacks")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/ExecuteGameCenterCallbacks", feature = "UnityEngine+PlayerLoop+PostLateUpdate+ExecuteGameCenterCallbacks")]
-    struct PostLateUpdate_ExecuteGameCenterCallbacks {
+    struct PostLateUpdate_ExecuteGameCenterCallbacks, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -176,7 +176,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+FinishFrameRendering")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/FinishFrameRendering", feature = "UnityEngine+PlayerLoop+PostLateUpdate+FinishFrameRendering")]
-    struct PostLateUpdate_FinishFrameRendering {
+    struct PostLateUpdate_FinishFrameRendering, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -185,7 +185,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+GUIClearEvents")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/GUIClearEvents", feature = "UnityEngine+PlayerLoop+PostLateUpdate+GUIClearEvents")]
-    struct PostLateUpdate_GUIClearEvents {
+    struct PostLateUpdate_GUIClearEvents, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -194,7 +194,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+GraphicsWarmupPreloadedShaders")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/GraphicsWarmupPreloadedShaders", feature = "UnityEngine+PlayerLoop+PostLateUpdate+GraphicsWarmupPreloadedShaders")]
-    struct PostLateUpdate_GraphicsWarmupPreloadedShaders {
+    struct PostLateUpdate_GraphicsWarmupPreloadedShaders, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -203,7 +203,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+InputEndFrame")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/InputEndFrame", feature = "UnityEngine+PlayerLoop+PostLateUpdate+InputEndFrame")]
-    struct PostLateUpdate_InputEndFrame {
+    struct PostLateUpdate_InputEndFrame, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -212,7 +212,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+MemoryFrameMaintenance")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/MemoryFrameMaintenance", feature = "UnityEngine+PlayerLoop+PostLateUpdate+MemoryFrameMaintenance")]
-    struct PostLateUpdate_MemoryFrameMaintenance {
+    struct PostLateUpdate_MemoryFrameMaintenance, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -221,7 +221,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+ObjectDispatcherPostLateUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/ObjectDispatcherPostLateUpdate", feature = "UnityEngine+PlayerLoop+PostLateUpdate+ObjectDispatcherPostLateUpdate")]
-    struct PostLateUpdate_ObjectDispatcherPostLateUpdate {
+    struct PostLateUpdate_ObjectDispatcherPostLateUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -230,7 +230,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+ParticleSystemEndUpdateAll")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/ParticleSystemEndUpdateAll", feature = "UnityEngine+PlayerLoop+PostLateUpdate+ParticleSystemEndUpdateAll")]
-    struct PostLateUpdate_ParticleSystemEndUpdateAll {
+    struct PostLateUpdate_ParticleSystemEndUpdateAll, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -239,7 +239,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+PhysicsSkinnedClothBeginUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/PhysicsSkinnedClothBeginUpdate", feature = "UnityEngine+PlayerLoop+PostLateUpdate+PhysicsSkinnedClothBeginUpdate")]
-    struct PostLateUpdate_PhysicsSkinnedClothBeginUpdate {
+    struct PostLateUpdate_PhysicsSkinnedClothBeginUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -250,7 +250,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/PhysicsSkinnedClothFinishUpdate", feature = "UnityEngine+PlayerLoop+PostLateUpdate+PhysicsSkinnedClothFinishUpdate")]
-    struct PostLateUpdate_PhysicsSkinnedClothFinishUpdate {
+    struct PostLateUpdate_PhysicsSkinnedClothFinishUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -259,7 +259,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+PlayerEmitCanvasGeometry")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/PlayerEmitCanvasGeometry", feature = "UnityEngine+PlayerLoop+PostLateUpdate+PlayerEmitCanvasGeometry")]
-    struct PostLateUpdate_PlayerEmitCanvasGeometry {
+    struct PostLateUpdate_PlayerEmitCanvasGeometry, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -268,7 +268,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+PlayerSendFrameComplete")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/PlayerSendFrameComplete", feature = "UnityEngine+PlayerLoop+PostLateUpdate+PlayerSendFrameComplete")]
-    struct PostLateUpdate_PlayerSendFrameComplete {
+    struct PostLateUpdate_PlayerSendFrameComplete, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -277,7 +277,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+PlayerSendFramePostPresent")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/PlayerSendFramePostPresent", feature = "UnityEngine+PlayerLoop+PostLateUpdate+PlayerSendFramePostPresent")]
-    struct PostLateUpdate_PlayerSendFramePostPresent {
+    struct PostLateUpdate_PlayerSendFramePostPresent, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -286,7 +286,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+PlayerSendFrameStarted")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/PlayerSendFrameStarted", feature = "UnityEngine+PlayerLoop+PostLateUpdate+PlayerSendFrameStarted")]
-    struct PostLateUpdate_PlayerSendFrameStarted {
+    struct PostLateUpdate_PlayerSendFrameStarted, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -295,7 +295,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+PlayerUpdateCanvases")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/PlayerUpdateCanvases", feature = "UnityEngine+PlayerLoop+PostLateUpdate+PlayerUpdateCanvases")]
-    struct PostLateUpdate_PlayerUpdateCanvases {
+    struct PostLateUpdate_PlayerUpdateCanvases, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -304,7 +304,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+PresentAfterDraw")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/PresentAfterDraw", feature = "UnityEngine+PlayerLoop+PostLateUpdate+PresentAfterDraw")]
-    struct PostLateUpdate_PresentAfterDraw {
+    struct PostLateUpdate_PresentAfterDraw, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -313,7 +313,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+ProcessWebSendMessages")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/ProcessWebSendMessages", feature = "UnityEngine+PlayerLoop+PostLateUpdate+ProcessWebSendMessages")]
-    struct PostLateUpdate_ProcessWebSendMessages {
+    struct PostLateUpdate_ProcessWebSendMessages, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -322,7 +322,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+ProfilerEndFrame")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/ProfilerEndFrame", feature = "UnityEngine+PlayerLoop+PostLateUpdate+ProfilerEndFrame")]
-    struct PostLateUpdate_ProfilerEndFrame {
+    struct PostLateUpdate_ProfilerEndFrame, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -331,7 +331,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+ProfilerSynchronizeStats")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/ProfilerSynchronizeStats", feature = "UnityEngine+PlayerLoop+PostLateUpdate+ProfilerSynchronizeStats")]
-    struct PostLateUpdate_ProfilerSynchronizeStats {
+    struct PostLateUpdate_ProfilerSynchronizeStats, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -340,7 +340,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+ResetInputAxis")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/ResetInputAxis", feature = "UnityEngine+PlayerLoop+PostLateUpdate+ResetInputAxis")]
-    struct PostLateUpdate_ResetInputAxis {
+    struct PostLateUpdate_ResetInputAxis, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -351,7 +351,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/ScriptRunDelayedDynamicFrameRate", feature = "UnityEngine+PlayerLoop+PostLateUpdate+ScriptRunDelayedDynamicFrameRate")]
-    struct PostLateUpdate_ScriptRunDelayedDynamicFrameRate {
+    struct PostLateUpdate_ScriptRunDelayedDynamicFrameRate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -360,7 +360,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+ShaderHandleErrors")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/ShaderHandleErrors", feature = "UnityEngine+PlayerLoop+PostLateUpdate+ShaderHandleErrors")]
-    struct PostLateUpdate_ShaderHandleErrors {
+    struct PostLateUpdate_ShaderHandleErrors, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -369,7 +369,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+SortingGroupsUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/SortingGroupsUpdate", feature = "UnityEngine+PlayerLoop+PostLateUpdate+SortingGroupsUpdate")]
-    struct PostLateUpdate_SortingGroupsUpdate {
+    struct PostLateUpdate_SortingGroupsUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -378,7 +378,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+ThreadedLoadingDebug")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/ThreadedLoadingDebug", feature = "UnityEngine+PlayerLoop+PostLateUpdate+ThreadedLoadingDebug")]
-    struct PostLateUpdate_ThreadedLoadingDebug {
+    struct PostLateUpdate_ThreadedLoadingDebug, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -387,7 +387,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+TriggerEndOfFrameCallbacks")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/TriggerEndOfFrameCallbacks", feature = "UnityEngine+PlayerLoop+PostLateUpdate+TriggerEndOfFrameCallbacks")]
-    struct PostLateUpdate_TriggerEndOfFrameCallbacks {
+    struct PostLateUpdate_TriggerEndOfFrameCallbacks, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -398,7 +398,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UIElementsRenderBatchModeOffscreen", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UIElementsRenderBatchModeOffscreen")]
-    struct PostLateUpdate_UIElementsRenderBatchModeOffscreen {
+    struct PostLateUpdate_UIElementsRenderBatchModeOffscreen, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -407,7 +407,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+UIElementsRepaintPanels")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UIElementsRepaintPanels", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UIElementsRepaintPanels")]
-    struct PostLateUpdate_UIElementsRepaintPanels {
+    struct PostLateUpdate_UIElementsRepaintPanels, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -416,7 +416,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+UpdateAllRenderers")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UpdateAllRenderers", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UpdateAllRenderers")]
-    struct PostLateUpdate_UpdateAllRenderers {
+    struct PostLateUpdate_UpdateAllRenderers, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -425,7 +425,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+UpdateAllSkinnedMeshes")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UpdateAllSkinnedMeshes", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UpdateAllSkinnedMeshes")]
-    struct PostLateUpdate_UpdateAllSkinnedMeshes {
+    struct PostLateUpdate_UpdateAllSkinnedMeshes, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -434,7 +434,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+UpdateAudio")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UpdateAudio", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UpdateAudio")]
-    struct PostLateUpdate_UpdateAudio {
+    struct PostLateUpdate_UpdateAudio, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -443,7 +443,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+UpdateCanvasRectTransform")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UpdateCanvasRectTransform", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UpdateCanvasRectTransform")]
-    struct PostLateUpdate_UpdateCanvasRectTransform {
+    struct PostLateUpdate_UpdateCanvasRectTransform, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -452,7 +452,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+UpdateCaptureScreenshot")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UpdateCaptureScreenshot", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UpdateCaptureScreenshot")]
-    struct PostLateUpdate_UpdateCaptureScreenshot {
+    struct PostLateUpdate_UpdateCaptureScreenshot, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -461,7 +461,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+UpdateCustomRenderTextures")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UpdateCustomRenderTextures", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UpdateCustomRenderTextures")]
-    struct PostLateUpdate_UpdateCustomRenderTextures {
+    struct PostLateUpdate_UpdateCustomRenderTextures, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -470,7 +470,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+UpdateLightProbeProxyVolumes")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UpdateLightProbeProxyVolumes", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UpdateLightProbeProxyVolumes")]
-    struct PostLateUpdate_UpdateLightProbeProxyVolumes {
+    struct PostLateUpdate_UpdateLightProbeProxyVolumes, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -479,7 +479,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+UpdateRectTransform")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UpdateRectTransform", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UpdateRectTransform")]
-    struct PostLateUpdate_UpdateRectTransform {
+    struct PostLateUpdate_UpdateRectTransform, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -488,7 +488,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+UpdateResolution")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UpdateResolution", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UpdateResolution")]
-    struct PostLateUpdate_UpdateResolution {
+    struct PostLateUpdate_UpdateResolution, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -497,7 +497,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+UpdateSubstance")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UpdateSubstance", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UpdateSubstance")]
-    struct PostLateUpdate_UpdateSubstance {
+    struct PostLateUpdate_UpdateSubstance, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -506,7 +506,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+UpdateVideo")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UpdateVideo", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UpdateVideo")]
-    struct PostLateUpdate_UpdateVideo {
+    struct PostLateUpdate_UpdateVideo, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -515,7 +515,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+UpdateVideoTextures")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/UpdateVideoTextures", feature = "UnityEngine+PlayerLoop+PostLateUpdate+UpdateVideoTextures")]
-    struct PostLateUpdate_UpdateVideoTextures {
+    struct PostLateUpdate_UpdateVideoTextures, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -524,7 +524,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+VFXUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/VFXUpdate", feature = "UnityEngine+PlayerLoop+PostLateUpdate+VFXUpdate")]
-    struct PostLateUpdate_VFXUpdate {
+    struct PostLateUpdate_VFXUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -533,7 +533,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+XRPostLateUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/XRPostLateUpdate", feature = "UnityEngine+PlayerLoop+PostLateUpdate+XRPostLateUpdate")]
-    struct PostLateUpdate_XRPostLateUpdate {
+    struct PostLateUpdate_XRPostLateUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -542,7 +542,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+XRPostPresent")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/XRPostPresent", feature = "UnityEngine+PlayerLoop+PostLateUpdate+XRPostPresent")]
-    struct PostLateUpdate_XRPostPresent {
+    struct PostLateUpdate_XRPostPresent, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -551,7 +551,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+PostLateUpdate+XRPreEndFrame")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "PostLateUpdate/XRPreEndFrame", feature = "UnityEngine+PlayerLoop+PostLateUpdate+XRPreEndFrame")]
-    struct PostLateUpdate_XRPreEndFrame {
+    struct PostLateUpdate_XRPreEndFrame, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

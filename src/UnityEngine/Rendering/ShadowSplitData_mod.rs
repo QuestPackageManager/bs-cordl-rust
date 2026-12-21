@@ -37,7 +37,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ShadowSplitData/<m_CullingPlanes>e__FixedBuffer", feature = "UnityEngine+Rendering+ShadowSplitData+_m_CullingPlanes_e__FixedBuffer")]
-    struct ShadowSplitData__m_CullingPlanes_e__FixedBuffer {
+    struct ShadowSplitData__m_CullingPlanes_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<159, u8>,

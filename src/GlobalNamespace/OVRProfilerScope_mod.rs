@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRProfilerScope")]
 cordl_type! {
     #[il2cpp("", "OVRProfilerScope", feature = "OVRProfilerScope")]
-    struct OVRProfilerScope {
+    struct OVRProfilerScope, default = zeroed {
         implements {
             crate::System::IDisposable,
         }

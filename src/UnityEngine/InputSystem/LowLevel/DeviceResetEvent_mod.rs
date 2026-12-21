@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+DeviceResetEvent")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "DeviceResetEvent", feature = "UnityEngine+InputSystem+LowLevel+DeviceResetEvent")]
-    struct DeviceResetEvent {
+    struct DeviceResetEvent, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputEventTypeInfo,
         }

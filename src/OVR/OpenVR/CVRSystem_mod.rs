@@ -76,7 +76,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVR+OpenVR+CVRSystem+GetControllerStateUnion")]
 cordl_type! {
     #[il2cpp("OVR.OpenVR", "CVRSystem/GetControllerStateUnion", feature = "OVR+OpenVR+CVRSystem+GetControllerStateUnion")]
-    struct CVRSystem_GetControllerStateUnion {
+    struct CVRSystem_GetControllerStateUnion, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
@@ -85,7 +85,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVR+OpenVR+CVRSystem+GetControllerStateWithPoseUnion")]
 cordl_type! {
     #[il2cpp("OVR.OpenVR", "CVRSystem/GetControllerStateWithPoseUnion", feature = "OVR+OpenVR+CVRSystem+GetControllerStateWithPoseUnion")]
-    struct CVRSystem_GetControllerStateWithPoseUnion {
+    struct CVRSystem_GetControllerStateWithPoseUnion, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
@@ -94,7 +94,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVR+OpenVR+CVRSystem+PollNextEventUnion")]
 cordl_type! {
     #[il2cpp("OVR.OpenVR", "CVRSystem/PollNextEventUnion", feature = "OVR+OpenVR+CVRSystem+PollNextEventUnion")]
-    struct CVRSystem_PollNextEventUnion {
+    struct CVRSystem_PollNextEventUnion, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Decimal")]
 cordl_type! {
     #[il2cpp("System", "Decimal", feature = "System+Decimal")]
-    struct Decimal {
+    struct Decimal, default = zeroed {
         implements {
             crate::System::IComparable,
             crate::System::IComparable_1<crate::System::Decimal>,
@@ -124,7 +124,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Decimal+DecCalc")]
 cordl_type! {
     #[il2cpp("System", "Decimal/DecCalc", feature = "System+Decimal+DecCalc")]
-    struct Decimal_DecCalc {
+    struct Decimal_DecCalc, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }
@@ -185,7 +185,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Decimal+DecCalc+Buf12")]
 cordl_type! {
     #[il2cpp("System", "Decimal/DecCalc/Buf12", feature = "System+Decimal+DecCalc+Buf12")]
-    struct Decimal_DecCalc_Buf12 {
+    struct Decimal_DecCalc_Buf12, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }
@@ -200,7 +200,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Decimal+DecCalc+Buf16")]
 cordl_type! {
     #[il2cpp("System", "Decimal/DecCalc/Buf16", feature = "System+Decimal+DecCalc+Buf16")]
-    struct Decimal_DecCalc_Buf16 {
+    struct Decimal_DecCalc_Buf16, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }
@@ -215,7 +215,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Decimal+DecCalc+Buf24")]
 cordl_type! {
     #[il2cpp("System", "Decimal/DecCalc/Buf24", feature = "System+Decimal+DecCalc+Buf24")]
-    struct Decimal_DecCalc_Buf24 {
+    struct Decimal_DecCalc_Buf24, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<24, u64>,
         }

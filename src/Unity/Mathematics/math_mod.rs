@@ -2022,7 +2022,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Mathematics+math+LongDoubleUnion")]
 cordl_type! {
     #[il2cpp("Unity.Mathematics", "math/LongDoubleUnion", feature = "Unity+Mathematics+math+LongDoubleUnion")]
-    struct math_LongDoubleUnion {
+    struct math_LongDoubleUnion, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }

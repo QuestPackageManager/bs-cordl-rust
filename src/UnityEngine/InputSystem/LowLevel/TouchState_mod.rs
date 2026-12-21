@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+TouchState")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "TouchState", feature = "UnityEngine+InputSystem+LowLevel+TouchState")]
-    struct TouchState {
+    struct TouchState, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputStateTypeInfo,
         }

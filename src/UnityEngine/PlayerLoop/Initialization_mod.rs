@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+Initialization")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "Initialization", feature = "UnityEngine+PlayerLoop+Initialization")]
-    struct Initialization {
+    struct Initialization, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -27,7 +27,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+Initialization+AsyncUploadTimeSlicedUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "Initialization/AsyncUploadTimeSlicedUpdate", feature = "UnityEngine+PlayerLoop+Initialization+AsyncUploadTimeSlicedUpdate")]
-    struct Initialization_AsyncUploadTimeSlicedUpdate {
+    struct Initialization_AsyncUploadTimeSlicedUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -36,7 +36,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+Initialization+DirectorSampleTime")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "Initialization/DirectorSampleTime", feature = "UnityEngine+PlayerLoop+Initialization+DirectorSampleTime")]
-    struct Initialization_DirectorSampleTime {
+    struct Initialization_DirectorSampleTime, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -45,7 +45,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+Initialization+ProfilerStartFrame")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "Initialization/ProfilerStartFrame", feature = "UnityEngine+PlayerLoop+Initialization+ProfilerStartFrame")]
-    struct Initialization_ProfilerStartFrame {
+    struct Initialization_ProfilerStartFrame, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -54,7 +54,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+Initialization+SynchronizeInputs")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "Initialization/SynchronizeInputs", feature = "UnityEngine+PlayerLoop+Initialization+SynchronizeInputs")]
-    struct Initialization_SynchronizeInputs {
+    struct Initialization_SynchronizeInputs, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -63,7 +63,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+Initialization+SynchronizeState")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "Initialization/SynchronizeState", feature = "UnityEngine+PlayerLoop+Initialization+SynchronizeState")]
-    struct Initialization_SynchronizeState {
+    struct Initialization_SynchronizeState, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -72,7 +72,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+Initialization+UpdateCameraMotionVectors")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "Initialization/UpdateCameraMotionVectors", feature = "UnityEngine+PlayerLoop+Initialization+UpdateCameraMotionVectors")]
-    struct Initialization_UpdateCameraMotionVectors {
+    struct Initialization_UpdateCameraMotionVectors, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }
@@ -81,7 +81,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+PlayerLoop+Initialization+XREarlyUpdate")]
 cordl_type! {
     #[il2cpp("UnityEngine.PlayerLoop", "Initialization/XREarlyUpdate", feature = "UnityEngine+PlayerLoop+Initialization+XREarlyUpdate")]
-    struct Initialization_XREarlyUpdate {
+    struct Initialization_XREarlyUpdate, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

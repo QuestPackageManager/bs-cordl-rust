@@ -180,7 +180,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputActionState+BindingState")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputActionState/BindingState", feature = "UnityEngine+InputSystem+InputActionState+BindingState")]
-    struct InputActionState_BindingState {
+    struct InputActionState_BindingState, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<32, u64>,
         }
@@ -257,7 +257,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputActionState+InteractionState")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputActionState/InteractionState", feature = "UnityEngine+InputSystem+InputActionState+InteractionState")]
-    struct InputActionState_InteractionState {
+    struct InputActionState_InteractionState, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<48, u64>,
         }
@@ -299,7 +299,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputActionState+TriggerState")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputActionState/TriggerState", feature = "UnityEngine+InputSystem+InputActionState+TriggerState")]
-    struct InputActionState_TriggerState {
+    struct InputActionState_TriggerState, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<56, u64>,
         }

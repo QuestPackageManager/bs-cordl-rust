@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+EditorInstanceDataArrays")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "EditorInstanceDataArrays", feature = "UnityEngine+Rendering+EditorInstanceDataArrays")]
-    struct EditorInstanceDataArrays {
+    struct EditorInstanceDataArrays, default = zeroed {
         implements {
             crate::UnityEngine::Rendering::IDataArrays,
         }
@@ -25,7 +25,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+EditorInstanceDataArrays+ReadOnly")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "EditorInstanceDataArrays/ReadOnly", feature = "UnityEngine+Rendering+EditorInstanceDataArrays+ReadOnly")]
-    struct EditorInstanceDataArrays_ReadOnly {
+    struct EditorInstanceDataArrays_ReadOnly, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<1, u8>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+Utilities+PrimitiveValue")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Utilities", "PrimitiveValue", feature = "UnityEngine+InputSystem+Utilities+PrimitiveValue")]
-    struct PrimitiveValue {
+    struct PrimitiveValue, default = zeroed {
         implements {
             crate::System::IConvertible,
             crate::System::IEquatable_1<crate::UnityEngine::InputSystem::Utilities::PrimitiveValue>,

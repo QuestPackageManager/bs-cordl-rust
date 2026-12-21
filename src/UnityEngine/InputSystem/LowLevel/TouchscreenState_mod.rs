@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+TouchscreenState")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "TouchscreenState", feature = "UnityEngine+InputSystem+LowLevel+TouchscreenState")]
-    struct TouchscreenState {
+    struct TouchscreenState, default = zeroed {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputStateTypeInfo,
         }
@@ -32,7 +32,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "TouchscreenState/<primaryTouchData>e__FixedBuffer", feature = "UnityEngine+InputSystem+LowLevel+TouchscreenState+_primaryTouchData_e__FixedBuffer")]
-    struct TouchscreenState__primaryTouchData_e__FixedBuffer {
+    struct TouchscreenState__primaryTouchData_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<55, u8>,
@@ -44,7 +44,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "TouchscreenState/<touchData>e__FixedBuffer", feature = "UnityEngine+InputSystem+LowLevel+TouchscreenState+_touchData_e__FixedBuffer")]
-    struct TouchscreenState__touchData_e__FixedBuffer {
+    struct TouchscreenState__touchData_e__FixedBuffer, default = zeroed {
         fields {
             pub FixedElementField: u8,
             __cordl_padding: crate::__cordl::Padding<559, u8>,

@@ -1238,6 +1238,14 @@ layout! {
 }
 
 layout! {
+    fn unityengine_uielements_bindableelement("UnityEngine.UIElements.BindableElement"): bs_cordl::UnityEngine::UIElements::BindableElement => bs_cordl::UnityEngine::UIElements::VisualElement {
+        size = 0x4b8;
+        _binding_k__BackingField: 0x4a8,
+        _bindingPath_k__BackingField: 0x4b0,
+    }
+}
+
+layout! {
     fn unityengine_uielements_callbackeventhandler("UnityEngine.UIElements.CallbackEventHandler"): bs_cordl::UnityEngine::UIElements::CallbackEventHandler {
         size = 0x20;
         isIMGUIContainer: 0x10,
@@ -1254,6 +1262,18 @@ layout! {
 }
 
 layout! {
+    fn unityengine_uielements_doublefield("UnityEngine.UIElements.DoubleField"): bs_cordl::UnityEngine::UIElements::DoubleField {
+        size = 0x540;
+    }
+}
+
+layout! {
+    fn unityengine_uielements_dropdownfield("UnityEngine.UIElements.DropdownField"): bs_cordl::UnityEngine::UIElements::DropdownField {
+        size = 0x560;
+    }
+}
+
+layout! {
     fn unityengine_uielements_focusable("UnityEngine.UIElements.Focusable"): bs_cordl::UnityEngine::UIElements::Focusable => bs_cordl::UnityEngine::UIElements::CallbackEventHandler {
         size = 0x30;
         m_Focusable: 0x20,
@@ -1261,6 +1281,19 @@ layout! {
         m_DelegatesFocus: 0x28,
         m_ExcludeFromFocusRing: 0x29,
         _isEligibleToReceiveFocusFromDisabledChild_k__BackingField: 0x2a,
+    }
+}
+
+layout! {
+    fn unityengine_uielements_hash128field("UnityEngine.UIElements.Hash128Field"): bs_cordl::UnityEngine::UIElements::Hash128Field {
+        size = 0x540;
+        m_UpdateTextFromValue: 0x538,
+    }
+}
+
+layout! {
+    fn unityengine_uielements_integerfield("UnityEngine.UIElements.IntegerField"): bs_cordl::UnityEngine::UIElements::IntegerField {
+        size = 0x540;
     }
 }
 
@@ -1280,6 +1313,18 @@ layout! {
         LastParentDirection: 0x74,
         LastPointScaleFactor: 0x78,
         MeasuredDimensions: 0x7c,
+    }
+}
+
+layout! {
+    fn unityengine_uielements_sliderint("UnityEngine.UIElements.SliderInt"): bs_cordl::UnityEngine::UIElements::SliderInt {
+        size = 0x590;
+    }
+}
+
+layout! {
+    fn unityengine_uielements_vector3field("UnityEngine.UIElements.Vector3Field"): bs_cordl::UnityEngine::UIElements::Vector3Field {
+        size = 0x540;
     }
 }
 
