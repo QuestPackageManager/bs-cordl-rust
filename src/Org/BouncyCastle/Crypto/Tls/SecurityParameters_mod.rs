@@ -1,356 +1,41 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+SecurityParameters")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct SecurityParameters {
-    __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
-    pub entity: i32,
-    pub cipherSuite: i32,
-    pub compressionAlgorithm: u8,
-    pub prfAlgorithm: i32,
-    pub verifyDataLength: i32,
-    pub masterSecret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    pub clientRandom: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    pub serverRandom: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    pub sessionHash: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    pub pskIdentity: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    pub srpIdentity: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    pub maxFragmentLength: i16,
-    pub truncatedHMac: bool,
-    pub encryptThenMac: bool,
-    pub extendedMasterSecret: bool,
-}
-#[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+SecurityParameters")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::Org::BouncyCastle::Crypto::Tls::SecurityParameters
-{
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "Org.BouncyCastle.Crypto.Tls";
-    const CLASS_NAME: &'static str = "SecurityParameters";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
-            quest_hook::libil2cpp::Il2CppClass::find(
-                "Org.BouncyCastle.Crypto.Tls",
-                "SecurityParameters",
-            )
-            .unwrap_or_else(|| {
-                panic!(
-                    "Class {}.{} not found",
-                    "Org.BouncyCastle.Crypto.Tls", "SecurityParameters"
-                )
-            })
-        })
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "Org+BouncyCastle+Crypto+Tls+SecurityParameters")]
-impl std::ops::Deref for crate::Org::BouncyCastle::Crypto::Tls::SecurityParameters {
-    type Target = quest_hook::libil2cpp::Il2CppObject;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "Org+BouncyCastle+Crypto+Tls+SecurityParameters")]
-impl std::ops::DerefMut for crate::Org::BouncyCastle::Crypto::Tls::SecurityParameters {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "Org+BouncyCastle+Crypto+Tls+SecurityParameters")]
-impl crate::Org::BouncyCastle::Crypto::Tls::SecurityParameters {
-    pub fn Clear(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 4u16)
-            .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 4u16, "Clear"));
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        let __cordl_ctor = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), (), (), 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class()
-                        )
-                    })
-            })
-        };
-        let _cordl_ctor_ret: () =
-            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                <Self as quest_hook::libil2cpp::Type>::class(),
-                                ".ctor",
-                                0usize
-                            )
-                        });
-                __cordl_base_method
-            })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_CipherSuite(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 6u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    6u16, "get_CipherSuite"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_ClientRandom(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    > {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 11u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    11u16, "get_ClientRandom"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>> =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_CompressionAlgorithm(&mut self) -> quest_hook::libil2cpp::Result<u8> {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 7u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    7u16, "get_CompressionAlgorithm"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: u8 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_Entity(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 5u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    5u16, "get_Entity"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_IsExtendedMasterSecret(&mut self) -> quest_hook::libil2cpp::Result<bool> {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 16u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    16u16, "get_IsExtendedMasterSecret"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: bool = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_MasterSecret(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    > {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 10u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    10u16, "get_MasterSecret"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>> =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_PrfAlgorithm(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 8u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    8u16, "get_PrfAlgorithm"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_PskIdentity(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    > {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 14u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    14u16, "get_PskIdentity"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>> =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_ServerRandom(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    > {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 12u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    12u16, "get_ServerRandom"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>> =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_SessionHash(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    > {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 13u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    13u16, "get_SessionHash"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>> =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_SrpIdentity(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<
-        quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    > {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 15u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    15u16, "get_SrpIdentity"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>> =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_VerifyDataLength(&mut self) -> quest_hook::libil2cpp::Result<i32> {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 9u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    9u16, "get_VerifyDataLength"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: i32 = unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+SecurityParameters")]
-impl AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::Org::BouncyCastle::Crypto::Tls::SecurityParameters
-{
-    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
-    }
-}
-#[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+SecurityParameters")]
-impl AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::Org::BouncyCastle::Crypto::Tls::SecurityParameters
-{
-    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("Org.BouncyCastle.Crypto.Tls", "SecurityParameters", feature = "Org+BouncyCastle+Crypto+Tls+SecurityParameters")]
+    class SecurityParameters: __il::Il2CppObject {
+        fields {
+            pub entity: i32,
+            pub cipherSuite: i32,
+            pub compressionAlgorithm: u8,
+            pub prfAlgorithm: i32,
+            pub verifyDataLength: i32,
+            pub masterSecret: __il::Gc<__il::Il2CppArray<u8>>,
+            pub clientRandom: __il::Gc<__il::Il2CppArray<u8>>,
+            pub serverRandom: __il::Gc<__il::Il2CppArray<u8>>,
+            pub sessionHash: __il::Gc<__il::Il2CppArray<u8>>,
+            pub pskIdentity: __il::Gc<__il::Il2CppArray<u8>>,
+            pub srpIdentity: __il::Gc<__il::Il2CppArray<u8>>,
+            pub maxFragmentLength: i16,
+            pub truncatedHMac: bool,
+            pub encryptThenMac: bool,
+            pub extendedMasterSecret: bool,
+        }
+        methods {
+            virtual(4) fn Clear();
+            ctor fn New();
+            inst fn _ctor() = ".ctor";
+            virtual(6) fn get_CipherSuite() -> i32;
+            virtual(11) fn get_ClientRandom() -> __il::Gc<__il::Il2CppArray<u8>>;
+            virtual(7) fn get_CompressionAlgorithm() -> u8;
+            virtual(5) fn get_Entity() -> i32;
+            virtual(16) fn get_IsExtendedMasterSecret() -> bool;
+            virtual(10) fn get_MasterSecret() -> __il::Gc<__il::Il2CppArray<u8>>;
+            virtual(8) fn get_PrfAlgorithm() -> i32;
+            virtual(14) fn get_PskIdentity() -> __il::Gc<__il::Il2CppArray<u8>>;
+            virtual(12) fn get_ServerRandom() -> __il::Gc<__il::Il2CppArray<u8>>;
+            virtual(13) fn get_SessionHash() -> __il::Gc<__il::Il2CppArray<u8>>;
+            virtual(15) fn get_SrpIdentity() -> __il::Gc<__il::Il2CppArray<u8>>;
+            virtual(9) fn get_VerifyDataLength() -> i32;
+        }
     }
 }

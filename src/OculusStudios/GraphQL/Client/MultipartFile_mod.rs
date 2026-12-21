@@ -1,128 +1,13 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+MultipartFile")]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-#[cfg_attr(feature = "derive_Clone", derive(Clone))]
-#[cfg_attr(feature = "derive_Default", derive(Default))]
-#[cfg_attr(feature = "derive_PartialEq", derive(PartialEq))]
-#[repr(C)]
-pub struct MultipartFile {
-    pub key: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-    pub filename: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-    pub bytes: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppArray<u8>>,
-    pub contentType: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-}
-#[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+MultipartFile")]
-unsafe impl quest_hook::libil2cpp::Type for crate::OculusStudios::GraphQL::Client::MultipartFile {
-    type Held<'a> = Self;
-    type HeldRaw = Self;
-    const NAMESPACE: &'static str = "OculusStudios.GraphQL.Client";
-    const CLASS_NAME: &'static str = "MultipartFile";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
-            quest_hook::libil2cpp::Il2CppClass::find(
-                "OculusStudios.GraphQL.Client",
-                "MultipartFile",
-            )
-            .unwrap_or_else(|| {
-                panic!(
-                    "Class {}.{} not found",
-                    "OculusStudios.GraphQL.Client", "MultipartFile"
-                )
-            })
-        })
-    }
-    fn matches_value_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref()
-            && ty
-                .class()
-                .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        !ty.is_ref()
-            && <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.is_ref() && <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-}
-#[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+MultipartFile")]
-unsafe impl quest_hook::libil2cpp::Argument
-    for crate::OculusStudios::GraphQL::Client::MultipartFile
-{
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_argument(ty)
-    }
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        <Self as quest_hook::libil2cpp::Type>::class()
-    }
-    fn invokable(&mut self) -> *mut ::std::ffi::c_void {
-        self as *mut Self as *mut ::std::ffi::c_void
-    }
-}
-#[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+MultipartFile")]
-unsafe impl quest_hook::libil2cpp::Parameter
-    for crate::OculusStudios::GraphQL::Client::MultipartFile
-{
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_value_parameter(ty)
-    }
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        <Self as quest_hook::libil2cpp::Type>::class()
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Parameter>::Actual) -> Self {
-        actual
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Parameter>::Actual {
-        self
-    }
-}
-#[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+MultipartFile")]
-unsafe impl quest_hook::libil2cpp::Returned
-    for crate::OculusStudios::GraphQL::Client::MultipartFile
-{
-    type Type = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_returned(ty)
-    }
-    fn from_object(object: Option<&mut quest_hook::libil2cpp::Il2CppObject>) -> Self {
-        unsafe {
-            quest_hook::libil2cpp::raw::unbox(quest_hook::libil2cpp::WrapRaw::raw(object.unwrap()))
+cordl_type! {
+    #[il2cpp("OculusStudios.GraphQL.Client", "MultipartFile", feature = "OculusStudios+GraphQL+Client+MultipartFile")]
+    struct MultipartFile {
+        fields {
+            pub key: __il::Gc<__il::Il2CppString>,
+            pub filename: __il::Gc<__il::Il2CppString>,
+            pub bytes: __il::Gc<__il::Il2CppArray<u8>>,
+            pub contentType: __il::Gc<__il::Il2CppString>,
         }
     }
 }
-#[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+MultipartFile")]
-unsafe impl quest_hook::libil2cpp::Return for crate::OculusStudios::GraphQL::Client::MultipartFile {
-    type Actual = Self;
-    fn matches(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_return(ty)
-    }
-    fn into_actual(self) -> <Self as quest_hook::libil2cpp::Return>::Actual {
-        self
-    }
-    fn from_actual(actual: <Self as quest_hook::libil2cpp::Return>::Actual) -> Self {
-        actual
-    }
-}
-#[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+MultipartFile")]
-unsafe impl quest_hook::libil2cpp::ThisArgument
-    for crate::OculusStudios::GraphQL::Client::MultipartFile
-{
-    type Type = Self;
-    fn matches_method(method: &quest_hook::libil2cpp::MethodInfo) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::matches_this_argument(method)
-    }
-    fn invokable(&mut self) -> *mut std::ffi::c_void {
-        <&mut Self as quest_hook::libil2cpp::ThisArgument>::invokable(&mut &mut *self)
-    }
-}
-#[cfg(feature = "OculusStudios+GraphQL+Client+MultipartFile")]
-impl crate::OculusStudios::GraphQL::Client::MultipartFile {}

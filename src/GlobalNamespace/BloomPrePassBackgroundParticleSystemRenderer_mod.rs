@@ -1,152 +1,17 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomPrePassBackgroundParticleSystemRenderer")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct BloomPrePassBackgroundParticleSystemRenderer {
-    __cordl_parent: crate::GlobalNamespace::BloomPrePassBackgroundNonLightRendererCore,
-    pub _particleSystem: quest_hook::libil2cpp::Gc<crate::UnityEngine::ParticleSystem>,
-    pub _renderer: quest_hook::libil2cpp::Gc<crate::UnityEngine::Renderer>,
-}
-#[cfg(feature = "cordl_class_BloomPrePassBackgroundParticleSystemRenderer")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::GlobalNamespace::BloomPrePassBackgroundParticleSystemRenderer
-{
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "BloomPrePassBackgroundParticleSystemRenderer";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
-            quest_hook::libil2cpp::Il2CppClass::find(
-                "",
-                "BloomPrePassBackgroundParticleSystemRenderer",
-            )
-            .unwrap_or_else(|| {
-                panic!(
-                    "Class {}.{} not found",
-                    "", "BloomPrePassBackgroundParticleSystemRenderer"
-                )
-            })
-        })
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "BloomPrePassBackgroundParticleSystemRenderer")]
-impl std::ops::Deref for crate::GlobalNamespace::BloomPrePassBackgroundParticleSystemRenderer {
-    type Target = crate::GlobalNamespace::BloomPrePassBackgroundNonLightRendererCore;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "BloomPrePassBackgroundParticleSystemRenderer")]
-impl std::ops::DerefMut for crate::GlobalNamespace::BloomPrePassBackgroundParticleSystemRenderer {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "BloomPrePassBackgroundParticleSystemRenderer")]
-impl crate::GlobalNamespace::BloomPrePassBackgroundParticleSystemRenderer {
-    pub fn Awake(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 10u16)
-            .unwrap_or_else(|| panic!("no vtable method found for slot {} of {}", 10u16, "Awake"));
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        let __cordl_ctor = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), (), (), 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class()
-                        )
-                    })
-            })
-        };
-        let _cordl_ctor_ret: () =
-            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                <Self as quest_hook::libil2cpp::Type>::class(),
-                                ".ctor",
-                                0usize
-                            )
-                        });
-                __cordl_base_method
-            })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_renderer(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::UnityEngine::Renderer>>
-    {
-        let __cordl_declaring_class = <Self as quest_hook::libil2cpp::Type>::class();
-        let __cordl_self_class = quest_hook::libil2cpp::RefType::as_object(self).class();
-        let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = __cordl_self_class
-            .find_method_by_vtable(__cordl_declaring_class, 8u16)
-            .unwrap_or_else(|| {
-                panic!(
-                    "no vtable method found for slot {} of {}",
-                    8u16, "get_renderer"
-                )
-            });
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = __cordl_base_method;
-        let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::Renderer> =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_BloomPrePassBackgroundParticleSystemRenderer")]
-impl AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::GlobalNamespace::BloomPrePassBackgroundParticleSystemRenderer
-{
-    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
-    }
-}
-#[cfg(feature = "cordl_class_BloomPrePassBackgroundParticleSystemRenderer")]
-impl AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::GlobalNamespace::BloomPrePassBackgroundParticleSystemRenderer
-{
-    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("", "BloomPrePassBackgroundParticleSystemRenderer", feature = "BloomPrePassBackgroundParticleSystemRenderer")]
+    class BloomPrePassBackgroundParticleSystemRenderer: crate::GlobalNamespace::BloomPrePassBackgroundNonLightRendererCore {
+        fields {
+            pub _particleSystem: __il::Gc<crate::UnityEngine::ParticleSystem>,
+            pub _renderer: __il::Gc<crate::UnityEngine::Renderer>,
+        }
+        methods {
+            virtual(10) fn Awake();
+            ctor fn New();
+            inst fn _ctor() = ".ctor";
+            virtual(8) fn get_renderer() -> __il::Gc<crate::UnityEngine::Renderer>;
+        }
     }
 }

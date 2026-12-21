@@ -1,271 +1,34 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LocalizedAudioClipSO")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct LocalizedAudioClipSO {
-    __cordl_parent: crate::UnityEngine::ScriptableObject,
-    pub _localizedAudioClipInfo: quest_hook::libil2cpp::Gc<
-        quest_hook::libil2cpp::Il2CppArray<
-            quest_hook::libil2cpp::Gc<
-                crate::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo,
-            >,
-        >,
-    >,
-    pub _lastLocalizedAudioClipInfo: quest_hook::libil2cpp::Gc<
-        crate::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo,
-    >,
-}
-#[cfg(feature = "cordl_class_LocalizedAudioClipSO")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::LocalizedAudioClipSO {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "LocalizedAudioClipSO";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
-            quest_hook::libil2cpp::Il2CppClass::find("", "LocalizedAudioClipSO")
-                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "LocalizedAudioClipSO"))
-        })
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "LocalizedAudioClipSO")]
-impl std::ops::Deref for crate::GlobalNamespace::LocalizedAudioClipSO {
-    type Target = crate::UnityEngine::ScriptableObject;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "LocalizedAudioClipSO")]
-impl std::ops::DerefMut for crate::GlobalNamespace::LocalizedAudioClipSO {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "LocalizedAudioClipSO")]
-impl crate::GlobalNamespace::LocalizedAudioClipSO {
-    #[cfg(feature = "LocalizedAudioClipSO+LocalizedAudioClipInfo")]
-    pub type LocalizedAudioClipInfo =
-        crate::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo;
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        let __cordl_ctor = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), (), (), 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class()
-                        )
-                    })
-            })
-        };
-        let _cordl_ctor_ret: () =
-            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                <Self as quest_hook::libil2cpp::Type>::class(),
-                                ".ctor",
-                                0usize
-                            )
-                        });
-                __cordl_base_method
-            })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn get_localizedAudioClip(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<crate::UnityEngine::AudioClip>>
-    {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD
-                .get_or_init(|| {
-                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<
-                            (),
-                            (),
-                            quest_hook::libil2cpp::Gc<crate::UnityEngine::AudioClip>,
-                            0usize,
-                        >("get_localizedAudioClip")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                < Self as quest_hook::libil2cpp::Type > ::class(),
-                                "get_localizedAudioClip", 0usize
-                            )
-                        });
-                    __cordl_base_method
-                })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Gc<crate::UnityEngine::AudioClip> =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_LocalizedAudioClipSO")]
-impl AsRef<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::LocalizedAudioClipSO {
-    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
-    }
-}
-#[cfg(feature = "cordl_class_LocalizedAudioClipSO")]
-impl AsMut<quest_hook::libil2cpp::Il2CppObject> for crate::GlobalNamespace::LocalizedAudioClipSO {
-    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("", "LocalizedAudioClipSO", feature = "LocalizedAudioClipSO")]
+    class LocalizedAudioClipSO: crate::UnityEngine::ScriptableObject {
+        fields {
+            pub _localizedAudioClipInfo: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo>>>,
+            pub _lastLocalizedAudioClipInfo: __il::Gc<crate::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo>,
+        }
+        types {
+            #[cfg(feature = "LocalizedAudioClipSO+LocalizedAudioClipInfo")]
+            pub LocalizedAudioClipInfo = crate::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo;
+        }
+        methods {
+            ctor fn New();
+            inst fn _ctor() = ".ctor";
+            inst fn get_localizedAudioClip() -> __il::Gc<crate::UnityEngine::AudioClip>;
+        }
     }
 }
 #[cfg(feature = "cordl_class_LocalizedAudioClipSO+LocalizedAudioClipInfo")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct LocalizedAudioClipSO_LocalizedAudioClipInfo {
-    __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
-    pub language: crate::BGLib::Polyglot::LocalizationLanguage,
-    pub localizedAudioClip: quest_hook::libil2cpp::Gc<crate::UnityEngine::AudioClip>,
-}
-#[cfg(feature = "cordl_class_LocalizedAudioClipSO+LocalizedAudioClipInfo")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo
-{
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "LocalizedAudioClipSO/LocalizedAudioClipInfo";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
-            quest_hook::libil2cpp::Il2CppClass::find(
-                "",
-                "LocalizedAudioClipSO/LocalizedAudioClipInfo",
-            )
-            .unwrap_or_else(|| {
-                panic!(
-                    "Class {}.{} not found",
-                    "", "LocalizedAudioClipSO/LocalizedAudioClipInfo"
-                )
-            })
-        })
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "LocalizedAudioClipSO+LocalizedAudioClipInfo")]
-impl std::ops::Deref for crate::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo {
-    type Target = quest_hook::libil2cpp::Il2CppObject;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "LocalizedAudioClipSO+LocalizedAudioClipInfo")]
-impl std::ops::DerefMut for crate::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "LocalizedAudioClipSO+LocalizedAudioClipInfo")]
-impl crate::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo {
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        let __cordl_ctor = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), (), (), 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class()
-                        )
-                    })
-            })
-        };
-        let _cordl_ctor_ret: () =
-            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                <Self as quest_hook::libil2cpp::Type>::class(),
-                                ".ctor",
-                                0usize
-                            )
-                        });
-                __cordl_base_method
-            })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_LocalizedAudioClipSO+LocalizedAudioClipInfo")]
-impl AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo
-{
-    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
-    }
-}
-#[cfg(feature = "cordl_class_LocalizedAudioClipSO+LocalizedAudioClipInfo")]
-impl AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::GlobalNamespace::LocalizedAudioClipSO_LocalizedAudioClipInfo
-{
-    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("", "LocalizedAudioClipSO/LocalizedAudioClipInfo", feature = "LocalizedAudioClipSO+LocalizedAudioClipInfo")]
+    class LocalizedAudioClipSO_LocalizedAudioClipInfo: __il::Il2CppObject {
+        fields {
+            pub language: crate::BGLib::Polyglot::LocalizationLanguage,
+            pub localizedAudioClip: __il::Gc<crate::UnityEngine::AudioClip>,
+        }
+        methods {
+            ctor fn New();
+            inst fn _ctor() = ".ctor";
+        }
     }
 }

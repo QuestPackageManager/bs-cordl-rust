@@ -1,145 +1,38 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+KeyExchangeAlgorithm")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct KeyExchangeAlgorithm {
-    __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
-}
-#[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+KeyExchangeAlgorithm")]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::Org::BouncyCastle::Crypto::Tls::KeyExchangeAlgorithm
-{
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "Org.BouncyCastle.Crypto.Tls";
-    const CLASS_NAME: &'static str = "KeyExchangeAlgorithm";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
-            quest_hook::libil2cpp::Il2CppClass::find(
-                "Org.BouncyCastle.Crypto.Tls",
-                "KeyExchangeAlgorithm",
-            )
-            .unwrap_or_else(|| {
-                panic!(
-                    "Class {}.{} not found",
-                    "Org.BouncyCastle.Crypto.Tls", "KeyExchangeAlgorithm"
-                )
-            })
-        })
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "Org+BouncyCastle+Crypto+Tls+KeyExchangeAlgorithm")]
-impl std::ops::Deref for crate::Org::BouncyCastle::Crypto::Tls::KeyExchangeAlgorithm {
-    type Target = quest_hook::libil2cpp::Il2CppObject;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "Org+BouncyCastle+Crypto+Tls+KeyExchangeAlgorithm")]
-impl std::ops::DerefMut for crate::Org::BouncyCastle::Crypto::Tls::KeyExchangeAlgorithm {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "Org+BouncyCastle+Crypto+Tls+KeyExchangeAlgorithm")]
-impl crate::Org::BouncyCastle::Crypto::Tls::KeyExchangeAlgorithm {
-    pub const DHE_DSS: i32 = 3i32;
-    pub const DHE_DSS_EXPORT: i32 = 4i32;
-    pub const DHE_PSK: i32 = 14i32;
-    pub const DHE_RSA: i32 = 5i32;
-    pub const DHE_RSA_EXPORT: i32 = 6i32;
-    pub const DH_DSS: i32 = 7i32;
-    pub const DH_DSS_EXPORT: i32 = 8i32;
-    pub const DH_RSA: i32 = 9i32;
-    pub const DH_RSA_EXPORT: i32 = 10i32;
-    pub const DH_anon: i32 = 11i32;
-    pub const DH_anon_EXPORT: i32 = 12i32;
-    pub const ECDHE_ECDSA: i32 = 17i32;
-    pub const ECDHE_PSK: i32 = 24i32;
-    pub const ECDHE_RSA: i32 = 19i32;
-    pub const ECDH_ECDSA: i32 = 16i32;
-    pub const ECDH_RSA: i32 = 18i32;
-    pub const ECDH_anon: i32 = 20i32;
-    pub const PSK: i32 = 13i32;
-    pub const RSA: i32 = 1i32;
-    pub const RSA_EXPORT: i32 = 2i32;
-    pub const RSA_PSK: i32 = 15i32;
-    pub const SRP: i32 = 21i32;
-    pub const SRP_DSS: i32 = 22i32;
-    pub const SRP_RSA: i32 = 23i32;
-    pub const _cordl_NULL: i32 = 0i32;
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        let __cordl_ctor = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), (), (), 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class()
-                        )
-                    })
-            })
-        };
-        let _cordl_ctor_ret: () =
-            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                <Self as quest_hook::libil2cpp::Type>::class(),
-                                ".ctor",
-                                0usize
-                            )
-                        });
-                __cordl_base_method
-            })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+KeyExchangeAlgorithm")]
-impl AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::Org::BouncyCastle::Crypto::Tls::KeyExchangeAlgorithm
-{
-    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
-    }
-}
-#[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+KeyExchangeAlgorithm")]
-impl AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::Org::BouncyCastle::Crypto::Tls::KeyExchangeAlgorithm
-{
-    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("Org.BouncyCastle.Crypto.Tls", "KeyExchangeAlgorithm", feature = "Org+BouncyCastle+Crypto+Tls+KeyExchangeAlgorithm")]
+    class KeyExchangeAlgorithm: __il::Il2CppObject {
+        consts {
+            DHE_DSS: i32 = 3i32;
+            DHE_DSS_EXPORT: i32 = 4i32;
+            DHE_PSK: i32 = 14i32;
+            DHE_RSA: i32 = 5i32;
+            DHE_RSA_EXPORT: i32 = 6i32;
+            DH_DSS: i32 = 7i32;
+            DH_DSS_EXPORT: i32 = 8i32;
+            DH_RSA: i32 = 9i32;
+            DH_RSA_EXPORT: i32 = 10i32;
+            DH_anon: i32 = 11i32;
+            DH_anon_EXPORT: i32 = 12i32;
+            ECDHE_ECDSA: i32 = 17i32;
+            ECDHE_PSK: i32 = 24i32;
+            ECDHE_RSA: i32 = 19i32;
+            ECDH_ECDSA: i32 = 16i32;
+            ECDH_RSA: i32 = 18i32;
+            ECDH_anon: i32 = 20i32;
+            PSK: i32 = 13i32;
+            RSA: i32 = 1i32;
+            RSA_EXPORT: i32 = 2i32;
+            RSA_PSK: i32 = 15i32;
+            SRP: i32 = 21i32;
+            SRP_DSS: i32 = 22i32;
+            SRP_RSA: i32 = 23i32;
+            _cordl_NULL: i32 = 0i32;
+        }
+        methods {
+            ctor fn New();
+            inst fn _ctor() = ".ctor";
+        }
     }
 }

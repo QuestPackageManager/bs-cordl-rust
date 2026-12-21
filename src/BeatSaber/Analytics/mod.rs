@@ -1,6 +1,9 @@
 // namespace Attributes;
+#[cfg(feature = "ns_BeatSaber+Analytics+Attributes")]
 pub mod Attributes;
 // namespace Gameplay;
+#[cfg(feature = "ns_BeatSaber+Analytics+Gameplay")]
 pub mod Gameplay;
 // namespace Settings;
+#[cfg(feature = "ns_BeatSaber+Analytics+Settings")]
 pub mod Settings;

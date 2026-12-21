@@ -1,269 +1,32 @@
+use crate::__cordl::prelude::*;
 #[cfg(
     feature = "cordl_class_BeatSaber+Analytics+Gameplay+EventSenders+GameAnalyticsBeatmapAttemptEventData"
 )]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct GameAnalyticsBeatmapAttemptEventData {
-    __cordl_parent: quest_hook::libil2cpp::Il2CppObject,
-    pub duration: u32,
-    pub isClear: bool,
-    pub score: i64,
-    pub modifiedScore: i64,
-    pub maxCombo: i32,
-    pub rank: i32,
-    pub isFullCombo: bool,
-    pub goodCuts: i32,
-    pub badCuts: i32,
-    pub misses: i32,
-    pub bombsHit: i32,
-    pub isEndStateRestart: bool,
-    pub isEndStateQuit: bool,
-    pub isMissionComplete: bool,
-    pub missionCompletionMask: u32,
-    pub matchID: quest_hook::libil2cpp::Gc<quest_hook::libil2cpp::Il2CppString>,
-    pub levelData: quest_hook::libil2cpp::Gc<
-        crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData,
-    >,
-}
-#[cfg(
-    feature = "cordl_class_BeatSaber+Analytics+Gameplay+EventSenders+GameAnalyticsBeatmapAttemptEventData"
-)]
-unsafe impl quest_hook::libil2cpp::Type
-    for crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapAttemptEventData
-{
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "BeatSaber.Analytics.Gameplay.EventSenders";
-    const CLASS_NAME: &'static str = "GameAnalyticsBeatmapAttemptEventData";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
-            quest_hook::libil2cpp::Il2CppClass::find(
-                "BeatSaber.Analytics.Gameplay.EventSenders",
-                "GameAnalyticsBeatmapAttemptEventData",
-            )
-            .unwrap_or_else(|| {
-                panic!(
-                    "Class {}.{} not found",
-                    "BeatSaber.Analytics.Gameplay.EventSenders",
-                    "GameAnalyticsBeatmapAttemptEventData"
-                )
-            })
-        })
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "BeatSaber+Analytics+Gameplay+EventSenders+GameAnalyticsBeatmapAttemptEventData")]
-impl std::ops::Deref
-    for crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapAttemptEventData
-{
-    type Target = quest_hook::libil2cpp::Il2CppObject;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "BeatSaber+Analytics+Gameplay+EventSenders+GameAnalyticsBeatmapAttemptEventData")]
-impl std::ops::DerefMut
-    for crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapAttemptEventData
-{
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "BeatSaber+Analytics+Gameplay+EventSenders+GameAnalyticsBeatmapAttemptEventData")]
-impl crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapAttemptEventData {
-    pub fn New(
-        levelData: quest_hook::libil2cpp::Gc<
-            crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData,
-        >,
-        isEndStateQuit: bool,
-        isEndStateRestart: bool,
-        isClear: bool,
-        rank: i32,
-        modifiedScore: i32,
-        score: i32,
-        isFullCombo: bool,
-        maxCombo: i32,
-        duration: u32,
-        goodCuts: i32,
-        badCuts: i32,
-        misses: i32,
-        bombsHit: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        let __cordl_ctor = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD
-                .get_or_init(|| {
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<
-                            (
-                                quest_hook::libil2cpp::Gc<
-                                    crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData,
-                                >,
-                                bool,
-                                bool,
-                                bool,
-                                i32,
-                                i32,
-                                i32,
-                                bool,
-                                i32,
-                                u32,
-                                i32,
-                                i32,
-                                i32,
-                                i32,
-                            ),
-                            (),
-                            (),
-                            14usize,
-                        >(".ctor")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching constructor found for {}(...) Cause: {e:?}", <
-                                Self as quest_hook::libil2cpp::Type > ::class()
-                            )
-                        })
-                })
-        };
-        let _cordl_ctor_ret: () = unsafe {
-            __cordl_ctor.invoke_unchecked(
-                &mut *__cordl_object,
-                (
-                    levelData,
-                    isEndStateQuit,
-                    isEndStateRestart,
-                    isClear,
-                    rank,
-                    modifiedScore,
-                    score,
-                    isFullCombo,
-                    maxCombo,
-                    duration,
-                    goodCuts,
-                    badCuts,
-                    misses,
-                    bombsHit,
-                ),
-            )?
-        };
-        Ok(__cordl_object.into())
-    }
-    pub fn _ctor(
-        &mut self,
-        levelData: quest_hook::libil2cpp::Gc<
-            crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData,
-        >,
-        isEndStateQuit: bool,
-        isEndStateRestart: bool,
-        isClear: bool,
-        rank: i32,
-        modifiedScore: i32,
-        score: i32,
-        isFullCombo: bool,
-        maxCombo: i32,
-        duration: u32,
-        goodCuts: i32,
-        badCuts: i32,
-        misses: i32,
-        bombsHit: i32,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD
-                .get_or_init(|| {
-                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<
-                            (
-                                quest_hook::libil2cpp::Gc<
-                                    crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData,
-                                >,
-                                bool,
-                                bool,
-                                bool,
-                                i32,
-                                i32,
-                                i32,
-                                bool,
-                                i32,
-                                u32,
-                                i32,
-                                i32,
-                                i32,
-                                i32,
-                            ),
-                            (),
-                            quest_hook::libil2cpp::Void,
-                            14usize,
-                        >(".ctor")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                < Self as quest_hook::libil2cpp::Type > ::class(), ".ctor",
-                                14usize
-                            )
-                        });
-                    __cordl_base_method
-                })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void = unsafe {
-            cordl_method_info.invoke_unchecked(
-                self,
-                (
-                    levelData,
-                    isEndStateQuit,
-                    isEndStateRestart,
-                    isClear,
-                    rank,
-                    modifiedScore,
-                    score,
-                    isFullCombo,
-                    maxCombo,
-                    duration,
-                    goodCuts,
-                    badCuts,
-                    misses,
-                    bombsHit,
-                ),
-            )?
-        };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(
-    feature = "cordl_class_BeatSaber+Analytics+Gameplay+EventSenders+GameAnalyticsBeatmapAttemptEventData"
-)]
-impl AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapAttemptEventData
-{
-    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
-    }
-}
-#[cfg(
-    feature = "cordl_class_BeatSaber+Analytics+Gameplay+EventSenders+GameAnalyticsBeatmapAttemptEventData"
-)]
-impl AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapAttemptEventData
-{
-    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("BeatSaber.Analytics.Gameplay.EventSenders", "GameAnalyticsBeatmapAttemptEventData", feature = "BeatSaber+Analytics+Gameplay+EventSenders+GameAnalyticsBeatmapAttemptEventData")]
+    class GameAnalyticsBeatmapAttemptEventData: __il::Il2CppObject {
+        fields {
+            pub duration: u32,
+            pub isClear: bool,
+            pub score: i64,
+            pub modifiedScore: i64,
+            pub maxCombo: i32,
+            pub rank: i32,
+            pub isFullCombo: bool,
+            pub goodCuts: i32,
+            pub badCuts: i32,
+            pub misses: i32,
+            pub bombsHit: i32,
+            pub isEndStateRestart: bool,
+            pub isEndStateQuit: bool,
+            pub isMissionComplete: bool,
+            pub missionCompletionMask: u32,
+            pub matchID: __il::Gc<__il::Il2CppString>,
+            pub levelData: __il::Gc<crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData>,
+        }
+        methods {
+            ctor fn New(levelData: __il::Gc<crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData>, isEndStateQuit: bool, isEndStateRestart: bool, isClear: bool, rank: i32, modifiedScore: i32, score: i32, isFullCombo: bool, maxCombo: i32, duration: u32, goodCuts: i32, badCuts: i32, misses: i32, bombsHit: i32);
+            inst fn _ctor(levelData: __il::Gc<crate::BeatSaber::Analytics::Gameplay::EventSenders::GameAnalyticsBeatmapLevelData>, isEndStateQuit: bool, isEndStateRestart: bool, isClear: bool, rank: i32, modifiedScore: i32, score: i32, isFullCombo: bool, maxCombo: i32, duration: u32, goodCuts: i32, badCuts: i32, misses: i32, bombsHit: i32) = ".ctor";
+        }
     }
 }

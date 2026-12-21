@@ -1,201 +1,24 @@
+use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SetApplicationVersionText")]
-#[repr(C)]
-#[cfg_attr(feature = "derive_Debug", derive(Debug))]
-pub struct SetApplicationVersionText {
-    __cordl_parent: crate::UnityEngine::MonoBehaviour,
-    pub _versionText: quest_hook::libil2cpp::Gc<crate::TMPro::TextMeshPro>,
-    pub _labelText: quest_hook::libil2cpp::Gc<crate::TMPro::TextMeshPro>,
-    pub _buildIdText: quest_hook::libil2cpp::Gc<crate::TMPro::TextMeshPro>,
-    pub _platformIdText: quest_hook::libil2cpp::Gc<crate::TMPro::TextMeshPro>,
-    pub _footSprite: quest_hook::libil2cpp::Gc<crate::UnityEngine::SpriteRenderer>,
-    pub _rcBuildColor: crate::UnityEngine::Color,
-    pub _nonRCBuildColor: crate::UnityEngine::Color,
-    pub _gameVersionProvider:
-        quest_hook::libil2cpp::Gc<crate::BeatSaber::Init::GameVersionProvider>,
-}
-#[cfg(feature = "cordl_class_SetApplicationVersionText")]
-unsafe impl quest_hook::libil2cpp::Type for crate::GlobalNamespace::SetApplicationVersionText {
-    type Held<'a> = ::std::option::Option<&'a mut Self>;
-    type HeldRaw = *mut Self;
-    const NAMESPACE: &'static str = "";
-    const CLASS_NAME: &'static str = "SetApplicationVersionText";
-    fn class() -> &'static quest_hook::libil2cpp::Il2CppClass {
-        static CLASS: ::std::sync::OnceLock<&'static quest_hook::libil2cpp::Il2CppClass> =
-            ::std::sync::OnceLock::new();
-        CLASS.get_or_init(|| {
-            quest_hook::libil2cpp::Il2CppClass::find("", "SetApplicationVersionText")
-                .unwrap_or_else(|| panic!("Class {}.{} not found", "", "SetApplicationVersionText"))
-        })
-    }
-    fn matches_reference_argument(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        ty.class()
-            .is_assignable_from(<Self as quest_hook::libil2cpp::Type>::class())
-    }
-    fn matches_value_argument(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-    fn matches_reference_parameter(ty: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        <Self as quest_hook::libil2cpp::Type>::class().is_assignable_from(ty.class())
-    }
-    fn matches_value_parameter(_: &quest_hook::libil2cpp::Il2CppType) -> bool {
-        false
-    }
-}
-#[cfg(feature = "SetApplicationVersionText")]
-impl std::ops::Deref for crate::GlobalNamespace::SetApplicationVersionText {
-    type Target = crate::UnityEngine::MonoBehaviour;
-    fn deref(&self) -> &<Self as std::ops::Deref>::Target {
-        unsafe { &self.__cordl_parent }
-    }
-}
-#[cfg(feature = "SetApplicationVersionText")]
-impl std::ops::DerefMut for crate::GlobalNamespace::SetApplicationVersionText {
-    fn deref_mut(&mut self) -> &mut <Self as std::ops::Deref>::Target {
-        unsafe { &mut self.__cordl_parent }
-    }
-}
-#[cfg(feature = "SetApplicationVersionText")]
-impl crate::GlobalNamespace::SetApplicationVersionText {
-    pub fn New() -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Gc<Self>> {
-        let __cordl_object: &mut Self =
-            <Self as quest_hook::libil2cpp::Type>::class().instantiate();
-        let __cordl_ctor = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                <Self as quest_hook::libil2cpp::Type>::class()
-                    .find_method::<(), (), (), 0usize>(".ctor")
-                    .unwrap_or_else(|e| {
-                        panic!(
-                            "no matching constructor found for {}(...) Cause: {e:?}",
-                            <Self as quest_hook::libil2cpp::Type>::class()
-                        )
-                    })
-            })
-        };
-        let _cordl_ctor_ret: () =
-            unsafe { __cordl_ctor.invoke_unchecked(&mut *__cordl_object, ())? };
-        Ok(__cordl_object.into())
-    }
-    pub fn SetText(
-        &mut self,
-        gameVersion: quest_hook::libil2cpp::Gc<crate::BeatSaber::Init::GameVersion>,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD
-                .get_or_init(|| {
-                    let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo = <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<
-                            (quest_hook::libil2cpp::Gc<
-                                crate::BeatSaber::Init::GameVersion,
-                            >),
-                            (),
-                            quest_hook::libil2cpp::Void,
-                            1usize,
-                        >("SetText")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                < Self as quest_hook::libil2cpp::Type > ::class(),
-                                "SetText", 1usize
-                            )
-                        });
-                    __cordl_base_method
-                })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, (gameVersion))? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn Start(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>("Start")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                <Self as quest_hook::libil2cpp::Type>::class(),
-                                "Start",
-                                0usize
-                            )
-                        });
-                __cordl_base_method
-            })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn ToggleVersionColor(
-        &mut self,
-    ) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(
-                            "ToggleVersionColor",
-                        )
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                <Self as quest_hook::libil2cpp::Type>::class(),
-                                "ToggleVersionColor",
-                                0usize
-                            )
-                        });
-                __cordl_base_method
-            })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-    pub fn _ctor(&mut self) -> quest_hook::libil2cpp::Result<quest_hook::libil2cpp::Void> {
-        let cordl_method_info: &'static quest_hook::libil2cpp::MethodInfo = {
-            static METHOD: std::sync::OnceLock<&'static quest_hook::libil2cpp::MethodInfo> =
-                std::sync::OnceLock::new();
-            *METHOD.get_or_init(|| {
-                let __cordl_base_method: &'static quest_hook::libil2cpp::MethodInfo =
-                    <Self as quest_hook::libil2cpp::Type>::class()
-                        .find_method::<(), (), quest_hook::libil2cpp::Void, 0usize>(".ctor")
-                        .unwrap_or_else(|e| {
-                            panic!(
-                                "no matching methods found for non-void {}.{}({}) Cause: {e:?}",
-                                <Self as quest_hook::libil2cpp::Type>::class(),
-                                ".ctor",
-                                0usize
-                            )
-                        });
-                __cordl_base_method
-            })
-        };
-        let __cordl_ret: quest_hook::libil2cpp::Void =
-            unsafe { cordl_method_info.invoke_unchecked(self, ())? };
-        Ok(__cordl_ret.into())
-    }
-}
-#[cfg(feature = "cordl_class_SetApplicationVersionText")]
-impl AsRef<quest_hook::libil2cpp::Il2CppObject>
-    for crate::GlobalNamespace::SetApplicationVersionText
-{
-    fn as_ref(&self) -> &quest_hook::libil2cpp::Il2CppObject {
-        AsRef::<quest_hook::libil2cpp::Il2CppObject>::as_ref(&self.__cordl_parent)
-    }
-}
-#[cfg(feature = "cordl_class_SetApplicationVersionText")]
-impl AsMut<quest_hook::libil2cpp::Il2CppObject>
-    for crate::GlobalNamespace::SetApplicationVersionText
-{
-    fn as_mut(&mut self) -> &mut quest_hook::libil2cpp::Il2CppObject {
-        AsMut::<quest_hook::libil2cpp::Il2CppObject>::as_mut(&mut self.__cordl_parent)
+cordl_type! {
+    #[il2cpp("", "SetApplicationVersionText", feature = "SetApplicationVersionText")]
+    class SetApplicationVersionText: crate::UnityEngine::MonoBehaviour {
+        fields {
+            pub _versionText: __il::Gc<crate::TMPro::TextMeshPro>,
+            pub _labelText: __il::Gc<crate::TMPro::TextMeshPro>,
+            pub _buildIdText: __il::Gc<crate::TMPro::TextMeshPro>,
+            pub _platformIdText: __il::Gc<crate::TMPro::TextMeshPro>,
+            pub _footSprite: __il::Gc<crate::UnityEngine::SpriteRenderer>,
+            pub _rcBuildColor: crate::UnityEngine::Color,
+            pub _nonRCBuildColor: crate::UnityEngine::Color,
+            pub _gameVersionProvider: __il::Gc<crate::BeatSaber::Init::GameVersionProvider>,
+        }
+        methods {
+            ctor fn New();
+            inst fn SetText(gameVersion: __il::Gc<crate::BeatSaber::Init::GameVersion>);
+            inst fn Start();
+            inst fn ToggleVersionColor();
+            inst fn _ctor() = ".ctor";
+        }
     }
 }
