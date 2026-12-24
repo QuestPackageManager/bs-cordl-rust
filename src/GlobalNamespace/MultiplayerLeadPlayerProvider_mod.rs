@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLeadPlayerProvider")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLeadPlayerProvider", feature = "MultiplayerLeadPlayerProvider")]
-    class MultiplayerLeadPlayerProvider: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLeadPlayerProvider: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _timeToGainFirstLead: f32,
             pub _timeToLooseLead: f32,

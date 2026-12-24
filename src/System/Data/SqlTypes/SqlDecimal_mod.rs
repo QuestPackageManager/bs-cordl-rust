@@ -24,7 +24,7 @@ cordl_type! {
             static fn BGetPrecUI4(value: u32) -> u8;
             static fn BGetPrecUI8(dwlVal: u64) -> u8;
             inst fn CalculatePrecision() -> u8;
-            static fn ChFromDigit(uiDigit: u32) -> char;
+            static fn ChFromDigit(uiDigit: u32) -> __il::Il2CppChar;
             static fn CheckValidPrecScale(bPrec: u8, bScale: u8);
             inst fn CompareNm(snumOp: crate::System::Data::SqlTypes::SqlDecimal) -> crate::System::Data::SqlTypes::EComparison;
             inst fn CompareTo_Il2CppObject0(value: __il::Gc<__il::Il2CppObject>) -> i32 = "CompareTo";

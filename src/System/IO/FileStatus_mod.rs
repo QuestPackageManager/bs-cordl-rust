@@ -11,14 +11,14 @@ cordl_type! {
             pub _exists: bool,
         }
         methods {
-            inst fn EnsureStatInitialized(path: crate::System::ReadOnlySpan_1<char>, continueOnError: bool);
-            inst fn GetAttributes(path: crate::System::ReadOnlySpan_1<char>, fileName: crate::System::ReadOnlySpan_1<char>) -> crate::System::IO::FileAttributes;
-            inst fn GetExists(path: crate::System::ReadOnlySpan_1<char>) -> bool;
-            inst fn GetLastWriteTime(path: crate::System::ReadOnlySpan_1<char>, continueOnError: bool) -> crate::System::DateTimeOffset;
-            inst fn GetLength(path: crate::System::ReadOnlySpan_1<char>, continueOnError: bool) -> i64;
+            inst fn EnsureStatInitialized(path: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, continueOnError: bool);
+            inst fn GetAttributes(path: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, fileName: crate::System::ReadOnlySpan_1<__il::Il2CppChar>) -> crate::System::IO::FileAttributes;
+            inst fn GetExists(path: crate::System::ReadOnlySpan_1<__il::Il2CppChar>) -> bool;
+            inst fn GetLastWriteTime(path: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, continueOnError: bool) -> crate::System::DateTimeOffset;
+            inst fn GetLength(path: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, continueOnError: bool) -> i64;
             static fn Initialize(status: __il::ByRefMut<crate::System::IO::FileStatus>, isDirectory: bool);
-            inst fn IsReadOnly(path: crate::System::ReadOnlySpan_1<char>, continueOnError: bool) -> bool;
-            inst fn Refresh(path: crate::System::ReadOnlySpan_1<char>);
+            inst fn IsReadOnly(path: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, continueOnError: bool) -> bool;
+            inst fn Refresh(path: crate::System::ReadOnlySpan_1<__il::Il2CppChar>);
             inst fn UnixTimeToDateTimeOffset(seconds: i64, nanoseconds: i64) -> crate::System::DateTimeOffset;
             inst fn get_InitiallyDirectory() -> bool;
             inst fn set_InitiallyDirectory(value: bool);

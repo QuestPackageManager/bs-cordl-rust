@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MaterialSwapGraphicViewStateTransition")]
 cordl_type! {
     #[il2cpp("", "MaterialSwapGraphicViewStateTransition", feature = "MaterialSwapGraphicViewStateTransition")]
-    class MaterialSwapGraphicViewStateTransition: crate::GlobalNamespace::BaseStateTransition_1<__il::Gc<crate::UnityEngine::UI::Graphic>> {
+    class MaterialSwapGraphicViewStateTransition: crate::GlobalNamespace::BaseStateTransition_1<__il::Gc<crate::UnityEngine::UI::Graphic>>, marker = UnityObject {
         fields {
             pub _transition: __il::Gc<crate::GlobalNamespace::MaterialSwapTransitionSO>,
         }

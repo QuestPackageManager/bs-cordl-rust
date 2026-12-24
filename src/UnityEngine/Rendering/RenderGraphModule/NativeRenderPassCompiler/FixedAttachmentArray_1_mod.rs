@@ -25,7 +25,7 @@ cordl_type! {
             inst fn _ctor_Il2CppArray1(attachments: __il::Gc<__il::Il2CppArray<DataType>>) = ".ctor";
             inst fn _ctor_NativeArray_1_2(attachments: crate::Unity::Collections::NativeArray_1<DataType>) = ".ctor";
             inst fn _ctor_i32_0(numAttachments: i32) = ".ctor";
-            inst fn get_Item(index: i32) -> __il::ByRefMut<DataType>;
+            inst fn get_Item(index: i32) -> DataType as __il::ByRefMut<DataType>;
             inst fn get_size() -> i32;
         }
     }

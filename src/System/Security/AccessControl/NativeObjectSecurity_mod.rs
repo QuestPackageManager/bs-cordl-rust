@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+AccessControl+NativeObjectSecurity")]
 cordl_type! {
     #[il2cpp("System.Security.AccessControl", "NativeObjectSecurity", feature = "System+Security+AccessControl+NativeObjectSecurity")]
-    class NativeObjectSecurity: crate::System::Security::AccessControl::CommonObjectSecurity {
+    class NativeObjectSecurity: crate::System::Security::AccessControl::CommonObjectSecurity, contract = NativeObjectSecurity_Methods {
         fields {
             pub exception_from_error_code: __il::Gc<crate::System::Security::AccessControl::NativeObjectSecurity_ExceptionFromErrorCode>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IGameEnergyCounter")]
 cordl_type! {
     #[il2cpp("", "IGameEnergyCounter", feature = "IGameEnergyCounter")]
-    interface IGameEnergyCounter {
+    interface IGameEnergyCounter, contract = IGameEnergyCounter_Methods {
         methods {
             virtual(0) fn add_didInitEvent(value: __il::Gc<crate::System::Action>);
             virtual(4) fn add_gameEnergyDidChangeEvent(value: __il::Gc<crate::System::Action_1<f32>>);

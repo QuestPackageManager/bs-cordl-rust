@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+EventSystem")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "EventSystem", feature = "UnityEngine+EventSystems+EventSystem")]
-    class EventSystem: crate::UnityEngine::EventSystems::UIBehaviour {
+    class EventSystem: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         fields {
             pub m_SystemInputModules: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::UnityEngine::EventSystems::BaseInputModule>>>,
             pub m_CurrentInputModule: __il::Gc<crate::UnityEngine::EventSystems::BaseInputModule>,

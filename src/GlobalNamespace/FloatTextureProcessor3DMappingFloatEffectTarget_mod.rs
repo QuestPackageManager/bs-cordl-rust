@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FloatTextureProcessor3DMappingFloatEffectTarget")]
 cordl_type! {
     #[il2cpp("", "FloatTextureProcessor3DMappingFloatEffectTarget", feature = "FloatTextureProcessor3DMappingFloatEffectTarget")]
-    class FloatTextureProcessor3DMappingFloatEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget {
+    class FloatTextureProcessor3DMappingFloatEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget, marker = UnityObject {
         fields {
             pub _material: __il::Gc<crate::UnityEngine::Material>,
             pub _useSlave: bool,

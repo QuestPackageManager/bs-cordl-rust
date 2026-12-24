@@ -60,7 +60,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+ComponentModel+TypeConverter+SimplePropertyDescriptor")]
 cordl_type! {
     #[il2cpp("System.ComponentModel", "TypeConverter/SimplePropertyDescriptor", feature = "System+ComponentModel+TypeConverter+SimplePropertyDescriptor")]
-    class TypeConverter_SimplePropertyDescriptor: crate::System::ComponentModel::PropertyDescriptor {
+    class TypeConverter_SimplePropertyDescriptor: crate::System::ComponentModel::PropertyDescriptor, contract = TypeConverter_SimplePropertyDescriptor_Methods {
         fields {
             pub componentType: __il::Gc<crate::System::Type>,
             pub propertyType: __il::Gc<crate::System::Type>,

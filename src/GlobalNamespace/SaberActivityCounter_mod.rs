@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SaberActivityCounter")]
 cordl_type! {
     #[il2cpp("", "SaberActivityCounter", feature = "SaberActivityCounter")]
-    class SaberActivityCounter: crate::UnityEngine::MonoBehaviour {
+    class SaberActivityCounter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _averageWindowDuration: f32,
             pub _valuesPerSecond: f32,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Animation")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Animation", feature = "UnityEngine+Animation")]
-    class Animation: crate::UnityEngine::Behaviour {
+    class Animation: crate::UnityEngine::Behaviour, marker = UnityObject {
         implements {
             crate::System::Collections::IEnumerable,
         }

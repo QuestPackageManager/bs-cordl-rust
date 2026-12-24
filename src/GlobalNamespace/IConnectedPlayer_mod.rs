@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IConnectedPlayer")]
 cordl_type! {
     #[il2cpp("", "IConnectedPlayer", feature = "IConnectedPlayer")]
-    interface IConnectedPlayer {
+    interface IConnectedPlayer, contract = IConnectedPlayer_Methods {
         methods {
             virtual(12) fn HasState(state: __il::Gc<__il::Il2CppString>) -> bool;
             virtual(11) fn get_compatibilityVersion() -> __il::Gc<__il::Il2CppString>;

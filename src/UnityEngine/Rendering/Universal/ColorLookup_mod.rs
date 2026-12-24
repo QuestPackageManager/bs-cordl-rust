@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ColorLookup")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ColorLookup", feature = "UnityEngine+Rendering+Universal+ColorLookup")]
-    class ColorLookup: crate::UnityEngine::Rendering::VolumeComponent {
+    class ColorLookup: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

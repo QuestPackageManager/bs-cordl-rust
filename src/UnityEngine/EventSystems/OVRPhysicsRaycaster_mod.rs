@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+OVRPhysicsRaycaster")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "OVRPhysicsRaycaster", feature = "UnityEngine+EventSystems+OVRPhysicsRaycaster")]
-    class OVRPhysicsRaycaster: crate::UnityEngine::EventSystems::BaseRaycaster {
+    class OVRPhysicsRaycaster: crate::UnityEngine::EventSystems::BaseRaycaster, marker = UnityObject {
         fields {
             pub m_EventMask: crate::UnityEngine::LayerMask,
             pub sortOrder: i32,

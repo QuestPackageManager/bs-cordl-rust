@@ -53,7 +53,7 @@ cordl_type! {
             virtual(71) fn ReadInnerXml() -> __il::Gc<__il::Il2CppString>;
             virtual(66) fn ReadStartElement();
             virtual(64) fn ReadString() -> __il::Gc<__il::Il2CppString>;
-            virtual(63) fn ReadValueChunk(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) -> i32;
+            virtual(63) fn ReadValueChunk(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) -> i32;
             virtual(58) fn ResolveEntity();
             virtual(54) fn Skip();
             inst fn _ctor(reader: __il::Gc<crate::System::Xml::XmlReader>) = ".ctor";
@@ -76,7 +76,7 @@ cordl_type! {
             virtual(9) fn get_NamespaceURI() -> __il::Gc<__il::Il2CppString>;
             virtual(6) fn get_NodeType() -> crate::System::Xml::XmlNodeType;
             virtual(10) fn get_Prefix() -> __il::Gc<__il::Il2CppString>;
-            virtual(16) fn get_QuoteChar() -> char;
+            virtual(16) fn get_QuoteChar() -> __il::Il2CppChar;
             virtual(53) fn get_ReadState() -> crate::System::Xml::ReadState;
             virtual(19) fn get_SchemaInfo() -> __il::Gc<crate::System::Xml::Schema::IXmlSchemaInfo>;
             virtual(5) fn get_Settings() -> __il::Gc<crate::System::Xml::XmlReaderSettings>;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SelectableCellSelectableStateController")]
 cordl_type! {
     #[il2cpp("", "SelectableCellSelectableStateController", feature = "SelectableCellSelectableStateController")]
-    class SelectableCellSelectableStateController: crate::GlobalNamespace::SelectableStateController_1<__il::Gc<crate::HMUI::SelectableCell>> {
+    class SelectableCellSelectableStateController: crate::GlobalNamespace::SelectableStateController_1<__il::Gc<crate::HMUI::SelectableCell>>, marker = UnityObject {
         methods {
             inst fn HandleSelectableCellHighlightDidChange(selectableCell: __il::Gc<crate::HMUI::SelectableCell>, transitionType: crate::HMUI::SelectableCell_TransitionType);
             inst fn HandleSelectableCellInteractableDidChange(interactableCell: __il::Gc<crate::HMUI::Interactable>, interactable: bool);

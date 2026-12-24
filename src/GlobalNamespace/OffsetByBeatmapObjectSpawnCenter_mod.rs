@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OffsetByBeatmapObjectSpawnCenter")]
 cordl_type! {
     #[il2cpp("", "OffsetByBeatmapObjectSpawnCenter", feature = "OffsetByBeatmapObjectSpawnCenter")]
-    class OffsetByBeatmapObjectSpawnCenter: crate::UnityEngine::MonoBehaviour {
+    class OffsetByBeatmapObjectSpawnCenter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _spawnCenter: __il::Gc<crate::GlobalNamespace::BeatmapObjectSpawnCenter>,
         }

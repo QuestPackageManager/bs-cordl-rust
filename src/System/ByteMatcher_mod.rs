@@ -9,7 +9,7 @@ cordl_type! {
         }
         methods {
             inst fn AddMapping(key: crate::System::TermInfoStrings, val: __il::Gc<__il::Il2CppArray<u8>>);
-            inst fn Match(buffer: __il::Gc<__il::Il2CppArray<char>>, offset: i32, length: i32, used: __il::ByRefMut<i32>) -> crate::System::TermInfoStrings;
+            inst fn Match(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, length: i32, used: __il::ByRefMut<i32>) -> crate::System::TermInfoStrings;
             ctor fn New();
             inst fn Sort();
             inst fn StartsWith(c: i32) -> bool;

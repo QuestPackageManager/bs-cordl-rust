@@ -12,7 +12,7 @@ cordl_type! {
             inst fn GetKeyValue(key: __il::ByRefMut<TKey>, value: __il::ByRefMut<TValue>) -> bool;
             inst fn get_Key() -> TKey;
             static fn get_Null() -> crate::Unity::Collections::LowLevel::Unsafe::KeyValue_2<TKey, TValue>;
-            inst fn get_Value() -> __il::ByRefMut<TValue>;
+            inst fn get_Value() -> TValue as __il::ByRefMut<TValue>;
         }
     }
 }

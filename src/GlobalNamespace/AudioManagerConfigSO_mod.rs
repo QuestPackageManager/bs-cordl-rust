@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AudioManagerConfigSO")]
 cordl_type! {
     #[il2cpp("", "AudioManagerConfigSO", feature = "AudioManagerConfigSO")]
-    class AudioManagerConfigSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class AudioManagerConfigSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _audioMixer: __il::Gc<crate::UnityEngine::Audio::AudioMixer>,
             pub _spatializerPluginLatency: f32,

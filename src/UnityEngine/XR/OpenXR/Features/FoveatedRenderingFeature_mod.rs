@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+FoveatedRenderingFeature")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features", "FoveatedRenderingFeature", feature = "UnityEngine+XR+OpenXR+Features+FoveatedRenderingFeature")]
-    class FoveatedRenderingFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, fields_at = 0x69 {
+    class FoveatedRenderingFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, fields_at = 0x69, marker = UnityObject {
         fields {
             pub enableSubsampledLayout: bool,
         }

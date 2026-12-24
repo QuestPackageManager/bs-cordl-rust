@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ServerPlayerListViewController")]
 cordl_type! {
     #[il2cpp("", "ServerPlayerListViewController", feature = "ServerPlayerListViewController")]
-    class ServerPlayerListViewController: crate::HMUI::ViewController {
+    class ServerPlayerListViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _gameServerPlayersTableView: __il::Gc<crate::GlobalNamespace::GameServerPlayersTableView>,
             pub _invitePlayerButton: __il::Gc<crate::UnityEngine::UI::Button>,

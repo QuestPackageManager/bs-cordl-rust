@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SongTimeSyncedVideoPlayer")]
 cordl_type! {
     #[il2cpp("", "SongTimeSyncedVideoPlayer", feature = "SongTimeSyncedVideoPlayer")]
-    class SongTimeSyncedVideoPlayer: crate::GlobalNamespace::LightWithIdMonoBehaviour {
+    class SongTimeSyncedVideoPlayer: crate::GlobalNamespace::LightWithIdMonoBehaviour, marker = UnityObject {
         fields {
             pub _videoPlayer: __il::Gc<crate::UnityEngine::Video::VideoPlayer>,
             pub _materialPropertyBlockController: __il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>,

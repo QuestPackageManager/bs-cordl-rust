@@ -26,7 +26,7 @@ cordl_type! {
         __cordl_parent__UnityEngine_UIElements_IEditableElement_editingEnded_k__BackingField: __il::Gc<crate::System::Action>,
         __cordl_parent_m_TextInputBase: __il::Gc<crate::UnityEngine::UIElements::TextInputBaseField_1_TextInputBase<TValueType>>,
         __cordl_parent_m_UpdateTextFromValue: bool,
-    } {
+    }, contract = TextValueField_1_Methods {
         implements {
             crate::UnityEngine::UIElements::IValueField_1<TValueType>,
         }
@@ -41,7 +41,7 @@ cordl_type! {
         }
         methods {
             inst fn AddLabelDragger<TDraggerType>();
-            virtual(170) fn ApplyInputDeviceDelta(delta: crate::UnityEngine::Vector3, speed: crate::UnityEngine::UIElements::DeltaSpeed, startValue: TValueType);
+            abstract(170) fn ApplyInputDeviceDelta(delta: crate::UnityEngine::Vector3, speed: crate::UnityEngine::UIElements::DeltaSpeed, startValue: TValueType);
             virtual(171) fn CanTryParse(textString: __il::Gc<__il::Il2CppString>) -> bool;
             inst fn EnableLabelDragger(enable: bool);
             virtual(8) fn HandleEventBubbleUp(evt: __il::Gc<crate::UnityEngine::UIElements::EventBase>);
@@ -67,20 +67,20 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+TextValueField_1+TextValueInput")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "TextValueField`1/TextValueInput", feature = "UnityEngine+UIElements+TextValueField_1+TextValueInput")]
-    class TextValueField_1_TextValueInput<TValueType>: crate::UnityEngine::UIElements::TextInputBaseField_1_TextInputBase<TValueType> {
+    class TextValueField_1_TextValueInput<TValueType>: crate::UnityEngine::UIElements::TextInputBaseField_1_TextInputBase<TValueType>, contract = TextValueField_1_TextValueInput_Methods {
         fields {
             pub _formatString_k__BackingField: __il::Gc<__il::Il2CppString>,
         }
         methods {
-            virtual(142) fn AcceptCharacter(c: char) -> bool;
-            virtual(144) fn ApplyInputDeviceDelta(delta: crate::UnityEngine::Vector3, speed: crate::UnityEngine::UIElements::DeltaSpeed, startValue: TValueType);
+            virtual(142) fn AcceptCharacter(c: __il::Il2CppChar) -> bool;
+            abstract(144) fn ApplyInputDeviceDelta(delta: crate::UnityEngine::Vector3, speed: crate::UnityEngine::UIElements::DeltaSpeed, startValue: TValueType);
             ctor fn New();
             inst fn StartDragging();
             inst fn StopDragging();
             virtual(141) fn StringToValue(str: __il::Gc<__il::Il2CppString>) -> TValueType;
-            virtual(145) fn ValueToString(value: TValueType) -> __il::Gc<__il::Il2CppString>;
+            abstract(145) fn ValueToString(value: TValueType) -> __il::Gc<__il::Il2CppString>;
             inst fn _ctor() = ".ctor";
-            virtual(143) fn get_allowedCharacters() -> __il::Gc<__il::Il2CppString>;
+            abstract(143) fn get_allowedCharacters() -> __il::Gc<__il::Il2CppString>;
             inst fn get_formatString() -> __il::Gc<__il::Il2CppString>;
             inst fn get_textValueFieldParent() -> __il::Gc<crate::UnityEngine::UIElements::TextValueField_1<TValueType>>;
             inst fn set_formatString(value: __il::Gc<__il::Il2CppString>);

@@ -13,7 +13,7 @@ cordl_type! {
         methods {
             inst fn Dispose();
             inst fn _ctor(backingAllocator: crate::Unity::Collections::AllocatorManager_AllocatorHandle, isGlobal: bool, globalIndex: i32) = ".ctor";
-            inst fn get_Allocator() -> __il::ByRefMut<T>;
+            inst fn get_Allocator() -> T as __il::ByRefMut<T>;
         }
     }
 }

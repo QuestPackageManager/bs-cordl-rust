@@ -7,7 +7,7 @@ cordl_type! {
             pub _xpathExpr: __il::Gc<__il::Il2CppString>,
             pub _xpathExprIndex: i32,
             pub _kind: crate::MS::Internal::Xml::XPath::XPathScanner_LexKind,
-            pub _currentChar: u16,
+            pub _currentChar: __il::Il2CppChar,
             pub _name: __il::Gc<__il::Il2CppString>,
             pub _prefix: __il::Gc<__il::Il2CppString>,
             pub _stringValue: __il::Gc<__il::Il2CppString>,
@@ -30,7 +30,7 @@ cordl_type! {
             inst fn SkipSpace();
             inst fn _ctor(xpathExpr: __il::Gc<__il::Il2CppString>) = ".ctor";
             inst fn get_CanBeFunction() -> bool;
-            inst fn get_CurrentChar() -> char;
+            inst fn get_CurrentChar() -> __il::Il2CppChar;
             inst fn get_Kind() -> crate::MS::Internal::Xml::XPath::XPathScanner_LexKind;
             inst fn get_Name() -> __il::Gc<__il::Il2CppString>;
             inst fn get_NumberValue() -> f64;

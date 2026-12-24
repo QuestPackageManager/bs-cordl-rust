@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+CallbackEventHandler")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "CallbackEventHandler", feature = "UnityEngine+UIElements+CallbackEventHandler")]
-    class CallbackEventHandler: __il::Il2CppObject {
+    class CallbackEventHandler: __il::Il2CppObject, contract = CallbackEventHandler_Methods {
         implements {
             crate::UnityEngine::UIElements::IEventHandler,
         }
@@ -38,8 +38,8 @@ cordl_type! {
             inst fn RegisterCallback_EventCallback_1_CallbackOptions2<TEventType>(callback: __il::Gc<crate::UnityEngine::UIElements::EventCallback_1<TEventType>>, callbackOptions: crate::UnityEngine::UIElements::CallbackOptions) = "RegisterCallback";
             inst fn RegisterCallback_EventCallback_1_TrickleDown0<TEventType>(callback: __il::Gc<crate::UnityEngine::UIElements::EventCallback_1<TEventType>>, useTrickleDown: crate::UnityEngine::UIElements::TrickleDown) = "RegisterCallback";
             inst fn RegisterCallback_EventCallback_2_TUserArgsType_TrickleDown1<TEventType, TUserArgsType>(callback: __il::Gc<crate::UnityEngine::UIElements::EventCallback_2<TEventType, TUserArgsType>>, userArgs: TUserArgsType, useTrickleDown: crate::UnityEngine::UIElements::TrickleDown) = "RegisterCallback";
-            virtual(6) fn SendEvent_DispatchMode1(e: __il::Gc<crate::UnityEngine::UIElements::EventBase>, dispatchMode: crate::UnityEngine::UIElements::DispatchMode) = "SendEvent";
-            virtual(5) fn SendEvent_EventBase0(e: __il::Gc<crate::UnityEngine::UIElements::EventBase>) = "SendEvent";
+            abstract(6) fn SendEvent_DispatchMode1(e: __il::Gc<crate::UnityEngine::UIElements::EventBase>, dispatchMode: crate::UnityEngine::UIElements::DispatchMode) = "SendEvent";
+            abstract(5) fn SendEvent_EventBase0(e: __il::Gc<crate::UnityEngine::UIElements::EventBase>) = "SendEvent";
             inst fn UnregisterCallback_EventCallback_1_0<TEventType>(callback: __il::Gc<crate::UnityEngine::UIElements::EventCallback_1<TEventType>>, useTrickleDown: crate::UnityEngine::UIElements::TrickleDown) = "UnregisterCallback";
             inst fn UnregisterCallback_EventCallback_2_1<TEventType, TUserArgsType>(callback: __il::Gc<crate::UnityEngine::UIElements::EventCallback_2<TEventType, TUserArgsType>>, useTrickleDown: crate::UnityEngine::UIElements::TrickleDown) = "UnregisterCallback";
             inst fn _ctor() = ".ctor";

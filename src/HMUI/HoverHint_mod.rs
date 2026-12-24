@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+HoverHint")]
 cordl_type! {
     #[il2cpp("HMUI", "HoverHint", feature = "HMUI+HoverHint")]
-    class HoverHint: crate::UnityEngine::MonoBehaviour {
+    class HoverHint: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerEnterHandler,

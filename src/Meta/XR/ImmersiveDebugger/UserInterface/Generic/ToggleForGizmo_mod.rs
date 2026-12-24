@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+ToggleForGizmo")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "ToggleForGizmo", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+ToggleForGizmo")]
-    class ToggleForGizmo: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Toggle {
+    class ToggleForGizmo: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Toggle, marker = UnityObject {
         fields {
             pub _hook: __il::Gc<crate::Meta::XR::ImmersiveDebugger::Manager::GizmoHook>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+PointerHandler")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "PointerHandler", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+PointerHandler")]
-    class PointerHandler: crate::UnityEngine::EventSystems::UIBehaviour {
+    class PointerHandler: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerClickHandler,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRMixedRealityCaptureSettings")]
 cordl_type! {
     #[il2cpp("", "OVRMixedRealityCaptureSettings", feature = "OVRMixedRealityCaptureSettings")]
-    class OVRMixedRealityCaptureSettings: crate::UnityEngine::ScriptableObject {
+    class OVRMixedRealityCaptureSettings: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         implements {
             crate::GlobalNamespace::OVRMixedRealityCaptureConfiguration,
         }

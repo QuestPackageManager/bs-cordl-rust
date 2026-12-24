@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+BaseInputModule")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "BaseInputModule", feature = "UnityEngine+EventSystems+BaseInputModule")]
-    class BaseInputModule: crate::UnityEngine::EventSystems::UIBehaviour {
+    class BaseInputModule: crate::UnityEngine::EventSystems::UIBehaviour, contract = BaseInputModule_Methods, marker = UnityObject {
         fields {
             pub m_RaycastResultCache: __il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::EventSystems::RaycastResult>>,
             pub m_SendPointerHoverToParent: bool,
@@ -30,7 +30,7 @@ cordl_type! {
             ctor fn New();
             virtual(7) fn OnDisable();
             virtual(5) fn OnEnable();
-            virtual(17) fn Process();
+            abstract(17) fn Process();
             virtual(21) fn ShouldActivateModule() -> bool;
             virtual(24) fn UpdateModule();
             inst fn _ctor() = ".ctor";

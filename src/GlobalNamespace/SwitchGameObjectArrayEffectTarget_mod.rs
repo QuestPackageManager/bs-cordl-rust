@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SwitchGameObjectArrayEffectTarget")]
 cordl_type! {
     #[il2cpp("", "SwitchGameObjectArrayEffectTarget", feature = "SwitchGameObjectArrayEffectTarget")]
-    class SwitchGameObjectArrayEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget {
+    class SwitchGameObjectArrayEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget, marker = UnityObject {
         fields {
             pub gameObjects: __il::Gc<__il::Il2CppArray<crate::GlobalNamespace::SwitchGameObjectArrayEffectTarget_GameObjectActivation>>,
         }

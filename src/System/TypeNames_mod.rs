@@ -12,7 +12,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+TypeNames+ATypeName")]
 cordl_type! {
     #[il2cpp("System", "TypeNames/ATypeName", feature = "System+TypeNames+ATypeName")]
-    class TypeNames_ATypeName: __il::Il2CppObject {
+    class TypeNames_ATypeName: __il::Il2CppObject, contract = TypeNames_ATypeName_Methods {
         implements {
             crate::System::IEquatable_1<__il::Gc<crate::System::TypeName>>,
             crate::System::TypeName,
@@ -23,7 +23,7 @@ cordl_type! {
             virtual(2) fn GetHashCode() -> i32;
             ctor fn New();
             inst fn _ctor() = ".ctor";
-            virtual(6) fn get_DisplayName() -> __il::Gc<__il::Il2CppString>;
+            abstract(6) fn get_DisplayName() -> __il::Gc<__il::Il2CppString>;
         }
     }
 }

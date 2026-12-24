@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DebugSettingsViewController")]
 cordl_type! {
     #[il2cpp("", "DebugSettingsViewController", feature = "DebugSettingsViewController")]
-    class DebugSettingsViewController: crate::HMUI::ViewController {
+    class DebugSettingsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _fpsCounter: __il::Gc<crate::UnityEngine::UI::Toggle>,
             pub _fpsRecorder: __il::Gc<crate::UnityEngine::UI::Toggle>,

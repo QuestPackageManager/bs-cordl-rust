@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+ToggleWithLabel")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "ToggleWithLabel", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+ToggleWithLabel")]
-    class ToggleWithLabel: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ButtonWithLabel {
+    class ToggleWithLabel: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ButtonWithLabel, marker = UnityObject {
         fields {
             pub _state: bool,
             pub _StateChanged_k__BackingField: __il::Gc<crate::System::Action_1<bool>>,

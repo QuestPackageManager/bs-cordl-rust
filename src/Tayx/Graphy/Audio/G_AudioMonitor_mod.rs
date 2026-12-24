@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tayx+Graphy+Audio+G_AudioMonitor")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy.Audio", "G_AudioMonitor", feature = "Tayx+Graphy+Audio+G_AudioMonitor")]
-    class G_AudioMonitor: crate::UnityEngine::MonoBehaviour {
+    class G_AudioMonitor: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_graphyManager: __il::Gc<crate::Tayx::Graphy::GraphyManager>,
             pub m_audioListener: __il::Gc<crate::UnityEngine::AudioListener>,

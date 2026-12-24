@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SongProfilingController")]
 cordl_type! {
     #[il2cpp("", "SongProfilingController", feature = "SongProfilingController")]
-    class SongProfilingController: crate::UnityEngine::MonoBehaviour {
+    class SongProfilingController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _sceneSetupData: __il::Gc<crate::GlobalNamespace::GameplayCoreSceneSetupData>,
             pub _fps: __il::Gc<__il::Il2CppArray<i32>>,

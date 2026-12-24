@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomPrePassBackgroundNonLightRenderer")]
 cordl_type! {
     #[il2cpp("", "BloomPrePassBackgroundNonLightRenderer", feature = "BloomPrePassBackgroundNonLightRenderer")]
-    class BloomPrePassBackgroundNonLightRenderer: crate::GlobalNamespace::BloomPrePassBackgroundNonLightRendererCore {
+    class BloomPrePassBackgroundNonLightRenderer: crate::GlobalNamespace::BloomPrePassBackgroundNonLightRendererCore, marker = UnityObject {
         fields {
             pub _renderer: __il::Gc<crate::UnityEngine::Renderer>,
             pub _meshFilter: __il::Gc<crate::UnityEngine::MeshFilter>,

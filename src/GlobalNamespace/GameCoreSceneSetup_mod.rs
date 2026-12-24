@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameCoreSceneSetup")]
 cordl_type! {
     #[il2cpp("", "GameCoreSceneSetup", feature = "GameCoreSceneSetup")]
-    class GameCoreSceneSetup: crate::Zenject::MonoInstaller {
+    class GameCoreSceneSetup: crate::Zenject::MonoInstaller, marker = UnityObject {
         fields {
             pub _screenCaptureAfterDelayPrefab: __il::Gc<crate::GlobalNamespace::ScreenCaptureAfterDelay>,
             pub _bloomFog: __il::Gc<crate::GlobalNamespace::BloomFogSO>,

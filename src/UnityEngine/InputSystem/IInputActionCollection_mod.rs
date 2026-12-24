@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+IInputActionCollection")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "IInputActionCollection", feature = "UnityEngine+InputSystem+IInputActionCollection")]
-    interface IInputActionCollection {
+    interface IInputActionCollection, contract = IInputActionCollection_Methods {
         implements {
             crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::UnityEngine::InputSystem::InputAction>>,
             crate::System::Collections::IEnumerable,

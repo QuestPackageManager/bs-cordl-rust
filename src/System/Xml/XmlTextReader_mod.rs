@@ -63,7 +63,7 @@ cordl_type! {
             virtual(6) fn get_NodeType() -> crate::System::Xml::XmlNodeType;
             inst fn get_Normalization() -> bool;
             virtual(10) fn get_Prefix() -> __il::Gc<__il::Il2CppString>;
-            virtual(16) fn get_QuoteChar() -> char;
+            virtual(16) fn get_QuoteChar() -> __il::Il2CppChar;
             virtual(53) fn get_ReadState() -> crate::System::Xml::ReadState;
             virtual(11) fn get_Value() -> __il::Gc<__il::Il2CppString>;
             inst fn get_WhitespaceHandling() -> crate::System::Xml::WhitespaceHandling;

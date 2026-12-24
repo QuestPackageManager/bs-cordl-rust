@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnvironmentColorManager")]
 cordl_type! {
     #[il2cpp("", "EnvironmentColorManager", feature = "EnvironmentColorManager")]
-    class EnvironmentColorManager: crate::UnityEngine::MonoBehaviour {
+    class EnvironmentColorManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IEnvironmentColorProvider,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSceneVolume")]
 cordl_type! {
     #[il2cpp("", "OVRSceneVolume", feature = "OVRSceneVolume")]
-    class OVRSceneVolume: crate::UnityEngine::MonoBehaviour {
+    class OVRSceneVolume: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IOVRSceneComponent,
         }

@@ -8,7 +8,7 @@ cordl_type! {
             pub extraPubKeys: __il::Gc<crate::System::Collections::IList>,
         }
         methods {
-            static fn CopyWithNewPassword(ring: __il::Gc<crate::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKeyRing>, oldPassPhrase: __il::Gc<__il::Il2CppArray<char>>, newPassPhrase: __il::Gc<__il::Il2CppArray<char>>, newEncAlgorithm: crate::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag, _cordl_rand: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>) -> __il::Gc<crate::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKeyRing>;
+            static fn CopyWithNewPassword(ring: __il::Gc<crate::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKeyRing>, oldPassPhrase: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, newPassPhrase: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, newEncAlgorithm: crate::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag, _cordl_rand: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>) -> __il::Gc<crate::Org::BouncyCastle::Bcpg::OpenPgp::PgpSecretKeyRing>;
             inst fn Encode(outStr: __il::Gc<crate::System::IO::Stream>);
             inst fn GetEncoded() -> __il::Gc<__il::Il2CppArray<u8>>;
             inst fn GetExtraPublicKeys() -> __il::Gc<crate::System::Collections::IEnumerable>;

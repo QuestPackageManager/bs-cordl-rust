@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BoxCuttableBySaber")]
 cordl_type! {
     #[il2cpp("", "BoxCuttableBySaber", feature = "BoxCuttableBySaber")]
-    class BoxCuttableBySaber: crate::GlobalNamespace::CuttableBySaber {
+    class BoxCuttableBySaber: crate::GlobalNamespace::CuttableBySaber, marker = UnityObject {
         fields {
             pub _collider: __il::Gc<crate::UnityEngine::BoxCollider>,
             pub _canBeCut: bool,

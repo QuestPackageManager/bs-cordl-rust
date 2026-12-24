@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FPSCounter")]
 cordl_type! {
     #[il2cpp("", "FPSCounter", feature = "FPSCounter")]
-    class FPSCounter: crate::UnityEngine::MonoBehaviour {
+    class FPSCounter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _currentFPS_k__BackingField: i32,
             pub _lowestFPS_k__BackingField: i32,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+ProBuilderMesh")]
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "ProBuilderMesh", feature = "UnityEngine+ProBuilder+ProBuilderMesh")]
-    class ProBuilderMesh: crate::UnityEngine::MonoBehaviour {
+    class ProBuilderMesh: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_MeshFormatVersion: i32,
             pub m_Faces: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::ProBuilder::Face>>>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BaseUxmlFactory_2")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BaseUxmlFactory`2", feature = "UnityEngine+UIElements+BaseUxmlFactory_2")]
-    class BaseUxmlFactory_2<TCreatedType, TTraits>: __il::Il2CppObject {
+    class BaseUxmlFactory_2<TCreatedType, TTraits>: __il::Il2CppObject, contract = BaseUxmlFactory_2_Methods {
         fields {
             pub m_Traits: TTraits,
         }

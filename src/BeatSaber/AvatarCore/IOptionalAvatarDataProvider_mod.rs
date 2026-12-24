@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+AvatarCore+IOptionalAvatarDataProvider")]
 cordl_type! {
     #[il2cpp("BeatSaber.AvatarCore", "IOptionalAvatarDataProvider", feature = "BeatSaber+AvatarCore+IOptionalAvatarDataProvider")]
-    interface IOptionalAvatarDataProvider {
+    interface IOptionalAvatarDataProvider, contract = IOptionalAvatarDataProvider_Methods {
         methods {
             virtual(4) fn SetDisplayContext(avatarDisplayContext: crate::BeatSaber::AvatarCore::AvatarDisplayContext);
             virtual(2) fn add_dataDidChangeEvent(value: __il::Gc<crate::System::Action_1<crate::BeatSaber::AvatarCore::OptionalAvatarData>>);

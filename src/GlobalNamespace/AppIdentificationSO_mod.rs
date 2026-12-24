@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AppIdentificationSO")]
 cordl_type! {
     #[il2cpp("", "AppIdentificationSO", feature = "AppIdentificationSO")]
-    class AppIdentificationSO: crate::UnityEngine::ScriptableObject {
+    class AppIdentificationSO: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IAppIdentification,
         }

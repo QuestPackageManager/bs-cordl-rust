@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+UxmlAsset")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "UxmlAsset", feature = "UnityEngine+UIElements+UxmlAsset")]
-    class UxmlAsset: __il::Il2CppObject {
+    class UxmlAsset: __il::Il2CppObject, contract = UxmlAsset_Methods {
         implements {
             crate::UnityEngine::UIElements::IUxmlAttributes,
         }
@@ -20,7 +20,7 @@ cordl_type! {
             NullNodeType: &'static str = "null";
         }
         methods {
-            virtual(7) fn Accepts(asset: __il::Gc<crate::UnityEngine::UIElements::UxmlAsset>, errorMessage: __il::ByRefMut<__il::Gc<__il::Il2CppString>>) -> bool;
+            abstract(7) fn Accepts(asset: __il::Gc<crate::UnityEngine::UIElements::UxmlAsset>, errorMessage: __il::ByRefMut<__il::Gc<__il::Il2CppString>>) -> bool;
             inst fn Add(asset: __il::Gc<crate::UnityEngine::UIElements::UxmlAsset>);
             inst fn GetChildrenUxmlObjectAssets(children: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::UnityEngine::UIElements::UxmlObjectAsset>>>);
             inst fn GetField(fieldName: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::UnityEngine::UIElements::UxmlObjectAsset>;

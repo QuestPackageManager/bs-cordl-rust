@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+DebugInspector")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger", "DebugInspector", feature = "Meta+XR+ImmersiveDebugger+DebugInspector")]
-    class DebugInspector: crate::UnityEngine::MonoBehaviour {
+    class DebugInspector: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _category: __il::Gc<__il::Il2CppString>,
             pub registry: __il::Gc<crate::Meta::XR::ImmersiveDebugger::DebugInspector_InspectionRegistry>,

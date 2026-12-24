@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CommandBufferGrabPass")]
 cordl_type! {
     #[il2cpp("", "CommandBufferGrabPass", feature = "CommandBufferGrabPass")]
-    class CommandBufferGrabPass: crate::GlobalNamespace::CommandBufferGOCore {
+    class CommandBufferGrabPass: crate::GlobalNamespace::CommandBufferGOCore, marker = UnityObject {
         fields {
             pub _textureName: __il::Gc<__il::Il2CppString>,
             pub _cameraEvent: crate::UnityEngine::Rendering::CameraEvent,

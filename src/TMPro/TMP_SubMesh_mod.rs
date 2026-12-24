@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TMPro+TMP_SubMesh")]
 cordl_type! {
     #[il2cpp("TMPro", "TMP_SubMesh", feature = "TMPro+TMP_SubMesh")]
-    class TMP_SubMesh: crate::UnityEngine::MonoBehaviour {
+    class TMP_SubMesh: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_fontAsset: __il::Gc<crate::TMPro::TMP_FontAsset>,
             pub m_spriteAsset: __il::Gc<crate::TMPro::TMP_SpriteAsset>,

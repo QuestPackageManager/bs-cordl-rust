@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+IMember")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface", "IMember", feature = "Meta+XR+ImmersiveDebugger+UserInterface+IMember")]
-    interface IMember {
+    interface IMember, contract = IMember_Methods {
         methods {
             virtual(2) fn GetAction() -> __il::Gc<crate::Meta::XR::ImmersiveDebugger::Manager::ActionHook>;
             virtual(0) fn GetGizmo() -> __il::Gc<crate::Meta::XR::ImmersiveDebugger::Manager::GizmoHook>;

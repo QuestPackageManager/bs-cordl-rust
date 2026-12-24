@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StepValuePicker")]
 cordl_type! {
     #[il2cpp("", "StepValuePicker", feature = "StepValuePicker")]
-    class StepValuePicker: crate::UnityEngine::MonoBehaviour {
+    class StepValuePicker: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _decButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _incButton: __il::Gc<crate::UnityEngine::UI::Button>,

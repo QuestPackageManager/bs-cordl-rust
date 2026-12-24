@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Engines+SerpentEngineBase")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Engines", "SerpentEngineBase", feature = "Org+BouncyCastle+Crypto+Engines+SerpentEngineBase")]
-    class SerpentEngineBase: __il::Il2CppObject {
+    class SerpentEngineBase: __il::Il2CppObject, contract = SerpentEngineBase_Methods {
         implements {
             crate::Org::BouncyCastle::Crypto::IBlockCipher,
         }
@@ -19,8 +19,8 @@ cordl_type! {
             ROUNDS: i32 = 32i32;
         }
         methods {
-            virtual(17) fn DecryptBlock(input: __il::Gc<__il::Il2CppArray<u8>>, inOff: i32, output: __il::Gc<__il::Il2CppArray<u8>>, outOff: i32);
-            virtual(16) fn EncryptBlock(input: __il::Gc<__il::Il2CppArray<u8>>, inOff: i32, output: __il::Gc<__il::Il2CppArray<u8>>, outOff: i32);
+            abstract(17) fn DecryptBlock(input: __il::Gc<__il::Il2CppArray<u8>>, inOff: i32, output: __il::Gc<__il::Il2CppArray<u8>>, outOff: i32);
+            abstract(16) fn EncryptBlock(input: __il::Gc<__il::Il2CppArray<u8>>, inOff: i32, output: __il::Gc<__il::Il2CppArray<u8>>, outOff: i32);
             virtual(13) fn GetBlockSize() -> i32;
             inst fn Ib0(a: i32, b: i32, c: i32, d: i32);
             inst fn Ib1(a: i32, b: i32, c: i32, d: i32);
@@ -33,7 +33,7 @@ cordl_type! {
             virtual(10) fn Init(encrypting: bool, parameters: __il::Gc<crate::Org::BouncyCastle::Crypto::ICipherParameters>);
             inst fn InverseLT();
             inst fn LT();
-            virtual(15) fn MakeWorkingKey(key: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<i32>>;
+            abstract(15) fn MakeWorkingKey(key: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<i32>>;
             ctor fn New();
             inst fn ProcessBlock(input: __il::Gc<__il::Il2CppArray<u8>>, inOff: i32, output: __il::Gc<__il::Il2CppArray<u8>>, outOff: i32) -> i32;
             virtual(14) fn Reset();

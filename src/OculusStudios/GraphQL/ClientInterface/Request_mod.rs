@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+GraphQL+ClientInterface+Request")]
 cordl_type! {
     #[il2cpp("OculusStudios.GraphQL.ClientInterface", "Request", feature = "OculusStudios+GraphQL+ClientInterface+Request")]
-    class Request: __il::Il2CppObject {
+    class Request: __il::Il2CppObject, contract = Request_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -19,19 +19,19 @@ cordl_type! {
         }
         methods {
             inst fn Cancel();
-            virtual(10) fn GetCodeGenInfo() -> __il::Gc<crate::OculusStudios::GraphQL::ClientInterface::IGraphQLOperation>;
+            abstract(10) fn GetCodeGenInfo() -> __il::Gc<crate::OculusStudios::GraphQL::ClientInterface::IGraphQLOperation>;
             virtual(6) fn GetFailureHandlingMethod() -> crate::OculusStudios::GraphQL::ClientInterface::FailureHandlingMethod;
             virtual(7) fn GetLastException() -> __il::Gc<crate::System::Exception>;
             virtual(5) fn GetTimeoutMs() -> i32;
             ctor fn New(forceRequestWhenOffline: bool, requestType: crate::OculusStudios::GraphQL::ClientInterface::RequestType);
             inst fn OnRequestStateChanged(requestState: crate::OculusStudios::GraphQL::ClientInterface::RequestState);
-            virtual(8) fn PerformRequest();
+            abstract(8) fn PerformRequest();
             inst fn RegisterException(e: __il::Gc<crate::System::Exception>);
             inst fn RegisterRawResponseData(json: __il::Gc<__il::Il2CppString>);
             inst fn ResetStateForUserInitiatedRetry();
             inst fn SetRequestId(newRequestId: i64);
             inst fn SetRequestState(requestState: crate::OculusStudios::GraphQL::ClientInterface::RequestState);
-            virtual(9) fn SupportsClientMutationId() -> bool;
+            abstract(9) fn SupportsClientMutationId() -> bool;
             inst fn System_IDisposable_Dispose() = "System.IDisposable.Dispose";
             inst fn _ctor(forceRequestWhenOffline: bool, requestType: crate::OculusStudios::GraphQL::ClientInterface::RequestType) = ".ctor";
             inst fn add_onRequestStateUpdated(value: __il::Gc<crate::System::Action_2<__il::Gc<crate::OculusStudios::GraphQL::ClientInterface::Request>, crate::OculusStudios::GraphQL::ClientInterface::RequestState>>);

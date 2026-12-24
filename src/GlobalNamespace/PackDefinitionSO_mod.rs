@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PackDefinitionSO")]
 cordl_type! {
     #[il2cpp("", "PackDefinitionSO", feature = "PackDefinitionSO")]
-    class PackDefinitionSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class PackDefinitionSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _beatmapLevelPack: __il::Gc<crate::GlobalNamespace::BeatmapLevelPackSO>,
             pub _allowUnsortedLevels: bool,

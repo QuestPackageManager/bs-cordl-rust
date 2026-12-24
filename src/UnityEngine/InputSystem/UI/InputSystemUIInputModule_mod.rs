@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+UI+InputSystemUIInputModule")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.UI", "InputSystemUIInputModule", feature = "UnityEngine+InputSystem+UI+InputSystemUIInputModule")]
-    class InputSystemUIInputModule: crate::UnityEngine::EventSystems::BaseInputModule {
+    class InputSystemUIInputModule: crate::UnityEngine::EventSystems::BaseInputModule, marker = UnityObject {
         fields {
             pub m_MoveRepeatDelay: f32,
             pub m_MoveRepeatRate: f32,
@@ -69,7 +69,7 @@ cordl_type! {
             inst fn GetDisplayIndexFor(control: __il::Gc<crate::UnityEngine::InputSystem::InputControl>) -> i32;
             inst fn GetLastRaycastResult(pointerOrTouchId: i32) -> crate::UnityEngine::EventSystems::RaycastResult;
             virtual(28) fn GetNavigationEventDeviceType(eventData: __il::Gc<crate::UnityEngine::EventSystems::BaseEventData>) -> crate::UnityEngine::EventSystems::NavigationDeviceType;
-            inst fn GetPointerStateForIndex(index: i32) -> __il::ByRefMut<crate::UnityEngine::InputSystem::UI::PointerModel>;
+            inst fn GetPointerStateForIndex(index: i32) -> crate::UnityEngine::InputSystem::UI::PointerModel as __il::ByRefMut<crate::UnityEngine::InputSystem::UI::PointerModel>;
             inst fn GetPointerStateIndexFor_ByRefMut1(context: __il::ByRefMut<crate::UnityEngine::InputSystem::InputAction_CallbackContext>) -> i32 = "GetPointerStateIndexFor";
             inst fn GetPointerStateIndexFor_InputControl__cordl_bool2(control: __il::Gc<crate::UnityEngine::InputSystem::InputControl>, createIfNotExists: bool) -> i32 = "GetPointerStateIndexFor";
             inst fn GetPointerStateIndexFor_i32_0(pointerOrTouchId: i32) -> i32 = "GetPointerStateIndexFor";

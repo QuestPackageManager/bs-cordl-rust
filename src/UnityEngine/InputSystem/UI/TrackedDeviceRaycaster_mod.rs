@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+UI+TrackedDeviceRaycaster")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.UI", "TrackedDeviceRaycaster", feature = "UnityEngine+InputSystem+UI+TrackedDeviceRaycaster")]
-    class TrackedDeviceRaycaster: crate::UnityEngine::EventSystems::BaseRaycaster {
+    class TrackedDeviceRaycaster: crate::UnityEngine::EventSystems::BaseRaycaster, marker = UnityObject {
         fields {
             pub m_RaycastResultsCache: __il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::InputSystem::UI::TrackedDeviceRaycaster_RaycastHitData>>,
             pub m_IgnoreReversedGraphics: bool,

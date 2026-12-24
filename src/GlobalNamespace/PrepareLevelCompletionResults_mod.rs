@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PrepareLevelCompletionResults")]
 cordl_type! {
     #[il2cpp("", "PrepareLevelCompletionResults", feature = "PrepareLevelCompletionResults")]
-    class PrepareLevelCompletionResults: crate::UnityEngine::MonoBehaviour {
+    class PrepareLevelCompletionResults: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _gameplayModifiersModelSO: __il::Gc<crate::GlobalNamespace::GameplayModifiersModelSO>,
             pub _saberActivityCounter: __il::Gc<crate::GlobalNamespace::SaberActivityCounter>,

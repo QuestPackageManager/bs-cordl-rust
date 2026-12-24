@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FormattedFloatListSettingsController")]
 cordl_type! {
     #[il2cpp("", "FormattedFloatListSettingsController", feature = "FormattedFloatListSettingsController")]
-    class FormattedFloatListSettingsController: crate::GlobalNamespace::ListSettingsController {
+    class FormattedFloatListSettingsController: crate::GlobalNamespace::ListSettingsController, marker = UnityObject {
         fields {
             pub _values: __il::Gc<__il::Il2CppArray<f32>>,
             pub _formattingString: __il::Gc<__il::Il2CppString>,

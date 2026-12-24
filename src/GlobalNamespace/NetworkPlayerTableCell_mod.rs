@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NetworkPlayerTableCell")]
 cordl_type! {
     #[il2cpp("", "NetworkPlayerTableCell", feature = "NetworkPlayerTableCell")]
-    class NetworkPlayerTableCell: crate::HMUI::TableCell {
+    class NetworkPlayerTableCell: crate::HMUI::TableCell, marker = UnityObject {
         fields {
             pub _playerNameText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _separator: __il::Gc<crate::UnityEngine::GameObject>,

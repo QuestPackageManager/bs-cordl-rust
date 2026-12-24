@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RecordingToolConfigViewController")]
 cordl_type! {
     #[il2cpp("", "RecordingToolConfigViewController", feature = "RecordingToolConfigViewController")]
-    class RecordingToolConfigViewController: crate::HMUI::ViewController {
+    class RecordingToolConfigViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _textPageScrollView: __il::Gc<crate::HMUI::TextPageScrollView>,
             pub _recordingToolManager: __il::Gc<crate::GlobalNamespace::RecordingToolManager>,

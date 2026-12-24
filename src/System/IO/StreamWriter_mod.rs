@@ -8,7 +8,7 @@ cordl_type! {
             pub _encoding: __il::Gc<crate::System::Text::Encoding>,
             pub _encoder: __il::Gc<crate::System::Text::Encoder>,
             pub _byteBuffer: __il::Gc<__il::Il2CppArray<u8>>,
-            pub _charBuffer: __il::Gc<__il::Il2CppArray<char>>,
+            pub _charBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub _charPos: i32,
             pub _charLen: i32,
             pub _autoFlush: bool,
@@ -24,8 +24,8 @@ cordl_type! {
             virtual(11) fn DisposeAsync() -> crate::System::Threading::Tasks::ValueTask;
             inst fn DisposeAsyncCore() -> crate::System::Threading::Tasks::ValueTask;
             virtual(29) fn FlushAsync() -> __il::Gc<crate::System::Threading::Tasks::Task>;
-            static fn FlushAsyncInternal_StreamWriter__cordl_bool_Il2CppArray_i32__cordl_bool_Encoding_Encoder_Il2CppArray_Stream_CancellationToken1(_this: __il::Gc<crate::System::IO::StreamWriter>, flushStream: bool, flushEncoder: bool, charBuffer: __il::Gc<__il::Il2CppArray<char>>, charPos: i32, haveWrittenPreamble: bool, encoding: __il::Gc<crate::System::Text::Encoding>, encoder: __il::Gc<crate::System::Text::Encoder>, byteBuffer: __il::Gc<__il::Il2CppArray<u8>>, stream: __il::Gc<crate::System::IO::Stream>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "FlushAsyncInternal";
-            inst fn FlushAsyncInternal__cordl_bool_Il2CppArray_i32_CancellationToken0(flushStream: bool, flushEncoder: bool, sCharBuffer: __il::Gc<__il::Il2CppArray<char>>, sCharPos: i32, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "FlushAsyncInternal";
+            static fn FlushAsyncInternal_StreamWriter__cordl_bool_Il2CppArray_i32__cordl_bool_Encoding_Encoder_Il2CppArray_Stream_CancellationToken1(_this: __il::Gc<crate::System::IO::StreamWriter>, flushStream: bool, flushEncoder: bool, charBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, charPos: i32, haveWrittenPreamble: bool, encoding: __il::Gc<crate::System::Text::Encoding>, encoder: __il::Gc<crate::System::Text::Encoder>, byteBuffer: __il::Gc<__il::Il2CppArray<u8>>, stream: __il::Gc<crate::System::IO::Stream>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "FlushAsyncInternal";
+            inst fn FlushAsyncInternal__cordl_bool_Il2CppArray_i32_CancellationToken0(flushStream: bool, flushEncoder: bool, sCharBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, sCharPos: i32, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "FlushAsyncInternal";
             virtual(12) fn Flush_0() = "Flush";
             inst fn Flush__cordl_bool__cordl_bool1(flushStream: bool, flushEncoder: bool) = "Flush";
             inst fn Init(streamArg: __il::Gc<crate::System::IO::Stream>, encodingArg: __il::Gc<crate::System::Text::Encoding>, bufferSize: i32, shouldLeaveOpen: bool);
@@ -39,18 +39,18 @@ cordl_type! {
             ctor fn New_Stream_Encoding_i32_3(stream: __il::Gc<crate::System::IO::Stream>, encoding: __il::Gc<crate::System::Text::Encoding>, bufferSize: i32);
             ctor fn New_Stream_Encoding_i32__cordl_bool4(stream: __il::Gc<crate::System::IO::Stream>, encoding: __il::Gc<crate::System::Text::Encoding>, bufferSize: i32, leaveOpen: bool);
             static fn ThrowAsyncIOInProgress();
-            static fn WriteAsyncInternal_Il2CppString1(_this: __il::Gc<crate::System::IO::StreamWriter>, value: __il::Gc<__il::Il2CppString>, charBuffer: __il::Gc<__il::Il2CppArray<char>>, charPos: i32, charLen: i32, coreNewLine: __il::Gc<__il::Il2CppArray<char>>, autoFlush: bool, appendNewLine: bool) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteAsyncInternal";
-            static fn WriteAsyncInternal_ReadOnlyMemory_1_CancellationToken2(_this: __il::Gc<crate::System::IO::StreamWriter>, source: crate::System::ReadOnlyMemory_1<char>, charBuffer: __il::Gc<__il::Il2CppArray<char>>, charPos: i32, charLen: i32, coreNewLine: __il::Gc<__il::Il2CppArray<char>>, autoFlush: bool, appendNewLine: bool, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteAsyncInternal";
-            static fn WriteAsyncInternal__cordl_char0(_this: __il::Gc<crate::System::IO::StreamWriter>, value: char, charBuffer: __il::Gc<__il::Il2CppArray<char>>, charPos: i32, charLen: i32, coreNewLine: __il::Gc<__il::Il2CppArray<char>>, autoFlush: bool, appendNewLine: bool) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteAsyncInternal";
-            virtual(28) fn WriteAsync_Il2CppArray_i32_i32_2(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteAsync";
+            static fn WriteAsyncInternal_Il2CppChar0(_this: __il::Gc<crate::System::IO::StreamWriter>, value: __il::Il2CppChar, charBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, charPos: i32, charLen: i32, coreNewLine: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, autoFlush: bool, appendNewLine: bool) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteAsyncInternal";
+            static fn WriteAsyncInternal_Il2CppString1(_this: __il::Gc<crate::System::IO::StreamWriter>, value: __il::Gc<__il::Il2CppString>, charBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, charPos: i32, charLen: i32, coreNewLine: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, autoFlush: bool, appendNewLine: bool) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteAsyncInternal";
+            static fn WriteAsyncInternal_ReadOnlyMemory_1_CancellationToken2(_this: __il::Gc<crate::System::IO::StreamWriter>, source: crate::System::ReadOnlyMemory_1<__il::Il2CppChar>, charBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, charPos: i32, charLen: i32, coreNewLine: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, autoFlush: bool, appendNewLine: bool, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteAsyncInternal";
+            virtual(28) fn WriteAsync_Il2CppArray_i32_i32_2(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteAsync";
+            virtual(26) fn WriteAsync_Il2CppChar0(value: __il::Il2CppChar) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteAsync";
             virtual(27) fn WriteAsync_Il2CppString1(value: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteAsync";
-            virtual(26) fn WriteAsync__cordl_char0(value: char) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteAsync";
             virtual(23) fn WriteLine(value: __il::Gc<__il::Il2CppString>);
-            inst fn WriteSpan(buffer: crate::System::ReadOnlySpan_1<char>, appendNewLine: bool);
-            virtual(17) fn Write_Il2CppArray1(buffer: __il::Gc<__il::Il2CppArray<char>>) = "Write";
-            virtual(18) fn Write_Il2CppArray_i32_i32_2(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) = "Write";
+            inst fn WriteSpan(buffer: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, appendNewLine: bool);
+            virtual(17) fn Write_Il2CppArray1(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) = "Write";
+            virtual(18) fn Write_Il2CppArray_i32_i32_2(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) = "Write";
+            virtual(16) fn Write_Il2CppChar0(value: __il::Il2CppChar) = "Write";
             virtual(19) fn Write_Il2CppString3(value: __il::Gc<__il::Il2CppString>) = "Write";
-            virtual(16) fn Write__cordl_char0(value: char) = "Write";
             inst fn _ctor_0() = ".ctor";
             inst fn _ctor_Il2CppString5(path: __il::Gc<__il::Il2CppString>) = ".ctor";
             inst fn _ctor_Il2CppString__cordl_bool6(path: __il::Gc<__il::Il2CppString>, append: bool) = ".ctor";

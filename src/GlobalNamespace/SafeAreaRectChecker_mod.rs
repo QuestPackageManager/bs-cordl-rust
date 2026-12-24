@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SafeAreaRectChecker")]
 cordl_type! {
     #[il2cpp("", "SafeAreaRectChecker", feature = "SafeAreaRectChecker")]
-    class SafeAreaRectChecker: crate::UnityEngine::MonoBehaviour {
+    class SafeAreaRectChecker: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _minAngleX: f32,
             pub _maxAngleX: f32,

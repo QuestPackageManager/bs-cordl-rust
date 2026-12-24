@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IntroTutorialController")]
 cordl_type! {
     #[il2cpp("", "IntroTutorialController", feature = "IntroTutorialController")]
-    class IntroTutorialController: crate::UnityEngine::MonoBehaviour {
+    class IntroTutorialController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _redRing: __il::Gc<crate::GlobalNamespace::IntroTutorialRing>,
             pub _blueRing: __il::Gc<crate::GlobalNamespace::IntroTutorialRing>,

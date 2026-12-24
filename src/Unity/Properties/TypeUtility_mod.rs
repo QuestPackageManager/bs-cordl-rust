@@ -53,7 +53,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Properties+TypeUtility+ITypeConstructor")]
 cordl_type! {
     #[il2cpp("Unity.Properties", "TypeUtility/ITypeConstructor", feature = "Unity+Properties+TypeUtility+ITypeConstructor")]
-    interface TypeUtility_ITypeConstructor {
+    interface TypeUtility_ITypeConstructor, contract = TypeUtility_ITypeConstructor_Methods {
         methods {
             virtual(1) fn Instantiate() -> __il::Gc<__il::Il2CppObject>;
             virtual(0) fn get_CanBeInstantiated() -> bool;
@@ -63,7 +63,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Properties+TypeUtility+ITypeConstructor_1")]
 cordl_type! {
     #[il2cpp("Unity.Properties", "TypeUtility/ITypeConstructor`1", feature = "Unity+Properties+TypeUtility+ITypeConstructor_1")]
-    interface TypeUtility_ITypeConstructor_1<T> {
+    interface TypeUtility_ITypeConstructor_1<T>, contract = TypeUtility_ITypeConstructor_1_Methods {
         implements {
             crate::Unity::Properties::TypeUtility_ITypeConstructor,
         }

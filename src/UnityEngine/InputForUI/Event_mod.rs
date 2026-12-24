@@ -49,7 +49,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputForUI+Event+IMapFn_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "Event/IMapFn`1", feature = "UnityEngine+InputForUI+Event+IMapFn_1")]
-    interface Event_IMapFn_1<TOutputType> {
+    interface Event_IMapFn_1<TOutputType>, contract = Event_IMapFn_1_Methods {
         methods {
             virtual(0) fn Map<TEventType>(ev: __il::ByRefMut<TEventType>) -> TOutputType;
         }

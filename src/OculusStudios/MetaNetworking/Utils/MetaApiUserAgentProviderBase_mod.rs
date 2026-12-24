@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+MetaNetworking+Utils+MetaApiUserAgentProviderBase")]
 cordl_type! {
     #[il2cpp("OculusStudios.MetaNetworking.Utils", "MetaApiUserAgentProviderBase", feature = "OculusStudios+MetaNetworking+Utils+MetaApiUserAgentProviderBase")]
-    class MetaApiUserAgentProviderBase: __il::Il2CppObject {
+    class MetaApiUserAgentProviderBase: __il::Il2CppObject, contract = MetaApiUserAgentProviderBase_Methods {
         implements {
             crate::OculusStudios::MetaNetworking::Utils::IMetaApiUserAgentProvider,
         }

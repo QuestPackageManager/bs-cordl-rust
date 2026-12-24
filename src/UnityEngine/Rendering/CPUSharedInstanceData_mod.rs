@@ -39,8 +39,8 @@ cordl_type! {
             inst fn Get_Flags(instance: crate::UnityEngine::Rendering::SharedInstanceHandle) -> crate::UnityEngine::Rendering::CPUSharedInstanceFlags;
             inst fn Get_GameObjectLayer(instance: crate::UnityEngine::Rendering::SharedInstanceHandle) -> i32;
             inst fn Get_LODGroupAndMask(instance: crate::UnityEngine::Rendering::SharedInstanceHandle) -> u32;
-            inst fn Get_LocalAABB(instance: crate::UnityEngine::Rendering::SharedInstanceHandle) -> __il::ByRefMut<crate::UnityEngine::Rendering::AABB>;
-            inst fn Get_MaterialIDs(instance: crate::UnityEngine::Rendering::SharedInstanceHandle) -> __il::ByRefMut<crate::UnityEngine::Rendering::SmallEntityIdArray>;
+            inst fn Get_LocalAABB(instance: crate::UnityEngine::Rendering::SharedInstanceHandle) -> crate::UnityEngine::Rendering::AABB as __il::ByRefMut<crate::UnityEngine::Rendering::AABB>;
+            inst fn Get_MaterialIDs(instance: crate::UnityEngine::Rendering::SharedInstanceHandle) -> crate::UnityEngine::Rendering::SmallEntityIdArray as __il::ByRefMut<crate::UnityEngine::Rendering::SmallEntityIdArray>;
             inst fn Get_MeshID(instance: crate::UnityEngine::Rendering::SharedInstanceHandle) -> i32;
             inst fn Get_RefCount(instance: crate::UnityEngine::Rendering::SharedInstanceHandle) -> i32;
             inst fn Get_RendererGroupID(instance: crate::UnityEngine::Rendering::SharedInstanceHandle) -> i32;

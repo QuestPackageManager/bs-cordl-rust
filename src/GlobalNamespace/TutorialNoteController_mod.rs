@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TutorialNoteController")]
 cordl_type! {
     #[il2cpp("", "TutorialNoteController", feature = "TutorialNoteController")]
-    class TutorialNoteController: crate::GlobalNamespace::NoteController {
+    class TutorialNoteController: crate::GlobalNamespace::NoteController, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IGameNoteMirrorable,
             crate::GlobalNamespace::INoteMirrorable,

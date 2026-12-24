@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MockPlayerLobbyPoseGenerator")]
 cordl_type! {
     #[il2cpp("", "MockPlayerLobbyPoseGenerator", feature = "MockPlayerLobbyPoseGenerator")]
-    class MockPlayerLobbyPoseGenerator: __il::Il2CppObject {
+    class MockPlayerLobbyPoseGenerator: __il::Il2CppObject, contract = MockPlayerLobbyPoseGenerator_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -12,9 +12,9 @@ cordl_type! {
         }
         methods {
             virtual(5) fn Dispose();
-            virtual(6) fn Init();
+            abstract(6) fn Init();
             ctor fn New(multiplayerSessionManager: __il::Gc<crate::GlobalNamespace::IBeatSaberMultiplayerSessionManager>);
-            virtual(7) fn Tick();
+            abstract(7) fn Tick();
             inst fn _ctor(multiplayerSessionManager: __il::Gc<crate::GlobalNamespace::IBeatSaberMultiplayerSessionManager>) = ".ctor";
         }
     }

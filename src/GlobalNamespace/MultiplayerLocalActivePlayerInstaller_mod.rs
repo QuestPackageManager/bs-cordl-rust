@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLocalActivePlayerInstaller")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLocalActivePlayerInstaller", feature = "MultiplayerLocalActivePlayerInstaller")]
-    class MultiplayerLocalActivePlayerInstaller: crate::Zenject::MonoInstaller {
+    class MultiplayerLocalActivePlayerInstaller: crate::Zenject::MonoInstaller, marker = UnityObject {
         fields {
             pub _playerDataModel: __il::Gc<crate::GlobalNamespace::PlayerDataModel>,
             pub _optionalAvatarDataSender: __il::Gc<crate::BeatSaber::AvatarCore::OptionalAvatarDataSender>,

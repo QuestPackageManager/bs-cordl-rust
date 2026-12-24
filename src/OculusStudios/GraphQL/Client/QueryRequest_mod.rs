@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+QueryRequest")]
 cordl_type! {
     #[il2cpp("OculusStudios.GraphQL.Client", "QueryRequest", feature = "OculusStudios+GraphQL+Client+QueryRequest")]
-    class QueryRequest: crate::OculusStudios::GraphQL::ClientInterface::Request {
+    class QueryRequest: crate::OculusStudios::GraphQL::ClientInterface::Request, contract = QueryRequest_Methods {
         implements {
             crate::OculusStudios::GraphQL::ClientInterface::IQueryRequest,
         }

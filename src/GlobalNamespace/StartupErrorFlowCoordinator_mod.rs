@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StartupErrorFlowCoordinator")]
 cordl_type! {
     #[il2cpp("", "StartupErrorFlowCoordinator", feature = "StartupErrorFlowCoordinator")]
-    class StartupErrorFlowCoordinator: crate::HMUI::FlowCoordinator {
+    class StartupErrorFlowCoordinator: crate::HMUI::FlowCoordinator, marker = UnityObject {
         fields {
             pub _startupErrorViewController: __il::Gc<crate::GlobalNamespace::StartupErrorViewController>,
             pub _startupErrorSceneSetupData: __il::Gc<crate::GlobalNamespace::StartupErrorSceneSetupData>,

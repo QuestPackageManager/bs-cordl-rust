@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityXRHelper")]
 cordl_type! {
     #[il2cpp("", "UnityXRHelper", feature = "UnityXRHelper")]
-    class UnityXRHelper: crate::UnityEngine::MonoBehaviour {
+    class UnityXRHelper: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IVRPlatformHelper,
             crate::GlobalNamespace::IVerboseLogger,

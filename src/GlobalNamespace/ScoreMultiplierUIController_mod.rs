@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ScoreMultiplierUIController")]
 cordl_type! {
     #[il2cpp("", "ScoreMultiplierUIController", feature = "ScoreMultiplierUIController")]
-    class ScoreMultiplierUIController: crate::UnityEngine::MonoBehaviour {
+    class ScoreMultiplierUIController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _multiplierTexts: __il::Gc<__il::Il2CppArray<__il::Gc<crate::TMPro::TextMeshProUGUI>>>,
             pub _multiplierProgressImage: __il::Gc<crate::UnityEngine::UI::Image>,

@@ -172,7 +172,7 @@ cordl_type! {
             static fn ParentOrChildColumnsDoNotHaveDataSet() -> __il::Gc<crate::System::Exception>;
             static fn ParentTableMismatch() -> __il::Gc<crate::System::Exception>;
             static fn PolymorphismNotSupported(typeName: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::System::Exception>;
-            static fn ProblematicChars(charValue: char) -> __il::Gc<crate::System::Exception>;
+            static fn ProblematicChars(charValue: __il::Il2CppChar) -> __il::Gc<crate::System::Exception>;
             static fn RangeArgument(min: i32, max: i32) -> __il::Gc<crate::System::Exception>;
             static fn ReadOnly(column: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::System::Exception>;
             static fn ReadOnlyAndExpression() -> __il::Gc<crate::System::Exception>;

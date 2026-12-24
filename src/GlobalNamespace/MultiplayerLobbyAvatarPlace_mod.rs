@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLobbyAvatarPlace")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLobbyAvatarPlace", feature = "MultiplayerLobbyAvatarPlace")]
-    class MultiplayerLobbyAvatarPlace: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLobbyAvatarPlace: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         types {
             #[cfg(feature = "MultiplayerLobbyAvatarPlace+Pool")]
             pub Pool = crate::GlobalNamespace::MultiplayerLobbyAvatarPlace_Pool;

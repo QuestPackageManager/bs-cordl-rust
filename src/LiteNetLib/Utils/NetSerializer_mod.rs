@@ -112,10 +112,10 @@ cordl_type! {
 #[cfg(feature = "cordl_class_LiteNetLib+Utils+NetSerializer+CharSerializer_1")]
 cordl_type! {
     #[il2cpp("LiteNetLib.Utils", "NetSerializer/CharSerializer`1", feature = "LiteNetLib+Utils+NetSerializer+CharSerializer_1")]
-    class NetSerializer_CharSerializer_1<T>: crate::LiteNetLib::Utils::NetSerializer_FastCallSpecificAuto_2<T, char> {
+    class NetSerializer_CharSerializer_1<T>: crate::LiteNetLib::Utils::NetSerializer_FastCallSpecificAuto_2<T, __il::Il2CppChar> {
         methods {
-            virtual(9) fn ElementRead(r: __il::Gc<crate::LiteNetLib::Utils::NetDataReader>, prop: __il::ByRefMut<char>);
-            virtual(10) fn ElementWrite(w: __il::Gc<crate::LiteNetLib::Utils::NetDataWriter>, prop: __il::ByRefMut<char>);
+            virtual(9) fn ElementRead(r: __il::Gc<crate::LiteNetLib::Utils::NetDataReader>, prop: __il::ByRefMut<__il::Il2CppChar>);
+            virtual(10) fn ElementWrite(w: __il::Gc<crate::LiteNetLib::Utils::NetDataWriter>, prop: __il::ByRefMut<__il::Il2CppChar>);
             ctor fn New();
             inst fn _ctor() = ".ctor";
         }
@@ -140,9 +140,9 @@ cordl_type! {
 #[cfg(feature = "cordl_class_LiteNetLib+Utils+NetSerializer+CustomType")]
 cordl_type! {
     #[il2cpp("LiteNetLib.Utils", "NetSerializer/CustomType", feature = "LiteNetLib+Utils+NetSerializer+CustomType")]
-    class NetSerializer_CustomType: __il::Il2CppObject {
+    class NetSerializer_CustomType: __il::Il2CppObject, contract = NetSerializer_CustomType_Methods {
         methods {
-            virtual(4) fn Get<T>() -> __il::Gc<crate::LiteNetLib::Utils::NetSerializer_FastCall_1<T>>;
+            abstract(4) fn Get<T>() -> __il::Gc<crate::LiteNetLib::Utils::NetSerializer_FastCall_1<T>>;
             ctor fn New();
             inst fn _ctor() = ".ctor";
         }
@@ -250,10 +250,10 @@ cordl_type! {
 #[cfg(feature = "cordl_class_LiteNetLib+Utils+NetSerializer+FastCallSpecificAuto_2")]
 cordl_type! {
     #[il2cpp("LiteNetLib.Utils", "NetSerializer/FastCallSpecificAuto`2", feature = "LiteNetLib+Utils+NetSerializer+FastCallSpecificAuto_2")]
-    class NetSerializer_FastCallSpecificAuto_2<TClass, TProperty>: crate::LiteNetLib::Utils::NetSerializer_FastCallSpecific_2<TClass, TProperty> {
+    class NetSerializer_FastCallSpecificAuto_2<TClass, TProperty>: crate::LiteNetLib::Utils::NetSerializer_FastCallSpecific_2<TClass, TProperty>, contract = NetSerializer_FastCallSpecificAuto_2_Methods {
         methods {
-            virtual(9) fn ElementRead(r: __il::Gc<crate::LiteNetLib::Utils::NetDataReader>, prop: __il::ByRefMut<TProperty>);
-            virtual(10) fn ElementWrite(w: __il::Gc<crate::LiteNetLib::Utils::NetDataWriter>, prop: __il::ByRefMut<TProperty>);
+            abstract(9) fn ElementRead(r: __il::Gc<crate::LiteNetLib::Utils::NetDataReader>, prop: __il::ByRefMut<TProperty>);
+            abstract(10) fn ElementWrite(w: __il::Gc<crate::LiteNetLib::Utils::NetDataWriter>, prop: __il::ByRefMut<TProperty>);
             ctor fn New();
             virtual(5) fn Read(inf: TClass, r: __il::Gc<crate::LiteNetLib::Utils::NetDataReader>);
             virtual(7) fn ReadArray(inf: TClass, r: __il::Gc<crate::LiteNetLib::Utils::NetDataReader>);
@@ -266,7 +266,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_LiteNetLib+Utils+NetSerializer+FastCallSpecific_2")]
 cordl_type! {
     #[il2cpp("LiteNetLib.Utils", "NetSerializer/FastCallSpecific`2", feature = "LiteNetLib+Utils+NetSerializer+FastCallSpecific_2")]
-    class NetSerializer_FastCallSpecific_2<TClass, TProperty>: crate::LiteNetLib::Utils::NetSerializer_FastCall_1<TClass> {
+    class NetSerializer_FastCallSpecific_2<TClass, TProperty>: crate::LiteNetLib::Utils::NetSerializer_FastCall_1<TClass>, contract = NetSerializer_FastCallSpecific_2_Methods {
         fields {
             pub Getter: __il::Gc<crate::System::Func_2<TClass, TProperty>>,
             pub Setter: __il::Gc<crate::System::Action_2<TClass, TProperty>>,
@@ -320,16 +320,16 @@ cordl_type! {
 #[cfg(feature = "cordl_class_LiteNetLib+Utils+NetSerializer+FastCall_1")]
 cordl_type! {
     #[il2cpp("LiteNetLib.Utils", "NetSerializer/FastCall`1", feature = "LiteNetLib+Utils+NetSerializer+FastCall_1")]
-    class NetSerializer_FastCall_1<T>: __il::Il2CppObject {
+    class NetSerializer_FastCall_1<T>: __il::Il2CppObject, contract = NetSerializer_FastCall_1_Methods {
         fields {
             pub IsArray: bool,
         }
         methods {
             virtual(4) fn Init(getMethod: __il::Gc<crate::System::Reflection::MethodInfo>, setMethod: __il::Gc<crate::System::Reflection::MethodInfo>, isArray: bool);
             ctor fn New();
-            virtual(5) fn Read(inf: T, r: __il::Gc<crate::LiteNetLib::Utils::NetDataReader>);
+            abstract(5) fn Read(inf: T, r: __il::Gc<crate::LiteNetLib::Utils::NetDataReader>);
             virtual(7) fn ReadArray(inf: T, r: __il::Gc<crate::LiteNetLib::Utils::NetDataReader>);
-            virtual(6) fn Write(inf: T, w: __il::Gc<crate::LiteNetLib::Utils::NetDataWriter>);
+            abstract(6) fn Write(inf: T, w: __il::Gc<crate::LiteNetLib::Utils::NetDataWriter>);
             virtual(8) fn WriteArray(inf: T, w: __il::Gc<crate::LiteNetLib::Utils::NetDataWriter>);
             inst fn _ctor() = ".ctor";
         }

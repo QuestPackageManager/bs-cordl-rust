@@ -73,7 +73,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRObjectPool+IPoolObject")]
 cordl_type! {
     #[il2cpp("", "OVRObjectPool/IPoolObject", feature = "OVRObjectPool+IPoolObject")]
-    interface OVRObjectPool_IPoolObject {
+    interface OVRObjectPool_IPoolObject, contract = OVRObjectPool_IPoolObject_Methods {
         methods {
             virtual(0) fn OnGet();
             virtual(1) fn OnReturn();

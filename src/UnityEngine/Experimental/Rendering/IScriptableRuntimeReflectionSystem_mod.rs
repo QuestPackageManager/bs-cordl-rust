@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Experimental.Rendering", "IScriptableRuntimeReflectionSystem", feature = "UnityEngine+Experimental+Rendering+IScriptableRuntimeReflectionSystem")]
-    interface IScriptableRuntimeReflectionSystem {
+    interface IScriptableRuntimeReflectionSystem, contract = IScriptableRuntimeReflectionSystem_Methods {
         implements {
             crate::System::IDisposable,
         }

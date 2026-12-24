@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerResultsPyramidView")]
 cordl_type! {
     #[il2cpp("", "MultiplayerResultsPyramidView", feature = "MultiplayerResultsPyramidView")]
-    class MultiplayerResultsPyramidView: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerResultsPyramidView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _multiplayerOffsetByLocalPlayerPosition: __il::Gc<crate::GlobalNamespace::MultiplayerOffsetPositionByLocalPlayerPosition>,
             pub _spawnPoints: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Transform>>>,

@@ -24,7 +24,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRSystemPerfMetrics+OVRSystemPerfMetricsTcpServer")]
 cordl_type! {
     #[il2cpp("", "OVRSystemPerfMetrics/OVRSystemPerfMetricsTcpServer", feature = "OVRSystemPerfMetrics+OVRSystemPerfMetricsTcpServer")]
-    class OVRSystemPerfMetrics_OVRSystemPerfMetricsTcpServer: crate::UnityEngine::MonoBehaviour {
+    class OVRSystemPerfMetrics_OVRSystemPerfMetricsTcpServer: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub tcpServer: __il::Gc<crate::GlobalNamespace::OVRNetwork_OVRNetworkTcpServer>,
             pub listeningPort: i32,

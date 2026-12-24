@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+IMemoryPool")]
 cordl_type! {
     #[il2cpp("Zenject", "IMemoryPool", feature = "Zenject+IMemoryPool")]
-    interface IMemoryPool {
+    interface IMemoryPool, contract = IMemoryPool_Methods {
         methods {
             virtual(5) fn Clear();
             virtual(8) fn Despawn(obj: __il::Gc<__il::Il2CppObject>);

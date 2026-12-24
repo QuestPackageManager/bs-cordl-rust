@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+IncrementStripIndexOnStart")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX", "IncrementStripIndexOnStart", feature = "UnityEngine+VFX+IncrementStripIndexOnStart")]
-    class IncrementStripIndexOnStart: crate::UnityEngine::VFX::VFXSpawnerCallbacks {
+    class IncrementStripIndexOnStart: crate::UnityEngine::VFX::VFXSpawnerCallbacks, marker = UnityObject {
         fields {
             pub m_Index: u32,
         }

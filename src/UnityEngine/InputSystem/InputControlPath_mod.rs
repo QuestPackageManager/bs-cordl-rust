@@ -5,8 +5,8 @@ cordl_type! {
     class InputControlPath: __il::Il2CppObject {
         consts {
             DoubleWildcard: &'static str = "**";
-            Separator: char = '/';
-            SeparatorReplacement: char = ' ';
+            Separator: __il::Il2CppChar = __il::Il2CppChar('/' as u16);
+            SeparatorReplacement: __il::Il2CppChar = __il::Il2CppChar(' ' as u16);
             Wildcard: &'static str = "*";
         }
         types {
@@ -107,7 +107,7 @@ cordl_type! {
         }
         methods {
             inst fn MoveToNextComponent() -> bool;
-            inst fn ParseComponentPart(terminator: char) -> crate::UnityEngine::InputSystem::Utilities::Substring;
+            inst fn ParseComponentPart(terminator: __il::Il2CppChar) -> crate::UnityEngine::InputSystem::Utilities::Substring;
             inst fn _ctor(path: __il::Gc<__il::Il2CppString>) = ".ctor";
             inst fn get_isAtEnd() -> bool;
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+ISigner")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto", "ISigner", feature = "Org+BouncyCastle+Crypto+ISigner")]
-    interface ISigner {
+    interface ISigner, contract = ISigner_Methods {
         methods {
             virtual(3) fn BlockUpdate(input: __il::Gc<__il::Il2CppArray<u8>>, inOff: i32, length: i32);
             virtual(4) fn GenerateSignature() -> __il::Gc<__il::Il2CppArray<u8>>;

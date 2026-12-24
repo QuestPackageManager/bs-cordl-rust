@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ExplicitContentWarningViewController")]
 cordl_type! {
     #[il2cpp("", "ExplicitContentWarningViewController", feature = "ExplicitContentWarningViewController")]
-    class ExplicitContentWarningViewController: crate::GlobalNamespace::CompletableViewController_1<crate::GlobalNamespace::PlayerSensitivityFlag> {
+    class ExplicitContentWarningViewController: crate::GlobalNamespace::CompletableViewController_1<crate::GlobalNamespace::PlayerSensitivityFlag>, marker = UnityObject {
         fields {
             pub _toggleExplicit: __il::Gc<crate::UnityEngine::UI::Toggle>,
             pub _continueButton: __il::Gc<crate::UnityEngine::UI::Button>,

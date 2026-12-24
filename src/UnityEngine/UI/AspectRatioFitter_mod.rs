@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+AspectRatioFitter")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "AspectRatioFitter", feature = "UnityEngine+UI+AspectRatioFitter")]
-    class AspectRatioFitter: crate::UnityEngine::EventSystems::UIBehaviour {
+    class AspectRatioFitter: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::UI::ILayoutController,
             crate::UnityEngine::UI::ILayoutSelfController,

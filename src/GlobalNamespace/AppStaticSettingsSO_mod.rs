@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AppStaticSettingsSO")]
 cordl_type! {
     #[il2cpp("", "AppStaticSettingsSO", feature = "AppStaticSettingsSO")]
-    class AppStaticSettingsSO: crate::UnityEngine::ScriptableObject {
+    class AppStaticSettingsSO: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub requirePrivacyPolicy: bool,
             pub enable360DegreeLevels: bool,

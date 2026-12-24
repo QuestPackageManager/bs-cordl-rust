@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteCutSoundEffectManager")]
 cordl_type! {
     #[il2cpp("", "NoteCutSoundEffectManager", feature = "NoteCutSoundEffectManager")]
-    class NoteCutSoundEffectManager: crate::UnityEngine::MonoBehaviour {
+    class NoteCutSoundEffectManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::INoteCutSoundEffectDidFinishEvent,
         }

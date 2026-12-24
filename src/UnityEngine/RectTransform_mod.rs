@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+RectTransform")]
 cordl_type! {
     #[il2cpp("UnityEngine", "RectTransform", feature = "UnityEngine+RectTransform")]
-    class RectTransform: crate::UnityEngine::Transform {
+    class RectTransform: crate::UnityEngine::Transform, marker = UnityObject {
         types {
             #[cfg(feature = "UnityEngine+RectTransform+Axis")]
             pub Axis = crate::UnityEngine::RectTransform_Axis;

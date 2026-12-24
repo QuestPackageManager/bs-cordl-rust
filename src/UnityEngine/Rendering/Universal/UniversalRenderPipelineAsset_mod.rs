@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+UniversalRenderPipelineAsset")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "UniversalRenderPipelineAsset", feature = "UnityEngine+Rendering+Universal+UniversalRenderPipelineAsset")]
-    class UniversalRenderPipelineAsset: crate::UnityEngine::Rendering::RenderPipelineAsset_1<__il::Gc<crate::UnityEngine::Rendering::Universal::UniversalRenderPipeline>> {
+    class UniversalRenderPipelineAsset: crate::UnityEngine::Rendering::RenderPipelineAsset_1<__il::Gc<crate::UnityEngine::Rendering::Universal::UniversalRenderPipeline>>, marker = UnityObject {
         implements {
             __il::Gc<__il::Il2CppObject>,
             crate::UnityEngine::ISerializationCallbackReceiver,

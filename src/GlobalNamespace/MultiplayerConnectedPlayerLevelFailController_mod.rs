@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerConnectedPlayerLevelFailController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerConnectedPlayerLevelFailController", feature = "MultiplayerConnectedPlayerLevelFailController")]
-    class MultiplayerConnectedPlayerLevelFailController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerConnectedPlayerLevelFailController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _failVFXController: __il::Gc<crate::GlobalNamespace::VFXController>,
             pub _multiplayerSessionManager: __il::Gc<crate::GlobalNamespace::IBeatSaberMultiplayerSessionManager>,

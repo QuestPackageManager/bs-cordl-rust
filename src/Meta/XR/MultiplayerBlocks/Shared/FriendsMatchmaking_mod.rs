@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+MultiplayerBlocks+Shared+FriendsMatchmaking")]
 cordl_type! {
     #[il2cpp("Meta.XR.MultiplayerBlocks.Shared", "FriendsMatchmaking", feature = "Meta+XR+MultiplayerBlocks+Shared+FriendsMatchmaking")]
-    class FriendsMatchmaking: crate::UnityEngine::MonoBehaviour {
+    class FriendsMatchmaking: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub destinationApi: __il::Gc<__il::Il2CppString>,
             pub inviteMessage: __il::Gc<__il::Il2CppString>,

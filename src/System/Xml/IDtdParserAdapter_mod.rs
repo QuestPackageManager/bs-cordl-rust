@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+IDtdParserAdapter")]
 cordl_type! {
     #[il2cpp("System.Xml", "IDtdParserAdapter", feature = "System+Xml+IDtdParserAdapter")]
-    interface IDtdParserAdapter {
+    interface IDtdParserAdapter, contract = IDtdParserAdapter_Methods {
         methods {
             virtual(13) fn OnNewLine(pos: i32);
             virtual(23) fn OnPublicId(publicId: __il::Gc<__il::Il2CppString>, keywordLineInfo: crate::System::Xml::LineInfo, publicLiteralLineInfo: crate::System::Xml::LineInfo);
@@ -26,7 +26,7 @@ cordl_type! {
             virtual(8) fn get_LineStartPosition() -> i32;
             virtual(0) fn get_NameTable() -> __il::Gc<crate::System::Xml::XmlNameTable>;
             virtual(1) fn get_NamespaceResolver() -> __il::Gc<crate::System::Xml::IXmlNamespaceResolver>;
-            virtual(3) fn get_ParsingBuffer() -> __il::Gc<__il::Il2CppArray<char>>;
+            virtual(3) fn get_ParsingBuffer() -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             virtual(4) fn get_ParsingBufferLength() -> i32;
             virtual(6) fn set_CurrentPosition(value: i32);
         }

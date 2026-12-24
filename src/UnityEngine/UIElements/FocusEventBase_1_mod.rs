@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+FocusEventBase_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "FocusEventBase`1", feature = "UnityEngine+UIElements+FocusEventBase_1")]
-    class FocusEventBase_1<T>: crate::UnityEngine::UIElements::EventBase_1<T> {
+    class FocusEventBase_1<T>: crate::UnityEngine::UIElements::EventBase_1<T>, contract = FocusEventBase_1_Methods {
         fields {
             pub _relatedTarget_k__BackingField: __il::Gc<crate::UnityEngine::UIElements::Focusable>,
             pub _direction_k__BackingField: __il::Gc<crate::UnityEngine::UIElements::FocusChangeDirection>,

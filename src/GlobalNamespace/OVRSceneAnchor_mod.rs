@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSceneAnchor")]
 cordl_type! {
     #[il2cpp("", "OVRSceneAnchor", feature = "OVRSceneAnchor")]
-    class OVRSceneAnchor: crate::UnityEngine::MonoBehaviour {
+    class OVRSceneAnchor: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _Space_k__BackingField: crate::GlobalNamespace::OVRSpace,
             pub _Uuid_k__BackingField: crate::System::Guid,

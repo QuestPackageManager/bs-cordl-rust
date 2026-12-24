@@ -21,7 +21,7 @@ cordl_type! {
             static fn Normalize_NormalizationForm0(source: __il::Gc<__il::Il2CppString>, normalizationForm: crate::System::Text::NormalizationForm) -> __il::Gc<__il::Il2CppString> = "Normalize";
             static fn Normalize_i32_1(source: __il::Gc<__il::Il2CppString>, _cordl_type: i32) -> __il::Gc<__il::Il2CppString> = "Normalize";
             static fn PropValue(cp: i32) -> u32;
-            static fn QuickCheck(c: char, _cordl_type: i32) -> crate::System::Text::NormalizationCheck;
+            static fn QuickCheck(c: __il::Il2CppChar, _cordl_type: i32) -> crate::System::Text::NormalizationCheck;
             static fn ReorderCanonical(src: __il::Gc<__il::Il2CppString>, sb: __il::ByRefMut<__il::Gc<crate::System::Text::StringBuilder>>, start: i32);
             static fn TryCompose(i: i32, starter: i32, candidate: i32) -> i32;
             static fn TryComposeWithPreviousStarter(sb: __il::Gc<crate::System::Text::StringBuilder>, s: __il::Gc<__il::Il2CppString>, current: i32) -> i32;

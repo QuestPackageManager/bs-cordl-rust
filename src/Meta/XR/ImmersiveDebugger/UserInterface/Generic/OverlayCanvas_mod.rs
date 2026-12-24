@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+OverlayCanvas")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "OverlayCanvas", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+OverlayCanvas")]
-    class OverlayCanvas: crate::UnityEngine::MonoBehaviour {
+    class OverlayCanvas: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _camera: __il::Gc<crate::UnityEngine::Camera>,
             pub _overlay: __il::Gc<crate::GlobalNamespace::OVROverlay>,

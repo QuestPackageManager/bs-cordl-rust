@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+BuildingBlocks+SharedSpatialAnchorCore")]
 cordl_type! {
     #[il2cpp("Meta.XR.BuildingBlocks", "SharedSpatialAnchorCore", feature = "Meta+XR+BuildingBlocks+SharedSpatialAnchorCore")]
-    class SharedSpatialAnchorCore: crate::Meta::XR::BuildingBlocks::SpatialAnchorCoreBuildingBlock {
+    class SharedSpatialAnchorCore: crate::Meta::XR::BuildingBlocks::SpatialAnchorCoreBuildingBlock, marker = UnityObject {
         fields {
             pub _onSpatialAnchorsShareCompleted: __il::Gc<crate::UnityEngine::Events::UnityEvent_2<__il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::OVRSpatialAnchor>>>, crate::GlobalNamespace::OVRSpatialAnchor_OperationResult>>,
             pub _onSpatialAnchorsShareToGroupCompleted: __il::Gc<crate::UnityEngine::Events::UnityEvent_2<__il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::OVRSpatialAnchor>>>, crate::GlobalNamespace::OVRAnchor_ShareResult>>,

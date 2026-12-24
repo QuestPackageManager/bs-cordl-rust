@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LobbySetupViewController")]
 cordl_type! {
     #[il2cpp("", "LobbySetupViewController", feature = "LobbySetupViewController")]
-    class LobbySetupViewController: crate::HMUI::ViewController {
+    class LobbySetupViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _startGameReadyButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _cancelGameUnreadyButton: __il::Gc<crate::UnityEngine::UI::Button>,

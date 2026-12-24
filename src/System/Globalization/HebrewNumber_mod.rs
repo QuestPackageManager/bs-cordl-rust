@@ -12,8 +12,8 @@ cordl_type! {
             pub HebrewValue = crate::System::Globalization::HebrewNumber_HebrewValue;
         }
         methods {
-            static fn IsDigit(ch: char) -> bool;
-            static fn ParseByChar(ch: char, context: __il::ByRefMut<crate::System::Globalization::HebrewNumberParsingContext>) -> crate::System::Globalization::HebrewNumberParsingState;
+            static fn IsDigit(ch: __il::Il2CppChar) -> bool;
+            static fn ParseByChar(ch: __il::Il2CppChar, context: __il::ByRefMut<crate::System::Globalization::HebrewNumberParsingContext>) -> crate::System::Globalization::HebrewNumberParsingState;
             static fn ToString(Number: i32) -> __il::Gc<__il::Il2CppString>;
         }
     }

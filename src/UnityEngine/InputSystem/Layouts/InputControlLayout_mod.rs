@@ -70,7 +70,7 @@ cordl_type! {
             inst fn get_Item(path: __il::Gc<__il::Il2CppString>) -> crate::UnityEngine::InputSystem::Layouts::InputControlLayout_ControlItem;
             inst fn get_appliedOverrides() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<crate::UnityEngine::InputSystem::Utilities::InternedString>>;
             inst fn get_baseLayouts() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<crate::UnityEngine::InputSystem::Utilities::InternedString>>;
-            static fn get_cache() -> __il::ByRefMut<crate::UnityEngine::InputSystem::Layouts::InputControlLayout_Cache>;
+            static fn get_cache() -> crate::UnityEngine::InputSystem::Layouts::InputControlLayout_Cache as __il::ByRefMut<crate::UnityEngine::InputSystem::Layouts::InputControlLayout_Cache>;
             inst fn get_canRunInBackground() -> crate::System::Nullable_1<bool>;
             inst fn get_commonUsages() -> crate::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<crate::UnityEngine::InputSystem::Utilities::InternedString>;
             inst fn get_controls() -> crate::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<crate::UnityEngine::InputSystem::Layouts::InputControlLayout_ControlItem>;

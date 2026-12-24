@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRHandTrackingWideMotionModeSample")]
 cordl_type! {
     #[il2cpp("", "OVRHandTrackingWideMotionModeSample", feature = "OVRHandTrackingWideMotionModeSample")]
-    class OVRHandTrackingWideMotionModeSample: crate::UnityEngine::MonoBehaviour {
+    class OVRHandTrackingWideMotionModeSample: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub fusionToggle: __il::Gc<crate::UnityEngine::UI::Toggle>,
             pub leftLinePointer: __il::Gc<crate::UnityEngine::LineRenderer>,

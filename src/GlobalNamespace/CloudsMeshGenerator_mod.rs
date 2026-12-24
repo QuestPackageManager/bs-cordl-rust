@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CloudsMeshGenerator")]
 cordl_type! {
     #[il2cpp("", "CloudsMeshGenerator", feature = "CloudsMeshGenerator")]
-    class CloudsMeshGenerator: crate::UnityEngine::MonoBehaviour {
+    class CloudsMeshGenerator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _meshFilter: __il::Gc<crate::UnityEngine::MeshFilter>,
             pub _meshName: __il::Gc<__il::Il2CppString>,

@@ -185,7 +185,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_IgnoranceConnectionManager+IgnoranceConnectionParamsBase")]
 cordl_type! {
     #[il2cpp("", "IgnoranceConnectionManager/IgnoranceConnectionParamsBase", feature = "IgnoranceConnectionManager+IgnoranceConnectionParamsBase")]
-    class IgnoranceConnectionManager_IgnoranceConnectionParamsBase: __il::Il2CppObject {
+    class IgnoranceConnectionManager_IgnoranceConnectionParamsBase: __il::Il2CppObject, contract = IgnoranceConnectionManager_IgnoranceConnectionParamsBase_Methods {
         implements {
             crate::GlobalNamespace::IConnectionInitParams_1<__il::Gc<crate::GlobalNamespace::IgnoranceConnectionManager>>,
         }

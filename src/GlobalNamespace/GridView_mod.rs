@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GridView")]
 cordl_type! {
     #[il2cpp("", "GridView", feature = "GridView")]
-    class GridView: crate::UnityEngine::MonoBehaviour {
+    class GridView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _contentTransform: __il::Gc<crate::UnityEngine::RectTransform>,
             pub _columnCount: i32,
@@ -58,7 +58,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_GridView+IDataSource")]
 cordl_type! {
     #[il2cpp("", "GridView/IDataSource", feature = "GridView+IDataSource")]
-    interface GridView_IDataSource {
+    interface GridView_IDataSource, contract = GridView_IDataSource_Methods {
         methods {
             virtual(3) fn CellForIdx(gridView: __il::Gc<crate::GlobalNamespace::GridView>, idx: i32) -> __il::Gc<crate::UnityEngine::Component>;
             virtual(2) fn get_cellHeight() -> f32;

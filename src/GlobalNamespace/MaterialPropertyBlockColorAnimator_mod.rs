@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MaterialPropertyBlockColorAnimator")]
 cordl_type! {
     #[il2cpp("", "MaterialPropertyBlockColorAnimator", feature = "MaterialPropertyBlockColorAnimator")]
-    class MaterialPropertyBlockColorAnimator: crate::GlobalNamespace::MaterialPropertyBlockAnimator {
+    class MaterialPropertyBlockColorAnimator: crate::GlobalNamespace::MaterialPropertyBlockAnimator, marker = UnityObject {
         fields {
             pub _color: crate::UnityEngine::Color,
         }

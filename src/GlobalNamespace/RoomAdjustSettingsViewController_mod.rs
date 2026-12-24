@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RoomAdjustSettingsViewController")]
 cordl_type! {
     #[il2cpp("", "RoomAdjustSettingsViewController", feature = "RoomAdjustSettingsViewController")]
-    class RoomAdjustSettingsViewController: crate::HMUI::ViewController {
+    class RoomAdjustSettingsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _xStepValuePicker: __il::Gc<crate::GlobalNamespace::StepValuePicker>,
             pub _yStepValuePicker: __il::Gc<crate::GlobalNamespace::StepValuePicker>,

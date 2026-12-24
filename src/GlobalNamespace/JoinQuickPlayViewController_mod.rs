@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_JoinQuickPlayViewController")]
 cordl_type! {
     #[il2cpp("", "JoinQuickPlayViewController", feature = "JoinQuickPlayViewController")]
-    class JoinQuickPlayViewController: crate::HMUI::ViewController {
+    class JoinQuickPlayViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _beatmapDifficultyDropdown: __il::Gc<crate::GlobalNamespace::BeatmapDifficultyDropdown>,
             pub _songPacksDropdown: __il::Gc<crate::GlobalNamespace::QuickPlaySongPacksDropdown>,

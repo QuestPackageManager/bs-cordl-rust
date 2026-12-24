@@ -4,15 +4,15 @@ cordl_type! {
     #[il2cpp("System.Text", "SurrogateChar", feature = "System+Text+SurrogateChar")]
     struct SurrogateChar {
         fields {
-            pub lowChar: u16,
-            pub highChar: u16,
+            pub lowChar: __il::Il2CppChar,
+            pub highChar: __il::Il2CppChar,
         }
         methods {
-            inst fn _ctor__cordl_char__cordl_char1(lowChar: char, highChar: char) = ".ctor";
+            inst fn _ctor_Il2CppChar_Il2CppChar1(lowChar: __il::Il2CppChar, highChar: __il::Il2CppChar) = ".ctor";
             inst fn _ctor_i32_0(ch: i32) = ".ctor";
             inst fn get_Char() -> i32;
-            inst fn get_HighChar() -> char;
-            inst fn get_LowChar() -> char;
+            inst fn get_HighChar() -> __il::Il2CppChar;
+            inst fn get_LowChar() -> __il::Il2CppChar;
         }
     }
 }

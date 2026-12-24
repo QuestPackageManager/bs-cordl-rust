@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+MultiColumnTreeViewController")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "MultiColumnTreeViewController", feature = "UnityEngine+UIElements+MultiColumnTreeViewController")]
-    class MultiColumnTreeViewController: crate::UnityEngine::UIElements::BaseTreeViewController {
+    class MultiColumnTreeViewController: crate::UnityEngine::UIElements::BaseTreeViewController, contract = MultiColumnTreeViewController_Methods {
         fields {
             pub m_ColumnController: __il::Gc<crate::UnityEngine::UIElements::MultiColumnController>,
         }

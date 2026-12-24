@@ -15,7 +15,7 @@ cordl_type! {
             inst fn Dispose();
             inst fn GetUnsafePointer() -> __il::Gc<__il::Il2CppObject>;
             inst fn _ctor(length: i32, allocator: crate::Unity::Collections::AllocatorManager_AllocatorHandle) = ".ctor";
-            inst fn get_Item(index: i32) -> __il::ByRefMut<T>;
+            inst fn get_Item(index: i32) -> T as __il::ByRefMut<T>;
             inst fn get_Length() -> i32;
         }
     }

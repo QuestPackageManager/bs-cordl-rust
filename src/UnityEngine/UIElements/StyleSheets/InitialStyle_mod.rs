@@ -5,7 +5,7 @@ cordl_type! {
     class InitialStyle: __il::Il2CppObject {
         methods {
             static fn Acquire() -> crate::UnityEngine::UIElements::ComputedStyle;
-            static fn Get() -> __il::ByRefMut<crate::UnityEngine::UIElements::ComputedStyle>;
+            static fn Get() -> crate::UnityEngine::UIElements::ComputedStyle as __il::ByRefMut<crate::UnityEngine::UIElements::ComputedStyle>;
             static fn get_alignContent() -> crate::UnityEngine::UIElements::Align;
             static fn get_alignItems() -> crate::UnityEngine::UIElements::Align;
             static fn get_alignSelf() -> crate::UnityEngine::UIElements::Align;

@@ -15,13 +15,13 @@ cordl_type! {
         }
         methods {
             inst fn AddEntry(str: __il::Gc<__il::Il2CppString>, hashCode: i32) -> __il::Gc<__il::Il2CppString>;
-            virtual(6) fn Add_Il2CppArray_i32_i32_1(key: __il::Gc<__il::Il2CppArray<char>>, start: i32, len: i32) -> __il::Gc<__il::Il2CppString> = "Add";
+            virtual(6) fn Add_Il2CppArray_i32_i32_1(key: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, start: i32, len: i32) -> __il::Gc<__il::Il2CppString> = "Add";
             virtual(7) fn Add_Il2CppString0(key: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "Add";
-            virtual(4) fn Get_Il2CppArray_i32_i32_1(key: __il::Gc<__il::Il2CppArray<char>>, start: i32, len: i32) -> __il::Gc<__il::Il2CppString> = "Get";
+            virtual(4) fn Get_Il2CppArray_i32_i32_1(key: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, start: i32, len: i32) -> __il::Gc<__il::Il2CppString> = "Get";
             virtual(5) fn Get_Il2CppString0(value: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "Get";
             inst fn Grow();
             ctor fn New();
-            static fn TextEquals(str1: __il::Gc<__il::Il2CppString>, str2: __il::Gc<__il::Il2CppArray<char>>, str2Start: i32, str2Length: i32) -> bool;
+            static fn TextEquals(str1: __il::Gc<__il::Il2CppString>, str2: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, str2Start: i32, str2Length: i32) -> bool;
             inst fn _ctor() = ".ctor";
         }
     }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ReflectionProbeBakingEffect")]
 cordl_type! {
     #[il2cpp("", "ReflectionProbeBakingEffect", feature = "ReflectionProbeBakingEffect")]
-    class ReflectionProbeBakingEffect: crate::UnityEngine::MonoBehaviour {
+    class ReflectionProbeBakingEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _material: __il::Gc<crate::UnityEngine::Material>,
         }

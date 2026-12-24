@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LocalLeaderboardViewController")]
 cordl_type! {
     #[il2cpp("", "LocalLeaderboardViewController", feature = "LocalLeaderboardViewController")]
-    class LocalLeaderboardViewController: crate::GlobalNamespace::LeaderboardViewController {
+    class LocalLeaderboardViewController: crate::GlobalNamespace::LeaderboardViewController, marker = UnityObject {
         fields {
             pub _maxNumberOfCells: i32,
             pub _leaderboardTableView: __il::Gc<crate::GlobalNamespace::LocalLeaderboardTableView>,

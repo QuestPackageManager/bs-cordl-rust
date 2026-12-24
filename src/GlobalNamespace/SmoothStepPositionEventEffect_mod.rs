@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SmoothStepPositionEventEffect")]
 cordl_type! {
     #[il2cpp("", "SmoothStepPositionEventEffect", feature = "SmoothStepPositionEventEffect")]
-    class SmoothStepPositionEventEffect: crate::UnityEngine::MonoBehaviour {
+    class SmoothStepPositionEventEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _event: crate::GlobalNamespace::BasicBeatmapEventType,
             pub _clampValue: bool,

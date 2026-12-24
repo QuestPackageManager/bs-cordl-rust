@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+QualitySettings")]
 cordl_type! {
     #[il2cpp("UnityEngine", "QualitySettings", feature = "UnityEngine+QualitySettings")]
-    class QualitySettings: crate::UnityEngine::Object {
+    class QualitySettings: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             static fn OnActiveQualityLevelChanged(previousQualityLevel: i32, currentQualityLevel: i32);
             static fn get_INTERNAL_renderPipeline() -> __il::Gc<crate::UnityEngine::ScriptableObject>;

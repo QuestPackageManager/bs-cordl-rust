@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRVirtualKeyboardSampleControls")]
 cordl_type! {
     #[il2cpp("", "OVRVirtualKeyboardSampleControls", feature = "OVRVirtualKeyboardSampleControls")]
-    class OVRVirtualKeyboardSampleControls: crate::UnityEngine::MonoBehaviour {
+    class OVRVirtualKeyboardSampleControls: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub ShowButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub MoveButton: __il::Gc<crate::UnityEngine::UI::Button>,

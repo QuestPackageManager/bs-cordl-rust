@@ -62,14 +62,14 @@ cordl_type! {
             inst fn get_CurrentSchemas() -> __il::Gc<crate::System::Collections::Generic::IList_1<__il::Gc<crate::Newtonsoft::Json::Schema::JsonSchemaModel>>>;
             virtual(19) fn get_Depth() -> i32;
             virtual(20) fn get_Path() -> __il::Gc<__il::Il2CppString>;
-            virtual(14) fn get_QuoteChar() -> char;
+            virtual(14) fn get_QuoteChar() -> __il::Il2CppChar;
             inst fn get_Reader() -> __il::Gc<crate::Newtonsoft::Json::JsonReader>;
             inst fn get_Schema() -> __il::Gc<crate::Newtonsoft::Json::Schema::JsonSchema>;
             virtual(16) fn get_TokenType() -> crate::Newtonsoft::Json::JsonToken;
             virtual(17) fn get_Value() -> __il::Gc<__il::Il2CppObject>;
             virtual(18) fn get_ValueType() -> __il::Gc<crate::System::Type>;
             inst fn remove_ValidationEventHandler(value: __il::Gc<crate::Newtonsoft::Json::Schema::ValidationEventHandler>);
-            virtual(15) fn set_QuoteChar(value: char);
+            virtual(15) fn set_QuoteChar(value: __il::Il2CppChar);
             inst fn set_Schema(value: __il::Gc<crate::Newtonsoft::Json::Schema::JsonSchema>);
         }
     }

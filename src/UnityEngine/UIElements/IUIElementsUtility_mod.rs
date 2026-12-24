@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+IUIElementsUtility")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "IUIElementsUtility", feature = "UnityEngine+UIElements+IUIElementsUtility")]
-    interface IUIElementsUtility {
+    interface IUIElementsUtility, contract = IUIElementsUtility_Methods {
         methods {
             virtual(3) fn CleanupRoots() -> bool;
             virtual(4) fn EndContainerGUIFromException(exception: __il::Gc<crate::System::Exception>) -> bool;

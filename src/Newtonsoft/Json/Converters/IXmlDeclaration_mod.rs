@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Newtonsoft+Json+Converters+IXmlDeclaration")]
 cordl_type! {
     #[il2cpp("Newtonsoft.Json.Converters", "IXmlDeclaration", feature = "Newtonsoft+Json+Converters+IXmlDeclaration")]
-    interface IXmlDeclaration {
+    interface IXmlDeclaration, contract = IXmlDeclaration_Methods {
         implements {
             crate::Newtonsoft::Json::Converters::IXmlNode,
         }

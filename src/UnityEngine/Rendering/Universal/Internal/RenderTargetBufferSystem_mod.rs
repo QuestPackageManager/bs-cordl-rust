@@ -26,8 +26,8 @@ cordl_type! {
             inst fn SetCameraSettings(desc: crate::UnityEngine::RenderTextureDescriptor, filterMode: crate::UnityEngine::FilterMode);
             inst fn Swap();
             inst fn _ctor(name: __il::Gc<__il::Il2CppString>) = ".ctor";
-            inst fn get_backBuffer() -> __il::ByRefMut<crate::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem_SwapBuffer>;
-            inst fn get_frontBuffer() -> __il::ByRefMut<crate::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem_SwapBuffer>;
+            inst fn get_backBuffer() -> crate::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem_SwapBuffer as __il::ByRefMut<crate::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem_SwapBuffer>;
+            inst fn get_frontBuffer() -> crate::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem_SwapBuffer as __il::ByRefMut<crate::UnityEngine::Rendering::Universal::Internal::RenderTargetBufferSystem_SwapBuffer>;
         }
     }
 }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+SrtpProtectionProfile")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "SrtpProtectionProfile", feature = "Org+BouncyCastle+Crypto+Tls+SrtpProtectionProfile")]
-    class SrtpProtectionProfile: __il::Il2CppObject {
+    class SrtpProtectionProfile: __il::Il2CppObject, contract = SrtpProtectionProfile_Methods {
         consts {
             SRTP_AEAD_AES_128_GCM: i32 = 7i32;
             SRTP_AEAD_AES_256_GCM: i32 = 8i32;

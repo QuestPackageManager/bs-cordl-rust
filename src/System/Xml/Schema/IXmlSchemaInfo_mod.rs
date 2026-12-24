@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Schema+IXmlSchemaInfo")]
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "IXmlSchemaInfo", feature = "System+Xml+Schema+IXmlSchemaInfo")]
-    interface IXmlSchemaInfo {
+    interface IXmlSchemaInfo, contract = IXmlSchemaInfo_Methods {
         methods {
             virtual(1) fn get_IsDefault() -> bool;
             virtual(2) fn get_IsNil() -> bool;

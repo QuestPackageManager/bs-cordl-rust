@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRTrackedKeyboardSampleControls")]
 cordl_type! {
     #[il2cpp("", "OVRTrackedKeyboardSampleControls", feature = "OVRTrackedKeyboardSampleControls")]
-    class OVRTrackedKeyboardSampleControls: crate::UnityEngine::MonoBehaviour {
+    class OVRTrackedKeyboardSampleControls: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub trackedKeyboard: __il::Gc<crate::GlobalNamespace::OVRTrackedKeyboard>,
             pub StartingFocusField: __il::Gc<crate::UnityEngine::UI::InputField>,

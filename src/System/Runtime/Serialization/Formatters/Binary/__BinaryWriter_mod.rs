@@ -36,8 +36,8 @@ cordl_type! {
             inst fn WriteByte(value: u8);
             inst fn WriteBytes_Il2CppArray0(value: __il::Gc<__il::Il2CppArray<u8>>) = "WriteBytes";
             inst fn WriteBytes_i32_i32_1(byteA: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, _cordl_size: i32) = "WriteBytes";
-            inst fn WriteChar(value: char);
-            inst fn WriteChars(value: __il::Gc<__il::Il2CppArray<char>>);
+            inst fn WriteChar(value: __il::Il2CppChar);
+            inst fn WriteChars(value: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>);
             inst fn WriteDateTime(value: crate::System::DateTime);
             inst fn WriteDecimal(value: crate::System::Decimal);
             inst fn WriteDelayedNullItem();

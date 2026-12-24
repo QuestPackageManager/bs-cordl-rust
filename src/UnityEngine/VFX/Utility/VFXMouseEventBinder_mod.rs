@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+Utility+VFXMouseEventBinder")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXMouseEventBinder", feature = "UnityEngine+VFX+Utility+VFXMouseEventBinder")]
-    class VFXMouseEventBinder: crate::UnityEngine::VFX::Utility::VFXEventBinderBase {
+    class VFXMouseEventBinder: crate::UnityEngine::VFX::Utility::VFXEventBinderBase, marker = UnityObject {
         fields {
             pub activation: crate::UnityEngine::VFX::Utility::VFXMouseEventBinder_Activation,
             pub position: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,

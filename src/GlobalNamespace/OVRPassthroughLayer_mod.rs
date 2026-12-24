@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRPassthroughLayer")]
 cordl_type! {
     #[il2cpp("", "OVRPassthroughLayer", feature = "OVRPassthroughLayer")]
-    class OVRPassthroughLayer: crate::UnityEngine::MonoBehaviour {
+    class OVRPassthroughLayer: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub projectionSurfaceType: crate::GlobalNamespace::OVRPassthroughLayer_ProjectionSurfaceType,
             pub overlayType: crate::GlobalNamespace::OVROverlay_OverlayType,
@@ -133,7 +133,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRPassthroughLayer+BaseGeneratedStyleHandler")]
 cordl_type! {
     #[il2cpp("", "OVRPassthroughLayer/BaseGeneratedStyleHandler", feature = "OVRPassthroughLayer+BaseGeneratedStyleHandler")]
-    class OVRPassthroughLayer_BaseGeneratedStyleHandler: __il::Il2CppObject {
+    class OVRPassthroughLayer_BaseGeneratedStyleHandler: __il::Il2CppObject, contract = OVRPassthroughLayer_BaseGeneratedStyleHandler_Methods {
         implements {
             crate::GlobalNamespace::OVRPassthroughLayer_IStyleHandler,
         }
@@ -153,7 +153,7 @@ cordl_type! {
             inst fn WriteFloatToColorMap(index: i32, value: f32);
             inst fn _ctor(colorMapDataHandler: __il::ByRefMut<crate::System::Runtime::InteropServices::GCHandle>, colorMapData: __il::Gc<__il::Il2CppArray<u8>>) = ".ctor";
             inst fn get_IsValid() -> bool;
-            virtual(8) fn get_MapSize() -> u32;
+            abstract(8) fn get_MapSize() -> u32;
         }
     }
 }
@@ -214,7 +214,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRPassthroughLayer+IStyleHandler")]
 cordl_type! {
     #[il2cpp("", "OVRPassthroughLayer/IStyleHandler", feature = "OVRPassthroughLayer+IStyleHandler")]
-    interface OVRPassthroughLayer_IStyleHandler {
+    interface OVRPassthroughLayer_IStyleHandler, contract = OVRPassthroughLayer_IStyleHandler_Methods {
         methods {
             virtual(0) fn ApplyStyleSettings(style: __il::ByRefMut<crate::GlobalNamespace::OVRPlugin_InsightPassthroughStyle2>);
             virtual(3) fn Clear();

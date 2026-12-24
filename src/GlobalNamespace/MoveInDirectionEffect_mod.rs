@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MoveInDirectionEffect")]
 cordl_type! {
     #[il2cpp("", "MoveInDirectionEffect", feature = "MoveInDirectionEffect")]
-    class MoveInDirectionEffect: crate::GlobalNamespace::FloatFxGroupEffectTarget {
+    class MoveInDirectionEffect: crate::GlobalNamespace::FloatFxGroupEffectTarget, marker = UnityObject {
         fields {
             pub _transform: __il::Gc<crate::UnityEngine::Transform>,
             pub _moveOrigin: crate::UnityEngine::Vector3,

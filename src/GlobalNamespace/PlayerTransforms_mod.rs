@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlayerTransforms")]
 cordl_type! {
     #[il2cpp("", "PlayerTransforms", feature = "PlayerTransforms")]
-    class PlayerTransforms: crate::UnityEngine::MonoBehaviour {
+    class PlayerTransforms: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _headTransform: __il::Gc<crate::UnityEngine::Transform>,
             pub _originTransform: __il::Gc<crate::UnityEngine::Transform>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+GuiRenderer")]
 cordl_type! {
     #[il2cpp("Zenject", "GuiRenderer", feature = "Zenject+GuiRenderer")]
-    class GuiRenderer: crate::UnityEngine::MonoBehaviour {
+    class GuiRenderer: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _renderableManager: __il::Gc<crate::Zenject::GuiRenderableManager>,
         }

@@ -15,7 +15,7 @@ cordl_type! {
             pub m_OtherBodyAngularVelocity: crate::UnityEngine::Vector3,
         }
         methods {
-            inst fn GetContactPair(index: i32) -> __il::ByRefMut<crate::UnityEngine::ContactPair>;
+            inst fn GetContactPair(index: i32) -> crate::UnityEngine::ContactPair as __il::ByRefMut<crate::UnityEngine::ContactPair>;
             inst fn GetContactPair_Internal(index: i32) -> __il::Gc<__il::Il2CppObject>;
             inst fn get_Body() -> __il::Gc<crate::UnityEngine::Component>;
             inst fn get_BodyInstanceID() -> i32;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SetFrustumPlanes")]
 cordl_type! {
     #[il2cpp("", "SetFrustumPlanes", feature = "SetFrustumPlanes")]
-    class SetFrustumPlanes: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, fields_at = 0x19 {
+    class SetFrustumPlanes: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, fields_at = 0x19, marker = UnityObject {
         fields {
             pub Visualise: bool,
             pub _pass: __il::Gc<crate::GlobalNamespace::SetFrustumPlanesPass>,

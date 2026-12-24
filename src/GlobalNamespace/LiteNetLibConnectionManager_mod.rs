@@ -182,7 +182,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_LiteNetLibConnectionManager+LiteNetLibConnectionParamsBase")]
 cordl_type! {
     #[il2cpp("", "LiteNetLibConnectionManager/LiteNetLibConnectionParamsBase", feature = "LiteNetLibConnectionManager+LiteNetLibConnectionParamsBase")]
-    class LiteNetLibConnectionManager_LiteNetLibConnectionParamsBase: __il::Il2CppObject {
+    class LiteNetLibConnectionManager_LiteNetLibConnectionParamsBase: __il::Il2CppObject, contract = LiteNetLibConnectionManager_LiteNetLibConnectionParamsBase_Methods {
         implements {
             crate::GlobalNamespace::IConnectionInitParams_1<__il::Gc<crate::GlobalNamespace::LiteNetLibConnectionManager>>,
         }

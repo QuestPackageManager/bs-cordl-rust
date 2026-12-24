@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+CubemapArray")]
 cordl_type! {
     #[il2cpp("UnityEngine", "CubemapArray", feature = "UnityEngine+CubemapArray")]
-    class CubemapArray: crate::UnityEngine::Texture {
+    class CubemapArray: crate::UnityEngine::Texture, marker = UnityObject {
         methods {
             inst fn ApplyImpl(updateMipmaps: bool, makeNoLongerReadable: bool);
             static fn ApplyImpl_Injected(_unity_self: crate::System::IntPtr, updateMipmaps: bool, makeNoLongerReadable: bool);

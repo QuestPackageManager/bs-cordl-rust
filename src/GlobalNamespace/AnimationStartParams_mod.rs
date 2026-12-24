@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AnimationStartParams")]
 cordl_type! {
     #[il2cpp("", "AnimationStartParams", feature = "AnimationStartParams")]
-    class AnimationStartParams: crate::UnityEngine::MonoBehaviour {
+    class AnimationStartParams: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _timeOffset: f32,
             pub _speed: f32,

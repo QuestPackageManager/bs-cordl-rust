@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LeaderboardEntry")]
 cordl_type! {
     #[il2cpp("", "LeaderboardEntry", feature = "LeaderboardEntry")]
-    class LeaderboardEntry: crate::UnityEngine::MonoBehaviour {
+    class LeaderboardEntry: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _scoreText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _playerNameText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

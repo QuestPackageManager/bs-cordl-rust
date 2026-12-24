@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CombineGroupIdToVector4FloatFxGroupEffectTarget")]
 cordl_type! {
     #[il2cpp("", "CombineGroupIdToVector4FloatFxGroupEffectTarget", feature = "CombineGroupIdToVector4FloatFxGroupEffectTarget")]
-    class CombineGroupIdToVector4FloatFxGroupEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget {
+    class CombineGroupIdToVector4FloatFxGroupEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget, marker = UnityObject {
         fields {
             pub _propertyName: __il::Gc<__il::Il2CppString>,
             pub _materialPropertyBlockController: __il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>,

@@ -13,9 +13,9 @@ cordl_type! {
             static fn IPv4AddressToString_u32_0(address: u32) -> __il::Gc<__il::Il2CppString> = "IPv4AddressToString";
             static fn IPv6AddressToString(address: __il::Gc<__il::Il2CppArray<u16>>, scopeId: u32) -> __il::Gc<__il::Il2CppString>;
             static fn IPv6AddressToStringHelper(address: __il::Gc<__il::Il2CppArray<u16>>, scopeId: u32) -> __il::Gc<crate::System::Text::StringBuilder>;
-            static fn Ipv4StringToAddress(ipSpan: crate::System::ReadOnlySpan_1<char>, address: __il::ByRefMut<i64>) -> bool;
-            static fn Ipv6StringToAddress(ipSpan: crate::System::ReadOnlySpan_1<char>, numbers: __il::Gc<__il::Il2CppObject>, numbersLength: i32, scope: __il::ByRefMut<u32>) -> bool;
-            static fn Parse(ipSpan: crate::System::ReadOnlySpan_1<char>, tryParse: bool) -> __il::Gc<crate::System::Net::IPAddress>;
+            static fn Ipv4StringToAddress(ipSpan: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, address: __il::ByRefMut<i64>) -> bool;
+            static fn Ipv6StringToAddress(ipSpan: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, numbers: __il::Gc<__il::Il2CppObject>, numbersLength: i32, scope: __il::ByRefMut<u32>) -> bool;
+            static fn Parse(ipSpan: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, tryParse: bool) -> __il::Gc<crate::System::Net::IPAddress>;
             static fn Reverse(number: u16) -> u16;
         }
     }

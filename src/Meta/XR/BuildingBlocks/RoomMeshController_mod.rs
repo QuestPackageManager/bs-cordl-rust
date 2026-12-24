@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+BuildingBlocks+RoomMeshController")]
 cordl_type! {
     #[il2cpp("Meta.XR.BuildingBlocks", "RoomMeshController", feature = "Meta+XR+BuildingBlocks+RoomMeshController")]
-    class RoomMeshController: crate::UnityEngine::MonoBehaviour {
+    class RoomMeshController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _meshPrefab: __il::Gc<crate::UnityEngine::GameObject>,
             pub _roomMeshEvent: __il::Gc<crate::Meta::XR::BuildingBlocks::RoomMeshEvent>,

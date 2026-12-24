@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLobbyController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLobbyController", feature = "MultiplayerLobbyController")]
-    class MultiplayerLobbyController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLobbyController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _innerCircleRadius: f32,
             pub _minOuterCircleRadius: f32,

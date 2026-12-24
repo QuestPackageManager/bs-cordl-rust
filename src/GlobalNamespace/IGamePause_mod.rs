@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IGamePause")]
 cordl_type! {
     #[il2cpp("", "IGamePause", feature = "IGamePause")]
-    interface IGamePause {
+    interface IGamePause, contract = IGamePause_Methods {
         methods {
             virtual(7) fn Pause();
             virtual(9) fn Resume();

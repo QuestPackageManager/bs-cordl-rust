@@ -32,7 +32,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+UQuery+IVisualPredicateWrapper")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "UQuery/IVisualPredicateWrapper", feature = "UnityEngine+UIElements+UQuery+IVisualPredicateWrapper")]
-    interface UQuery_IVisualPredicateWrapper {
+    interface UQuery_IVisualPredicateWrapper, contract = UQuery_IVisualPredicateWrapper_Methods {
         methods {
             virtual(0) fn Predicate(e: __il::Gc<__il::Il2CppObject>) -> bool;
         }
@@ -55,12 +55,12 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+UQuery+SingleQueryMatcher")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "UQuery/SingleQueryMatcher", feature = "UnityEngine+UIElements+UQuery+SingleQueryMatcher")]
-    class UQuery_SingleQueryMatcher: crate::UnityEngine::UIElements::UQuery_UQueryMatcher {
+    class UQuery_SingleQueryMatcher: crate::UnityEngine::UIElements::UQuery_UQueryMatcher, contract = UQuery_SingleQueryMatcher_Methods {
         fields {
             pub _match_k__BackingField: __il::Gc<crate::UnityEngine::UIElements::VisualElement>,
         }
         methods {
-            virtual(8) fn CreateNew() -> __il::Gc<crate::UnityEngine::UIElements::UQuery_SingleQueryMatcher>;
+            abstract(8) fn CreateNew() -> __il::Gc<crate::UnityEngine::UIElements::UQuery_SingleQueryMatcher>;
             inst fn IsInUse() -> bool;
             ctor fn New();
             virtual(7) fn Run(root: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, matchers: __il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::UIElements::RuleMatcher>>);
@@ -73,7 +73,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+UQuery+UQueryMatcher")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "UQuery/UQueryMatcher", feature = "UnityEngine+UIElements+UQuery+UQueryMatcher")]
-    class UQuery_UQueryMatcher: crate::UnityEngine::UIElements::StyleSheets::HierarchyTraversal {
+    class UQuery_UQueryMatcher: crate::UnityEngine::UIElements::StyleSheets::HierarchyTraversal, contract = UQuery_UQueryMatcher_Methods {
         fields {
             pub m_Matchers: __il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::UIElements::RuleMatcher>>,
         }

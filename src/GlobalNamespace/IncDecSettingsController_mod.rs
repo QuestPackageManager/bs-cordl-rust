@@ -2,14 +2,14 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IncDecSettingsController")]
 cordl_type! {
     #[il2cpp("", "IncDecSettingsController", feature = "IncDecSettingsController")]
-    class IncDecSettingsController: crate::UnityEngine::MonoBehaviour {
+    class IncDecSettingsController: crate::UnityEngine::MonoBehaviour, contract = IncDecSettingsController_Methods, marker = UnityObject {
         fields {
             pub _stepValuePicker: __il::Gc<crate::GlobalNamespace::StepValuePicker>,
         }
         methods {
             virtual(4) fn Awake();
-            virtual(6) fn DecButtonPressed();
-            virtual(5) fn IncButtonPressed();
+            abstract(6) fn DecButtonPressed();
+            abstract(5) fn IncButtonPressed();
             ctor fn New();
             inst fn OnDestroy();
             inst fn _ctor() = ".ctor";

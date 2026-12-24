@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Math+Raw+Nat320")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Math.Raw", "Nat320", feature = "Org+BouncyCastle+Math+Raw+Nat320")]
-    class Nat320: __il::Il2CppObject {
+    class Nat320: __il::Il2CppObject, contract = Nat320_Methods {
         methods {
             static fn Copy64_Il2CppArray0(x: __il::Gc<__il::Il2CppArray<u64>>, z: __il::Gc<__il::Il2CppArray<u64>>) = "Copy64";
             static fn Copy64_i32_Il2CppArray_i32_1(x: __il::Gc<__il::Il2CppArray<u64>>, xOff: i32, z: __il::Gc<__il::Il2CppArray<u64>>, zOff: i32) = "Copy64";

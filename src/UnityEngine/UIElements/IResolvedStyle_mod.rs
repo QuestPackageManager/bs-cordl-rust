@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+IResolvedStyle")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "IResolvedStyle", feature = "UnityEngine+UIElements+IResolvedStyle")]
-    interface IResolvedStyle {
+    interface IResolvedStyle, contract = IResolvedStyle_Methods {
         methods {
             virtual(0) fn get_alignContent() -> crate::UnityEngine::UIElements::Align;
             virtual(1) fn get_alignItems() -> crate::UnityEngine::UIElements::Align;

@@ -5,8 +5,8 @@ cordl_type! {
     class BitConverter: __il::Il2CppObject {
         methods {
             static fn DoubleToInt64Bits(value: f64) -> i64;
+            static fn GetBytes_Il2CppChar1(value: __il::Il2CppChar) -> __il::Gc<__il::Il2CppArray<u8>> = "GetBytes";
             static fn GetBytes__cordl_bool0(value: bool) -> __il::Gc<__il::Il2CppArray<u8>> = "GetBytes";
-            static fn GetBytes__cordl_char1(value: char) -> __il::Gc<__il::Il2CppArray<u8>> = "GetBytes";
             static fn GetBytes_f32_8(value: f32) -> __il::Gc<__il::Il2CppArray<u8>> = "GetBytes";
             static fn GetBytes_f64_9(value: f64) -> __il::Gc<__il::Il2CppArray<u8>> = "GetBytes";
             static fn GetBytes_i16_2(value: i16) -> __il::Gc<__il::Il2CppArray<u8>> = "GetBytes";
@@ -18,7 +18,7 @@ cordl_type! {
             static fn Int32BitsToSingle(value: i32) -> f32;
             static fn Int64BitsToDouble(value: i64) -> f64;
             static fn SingleToInt32Bits(value: f32) -> i32;
-            static fn ToChar(value: __il::Gc<__il::Il2CppArray<u8>>, startIndex: i32) -> char;
+            static fn ToChar(value: __il::Gc<__il::Il2CppArray<u8>>, startIndex: i32) -> __il::Il2CppChar;
             static fn ToDouble(value: __il::Gc<__il::Il2CppArray<u8>>, startIndex: i32) -> f64;
             static fn ToInt16(value: __il::Gc<__il::Il2CppArray<u8>>, startIndex: i32) -> i16;
             static fn ToInt32(value: __il::Gc<__il::Il2CppArray<u8>>, startIndex: i32) -> i32;

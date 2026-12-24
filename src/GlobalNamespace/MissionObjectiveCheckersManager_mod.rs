@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionObjectiveCheckersManager")]
 cordl_type! {
     #[il2cpp("", "MissionObjectiveCheckersManager", feature = "MissionObjectiveCheckersManager")]
-    class MissionObjectiveCheckersManager: crate::UnityEngine::MonoBehaviour {
+    class MissionObjectiveCheckersManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _missionObjectiveCheckers: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::MissionObjectiveChecker>>>,
             pub _initData: __il::Gc<crate::GlobalNamespace::MissionObjectiveCheckersManager_InitData>,

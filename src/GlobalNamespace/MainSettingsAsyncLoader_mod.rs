@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MainSettingsAsyncLoader")]
 cordl_type! {
     #[il2cpp("", "MainSettingsAsyncLoader", feature = "MainSettingsAsyncLoader")]
-    class MainSettingsAsyncLoader: crate::BGLib::AppFlow::Initialization::AsyncLoader {
+    class MainSettingsAsyncLoader: crate::BGLib::AppFlow::Initialization::AsyncLoader, marker = UnityObject {
         fields {
             pub _networkConfig: __il::Gc<crate::GlobalNamespace::NetworkConfigSO>,
             pub _settingsManager: __il::Gc<crate::GlobalNamespace::SettingsManager>,

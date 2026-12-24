@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerPlayersManager")]
 cordl_type! {
     #[il2cpp("", "MultiplayerPlayersManager", feature = "MultiplayerPlayersManager")]
-    class MultiplayerPlayersManager: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerPlayersManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IMultiplayerLevelEndActionsPublisher,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SimpleAudioPlayer")]
 cordl_type! {
     #[il2cpp("", "SimpleAudioPlayer", feature = "SimpleAudioPlayer")]
-    class SimpleAudioPlayer: crate::GlobalNamespace::AudioPlayerBase {
+    class SimpleAudioPlayer: crate::GlobalNamespace::AudioPlayerBase, marker = UnityObject {
         fields {
             pub _audioClip: __il::Gc<crate::UnityEngine::AudioClip>,
             pub _audioSource: __il::Gc<crate::UnityEngine::AudioSource>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ImmediateRankUIPanel")]
 cordl_type! {
     #[il2cpp("", "ImmediateRankUIPanel", feature = "ImmediateRankUIPanel")]
-    class ImmediateRankUIPanel: crate::UnityEngine::MonoBehaviour {
+    class ImmediateRankUIPanel: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _rankText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _relativeScoreText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

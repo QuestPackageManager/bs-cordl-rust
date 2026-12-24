@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+CircleTouchable")]
 cordl_type! {
     #[il2cpp("HMUI", "CircleTouchable", feature = "HMUI+CircleTouchable")]
-    class CircleTouchable: crate::HMUI::Touchable {
+    class CircleTouchable: crate::HMUI::Touchable, marker = UnityObject {
         fields {
             pub _minRadius: f32,
             pub _maxRadius: f32,

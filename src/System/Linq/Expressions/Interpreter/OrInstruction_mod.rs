@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+OrInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "OrInstruction", feature = "System+Linq+Expressions+Interpreter+OrInstruction")]
-    class OrInstruction: crate::System::Linq::Expressions::Interpreter::Instruction {
+    class OrInstruction: crate::System::Linq::Expressions::Interpreter::Instruction, contract = OrInstruction_Methods {
         types {
             #[cfg(feature = "System+Linq+Expressions+Interpreter+OrInstruction+OrBoolean")]
             pub OrBoolean = crate::System::Linq::Expressions::Interpreter::OrInstruction_OrBoolean;

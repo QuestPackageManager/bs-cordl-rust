@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RuntimeLightWithLightGroupIds")]
 cordl_type! {
     #[il2cpp("", "RuntimeLightWithLightGroupIds", feature = "RuntimeLightWithLightGroupIds")]
-    class RuntimeLightWithLightGroupIds: crate::GlobalNamespace::LightWithIds {
+    class RuntimeLightWithLightGroupIds: crate::GlobalNamespace::LightWithIds, contract = RuntimeLightWithLightGroupIds_Methods, marker = UnityObject {
         fields {
             pub _lightGroupList: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::LightGroup>>>,
             pub _intensity: f32,
@@ -16,7 +16,7 @@ cordl_type! {
         }
         methods {
             virtual(4) fn Awake();
-            virtual(8) fn ColorWasSet(color: crate::UnityEngine::Color);
+            abstract(8) fn ColorWasSet(color: crate::UnityEngine::Color);
             virtual(6) fn GetLightWithIds() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::GlobalNamespace::LightWithIds_LightWithId>>>;
             ctor fn New();
             inst fn ProcessColor(color: crate::UnityEngine::Color, intensity: f32) -> crate::UnityEngine::Color;

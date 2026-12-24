@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SettingsFlowCoordinator")]
 cordl_type! {
     #[il2cpp("", "SettingsFlowCoordinator", feature = "SettingsFlowCoordinator")]
-    class SettingsFlowCoordinator: crate::HMUI::FlowCoordinator {
+    class SettingsFlowCoordinator: crate::HMUI::FlowCoordinator, marker = UnityObject {
         fields {
             pub didFinishEvent: __il::Gc<crate::System::Action_2<__il::Gc<crate::GlobalNamespace::SettingsFlowCoordinator>, crate::GlobalNamespace::SettingsFlowCoordinator_FinishAction>>,
             pub _mainSettingsMenuViewController: __il::Gc<crate::GlobalNamespace::MainSettingsMenuViewController>,

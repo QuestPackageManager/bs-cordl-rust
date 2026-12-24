@@ -43,7 +43,7 @@ cordl_type! {
             inst fn Get_TetrahedronCacheIndex(instance: crate::UnityEngine::Rendering::InstanceHandle) -> i32;
             inst fn Get_VisibleInPreviousFrame(instance: crate::UnityEngine::Rendering::InstanceHandle) -> bool;
             inst fn Get_WorldAABB(instance: crate::UnityEngine::Rendering::InstanceHandle) -> crate::UnityEngine::Rendering::AABB;
-            inst fn Get_WorldBounds(instance: crate::UnityEngine::Rendering::InstanceHandle) -> __il::ByRefMut<crate::UnityEngine::Rendering::AABB>;
+            inst fn Get_WorldBounds(instance: crate::UnityEngine::Rendering::InstanceHandle) -> crate::UnityEngine::Rendering::AABB as __il::ByRefMut<crate::UnityEngine::Rendering::AABB>;
             inst fn Grow(newCapacity: i32);
             inst fn IndexToInstance(index: i32) -> crate::UnityEngine::Rendering::InstanceHandle;
             inst fn Initialize(initCapacity: i32);

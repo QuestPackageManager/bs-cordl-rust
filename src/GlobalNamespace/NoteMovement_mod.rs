@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteMovement")]
 cordl_type! {
     #[il2cpp("", "NoteMovement", feature = "NoteMovement")]
-    class NoteMovement: crate::UnityEngine::MonoBehaviour {
+    class NoteMovement: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _waiting: __il::Gc<crate::GlobalNamespace::NoteWaiting>,
             pub _floorMovement: __il::Gc<crate::GlobalNamespace::NoteFloorMovement>,

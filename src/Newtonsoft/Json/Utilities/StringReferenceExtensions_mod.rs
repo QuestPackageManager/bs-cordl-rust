@@ -5,7 +5,7 @@ cordl_type! {
     class StringReferenceExtensions: __il::Il2CppObject {
         methods {
             static fn EndsWith(s: crate::Newtonsoft::Json::Utilities::StringReference, text: __il::Gc<__il::Il2CppString>) -> bool;
-            static fn IndexOf(s: crate::Newtonsoft::Json::Utilities::StringReference, c: char, startIndex: i32, length: i32) -> i32;
+            static fn IndexOf(s: crate::Newtonsoft::Json::Utilities::StringReference, c: __il::Il2CppChar, startIndex: i32, length: i32) -> i32;
             static fn StartsWith(s: crate::Newtonsoft::Json::Utilities::StringReference, text: __il::Gc<__il::Il2CppString>) -> bool;
         }
     }

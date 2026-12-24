@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+HorizontalOrVerticalLayoutGroup")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "HorizontalOrVerticalLayoutGroup", feature = "UnityEngine+UI+HorizontalOrVerticalLayoutGroup")]
-    class HorizontalOrVerticalLayoutGroup: crate::UnityEngine::UI::LayoutGroup {
+    class HorizontalOrVerticalLayoutGroup: crate::UnityEngine::UI::LayoutGroup, contract = HorizontalOrVerticalLayoutGroup_Methods, marker = UnityObject {
         fields {
             pub m_Spacing: f32,
             pub m_ChildForceExpandWidth: bool,

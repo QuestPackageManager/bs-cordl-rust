@@ -55,7 +55,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UI+DefaultControls+IFactoryControls")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "DefaultControls/IFactoryControls", feature = "UnityEngine+UI+DefaultControls+IFactoryControls")]
-    interface DefaultControls_IFactoryControls {
+    interface DefaultControls_IFactoryControls, contract = DefaultControls_IFactoryControls_Methods {
         methods {
             virtual(0) fn CreateGameObject(name: __il::Gc<__il::Il2CppString>, components: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Type>>>) -> __il::Gc<crate::UnityEngine::GameObject>;
         }

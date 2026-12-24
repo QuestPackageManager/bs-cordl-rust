@@ -13,7 +13,7 @@ cordl_type! {
             inst fn GetEnumerator() -> crate::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::CompilerContextData_NativePassIterator;
             inst fn MoveNext() -> bool;
             inst fn _ctor(ctx: __il::Gc<__il::Il2CppObject>) = ".ctor";
-            inst fn get_Current() -> __il::ByRefMut<crate::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::NativePassData>;
+            inst fn get_Current() -> crate::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::NativePassData as __il::ByRefMut<crate::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::NativePassData>;
         }
     }
 }
@@ -31,7 +31,7 @@ cordl_type! {
             inst fn GetEnumerator() -> crate::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::CompilerContextData_PassIterator;
             inst fn MoveNext() -> bool;
             inst fn _ctor(ctx: __il::Gc<__il::Il2CppObject>) = ".ctor";
-            inst fn get_Current() -> __il::ByRefMut<crate::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::PassData>;
+            inst fn get_Current() -> crate::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::PassData as __il::ByRefMut<crate::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::PassData>;
         }
     }
 }

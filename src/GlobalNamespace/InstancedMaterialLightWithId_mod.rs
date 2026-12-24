@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_InstancedMaterialLightWithId")]
 cordl_type! {
     #[il2cpp("", "InstancedMaterialLightWithId", feature = "InstancedMaterialLightWithId")]
-    class InstancedMaterialLightWithId: crate::GlobalNamespace::LightWithIdMonoBehaviour {
+    class InstancedMaterialLightWithId: crate::GlobalNamespace::LightWithIdMonoBehaviour, marker = UnityObject {
         fields {
             pub _materialPropertyBlockColorSetter: __il::Gc<crate::GlobalNamespace::MaterialPropertyBlockColorSetter>,
             pub _setColorOnly: bool,

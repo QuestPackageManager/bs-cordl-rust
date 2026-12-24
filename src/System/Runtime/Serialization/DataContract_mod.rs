@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+Serialization+DataContract")]
 cordl_type! {
     #[il2cpp("System.Runtime.Serialization", "DataContract", feature = "System+Runtime+Serialization+DataContract")]
-    class DataContract: __il::Il2CppObject {
+    class DataContract: __il::Il2CppObject, contract = DataContract_Methods {
         fields {
             pub name: __il::Gc<crate::System::Xml::XmlDictionaryString>,
             pub ns: __il::Gc<crate::System::Xml::XmlDictionaryString>,
@@ -65,10 +65,10 @@ cordl_type! {
             virtual(16) fn GetValidContract_SerializationMode0(mode: crate::System::Runtime::Serialization::SerializationMode) -> __il::Gc<crate::System::Runtime::Serialization::DataContract> = "GetValidContract";
             static fn ImportKnownTypeAttributes_Dictionary_2_ByRefMut1(_cordl_type: __il::Gc<crate::System::Type>, typesChecked: __il::Gc<crate::System::Collections::Generic::Dictionary_2<__il::Gc<crate::System::Type>, __il::Gc<crate::System::Type>>>, knownDataContracts: __il::ByRefMut<__il::Gc<crate::System::Collections::Generic::Dictionary_2<__il::Gc<crate::System::Xml::XmlQualifiedName>, __il::Gc<crate::System::Runtime::Serialization::DataContract>>>>) = "ImportKnownTypeAttributes";
             static fn ImportKnownTypeAttributes_Type0(_cordl_type: __il::Gc<crate::System::Type>) -> __il::Gc<crate::System::Collections::Generic::Dictionary_2<__il::Gc<crate::System::Xml::XmlQualifiedName>, __il::Gc<crate::System::Runtime::Serialization::DataContract>>> = "ImportKnownTypeAttributes";
-            static fn IsAlpha(ch: char) -> bool;
+            static fn IsAlpha(ch: __il::Il2CppChar) -> bool;
             static fn IsAsciiLocalName(localName: __il::Gc<__il::Il2CppString>) -> bool;
             static fn IsBuiltInNamespace(ns: __il::Gc<__il::Il2CppString>) -> bool;
-            static fn IsDigit(ch: char) -> bool;
+            static fn IsDigit(ch: __il::Il2CppChar) -> bool;
             inst fn IsEqualOrChecked(other: __il::Gc<__il::Il2CppObject>, checkedContracts: __il::Gc<crate::System::Collections::Generic::Dictionary_2<__il::Gc<crate::System::Runtime::Serialization::DataContractPairKey>, __il::Gc<__il::Il2CppObject>>>) -> bool;
             static fn IsTypeNullable(_cordl_type: __il::Gc<crate::System::Type>) -> bool;
             static fn IsTypeSerializable_Dictionary_2_1(_cordl_type: __il::Gc<crate::System::Type>, previousCollectionTypes: __il::Gc<crate::System::Collections::Generic::Dictionary_2<__il::Gc<crate::System::Type>, __il::Gc<__il::Il2CppObject>>>) -> bool = "IsTypeSerializable";

@@ -782,7 +782,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+IStyleProperty")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/IStyleProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+IStyleProperty")]
-    interface ResolvedStyleAccessPropertyBag_IStyleProperty {
+    interface ResolvedStyleAccessPropertyBag_IStyleProperty, contract = ResolvedStyleAccessPropertyBag_IStyleProperty_Methods {
         implements {
             crate::Unity::Properties::IProperty,
             crate::Unity::Properties::IPropertyAccept_1<__il::Gc<crate::UnityEngine::UIElements::ResolvedStyleAccess>>,
@@ -1085,7 +1085,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedBackgroundPositionProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedBackgroundPositionProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedBackgroundPositionProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::BackgroundPosition> {
+    class ResolvedStyleAccessPropertyBag_ResolvedBackgroundPositionProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::BackgroundPosition>, contract = ResolvedStyleAccessPropertyBag_ResolvedBackgroundPositionProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1097,7 +1097,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedBackgroundProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedBackgroundProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedBackgroundProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::Background> {
+    class ResolvedStyleAccessPropertyBag_ResolvedBackgroundProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::Background>, contract = ResolvedStyleAccessPropertyBag_ResolvedBackgroundProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1109,7 +1109,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedBackgroundRepeatProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedBackgroundRepeatProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedBackgroundRepeatProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::BackgroundRepeat> {
+    class ResolvedStyleAccessPropertyBag_ResolvedBackgroundRepeatProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::BackgroundRepeat>, contract = ResolvedStyleAccessPropertyBag_ResolvedBackgroundRepeatProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1121,7 +1121,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedBackgroundSizeProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedBackgroundSizeProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedBackgroundSizeProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::BackgroundSize> {
+    class ResolvedStyleAccessPropertyBag_ResolvedBackgroundSizeProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::BackgroundSize>, contract = ResolvedStyleAccessPropertyBag_ResolvedBackgroundSizeProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1133,7 +1133,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedColorProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedColorProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedColorProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::Color> {
+    class ResolvedStyleAccessPropertyBag_ResolvedColorProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::Color>, contract = ResolvedStyleAccessPropertyBag_ResolvedColorProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1145,7 +1145,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedEnumProperty`1", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedEnumProperty_1")]
-    class ResolvedStyleAccessPropertyBag_ResolvedEnumProperty_1<TValue>: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<TValue> {
+    class ResolvedStyleAccessPropertyBag_ResolvedEnumProperty_1<TValue>: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<TValue>, contract = ResolvedStyleAccessPropertyBag_ResolvedEnumProperty_1_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1157,7 +1157,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedFloatProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedFloatProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedFloatProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<f32> {
+    class ResolvedStyleAccessPropertyBag_ResolvedFloatProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<f32>, contract = ResolvedStyleAccessPropertyBag_ResolvedFloatProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1169,7 +1169,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedFontDefinitionProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedFontDefinitionProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedFontDefinitionProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::FontDefinition> {
+    class ResolvedStyleAccessPropertyBag_ResolvedFontDefinitionProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::FontDefinition>, contract = ResolvedStyleAccessPropertyBag_ResolvedFontDefinitionProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1181,7 +1181,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedFontProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedFontProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedFontProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<__il::Gc<crate::UnityEngine::Font>> {
+    class ResolvedStyleAccessPropertyBag_ResolvedFontProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<__il::Gc<crate::UnityEngine::Font>>, contract = ResolvedStyleAccessPropertyBag_ResolvedFontProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1193,7 +1193,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedIntProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedIntProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedIntProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<i32> {
+    class ResolvedStyleAccessPropertyBag_ResolvedIntProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<i32>, contract = ResolvedStyleAccessPropertyBag_ResolvedIntProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1205,7 +1205,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedListProperty`1", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedListProperty_1")]
-    class ResolvedStyleAccessPropertyBag_ResolvedListProperty_1<T>: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<__il::Gc<crate::System::Collections::Generic::IEnumerable_1<T>>> {
+    class ResolvedStyleAccessPropertyBag_ResolvedListProperty_1<T>: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<__il::Gc<crate::System::Collections::Generic::IEnumerable_1<T>>>, contract = ResolvedStyleAccessPropertyBag_ResolvedListProperty_1_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1217,7 +1217,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedMaterialDefinitionProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedMaterialDefinitionProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedMaterialDefinitionProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::MaterialDefinition> {
+    class ResolvedStyleAccessPropertyBag_ResolvedMaterialDefinitionProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::MaterialDefinition>, contract = ResolvedStyleAccessPropertyBag_ResolvedMaterialDefinitionProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1229,7 +1229,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedRatioProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedRatioProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedRatioProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::Ratio> {
+    class ResolvedStyleAccessPropertyBag_ResolvedRatioProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::Ratio>, contract = ResolvedStyleAccessPropertyBag_ResolvedRatioProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1241,7 +1241,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedRotateProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedRotateProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedRotateProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::Rotate> {
+    class ResolvedStyleAccessPropertyBag_ResolvedRotateProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::Rotate>, contract = ResolvedStyleAccessPropertyBag_ResolvedRotateProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1253,7 +1253,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedScaleProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedScaleProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedScaleProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::Scale> {
+    class ResolvedStyleAccessPropertyBag_ResolvedScaleProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::Scale>, contract = ResolvedStyleAccessPropertyBag_ResolvedScaleProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1265,7 +1265,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedStyleFloatProperty", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedStyleFloatProperty")]
-    class ResolvedStyleAccessPropertyBag_ResolvedStyleFloatProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::StyleFloat> {
+    class ResolvedStyleAccessPropertyBag_ResolvedStyleFloatProperty: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::UIElements::StyleFloat>, contract = ResolvedStyleAccessPropertyBag_ResolvedStyleFloatProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1277,7 +1277,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedStyleProperty`1", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedStyleProperty_1")]
-    class ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<TValue>: crate::Unity::Properties::Property_2<__il::Gc<crate::UnityEngine::UIElements::ResolvedStyleAccess>, TValue> {
+    class ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<TValue>: crate::Unity::Properties::Property_2<__il::Gc<crate::UnityEngine::UIElements::ResolvedStyleAccess>, TValue>, contract = ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1_Methods {
         implements {
             crate::Unity::Properties::IProperty,
             crate::Unity::Properties::IPropertyAccept_1<__il::Gc<crate::UnityEngine::UIElements::ResolvedStyleAccess>>,
@@ -1287,7 +1287,7 @@ cordl_type! {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
-            virtual(19) fn get_ussName() -> __il::Gc<__il::Il2CppString>;
+            abstract(19) fn get_ussName() -> __il::Gc<__il::Il2CppString>;
         }
     }
 }
@@ -1296,7 +1296,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ResolvedStyleAccessPropertyBag/ResolvedVector3Property", feature = "UnityEngine+UIElements+ResolvedStyleAccessPropertyBag+ResolvedVector3Property")]
-    class ResolvedStyleAccessPropertyBag_ResolvedVector3Property: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::Vector3> {
+    class ResolvedStyleAccessPropertyBag_ResolvedVector3Property: crate::UnityEngine::UIElements::ResolvedStyleAccessPropertyBag_ResolvedStyleProperty_1<crate::UnityEngine::Vector3>, contract = ResolvedStyleAccessPropertyBag_ResolvedVector3Property_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";

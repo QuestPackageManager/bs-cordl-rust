@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+AnimationClip")]
 cordl_type! {
     #[il2cpp("UnityEngine", "AnimationClip", feature = "UnityEngine+AnimationClip")]
-    class AnimationClip: crate::UnityEngine::Motion {
+    class AnimationClip: crate::UnityEngine::Motion, marker = UnityObject {
         methods {
             inst fn AddEvent(evt: __il::Gc<crate::UnityEngine::AnimationEvent>);
             inst fn AddEventInternal(evt: __il::Gc<__il::Il2CppObject>);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+Mock+MockRuntime")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Mock", "MockRuntime", feature = "UnityEngine+XR+OpenXR+Features+Mock+MockRuntime")]
-    class MockRuntime: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, fields_at = 0x69 {
+    class MockRuntime: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, fields_at = 0x69, marker = UnityObject {
         fields {
             pub ignoreValidationErrors: bool,
             pub MockFunctionInterceptor: __il::Gc<crate::System::Func_2<crate::System::IntPtr, crate::System::IntPtr>>,

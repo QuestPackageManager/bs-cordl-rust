@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PyramidBloomRendererSO")]
 cordl_type! {
     #[il2cpp("", "PyramidBloomRendererSO", feature = "PyramidBloomRendererSO")]
-    class PyramidBloomRendererSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class PyramidBloomRendererSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _shader: __il::Gc<crate::UnityEngine::Shader>,
             pub _material: __il::Gc<crate::UnityEngine::Material>,

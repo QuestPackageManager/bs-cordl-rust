@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+InteropServices+ICustomMarshaler")]
 cordl_type! {
     #[il2cpp("System.Runtime.InteropServices", "ICustomMarshaler", feature = "System+Runtime+InteropServices+ICustomMarshaler")]
-    interface ICustomMarshaler {
+    interface ICustomMarshaler, contract = ICustomMarshaler_Methods {
         methods {
             virtual(3) fn CleanUpManagedData(ManagedObj: __il::Gc<__il::Il2CppObject>);
             virtual(2) fn CleanUpNativeData(pNativeData: crate::System::IntPtr);

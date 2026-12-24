@@ -109,7 +109,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Linq+Enumerable+Iterator_1")]
 cordl_type! {
     #[il2cpp("System.Linq", "Enumerable/Iterator`1", feature = "System+Linq+Enumerable+Iterator_1")]
-    class Enumerable_Iterator_1<TSource>: __il::Il2CppObject {
+    class Enumerable_Iterator_1<TSource>: __il::Il2CppObject, contract = Enumerable_Iterator_1_Methods {
         implements {
             crate::System::Collections::Generic::IEnumerable_1<TSource>,
             crate::System::Collections::Generic::IEnumerator_1<TSource>,
@@ -123,16 +123,16 @@ cordl_type! {
             pub current: TSource,
         }
         methods {
-            virtual(11) fn Clone() -> __il::Gc<crate::System::Linq::Enumerable_Iterator_1<TSource>>;
+            abstract(11) fn Clone() -> __il::Gc<crate::System::Linq::Enumerable_Iterator_1<TSource>>;
             virtual(12) fn Dispose();
             inst fn GetEnumerator() -> __il::Gc<crate::System::Collections::Generic::IEnumerator_1<TSource>>;
-            virtual(13) fn MoveNext() -> bool;
+            abstract(13) fn MoveNext() -> bool;
             ctor fn New();
-            virtual(14) fn Select<TResult>(selector: __il::Gc<crate::System::Func_2<TSource, TResult>>) -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<TResult>>;
+            abstract(14) fn Select<TResult>(selector: __il::Gc<crate::System::Func_2<TSource, TResult>>) -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<TResult>>;
             inst fn System_Collections_IEnumerable_GetEnumerator() -> __il::Gc<crate::System::Collections::IEnumerator> = "System.Collections.IEnumerable.GetEnumerator";
             inst fn System_Collections_IEnumerator_Reset() = "System.Collections.IEnumerator.Reset";
             inst fn System_Collections_IEnumerator_get_Current() -> __il::Gc<__il::Il2CppObject> = "System.Collections.IEnumerator.get_Current";
-            virtual(15) fn Where(predicate: __il::Gc<crate::System::Func_2<TSource, bool>>) -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<TSource>>;
+            abstract(15) fn Where(predicate: __il::Gc<crate::System::Func_2<TSource, bool>>) -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<TSource>>;
             inst fn _ctor() = ".ctor";
             inst fn get_Current() -> TSource;
         }

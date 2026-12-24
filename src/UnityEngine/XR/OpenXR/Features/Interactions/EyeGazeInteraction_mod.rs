@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+Interactions+EyeGazeInteraction")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Interactions", "EyeGazeInteraction", feature = "UnityEngine+XR+OpenXR+Features+Interactions+EyeGazeInteraction")]
-    class EyeGazeInteraction: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature {
+    class EyeGazeInteraction: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature, marker = UnityObject {
         consts {
             extensionString: &'static str = "XR_EXT_eye_gaze_interaction";
             featureId: &'static str = "com.unity.openxr.feature.input.eyetracking";

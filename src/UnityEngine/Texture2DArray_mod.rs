@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Texture2DArray")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Texture2DArray", feature = "UnityEngine+Texture2DArray")]
-    class Texture2DArray: crate::UnityEngine::Texture {
+    class Texture2DArray: crate::UnityEngine::Texture, marker = UnityObject {
         methods {
             static fn Internal_Create(mono: __il::Gc<crate::UnityEngine::Texture2DArray>, w: i32, h: i32, d: i32, mipCount: i32, format: crate::UnityEngine::Experimental::Rendering::GraphicsFormat, colorSpace: crate::UnityEngine::TextureColorSpace, flags: crate::UnityEngine::Experimental::Rendering::TextureCreationFlags, ignoreMipmapLimit: bool, mipmapLimitGroupName: __il::Gc<__il::Il2CppString>);
             static fn Internal_CreateImpl(mono: __il::Gc<crate::UnityEngine::Texture2DArray>, w: i32, h: i32, d: i32, mipCount: i32, format: crate::UnityEngine::Experimental::Rendering::GraphicsFormat, colorSpace: crate::UnityEngine::TextureColorSpace, flags: crate::UnityEngine::Experimental::Rendering::TextureCreationFlags, ignoreMipmapLimit: bool, mipmapLimitGroupName: __il::Gc<__il::Il2CppString>) -> bool;

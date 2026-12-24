@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StartupErrorViewController")]
 cordl_type! {
     #[il2cpp("", "StartupErrorViewController", feature = "StartupErrorViewController")]
-    class StartupErrorViewController: crate::HMUI::ViewController {
+    class StartupErrorViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _text: __il::Gc<crate::TMPro::TMP_Text>,
             pub _quitButton: __il::Gc<crate::UnityEngine::UI::Button>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SetSaberBladeParams")]
 cordl_type! {
     #[il2cpp("", "SetSaberBladeParams", feature = "SetSaberBladeParams")]
-    class SetSaberBladeParams: crate::UnityEngine::MonoBehaviour {
+    class SetSaberBladeParams: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _saber: __il::Gc<crate::GlobalNamespace::SaberTypeObject>,
             pub _meshRenderer: __il::Gc<crate::UnityEngine::MeshRenderer>,

@@ -114,7 +114,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputForUI+InputManagerProvider+IInput")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "InputManagerProvider/IInput", feature = "UnityEngine+InputForUI+InputManagerProvider+IInput")]
-    interface InputManagerProvider_IInput {
+    interface InputManagerProvider_IInput, contract = InputManagerProvider_IInput_Methods {
         methods {
             virtual(3) fn GetAxisRaw(axis: __il::Gc<__il::Il2CppString>) -> f32;
             virtual(2) fn GetButtonDown(button: __il::Gc<__il::Il2CppString>) -> bool;
@@ -136,7 +136,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputForUI+InputManagerProvider+ITime")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "InputManagerProvider/ITime", feature = "UnityEngine+InputForUI+InputManagerProvider+ITime")]
-    interface InputManagerProvider_ITime {
+    interface InputManagerProvider_ITime, contract = InputManagerProvider_ITime_Methods {
         methods {
             virtual(0) fn get_timeAsRational() -> crate::Unity::IntegerTime::RationalTime;
         }

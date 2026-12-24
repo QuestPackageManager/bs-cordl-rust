@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HSVPanelController")]
 cordl_type! {
     #[il2cpp("", "HSVPanelController", feature = "HSVPanelController")]
-    class HSVPanelController: crate::UnityEngine::MonoBehaviour {
+    class HSVPanelController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _colorSaturationValueSlider: __il::Gc<crate::GlobalNamespace::ColorSaturationValueSlider>,
             pub _colorHueSlider: __il::Gc<crate::GlobalNamespace::ColorHueSlider>,

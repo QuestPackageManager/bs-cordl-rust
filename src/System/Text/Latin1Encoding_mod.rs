@@ -7,7 +7,7 @@ cordl_type! {
             crate::System::Runtime::Serialization::ISerializable,
         }
         methods {
-            virtual(37) fn GetBestFitUnicodeToBytesData() -> __il::Gc<__il::Il2CppArray<char>>;
+            virtual(37) fn GetBestFitUnicodeToBytesData() -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             virtual(14) fn GetByteCount(chars: __il::Gc<__il::Il2CppObject>, charCount: i32, encoder: __il::Gc<crate::System::Text::EncoderNLS>) -> i32;
             virtual(20) fn GetBytes(chars: __il::Gc<__il::Il2CppObject>, charCount: i32, bytes: __il::Gc<__il::Il2CppObject>, byteCount: i32, encoder: __il::Gc<crate::System::Text::EncoderNLS>) -> i32;
             virtual(24) fn GetCharCount(bytes: __il::Gc<__il::Il2CppObject>, count: i32, decoder: __il::Gc<crate::System::Text::DecoderNLS>) -> i32;

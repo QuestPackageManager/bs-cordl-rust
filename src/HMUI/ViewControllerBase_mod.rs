@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+ViewControllerBase")]
 cordl_type! {
     #[il2cpp("HMUI", "ViewControllerBase", feature = "HMUI+ViewControllerBase")]
-    class ViewControllerBase: crate::UnityEngine::MonoBehaviour {
+    class ViewControllerBase: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub didActivateEvent: __il::Gc<crate::HMUI::ViewControllerBase_DidActivateDelegate>,
             pub didDeactivateEvent: __il::Gc<crate::HMUI::ViewControllerBase_DidDeactivateDelegate>,

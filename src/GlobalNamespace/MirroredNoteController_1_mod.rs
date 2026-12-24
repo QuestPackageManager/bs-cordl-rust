@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MirroredNoteController_1")]
 cordl_type! {
     #[il2cpp("", "MirroredNoteController`1", feature = "MirroredNoteController_1")]
-    class MirroredNoteController_1<T>: crate::GlobalNamespace::NoteControllerBase {
+    class MirroredNoteController_1<T>: crate::GlobalNamespace::NoteControllerBase, contract = MirroredNoteController_1_Methods, marker = UnityObject {
         implements {
             crate::GlobalNamespace::INoteControllerNoteDidPassJumpThreeQuartersEvent,
             crate::GlobalNamespace::INoteControllerNoteDidStartDissolvingEvent,

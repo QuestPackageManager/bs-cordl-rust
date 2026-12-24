@@ -23,10 +23,10 @@ cordl_type! {
             inst fn GetTypeCode() -> crate::System::TypeCode;
             static fn Parse_Il2CppString_IFormatProvider0(s: __il::Gc<__il::Il2CppString>, provider: __il::Gc<crate::System::IFormatProvider>) -> i8 = "Parse";
             static fn Parse_Il2CppString_NumberStyles_IFormatProvider1(s: __il::Gc<__il::Il2CppString>, style: crate::System::Globalization::NumberStyles, provider: __il::Gc<crate::System::IFormatProvider>) -> i8 = "Parse";
-            static fn Parse_ReadOnlySpan_1_NumberStyles_NumberFormatInfo2(s: crate::System::ReadOnlySpan_1<char>, style: crate::System::Globalization::NumberStyles, info: __il::Gc<crate::System::Globalization::NumberFormatInfo>) -> i8 = "Parse";
+            static fn Parse_ReadOnlySpan_1_NumberStyles_NumberFormatInfo2(s: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, style: crate::System::Globalization::NumberStyles, info: __il::Gc<crate::System::Globalization::NumberFormatInfo>) -> i8 = "Parse";
             inst fn System_IConvertible_ToBoolean(provider: __il::Gc<crate::System::IFormatProvider>) -> bool = "System.IConvertible.ToBoolean";
             inst fn System_IConvertible_ToByte(provider: __il::Gc<crate::System::IFormatProvider>) -> u8 = "System.IConvertible.ToByte";
-            inst fn System_IConvertible_ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> char = "System.IConvertible.ToChar";
+            inst fn System_IConvertible_ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> __il::Il2CppChar = "System.IConvertible.ToChar";
             inst fn System_IConvertible_ToDateTime(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::DateTime = "System.IConvertible.ToDateTime";
             inst fn System_IConvertible_ToDecimal(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::Decimal = "System.IConvertible.ToDecimal";
             inst fn System_IConvertible_ToDouble(provider: __il::Gc<crate::System::IFormatProvider>) -> f64 = "System.IConvertible.ToDouble";
@@ -42,10 +42,10 @@ cordl_type! {
             virtual(3) fn ToString_0() -> __il::Gc<__il::Il2CppString> = "ToString";
             inst fn ToString_IFormatProvider1(provider: __il::Gc<crate::System::IFormatProvider>) -> __il::Gc<__il::Il2CppString> = "ToString";
             inst fn ToString_Il2CppString_IFormatProvider2(format: __il::Gc<__il::Il2CppString>, provider: __il::Gc<crate::System::IFormatProvider>) -> __il::Gc<__il::Il2CppString> = "ToString";
-            inst fn TryFormat(destination: crate::System::Span_1<char>, charsWritten: __il::ByRefMut<i32>, format: crate::System::ReadOnlySpan_1<char>, provider: __il::Gc<crate::System::IFormatProvider>) -> bool;
+            inst fn TryFormat(destination: crate::System::Span_1<__il::Il2CppChar>, charsWritten: __il::ByRefMut<i32>, format: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, provider: __il::Gc<crate::System::IFormatProvider>) -> bool;
             static fn TryParse_Il2CppString_ByRefMut0(s: __il::Gc<__il::Il2CppString>, result: __il::ByRefMut<i8>) -> bool = "TryParse";
             static fn TryParse_Il2CppString_NumberStyles_IFormatProvider_ByRefMut1(s: __il::Gc<__il::Il2CppString>, style: crate::System::Globalization::NumberStyles, provider: __il::Gc<crate::System::IFormatProvider>, result: __il::ByRefMut<i8>) -> bool = "TryParse";
-            static fn TryParse_ReadOnlySpan_1_NumberStyles_NumberFormatInfo_ByRefMut2(s: crate::System::ReadOnlySpan_1<char>, style: crate::System::Globalization::NumberStyles, info: __il::Gc<crate::System::Globalization::NumberFormatInfo>, result: __il::ByRefMut<i8>) -> bool = "TryParse";
+            static fn TryParse_ReadOnlySpan_1_NumberStyles_NumberFormatInfo_ByRefMut2(s: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, style: crate::System::Globalization::NumberStyles, info: __il::Gc<crate::System::Globalization::NumberFormatInfo>, result: __il::ByRefMut<i8>) -> bool = "TryParse";
         }
     }
 }

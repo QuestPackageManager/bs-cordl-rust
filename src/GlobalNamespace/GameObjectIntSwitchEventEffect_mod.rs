@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameObjectIntSwitchEventEffect")]
 cordl_type! {
     #[il2cpp("", "GameObjectIntSwitchEventEffect", feature = "GameObjectIntSwitchEventEffect")]
-    class GameObjectIntSwitchEventEffect: crate::UnityEngine::MonoBehaviour {
+    class GameObjectIntSwitchEventEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _beatmapEventType: crate::GlobalNamespace::BasicBeatmapEventType,
             pub _ignoreOnFail: bool,

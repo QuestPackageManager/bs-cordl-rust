@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+MetaXREyeTrackedFoveationFeature")]
 cordl_type! {
     #[il2cpp("Meta.XR", "MetaXREyeTrackedFoveationFeature", feature = "Meta+XR+MetaXREyeTrackedFoveationFeature")]
-    class MetaXREyeTrackedFoveationFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature {
+    class MetaXREyeTrackedFoveationFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, marker = UnityObject {
         consts {
             extensionName: &'static str = "XR_META_foveation_eye_tracked XR_FB_eye_tracking_social XR_META_vulkan_swapchain_create_info";
             featureId: &'static str = "com.meta.openxr.feature.eyetrackedfoveation";

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+BeatAvatarSDK+AvatarPropertyBlockColorSetter")]
 cordl_type! {
     #[il2cpp("BeatSaber.BeatAvatarSDK", "AvatarPropertyBlockColorSetter", feature = "BeatSaber+BeatAvatarSDK+AvatarPropertyBlockColorSetter")]
-    class AvatarPropertyBlockColorSetter: crate::UnityEngine::MonoBehaviour {
+    class AvatarPropertyBlockColorSetter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _defaultColor: crate::UnityEngine::Color,
             pub _darkerColorMultiplier: f32,

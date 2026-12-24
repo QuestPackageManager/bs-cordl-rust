@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SinglePlayerLevelSelectionFlowCoordinator")]
 cordl_type! {
     #[il2cpp("", "SinglePlayerLevelSelectionFlowCoordinator", feature = "SinglePlayerLevelSelectionFlowCoordinator")]
-    class SinglePlayerLevelSelectionFlowCoordinator: crate::GlobalNamespace::LevelSelectionFlowCoordinator {
+    class SinglePlayerLevelSelectionFlowCoordinator: crate::GlobalNamespace::LevelSelectionFlowCoordinator, contract = SinglePlayerLevelSelectionFlowCoordinator_Methods, marker = UnityObject {
         fields {
             pub _practiceViewController: __il::Gc<crate::GlobalNamespace::PracticeViewController>,
             pub _gameplaySetupViewController: __il::Gc<crate::GlobalNamespace::GameplaySetupViewController>,
@@ -39,7 +39,7 @@ cordl_type! {
             inst fn _ctor() = ".ctor";
             inst fn add_didFinishEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::SinglePlayerLevelSelectionFlowCoordinator>>>);
             virtual(19) fn get_enableCustomLevels() -> bool;
-            virtual(33) fn get_gameMode() -> crate::GlobalNamespace::GameMode;
+            abstract(33) fn get_gameMode() -> crate::GlobalNamespace::GameMode;
             inst fn get_gameplayModifiers() -> __il::Gc<crate::GlobalNamespace::GameplayModifiers>;
             virtual(34) fn get_hideGameplaySetup() -> bool;
             virtual(12) fn get_initialLeftScreenViewController() -> __il::Gc<crate::HMUI::ViewController>;

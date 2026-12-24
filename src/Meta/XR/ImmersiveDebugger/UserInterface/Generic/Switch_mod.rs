@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+Switch")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "Switch", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+Switch")]
-    class Switch: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ButtonWithIcon {
+    class Switch: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ButtonWithIcon, marker = UnityObject {
         fields {
             pub _toggleIconOn: __il::Gc<crate::UnityEngine::Texture2D>,
             pub _toggleIconOff: __il::Gc<crate::UnityEngine::Texture2D>,

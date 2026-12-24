@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+AvatarMask")]
 cordl_type! {
     #[il2cpp("UnityEngine", "AvatarMask", feature = "UnityEngine+AvatarMask")]
-    class AvatarMask: crate::UnityEngine::Object {
+    class AvatarMask: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             inst fn GetHumanoidBodyPartActive(index: crate::UnityEngine::AvatarMaskBodyPart) -> bool;
             static fn GetHumanoidBodyPartActive_Injected(_unity_self: crate::System::IntPtr, index: crate::UnityEngine::AvatarMaskBodyPart) -> bool;

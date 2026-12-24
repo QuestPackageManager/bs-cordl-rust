@@ -17,7 +17,7 @@ cordl_type! {
             virtual(3) fn ToString() -> __il::Gc<__il::Il2CppString>;
             inst fn _ctor() = ".ctor";
             inst fn get_Id() -> i32;
-            static fn get_Null() -> __il::ByRefMut<crate::Unity::Hierarchy::HierarchyNode>;
+            static fn get_Null() -> crate::Unity::Hierarchy::HierarchyNode as __il::ByRefMut<crate::Unity::Hierarchy::HierarchyNode>;
             inst fn get_Version() -> i32;
             static fn op_Equality(lhs: __il::ByRef<crate::Unity::Hierarchy::HierarchyNode>, rhs: __il::ByRef<crate::Unity::Hierarchy::HierarchyNode>) -> bool;
             static fn op_Inequality(lhs: __il::ByRef<crate::Unity::Hierarchy::HierarchyNode>, rhs: __il::ByRef<crate::Unity::Hierarchy::HierarchyNode>) -> bool;

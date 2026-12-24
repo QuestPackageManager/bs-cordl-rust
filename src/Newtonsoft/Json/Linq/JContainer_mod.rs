@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Newtonsoft+Json+Linq+JContainer")]
 cordl_type! {
     #[il2cpp("Newtonsoft.Json.Linq", "JContainer", feature = "Newtonsoft+Json+Linq+JContainer")]
-    class JContainer: crate::Newtonsoft::Json::Linq::JToken {
+    class JContainer: crate::Newtonsoft::Json::Linq::JToken, contract = JContainer_Methods {
         implements {
             crate::System::Collections::Generic::ICollection_1<__il::Gc<crate::Newtonsoft::Json::Linq::JToken>>,
             crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::Newtonsoft::Json::Linq::JToken>>,
@@ -41,12 +41,12 @@ cordl_type! {
             inst fn EnsureValue(value: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken>;
             inst fn GetDescendants(_cordl_self: bool) -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::Newtonsoft::Json::Linq::JToken>>>;
             virtual(84) fn GetItem(index: i32) -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken>;
-            virtual(80) fn IndexOfItem(item: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> i32;
+            abstract(80) fn IndexOfItem(item: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> i32;
             virtual(81) fn InsertItem(index: i32, item: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>, skipParentCheck: bool, copyAnnotations: bool) -> bool;
             inst fn IsMultiContent(content: __il::Gc<__il::Il2CppObject>) -> bool;
             static fn IsTokenUnchanged(currentValue: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>, newValue: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> bool;
             static fn MergeEnumerableContent(target: __il::Gc<crate::Newtonsoft::Json::Linq::JContainer>, content: __il::Gc<crate::System::Collections::IEnumerable>, settings: __il::Gc<crate::Newtonsoft::Json::Linq::JsonMergeSettings>);
-            virtual(92) fn MergeItem(content: __il::Gc<__il::Il2CppObject>, settings: __il::Gc<crate::Newtonsoft::Json::Linq::JsonMergeSettings>);
+            abstract(92) fn MergeItem(content: __il::Gc<__il::Il2CppObject>, settings: __il::Gc<crate::Newtonsoft::Json::Linq::JsonMergeSettings>);
             inst fn Merge_Il2CppObject0(content: __il::Gc<__il::Il2CppObject>) = "Merge";
             inst fn Merge_JsonMergeSettings1(content: __il::Gc<__il::Il2CppObject>, settings: __il::Gc<crate::Newtonsoft::Json::Linq::JsonMergeSettings>) = "Merge";
             ctor fn New_0();
@@ -117,7 +117,7 @@ cordl_type! {
             inst fn add_AddingNew(value: __il::Gc<crate::System::ComponentModel::AddingNewEventHandler>);
             inst fn add_CollectionChanged(value: __il::Gc<crate::System::Collections::Specialized::NotifyCollectionChangedEventHandler>);
             inst fn add_ListChanged(value: __il::Gc<crate::System::ComponentModel::ListChangedEventHandler>);
-            virtual(75) fn get_ChildrenTokens() -> __il::Gc<crate::System::Collections::Generic::IList_1<__il::Gc<crate::Newtonsoft::Json::Linq::JToken>>>;
+            abstract(75) fn get_ChildrenTokens() -> __il::Gc<crate::System::Collections::Generic::IList_1<__il::Gc<crate::Newtonsoft::Json::Linq::JToken>>>;
             inst fn get_Count() -> i32;
             virtual(20) fn get_First() -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken>;
             virtual(16) fn get_HasValues() -> bool;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+CanvasScaler")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "CanvasScaler", feature = "UnityEngine+UI+CanvasScaler")]
-    class CanvasScaler: crate::UnityEngine::EventSystems::UIBehaviour {
+    class CanvasScaler: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         fields {
             pub m_UiScaleMode: crate::UnityEngine::UI::CanvasScaler_ScaleMode,
             pub m_ReferencePixelsPerUnit: f32,

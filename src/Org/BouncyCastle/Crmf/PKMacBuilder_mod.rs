@@ -14,9 +14,9 @@ cordl_type! {
             pub maxIterations: i32,
         }
         methods {
-            inst fn Build(password: __il::Gc<__il::Il2CppArray<char>>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::IMacFactory>;
+            inst fn Build(password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::IMacFactory>;
             inst fn CheckIterationCountCeiling(iterationCount: i32);
-            inst fn GenCalculator(parameters: __il::Gc<crate::Org::BouncyCastle::Asn1::Cmp::PbmParameter>, password: __il::Gc<__il::Il2CppArray<char>>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::IMacFactory>;
+            inst fn GenCalculator(parameters: __il::Gc<crate::Org::BouncyCastle::Asn1::Cmp::PbmParameter>, password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::IMacFactory>;
             ctor fn New_0();
             ctor fn New_AlgorithmIdentifier_i32_AlgorithmIdentifier_IPKMacPrimitivesProvider4(digestAlgorithmIdentifier: __il::Gc<crate::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier>, iterationCount: i32, macAlgorithmIdentifier: __il::Gc<crate::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier>, provider: __il::Gc<crate::Org::BouncyCastle::Crmf::IPKMacPrimitivesProvider>);
             ctor fn New_IPKMacPrimitivesProvider1(provider: __il::Gc<crate::Org::BouncyCastle::Crmf::IPKMacPrimitivesProvider>);

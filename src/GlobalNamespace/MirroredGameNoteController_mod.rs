@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MirroredGameNoteController")]
 cordl_type! {
     #[il2cpp("", "MirroredGameNoteController", feature = "MirroredGameNoteController")]
-    class MirroredGameNoteController: crate::GlobalNamespace::MirroredNoteController_1<__il::Gc<crate::GlobalNamespace::IGameNoteMirrorable>> {
+    class MirroredGameNoteController: crate::GlobalNamespace::MirroredNoteController_1<__il::Gc<crate::GlobalNamespace::IGameNoteMirrorable>>, marker = UnityObject {
         implements {
             crate::GlobalNamespace::ICubeNoteControllerInitializable_1<__il::Gc<crate::GlobalNamespace::MirroredGameNoteController>>,
             crate::GlobalNamespace::INoteMovementProvider,

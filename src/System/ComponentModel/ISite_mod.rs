@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+ComponentModel+ISite")]
 cordl_type! {
     #[il2cpp("System.ComponentModel", "ISite", feature = "System+ComponentModel+ISite")]
-    interface ISite {
+    interface ISite, contract = ISite_Methods {
         implements {
             crate::System::IServiceProvider,
         }

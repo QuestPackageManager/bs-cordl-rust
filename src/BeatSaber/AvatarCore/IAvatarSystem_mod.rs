@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+AvatarCore+IAvatarSystem")]
 cordl_type! {
     #[il2cpp("BeatSaber.AvatarCore", "IAvatarSystem", feature = "BeatSaber+AvatarCore+IAvatarSystem")]
-    interface IAvatarSystem {
+    interface IAvatarSystem, contract = IAvatarSystem_Methods {
         implements {
             crate::BeatSaber::AvatarCore::IAvatarSystemMetadata,
         }

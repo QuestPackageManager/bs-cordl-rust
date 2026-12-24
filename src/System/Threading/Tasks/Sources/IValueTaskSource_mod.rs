@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Threading+Tasks+Sources+IValueTaskSource")]
 cordl_type! {
     #[il2cpp("System.Threading.Tasks.Sources", "IValueTaskSource", feature = "System+Threading+Tasks+Sources+IValueTaskSource")]
-    interface IValueTaskSource {
+    interface IValueTaskSource, contract = IValueTaskSource_Methods {
         methods {
             virtual(2) fn GetResult(token: i16);
             virtual(0) fn GetStatus(token: i16) -> crate::System::Threading::Tasks::Sources::ValueTaskSourceStatus;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRScenePlaneMeshFilter")]
 cordl_type! {
     #[il2cpp("", "OVRScenePlaneMeshFilter", feature = "OVRScenePlaneMeshFilter")]
-    class OVRScenePlaneMeshFilter: crate::UnityEngine::MonoBehaviour {
+    class OVRScenePlaneMeshFilter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _meshFilter: __il::Gc<crate::UnityEngine::MeshFilter>,
             pub _mesh: __il::Gc<crate::UnityEngine::Mesh>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IMultiplayerSpectatingSpot")]
 cordl_type! {
     #[il2cpp("", "IMultiplayerSpectatingSpot", feature = "IMultiplayerSpectatingSpot")]
-    interface IMultiplayerSpectatingSpot {
+    interface IMultiplayerSpectatingSpot, contract = IMultiplayerSpectatingSpot_Methods {
         methods {
             virtual(6) fn SetIsObserved(isObserved: bool);
             virtual(0) fn add_hasBeenRemovedEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::IMultiplayerSpectatingSpot>>>);

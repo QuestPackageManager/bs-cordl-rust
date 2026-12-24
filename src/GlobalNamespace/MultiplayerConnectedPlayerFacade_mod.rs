@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerConnectedPlayerFacade")]
 cordl_type! {
     #[il2cpp("", "MultiplayerConnectedPlayerFacade", feature = "MultiplayerConnectedPlayerFacade")]
-    class MultiplayerConnectedPlayerFacade: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerConnectedPlayerFacade: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _outroAnimator: __il::Gc<crate::UnityEngine::GameObject>,
             pub _bigAvatarAnimator: __il::Gc<crate::GlobalNamespace::MultiplayerBigAvatarAnimator>,

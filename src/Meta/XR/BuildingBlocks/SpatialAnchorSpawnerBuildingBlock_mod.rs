@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+BuildingBlocks+SpatialAnchorSpawnerBuildingBlock")]
 cordl_type! {
     #[il2cpp("Meta.XR.BuildingBlocks", "SpatialAnchorSpawnerBuildingBlock", feature = "Meta+XR+BuildingBlocks+SpatialAnchorSpawnerBuildingBlock")]
-    class SpatialAnchorSpawnerBuildingBlock: crate::UnityEngine::MonoBehaviour {
+    class SpatialAnchorSpawnerBuildingBlock: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _anchorPrefab: __il::Gc<crate::UnityEngine::GameObject>,
             pub _followHand: bool,

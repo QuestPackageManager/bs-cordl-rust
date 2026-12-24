@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatEffectSpawner")]
 cordl_type! {
     #[il2cpp("", "BeatEffectSpawner", feature = "BeatEffectSpawner")]
-    class BeatEffectSpawner: crate::UnityEngine::MonoBehaviour {
+    class BeatEffectSpawner: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IBeatEffectDidFinishEvent,
         }

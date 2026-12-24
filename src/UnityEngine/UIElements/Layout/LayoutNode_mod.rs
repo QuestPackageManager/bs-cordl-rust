@@ -44,7 +44,7 @@ cordl_type! {
             inst fn StyleEdgeSetPercent(value: __il::ByRefMut<crate::UnityEngine::UIElements::Layout::LayoutValue>, newValue: f32);
             inst fn StyleEdgeSetPoint(value: __il::ByRefMut<crate::UnityEngine::UIElements::Layout::LayoutValue>, newValue: f32);
             inst fn _ctor(access: crate::UnityEngine::UIElements::Layout::LayoutDataAccess, handle: crate::UnityEngine::UIElements::Layout::LayoutHandle) = ".ctor";
-            inst fn get_Cache() -> __il::ByRefMut<crate::UnityEngine::UIElements::Layout::LayoutCacheData>;
+            inst fn get_Cache() -> crate::UnityEngine::UIElements::Layout::LayoutCacheData as __il::ByRefMut<crate::UnityEngine::UIElements::Layout::LayoutCacheData>;
             inst fn get_Children() -> crate::UnityEngine::UIElements::Layout::LayoutList_1<crate::UnityEngine::UIElements::Layout::LayoutHandle>;
             inst fn get_ComputedFlexBasis() -> f32;
             inst fn get_Config() -> crate::UnityEngine::UIElements::Layout::LayoutConfig;
@@ -53,7 +53,7 @@ cordl_type! {
             inst fn get_HasNewLayout() -> bool;
             inst fn get_IsDirty() -> bool;
             inst fn get_IsUndefined() -> bool;
-            inst fn get_Layout() -> __il::ByRefMut<crate::UnityEngine::UIElements::Layout::LayoutComputedData>;
+            inst fn get_Layout() -> crate::UnityEngine::UIElements::Layout::LayoutComputedData as __il::ByRefMut<crate::UnityEngine::UIElements::Layout::LayoutComputedData>;
             inst fn get_LayoutBorderBottom() -> f32;
             inst fn get_LayoutBorderLeft() -> f32;
             inst fn get_LayoutBorderRight() -> f32;
@@ -73,7 +73,7 @@ cordl_type! {
             inst fn get_LayoutX() -> f32;
             inst fn get_LayoutY() -> f32;
             inst fn get_Parent() -> crate::UnityEngine::UIElements::Layout::LayoutNode;
-            inst fn get_Style() -> __il::ByRefMut<crate::UnityEngine::UIElements::Layout::LayoutStyleData>;
+            inst fn get_Style() -> crate::UnityEngine::UIElements::Layout::LayoutStyleData as __il::ByRefMut<crate::UnityEngine::UIElements::Layout::LayoutStyleData>;
             static fn get_Undefined() -> crate::UnityEngine::UIElements::Layout::LayoutNode;
             inst fn get_UsesMeasure() -> bool;
             static fn op_Equality(lhs: crate::UnityEngine::UIElements::Layout::LayoutNode, rhs: crate::UnityEngine::UIElements::Layout::LayoutNode) -> bool;

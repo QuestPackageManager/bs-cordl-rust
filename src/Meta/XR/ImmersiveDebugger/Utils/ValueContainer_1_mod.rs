@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+Utils+ValueContainer_1")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.Utils", "ValueContainer`1", feature = "Meta+XR+ImmersiveDebugger+Utils+ValueContainer_1")]
-    class ValueContainer_1<T>: crate::UnityEngine::ScriptableObject {
+    class ValueContainer_1<T>: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub Values: __il::Gc<__il::Il2CppArray<crate::Meta::XR::ImmersiveDebugger::Utils::ValueStruct_1<T>>>,
         }

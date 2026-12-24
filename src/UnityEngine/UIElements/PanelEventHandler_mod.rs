@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+PanelEventHandler")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "PanelEventHandler", feature = "UnityEngine+UIElements+PanelEventHandler")]
-    class PanelEventHandler: crate::UnityEngine::EventSystems::UIBehaviour {
+    class PanelEventHandler: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::ICancelHandler,
             crate::UnityEngine::EventSystems::IDeselectHandler,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+PanelRaycaster")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface", "PanelRaycaster", feature = "Meta+XR+ImmersiveDebugger+UserInterface+PanelRaycaster")]
-    class PanelRaycaster: crate::GlobalNamespace::OVRRaycaster {
+    class PanelRaycaster: crate::GlobalNamespace::OVRRaycaster, marker = UnityObject {
         methods {
             virtual(23) fn IsFocussed() -> bool;
             ctor fn New();

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+Text")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Text", feature = "UnityEngine+UI+Text")]
-    class Text: crate::UnityEngine::UI::MaskableGraphic {
+    class Text: crate::UnityEngine::UI::MaskableGraphic, marker = UnityObject {
         implements {
             crate::UnityEngine::UI::ILayoutElement,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_WhiteColorOrAlphaGroupEffectManager")]
 cordl_type! {
     #[il2cpp("", "WhiteColorOrAlphaGroupEffectManager", feature = "WhiteColorOrAlphaGroupEffectManager")]
-    class WhiteColorOrAlphaGroupEffectManager: crate::UnityEngine::MonoBehaviour {
+    class WhiteColorOrAlphaGroupEffectManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _lightGroup: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::LightGroup>>>,
             pub _color: crate::UnityEngine::Color,

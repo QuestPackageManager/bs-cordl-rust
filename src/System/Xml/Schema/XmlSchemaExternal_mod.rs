@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Schema+XmlSchemaExternal")]
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "XmlSchemaExternal", feature = "System+Xml+Schema+XmlSchemaExternal")]
-    class XmlSchemaExternal: crate::System::Xml::Schema::XmlSchemaObject {
+    class XmlSchemaExternal: crate::System::Xml::Schema::XmlSchemaObject, contract = XmlSchemaExternal_Methods {
         fields {
             pub location: __il::Gc<__il::Il2CppString>,
             pub baseUri: __il::Gc<crate::System::Uri>,

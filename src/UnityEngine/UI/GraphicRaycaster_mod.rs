@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+GraphicRaycaster")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "GraphicRaycaster", feature = "UnityEngine+UI+GraphicRaycaster")]
-    class GraphicRaycaster: crate::UnityEngine::EventSystems::BaseRaycaster {
+    class GraphicRaycaster: crate::UnityEngine::EventSystems::BaseRaycaster, marker = UnityObject {
         fields {
             pub m_IgnoreReversedGraphics: bool,
             pub m_BlockingObjects: crate::UnityEngine::UI::GraphicRaycaster_BlockingObjects,

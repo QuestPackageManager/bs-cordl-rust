@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_INetworkPlayer")]
 cordl_type! {
     #[il2cpp("", "INetworkPlayer", feature = "INetworkPlayer")]
-    interface INetworkPlayer {
+    interface INetworkPlayer, contract = INetworkPlayer_Methods {
         methods {
             virtual(21) fn Block();
             virtual(14) fn Invite();

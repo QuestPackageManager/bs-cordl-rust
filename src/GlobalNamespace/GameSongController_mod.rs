@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameSongController")]
 cordl_type! {
     #[il2cpp("", "GameSongController", feature = "GameSongController")]
-    class GameSongController: crate::GlobalNamespace::SongController {
+    class GameSongController: crate::GlobalNamespace::SongController, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IStartSeekSongController,
         }

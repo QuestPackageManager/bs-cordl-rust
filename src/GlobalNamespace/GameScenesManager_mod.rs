@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameScenesManager")]
 cordl_type! {
     #[il2cpp("", "GameScenesManager", feature = "GameScenesManager")]
-    class GameScenesManager: crate::UnityEngine::MonoBehaviour {
+    class GameScenesManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _zenjectSceneLoader: __il::Gc<crate::Zenject::ZenjectSceneLoader>,
             pub transitionDidStartEvent: __il::Gc<crate::System::Action_2<crate::GlobalNamespace::GameScenesManager_SceneTransitionType, f32>>,

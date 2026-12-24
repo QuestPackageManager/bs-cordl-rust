@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+ScreenModeController")]
 cordl_type! {
     #[il2cpp("HMUI", "ScreenModeController", feature = "HMUI+ScreenModeController")]
-    class ScreenModeController: crate::UnityEngine::MonoBehaviour {
+    class ScreenModeController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _curvedCanvases: __il::Gc<__il::Il2CppArray<__il::Gc<crate::HMUI::CurvedCanvasSettings>>>,
             pub _vrPlatformHelper: __il::Gc<crate::GlobalNamespace::IVRPlatformHelper>,

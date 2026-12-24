@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+RenderSettings")]
 cordl_type! {
     #[il2cpp("UnityEngine", "RenderSettings", feature = "UnityEngine+RenderSettings")]
-    class RenderSettings: crate::UnityEngine::Object {
+    class RenderSettings: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             static fn GetRenderSettings() -> __il::Gc<crate::UnityEngine::Object>;
             static fn GetRenderSettings_Injected() -> crate::System::IntPtr;

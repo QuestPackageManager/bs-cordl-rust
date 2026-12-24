@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+KdTree+INearestNeighbourList_2")]
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder.KdTree", "INearestNeighbourList`2", feature = "UnityEngine+ProBuilder+KdTree+INearestNeighbourList_2")]
-    interface INearestNeighbourList_2<TItem, TDistance> {
+    interface INearestNeighbourList_2<TItem, TDistance>, contract = INearestNeighbourList_2_Methods {
         methods {
             virtual(0) fn Add(item: TItem, distance: TDistance) -> bool;
             virtual(1) fn GetFurtherest() -> TItem;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+Haptics+IHapticImpulseTransmitter")]
 cordl_type! {
     #[il2cpp("BeatSaber.Haptics", "IHapticImpulseTransmitter", feature = "BeatSaber+Haptics+IHapticImpulseTransmitter")]
-    interface IHapticImpulseTransmitter {
+    interface IHapticImpulseTransmitter, contract = IHapticImpulseTransmitter_Methods {
         implements {
             crate::System::IDisposable,
         }

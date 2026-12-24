@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVREyeGaze")]
 cordl_type! {
     #[il2cpp("", "OVREyeGaze", feature = "OVREyeGaze")]
-    class OVREyeGaze: crate::UnityEngine::MonoBehaviour {
+    class OVREyeGaze: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub Eye: crate::GlobalNamespace::OVREyeGaze_EyeId,
             pub _Confidence_k__BackingField: f32,

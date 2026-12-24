@@ -49,7 +49,7 @@ cordl_type! {
             static fn SetFormat(control: __il::Gc<crate::UnityEngine::InputSystem::InputControl>, controlItem: crate::UnityEngine::InputSystem::Layouts::InputControlLayout_ControlItem);
             inst fn Setup(layout: crate::UnityEngine::InputSystem::Utilities::InternedString, variants: crate::UnityEngine::InputSystem::Utilities::InternedString, deviceDescription: crate::UnityEngine::InputSystem::Layouts::InputDeviceDescription);
             static fn ShiftChildIndicesInHierarchyOneUp(device: __il::Gc<crate::UnityEngine::InputSystem::InputDevice>, startIndex: i32, exceptControl: __il::Gc<crate::UnityEngine::InputSystem::InputControl>);
-            static fn get_instance() -> __il::ByRefMut<crate::UnityEngine::InputSystem::Layouts::InputDeviceBuilder>;
+            static fn get_instance() -> crate::UnityEngine::InputSystem::Layouts::InputDeviceBuilder as __il::ByRefMut<crate::UnityEngine::InputSystem::Layouts::InputDeviceBuilder>;
         }
     }
 }

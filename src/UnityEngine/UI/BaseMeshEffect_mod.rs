@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+BaseMeshEffect")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "BaseMeshEffect", feature = "UnityEngine+UI+BaseMeshEffect")]
-    class BaseMeshEffect: crate::UnityEngine::EventSystems::UIBehaviour {
+    class BaseMeshEffect: crate::UnityEngine::EventSystems::UIBehaviour, contract = BaseMeshEffect_Methods, marker = UnityObject {
         implements {
             crate::UnityEngine::UI::IMeshModifier,
         }
@@ -11,7 +11,7 @@ cordl_type! {
         }
         methods {
             virtual(19) fn ModifyMesh_Mesh0(mesh: __il::Gc<crate::UnityEngine::Mesh>) = "ModifyMesh";
-            virtual(20) fn ModifyMesh_VertexHelper1(vh: __il::Gc<crate::UnityEngine::UI::VertexHelper>) = "ModifyMesh";
+            abstract(20) fn ModifyMesh_VertexHelper1(vh: __il::Gc<crate::UnityEngine::UI::VertexHelper>) = "ModifyMesh";
             ctor fn New();
             virtual(13) fn OnDidApplyAnimationProperties();
             virtual(7) fn OnDisable();

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+SubContainerCreatorDynamicContext")]
 cordl_type! {
     #[il2cpp("Zenject", "SubContainerCreatorDynamicContext", feature = "Zenject+SubContainerCreatorDynamicContext")]
-    class SubContainerCreatorDynamicContext: __il::Il2CppObject {
+    class SubContainerCreatorDynamicContext: __il::Il2CppObject, contract = SubContainerCreatorDynamicContext_Methods {
         implements {
             crate::Zenject::ISubContainerCreator,
         }
@@ -10,8 +10,8 @@ cordl_type! {
             pub _container: __il::Gc<crate::Zenject::DiContainer>,
         }
         methods {
-            virtual(5) fn AddInstallers(args: __il::Gc<crate::System::Collections::Generic::List_1<crate::Zenject::TypeValuePair>>, context: __il::Gc<crate::Zenject::GameObjectContext>);
-            virtual(6) fn CreateGameObject(shouldMakeActive: __il::ByRefMut<bool>) -> __il::Gc<crate::UnityEngine::GameObject>;
+            abstract(5) fn AddInstallers(args: __il::Gc<crate::System::Collections::Generic::List_1<crate::Zenject::TypeValuePair>>, context: __il::Gc<crate::Zenject::GameObjectContext>);
+            abstract(6) fn CreateGameObject(shouldMakeActive: __il::ByRefMut<bool>) -> __il::Gc<crate::UnityEngine::GameObject>;
             inst fn CreateSubContainer(args: __il::Gc<crate::System::Collections::Generic::List_1<crate::Zenject::TypeValuePair>>, parentContext: __il::Gc<crate::Zenject::InjectContext>) -> __il::Gc<crate::Zenject::DiContainer>;
             ctor fn New(container: __il::Gc<crate::Zenject::DiContainer>);
             inst fn _ctor(container: __il::Gc<crate::Zenject::DiContainer>) = ".ctor";

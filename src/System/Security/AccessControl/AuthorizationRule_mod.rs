@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+AccessControl+AuthorizationRule")]
 cordl_type! {
     #[il2cpp("System.Security.AccessControl", "AuthorizationRule", feature = "System+Security+AccessControl+AuthorizationRule")]
-    class AuthorizationRule: __il::Il2CppObject {
+    class AuthorizationRule: __il::Il2CppObject, contract = AuthorizationRule_Methods {
         fields {
             pub identity: __il::Gc<crate::System::Security::Principal::IdentityReference>,
             pub accessMask: i32,

@@ -78,7 +78,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_EncryptionUtility+IEncryptionState")]
 cordl_type! {
     #[il2cpp("", "EncryptionUtility/IEncryptionState", feature = "EncryptionUtility+IEncryptionState")]
-    interface EncryptionUtility_IEncryptionState {
+    interface EncryptionUtility_IEncryptionState, contract = EncryptionUtility_IEncryptionState_Methods {
         implements {
             crate::System::IDisposable,
         }

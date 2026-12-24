@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("System.Xml", "IncrementalReadDummyDecoder", feature = "System+Xml+IncrementalReadDummyDecoder")]
     class IncrementalReadDummyDecoder: crate::System::Xml::IncrementalReadDecoder {
         methods {
-            virtual(7) fn Decode_Il2CppArray0(chars: __il::Gc<__il::Il2CppArray<char>>, startPos: i32, len: i32) -> i32 = "Decode";
+            virtual(7) fn Decode_Il2CppArray0(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, startPos: i32, len: i32) -> i32 = "Decode";
             virtual(8) fn Decode_Il2CppString1(str: __il::Gc<__il::Il2CppString>, startPos: i32, len: i32) -> i32 = "Decode";
             ctor fn New();
             virtual(9) fn Reset();

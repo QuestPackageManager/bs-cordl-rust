@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+Cryptography+HMAC")]
 cordl_type! {
     #[il2cpp("System.Security.Cryptography", "HMAC", feature = "System+Security+Cryptography+HMAC")]
-    class HMAC: crate::System::Security::Cryptography::KeyedHashAlgorithm {
+    class HMAC: crate::System::Security::Cryptography::KeyedHashAlgorithm, contract = HMAC_Methods {
         fields {
             pub blockSizeValue: i32,
             pub m_hashName: __il::Gc<__il::Il2CppString>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BombExplosionEffect")]
 cordl_type! {
     #[il2cpp("", "BombExplosionEffect", feature = "BombExplosionEffect")]
-    class BombExplosionEffect: crate::UnityEngine::MonoBehaviour {
+    class BombExplosionEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _debrisPS: __il::Gc<crate::UnityEngine::ParticleSystem>,
             pub _explosionPS: __il::Gc<crate::UnityEngine::ParticleSystem>,

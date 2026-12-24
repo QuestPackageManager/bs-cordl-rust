@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CountdownController")]
 cordl_type! {
     #[il2cpp("", "CountdownController", feature = "CountdownController")]
-    class CountdownController: crate::UnityEngine::MonoBehaviour {
+    class CountdownController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioSource: __il::Gc<crate::UnityEngine::AudioSource>,
             pub _countdownElementControllers: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::CountdownElementController>>>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+StateMachineBehaviour")]
 cordl_type! {
     #[il2cpp("UnityEngine", "StateMachineBehaviour", feature = "UnityEngine+StateMachineBehaviour")]
-    class StateMachineBehaviour: crate::UnityEngine::ScriptableObject {
+    class StateMachineBehaviour: crate::UnityEngine::ScriptableObject, contract = StateMachineBehaviour_Methods, marker = UnityObject {
         methods {
             ctor fn New();
             virtual(11) fn OnStateEnter_AnimatorControllerPlayable1(animator: __il::Gc<crate::UnityEngine::Animator>, stateInfo: crate::UnityEngine::AnimatorStateInfo, layerIndex: i32, controller: crate::UnityEngine::Animations::AnimatorControllerPlayable) = "OnStateEnter";

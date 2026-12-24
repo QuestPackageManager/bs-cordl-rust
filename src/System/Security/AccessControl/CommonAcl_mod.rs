@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+AccessControl+CommonAcl")]
 cordl_type! {
     #[il2cpp("System.Security.AccessControl", "CommonAcl", feature = "System+Security+AccessControl+CommonAcl")]
-    class CommonAcl: crate::System::Security::AccessControl::GenericAcl {
+    class CommonAcl: crate::System::Security::AccessControl::GenericAcl, contract = CommonAcl_Methods {
         fields {
             pub is_aefa: bool,
             pub is_canonical: bool,
@@ -18,12 +18,12 @@ cordl_type! {
             inst fn AddAceGetQualifiedAce(aceQualifier: crate::System::Security::AccessControl::AceQualifier, sid: __il::Gc<crate::System::Security::Principal::SecurityIdentifier>, accessMask: i32, inheritanceFlags: crate::System::Security::AccessControl::InheritanceFlags, propagationFlags: crate::System::Security::AccessControl::PropagationFlags, auditFlags: crate::System::Security::AccessControl::AuditFlags) -> __il::Gc<crate::System::Security::AccessControl::QualifiedAce>;
             inst fn AddAce_AceQualifier_SecurityIdentifier_i32_InheritanceFlags_PropagationFlags_AuditFlags0(aceQualifier: crate::System::Security::AccessControl::AceQualifier, sid: __il::Gc<crate::System::Security::Principal::SecurityIdentifier>, accessMask: i32, inheritanceFlags: crate::System::Security::AccessControl::InheritanceFlags, propagationFlags: crate::System::Security::AccessControl::PropagationFlags, auditFlags: crate::System::Security::AccessControl::AuditFlags) = "AddAce";
             inst fn AddAce_QualifiedAce1(newAce: __il::Gc<crate::System::Security::AccessControl::QualifiedAce>) = "AddAce";
-            virtual(14) fn ApplyCanonicalSortToExplicitAces_0() = "ApplyCanonicalSortToExplicitAces";
+            abstract(14) fn ApplyCanonicalSortToExplicitAces_0() = "ApplyCanonicalSortToExplicitAces";
             inst fn ApplyCanonicalSortToExplicitAces_i32_i32_1(start: i32, count: i32) = "ApplyCanonicalSortToExplicitAces";
             inst fn CanonicalizeAndClearAefa();
             static fn CopyAce(ace: __il::Gc<crate::System::Security::AccessControl::GenericAce>) -> __il::Gc<crate::System::Security::AccessControl::GenericAce>;
             inst fn GetAceFlags(inheritanceFlags: crate::System::Security::AccessControl::InheritanceFlags, propagationFlags: crate::System::Security::AccessControl::PropagationFlags, auditFlags: crate::System::Security::AccessControl::AuditFlags) -> crate::System::Security::AccessControl::AceFlags;
-            virtual(15) fn GetAceInsertPosition(aceQualifier: crate::System::Security::AccessControl::AceQualifier) -> i32;
+            abstract(15) fn GetAceInsertPosition(aceQualifier: crate::System::Security::AccessControl::AceQualifier) -> i32;
             inst fn GetCanonicalExplicitAceCount() -> i32;
             inst fn GetCanonicalExplicitDenyAceCount() -> i32;
             static fn GetObjectAceTypeGuids(ace: __il::Gc<crate::System::Security::AccessControl::ObjectAce>, _cordl_type: __il::ByRefMut<crate::System::Guid>, inheritedType: __il::ByRefMut<crate::System::Guid>);

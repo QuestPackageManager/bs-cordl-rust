@@ -7,10 +7,10 @@ cordl_type! {
             pub data: __il::Gc<crate::Org::BouncyCastle::Bcpg::LiteralDataPacket>,
         }
         consts {
-            Binary: char = 'b';
+            Binary: __il::Il2CppChar = __il::Il2CppChar('b' as u16);
             Console: &'static str = "_CONSOLE";
-            Text: char = 't';
-            Utf8: char = 'u';
+            Text: __il::Il2CppChar = __il::Il2CppChar('t' as u16);
+            Utf8: __il::Il2CppChar = __il::Il2CppChar('u' as u16);
         }
         methods {
             inst fn GetDataStream() -> __il::Gc<crate::System::IO::Stream>;

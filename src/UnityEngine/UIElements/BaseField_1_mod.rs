@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BaseField_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BaseField`1", feature = "UnityEngine+UIElements+BaseField_1")]
-    class BaseField_1<TValueType>: crate::UnityEngine::UIElements::BindableElement {
+    class BaseField_1<TValueType>: crate::UnityEngine::UIElements::BindableElement, contract = BaseField_1_Methods {
         implements {
             crate::UnityEngine::UIElements::IEditableElement,
             crate::UnityEngine::UIElements::INotifyValueChanged_1<TValueType>,

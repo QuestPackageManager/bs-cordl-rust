@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+CameraSwitcher")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "CameraSwitcher", feature = "UnityEngine+Rendering+CameraSwitcher")]
-    class CameraSwitcher: crate::UnityEngine::MonoBehaviour {
+    class CameraSwitcher: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_Cameras: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Camera>>>,
             pub m_CurrentCameraIndex: i32,

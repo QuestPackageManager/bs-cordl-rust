@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BlurredCoverImageView")]
 cordl_type! {
     #[il2cpp("", "BlurredCoverImageView", feature = "BlurredCoverImageView")]
-    class BlurredCoverImageView: crate::UnityEngine::MonoBehaviour {
+    class BlurredCoverImageView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _coverImage: __il::Gc<crate::HMUI::ImageView>,
             pub _kawaseBlurRenderer: __il::Gc<crate::GlobalNamespace::KawaseBlurRendererSO>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ResizableTextMeshPro")]
 cordl_type! {
     #[il2cpp("", "ResizableTextMeshPro", feature = "ResizableTextMeshPro")]
-    class ResizableTextMeshPro: crate::UnityEngine::MonoBehaviour {
+    class ResizableTextMeshPro: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _textMeshPro: __il::Gc<crate::TMPro::TMP_Text>,
             pub _rectTransform: __il::Gc<crate::UnityEngine::RectTransform>,

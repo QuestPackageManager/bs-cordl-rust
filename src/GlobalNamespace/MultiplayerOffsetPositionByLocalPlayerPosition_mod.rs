@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerOffsetPositionByLocalPlayerPosition")]
 cordl_type! {
     #[il2cpp("", "MultiplayerOffsetPositionByLocalPlayerPosition", feature = "MultiplayerOffsetPositionByLocalPlayerPosition")]
-    class MultiplayerOffsetPositionByLocalPlayerPosition: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerOffsetPositionByLocalPlayerPosition: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _multiplayerPlayersManager: __il::Gc<crate::GlobalNamespace::MultiplayerPlayersManager>,
             pub _positionOffset: crate::UnityEngine::Vector3,

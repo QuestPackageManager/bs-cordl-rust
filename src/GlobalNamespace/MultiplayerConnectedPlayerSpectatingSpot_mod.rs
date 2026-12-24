@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerConnectedPlayerSpectatingSpot")]
 cordl_type! {
     #[il2cpp("", "MultiplayerConnectedPlayerSpectatingSpot", feature = "MultiplayerConnectedPlayerSpectatingSpot")]
-    class MultiplayerConnectedPlayerSpectatingSpot: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerConnectedPlayerSpectatingSpot: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IMultiplayerSpectatingSpot,
         }

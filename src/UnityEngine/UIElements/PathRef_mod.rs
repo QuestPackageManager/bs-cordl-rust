@@ -10,7 +10,7 @@ cordl_type! {
             ctor fn New();
             inst fn _ctor() = ".ctor";
             inst fn get_IsEmpty() -> bool;
-            inst fn get_path() -> __il::ByRefMut<crate::Unity::Properties::PropertyPath>;
+            inst fn get_path() -> crate::Unity::Properties::PropertyPath as __il::ByRefMut<crate::Unity::Properties::PropertyPath>;
         }
     }
 }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+BaseInput")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "BaseInput", feature = "UnityEngine+EventSystems+BaseInput")]
-    class BaseInput: crate::UnityEngine::EventSystems::UIBehaviour {
+    class BaseInput: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         methods {
             virtual(32) fn GetAxisRaw(axisName: __il::Gc<__il::Il2CppString>) -> f32;
             virtual(33) fn GetButtonDown(buttonName: __il::Gc<__il::Il2CppString>) -> bool;

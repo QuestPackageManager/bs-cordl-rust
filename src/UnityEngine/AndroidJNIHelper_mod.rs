@@ -4,8 +4,8 @@ cordl_type! {
     #[il2cpp("UnityEngine", "AndroidJNIHelper", feature = "UnityEngine+AndroidJNIHelper")]
     class AndroidJNIHelper: __il::Il2CppObject {
         methods {
+            static fn Box_Il2CppChar7(value: __il::Il2CppChar) -> crate::System::IntPtr = "Box";
             static fn Box__cordl_bool8(value: bool) -> crate::System::IntPtr = "Box";
-            static fn Box__cordl_char7(value: char) -> crate::System::IntPtr = "Box";
             static fn Box_f32_5(value: f32) -> crate::System::IntPtr = "Box";
             static fn Box_f64_6(value: f64) -> crate::System::IntPtr = "Box";
             static fn Box_i16_2(value: i16) -> crate::System::IntPtr = "Box";
@@ -43,7 +43,7 @@ cordl_type! {
             static fn Unbox_IntPtr_ByRefMut3(obj: crate::System::IntPtr, value: __il::ByRefMut<i64>) = "Unbox";
             static fn Unbox_IntPtr_ByRefMut4(obj: crate::System::IntPtr, value: __il::ByRefMut<f32>) = "Unbox";
             static fn Unbox_IntPtr_ByRefMut5(obj: crate::System::IntPtr, value: __il::ByRefMut<f64>) = "Unbox";
-            static fn Unbox_IntPtr_ByRefMut6(obj: crate::System::IntPtr, value: __il::ByRefMut<char>) = "Unbox";
+            static fn Unbox_IntPtr_ByRefMut6(obj: crate::System::IntPtr, value: __il::ByRefMut<__il::Il2CppChar>) = "Unbox";
             static fn Unbox_IntPtr_ByRefMut7(obj: crate::System::IntPtr, value: __il::ByRefMut<bool>) = "Unbox";
             static fn get_debug() -> bool;
             static fn set_debug(value: bool);

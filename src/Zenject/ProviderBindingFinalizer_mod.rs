@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+ProviderBindingFinalizer")]
 cordl_type! {
     #[il2cpp("Zenject", "ProviderBindingFinalizer", feature = "Zenject+ProviderBindingFinalizer")]
-    class ProviderBindingFinalizer: __il::Il2CppObject {
+    class ProviderBindingFinalizer: __il::Il2CppObject, contract = ProviderBindingFinalizer_Methods {
         implements {
             crate::Zenject::IBindingFinalizer,
         }
@@ -14,7 +14,7 @@ cordl_type! {
             inst fn FinalizeBinding(container: __il::Gc<crate::Zenject::DiContainer>);
             inst fn GetScope() -> crate::Zenject::ScopeTypes;
             ctor fn New(bindInfo: __il::Gc<crate::Zenject::BindInfo>);
-            virtual(6) fn OnFinalizeBinding(container: __il::Gc<crate::Zenject::DiContainer>);
+            abstract(6) fn OnFinalizeBinding(container: __il::Gc<crate::Zenject::DiContainer>);
             inst fn RegisterProviderForAllContracts(container: __il::Gc<crate::Zenject::DiContainer>, provider: __il::Gc<crate::Zenject::IProvider>);
             inst fn RegisterProviderPerContract(container: __il::Gc<crate::Zenject::DiContainer>, providerFunc: __il::Gc<crate::System::Func_3<__il::Gc<crate::Zenject::DiContainer>, __il::Gc<crate::System::Type>, __il::Gc<crate::Zenject::IProvider>>>);
             inst fn RegisterProvider_IProvider0<TContract>(container: __il::Gc<crate::Zenject::DiContainer>, provider: __il::Gc<crate::Zenject::IProvider>) = "RegisterProvider";

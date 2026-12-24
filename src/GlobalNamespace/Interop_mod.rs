@@ -154,7 +154,7 @@ cordl_type! {
             static fn LChflagsCanSetHiddenFlag() -> i32;
             static fn LStat_ByRefMut1(path: __il::ByRefMut<u8>, output: __il::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>) -> i32 = "LStat";
             static fn LStat_Il2CppString0(path: __il::Gc<__il::Il2CppString>, output: __il::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>) -> i32 = "LStat";
-            static fn LStat_ReadOnlySpan_1_2(path: crate::System::ReadOnlySpan_1<char>, output: __il::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>) -> i32 = "LStat";
+            static fn LStat_ReadOnlySpan_1_2(path: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, output: __il::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>) -> i32 = "LStat";
             static fn Link(source: __il::Gc<__il::Il2CppString>, link: __il::Gc<__il::Il2CppString>) -> i32;
             static fn MkDir(path: __il::Gc<__il::Il2CppString>, mode: i32) -> i32;
             static fn OpenDir(path: __il::Gc<__il::Il2CppString>) -> crate::System::IntPtr;
@@ -165,7 +165,7 @@ cordl_type! {
             static fn RmDir(path: __il::Gc<__il::Il2CppString>) -> i32;
             static fn Stat_ByRefMut1(path: __il::ByRefMut<u8>, output: __il::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>) -> i32 = "Stat";
             static fn Stat_Il2CppString0(path: __il::Gc<__il::Il2CppString>, output: __il::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>) -> i32 = "Stat";
-            static fn Stat_ReadOnlySpan_1_2(path: crate::System::ReadOnlySpan_1<char>, output: __il::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>) -> i32 = "Stat";
+            static fn Stat_ReadOnlySpan_1_2(path: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, output: __il::ByRefMut<crate::GlobalNamespace::Interop_Sys_FileStatus>) -> i32 = "Stat";
             static fn StrError(platformErrno: i32) -> __il::Gc<__il::Il2CppString>;
             static fn StrErrorR(platformErrno: i32, buffer: __il::Gc<__il::Il2CppObject>, bufferSize: i32) -> __il::Gc<__il::Il2CppObject>;
             static fn Symlink(target: __il::Gc<__il::Il2CppString>, linkPath: __il::Gc<__il::Il2CppString>) -> i32;
@@ -183,7 +183,7 @@ cordl_type! {
             pub InodeType: crate::GlobalNamespace::Interop_Sys_NodeType,
         }
         methods {
-            inst fn GetName(buffer: crate::System::Span_1<char>) -> crate::System::ReadOnlySpan_1<char>;
+            inst fn GetName(buffer: crate::System::Span_1<__il::Il2CppChar>) -> crate::System::ReadOnlySpan_1<__il::Il2CppChar>;
         }
     }
 }

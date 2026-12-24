@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteLODGroup")]
 cordl_type! {
     #[il2cpp("", "NoteLODGroup", feature = "NoteLODGroup")]
-    class NoteLODGroup: crate::GlobalNamespace::CustomLODGroup {
+    class NoteLODGroup: crate::GlobalNamespace::CustomLODGroup, marker = UnityObject {
         fields {
             pub _postProcessEnabled: __il::Gc<crate::GlobalNamespace::BoolSO>,
         }

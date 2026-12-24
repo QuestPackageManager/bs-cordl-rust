@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IConnectedPlayerBeatmapObjectEventManager")]
 cordl_type! {
     #[il2cpp("", "IConnectedPlayerBeatmapObjectEventManager", feature = "IConnectedPlayerBeatmapObjectEventManager")]
-    interface IConnectedPlayerBeatmapObjectEventManager {
+    interface IConnectedPlayerBeatmapObjectEventManager, contract = IConnectedPlayerBeatmapObjectEventManager_Methods {
         methods {
             virtual(10) fn Pause();
             virtual(11) fn Resume();

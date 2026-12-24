@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+UriParser")]
 cordl_type! {
     #[il2cpp("System", "UriParser", feature = "System+UriParser")]
-    class UriParser: __il::Il2CppObject {
+    class UriParser: __il::Il2CppObject, contract = UriParser_Methods {
         fields {
             pub m_Flags: crate::System::UriSyntaxFlags,
             pub m_UpdatableFlags: crate::System::UriSyntaxFlags,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+InteractableTiltEffect")]
 cordl_type! {
     #[il2cpp("HMUI", "InteractableTiltEffect", feature = "HMUI+InteractableTiltEffect")]
-    class InteractableTiltEffect: crate::UnityEngine::MonoBehaviour {
+    class InteractableTiltEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerEnterHandler,

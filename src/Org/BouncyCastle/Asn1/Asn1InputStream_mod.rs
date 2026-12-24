@@ -13,7 +13,7 @@ cordl_type! {
             virtual(44) fn CreateDerSet(dIn: __il::Gc<crate::Org::BouncyCastle::Asn1::DefiniteLengthInputStream>) -> __il::Gc<crate::Org::BouncyCastle::Asn1::DerSet>;
             static fn CreatePrimitiveDerObject(tagNo: i32, defIn: __il::Gc<crate::Org::BouncyCastle::Asn1::DefiniteLengthInputStream>, tmpBuffers: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppArray<u8>>>>) -> __il::Gc<crate::Org::BouncyCastle::Asn1::Asn1Object>;
             static fn FindLimit(input: __il::Gc<crate::System::IO::Stream>) -> i32;
-            static fn GetBmpCharBuffer(defIn: __il::Gc<crate::Org::BouncyCastle::Asn1::DefiniteLengthInputStream>) -> __il::Gc<__il::Il2CppArray<char>>;
+            static fn GetBmpCharBuffer(defIn: __il::Gc<crate::Org::BouncyCastle::Asn1::DefiniteLengthInputStream>) -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             static fn GetBuffer(defIn: __il::Gc<crate::Org::BouncyCastle::Asn1::DefiniteLengthInputStream>, tmpBuffers: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppArray<u8>>>>) -> __il::Gc<__il::Il2CppArray<u8>>;
             ctor fn New_Il2CppArray2(input: __il::Gc<__il::Il2CppArray<u8>>);
             ctor fn New_Stream0(inputStream: __il::Gc<crate::System::IO::Stream>);

@@ -28,15 +28,15 @@ cordl_type! {
             static fn GetHashCodeCaseInSensitive(s: __il::Gc<__il::Il2CppString>) -> u32;
             static fn GetSimpleHashCode(s: __il::Gc<__il::Il2CppString>) -> i32;
             static fn GetSimpleHashCodeLowercase(s: __il::Gc<__il::Il2CppString>) -> u32;
-            static fn HexToInt(hex: char) -> i32;
+            static fn HexToInt(hex: __il::Il2CppChar) -> i32;
             static fn IntersectLinePlane(line: crate::TMPro::TMP_TextUtilities_LineSegment, point: crate::UnityEngine::Vector3, normal: crate::UnityEngine::Vector3, intersectingPoint: __il::ByRefMut<crate::UnityEngine::Vector3>) -> bool;
             static fn IsIntersectingRectTransform(rectTransform: __il::Gc<crate::UnityEngine::RectTransform>, position: crate::UnityEngine::Vector3, camera: __il::Gc<crate::UnityEngine::Camera>) -> bool;
             static fn PointIntersectRectangle(m: crate::UnityEngine::Vector3, a: crate::UnityEngine::Vector3, b: crate::UnityEngine::Vector3, c: crate::UnityEngine::Vector3, d: crate::UnityEngine::Vector3) -> bool;
             static fn ScreenPointToWorldPointInRectangle(transform: __il::Gc<crate::UnityEngine::Transform>, screenPoint: crate::UnityEngine::Vector2, cam: __il::Gc<crate::UnityEngine::Camera>, worldPoint: __il::ByRefMut<crate::UnityEngine::Vector3>) -> bool;
             static fn StringHexToInt(s: __il::Gc<__il::Il2CppString>) -> i32;
-            static fn ToLowerFast(c: char) -> char;
+            static fn ToLowerFast(c: __il::Il2CppChar) -> __il::Il2CppChar;
             static fn ToUpperASCIIFast(c: u32) -> u32;
-            static fn ToUpperFast(c: char) -> char;
+            static fn ToUpperFast(c: __il::Il2CppChar) -> __il::Il2CppChar;
         }
     }
 }

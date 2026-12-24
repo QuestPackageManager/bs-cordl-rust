@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+LocalAccessInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "LocalAccessInstruction", feature = "System+Linq+Expressions+Interpreter+LocalAccessInstruction")]
-    class LocalAccessInstruction: crate::System::Linq::Expressions::Interpreter::Instruction {
+    class LocalAccessInstruction: crate::System::Linq::Expressions::Interpreter::Instruction, contract = LocalAccessInstruction_Methods {
         fields {
             pub _index: i32,
         }

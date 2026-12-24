@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+VolumeProfile")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "VolumeProfile", feature = "UnityEngine+Rendering+VolumeProfile")]
-    class VolumeProfile: crate::UnityEngine::ScriptableObject {
+    class VolumeProfile: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub components: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::UnityEngine::Rendering::VolumeComponent>>>,
             pub dirtyState: crate::UnityEngine::Rendering::VolumeProfile_DirtyState,

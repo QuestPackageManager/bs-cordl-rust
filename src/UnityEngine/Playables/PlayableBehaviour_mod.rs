@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Playables+PlayableBehaviour")]
 cordl_type! {
     #[il2cpp("UnityEngine.Playables", "PlayableBehaviour", feature = "UnityEngine+Playables+PlayableBehaviour")]
-    class PlayableBehaviour: __il::Il2CppObject {
+    class PlayableBehaviour: __il::Il2CppObject, contract = PlayableBehaviour_Methods {
         implements {
             crate::System::ICloneable,
             crate::UnityEngine::Playables::IPlayableBehaviour,

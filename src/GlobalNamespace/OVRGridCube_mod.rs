@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRGridCube")]
 cordl_type! {
     #[il2cpp("", "OVRGridCube", feature = "OVRGridCube")]
-    class OVRGridCube: crate::UnityEngine::MonoBehaviour {
+    class OVRGridCube: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub GridKey: crate::UnityEngine::KeyCode,
             pub CubeGrid: __il::Gc<crate::UnityEngine::GameObject>,

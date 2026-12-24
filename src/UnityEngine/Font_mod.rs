@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Font")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Font", feature = "UnityEngine+Font")]
-    class Font: crate::UnityEngine::Object {
+    class Font: crate::UnityEngine::Object, marker = UnityObject {
         fields {
             pub m_FontTextureRebuildCallback: __il::Gc<crate::UnityEngine::Font_FontTextureRebuildCallback>,
         }
@@ -13,18 +13,18 @@ cordl_type! {
         methods {
             static fn CreateDynamicFontFromOSFont_Il2CppArray1(fontnames: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>, _cordl_size: i32) -> __il::Gc<crate::UnityEngine::Font> = "CreateDynamicFontFromOSFont";
             static fn CreateDynamicFontFromOSFont_Il2CppString0(fontname: __il::Gc<__il::Il2CppString>, _cordl_size: i32) -> __il::Gc<crate::UnityEngine::Font> = "CreateDynamicFontFromOSFont";
-            static fn GetCharacterInfo_Injected(_unity_self: crate::System::IntPtr, ch: char, info: __il::ByRefMut<crate::UnityEngine::CharacterInfo>, _cordl_size: i32, style: crate::UnityEngine::FontStyle) -> bool;
-            inst fn GetCharacterInfo__cordl_char_ByRefMut2(ch: char, info: __il::ByRefMut<crate::UnityEngine::CharacterInfo>) -> bool = "GetCharacterInfo";
-            inst fn GetCharacterInfo_i32_1(ch: char, info: __il::ByRefMut<crate::UnityEngine::CharacterInfo>, _cordl_size: i32) -> bool = "GetCharacterInfo";
-            inst fn GetCharacterInfo_i32_FontStyle0(ch: char, info: __il::ByRefMut<crate::UnityEngine::CharacterInfo>, _cordl_size: i32, style: crate::UnityEngine::FontStyle) -> bool = "GetCharacterInfo";
+            inst fn GetCharacterInfo_Il2CppChar_ByRefMut2(ch: __il::Il2CppChar, info: __il::ByRefMut<crate::UnityEngine::CharacterInfo>) -> bool = "GetCharacterInfo";
+            static fn GetCharacterInfo_Injected(_unity_self: crate::System::IntPtr, ch: __il::Il2CppChar, info: __il::ByRefMut<crate::UnityEngine::CharacterInfo>, _cordl_size: i32, style: crate::UnityEngine::FontStyle) -> bool;
+            inst fn GetCharacterInfo_i32_1(ch: __il::Il2CppChar, info: __il::ByRefMut<crate::UnityEngine::CharacterInfo>, _cordl_size: i32) -> bool = "GetCharacterInfo";
+            inst fn GetCharacterInfo_i32_FontStyle0(ch: __il::Il2CppChar, info: __il::ByRefMut<crate::UnityEngine::CharacterInfo>, _cordl_size: i32, style: crate::UnityEngine::FontStyle) -> bool = "GetCharacterInfo";
             static fn GetDefault() -> __il::Gc<crate::UnityEngine::Font>;
             static fn GetDefault_Injected() -> crate::System::IntPtr;
             static fn GetMaxVertsForString(str: __il::Gc<__il::Il2CppString>) -> i32;
             static fn GetOSFallbacks() -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>;
             static fn GetOSInstalledFontNames() -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>;
             static fn GetPathsToOSFonts() -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>;
+            inst fn HasCharacter_Il2CppChar0(c: __il::Il2CppChar) -> bool = "HasCharacter";
             static fn HasCharacter_Injected(_unity_self: crate::System::IntPtr, c: i32) -> bool;
-            inst fn HasCharacter__cordl_char0(c: char) -> bool = "HasCharacter";
             inst fn HasCharacter_i32_1(c: i32) -> bool = "HasCharacter";
             static fn Internal_CreateDynamicFont(_cordl_self: __il::Gc<crate::UnityEngine::Font>, _names: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>, _cordl_size: i32);
             static fn Internal_CreateFont(_cordl_self: __il::Gc<crate::UnityEngine::Font>, name: __il::Gc<__il::Il2CppString>);

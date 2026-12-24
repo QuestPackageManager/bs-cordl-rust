@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+SpringJoint")]
 cordl_type! {
     #[il2cpp("UnityEngine", "SpringJoint", feature = "UnityEngine+SpringJoint")]
-    class SpringJoint: crate::UnityEngine::Joint {
+    class SpringJoint: crate::UnityEngine::Joint, marker = UnityObject {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";

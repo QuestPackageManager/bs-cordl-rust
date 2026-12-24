@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputActionReference")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputActionReference", feature = "UnityEngine+InputSystem+InputActionReference")]
-    class InputActionReference: crate::UnityEngine::ScriptableObject {
+    class InputActionReference: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub m_Asset: __il::Gc<crate::UnityEngine::InputSystem::InputActionAsset>,
             pub m_ActionId: __il::Gc<__il::Il2CppString>,

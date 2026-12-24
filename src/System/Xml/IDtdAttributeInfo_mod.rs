@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+IDtdAttributeInfo")]
 cordl_type! {
     #[il2cpp("System.Xml", "IDtdAttributeInfo", feature = "System+Xml+IDtdAttributeInfo")]
-    interface IDtdAttributeInfo {
+    interface IDtdAttributeInfo, contract = IDtdAttributeInfo_Methods {
         methods {
             virtual(5) fn get_IsDeclaredInExternal() -> bool;
             virtual(4) fn get_IsNonCDataType() -> bool;

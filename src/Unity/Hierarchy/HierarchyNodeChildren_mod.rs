@@ -31,7 +31,7 @@ cordl_type! {
         methods {
             inst fn MoveNext() -> bool;
             inst fn _ctor(enumerable: __il::ByRef<crate::Unity::Hierarchy::HierarchyNodeChildren>) = ".ctor";
-            inst fn get_Current() -> __il::ByRefMut<crate::Unity::Hierarchy::HierarchyNode>;
+            inst fn get_Current() -> crate::Unity::Hierarchy::HierarchyNode as __il::ByRefMut<crate::Unity::Hierarchy::HierarchyNode>;
         }
     }
 }

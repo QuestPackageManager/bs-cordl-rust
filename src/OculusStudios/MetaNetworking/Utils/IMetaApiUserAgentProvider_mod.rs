@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+MetaNetworking+Utils+IMetaApiUserAgentProvider")]
 cordl_type! {
     #[il2cpp("OculusStudios.MetaNetworking.Utils", "IMetaApiUserAgentProvider", feature = "OculusStudios+MetaNetworking+Utils+IMetaApiUserAgentProvider")]
-    interface IMetaApiUserAgentProvider {
+    interface IMetaApiUserAgentProvider, contract = IMetaApiUserAgentProvider_Methods {
         methods {
             virtual(3) fn SetHeader_HttpRequestHeaders0(headers: __il::Gc<crate::System::Net::Http::Headers::HttpRequestHeaders>) = "SetHeader";
             virtual(4) fn SetHeader_IDictionary_2_1(headers: __il::Gc<crate::System::Collections::Generic::IDictionary_2<__il::Gc<__il::Il2CppString>, __il::Gc<__il::Il2CppString>>>) = "SetHeader";

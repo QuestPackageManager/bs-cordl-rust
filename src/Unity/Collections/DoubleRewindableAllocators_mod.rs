@@ -17,7 +17,7 @@ cordl_type! {
             inst fn Initialize(backingAllocator: crate::Unity::Collections::AllocatorManager_AllocatorHandle, initialSizeInBytes: i32);
             inst fn Update();
             inst fn _ctor(backingAllocator: crate::Unity::Collections::AllocatorManager_AllocatorHandle, initialSizeInBytes: i32) = ".ctor";
-            inst fn get_Allocator() -> __il::ByRefMut<crate::Unity::Collections::RewindableAllocator>;
+            inst fn get_Allocator() -> crate::Unity::Collections::RewindableAllocator as __il::ByRefMut<crate::Unity::Collections::RewindableAllocator>;
             inst fn get_EnableBlockFree() -> bool;
             inst fn get_IsCreated() -> bool;
             inst fn set_EnableBlockFree(value: bool);

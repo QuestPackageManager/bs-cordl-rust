@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Reflection+Module")]
 cordl_type! {
     #[il2cpp("System.Reflection", "Module", feature = "System+Reflection+Module")]
-    class Module: __il::Il2CppObject {
+    class Module: __il::Il2CppObject, contract = Module_Methods {
         implements {
             crate::System::Reflection::ICustomAttributeProvider,
             crate::System::Runtime::InteropServices::_Module,

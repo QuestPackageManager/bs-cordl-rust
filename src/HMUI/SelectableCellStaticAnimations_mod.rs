@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+SelectableCellStaticAnimations")]
 cordl_type! {
     #[il2cpp("HMUI", "SelectableCellStaticAnimations", feature = "HMUI+SelectableCellStaticAnimations")]
-    class SelectableCellStaticAnimations: crate::UnityEngine::MonoBehaviour {
+    class SelectableCellStaticAnimations: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _selectableCell: __il::Gc<crate::HMUI::SelectableCell>,
             pub _normalAnimationClip: __il::Gc<crate::UnityEngine::AnimationClip>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+Slider2D")]
 cordl_type! {
     #[il2cpp("HMUI", "Slider2D", feature = "HMUI+Slider2D")]
-    class Slider2D: crate::UnityEngine::UI::Selectable {
+    class Slider2D: crate::UnityEngine::UI::Selectable, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IBeginDragHandler,
             crate::UnityEngine::EventSystems::IDragHandler,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+ComponentModel+IContainer")]
 cordl_type! {
     #[il2cpp("System.ComponentModel", "IContainer", feature = "System+ComponentModel+IContainer")]
-    interface IContainer {
+    interface IContainer, contract = IContainer_Methods {
         implements {
             crate::System::IDisposable,
         }

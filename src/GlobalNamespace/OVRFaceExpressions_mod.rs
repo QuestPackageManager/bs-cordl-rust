@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRFaceExpressions")]
 cordl_type! {
     #[il2cpp("", "OVRFaceExpressions", feature = "OVRFaceExpressions")]
-    class OVRFaceExpressions: crate::UnityEngine::MonoBehaviour {
+    class OVRFaceExpressions: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::OVRFaceExpressions_WeightProvider,
             crate::System::Collections::Generic::IEnumerable_1<f32>,
@@ -214,7 +214,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRFaceExpressions+WeightProvider")]
 cordl_type! {
     #[il2cpp("", "OVRFaceExpressions/WeightProvider", feature = "OVRFaceExpressions+WeightProvider")]
-    interface OVRFaceExpressions_WeightProvider {
+    interface OVRFaceExpressions_WeightProvider, contract = OVRFaceExpressions_WeightProvider_Methods {
         methods {
             virtual(0) fn GetWeight(expression: crate::GlobalNamespace::OVRFaceExpressions_FaceExpression) -> f32;
         }

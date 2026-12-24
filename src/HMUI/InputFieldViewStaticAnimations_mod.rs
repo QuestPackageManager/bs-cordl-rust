@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+InputFieldViewStaticAnimations")]
 cordl_type! {
     #[il2cpp("HMUI", "InputFieldViewStaticAnimations", feature = "HMUI+InputFieldViewStaticAnimations")]
-    class InputFieldViewStaticAnimations: crate::UnityEngine::MonoBehaviour {
+    class InputFieldViewStaticAnimations: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _inputFieldView: __il::Gc<crate::HMUI::InputFieldView>,
             pub _normalClip: __il::Gc<crate::UnityEngine::AnimationClip>,

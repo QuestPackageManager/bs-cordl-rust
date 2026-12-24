@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+GridLayoutGroup")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "GridLayoutGroup", feature = "UnityEngine+UI+GridLayoutGroup")]
-    class GridLayoutGroup: crate::UnityEngine::UI::LayoutGroup {
+    class GridLayoutGroup: crate::UnityEngine::UI::LayoutGroup, marker = UnityObject {
         fields {
             pub m_StartCorner: crate::UnityEngine::UI::GridLayoutGroup_Corner,
             pub m_StartAxis: crate::UnityEngine::UI::GridLayoutGroup_Axis,

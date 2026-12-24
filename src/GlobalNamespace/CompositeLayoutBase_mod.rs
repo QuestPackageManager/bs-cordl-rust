@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CompositeLayoutBase")]
 cordl_type! {
     #[il2cpp("", "CompositeLayoutBase", feature = "CompositeLayoutBase")]
-    class CompositeLayoutBase: __il::Il2CppObject {
+    class CompositeLayoutBase: __il::Il2CppObject, contract = CompositeLayoutBase_Methods {
         fields {
             pub _childParent: __il::Gc<crate::UnityEngine::Transform>,
             pub _prefab: __il::Gc<crate::UnityEngine::GameObject>,

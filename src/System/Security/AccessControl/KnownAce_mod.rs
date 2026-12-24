@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+AccessControl+KnownAce")]
 cordl_type! {
     #[il2cpp("System.Security.AccessControl", "KnownAce", feature = "System+Security+AccessControl+KnownAce")]
-    class KnownAce: crate::System::Security::AccessControl::GenericAce, fields_at = 0x14 {
+    class KnownAce: crate::System::Security::AccessControl::GenericAce, fields_at = 0x14, contract = KnownAce_Methods {
         fields {
             pub access_mask: i32,
             pub identifier: __il::Gc<crate::System::Security::Principal::SecurityIdentifier>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CameraDepthTextureMode")]
 cordl_type! {
     #[il2cpp("", "CameraDepthTextureMode", feature = "CameraDepthTextureMode")]
-    class CameraDepthTextureMode: crate::UnityEngine::MonoBehaviour {
+    class CameraDepthTextureMode: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _depthTextureMode: crate::UnityEngine::DepthTextureMode,
         }

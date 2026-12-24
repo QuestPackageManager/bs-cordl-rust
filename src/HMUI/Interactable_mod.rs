@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+Interactable")]
 cordl_type! {
     #[il2cpp("HMUI", "Interactable", feature = "HMUI+Interactable")]
-    class Interactable: crate::UnityEngine::EventSystems::UIBehaviour {
+    class Interactable: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         fields {
             pub _interactable: bool,
             pub interactableChangeEvent: __il::Gc<crate::System::Action_2<__il::Gc<crate::HMUI::Interactable>, bool>>,

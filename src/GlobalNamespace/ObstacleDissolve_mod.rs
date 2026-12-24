@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ObstacleDissolve")]
 cordl_type! {
     #[il2cpp("", "ObstacleDissolve", feature = "ObstacleDissolve")]
-    class ObstacleDissolve: crate::UnityEngine::MonoBehaviour {
+    class ObstacleDissolve: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _obstacleController: __il::Gc<crate::GlobalNamespace::ObstacleControllerBase>,
             pub _cutoutAnimateEffect: __il::Gc<crate::GlobalNamespace::CutoutAnimateEffect>,

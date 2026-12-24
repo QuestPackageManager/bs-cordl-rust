@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tayx+Graphy+Fps+G_FpsText")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy.Fps", "G_FpsText", feature = "Tayx+Graphy+Fps+G_FpsText")]
-    class G_FpsText: crate::UnityEngine::MonoBehaviour {
+    class G_FpsText: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_fpsText: __il::Gc<crate::UnityEngine::UI::Text>,
             pub m_msText: __il::Gc<crate::UnityEngine::UI::Text>,

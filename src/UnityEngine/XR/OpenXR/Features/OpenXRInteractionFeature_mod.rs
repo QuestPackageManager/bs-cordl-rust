@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+OpenXRInteractionFeature")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features", "OpenXRInteractionFeature", feature = "UnityEngine+XR+OpenXR+Features+OpenXRInteractionFeature")]
-    class OpenXRInteractionFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature {
+    class OpenXRInteractionFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, contract = OpenXRInteractionFeature_Methods, marker = UnityObject {
         types {
             #[cfg(feature = "UnityEngine+XR+OpenXR+Features+OpenXRInteractionFeature+ActionBinding")]
             pub ActionBinding = crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionBinding;

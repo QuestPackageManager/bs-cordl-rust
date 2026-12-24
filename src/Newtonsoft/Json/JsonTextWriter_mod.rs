@@ -7,14 +7,14 @@ cordl_type! {
             pub _safeAsync: bool,
             pub _writer: __il::Gc<crate::System::IO::TextWriter>,
             pub _base64Encoder: __il::Gc<crate::Newtonsoft::Json::Utilities::Base64Encoder>,
-            pub _indentChar: u16,
+            pub _indentChar: __il::Il2CppChar,
             pub _indentation: i32,
-            pub _quoteChar: u16,
+            pub _quoteChar: __il::Il2CppChar,
             pub _quoteName: bool,
             pub _charEscapeFlags: __il::Gc<__il::Il2CppArray<bool>>,
-            pub _writeBuffer: __il::Gc<__il::Il2CppArray<char>>,
-            pub _arrayPool: __il::Gc<crate::Newtonsoft::Json::IArrayPool_1<char>>,
-            pub _indentChars: __il::Gc<__il::Il2CppArray<char>>,
+            pub _writeBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
+            pub _arrayPool: __il::Gc<crate::Newtonsoft::Json::IArrayPool_1<__il::Il2CppChar>>,
+            pub _indentChars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
         }
         consts {
             IndentCharBufferSize: i32 = 12i32;
@@ -48,6 +48,7 @@ cordl_type! {
             inst fn DoWriteValueAsync_DateTime_CancellationToken5(value: crate::System::DateTime, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
             inst fn DoWriteValueAsync_Decimal_CancellationToken9(value: crate::System::Decimal, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
             inst fn DoWriteValueAsync_Guid_CancellationToken11(value: crate::System::Guid, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
+            inst fn DoWriteValueAsync_Il2CppChar_CancellationToken3(value: __il::Il2CppChar, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
             inst fn DoWriteValueAsync_Il2CppString_CancellationToken17(value: __il::Gc<__il::Il2CppString>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
             inst fn DoWriteValueAsync_Nullable_1_CancellationToken1(value: crate::System::Nullable_1<bool>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
             inst fn DoWriteValueAsync_Nullable_1_CancellationToken10(value: crate::System::Nullable_1<crate::System::Decimal>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
@@ -61,17 +62,16 @@ cordl_type! {
             inst fn DoWriteValueAsync_Nullable_1_CancellationToken21(value: crate::System::Nullable_1<u32>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
             inst fn DoWriteValueAsync_Nullable_1_CancellationToken22(value: crate::System::Nullable_1<u64>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
             inst fn DoWriteValueAsync_Nullable_1_CancellationToken23(value: crate::System::Nullable_1<u16>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
-            inst fn DoWriteValueAsync_Nullable_1_CancellationToken4(value: crate::System::Nullable_1<char>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
+            inst fn DoWriteValueAsync_Nullable_1_CancellationToken4(value: crate::System::Nullable_1<__il::Il2CppChar>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
             inst fn DoWriteValueAsync_Nullable_1_CancellationToken6(value: crate::System::Nullable_1<crate::System::DateTime>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
             inst fn DoWriteValueAsync_Nullable_1_CancellationToken8(value: crate::System::Nullable_1<crate::System::DateTimeOffset>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
             inst fn DoWriteValueAsync_Task_Il2CppString_CancellationToken18(task: __il::Gc<crate::System::Threading::Tasks::Task>, value: __il::Gc<__il::Il2CppString>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
             inst fn DoWriteValueAsync_TimeSpan_CancellationToken19(value: crate::System::TimeSpan, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
             inst fn DoWriteValueAsync__cordl_bool_CancellationToken0(value: bool, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
-            inst fn DoWriteValueAsync__cordl_char_CancellationToken3(value: char, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "DoWriteValueAsync";
             inst fn DoWriteValueDelimiterAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn DoWriteWhitespaceAsync(ws: __il::Gc<__il::Il2CppString>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn EnsureWriteBuffer_1() = "EnsureWriteBuffer";
-            inst fn EnsureWriteBuffer_i32_i32_0(length: i32, copyTo: i32) -> __il::Gc<__il::Il2CppArray<char>> = "EnsureWriteBuffer";
+            inst fn EnsureWriteBuffer_i32_i32_0(length: i32, copyTo: i32) -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>> = "EnsureWriteBuffer";
             virtual(66) fn Flush();
             virtual(6) fn FlushAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             ctor fn New(textWriter: __il::Gc<crate::System::IO::TextWriter>);
@@ -127,6 +127,7 @@ cordl_type! {
             virtual(36) fn WriteValueAsync_Decimal_CancellationToken11(value: crate::System::Decimal, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(42) fn WriteValueAsync_Guid_CancellationToken19(value: crate::System::Guid, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(29) fn WriteValueAsync_Il2CppArray_CancellationToken4(value: __il::Gc<__il::Il2CppArray<u8>>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
+            virtual(30) fn WriteValueAsync_Il2CppChar_CancellationToken5(value: __il::Il2CppChar, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(48) fn WriteValueAsync_Il2CppObject_CancellationToken26(value: __il::Gc<__il::Il2CppObject>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(53) fn WriteValueAsync_Il2CppString_CancellationToken31(value: __il::Gc<__il::Il2CppString>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(26) fn WriteValueAsync_Nullable_1_CancellationToken1(value: crate::System::Nullable_1<bool>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
@@ -144,12 +145,11 @@ cordl_type! {
             virtual(57) fn WriteValueAsync_Nullable_1_CancellationToken35(value: crate::System::Nullable_1<u32>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(59) fn WriteValueAsync_Nullable_1_CancellationToken37(value: crate::System::Nullable_1<u64>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(62) fn WriteValueAsync_Nullable_1_CancellationToken40(value: crate::System::Nullable_1<u16>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
-            virtual(31) fn WriteValueAsync_Nullable_1_CancellationToken6(value: crate::System::Nullable_1<char>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
+            virtual(31) fn WriteValueAsync_Nullable_1_CancellationToken6(value: crate::System::Nullable_1<__il::Il2CppChar>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(33) fn WriteValueAsync_Nullable_1_CancellationToken8(value: crate::System::Nullable_1<crate::System::DateTime>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(54) fn WriteValueAsync_TimeSpan_CancellationToken32(value: crate::System::TimeSpan, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(60) fn WriteValueAsync_Uri_CancellationToken38(value: __il::Gc<crate::System::Uri>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(25) fn WriteValueAsync__cordl_bool_CancellationToken0(value: bool, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
-            virtual(30) fn WriteValueAsync__cordl_char_CancellationToken5(value: char, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(40) fn WriteValueAsync_f32_CancellationToken16(value: f32, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             inst fn WriteValueAsync_f32__cordl_bool_CancellationToken17(value: f32, nullable: bool, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(38) fn WriteValueAsync_f64_CancellationToken13(value: f64, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
@@ -177,6 +177,7 @@ cordl_type! {
             virtual(99) fn WriteValue_Decimal16(value: crate::System::Decimal) = "WriteValue";
             virtual(102) fn WriteValue_Guid20(value: crate::System::Guid) = "WriteValue";
             virtual(121) fn WriteValue_Il2CppArray18(value: __il::Gc<__il::Il2CppArray<u8>>) = "WriteValue";
+            virtual(96) fn WriteValue_Il2CppChar13(value: __il::Il2CppChar) = "WriteValue";
             virtual(123) fn WriteValue_Il2CppObject0(value: __il::Gc<__il::Il2CppObject>) = "WriteValue";
             virtual(86) fn WriteValue_Il2CppString1(value: __il::Gc<__il::Il2CppString>) = "WriteValue";
             virtual(108) fn WriteValue_Nullable_1_7(value: crate::System::Nullable_1<f32>) = "WriteValue";
@@ -184,7 +185,6 @@ cordl_type! {
             virtual(103) fn WriteValue_TimeSpan21(value: crate::System::TimeSpan) = "WriteValue";
             virtual(122) fn WriteValue_Uri22(value: __il::Gc<crate::System::Uri>) = "WriteValue";
             virtual(93) fn WriteValue__cordl_bool10(value: bool) = "WriteValue";
-            virtual(96) fn WriteValue__cordl_char13(value: char) = "WriteValue";
             virtual(91) fn WriteValue_f32_6(value: f32) = "WriteValue";
             virtual(92) fn WriteValue_f64_8(value: f64) = "WriteValue";
             virtual(94) fn WriteValue_i16_11(value: i16) = "WriteValue";
@@ -198,16 +198,16 @@ cordl_type! {
             virtual(125) fn WriteWhitespace(ws: __il::Gc<__il::Il2CppString>);
             virtual(64) fn WriteWhitespaceAsync(ws: __il::Gc<__il::Il2CppString>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn _ctor(textWriter: __il::Gc<crate::System::IO::TextWriter>) = ".ctor";
-            inst fn get_ArrayPool() -> __il::Gc<crate::Newtonsoft::Json::IArrayPool_1<char>>;
+            inst fn get_ArrayPool() -> __il::Gc<crate::Newtonsoft::Json::IArrayPool_1<__il::Il2CppChar>>;
             inst fn get_Base64Encoder() -> __il::Gc<crate::Newtonsoft::Json::Utilities::Base64Encoder>;
-            inst fn get_IndentChar() -> char;
+            inst fn get_IndentChar() -> __il::Il2CppChar;
             inst fn get_Indentation() -> i32;
-            inst fn get_QuoteChar() -> char;
+            inst fn get_QuoteChar() -> __il::Il2CppChar;
             inst fn get_QuoteName() -> bool;
-            inst fn set_ArrayPool(value: __il::Gc<crate::Newtonsoft::Json::IArrayPool_1<char>>);
-            inst fn set_IndentChar(value: char);
+            inst fn set_ArrayPool(value: __il::Gc<crate::Newtonsoft::Json::IArrayPool_1<__il::Il2CppChar>>);
+            inst fn set_IndentChar(value: __il::Il2CppChar);
             inst fn set_Indentation(value: i32);
-            inst fn set_QuoteChar(value: char);
+            inst fn set_QuoteChar(value: __il::Il2CppChar);
             inst fn set_QuoteName(value: bool);
         }
     }

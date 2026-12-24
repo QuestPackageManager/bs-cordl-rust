@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Values")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface", "Values", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Values")]
-    class Values: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller {
+    class Values: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller, marker = UnityObject {
         fields {
             pub _values: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::Meta::XR::ImmersiveDebugger::UserInterface::Value>>>,
             pub _Watch_k__BackingField: __il::Gc<crate::Meta::XR::ImmersiveDebugger::Manager::Watch>,

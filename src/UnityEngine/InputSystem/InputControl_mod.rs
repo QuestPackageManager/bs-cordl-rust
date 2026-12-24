@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputControl")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputControl", feature = "UnityEngine+InputSystem+InputControl")]
-    class InputControl: __il::Il2CppObject {
+    class InputControl: __il::Il2CppObject, contract = InputControl_Methods {
         fields {
             pub m_StateBlock: crate::UnityEngine::InputSystem::LowLevel::InputStateBlock,
             pub m_Name: crate::UnityEngine::InputSystem::Utilities::InternedString,
@@ -39,7 +39,7 @@ cordl_type! {
             inst fn BakeOffsetIntoStateBlockRecursive(offset: u32);
             virtual(15) fn CalculateOptimizedControlDataType() -> crate::UnityEngine::InputSystem::Utilities::FourCC;
             inst fn CallFinishSetupRecursive();
-            virtual(12) fn CompareValue(firstStatePtr: __il::Gc<__il::Il2CppObject>, secondStatePtr: __il::Gc<__il::Il2CppObject>) -> bool;
+            abstract(12) fn CompareValue(firstStatePtr: __il::Gc<__il::Il2CppObject>, secondStatePtr: __il::Gc<__il::Il2CppObject>) -> bool;
             inst fn DebuggerDisplay() -> __il::Gc<__il::Il2CppString>;
             inst fn EnsureOptimizationTypeHasNotChanged();
             inst fn EvaluateMagnitude_0() -> f32 = "EvaluateMagnitude";
@@ -53,9 +53,9 @@ cordl_type! {
             inst fn MarkAsStale();
             inst fn MarkAsStaleRecursively();
             ctor fn New();
-            virtual(7) fn ReadValueFromBufferAsObject(buffer: __il::Gc<__il::Il2CppObject>, bufferSize: i32) -> __il::Gc<__il::Il2CppObject>;
-            virtual(8) fn ReadValueFromStateAsObject(statePtr: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppObject>;
-            virtual(9) fn ReadValueFromStateIntoBuffer(statePtr: __il::Gc<__il::Il2CppObject>, bufferPtr: __il::Gc<__il::Il2CppObject>, bufferSize: i32);
+            abstract(7) fn ReadValueFromBufferAsObject(buffer: __il::Gc<__il::Il2CppObject>, bufferSize: i32) -> __il::Gc<__il::Il2CppObject>;
+            abstract(8) fn ReadValueFromStateAsObject(statePtr: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppObject>;
+            abstract(9) fn ReadValueFromStateIntoBuffer(statePtr: __il::Gc<__il::Il2CppObject>, bufferPtr: __il::Gc<__il::Il2CppObject>, bufferSize: i32);
             virtual(14) fn RefreshConfiguration();
             inst fn RefreshConfigurationIfNeeded();
             inst fn SetOptimizedControlDataType();
@@ -93,8 +93,8 @@ cordl_type! {
             inst fn get_synthetic() -> bool;
             inst fn get_usages() -> crate::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<crate::UnityEngine::InputSystem::Utilities::InternedString>;
             inst fn get_usesStateFromOtherControl() -> bool;
-            virtual(5) fn get_valueSizeInBytes() -> i32;
-            virtual(4) fn get_valueType() -> __il::Gc<crate::System::Type>;
+            abstract(5) fn get_valueSizeInBytes() -> i32;
+            abstract(4) fn get_valueType() -> __il::Gc<crate::System::Type>;
             inst fn get_variants() -> __il::Gc<__il::Il2CppString>;
             inst fn set_displayName(value: __il::Gc<__il::Il2CppString>);
             inst fn set_dontReset(value: bool);

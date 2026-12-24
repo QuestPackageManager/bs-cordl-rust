@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerCenterTextAnimator")]
 cordl_type! {
     #[il2cpp("", "MultiplayerCenterTextAnimator", feature = "MultiplayerCenterTextAnimator")]
-    class MultiplayerCenterTextAnimator: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerCenterTextAnimator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _text: __il::Gc<crate::TMPro::TextMeshPro>,
             pub _scalingTarget: __il::Gc<crate::UnityEngine::Transform>,

@@ -107,7 +107,7 @@ cordl_type! {
             inst fn get_meshWriteDataPool() -> __il::Gc<crate::UnityEngine::UIElements::UIR::MeshWriteDataPool>;
             inst fn get_opacityIdAccelerator() -> __il::Gc<crate::UnityEngine::UIElements::UIR::OpacityIdAccelerator>;
             inst fn get_panel() -> __il::Gc<crate::UnityEngine::UIElements::BaseVisualElementPanel>;
-            inst fn get_statsByRef() -> __il::ByRefMut<crate::UnityEngine::UIElements::UIR::ChainBuilderStats>;
+            inst fn get_statsByRef() -> crate::UnityEngine::UIElements::UIR::ChainBuilderStats as __il::ByRefMut<crate::UnityEngine::UIElements::UIR::ChainBuilderStats>;
             inst fn get_tempMeshAllocator() -> __il::Gc<crate::UnityEngine::UIElements::UIR::TempMeshAllocatorImpl>;
             inst fn get_textureRegistry() -> __il::Gc<crate::UnityEngine::UIElements::TextureRegistry>;
             inst fn get_textureSlotCount() -> crate::UnityEngine::UIElements::TextureSlotCount;

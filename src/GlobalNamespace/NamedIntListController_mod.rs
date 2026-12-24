@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NamedIntListController")]
 cordl_type! {
     #[il2cpp("", "NamedIntListController", feature = "NamedIntListController")]
-    class NamedIntListController: crate::GlobalNamespace::ListSettingsController {
+    class NamedIntListController: crate::GlobalNamespace::ListSettingsController, marker = UnityObject {
         implements {
             crate::HMUI::IValueChanger_1<i32>,
         }

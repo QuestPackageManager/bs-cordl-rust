@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+XmlBaseWriter")]
 cordl_type! {
     #[il2cpp("System.Xml", "XmlBaseWriter", feature = "System+Xml+XmlBaseWriter")]
-    class XmlBaseWriter: crate::System::Xml::XmlDictionaryWriter {
+    class XmlBaseWriter: crate::System::Xml::XmlDictionaryWriter, contract = XmlBaseWriter_Methods {
         fields {
             pub writer: __il::Gc<crate::System::Xml::XmlNodeWriter>,
             pub nsMgr: __il::Gc<crate::System::Xml::XmlBaseWriter_NamespaceManager>,
@@ -48,7 +48,7 @@ cordl_type! {
             inst fn FlushTrailBytes();
             inst fn GeneratePrefix(ns: __il::Gc<__il::Il2CppString>, xNs: __il::Gc<crate::System::Xml::XmlDictionaryString>) -> __il::Gc<__il::Il2CppString>;
             inst fn GetQualifiedNamePrefix(namespaceUri: __il::Gc<__il::Il2CppString>, xNs: __il::Gc<crate::System::Xml::XmlDictionaryString>) -> __il::Gc<__il::Il2CppString>;
-            inst fn IsWhitespace(ch: char) -> bool;
+            inst fn IsWhitespace(ch: __il::Il2CppChar) -> bool;
             virtual(30) fn LookupPrefix(ns: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             ctor fn New();
             inst fn SetOutput(writer: __il::Gc<crate::System::Xml::XmlStreamNodeWriter>);
@@ -56,20 +56,20 @@ cordl_type! {
             inst fn StartAttribute(prefix: __il::ByRefMut<__il::Gc<__il::Il2CppString>>, localName: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>, xNs: __il::Gc<crate::System::Xml::XmlDictionaryString>);
             inst fn StartComment();
             inst fn StartContent_0() = "StartContent";
-            inst fn StartContent_Il2CppArray_i32_i32_3(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) = "StartContent";
+            inst fn StartContent_Il2CppArray_i32_i32_3(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) = "StartContent";
+            inst fn StartContent_Il2CppChar1(ch: __il::Il2CppChar) = "StartContent";
             inst fn StartContent_Il2CppString2(s: __il::Gc<__il::Il2CppString>) = "StartContent";
-            inst fn StartContent__cordl_char1(ch: char) = "StartContent";
             inst fn StartElement(prefix: __il::ByRefMut<__il::Gc<__il::Il2CppString>>, localName: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>, xNs: __il::Gc<crate::System::Xml::XmlDictionaryString>);
             inst fn ThrowClosed();
-            inst fn VerifyWhitespace_Il2CppArray_i32_i32_2(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) = "VerifyWhitespace";
+            inst fn VerifyWhitespace_Il2CppArray_i32_i32_2(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) = "VerifyWhitespace";
+            inst fn VerifyWhitespace_Il2CppChar0(ch: __il::Il2CppChar) = "VerifyWhitespace";
             inst fn VerifyWhitespace_Il2CppString1(s: __il::Gc<__il::Il2CppString>) = "VerifyWhitespace";
-            inst fn VerifyWhitespace__cordl_char0(ch: char) = "VerifyWhitespace";
             inst fn WriteAttributeText(value: __il::Gc<__il::Il2CppString>);
             virtual(25) fn WriteBase64(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32);
             virtual(26) fn WriteBinHex(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32);
             virtual(14) fn WriteCData(text: __il::Gc<__il::Il2CppString>);
-            virtual(18) fn WriteCharEntity(ch: char);
-            virtual(22) fn WriteChars(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32);
+            virtual(18) fn WriteCharEntity(ch: __il::Il2CppChar);
+            virtual(22) fn WriteChars(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32);
             virtual(15) fn WriteComment(text: __il::Gc<__il::Il2CppString>);
             virtual(8) fn WriteDocType(name: __il::Gc<__il::Il2CppString>, pubid: __il::Gc<__il::Il2CppString>, sysid: __il::Gc<__il::Il2CppString>, subset: __il::Gc<__il::Il2CppString>);
             virtual(13) fn WriteEndAttribute();
@@ -81,7 +81,7 @@ cordl_type! {
             virtual(16) fn WriteProcessingInstruction(name: __il::Gc<__il::Il2CppString>, text: __il::Gc<__il::Il2CppString>);
             virtual(33) fn WriteQualifiedName_Il2CppString_Il2CppString0(localName: __il::Gc<__il::Il2CppString>, namespaceUri: __il::Gc<__il::Il2CppString>) = "WriteQualifiedName";
             virtual(51) fn WriteQualifiedName_XmlDictionaryString_XmlDictionaryString1(localName: __il::Gc<crate::System::Xml::XmlDictionaryString>, namespaceUri: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteQualifiedName";
-            virtual(23) fn WriteRaw_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) = "WriteRaw";
+            virtual(23) fn WriteRaw_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) = "WriteRaw";
             virtual(24) fn WriteRaw_Il2CppString0(value: __il::Gc<__il::Il2CppString>) = "WriteRaw";
             virtual(12) fn WriteStartAttribute_Il2CppString_Il2CppString0(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>, namespaceUri: __il::Gc<__il::Il2CppString>) = "WriteStartAttribute";
             virtual(47) fn WriteStartAttribute_XmlDictionaryString_XmlDictionaryString1(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<crate::System::Xml::XmlDictionaryString>, namespaceUri: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteStartAttribute";
@@ -91,7 +91,7 @@ cordl_type! {
             virtual(46) fn WriteStartElement_XmlDictionaryString_XmlDictionaryString1(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<crate::System::Xml::XmlDictionaryString>, namespaceUri: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteStartElement";
             virtual(20) fn WriteString_Il2CppString0(value: __il::Gc<__il::Il2CppString>) = "WriteString";
             virtual(50) fn WriteString_XmlDictionaryString1(value: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteString";
-            virtual(21) fn WriteSurrogateCharEntity(lowChar: char, highChar: char);
+            virtual(21) fn WriteSurrogateCharEntity(lowChar: __il::Il2CppChar, highChar: __il::Il2CppChar);
             inst fn WriteValue_Array15(array: __il::Gc<crate::System::Array>) = "WriteValue";
             virtual(37) fn WriteValue_DateTime10(value: crate::System::DateTime) = "WriteValue";
             virtual(40) fn WriteValue_Decimal6(value: crate::System::Decimal) = "WriteValue";
@@ -207,7 +207,7 @@ cordl_type! {
             pub ns: __il::Gc<__il::Il2CppString>,
             pub xNs: __il::Gc<crate::System::Xml::XmlDictionaryString>,
             pub depth: i32,
-            pub prefixChar: u16,
+            pub prefixChar: __il::Il2CppChar,
         }
         methods {
             inst fn Clear();
@@ -215,7 +215,7 @@ cordl_type! {
             inst fn _ctor() = ".ctor";
             inst fn get_Depth() -> i32;
             inst fn get_Prefix() -> __il::Gc<__il::Il2CppString>;
-            inst fn get_PrefixChar() -> char;
+            inst fn get_PrefixChar() -> __il::Il2CppChar;
             inst fn get_Uri() -> __il::Gc<__il::Il2CppString>;
             inst fn get_UriDictionaryString() -> __il::Gc<crate::System::Xml::XmlDictionaryString>;
             inst fn set_Depth(value: i32);

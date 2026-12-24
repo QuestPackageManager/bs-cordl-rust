@@ -25,7 +25,7 @@ cordl_type! {
             inst fn _ctor_i32_1(initialCapacity: i32) = ".ctor";
             inst fn get_Count() -> i32;
             inst fn get_IsCreated() -> bool;
-            inst fn get_Item(index: i32) -> __il::ByRefMut<T>;
+            inst fn get_Item(index: i32) -> T as __il::ByRefMut<T>;
         }
     }
 }

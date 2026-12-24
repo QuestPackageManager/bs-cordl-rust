@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ParticleSystem")]
 cordl_type! {
     #[il2cpp("UnityEngine", "ParticleSystem", feature = "UnityEngine+ParticleSystem")]
-    class ParticleSystem: crate::UnityEngine::Component {
+    class ParticleSystem: crate::UnityEngine::Component, marker = UnityObject {
         types {
             #[cfg(feature = "UnityEngine+ParticleSystem+CollisionModule")]
             pub CollisionModule = crate::UnityEngine::ParticleSystem_CollisionModule;

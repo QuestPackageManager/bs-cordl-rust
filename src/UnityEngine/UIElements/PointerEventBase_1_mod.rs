@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+PointerEventBase_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "PointerEventBase`1", feature = "UnityEngine+UIElements+PointerEventBase_1")]
-    class PointerEventBase_1<T>: crate::UnityEngine::UIElements::EventBase_1<T>, fields_at = 0x64 {
+    class PointerEventBase_1<T>: crate::UnityEngine::UIElements::EventBase_1<T>, fields_at = 0x64, contract = PointerEventBase_1_Methods {
         implements {
             crate::UnityEngine::UIElements::IPointerEvent,
             crate::UnityEngine::UIElements::IPointerEventInternal,

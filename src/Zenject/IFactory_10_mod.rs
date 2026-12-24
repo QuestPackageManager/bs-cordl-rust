@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+IFactory_10")]
 cordl_type! {
     #[il2cpp("Zenject", "IFactory`10", feature = "Zenject+IFactory_10")]
-    interface IFactory_10<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TParam7, TParam8, TParam9, TValue> {
+    interface IFactory_10<TParam1, TParam2, TParam3, TParam4, TParam5, TParam6, TParam7, TParam8, TParam9, TValue>, contract = IFactory_10_Methods {
         implements {
             crate::Zenject::IFactory,
         }

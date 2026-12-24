@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SetSaberGlowColor")]
 cordl_type! {
     #[il2cpp("", "SetSaberGlowColor", feature = "SetSaberGlowColor")]
-    class SetSaberGlowColor: crate::UnityEngine::MonoBehaviour {
+    class SetSaberGlowColor: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _saberTypeObject: __il::Gc<crate::GlobalNamespace::SaberTypeObject>,
             pub _meshRenderer: __il::Gc<crate::UnityEngine::MeshRenderer>,

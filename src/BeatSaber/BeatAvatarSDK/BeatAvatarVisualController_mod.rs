@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+BeatAvatarSDK+BeatAvatarVisualController")]
 cordl_type! {
     #[il2cpp("BeatSaber.BeatAvatarSDK", "BeatAvatarVisualController", feature = "BeatSaber+BeatAvatarSDK+BeatAvatarVisualController")]
-    class BeatAvatarVisualController: crate::UnityEngine::MonoBehaviour {
+    class BeatAvatarVisualController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _headTopMeshFilter: __il::Gc<crate::UnityEngine::MeshFilter>,
             pub _glassesMeshFilter: __il::Gc<crate::UnityEngine::MeshFilter>,

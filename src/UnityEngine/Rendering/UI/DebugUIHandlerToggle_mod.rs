@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+UI+DebugUIHandlerToggle")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UI", "DebugUIHandlerToggle", feature = "UnityEngine+Rendering+UI+DebugUIHandlerToggle")]
-    class DebugUIHandlerToggle: crate::UnityEngine::Rendering::UI::DebugUIHandlerWidget {
+    class DebugUIHandlerToggle: crate::UnityEngine::Rendering::UI::DebugUIHandlerWidget, marker = UnityObject {
         fields {
             pub nameLabel: __il::Gc<crate::UnityEngine::UI::Text>,
             pub valueToggle: __il::Gc<crate::UnityEngine::UI::Toggle>,

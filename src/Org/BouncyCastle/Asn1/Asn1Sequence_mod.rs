@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Asn1+Asn1Sequence")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Asn1", "Asn1Sequence", feature = "Org+BouncyCastle+Asn1+Asn1Sequence")]
-    class Asn1Sequence: crate::Org::BouncyCastle::Asn1::Asn1Object {
+    class Asn1Sequence: crate::Org::BouncyCastle::Asn1::Asn1Object, contract = Asn1Sequence_Methods {
         implements {
             crate::System::Collections::IEnumerable,
         }

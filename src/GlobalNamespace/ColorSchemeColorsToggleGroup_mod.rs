@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ColorSchemeColorsToggleGroup")]
 cordl_type! {
     #[il2cpp("", "ColorSchemeColorsToggleGroup", feature = "ColorSchemeColorsToggleGroup")]
-    class ColorSchemeColorsToggleGroup: crate::UnityEngine::MonoBehaviour {
+    class ColorSchemeColorsToggleGroup: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _saberAColorToggleController: __il::Gc<crate::GlobalNamespace::ColorSchemeColorToggleController>,
             pub _saberBColorToggleController: __il::Gc<crate::GlobalNamespace::ColorSchemeColorToggleController>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Spectrogram")]
 cordl_type! {
     #[il2cpp("", "Spectrogram", feature = "Spectrogram")]
-    class Spectrogram: crate::UnityEngine::MonoBehaviour {
+    class Spectrogram: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _setAsGlobal: bool,
             pub _meshRenderers: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::MeshRenderer>>>,

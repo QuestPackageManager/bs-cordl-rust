@@ -22,7 +22,7 @@ cordl_type! {
             inst fn Initialize(resources: __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::RenderGraphResourceRegistry>);
             ctor fn New();
             inst fn _ctor() = ".ctor";
-            inst fn get_Item(h: crate::UnityEngine::Rendering::RenderGraphModule::ResourceHandle) -> __il::ByRefMut<crate::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::ResourceVersionedData>;
+            inst fn get_Item(h: crate::UnityEngine::Rendering::RenderGraphModule::ResourceHandle) -> crate::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::ResourceVersionedData as __il::ByRefMut<crate::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::ResourceVersionedData>;
         }
     }
 }

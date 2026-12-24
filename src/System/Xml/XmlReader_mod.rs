@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+XmlReader")]
 cordl_type! {
     #[il2cpp("System.Xml", "XmlReader", feature = "System+Xml+XmlReader")]
-    class XmlReader: __il::Il2CppObject {
+    class XmlReader: __il::Il2CppObject, contract = XmlReader_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -23,25 +23,25 @@ cordl_type! {
             inst fn Dispose_0() = "Dispose";
             virtual(73) fn Dispose__cordl_bool1(disposing: bool) = "Dispose";
             inst fn FinishReadElementContentAsXxx();
-            virtual(40) fn GetAttribute_Il2CppString0(name: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "GetAttribute";
-            virtual(41) fn GetAttribute_Il2CppString_Il2CppString1(name: __il::Gc<__il::Il2CppString>, namespaceURI: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "GetAttribute";
-            virtual(42) fn GetAttribute_i32_2(i: i32) -> __il::Gc<__il::Il2CppString> = "GetAttribute";
+            abstract(40) fn GetAttribute_Il2CppString0(name: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "GetAttribute";
+            abstract(41) fn GetAttribute_Il2CppString_Il2CppString1(name: __il::Gc<__il::Il2CppString>, namespaceURI: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "GetAttribute";
+            abstract(42) fn GetAttribute_i32_2(i: i32) -> __il::Gc<__il::Il2CppString> = "GetAttribute";
             static fn HasValueInternal(nodeType: crate::System::Xml::XmlNodeType) -> bool;
             inst fn InternalReadContentAsString() -> __il::Gc<__il::Il2CppString>;
             virtual(69) fn IsStartElement_0() -> bool = "IsStartElement";
             virtual(70) fn IsStartElement_Il2CppString_Il2CppString1(localname: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>) -> bool = "IsStartElement";
             static fn IsTextualNode(nodeType: crate::System::Xml::XmlNodeType) -> bool;
-            virtual(56) fn LookupNamespace(prefix: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
-            virtual(43) fn MoveToAttribute_Il2CppString0(name: __il::Gc<__il::Il2CppString>) -> bool = "MoveToAttribute";
-            virtual(44) fn MoveToAttribute_Il2CppString_Il2CppString1(name: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>) -> bool = "MoveToAttribute";
+            abstract(56) fn LookupNamespace(prefix: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
+            abstract(43) fn MoveToAttribute_Il2CppString0(name: __il::Gc<__il::Il2CppString>) -> bool = "MoveToAttribute";
+            abstract(44) fn MoveToAttribute_Il2CppString_Il2CppString1(name: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>) -> bool = "MoveToAttribute";
             virtual(45) fn MoveToAttribute_i32_2(i: i32) = "MoveToAttribute";
             virtual(65) fn MoveToContent() -> crate::System::Xml::XmlNodeType;
-            virtual(48) fn MoveToElement() -> bool;
-            virtual(46) fn MoveToFirstAttribute() -> bool;
-            virtual(47) fn MoveToNextAttribute() -> bool;
+            abstract(48) fn MoveToElement() -> bool;
+            abstract(46) fn MoveToFirstAttribute() -> bool;
+            abstract(47) fn MoveToNextAttribute() -> bool;
             ctor fn New();
-            virtual(50) fn Read() -> bool;
-            virtual(49) fn ReadAttributeValue() -> bool;
+            abstract(50) fn Read() -> bool;
+            abstract(49) fn ReadAttributeValue() -> bool;
             virtual(30) fn ReadContentAs(returnType: __il::Gc<crate::System::Type>, namespaceResolver: __il::Gc<crate::System::Xml::IXmlNamespaceResolver>) -> __il::Gc<__il::Il2CppObject>;
             virtual(60) fn ReadContentAsBase64(buffer: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32) -> i32;
             virtual(61) fn ReadContentAsBinHex(buffer: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32) -> i32;
@@ -67,8 +67,8 @@ cordl_type! {
             virtual(71) fn ReadInnerXml() -> __il::Gc<__il::Il2CppString>;
             virtual(66) fn ReadStartElement();
             virtual(64) fn ReadString() -> __il::Gc<__il::Il2CppString>;
-            virtual(63) fn ReadValueChunk(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) -> i32;
-            virtual(58) fn ResolveEntity();
+            virtual(63) fn ReadValueChunk(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) -> i32;
+            abstract(58) fn ResolveEntity();
             inst fn SetNamespacesFlag(xtw: __il::Gc<crate::System::Xml::XmlTextWriter>);
             inst fn SetupReadElementContentAsXxx(methodName: __il::Gc<__il::Il2CppString>) -> bool;
             virtual(54) fn Skip();
@@ -76,30 +76,30 @@ cordl_type! {
             inst fn WriteAttributeValue(xtw: __il::Gc<crate::System::Xml::XmlWriter>);
             inst fn WriteNode(xtw: __il::Gc<crate::System::Xml::XmlWriter>, defattr: bool);
             inst fn _ctor() = ".ctor";
-            virtual(39) fn get_AttributeCount() -> i32;
-            virtual(13) fn get_BaseURI() -> __il::Gc<__il::Il2CppString>;
+            abstract(39) fn get_AttributeCount() -> i32;
+            abstract(13) fn get_BaseURI() -> __il::Gc<__il::Il2CppString>;
             virtual(59) fn get_CanReadBinaryContent() -> bool;
             virtual(62) fn get_CanReadValueChunk() -> bool;
             virtual(57) fn get_CanResolveEntity() -> bool;
-            virtual(12) fn get_Depth() -> i32;
+            abstract(12) fn get_Depth() -> i32;
             virtual(75) fn get_DtdInfo() -> __il::Gc<crate::System::Xml::IDtdInfo>;
-            virtual(51) fn get_EOF() -> bool;
+            abstract(51) fn get_EOF() -> bool;
             virtual(72) fn get_HasAttributes() -> bool;
             virtual(15) fn get_IsDefault() -> bool;
             inst fn get_IsDefaultInternal() -> bool;
-            virtual(14) fn get_IsEmptyElement() -> bool;
-            virtual(8) fn get_LocalName() -> __il::Gc<__il::Il2CppString>;
+            abstract(14) fn get_IsEmptyElement() -> bool;
+            abstract(8) fn get_LocalName() -> __il::Gc<__il::Il2CppString>;
             virtual(7) fn get_Name() -> __il::Gc<__il::Il2CppString>;
-            virtual(55) fn get_NameTable() -> __il::Gc<crate::System::Xml::XmlNameTable>;
+            abstract(55) fn get_NameTable() -> __il::Gc<crate::System::Xml::XmlNameTable>;
             virtual(74) fn get_NamespaceManager() -> __il::Gc<crate::System::Xml::XmlNamespaceManager>;
-            virtual(9) fn get_NamespaceURI() -> __il::Gc<__il::Il2CppString>;
-            virtual(6) fn get_NodeType() -> crate::System::Xml::XmlNodeType;
-            virtual(10) fn get_Prefix() -> __il::Gc<__il::Il2CppString>;
-            virtual(16) fn get_QuoteChar() -> char;
-            virtual(53) fn get_ReadState() -> crate::System::Xml::ReadState;
+            abstract(9) fn get_NamespaceURI() -> __il::Gc<__il::Il2CppString>;
+            abstract(6) fn get_NodeType() -> crate::System::Xml::XmlNodeType;
+            abstract(10) fn get_Prefix() -> __il::Gc<__il::Il2CppString>;
+            virtual(16) fn get_QuoteChar() -> __il::Il2CppChar;
+            abstract(53) fn get_ReadState() -> crate::System::Xml::ReadState;
             virtual(19) fn get_SchemaInfo() -> __il::Gc<crate::System::Xml::Schema::IXmlSchemaInfo>;
             virtual(5) fn get_Settings() -> __il::Gc<crate::System::Xml::XmlReaderSettings>;
-            virtual(11) fn get_Value() -> __il::Gc<__il::Il2CppString>;
+            abstract(11) fn get_Value() -> __il::Gc<__il::Il2CppString>;
             virtual(20) fn get_ValueType() -> __il::Gc<crate::System::Type>;
             virtual(18) fn get_XmlLang() -> __il::Gc<__il::Il2CppString>;
             virtual(17) fn get_XmlSpace() -> crate::System::Xml::XmlSpace;

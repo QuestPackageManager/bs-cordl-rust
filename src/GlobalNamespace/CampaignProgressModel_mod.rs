@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CampaignProgressModel")]
 cordl_type! {
     #[il2cpp("", "CampaignProgressModel", feature = "CampaignProgressModel")]
-    class CampaignProgressModel: crate::UnityEngine::MonoBehaviour {
+    class CampaignProgressModel: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _playerDataModel: __il::Gc<crate::GlobalNamespace::PlayerDataModel>,
             pub _missionIds: __il::Gc<crate::System::Collections::Generic::HashSet_1<__il::Gc<__il::Il2CppString>>>,

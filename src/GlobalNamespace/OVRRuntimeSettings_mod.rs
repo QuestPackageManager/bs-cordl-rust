@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRRuntimeSettings")]
 cordl_type! {
     #[il2cpp("", "OVRRuntimeSettings", feature = "OVRRuntimeSettings")]
-    class OVRRuntimeSettings: crate::GlobalNamespace::OVRRuntimeAssetsBase {
+    class OVRRuntimeSettings: crate::GlobalNamespace::OVRRuntimeAssetsBase, marker = UnityObject {
         fields {
             pub handSkeletonVersion: crate::GlobalNamespace::OVRHandSkeletonVersion,
             pub colorSpace: crate::GlobalNamespace::OVRManager_ColorSpace,

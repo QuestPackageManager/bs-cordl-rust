@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+Poly2Tri+Triangulatable")]
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder.Poly2Tri", "Triangulatable", feature = "UnityEngine+ProBuilder+Poly2Tri+Triangulatable")]
-    interface Triangulatable {
+    interface Triangulatable, contract = Triangulatable_Methods {
         methods {
             virtual(3) fn AddTriangle(t: __il::Gc<crate::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle>);
             virtual(4) fn AddTriangles(list: __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle>>>);

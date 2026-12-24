@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+UnifiedRayTracing+IRayTracingShader")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UnifiedRayTracing", "IRayTracingShader", feature = "UnityEngine+Rendering+UnifiedRayTracing+IRayTracingShader")]
-    interface IRayTracingShader {
+    interface IRayTracingShader, contract = IRayTracingShader_Methods {
         methods {
             virtual(9) fn Dispatch_GraphicsBuffer1(cmd: __il::Gc<crate::UnityEngine::Rendering::CommandBuffer>, scratchBuffer: __il::Gc<crate::UnityEngine::GraphicsBuffer>, argsBuffer: __il::Gc<crate::UnityEngine::GraphicsBuffer>) = "Dispatch";
             virtual(8) fn Dispatch_u32_u32_u32_0(cmd: __il::Gc<crate::UnityEngine::Rendering::CommandBuffer>, scratchBuffer: __il::Gc<crate::UnityEngine::GraphicsBuffer>, width: u32, height: u32, depth: u32) = "Dispatch";

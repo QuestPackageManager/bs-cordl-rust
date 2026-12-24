@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StepFloatMaterialPropertyEffectTarget")]
 cordl_type! {
     #[il2cpp("", "StepFloatMaterialPropertyEffectTarget", feature = "StepFloatMaterialPropertyEffectTarget")]
-    class StepFloatMaterialPropertyEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget {
+    class StepFloatMaterialPropertyEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget, marker = UnityObject {
         fields {
             pub _materialPropertyBlockController: __il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>,
             pub _propertyName: __il::Gc<__il::Il2CppString>,

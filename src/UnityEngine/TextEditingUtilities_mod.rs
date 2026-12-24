@@ -12,7 +12,7 @@ cordl_type! {
             pub OnTextChanged: __il::Gc<crate::System::Action>,
             pub multiline: bool,
             pub m_Text: __il::Gc<__il::Il2CppString>,
-            pub m_HighSurrogate: u16,
+            pub m_HighSurrogate: __il::Il2CppChar,
         }
         types {
             #[cfg(feature = "UnityEngine+TextEditingUtilities+KeyEvent")]
@@ -30,7 +30,7 @@ cordl_type! {
             inst fn EnableCursorPreviewState();
             inst fn GeneratePreviewString(richText: bool) -> __il::Gc<__il::Il2CppString>;
             inst fn HandleKeyEvent(key: crate::UnityEngine::KeyCode, modifiers: crate::UnityEngine::EventModifiers) -> bool;
-            inst fn Insert(c: char) -> bool;
+            inst fn Insert(c: __il::Il2CppChar) -> bool;
             ctor fn New(selectingUtilities: __il::Gc<crate::UnityEngine::TextSelectingUtilities>, textHandle: __il::Gc<crate::UnityEngine::TextCore::Text::TextHandle>, text: __il::Gc<__il::Il2CppString>);
             inst fn OnBlur();
             inst fn Paste() -> bool;

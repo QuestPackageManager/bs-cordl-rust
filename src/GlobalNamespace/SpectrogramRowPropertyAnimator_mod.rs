@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SpectrogramRowPropertyAnimator")]
 cordl_type! {
     #[il2cpp("", "SpectrogramRowPropertyAnimator", feature = "SpectrogramRowPropertyAnimator")]
-    class SpectrogramRowPropertyAnimator: crate::UnityEngine::MonoBehaviour {
+    class SpectrogramRowPropertyAnimator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _materialPropertyBlockController: __il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>,
             pub _dataIndex: i32,

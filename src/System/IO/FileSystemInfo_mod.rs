@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+IO+FileSystemInfo")]
 cordl_type! {
     #[il2cpp("System.IO", "FileSystemInfo", feature = "System+IO+FileSystemInfo")]
-    class FileSystemInfo: crate::System::MarshalByRefObject {
+    class FileSystemInfo: crate::System::MarshalByRefObject, contract = FileSystemInfo_Methods {
         implements {
             crate::System::Runtime::Serialization::ISerializable,
         }

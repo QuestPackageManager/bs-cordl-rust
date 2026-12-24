@@ -128,7 +128,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+IBodyUpdateCallback")]
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsCallbacks/IBodyUpdateCallback", feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+IBodyUpdateCallback")]
-    interface PhysicsCallbacks_IBodyUpdateCallback {
+    interface PhysicsCallbacks_IBodyUpdateCallback, contract = PhysicsCallbacks_IBodyUpdateCallback_Methods {
         methods {
             virtual(0) fn OnBodyUpdate2D(bodyUpdateEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_BodyUpdateEvent);
         }
@@ -137,7 +137,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+IContactCallback")]
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsCallbacks/IContactCallback", feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+IContactCallback")]
-    interface PhysicsCallbacks_IContactCallback {
+    interface PhysicsCallbacks_IContactCallback, contract = PhysicsCallbacks_IContactCallback_Methods {
         methods {
             virtual(0) fn OnContactBegin2D(beginEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactBeginEvent);
             virtual(1) fn OnContactEnd2D(endEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactEndEvent);
@@ -149,7 +149,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsCallbacks/IContactFilterCallback", feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+IContactFilterCallback")]
-    interface PhysicsCallbacks_IContactFilterCallback {
+    interface PhysicsCallbacks_IContactFilterCallback, contract = PhysicsCallbacks_IContactFilterCallback_Methods {
         methods {
             virtual(0) fn OnContactFilter2D(contactFilterEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_ContactFilterEvent) -> bool;
         }
@@ -160,7 +160,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsCallbacks/IJointThresholdCallback", feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+IJointThresholdCallback")]
-    interface PhysicsCallbacks_IJointThresholdCallback {
+    interface PhysicsCallbacks_IJointThresholdCallback, contract = PhysicsCallbacks_IJointThresholdCallback_Methods {
         methods {
             virtual(0) fn OnJointThreshold2D(thresholdEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_JointThresholdEvent);
         }
@@ -169,7 +169,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+IPreSolveCallback")]
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsCallbacks/IPreSolveCallback", feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+IPreSolveCallback")]
-    interface PhysicsCallbacks_IPreSolveCallback {
+    interface PhysicsCallbacks_IPreSolveCallback, contract = PhysicsCallbacks_IPreSolveCallback_Methods {
         methods {
             virtual(0) fn OnPreSolve2D(preSolveEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_PreSolveEvent) -> bool;
         }
@@ -178,7 +178,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ITriggerCallback")]
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsCallbacks/ITriggerCallback", feature = "UnityEngine+LowLevelPhysics2D+PhysicsCallbacks+ITriggerCallback")]
-    interface PhysicsCallbacks_ITriggerCallback {
+    interface PhysicsCallbacks_ITriggerCallback, contract = PhysicsCallbacks_ITriggerCallback_Methods {
         methods {
             virtual(0) fn OnTriggerBegin2D(beginEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerBeginEvent);
             virtual(1) fn OnTriggerEnd2D(endEvent: crate::UnityEngine::LowLevelPhysics2D::PhysicsEvents_TriggerEndEvent);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameObjectKeywordSwitchEffect")]
 cordl_type! {
     #[il2cpp("", "GameObjectKeywordSwitchEffect", feature = "GameObjectKeywordSwitchEffect")]
-    class GameObjectKeywordSwitchEffect: crate::UnityEngine::MonoBehaviour {
+    class GameObjectKeywordSwitchEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _defaultGameObject: __il::Gc<crate::UnityEngine::GameObject>,
             pub _gameObjectKeywordItems: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::GameObjectKeywordSwitchEffect_GameObjectKeywordItem>>>,

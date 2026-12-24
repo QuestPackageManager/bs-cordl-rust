@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+Utility+VFXMultiplePositionBinder")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXMultiplePositionBinder", feature = "UnityEngine+VFX+Utility+VFXMultiplePositionBinder")]
-    class VFXMultiplePositionBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase {
+    class VFXMultiplePositionBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase, marker = UnityObject {
         fields {
             pub PositionMapProperty: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,
             pub PositionCountProperty: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,

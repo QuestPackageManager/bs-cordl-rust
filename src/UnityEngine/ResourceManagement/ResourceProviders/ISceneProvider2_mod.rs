@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ResourceManagement+ResourceProviders+ISceneProvider2")]
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.ResourceProviders", "ISceneProvider2", feature = "UnityEngine+ResourceManagement+ResourceProviders+ISceneProvider2")]
-    interface ISceneProvider2 {
+    interface ISceneProvider2, contract = ISceneProvider2_Methods {
         implements {
             crate::UnityEngine::ResourceManagement::ResourceProviders::ISceneProvider,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapLevelsPromoDataSO")]
 cordl_type! {
     #[il2cpp("", "BeatmapLevelsPromoDataSO", feature = "BeatmapLevelsPromoDataSO")]
-    class BeatmapLevelsPromoDataSO: crate::UnityEngine::ScriptableObject {
+    class BeatmapLevelsPromoDataSO: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub _promo: __il::Gc<crate::GlobalNamespace::BeatmapLevelsPromoDataSO_BeatmapLevelsPromo>,
         }

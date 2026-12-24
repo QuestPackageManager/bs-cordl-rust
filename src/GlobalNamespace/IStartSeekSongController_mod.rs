@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IStartSeekSongController")]
 cordl_type! {
     #[il2cpp("", "IStartSeekSongController", feature = "IStartSeekSongController")]
-    interface IStartSeekSongController {
+    interface IStartSeekSongController, contract = IStartSeekSongController_Methods {
         methods {
             virtual(3) fn SeekTo(songTime: f32);
             virtual(2) fn StartSong(offsetTime: f32);

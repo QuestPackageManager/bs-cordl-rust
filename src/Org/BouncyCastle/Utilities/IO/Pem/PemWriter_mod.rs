@@ -6,7 +6,7 @@ cordl_type! {
         fields {
             pub writer: __il::Gc<crate::System::IO::TextWriter>,
             pub nlLength: i32,
-            pub buf: __il::Gc<__il::Il2CppArray<char>>,
+            pub buf: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
         }
         consts {
             LineLength: i32 = 64i32;

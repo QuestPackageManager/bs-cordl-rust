@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("System.Data.Common", "CharStorage", feature = "System+Data+Common+CharStorage")]
     class CharStorage: crate::System::Data::Common::DataStorage {
         fields {
-            pub _values: __il::Gc<__il::Il2CppArray<char>>,
+            pub _values: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
         }
         methods {
             virtual(4) fn Aggregate(records: __il::Gc<__il::Il2CppArray<i32>>, kind: crate::System::Data::AggregateType) -> __il::Gc<__il::Il2CppObject>;

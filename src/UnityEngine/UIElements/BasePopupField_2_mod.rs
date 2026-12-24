@@ -24,7 +24,7 @@ cordl_type! {
         __cordl_parent_m_CachedInspectorElement: __il::Gc<crate::UnityEngine::UIElements::VisualElement>,
         __cordl_parent__UnityEngine_UIElements_IEditableElement_editingStarted_k__BackingField: __il::Gc<crate::System::Action>,
         __cordl_parent__UnityEngine_UIElements_IEditableElement_editingEnded_k__BackingField: __il::Gc<crate::System::Action>,
-    } {
+    }, contract = BasePopupField_2_Methods {
         fields {
             pub m_Choices: __il::Gc<crate::System::Collections::Generic::List_1<TValueChoice>>,
             pub m_TextElement: __il::Gc<crate::UnityEngine::UIElements::TextElement>,
@@ -41,10 +41,10 @@ cordl_type! {
             pub PopupTextElement = crate::UnityEngine::UIElements::BasePopupField_2_PopupTextElement<TValueType, TValueChoice>;
         }
         methods {
-            virtual(162) fn AddMenuItems(menu: __il::Gc<crate::UnityEngine::UIElements::AbstractGenericMenu>);
+            abstract(162) fn AddMenuItems(menu: __il::Gc<crate::UnityEngine::UIElements::AbstractGenericMenu>);
             inst fn ContainsPointer(pointerId: i32) -> bool;
-            virtual(161) fn GetListItemToDisplay(item: TValueType) -> __il::Gc<__il::Il2CppString>;
-            virtual(160) fn GetValueToDisplay() -> __il::Gc<__il::Il2CppString>;
+            abstract(161) fn GetListItemToDisplay(item: TValueType) -> __il::Gc<__il::Il2CppString>;
+            abstract(160) fn GetValueToDisplay() -> __il::Gc<__il::Il2CppString>;
             ctor fn New(label: __il::Gc<__il::Il2CppString>);
             inst fn OnNavigationSubmit(evt: __il::Gc<crate::UnityEngine::UIElements::NavigationSubmitEvent>);
             inst fn OnPointerDownEvent(evt: __il::Gc<crate::UnityEngine::UIElements::PointerDownEvent>);

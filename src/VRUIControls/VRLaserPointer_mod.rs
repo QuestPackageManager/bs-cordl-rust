@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VRUIControls+VRLaserPointer")]
 cordl_type! {
     #[il2cpp("VRUIControls", "VRLaserPointer", feature = "VRUIControls+VRLaserPointer")]
-    class VRLaserPointer: crate::UnityEngine::MonoBehaviour {
+    class VRLaserPointer: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _renderer: __il::Gc<crate::UnityEngine::MeshRenderer>,
         }

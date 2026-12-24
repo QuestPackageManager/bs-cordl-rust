@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+Haptics+HapticPresetSO")]
 cordl_type! {
     #[il2cpp("BeatSaber.Haptics", "HapticPresetSO", feature = "BeatSaber+Haptics+HapticPresetSO")]
-    class HapticPresetSO: crate::UnityEngine::ScriptableObject {
+    class HapticPresetSO: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub _duration: f32,
             pub _strength: f32,

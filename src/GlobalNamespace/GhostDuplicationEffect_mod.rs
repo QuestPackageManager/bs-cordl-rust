@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GhostDuplicationEffect")]
 cordl_type! {
     #[il2cpp("", "GhostDuplicationEffect", feature = "GhostDuplicationEffect")]
-    class GhostDuplicationEffect: crate::UnityEngine::MonoBehaviour {
+    class GhostDuplicationEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _canvases: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::CanvasGroup>>>,
             pub isInitialized: bool,

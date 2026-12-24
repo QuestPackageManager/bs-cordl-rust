@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugDisplaySettingsPanel")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DebugDisplaySettingsPanel", feature = "UnityEngine+Rendering+DebugDisplaySettingsPanel")]
-    class DebugDisplaySettingsPanel: __il::Il2CppObject {
+    class DebugDisplaySettingsPanel: __il::Il2CppObject, contract = DebugDisplaySettingsPanel_Methods {
         implements {
             crate::System::IDisposable,
             crate::UnityEngine::Rendering::IDebugDisplaySettingsPanel,

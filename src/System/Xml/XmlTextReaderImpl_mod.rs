@@ -129,14 +129,14 @@ cordl_type! {
             inst fn AddDefaultAttributesAndNormalize();
             inst fn AddNamespace(prefix: __il::Gc<__il::Il2CppString>, uri: __il::Gc<__il::Il2CppString>, attr: __il::Gc<crate::System::Xml::XmlTextReaderImpl_NodeData>);
             inst fn AddNode(nodeIndex: i32, nodeDepth: i32) -> __il::Gc<crate::System::Xml::XmlTextReaderImpl_NodeData>;
-            static fn AdjustLineInfo_Il2CppArray_i32__cordl_bool_ByRefMut0(chars: __il::Gc<__il::Il2CppArray<char>>, startPos: i32, endPos: i32, isNormalized: bool, lineInfo: __il::ByRefMut<crate::System::Xml::LineInfo>) = "AdjustLineInfo";
+            static fn AdjustLineInfo_Il2CppArray_i32__cordl_bool_ByRefMut0(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, startPos: i32, endPos: i32, isNormalized: bool, lineInfo: __il::ByRefMut<crate::System::Xml::LineInfo>) = "AdjustLineInfo";
             static fn AdjustLineInfo_Il2CppObject__cordl_bool_ByRefMut2(pChars: __il::Gc<__il::Il2CppObject>, length: i32, isNormalized: bool, lineInfo: __il::ByRefMut<crate::System::Xml::LineInfo>) = "AdjustLineInfo";
             static fn AdjustLineInfo_Il2CppString_i32__cordl_bool_ByRefMut1(str: __il::Gc<__il::Il2CppString>, startPos: i32, endPos: i32, isNormalized: bool, lineInfo: __il::ByRefMut<crate::System::Xml::LineInfo>) = "AdjustLineInfo";
             inst fn AllocNode(nodeIndex: i32, nodeDepth: i32) -> __il::Gc<crate::System::Xml::XmlTextReaderImpl_NodeData>;
             inst fn AttributeDuplCheck();
             inst fn AttributeNamespaceLookup();
             static fn BlockCopy(src: __il::Gc<__il::Il2CppArray<u8>>, srcOffset: i32, dst: __il::Gc<__il::Il2CppArray<u8>>, dstOffset: i32, count: i32);
-            static fn BlockCopyChars(src: __il::Gc<__il::Il2CppArray<char>>, srcOffset: i32, dst: __il::Gc<__il::Il2CppArray<char>>, dstOffset: i32, count: i32);
+            static fn BlockCopyChars(src: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, srcOffset: i32, dst: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, dstOffset: i32, count: i32);
             inst fn ChangeCurrentNodeType(newNodeType: crate::System::Xml::XmlNodeType);
             inst fn CheckEncoding(newEncodingName: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::System::Text::Encoding>;
             virtual(52) fn Close_0() = "Close";
@@ -230,7 +230,7 @@ cordl_type! {
             inst fn OpenUrl();
             inst fn OpenUrlDelegate(xmlResolver: __il::Gc<__il::Il2CppObject>);
             inst fn ParseAttributeValueChunk() -> bool;
-            inst fn ParseAttributeValueSlow(curPos: i32, quoteChar: char, attr: __il::Gc<crate::System::Xml::XmlTextReaderImpl_NodeData>);
+            inst fn ParseAttributeValueSlow(curPos: i32, quoteChar: __il::Il2CppChar, attr: __il::Gc<crate::System::Xml::XmlTextReaderImpl_NodeData>);
             inst fn ParseAttributes();
             inst fn ParseCData();
             inst fn ParseCDataOrComment_ByRefMut_ByRefMut1(_cordl_type: crate::System::Xml::XmlNodeType, outStartPos: __il::ByRefMut<i32>, outEndPos: __il::ByRefMut<i32>) -> bool = "ParseCDataOrComment";
@@ -283,7 +283,7 @@ cordl_type! {
             inst fn ReadData() -> i32;
             inst fn ReadDataInName(pos: __il::ByRefMut<i32>) -> bool;
             virtual(64) fn ReadString() -> __il::Gc<__il::Il2CppString>;
-            virtual(63) fn ReadValueChunk(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) -> i32;
+            virtual(63) fn ReadValueChunk(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) -> i32;
             inst fn RegisterConsumedCharacters(characters: i64, inEntityReference: bool);
             inst fn RegisterEntity(entity: __il::Gc<crate::System::Xml::IDtdEntityInfo>);
             inst fn ResetAttributes();
@@ -302,8 +302,8 @@ cordl_type! {
             inst fn SkipDtd();
             inst fn SkipPartialTextValue();
             inst fn SkipPublicOrSystemIdLiteral();
-            inst fn SkipUntil(stopChar: char, recognizeLiterals: bool);
-            static fn StripSpaces_Il2CppArray_i32_ByRefMut1(value: __il::Gc<__il::Il2CppArray<char>>, index: i32, len: __il::ByRefMut<i32>) = "StripSpaces";
+            inst fn SkipUntil(stopChar: __il::Il2CppChar, recognizeLiterals: bool);
+            static fn StripSpaces_Il2CppArray_i32_ByRefMut1(value: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, len: __il::ByRefMut<i32>) = "StripSpaces";
             static fn StripSpaces_Il2CppString0(value: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "StripSpaces";
             inst fn SwitchEncoding(newEncoding: __il::Gc<crate::System::Text::Encoding>);
             inst fn SwitchEncodingToUTF8();
@@ -311,7 +311,7 @@ cordl_type! {
             inst fn System_Xml_IXmlNamespaceResolver_LookupNamespace(prefix: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "System.Xml.IXmlNamespaceResolver.LookupNamespace";
             inst fn System_Xml_IXmlNamespaceResolver_LookupPrefix(namespaceName: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "System.Xml.IXmlNamespaceResolver.LookupPrefix";
             inst fn ThrowExpectingWhitespace(pos: i32);
-            inst fn ThrowInvalidChar(data: __il::Gc<__il::Il2CppArray<char>>, length: i32, invCharPos: i32);
+            inst fn ThrowInvalidChar(data: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, length: i32, invCharPos: i32);
             inst fn ThrowTagMismatch(startTag: __il::Gc<crate::System::Xml::XmlTextReaderImpl_NodeData>);
             inst fn ThrowUnclosedElements();
             inst fn ThrowUnexpectedToken_Il2CppString1(expectedToken1: __il::Gc<__il::Il2CppString>) = "ThrowUnexpectedToken";
@@ -367,7 +367,7 @@ cordl_type! {
             inst fn get_DtdParserProxy_NamespaceResolver() -> __il::Gc<crate::System::Xml::IXmlNamespaceResolver>;
             inst fn get_DtdParserProxy_Namespaces() -> bool;
             inst fn get_DtdParserProxy_Normalization() -> bool;
-            inst fn get_DtdParserProxy_ParsingBuffer() -> __il::Gc<__il::Il2CppArray<char>>;
+            inst fn get_DtdParserProxy_ParsingBuffer() -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             inst fn get_DtdParserProxy_ParsingBufferLength() -> i32;
             inst fn get_DtdParserProxy_V1CompatibilityMode() -> bool;
             inst fn get_DtdParserProxy_ValidationEventHandling() -> __il::Gc<crate::System::Xml::IValidationEventHandling>;
@@ -392,7 +392,7 @@ cordl_type! {
             virtual(6) fn get_NodeType() -> crate::System::Xml::XmlNodeType;
             inst fn get_Normalization() -> bool;
             virtual(10) fn get_Prefix() -> __il::Gc<__il::Il2CppString>;
-            virtual(16) fn get_QuoteChar() -> char;
+            virtual(16) fn get_QuoteChar() -> __il::Il2CppChar;
             virtual(53) fn get_ReadState() -> crate::System::Xml::ReadState;
             virtual(5) fn get_Settings() -> __il::Gc<crate::System::Xml::XmlReaderSettings>;
             inst fn get_StandAlone() -> bool;
@@ -475,7 +475,7 @@ cordl_type! {
             inst fn System_Xml_IDtdParserAdapter_get_LineStartPosition() -> i32 = "System.Xml.IDtdParserAdapter.get_LineStartPosition";
             inst fn System_Xml_IDtdParserAdapter_get_NameTable() -> __il::Gc<crate::System::Xml::XmlNameTable> = "System.Xml.IDtdParserAdapter.get_NameTable";
             inst fn System_Xml_IDtdParserAdapter_get_NamespaceResolver() -> __il::Gc<crate::System::Xml::IXmlNamespaceResolver> = "System.Xml.IDtdParserAdapter.get_NamespaceResolver";
-            inst fn System_Xml_IDtdParserAdapter_get_ParsingBuffer() -> __il::Gc<__il::Il2CppArray<char>> = "System.Xml.IDtdParserAdapter.get_ParsingBuffer";
+            inst fn System_Xml_IDtdParserAdapter_get_ParsingBuffer() -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>> = "System.Xml.IDtdParserAdapter.get_ParsingBuffer";
             inst fn System_Xml_IDtdParserAdapter_get_ParsingBufferLength() -> i32 = "System.Xml.IDtdParserAdapter.get_ParsingBufferLength";
             inst fn System_Xml_IDtdParserAdapter_set_CurrentPosition(value: i32) = "System.Xml.IDtdParserAdapter.set_CurrentPosition";
             inst fn _ctor(reader: __il::Gc<crate::System::Xml::XmlTextReaderImpl>) = ".ctor";
@@ -591,12 +591,12 @@ cordl_type! {
             pub ns: __il::Gc<__il::Il2CppString>,
             pub nameWPrefix: __il::Gc<__il::Il2CppString>,
             pub value: __il::Gc<__il::Il2CppString>,
-            pub chars: __il::Gc<__il::Il2CppArray<char>>,
+            pub chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub valueStartPos: i32,
             pub valueLength: i32,
             pub lineInfo: crate::System::Xml::LineInfo,
             pub lineInfo2: crate::System::Xml::LineInfo,
-            pub quoteChar: u16,
+            pub quoteChar: __il::Il2CppChar,
             pub depth: i32,
             pub isEmptyOrDefault: bool,
             pub entityId: i32,
@@ -610,7 +610,7 @@ cordl_type! {
             inst fn Clear(_cordl_type: crate::System::Xml::XmlNodeType);
             inst fn ClearName();
             inst fn CopyToBinary(decoder: __il::Gc<crate::System::Xml::IncrementalReadDecoder>, valueOffset: i32) -> i32;
-            inst fn CopyTo_Il2CppArray_i32_i32_1(valueOffset: i32, buffer: __il::Gc<__il::Il2CppArray<char>>, offset: i32, length: i32) -> i32 = "CopyTo";
+            inst fn CopyTo_Il2CppArray_i32_i32_1(valueOffset: i32, buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, length: i32) -> i32 = "CopyTo";
             inst fn CopyTo_StringBuilder0(valueOffset: i32, sb: __il::Gc<crate::System::Text::StringBuilder>) = "CopyTo";
             inst fn CreateNameWPrefix(nt: __il::Gc<crate::System::Xml::XmlNameTable>) -> __il::Gc<__il::Il2CppString>;
             inst fn GetNameWPrefix(nt: __il::Gc<crate::System::Xml::XmlNameTable>) -> __il::Gc<__il::Il2CppString>;
@@ -620,9 +620,9 @@ cordl_type! {
             inst fn SetLineInfo2(lineNo: i32, linePos: i32);
             inst fn SetNamedNode_Il2CppString_Il2CppString1(_cordl_type: crate::System::Xml::XmlNodeType, localName: __il::Gc<__il::Il2CppString>, prefix: __il::Gc<__il::Il2CppString>, nameWPrefix: __il::Gc<__il::Il2CppString>) = "SetNamedNode";
             inst fn SetNamedNode_XmlNodeType_Il2CppString0(_cordl_type: crate::System::Xml::XmlNodeType, localName: __il::Gc<__il::Il2CppString>) = "SetNamedNode";
-            inst fn SetValueNode_Il2CppArray_i32_i32_1(_cordl_type: crate::System::Xml::XmlNodeType, chars: __il::Gc<__il::Il2CppArray<char>>, startPos: i32, len: i32) = "SetValueNode";
+            inst fn SetValueNode_Il2CppArray_i32_i32_1(_cordl_type: crate::System::Xml::XmlNodeType, chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, startPos: i32, len: i32) = "SetValueNode";
             inst fn SetValueNode_Il2CppString0(_cordl_type: crate::System::Xml::XmlNodeType, value: __il::Gc<__il::Il2CppString>) = "SetValueNode";
-            inst fn SetValue_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<char>>, startPos: i32, len: i32) = "SetValue";
+            inst fn SetValue_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, startPos: i32, len: i32) = "SetValue";
             inst fn SetValue_Il2CppString0(value: __il::Gc<__il::Il2CppString>) = "SetValue";
             inst fn System_IComparable_CompareTo(obj: __il::Gc<__il::Il2CppObject>) -> i32 = "System.IComparable.CompareTo";
             inst fn TrimSpacesInValue();
@@ -696,7 +696,7 @@ cordl_type! {
     #[il2cpp("System.Xml", "XmlTextReaderImpl/ParsingState", feature = "System+Xml+XmlTextReaderImpl+ParsingState")]
     struct XmlTextReaderImpl_ParsingState {
         fields {
-            pub chars: __il::Gc<__il::Il2CppArray<char>>,
+            pub chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub charPos: i32,
             pub charsUsed: i32,
             pub encoding: __il::Gc<crate::System::Text::Encoding>,

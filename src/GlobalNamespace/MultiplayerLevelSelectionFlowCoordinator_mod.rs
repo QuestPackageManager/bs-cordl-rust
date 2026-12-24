@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLevelSelectionFlowCoordinator")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLevelSelectionFlowCoordinator", feature = "MultiplayerLevelSelectionFlowCoordinator")]
-    class MultiplayerLevelSelectionFlowCoordinator: crate::GlobalNamespace::LevelSelectionFlowCoordinator {
+    class MultiplayerLevelSelectionFlowCoordinator: crate::GlobalNamespace::LevelSelectionFlowCoordinator, marker = UnityObject {
         fields {
             pub _notAllowedCharacteristics: __il::Gc<__il::Il2CppArray<crate::GlobalNamespace::BeatmapCharacteristic>>,
             pub _lobbyGameStateController: __il::Gc<crate::GlobalNamespace::ILobbyGameStateController>,

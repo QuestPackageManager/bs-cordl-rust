@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Unity+Properties+PathVisitor")]
 cordl_type! {
     #[il2cpp("Unity.Properties", "PathVisitor", feature = "Unity+Properties+PathVisitor")]
-    class PathVisitor: __il::Il2CppObject {
+    class PathVisitor: __il::Il2CppObject, contract = PathVisitor_Methods {
         implements {
             crate::Unity::Properties::IPropertyBagVisitor,
             crate::Unity::Properties::IPropertyVisitor,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Serialization+XmlSerializationReader")]
 cordl_type! {
     #[il2cpp("System.Xml.Serialization", "XmlSerializationReader", feature = "System+Xml+Serialization+XmlSerializationReader")]
-    class XmlSerializationReader: crate::System::Xml::Serialization::XmlSerializationGeneratedCode {
+    class XmlSerializationReader: crate::System::Xml::Serialization::XmlSerializationGeneratedCode, contract = XmlSerializationReader_Methods {
         fields {
             pub document: __il::Gc<crate::System::Xml::XmlDocument>,
             pub reader: __il::Gc<crate::System::Xml::XmlReader>,
@@ -58,8 +58,8 @@ cordl_type! {
             inst fn GetNullAttr() -> bool;
             inst fn GetTarget(id: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppObject>;
             inst fn GetXsiType() -> __il::Gc<crate::System::Xml::XmlQualifiedName>;
-            virtual(4) fn InitCallbacks();
-            virtual(5) fn InitIDs();
+            abstract(4) fn InitCallbacks();
+            abstract(5) fn InitIDs();
             inst fn Initialize(reader: __il::Gc<crate::System::Xml::XmlReader>, eventSource: __il::Gc<crate::System::Xml::Serialization::XmlSerializer>);
             inst fn IsXmlnsAttribute(name: __il::Gc<__il::Il2CppString>) -> bool;
             ctor fn New();

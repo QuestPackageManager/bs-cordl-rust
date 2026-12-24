@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BombCutSoundEffect")]
 cordl_type! {
     #[il2cpp("", "BombCutSoundEffect", feature = "BombCutSoundEffect")]
-    class BombCutSoundEffect: crate::UnityEngine::MonoBehaviour {
+    class BombCutSoundEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioSource: __il::Gc<crate::UnityEngine::AudioSource>,
             pub didFinishEvent: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::BombCutSoundEffect>>>,

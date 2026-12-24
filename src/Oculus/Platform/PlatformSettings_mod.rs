@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Oculus+Platform+PlatformSettings")]
 cordl_type! {
     #[il2cpp("Oculus.Platform", "PlatformSettings", feature = "Oculus+Platform+PlatformSettings")]
-    class PlatformSettings: crate::UnityEngine::ScriptableObject {
+    class PlatformSettings: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub ovrAppID: __il::Gc<__il::Il2CppString>,
             pub ovrMobileAppID: __il::Gc<__il::Il2CppString>,

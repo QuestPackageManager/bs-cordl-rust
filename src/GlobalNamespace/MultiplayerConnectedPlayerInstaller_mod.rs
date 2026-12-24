@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerConnectedPlayerInstaller")]
 cordl_type! {
     #[il2cpp("", "MultiplayerConnectedPlayerInstaller", feature = "MultiplayerConnectedPlayerInstaller")]
-    class MultiplayerConnectedPlayerInstaller: crate::Zenject::MonoInstaller {
+    class MultiplayerConnectedPlayerInstaller: crate::Zenject::MonoInstaller, marker = UnityObject {
         fields {
             pub _connectedPlayerAudioTimeSyncControllerPrefab: __il::Gc<crate::GlobalNamespace::MultiplayerConnectedPlayerSongTimeSyncController>,
             pub _connectedPlayerBeatmapObjectEventManagerPrefab: __il::Gc<crate::GlobalNamespace::MultiplayerConnectedPlayerBeatmapObjectEventManager>,

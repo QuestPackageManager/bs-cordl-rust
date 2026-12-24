@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+Serialization+IGenericNameProvider")]
 cordl_type! {
     #[il2cpp("System.Runtime.Serialization", "IGenericNameProvider", feature = "System+Runtime+Serialization+IGenericNameProvider")]
-    interface IGenericNameProvider {
+    interface IGenericNameProvider, contract = IGenericNameProvider_Methods {
         methods {
             virtual(4) fn GetGenericTypeName() -> __il::Gc<__il::Il2CppString>;
             virtual(3) fn GetNamespaces() -> __il::Gc<__il::Il2CppString>;

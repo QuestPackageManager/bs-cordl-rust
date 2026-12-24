@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ScoreUIController")]
 cordl_type! {
     #[il2cpp("", "ScoreUIController", feature = "ScoreUIController")]
-    class ScoreUIController: crate::UnityEngine::MonoBehaviour {
+    class ScoreUIController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _scoreText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _scoreController: __il::Gc<crate::GlobalNamespace::IScoreController>,

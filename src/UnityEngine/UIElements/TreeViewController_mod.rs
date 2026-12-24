@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+TreeViewController")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "TreeViewController", feature = "UnityEngine+UIElements+TreeViewController")]
-    class TreeViewController: crate::UnityEngine::UIElements::BaseTreeViewController {
+    class TreeViewController: crate::UnityEngine::UIElements::BaseTreeViewController, contract = TreeViewController_Methods {
         methods {
             virtual(21) fn BindItem(element: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, index: i32);
             virtual(23) fn DestroyItem(element: __il::Gc<crate::UnityEngine::UIElements::VisualElement>);

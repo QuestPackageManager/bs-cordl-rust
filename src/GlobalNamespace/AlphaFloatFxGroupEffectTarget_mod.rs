@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AlphaFloatFxGroupEffectTarget")]
 cordl_type! {
     #[il2cpp("", "AlphaFloatFxGroupEffectTarget", feature = "AlphaFloatFxGroupEffectTarget")]
-    class AlphaFloatFxGroupEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget {
+    class AlphaFloatFxGroupEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget, marker = UnityObject {
         fields {
             pub _staticColor: crate::UnityEngine::Color,
             pub _property: __il::Gc<__il::Il2CppString>,

@@ -13,10 +13,10 @@ cordl_type! {
             virtual(2) fn GetHashCode() -> i32;
             ctor fn New_Il2CppArray_i32_0(guid: __il::Gc<__il::Il2CppArray<u8>>, offset: i32);
             ctor fn New_Il2CppString1(value: __il::Gc<__il::Il2CppString>);
-            inst fn ToCharArray(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32) -> i32;
+            inst fn ToCharArray(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32) -> i32;
             virtual(3) fn ToString() -> __il::Gc<__il::Il2CppString>;
             inst fn TryGetGuid(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32) -> bool;
-            inst fn UnsafeDecode(char2val: __il::Gc<__il::Il2CppObject>, ch1: char, ch2: char) -> i32;
+            inst fn UnsafeDecode(char2val: __il::Gc<__il::Il2CppObject>, ch1: __il::Il2CppChar, ch2: __il::Il2CppChar) -> i32;
             inst fn UnsafeEncode(val2char: __il::Gc<__il::Il2CppObject>, b: u8, pch: __il::Gc<__il::Il2CppObject>);
             inst fn UnsafeGetInt32(pb: __il::Gc<__il::Il2CppObject>) -> i32;
             inst fn UnsafeGetInt64(pb: __il::Gc<__il::Il2CppObject>) -> i64;

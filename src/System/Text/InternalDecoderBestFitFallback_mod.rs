@@ -5,8 +5,8 @@ cordl_type! {
     class InternalDecoderBestFitFallback: crate::System::Text::DecoderFallback {
         fields {
             pub _encoding: __il::Gc<crate::System::Text::Encoding>,
-            pub _arrayBestFit: __il::Gc<__il::Il2CppArray<char>>,
-            pub _cReplacement: u16,
+            pub _arrayBestFit: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
+            pub _cReplacement: __il::Il2CppChar,
         }
         methods {
             virtual(4) fn CreateFallbackBuffer() -> __il::Gc<crate::System::Text::DecoderFallbackBuffer>;

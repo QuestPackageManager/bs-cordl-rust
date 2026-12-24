@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+AlphabetScrollbar")]
 cordl_type! {
     #[il2cpp("HMUI", "AlphabetScrollbar", feature = "HMUI+AlphabetScrollbar")]
-    class AlphabetScrollbar: crate::HMUI::Interactable {
+    class AlphabetScrollbar: crate::HMUI::Interactable, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerDownHandler,
@@ -25,7 +25,7 @@ cordl_type! {
         methods {
             virtual(4) fn Awake();
             inst fn GetPointerCharacterIndex(eventData: __il::Gc<crate::UnityEngine::EventSystems::PointerEventData>) -> i32;
-            inst fn InitText(text: __il::Gc<crate::TMPro::TextMeshProUGUI>, character: char);
+            inst fn InitText(text: __il::Gc<crate::TMPro::TextMeshProUGUI>, character: __il::Il2CppChar);
             ctor fn New();
             inst fn OnPointerDown(eventData: __il::Gc<crate::UnityEngine::EventSystems::PointerEventData>);
             inst fn OnPointerEnter(eventData: __il::Gc<crate::UnityEngine::EventSystems::PointerEventData>);

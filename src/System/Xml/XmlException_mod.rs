@@ -12,9 +12,9 @@ cordl_type! {
             pub message: __il::Gc<__il::Il2CppString>,
         }
         methods {
-            static fn BuildCharExceptionArgs_Il2CppArray_i32_i32_1(data: __il::Gc<__il::Il2CppArray<char>>, length: i32, invCharIndex: i32) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>> = "BuildCharExceptionArgs";
+            static fn BuildCharExceptionArgs_Il2CppArray_i32_i32_1(data: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, length: i32, invCharIndex: i32) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>> = "BuildCharExceptionArgs";
+            static fn BuildCharExceptionArgs_Il2CppChar_Il2CppChar2(invChar: __il::Il2CppChar, nextChar: __il::Il2CppChar) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>> = "BuildCharExceptionArgs";
             static fn BuildCharExceptionArgs_Il2CppString_i32_0(data: __il::Gc<__il::Il2CppString>, invCharIndex: i32) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>> = "BuildCharExceptionArgs";
-            static fn BuildCharExceptionArgs__cordl_char__cordl_char2(invChar: char, nextChar: char) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>> = "BuildCharExceptionArgs";
             static fn CreateMessage(res: __il::Gc<__il::Il2CppString>, args: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>, lineNumber: i32, linePosition: i32) -> __il::Gc<__il::Il2CppString>;
             static fn FormatUserMessage(message: __il::Gc<__il::Il2CppString>, lineNumber: i32, linePosition: i32) -> __il::Gc<__il::Il2CppString>;
             virtual(10) fn GetObjectData(info: __il::Gc<crate::System::Runtime::Serialization::SerializationInfo>, context: crate::System::Runtime::Serialization::StreamingContext);

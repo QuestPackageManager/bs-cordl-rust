@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRManager")]
 cordl_type! {
     #[il2cpp("", "OVRManager", feature = "OVRManager")]
-    class OVRManager: crate::UnityEngine::MonoBehaviour {
+    class OVRManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::OVRMixedRealityCaptureConfiguration,
         }
@@ -449,7 +449,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRManager+EventListener")]
 cordl_type! {
     #[il2cpp("", "OVRManager/EventListener", feature = "OVRManager+EventListener")]
-    interface OVRManager_EventListener {
+    interface OVRManager_EventListener, contract = OVRManager_EventListener_Methods {
         methods {
             virtual(0) fn OnEvent(eventData: crate::GlobalNamespace::OVRPlugin_EventDataBuffer);
         }

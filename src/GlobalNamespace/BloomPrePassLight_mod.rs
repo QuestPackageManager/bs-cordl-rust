@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomPrePassLight")]
 cordl_type! {
     #[il2cpp("", "BloomPrePassLight", feature = "BloomPrePassLight")]
-    class BloomPrePassLight: crate::UnityEngine::MonoBehaviour {
+    class BloomPrePassLight: crate::UnityEngine::MonoBehaviour, contract = BloomPrePassLight_Methods, marker = UnityObject {
         fields {
             pub _lightType: __il::Gc<crate::GlobalNamespace::BloomPrePassLightTypeSO>,
             pub _registeredWithLightType: __il::Gc<crate::GlobalNamespace::BloomPrePassLightTypeSO>,
@@ -14,13 +14,13 @@ cordl_type! {
             pub LightsDataItem = crate::GlobalNamespace::BloomPrePassLight_LightsDataItem;
         }
         methods {
-            virtual(6) fn DidRegisterLight();
-            virtual(7) fn FillInputData(lightNum: __il::ByRefMut<i32>, data: __il::Gc<__il::Il2CppArray<crate::GlobalNamespace::BloomPrePassRendererSO_InputData>>);
+            abstract(6) fn DidRegisterLight();
+            abstract(7) fn FillInputData(lightNum: __il::ByRefMut<i32>, data: __il::Gc<__il::Il2CppArray<crate::GlobalNamespace::BloomPrePassRendererSO_InputData>>);
             ctor fn New();
             inst fn OnDestroy();
             virtual(5) fn OnDisable();
             virtual(4) fn OnEnable();
-            virtual(8) fn Refresh();
+            abstract(8) fn Refresh();
             inst fn RegisterLight();
             inst fn UnregisterLight();
             inst fn _ctor() = ".ctor";

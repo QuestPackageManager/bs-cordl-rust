@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ComputeShader")]
 cordl_type! {
     #[il2cpp("UnityEngine", "ComputeShader", feature = "UnityEngine+ComputeShader")]
-    class ComputeShader: crate::UnityEngine::Object {
+    class ComputeShader: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             inst fn DisableKeyword_ByRef1(keyword: __il::ByRef<crate::UnityEngine::Rendering::LocalKeyword>) = "DisableKeyword";
             inst fn DisableKeyword_Il2CppString0(keyword: __il::Gc<__il::Il2CppString>) = "DisableKeyword";

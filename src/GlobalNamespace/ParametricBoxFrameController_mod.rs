@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ParametricBoxFrameController")]
 cordl_type! {
     #[il2cpp("", "ParametricBoxFrameController", feature = "ParametricBoxFrameController")]
-    class ParametricBoxFrameController: crate::UnityEngine::MonoBehaviour {
+    class ParametricBoxFrameController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub width: f32,
             pub height: f32,

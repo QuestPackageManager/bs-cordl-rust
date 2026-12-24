@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+Image")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Image", feature = "UnityEngine+UI+Image")]
-    class Image: crate::UnityEngine::UI::MaskableGraphic {
+    class Image: crate::UnityEngine::UI::MaskableGraphic, marker = UnityObject {
         implements {
             crate::UnityEngine::ICanvasRaycastFilter,
             crate::UnityEngine::ISerializationCallbackReceiver,

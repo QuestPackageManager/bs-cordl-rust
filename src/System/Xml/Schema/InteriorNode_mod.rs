@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Schema+InteriorNode")]
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "InteriorNode", feature = "System+Xml+Schema+InteriorNode")]
-    class InteriorNode: crate::System::Xml::Schema::SyntaxTreeNode {
+    class InteriorNode: crate::System::Xml::Schema::SyntaxTreeNode, contract = InteriorNode_Methods {
         fields {
             pub leftChild: __il::Gc<crate::System::Xml::Schema::SyntaxTreeNode>,
             pub rightChild: __il::Gc<crate::System::Xml::Schema::SyntaxTreeNode>,

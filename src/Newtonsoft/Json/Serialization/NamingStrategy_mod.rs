@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Newtonsoft+Json+Serialization+NamingStrategy")]
 cordl_type! {
     #[il2cpp("Newtonsoft.Json.Serialization", "NamingStrategy", feature = "Newtonsoft+Json+Serialization+NamingStrategy")]
-    class NamingStrategy: __il::Il2CppObject {
+    class NamingStrategy: __il::Il2CppObject, contract = NamingStrategy_Methods {
         fields {
             pub _ProcessDictionaryKeys_k__BackingField: bool,
             pub _ProcessExtensionDataNames_k__BackingField: bool,
@@ -16,7 +16,7 @@ cordl_type! {
             virtual(2) fn GetHashCode() -> i32;
             virtual(4) fn GetPropertyName(name: __il::Gc<__il::Il2CppString>, hasSpecifiedName: bool) -> __il::Gc<__il::Il2CppString>;
             ctor fn New();
-            virtual(7) fn ResolvePropertyName(name: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
+            abstract(7) fn ResolvePropertyName(name: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             inst fn _ctor() = ".ctor";
             inst fn get_OverrideSpecifiedNames() -> bool;
             inst fn get_ProcessDictionaryKeys() -> bool;

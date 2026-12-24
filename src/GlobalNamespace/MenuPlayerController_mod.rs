@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MenuPlayerController")]
 cordl_type! {
     #[il2cpp("", "MenuPlayerController", feature = "MenuPlayerController")]
-    class MenuPlayerController: crate::UnityEngine::MonoBehaviour {
+    class MenuPlayerController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _leftController: __il::Gc<crate::GlobalNamespace::VRController>,
             pub _rightController: __il::Gc<crate::GlobalNamespace::VRController>,

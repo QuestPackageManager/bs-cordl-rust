@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRMesh")]
 cordl_type! {
     #[il2cpp("", "OVRMesh", feature = "OVRMesh")]
-    class OVRMesh: crate::UnityEngine::MonoBehaviour {
+    class OVRMesh: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _dataProvider: __il::Gc<crate::GlobalNamespace::OVRMesh_IOVRMeshDataProvider>,
             pub _meshType: crate::GlobalNamespace::OVRMesh_MeshType,
@@ -34,7 +34,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRMesh+IOVRMeshDataProvider")]
 cordl_type! {
     #[il2cpp("", "OVRMesh/IOVRMeshDataProvider", feature = "OVRMesh+IOVRMeshDataProvider")]
-    interface OVRMesh_IOVRMeshDataProvider {
+    interface OVRMesh_IOVRMeshDataProvider, contract = OVRMesh_IOVRMeshDataProvider_Methods {
         methods {
             virtual(0) fn GetMeshType() -> crate::GlobalNamespace::OVRMesh_MeshType;
         }

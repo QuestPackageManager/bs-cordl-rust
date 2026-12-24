@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GradientTransitionSO")]
 cordl_type! {
     #[il2cpp("", "GradientTransitionSO", feature = "GradientTransitionSO")]
-    class GradientTransitionSO: crate::GlobalNamespace::BaseTransitionSO {
+    class GradientTransitionSO: crate::GlobalNamespace::BaseTransitionSO, marker = UnityObject {
         fields {
             pub _normalColor1: __il::Gc<crate::GlobalNamespace::ColorSO>,
             pub _normalColor2: __il::Gc<crate::GlobalNamespace::ColorSO>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+XmlCharacterData")]
 cordl_type! {
     #[il2cpp("System.Xml", "XmlCharacterData", feature = "System+Xml+XmlCharacterData")]
-    class XmlCharacterData: crate::System::Xml::XmlLinkedNode {
+    class XmlCharacterData: crate::System::Xml::XmlLinkedNode, contract = XmlCharacterData_Methods {
         fields {
             pub data: __il::Gc<__il::Il2CppString>,
         }

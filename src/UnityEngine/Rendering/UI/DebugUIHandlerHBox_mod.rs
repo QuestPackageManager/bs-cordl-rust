@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+UI+DebugUIHandlerHBox")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UI", "DebugUIHandlerHBox", feature = "UnityEngine+Rendering+UI+DebugUIHandlerHBox")]
-    class DebugUIHandlerHBox: crate::UnityEngine::Rendering::UI::DebugUIHandlerWidget {
+    class DebugUIHandlerHBox: crate::UnityEngine::Rendering::UI::DebugUIHandlerWidget, marker = UnityObject {
         fields {
             pub m_Container: __il::Gc<crate::UnityEngine::Rendering::UI::DebugUIHandlerContainer>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+IconSegmentedControlCell")]
 cordl_type! {
     #[il2cpp("HMUI", "IconSegmentedControlCell", feature = "HMUI+IconSegmentedControlCell")]
-    class IconSegmentedControlCell: crate::HMUI::SegmentedControlCell {
+    class IconSegmentedControlCell: crate::HMUI::SegmentedControlCell, marker = UnityObject {
         fields {
             pub _icon: __il::Gc<crate::UnityEngine::UI::Image>,
             pub _hoverHint: __il::Gc<crate::HMUI::HoverHint>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+NavigationEventBase_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "NavigationEventBase`1", feature = "UnityEngine+UIElements+NavigationEventBase_1")]
-    class NavigationEventBase_1<T>: crate::UnityEngine::UIElements::EventBase_1<T>, fields_at = 0x64 {
+    class NavigationEventBase_1<T>: crate::UnityEngine::UIElements::EventBase_1<T>, fields_at = 0x64, contract = NavigationEventBase_1_Methods {
         implements {
             crate::UnityEngine::UIElements::INavigationEvent,
         }

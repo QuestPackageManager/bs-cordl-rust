@@ -37,7 +37,7 @@ cordl_type! {
             inst fn get_freeMaskCounts() -> crate::Unity::Collections::NativeArray_1<i32>;
             inst fn get_freeMaskIndicesStorage() -> crate::Unity::Collections::NativeArray_1<i32>;
             inst fn get_freeMasksStorage() -> crate::Unity::Collections::NativeArray_1<u64>;
-            inst fn get_header() -> __il::ByRefMut<crate::UnityEngine::Rendering::Universal::BuddyAllocator_Header>;
+            inst fn get_header() -> crate::UnityEngine::Rendering::Universal::BuddyAllocator_Header as __il::ByRefMut<crate::UnityEngine::Rendering::Universal::BuddyAllocator_Header>;
             inst fn get_levelCount() -> i32;
         }
     }

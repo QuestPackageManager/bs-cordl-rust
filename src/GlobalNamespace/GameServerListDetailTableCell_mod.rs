@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameServerListDetailTableCell")]
 cordl_type! {
     #[il2cpp("", "GameServerListDetailTableCell", feature = "GameServerListDetailTableCell")]
-    class GameServerListDetailTableCell: crate::HMUI::TableCell {
+    class GameServerListDetailTableCell: crate::HMUI::TableCell, marker = UnityObject {
         fields {
             pub _joinServerButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub joinServerButtonWasPressedEvent: __il::Gc<crate::System::Action>,

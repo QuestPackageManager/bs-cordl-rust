@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelSelectionNavigationController")]
 cordl_type! {
     #[il2cpp("", "LevelSelectionNavigationController", feature = "LevelSelectionNavigationController")]
-    class LevelSelectionNavigationController: crate::HMUI::NavigationController {
+    class LevelSelectionNavigationController: crate::HMUI::NavigationController, marker = UnityObject {
         fields {
             pub _levelFilteringNavigationController: __il::Gc<crate::GlobalNamespace::LevelFilteringNavigationController>,
             pub _levelCollectionNavigationController: __il::Gc<crate::GlobalNamespace::LevelCollectionNavigationController>,

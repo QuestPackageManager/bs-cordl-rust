@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnabledViewStateTransition")]
 cordl_type! {
     #[il2cpp("", "EnabledViewStateTransition", feature = "EnabledViewStateTransition")]
-    class EnabledViewStateTransition: crate::GlobalNamespace::BaseStateTransition_1<__il::Gc<crate::UnityEngine::Behaviour>> {
+    class EnabledViewStateTransition: crate::GlobalNamespace::BaseStateTransition_1<__il::Gc<crate::UnityEngine::Behaviour>>, marker = UnityObject {
         fields {
             pub _transition: __il::Gc<crate::GlobalNamespace::EnabledTransitionSO>,
         }

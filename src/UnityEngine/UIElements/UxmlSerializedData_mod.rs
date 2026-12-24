@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+UxmlSerializedData")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "UxmlSerializedData", feature = "UnityEngine+UIElements+UxmlSerializedData")]
-    class UxmlSerializedData: __il::Il2CppObject {
+    class UxmlSerializedData: __il::Il2CppObject, contract = UxmlSerializedData_Methods {
         fields {
             pub uxmlAssetId: i32,
         }
@@ -14,8 +14,8 @@ cordl_type! {
             pub UxmlAttributeFlags = crate::UnityEngine::UIElements::UxmlSerializedData_UxmlAttributeFlags;
         }
         methods {
-            virtual(4) fn CreateInstance() -> __il::Gc<__il::Il2CppObject>;
-            virtual(5) fn Deserialize(obj: __il::Gc<__il::Il2CppObject>);
+            abstract(4) fn CreateInstance() -> __il::Gc<__il::Il2CppObject>;
+            abstract(5) fn Deserialize(obj: __il::Gc<__il::Il2CppObject>);
             ctor fn New();
             inst fn _ctor() = ".ctor";
         }

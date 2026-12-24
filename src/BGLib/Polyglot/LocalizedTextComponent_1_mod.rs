@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+Polyglot+LocalizedTextComponent_1")]
 cordl_type! {
     #[il2cpp("BGLib.Polyglot", "LocalizedTextComponent`1", feature = "BGLib+Polyglot+LocalizedTextComponent_1")]
-    class LocalizedTextComponent_1<T>: crate::UnityEngine::MonoBehaviour {
+    class LocalizedTextComponent_1<T>: crate::UnityEngine::MonoBehaviour, contract = LocalizedTextComponent_1_Methods, marker = UnityObject {
         implements {
             crate::BGLib::Polyglot::ILocalize,
         }
@@ -17,9 +17,9 @@ cordl_type! {
             ctor fn New();
             inst fn OnDestroy();
             inst fn OnLocalize(localization: __il::Gc<crate::BGLib::Polyglot::LocalizationModel>);
-            virtual(5) fn SetText(component: T, value: __il::Gc<__il::Il2CppString>);
+            abstract(5) fn SetText(component: T, value: __il::Gc<__il::Il2CppString>);
             inst fn Start();
-            virtual(6) fn UpdateAlignment(component: T, direction: crate::BGLib::Polyglot::LanguageDirection);
+            abstract(6) fn UpdateAlignment(component: T, direction: crate::BGLib::Polyglot::LanguageDirection);
             inst fn _ctor() = ".ctor";
             inst fn get_Key() -> __il::Gc<__il::Il2CppString>;
             inst fn get_MaintainTextAlignment() -> bool;

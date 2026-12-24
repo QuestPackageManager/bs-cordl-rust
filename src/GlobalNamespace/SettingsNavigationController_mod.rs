@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SettingsNavigationController")]
 cordl_type! {
     #[il2cpp("", "SettingsNavigationController", feature = "SettingsNavigationController")]
-    class SettingsNavigationController: crate::HMUI::NavigationController {
+    class SettingsNavigationController: crate::HMUI::NavigationController, marker = UnityObject {
         fields {
             pub _okButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _applyButton: __il::Gc<crate::UnityEngine::UI::Button>,

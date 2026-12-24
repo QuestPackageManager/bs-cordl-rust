@@ -18,7 +18,7 @@ cordl_type! {
             pub validate: bool,
             pub supportNamespaces: bool,
             pub v1Compat: bool,
-            pub chars: __il::Gc<__il::Il2CppArray<char>>,
+            pub chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub charsUsed: i32,
             pub curPos: i32,
             pub scanningFunction: crate::System::Xml::DtdParser_ScanningFunction,
@@ -35,7 +35,7 @@ cordl_type! {
             pub stringBuilder: __il::Gc<crate::System::Text::StringBuilder>,
             pub condSectionDepth: i32,
             pub literalLineInfo: crate::System::Xml::LineInfo,
-            pub literalQuoteChar: u16,
+            pub literalQuoteChar: __il::Il2CppChar,
             pub documentBaseUri: __il::Gc<__il::Il2CppString>,
             pub externalDtdBaseUri: __il::Gc<__il::Il2CppString>,
             pub undeclaredNotations: __il::Gc<crate::System::Collections::Generic::Dictionary_2<__il::Gc<__il::Il2CppString>, __il::Gc<crate::System::Xml::DtdParser_UndeclaredNotation>>>,
@@ -140,7 +140,7 @@ cordl_type! {
             static fn StripSpaces(value: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             inst fn System_Xml_IDtdParser_ParseFreeFloatingDtd(baseUri: __il::Gc<__il::Il2CppString>, docTypeName: __il::Gc<__il::Il2CppString>, publicId: __il::Gc<__il::Il2CppString>, systemId: __il::Gc<__il::Il2CppString>, internalSubset: __il::Gc<__il::Il2CppString>, adapter: __il::Gc<crate::System::Xml::IDtdParserAdapter>) -> __il::Gc<crate::System::Xml::IDtdInfo> = "System.Xml.IDtdParser.ParseFreeFloatingDtd";
             inst fn System_Xml_IDtdParser_ParseInternalDtd(adapter: __il::Gc<crate::System::Xml::IDtdParserAdapter>, saveInternalSubset: bool) -> __il::Gc<crate::System::Xml::IDtdInfo> = "System.Xml.IDtdParser.ParseInternalDtd";
-            inst fn ThrowInvalidChar_Il2CppArray_i32_1(data: __il::Gc<__il::Il2CppArray<char>>, length: i32, invCharPos: i32) = "ThrowInvalidChar";
+            inst fn ThrowInvalidChar_Il2CppArray_i32_1(data: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, length: i32, invCharPos: i32) = "ThrowInvalidChar";
             inst fn ThrowInvalidChar_i32_Il2CppString0(pos: i32, data: __il::Gc<__il::Il2CppString>, invCharPos: i32) = "ThrowInvalidChar";
             inst fn ThrowUnexpectedToken_Il2CppString1(pos: i32, expectedToken1: __il::Gc<__il::Il2CppString>, expectedToken2: __il::Gc<__il::Il2CppString>) = "ThrowUnexpectedToken";
             inst fn ThrowUnexpectedToken_i32_Il2CppString0(pos: i32, expectedToken: __il::Gc<__il::Il2CppString>) = "ThrowUnexpectedToken";

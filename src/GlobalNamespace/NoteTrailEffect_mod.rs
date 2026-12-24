@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteTrailEffect")]
 cordl_type! {
     #[il2cpp("", "NoteTrailEffect", feature = "NoteTrailEffect")]
-    class NoteTrailEffect: crate::UnityEngine::MonoBehaviour {
+    class NoteTrailEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _particlesPerFrame: i32,
             pub _maxSpawnDistance: f32,

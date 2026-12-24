@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+CallInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "CallInstruction", feature = "System+Linq+Expressions+Interpreter+CallInstruction")]
-    class CallInstruction: crate::System::Linq::Expressions::Interpreter::Instruction {
+    class CallInstruction: crate::System::Linq::Expressions::Interpreter::Instruction, contract = CallInstruction_Methods {
         methods {
             static fn ArrayItemSetter1(array: __il::Gc<crate::System::Array>, index0: i32, value: __il::Gc<__il::Il2CppObject>);
             static fn ArrayItemSetter2(array: __il::Gc<crate::System::Array>, index0: i32, index1: i32, value: __il::Gc<__il::Il2CppObject>);
@@ -14,7 +14,7 @@ cordl_type! {
             ctor fn New();
             static fn TryGetLightLambdaTarget(instance: __il::Gc<__il::Il2CppObject>, lightLambda: __il::ByRefMut<__il::Gc<crate::System::Linq::Expressions::Interpreter::LightLambda>>) -> bool;
             inst fn _ctor() = ".ctor";
-            virtual(11) fn get_ArgumentCount() -> i32;
+            abstract(11) fn get_ArgumentCount() -> i32;
             virtual(4) fn get_ConsumedStack() -> i32;
             virtual(9) fn get_InstructionName() -> __il::Gc<__il::Il2CppString>;
         }

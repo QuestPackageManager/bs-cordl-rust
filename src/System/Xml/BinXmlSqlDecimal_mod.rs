@@ -14,7 +14,7 @@ cordl_type! {
             pub m_data4: u32,
         }
         methods {
-            static fn ChFromDigit(uiDigit: u32) -> char;
+            static fn ChFromDigit(uiDigit: u32) -> __il::Il2CppChar;
             static fn MpDiv1(rgulU: __il::Gc<__il::Il2CppArray<u32>>, ciulU: __il::ByRefMut<i32>, iulD: u32, iulR: __il::ByRefMut<u32>);
             static fn MpNormalize(rgulU: __il::Gc<__il::Il2CppArray<u32>>, ciulU: __il::ByRefMut<i32>);
             inst fn ToDecimal() -> crate::System::Decimal;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+Polyglot+LocalizedTextMesh")]
 cordl_type! {
     #[il2cpp("BGLib.Polyglot", "LocalizedTextMesh", feature = "BGLib+Polyglot+LocalizedTextMesh")]
-    class LocalizedTextMesh: crate::UnityEngine::MonoBehaviour {
+    class LocalizedTextMesh: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::BGLib::Polyglot::ILocalize,
         }

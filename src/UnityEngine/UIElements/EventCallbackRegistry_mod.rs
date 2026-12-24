@@ -13,7 +13,7 @@ cordl_type! {
         }
         methods {
             static fn GetCallbackList(initializer: __il::Gc<crate::UnityEngine::UIElements::EventCallbackList>) -> __il::Gc<crate::UnityEngine::UIElements::EventCallbackList>;
-            inst fn GetDynamicCallbackList(callbackOptions: crate::UnityEngine::UIElements::CallbackOptions) -> __il::ByRefMut<crate::UnityEngine::UIElements::EventCallbackRegistry_DynamicCallbackList>;
+            inst fn GetDynamicCallbackList(callbackOptions: crate::UnityEngine::UIElements::CallbackOptions) -> crate::UnityEngine::UIElements::EventCallbackRegistry_DynamicCallbackList as __il::ByRefMut<crate::UnityEngine::UIElements::EventCallbackRegistry_DynamicCallbackList>;
             ctor fn New();
             inst fn RegisterCallback_EventCallback_1_CallbackOptions0<TEventType>(callback: __il::Gc<crate::UnityEngine::UIElements::EventCallback_1<TEventType>>, callbackOptions: crate::UnityEngine::UIElements::CallbackOptions) = "RegisterCallback";
             inst fn RegisterCallback_EventCallback_2_TCallbackArgs_CallbackOptions1<TEventType, TCallbackArgs>(callback: __il::Gc<crate::UnityEngine::UIElements::EventCallback_2<TEventType, TCallbackArgs>>, userArgs: TCallbackArgs, callbackOptions: crate::UnityEngine::UIElements::CallbackOptions) = "RegisterCallback";

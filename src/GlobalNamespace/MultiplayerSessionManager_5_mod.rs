@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerSessionManager_5")]
 cordl_type! {
     #[il2cpp("", "MultiplayerSessionManager`5", feature = "MultiplayerSessionManager_5")]
-    class MultiplayerSessionManager_5<TMessageType, TConnectedPlayerSessionManager, TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>: crate::GlobalNamespace::StandaloneMonobehavior {
+    class MultiplayerSessionManager_5<TMessageType, TConnectedPlayerSessionManager, TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>: crate::GlobalNamespace::StandaloneMonobehavior, contract = MultiplayerSessionManager_5_Methods, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IMultiplayerSessionManager_1<TConnectedPlayer>,
             crate::GlobalNamespace::IMultiplayerSessionMessageProcessor_2<TMessageType, TConnectedPlayer>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LeaderboardIdsSO")]
 cordl_type! {
     #[il2cpp("", "LeaderboardIdsSO", feature = "LeaderboardIdsSO")]
-    class LeaderboardIdsSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class LeaderboardIdsSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         implements {
             crate::GlobalNamespace::ILeaderboardIdContainer,
         }

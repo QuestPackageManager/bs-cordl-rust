@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SearchFilterParamsViewController")]
 cordl_type! {
     #[il2cpp("", "SearchFilterParamsViewController", feature = "SearchFilterParamsViewController")]
-    class SearchFilterParamsViewController: crate::HMUI::ViewController {
+    class SearchFilterParamsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _filterByOwnedToggle: __il::Gc<crate::UnityEngine::UI::Toggle>,
             pub _filterByNotOwnedToggle: __il::Gc<crate::UnityEngine::UI::Toggle>,

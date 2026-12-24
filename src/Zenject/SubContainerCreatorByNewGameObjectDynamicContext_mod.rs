@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+SubContainerCreatorByNewGameObjectDynamicContext")]
 cordl_type! {
     #[il2cpp("Zenject", "SubContainerCreatorByNewGameObjectDynamicContext", feature = "Zenject+SubContainerCreatorByNewGameObjectDynamicContext")]
-    class SubContainerCreatorByNewGameObjectDynamicContext: crate::Zenject::SubContainerCreatorDynamicContext {
+    class SubContainerCreatorByNewGameObjectDynamicContext: crate::Zenject::SubContainerCreatorDynamicContext, contract = SubContainerCreatorByNewGameObjectDynamicContext_Methods {
         fields {
             pub _gameObjectBindInfo: __il::Gc<crate::Zenject::GameObjectCreationParameters>,
         }

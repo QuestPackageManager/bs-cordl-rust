@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MeshRendererSwitchEventEffect")]
 cordl_type! {
     #[il2cpp("", "MeshRendererSwitchEventEffect", feature = "MeshRendererSwitchEventEffect")]
-    class MeshRendererSwitchEventEffect: crate::UnityEngine::MonoBehaviour {
+    class MeshRendererSwitchEventEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _beatmapEvent: crate::GlobalNamespace::BasicBeatmapEventType,
             pub _deactivateOnBoostRenderers: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::MeshRenderer>>>,

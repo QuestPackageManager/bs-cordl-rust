@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+Manager+IDebugManager")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.Manager", "IDebugManager", feature = "Meta+XR+ImmersiveDebugger+Manager+IDebugManager")]
-    interface IDebugManager {
+    interface IDebugManager, contract = IDebugManager_Methods {
         methods {
             virtual(5) fn GetCountPerType(_cordl_type: __il::Gc<crate::System::Type>) -> i32;
             virtual(1) fn ProcessType(_cordl_type: __il::Gc<crate::System::Type>);

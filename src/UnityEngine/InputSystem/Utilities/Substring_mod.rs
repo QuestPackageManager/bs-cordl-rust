@@ -26,7 +26,7 @@ cordl_type! {
             inst fn _ctor_Il2CppString0(str: __il::Gc<__il::Il2CppString>) = ".ctor";
             inst fn _ctor_i32_2(str: __il::Gc<__il::Il2CppString>, index: i32) = ".ctor";
             inst fn _ctor_i32_i32_1(str: __il::Gc<__il::Il2CppString>, index: i32, length: i32) = ".ctor";
-            inst fn get_Item(index: i32) -> char;
+            inst fn get_Item(index: i32) -> __il::Il2CppChar;
             inst fn get_index() -> i32;
             inst fn get_isEmpty() -> bool;
             inst fn get_length() -> i32;

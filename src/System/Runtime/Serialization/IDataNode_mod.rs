@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+Serialization+IDataNode")]
 cordl_type! {
     #[il2cpp("System.Runtime.Serialization", "IDataNode", feature = "System+Runtime+Serialization+IDataNode")]
-    interface IDataNode {
+    interface IDataNode, contract = IDataNode_Methods {
         methods {
             virtual(17) fn Clear();
             virtual(14) fn GetData(element: __il::Gc<crate::System::Runtime::Serialization::ElementData>);

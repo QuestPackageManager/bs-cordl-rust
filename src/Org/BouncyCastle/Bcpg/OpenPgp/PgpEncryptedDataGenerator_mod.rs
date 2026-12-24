@@ -28,9 +28,9 @@ cordl_type! {
         methods {
             inst fn AddCheckSum(sessionInfo: __il::Gc<__il::Il2CppArray<u8>>);
             inst fn AddMethodRaw(rawPassPhrase: __il::Gc<__il::Il2CppArray<u8>>, s2kDigest: crate::Org::BouncyCastle::Bcpg::HashAlgorithmTag);
-            inst fn AddMethodUtf8(passPhrase: __il::Gc<__il::Il2CppArray<char>>, s2kDigest: crate::Org::BouncyCastle::Bcpg::HashAlgorithmTag);
-            inst fn AddMethod_Il2CppArray0(passPhrase: __il::Gc<__il::Il2CppArray<char>>) = "AddMethod";
-            inst fn AddMethod_Il2CppArray_HashAlgorithmTag1(passPhrase: __il::Gc<__il::Il2CppArray<char>>, s2kDigest: crate::Org::BouncyCastle::Bcpg::HashAlgorithmTag) = "AddMethod";
+            inst fn AddMethodUtf8(passPhrase: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, s2kDigest: crate::Org::BouncyCastle::Bcpg::HashAlgorithmTag);
+            inst fn AddMethod_Il2CppArray0(passPhrase: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) = "AddMethod";
+            inst fn AddMethod_Il2CppArray_HashAlgorithmTag1(passPhrase: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, s2kDigest: crate::Org::BouncyCastle::Bcpg::HashAlgorithmTag) = "AddMethod";
             inst fn AddMethod_PgpPublicKey2(key: __il::Gc<crate::Org::BouncyCastle::Bcpg::OpenPgp::PgpPublicKey>) = "AddMethod";
             inst fn AddMethod_PgpPublicKey__cordl_bool3(key: __il::Gc<crate::Org::BouncyCastle::Bcpg::OpenPgp::PgpPublicKey>, sessionKeyObfuscation: bool) = "AddMethod";
             inst fn Close();
@@ -55,14 +55,14 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Bcpg+OpenPgp+PgpEncryptedDataGenerator+EncMethod")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Bcpg.OpenPgp", "PgpEncryptedDataGenerator/EncMethod", feature = "Org+BouncyCastle+Bcpg+OpenPgp+PgpEncryptedDataGenerator+EncMethod")]
-    class PgpEncryptedDataGenerator_EncMethod: crate::Org::BouncyCastle::Bcpg::ContainedPacket {
+    class PgpEncryptedDataGenerator_EncMethod: crate::Org::BouncyCastle::Bcpg::ContainedPacket, contract = PgpEncryptedDataGenerator_EncMethod_Methods {
         fields {
             pub sessionInfo: __il::Gc<__il::Il2CppArray<u8>>,
             pub encAlgorithm: crate::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag,
             pub key: __il::Gc<crate::Org::BouncyCastle::Crypto::Parameters::KeyParameter>,
         }
         methods {
-            virtual(5) fn AddSessionInfo(si: __il::Gc<__il::Il2CppArray<u8>>, random: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>);
+            abstract(5) fn AddSessionInfo(si: __il::Gc<__il::Il2CppArray<u8>>, random: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>);
             ctor fn New();
             inst fn _ctor() = ".ctor";
         }

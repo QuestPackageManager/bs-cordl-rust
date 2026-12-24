@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapObjectsAvoidance")]
 cordl_type! {
     #[il2cpp("", "BeatmapObjectsAvoidance", feature = "BeatmapObjectsAvoidance")]
-    class BeatmapObjectsAvoidance: crate::UnityEngine::MonoBehaviour {
+    class BeatmapObjectsAvoidance: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _zOffset: f32,
             pub _yOffset: f32,

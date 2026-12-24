@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule", "IRenderAttachmentRenderGraphBuilder", feature = "UnityEngine+Rendering+RenderGraphModule+IRenderAttachmentRenderGraphBuilder")]
-    interface IRenderAttachmentRenderGraphBuilder {
+    interface IRenderAttachmentRenderGraphBuilder, contract = IRenderAttachmentRenderGraphBuilder_Methods {
         implements {
             crate::System::IDisposable,
             crate::UnityEngine::Rendering::RenderGraphModule::IBaseRenderGraphBuilder,

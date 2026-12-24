@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FlyingSpriteEffect")]
 cordl_type! {
     #[il2cpp("", "FlyingSpriteEffect", feature = "FlyingSpriteEffect")]
-    class FlyingSpriteEffect: crate::GlobalNamespace::FlyingObjectEffect {
+    class FlyingSpriteEffect: crate::GlobalNamespace::FlyingObjectEffect, marker = UnityObject {
         fields {
             pub _spriteRenderer: __il::Gc<crate::UnityEngine::SpriteRenderer>,
             pub _fadeAnimationCurve: __il::Gc<crate::UnityEngine::AnimationCurve>,

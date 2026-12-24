@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelFailedTextEffect")]
 cordl_type! {
     #[il2cpp("", "LevelFailedTextEffect", feature = "LevelFailedTextEffect")]
-    class LevelFailedTextEffect: crate::UnityEngine::MonoBehaviour {
+    class LevelFailedTextEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _animator: __il::Gc<crate::UnityEngine::Animator>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Shader")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Shader", feature = "UnityEngine+Shader")]
-    class Shader: crate::UnityEngine::Object {
+    class Shader: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             static fn CheckPropertyIndex(s: __il::Gc<crate::UnityEngine::Shader>, propertyIndex: i32);
             static fn CreateFromCompiledData(compiledData: __il::Gc<__il::Il2CppArray<u8>>, dependencies: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Shader>>>) -> __il::Gc<crate::UnityEngine::Shader>;

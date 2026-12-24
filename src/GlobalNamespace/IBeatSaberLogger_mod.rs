@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IBeatSaberLogger")]
 cordl_type! {
     #[il2cpp("", "IBeatSaberLogger", feature = "IBeatSaberLogger")]
-    interface IBeatSaberLogger {
+    interface IBeatSaberLogger, contract = IBeatSaberLogger_Methods {
         methods {
             virtual(5) fn LogError_Il2CppObject1(message: __il::Gc<__il::Il2CppString>, context: __il::Gc<__il::Il2CppObject>) = "LogError";
             virtual(4) fn LogError_Il2CppString0(message: __il::Gc<__il::Il2CppString>) = "LogError";

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapSaveDataVersion3+EventBox")]
 cordl_type! {
     #[il2cpp("BeatmapSaveDataVersion3", "EventBox", feature = "BeatmapSaveDataVersion3+EventBox")]
-    class EventBox: __il::Il2CppObject {
+    class EventBox: __il::Il2CppObject, contract = EventBox_Methods {
         fields {
             pub f: __il::Gc<crate::BeatmapSaveDataVersion3::IndexFilter>,
             pub w: f32,

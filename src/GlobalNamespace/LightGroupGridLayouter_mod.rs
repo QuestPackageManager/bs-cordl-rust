@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightGroupGridLayouter")]
 cordl_type! {
     #[il2cpp("", "LightGroupGridLayouter", feature = "LightGroupGridLayouter")]
-    class LightGroupGridLayouter: crate::GlobalNamespace::LightGroupSubsystem {
+    class LightGroupGridLayouter: crate::GlobalNamespace::LightGroupSubsystem, marker = UnityObject {
         fields {
             pub _columns: i32,
             pub _columnStep: crate::UnityEngine::Vector3,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerEnvironmentSpectatingSpot")]
 cordl_type! {
     #[il2cpp("", "MultiplayerEnvironmentSpectatingSpot", feature = "MultiplayerEnvironmentSpectatingSpot")]
-    class MultiplayerEnvironmentSpectatingSpot: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerEnvironmentSpectatingSpot: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IMultiplayerSpectatingSpot,
         }

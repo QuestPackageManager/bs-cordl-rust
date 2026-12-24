@@ -61,12 +61,12 @@ cordl_type! {
             inst fn WriteEndElement(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>);
             inst fn WriteEndStartElement(isEmpty: bool);
             inst fn WriteEscapedText_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) = "WriteEscapedText";
-            inst fn WriteEscapedText_Il2CppArray_i32_i32_2(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) = "WriteEscapedText";
+            inst fn WriteEscapedText_Il2CppArray_i32_i32_2(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) = "WriteEscapedText";
             inst fn WriteEscapedText_Il2CppString0(value: __il::Gc<__il::Il2CppString>) = "WriteEscapedText";
             inst fn WriteStartAttribute(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>);
             inst fn WriteStartElement(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>);
             inst fn WriteText_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) = "WriteText";
-            inst fn WriteText_Il2CppArray_i32_i32_3(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) = "WriteText";
+            inst fn WriteText_Il2CppArray_i32_i32_3(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) = "WriteText";
             inst fn WriteText_Il2CppString2(value: __il::Gc<__il::Il2CppString>) = "WriteText";
             inst fn WriteText_i32_0(ch: i32) = "WriteText";
             inst fn WriteXmlnsAttribute_ByRefMut1(xmlnsAttribute: __il::ByRefMut<crate::System::Xml::XmlCanonicalWriter_XmlnsAttribute>) = "WriteXmlnsAttribute";

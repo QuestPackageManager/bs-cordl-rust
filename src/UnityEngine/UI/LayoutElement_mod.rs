@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+LayoutElement")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "LayoutElement", feature = "UnityEngine+UI+LayoutElement")]
-    class LayoutElement: crate::UnityEngine::EventSystems::UIBehaviour {
+    class LayoutElement: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::UI::ILayoutElement,
             crate::UnityEngine::UI::ILayoutIgnorer,

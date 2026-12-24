@@ -39,11 +39,11 @@ cordl_type! {
             inst fn Put_IPEndPoint14(endPoint: __il::Gc<crate::System::Net::IPEndPoint>) = "Put";
             inst fn Put_Il2CppArray12(data: __il::Gc<__il::Il2CppArray<u8>>) = "Put";
             inst fn Put_Il2CppArray_i32_i32_11(data: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, length: i32) = "Put";
+            inst fn Put_Il2CppChar6(value: __il::Il2CppChar) = "Put";
             inst fn Put_Il2CppString15(value: __il::Gc<__il::Il2CppString>) = "Put";
             inst fn Put_Il2CppString_i32_16(value: __il::Gc<__il::Il2CppString>, maxLength: i32) = "Put";
             inst fn Put_T17<T>(obj: T) = "Put";
             inst fn Put__cordl_bool13(value: bool) = "Put";
-            inst fn Put__cordl_char6(value: char) = "Put";
             inst fn Put_f32_0(value: f32) = "Put";
             inst fn Put_f64_1(value: f64) = "Put";
             inst fn Put_i16_8(value: i16) = "Put";

@@ -47,7 +47,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "SelectionPickerRenderer/ISelectionPickerRenderer", feature = "UnityEngine+ProBuilder+SelectionPickerRenderer+ISelectionPickerRenderer")]
-    interface SelectionPickerRenderer_ISelectionPickerRenderer {
+    interface SelectionPickerRenderer_ISelectionPickerRenderer, contract = SelectionPickerRenderer_ISelectionPickerRenderer_Methods {
         methods {
             virtual(0) fn RenderLookupTexture(camera: __il::Gc<crate::UnityEngine::Camera>, shader: __il::Gc<crate::UnityEngine::Shader>, tag: __il::Gc<__il::Il2CppString>, width: i32, height: i32) -> __il::Gc<crate::UnityEngine::Texture2D>;
         }

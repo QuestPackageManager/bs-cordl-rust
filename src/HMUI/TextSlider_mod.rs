@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+TextSlider")]
 cordl_type! {
     #[il2cpp("HMUI", "TextSlider", feature = "HMUI+TextSlider")]
-    class TextSlider: crate::UnityEngine::UI::Selectable {
+    class TextSlider: crate::UnityEngine::UI::Selectable, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IBeginDragHandler,
             crate::UnityEngine::EventSystems::IDragHandler,

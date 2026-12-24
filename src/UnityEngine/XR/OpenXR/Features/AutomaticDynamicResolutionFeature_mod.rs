@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+AutomaticDynamicResolutionFeature")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features", "AutomaticDynamicResolutionFeature", feature = "UnityEngine+XR+OpenXR+Features+AutomaticDynamicResolutionFeature")]
-    class AutomaticDynamicResolutionFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, fields_at = 0x6c {
+    class AutomaticDynamicResolutionFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, fields_at = 0x6c, marker = UnityObject {
         fields {
             pub m_MinResolutionScalar: f32,
             pub m_MaxResolutionScalar: f32,

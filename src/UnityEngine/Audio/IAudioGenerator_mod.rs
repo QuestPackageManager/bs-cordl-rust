@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Audio+IAudioGenerator")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "IAudioGenerator", feature = "UnityEngine+Audio+IAudioGenerator")]
-    interface IAudioGenerator {
+    interface IAudioGenerator, contract = IAudioGenerator_Methods {
         implements {
             crate::UnityEngine::Audio::GeneratorInstance_ICapabilities,
         }

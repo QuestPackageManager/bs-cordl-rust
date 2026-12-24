@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BaseTreeViewController")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BaseTreeViewController", feature = "UnityEngine+UIElements+BaseTreeViewController")]
-    class BaseTreeViewController: crate::UnityEngine::UIElements::CollectionViewController {
+    class BaseTreeViewController: crate::UnityEngine::UIElements::CollectionViewController, contract = BaseTreeViewController_Methods {
         fields {
             pub m_Hierarchy: __il::Gc<crate::Unity::Hierarchy::Hierarchy>,
             pub m_HierarchyFlattened: __il::Gc<crate::Unity::Hierarchy::HierarchyFlattened>,

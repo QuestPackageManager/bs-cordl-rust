@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HealthWarningFlowCoordinator")]
 cordl_type! {
     #[il2cpp("", "HealthWarningFlowCoordinator", feature = "HealthWarningFlowCoordinator")]
-    class HealthWarningFlowCoordinator: crate::HMUI::FlowCoordinator {
+    class HealthWarningFlowCoordinator: crate::HMUI::FlowCoordinator, marker = UnityObject {
         fields {
             pub _selectLanguageViewController: __il::Gc<crate::GlobalNamespace::SelectLanguageViewController>,
             pub _selectRegionViewController: __il::Gc<crate::GlobalNamespace::SelectRegionViewController>,

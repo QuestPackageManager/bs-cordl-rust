@@ -10,8 +10,8 @@ cordl_type! {
             static fn AdjustPlatformSettings(settings: __il::ByRefMut<crate::BeatSaber::Settings::Settings>, platform: crate::GlobalNamespace::HardwareCategory);
             static fn CreateInstanceWithCurrentPlatformPreset() -> __il::Gc<crate::GlobalNamespace::SettingsManager>;
             static fn CreateUninitialized() -> __il::Gc<crate::GlobalNamespace::SettingsManager>;
-            static fn GetCurrentPlatformPreset() -> __il::ByRefMut<crate::BeatSaber::Settings::Settings>;
-            static fn GetPlatformPreset(platform: crate::GlobalNamespace::HardwareCategory) -> __il::ByRefMut<crate::BeatSaber::Settings::Settings>;
+            static fn GetCurrentPlatformPreset() -> crate::BeatSaber::Settings::Settings as __il::ByRefMut<crate::BeatSaber::Settings::Settings>;
+            static fn GetPlatformPreset(platform: crate::GlobalNamespace::HardwareCategory) -> crate::BeatSaber::Settings::Settings as __il::ByRefMut<crate::BeatSaber::Settings::Settings>;
             ctor fn New();
             inst fn _ctor() = ".ctor";
         }

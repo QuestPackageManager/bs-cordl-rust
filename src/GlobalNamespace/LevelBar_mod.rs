@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelBar")]
 cordl_type! {
     #[il2cpp("", "LevelBar", feature = "LevelBar")]
-    class LevelBar: crate::UnityEngine::MonoBehaviour {
+    class LevelBar: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _songArtworkImageView: __il::Gc<crate::HMUI::ImageView>,
             pub _songNameText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

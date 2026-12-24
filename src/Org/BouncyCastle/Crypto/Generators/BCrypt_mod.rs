@@ -27,7 +27,7 @@ cordl_type! {
             static fn Generate(password: __il::Gc<__il::Il2CppArray<u8>>, salt: __il::Gc<__il::Il2CppArray<u8>>, cost: i32) -> __il::Gc<__il::Il2CppArray<u8>>;
             inst fn InitState();
             ctor fn New();
-            static fn PasswordToByteArray(password: __il::Gc<__il::Il2CppArray<char>>) -> __il::Gc<__il::Il2CppArray<u8>>;
+            static fn PasswordToByteArray(password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> __il::Gc<__il::Il2CppArray<u8>>;
             inst fn ProcessTable(xl: u32, xr: u32, table: __il::Gc<__il::Il2CppArray<u32>>);
             inst fn ProcessTableWithSalt(table: __il::Gc<__il::Il2CppArray<u32>>, salt32Bit: __il::Gc<__il::Il2CppArray<u32>>, iv1: u32, iv2: u32);
             inst fn _ctor() = ".ctor";

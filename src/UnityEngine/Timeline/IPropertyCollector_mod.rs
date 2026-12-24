@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+IPropertyCollector")]
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "IPropertyCollector", feature = "UnityEngine+Timeline+IPropertyCollector")]
-    interface IPropertyCollector {
+    interface IPropertyCollector, contract = IPropertyCollector_Methods {
         methods {
             virtual(2) fn AddFromClip_AnimationClip0(clip: __il::Gc<crate::UnityEngine::AnimationClip>) = "AddFromClip";
             virtual(6) fn AddFromClip_GameObject_AnimationClip1(obj: __il::Gc<crate::UnityEngine::GameObject>, clip: __il::Gc<crate::UnityEngine::AnimationClip>) = "AddFromClip";

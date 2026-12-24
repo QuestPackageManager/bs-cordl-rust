@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BaseTreeView")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BaseTreeView", feature = "UnityEngine+UIElements+BaseTreeView")]
-    class BaseTreeView: crate::UnityEngine::UIElements::BaseVerticalCollectionView {
+    class BaseTreeView: crate::UnityEngine::UIElements::BaseVerticalCollectionView, contract = BaseTreeView_Methods {
         fields {
             pub itemExpandedChanged: __il::Gc<crate::System::Action_1<__il::Gc<crate::UnityEngine::UIElements::TreeViewExpansionChangedArgs>>>,
             pub m_AutoExpand: bool,

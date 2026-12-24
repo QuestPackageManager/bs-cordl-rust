@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+ExpressionVisitor")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions", "ExpressionVisitor", feature = "System+Linq+Expressions+ExpressionVisitor")]
-    class ExpressionVisitor: __il::Il2CppObject {
+    class ExpressionVisitor: __il::Il2CppObject, contract = ExpressionVisitor_Methods {
         methods {
             ctor fn New();
             static fn ValidateBinary(before: __il::Gc<crate::System::Linq::Expressions::BinaryExpression>, after: __il::Gc<crate::System::Linq::Expressions::BinaryExpression>) -> __il::Gc<crate::System::Linq::Expressions::BinaryExpression>;

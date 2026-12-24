@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SphereCuttableBySaber")]
 cordl_type! {
     #[il2cpp("", "SphereCuttableBySaber", feature = "SphereCuttableBySaber")]
-    class SphereCuttableBySaber: crate::GlobalNamespace::CuttableBySaber {
+    class SphereCuttableBySaber: crate::GlobalNamespace::CuttableBySaber, marker = UnityObject {
         fields {
             pub _collider: __il::Gc<crate::UnityEngine::SphereCollider>,
             pub _canBeCut: bool,

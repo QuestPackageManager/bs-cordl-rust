@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+IO+Enumeration+FileSystemEnumerator_1")]
 cordl_type! {
     #[il2cpp("System.IO.Enumeration", "FileSystemEnumerator`1", feature = "System+IO+Enumeration+FileSystemEnumerator_1")]
-    class FileSystemEnumerator_1<TResult>: crate::System::Runtime::ConstrainedExecution::CriticalFinalizerObject {
+    class FileSystemEnumerator_1<TResult>: crate::System::Runtime::ConstrainedExecution::CriticalFinalizerObject, contract = FileSystemEnumerator_1_Methods {
         implements {
             crate::System::Collections::Generic::IEnumerator_1<TResult>,
             crate::System::Collections::IEnumerator,
@@ -19,7 +19,7 @@ cordl_type! {
             pub _pending: __il::Gc<crate::System::Collections::Generic::Queue_1<__il::Gc<__il::Il2CppString>>>,
             pub _entry: crate::GlobalNamespace::Interop_Sys_DirectoryEntry,
             pub _current: TResult,
-            pub _pathBuffer: __il::Gc<__il::Il2CppArray<char>>,
+            pub _pathBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub _entryBuffer: __il::Gc<__il::Il2CppArray<u8>>,
         }
         methods {
@@ -39,12 +39,12 @@ cordl_type! {
             static fn IsDirectoryNotFound(info: crate::GlobalNamespace::Interop_ErrorInfo) -> bool;
             inst fn MoveNext() -> bool;
             ctor fn New(directory: __il::Gc<__il::Il2CppString>, options: __il::Gc<crate::System::IO::EnumerationOptions>);
-            virtual(12) fn OnDirectoryFinished(directory: crate::System::ReadOnlySpan_1<char>);
+            virtual(12) fn OnDirectoryFinished(directory: crate::System::ReadOnlySpan_1<__il::Il2CppChar>);
             inst fn Reset();
             virtual(9) fn ShouldIncludeEntry(entry: __il::ByRefMut<crate::System::IO::Enumeration::FileSystemEntry>) -> bool;
             virtual(10) fn ShouldRecurseIntoEntry(entry: __il::ByRefMut<crate::System::IO::Enumeration::FileSystemEntry>) -> bool;
             inst fn System_Collections_IEnumerator_get_Current() -> __il::Gc<__il::Il2CppObject> = "System.Collections.IEnumerator.get_Current";
-            virtual(11) fn TransformEntry(entry: __il::ByRefMut<crate::System::IO::Enumeration::FileSystemEntry>) -> TResult;
+            abstract(11) fn TransformEntry(entry: __il::ByRefMut<crate::System::IO::Enumeration::FileSystemEntry>) -> TResult;
             inst fn _ctor(directory: __il::Gc<__il::Il2CppString>, options: __il::Gc<crate::System::IO::EnumerationOptions>) = ".ctor";
             inst fn get_Current() -> TResult;
         }

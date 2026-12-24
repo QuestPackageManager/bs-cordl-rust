@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Transform")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Transform", feature = "UnityEngine+Transform")]
-    class Transform: crate::UnityEngine::Component {
+    class Transform: crate::UnityEngine::Component, marker = UnityObject {
         implements {
             crate::System::Collections::IEnumerable,
         }

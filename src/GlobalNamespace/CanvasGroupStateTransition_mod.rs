@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CanvasGroupStateTransition")]
 cordl_type! {
     #[il2cpp("", "CanvasGroupStateTransition", feature = "CanvasGroupStateTransition")]
-    class CanvasGroupStateTransition: crate::GlobalNamespace::BaseStateTransition_1<__il::Gc<crate::UnityEngine::CanvasGroup>> {
+    class CanvasGroupStateTransition: crate::GlobalNamespace::BaseStateTransition_1<__il::Gc<crate::UnityEngine::CanvasGroup>>, marker = UnityObject {
         fields {
             pub _transition: __il::Gc<crate::GlobalNamespace::CanvasGroupTransitionSO>,
             pub _floatTween: __il::Gc<crate::Tweening::FloatTween>,

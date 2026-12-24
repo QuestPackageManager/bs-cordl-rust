@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+UI+DebugUIHandlerContainer")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UI", "DebugUIHandlerContainer", feature = "UnityEngine+Rendering+UI+DebugUIHandlerContainer")]
-    class DebugUIHandlerContainer: crate::UnityEngine::MonoBehaviour {
+    class DebugUIHandlerContainer: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub contentHolder: __il::Gc<crate::UnityEngine::RectTransform>,
         }

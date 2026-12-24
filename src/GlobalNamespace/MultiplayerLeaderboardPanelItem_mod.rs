@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLeaderboardPanelItem")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLeaderboardPanelItem", feature = "MultiplayerLeaderboardPanelItem")]
-    class MultiplayerLeaderboardPanelItem: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLeaderboardPanelItem: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _playerNameText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _scoreText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

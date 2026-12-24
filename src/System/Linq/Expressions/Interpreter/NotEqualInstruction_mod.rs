@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+NotEqualInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "NotEqualInstruction", feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction")]
-    class NotEqualInstruction: crate::System::Linq::Expressions::Interpreter::Instruction {
+    class NotEqualInstruction: crate::System::Linq::Expressions::Interpreter::Instruction, contract = NotEqualInstruction_Methods {
         types {
             #[cfg(feature = "System+Linq+Expressions+Interpreter+NotEqualInstruction+NotEqualBoolean")]
             pub NotEqualBoolean = crate::System::Linq::Expressions::Interpreter::NotEqualInstruction_NotEqualBoolean;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TubeBloomPrePassLightCollisionEffect")]
 cordl_type! {
     #[il2cpp("", "TubeBloomPrePassLightCollisionEffect", feature = "TubeBloomPrePassLightCollisionEffect")]
-    class TubeBloomPrePassLightCollisionEffect: crate::UnityEngine::MonoBehaviour {
+    class TubeBloomPrePassLightCollisionEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _tubeBloomPrePassLight: __il::Gc<crate::GlobalNamespace::TubeBloomPrePassLight>,
             pub _environmentLayerMask: crate::UnityEngine::LayerMask,

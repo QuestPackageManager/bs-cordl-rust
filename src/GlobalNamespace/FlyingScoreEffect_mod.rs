@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FlyingScoreEffect")]
 cordl_type! {
     #[il2cpp("", "FlyingScoreEffect", feature = "FlyingScoreEffect")]
-    class FlyingScoreEffect: crate::GlobalNamespace::FlyingObjectEffect {
+    class FlyingScoreEffect: crate::GlobalNamespace::FlyingObjectEffect, marker = UnityObject {
         implements {
             crate::GlobalNamespace::ICutScoreBufferDidChangeReceiver,
             crate::GlobalNamespace::ICutScoreBufferDidFinishReceiver,

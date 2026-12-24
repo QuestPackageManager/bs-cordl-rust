@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+MonoInstallerBase")]
 cordl_type! {
     #[il2cpp("Zenject", "MonoInstallerBase", feature = "Zenject+MonoInstallerBase")]
-    class MonoInstallerBase: crate::UnityEngine::MonoBehaviour {
+    class MonoInstallerBase: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::Zenject::IInstaller,
         }

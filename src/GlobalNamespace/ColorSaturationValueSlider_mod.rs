@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ColorSaturationValueSlider")]
 cordl_type! {
     #[il2cpp("", "ColorSaturationValueSlider", feature = "ColorSaturationValueSlider")]
-    class ColorSaturationValueSlider: crate::HMUI::Slider2D, fields_at = 0x12c {
+    class ColorSaturationValueSlider: crate::HMUI::Slider2D, fields_at = 0x12c, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerUpHandler,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StandardLevelAnalytics")]
 cordl_type! {
     #[il2cpp("", "StandardLevelAnalytics", feature = "StandardLevelAnalytics")]
-    class StandardLevelAnalytics: crate::UnityEngine::MonoBehaviour {
+    class StandardLevelAnalytics: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _standardLevelScenesTransitionSetupData: __il::Gc<crate::GlobalNamespace::StandardLevelScenesTransitionSetupData>,
             pub _analyticsModel: __il::Gc<crate::GlobalNamespace::IAnalyticsModel>,

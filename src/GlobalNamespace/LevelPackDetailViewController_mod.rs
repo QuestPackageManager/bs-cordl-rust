@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelPackDetailViewController")]
 cordl_type! {
     #[il2cpp("", "LevelPackDetailViewController", feature = "LevelPackDetailViewController")]
-    class LevelPackDetailViewController: crate::HMUI::ViewController {
+    class LevelPackDetailViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _detailWrapper: __il::Gc<crate::UnityEngine::GameObject>,
             pub _packImage: __il::Gc<crate::HMUI::ImageView>,

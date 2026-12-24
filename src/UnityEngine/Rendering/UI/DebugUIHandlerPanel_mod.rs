@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+UI+DebugUIHandlerPanel")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UI", "DebugUIHandlerPanel", feature = "UnityEngine+Rendering+UI+DebugUIHandlerPanel")]
-    class DebugUIHandlerPanel: crate::UnityEngine::MonoBehaviour {
+    class DebugUIHandlerPanel: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub nameLabel: __il::Gc<crate::UnityEngine::UI::Text>,
             pub scrollRect: __il::Gc<crate::UnityEngine::UI::ScrollRect>,

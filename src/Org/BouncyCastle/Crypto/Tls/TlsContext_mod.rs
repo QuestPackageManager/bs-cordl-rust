@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+TlsContext")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "TlsContext", feature = "Org+BouncyCastle+Crypto+Tls+TlsContext")]
-    interface TlsContext {
+    interface TlsContext, contract = TlsContext_Methods {
         methods {
             virtual(9) fn ExportKeyingMaterial(asciiLabel: __il::Gc<__il::Il2CppString>, context_value: __il::Gc<__il::Il2CppArray<u8>>, length: i32) -> __il::Gc<__il::Il2CppArray<u8>>;
             virtual(4) fn get_ClientVersion() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::ProtocolVersion>;

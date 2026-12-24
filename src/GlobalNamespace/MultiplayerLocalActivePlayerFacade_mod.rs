@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLocalActivePlayerFacade")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLocalActivePlayerFacade", feature = "MultiplayerLocalActivePlayerFacade")]
-    class MultiplayerLocalActivePlayerFacade: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLocalActivePlayerFacade: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IMultiplayerLevelEndActionsListener,
             crate::GlobalNamespace::IMultiplayerLevelEndActionsPublisher,

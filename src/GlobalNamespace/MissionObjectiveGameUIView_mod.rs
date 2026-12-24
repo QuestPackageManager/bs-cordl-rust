@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionObjectiveGameUIView")]
 cordl_type! {
     #[il2cpp("", "MissionObjectiveGameUIView", feature = "MissionObjectiveGameUIView")]
-    class MissionObjectiveGameUIView: crate::UnityEngine::MonoBehaviour {
+    class MissionObjectiveGameUIView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _notFailedIcon: __il::Gc<crate::UnityEngine::Sprite>,
             pub _failedIcon: __il::Gc<crate::UnityEngine::Sprite>,

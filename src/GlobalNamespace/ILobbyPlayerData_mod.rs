@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ILobbyPlayerData")]
 cordl_type! {
     #[il2cpp("", "ILobbyPlayerData", feature = "ILobbyPlayerData")]
-    interface ILobbyPlayerData {
+    interface ILobbyPlayerData, contract = ILobbyPlayerData_Methods {
         implements {
             crate::GlobalNamespace::ILevelGameplaySetupData,
         }

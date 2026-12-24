@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MainCameraCullingMask")]
 cordl_type! {
     #[il2cpp("", "MainCameraCullingMask", feature = "MainCameraCullingMask")]
-    class MainCameraCullingMask: crate::UnityEngine::MonoBehaviour {
+    class MainCameraCullingMask: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _camera: __il::Gc<crate::UnityEngine::Camera>,
             pub _initData: __il::Gc<crate::GlobalNamespace::MainCameraCullingMask_InitData>,

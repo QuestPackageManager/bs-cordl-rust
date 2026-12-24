@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightSwitchEventEffect")]
 cordl_type! {
     #[il2cpp("", "LightSwitchEventEffect", feature = "LightSwitchEventEffect")]
-    class LightSwitchEventEffect: crate::UnityEngine::MonoBehaviour {
+    class LightSwitchEventEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _lightColor0: __il::Gc<crate::GlobalNamespace::ColorSO>,
             pub _lightColor1: __il::Gc<crate::GlobalNamespace::ColorSO>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RecordingUIController")]
 cordl_type! {
     #[il2cpp("", "RecordingUIController", feature = "RecordingUIController")]
-    class RecordingUIController: crate::UnityEngine::MonoBehaviour {
+    class RecordingUIController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _circle: __il::Gc<crate::UnityEngine::GameObject>,
             pub _updateTimeSpan: f32,

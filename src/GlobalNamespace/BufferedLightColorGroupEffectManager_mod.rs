@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BufferedLightColorGroupEffectManager")]
 cordl_type! {
     #[il2cpp("", "BufferedLightColorGroupEffectManager", feature = "BufferedLightColorGroupEffectManager")]
-    class BufferedLightColorGroupEffectManager: crate::UnityEngine::MonoBehaviour {
+    class BufferedLightColorGroupEffectManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _lightGroups: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::LightGroup>>>,
             pub _materialPropertyBlockControllers: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>>>,

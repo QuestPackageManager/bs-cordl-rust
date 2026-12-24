@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRControllerTest")]
 cordl_type! {
     #[il2cpp("", "OVRControllerTest", feature = "OVRControllerTest")]
-    class OVRControllerTest: crate::UnityEngine::MonoBehaviour {
+    class OVRControllerTest: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub uiText: __il::Gc<crate::UnityEngine::UI::Text>,
             pub monitors: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::OVRControllerTest_BoolMonitor>>>,

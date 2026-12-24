@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FakeMirrorObjectsInstaller")]
 cordl_type! {
     #[il2cpp("", "FakeMirrorObjectsInstaller", feature = "FakeMirrorObjectsInstaller")]
-    class FakeMirrorObjectsInstaller: crate::Zenject::MonoInstaller {
+    class FakeMirrorObjectsInstaller: crate::Zenject::MonoInstaller, marker = UnityObject {
         fields {
             pub _mirroredGameNoteControllerPrefab: __il::Gc<crate::GlobalNamespace::MirroredGameNoteController>,
             pub _mirroredBurstSliderHeadGameNoteControllerPrefab: __il::Gc<crate::GlobalNamespace::MirroredGameNoteController>,

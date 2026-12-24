@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+OverlayCanvasPanel")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "OverlayCanvasPanel", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+OverlayCanvasPanel")]
-    class OverlayCanvasPanel: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Panel {
+    class OverlayCanvasPanel: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Panel, marker = UnityObject {
         fields {
             pub _overlayCanvas: __il::Gc<crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::OverlayCanvas>,
         }

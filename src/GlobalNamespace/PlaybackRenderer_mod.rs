@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlaybackRenderer")]
 cordl_type! {
     #[il2cpp("", "PlaybackRenderer", feature = "PlaybackRenderer")]
-    class PlaybackRenderer: crate::UnityEngine::MonoBehaviour {
+    class PlaybackRenderer: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub texturesReadyEvent: __il::Gc<crate::System::Action>,
             pub _clearBackgroundShader: __il::Gc<crate::UnityEngine::Shader>,

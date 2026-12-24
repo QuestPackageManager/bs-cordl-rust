@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IAudioTimeSource")]
 cordl_type! {
     #[il2cpp("", "IAudioTimeSource", feature = "IAudioTimeSource")]
-    interface IAudioTimeSource {
+    interface IAudioTimeSource, contract = IAudioTimeSource_Methods {
         types {
             #[cfg(feature = "IAudioTimeSource+State")]
             pub State = crate::GlobalNamespace::IAudioTimeSource_State;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Utilities+Integers")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Utilities", "Integers", feature = "Org+BouncyCastle+Utilities+Integers")]
-    class Integers: __il::Il2CppObject {
+    class Integers: __il::Il2CppObject, contract = Integers_Methods {
         methods {
             ctor fn New();
             static fn NumberOfLeadingZeros(i: i32) -> i32;

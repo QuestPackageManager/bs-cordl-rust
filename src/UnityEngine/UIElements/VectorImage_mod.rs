@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+VectorImage")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "VectorImage", feature = "UnityEngine+UIElements+VectorImage")]
-    class VectorImage: crate::UnityEngine::ScriptableObject {
+    class VectorImage: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub version: i32,
             pub atlas: __il::Gc<crate::UnityEngine::Texture2D>,

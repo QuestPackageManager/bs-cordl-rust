@@ -24,7 +24,7 @@ cordl_type! {
         __cordl_parent_m_CachedInspectorElement: __il::Gc<crate::UnityEngine::UIElements::VisualElement>,
         __cordl_parent__UnityEngine_UIElements_IEditableElement_editingStarted_k__BackingField: __il::Gc<crate::System::Action>,
         __cordl_parent__UnityEngine_UIElements_IEditableElement_editingEnded_k__BackingField: __il::Gc<crate::System::Action>,
-    } {
+    }, contract = BaseCompositeField_3_Methods {
         implements {
             crate::UnityEngine::UIElements::IDelayedField,
         }
@@ -39,7 +39,7 @@ cordl_type! {
             pub FieldDescription = crate::UnityEngine::UIElements::BaseCompositeField_3_FieldDescription<TValueType, TField, TFieldValue>;
         }
         methods {
-            virtual(161) fn DescribeFields() -> __il::Gc<__il::Il2CppArray<crate::UnityEngine::UIElements::BaseCompositeField_3_FieldDescription<TValueType, TField, TFieldValue>>>;
+            abstract(161) fn DescribeFields() -> __il::Gc<__il::Il2CppArray<crate::UnityEngine::UIElements::BaseCompositeField_3_FieldDescription<TValueType, TField, TFieldValue>>>;
             inst fn GetSpacer() -> __il::Gc<crate::UnityEngine::UIElements::VisualElement>;
             ctor fn New(label: __il::Gc<__il::Il2CppString>, fieldsByLine: i32);
             virtual(135) fn OnViewDataReady();

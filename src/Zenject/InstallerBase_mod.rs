@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+InstallerBase")]
 cordl_type! {
     #[il2cpp("Zenject", "InstallerBase", feature = "Zenject+InstallerBase")]
-    class InstallerBase: __il::Il2CppObject {
+    class InstallerBase: __il::Il2CppObject, contract = InstallerBase_Methods {
         implements {
             crate::Zenject::IInstaller,
         }
@@ -10,7 +10,7 @@ cordl_type! {
             pub _container: __il::Gc<crate::Zenject::DiContainer>,
         }
         methods {
-            virtual(7) fn InstallBindings();
+            abstract(7) fn InstallBindings();
             ctor fn New();
             static fn __zenCreateInjectTypeInfo() -> __il::Gc<crate::Zenject::InjectTypeInfo>;
             static fn __zenFieldSetter0(P_0: __il::Gc<__il::Il2CppObject>, P_1: __il::Gc<__il::Il2CppObject>);

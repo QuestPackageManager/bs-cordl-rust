@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Data+RBTree_1")]
 cordl_type! {
     #[il2cpp("System.Data", "RBTree`1", feature = "System+Data+RBTree_1")]
-    class RBTree_1<K>: __il::Il2CppObject {
+    class RBTree_1<K>: __il::Il2CppObject, contract = RBTree_1_Methods {
         implements {
             crate::System::Collections::IEnumerable,
         }
@@ -33,8 +33,8 @@ cordl_type! {
             inst fn Add(item: K) -> i32;
             inst fn AllocPage(_cordl_size: i32) -> __il::Gc<crate::System::Data::RBTree_1_TreePage<K>>;
             inst fn Clear();
-            virtual(5) fn CompareNode(record1: K, record2: K) -> i32;
-            virtual(6) fn CompareSateliteTreeNode(record1: K, record2: K) -> i32;
+            abstract(5) fn CompareNode(record1: K, record2: K) -> i32;
+            abstract(6) fn CompareSateliteTreeNode(record1: K, record2: K) -> i32;
             inst fn ComputeIndexByNode(nodeId: i32) -> i32;
             inst fn ComputeIndexWithSatelliteByNode(nodeId: i32) -> i32;
             inst fn ComputeNodeByIndex_ByRefMut0(index: i32, satelliteRootId: __il::ByRefMut<i32>) -> i32 = "ComputeNodeByIndex";

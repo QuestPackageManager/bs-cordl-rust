@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+Polyglot+SaveLanguagePreference")]
 cordl_type! {
     #[il2cpp("BGLib.Polyglot", "SaveLanguagePreference", feature = "BGLib+Polyglot+SaveLanguagePreference")]
-    class SaveLanguagePreference: crate::UnityEngine::MonoBehaviour {
+    class SaveLanguagePreference: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::BGLib::Polyglot::ILocalize,
         }

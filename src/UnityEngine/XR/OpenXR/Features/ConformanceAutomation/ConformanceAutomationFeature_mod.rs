@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.ConformanceAutomation", "ConformanceAutomationFeature", feature = "UnityEngine+XR+OpenXR+Features+ConformanceAutomation+ConformanceAutomationFeature")]
-    class ConformanceAutomationFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature {
+    class ConformanceAutomationFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, marker = UnityObject {
         consts {
             ExtLib: &'static str = "ConformanceAutomationExt";
             featureId: &'static str = "com.unity.openxr.feature.conformance";

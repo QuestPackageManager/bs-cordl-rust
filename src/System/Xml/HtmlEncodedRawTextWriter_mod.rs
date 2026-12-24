@@ -18,8 +18,8 @@ cordl_type! {
             ctor fn New_TextWriter0(writer: __il::Gc<crate::System::IO::TextWriter>, settings: __il::Gc<crate::System::Xml::XmlWriterSettings>);
             inst fn OutputRestAmps();
             virtual(49) fn StartElementContent();
-            virtual(18) fn WriteCharEntity(ch: char);
-            virtual(22) fn WriteChars(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32);
+            virtual(18) fn WriteCharEntity(ch: __il::Il2CppChar);
+            virtual(22) fn WriteChars(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32);
             virtual(8) fn WriteDocType(name: __il::Gc<__il::Il2CppString>, pubid: __il::Gc<__il::Il2CppString>, sysid: __il::Gc<__il::Il2CppString>, subset: __il::Gc<__il::Il2CppString>);
             virtual(13) fn WriteEndAttribute();
             virtual(51) fn WriteEndElement(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>);
@@ -33,7 +33,7 @@ cordl_type! {
             virtual(12) fn WriteStartAttribute(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>);
             virtual(9) fn WriteStartElement(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>);
             virtual(20) fn WriteString(text: __il::Gc<__il::Il2CppString>);
-            virtual(21) fn WriteSurrogateCharEntity(lowChar: char, highChar: char);
+            virtual(21) fn WriteSurrogateCharEntity(lowChar: __il::Il2CppChar, highChar: __il::Il2CppChar);
             inst fn WriteUriAttributeText(pSrc: __il::Gc<__il::Il2CppObject>, pSrcEnd: __il::Gc<__il::Il2CppObject>);
             virtual(48) fn WriteXmlDeclaration_Il2CppString1(xmldecl: __il::Gc<__il::Il2CppString>) = "WriteXmlDeclaration";
             virtual(47) fn WriteXmlDeclaration_XmlStandalone0(standalone: crate::System::Xml::XmlStandalone) = "WriteXmlDeclaration";

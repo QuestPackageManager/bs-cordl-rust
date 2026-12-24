@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameServerLobbyFlowCoordinator")]
 cordl_type! {
     #[il2cpp("", "GameServerLobbyFlowCoordinator", feature = "GameServerLobbyFlowCoordinator")]
-    class GameServerLobbyFlowCoordinator: crate::GlobalNamespace::GameServerLobbyFlowCoordinatorBase {
+    class GameServerLobbyFlowCoordinator: crate::GlobalNamespace::GameServerLobbyFlowCoordinatorBase, marker = UnityObject {
         fields {
             pub _screenMode: __il::Gc<crate::HMUI::ScreenModeSO>,
             pub _ambienceAudioClip: __il::Gc<crate::UnityEngine::AudioClip>,

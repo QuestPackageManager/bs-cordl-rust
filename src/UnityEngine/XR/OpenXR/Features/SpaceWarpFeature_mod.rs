@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+SpaceWarpFeature")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features", "SpaceWarpFeature", feature = "UnityEngine+XR+OpenXR+Features+SpaceWarpFeature")]
-    class SpaceWarpFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, fields_at = 0x69 {
+    class SpaceWarpFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, fields_at = 0x69, marker = UnityObject {
         fields {
             pub m_UseRightHandedNDC: bool,
         }

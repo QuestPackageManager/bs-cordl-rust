@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ParticleSystemRenderer")]
 cordl_type! {
     #[il2cpp("UnityEngine", "ParticleSystemRenderer", feature = "UnityEngine+ParticleSystemRenderer")]
-    class ParticleSystemRenderer: crate::UnityEngine::Renderer {
+    class ParticleSystemRenderer: crate::UnityEngine::Renderer, marker = UnityObject {
         types {
             #[cfg(feature = "UnityEngine+ParticleSystemRenderer+BakeTextureOutput")]
             pub BakeTextureOutput = crate::UnityEngine::ParticleSystemRenderer_BakeTextureOutput;

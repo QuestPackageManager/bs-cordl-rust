@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteController")]
 cordl_type! {
     #[il2cpp("", "NoteController", feature = "NoteController")]
-    class NoteController: crate::GlobalNamespace::NoteControllerBase {
+    class NoteController: crate::GlobalNamespace::NoteControllerBase, contract = NoteController_Methods, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IBeatmapObjectController,
             crate::GlobalNamespace::INoteMirrorable,
@@ -31,7 +31,7 @@ cordl_type! {
             inst fn HandleNoteDidPassJumpThreeQuarters(noteMovement: __il::Gc<crate::GlobalNamespace::NoteMovement>);
             inst fn HandleNoteDidPassMissedMarkerEvent();
             inst fn HandleNoteDidStartJump();
-            virtual(22) fn HiddenStateDidChange(hidden: bool);
+            abstract(22) fn HiddenStateDidChange(hidden: bool);
             inst fn Hide(hide: bool);
             inst fn Init(noteData: __il::Gc<crate::GlobalNamespace::NoteData>, noteSpawnData: __il::ByRef<crate::GlobalNamespace::NoteSpawnData>, endRotation: f32, uniformScale: f32, rotateTowardsPlayer: bool, useRandomRotation: bool);
             virtual(16) fn ManualUpdate();
@@ -42,7 +42,7 @@ cordl_type! {
             virtual(21) fn NoteDidStartDissolving();
             virtual(17) fn NoteDidStartJump();
             virtual(15) fn OnDestroy();
-            virtual(23) fn Pause(pause: bool);
+            abstract(23) fn Pause(pause: bool);
             inst fn SendNoteWasCutEvent(noteCutInfo: __il::ByRef<crate::GlobalNamespace::NoteCutInfo>);
             inst fn SendNoteWasMissedEvent();
             inst fn Update();

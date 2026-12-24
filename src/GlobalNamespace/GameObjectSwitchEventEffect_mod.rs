@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameObjectSwitchEventEffect")]
 cordl_type! {
     #[il2cpp("", "GameObjectSwitchEventEffect", feature = "GameObjectSwitchEventEffect")]
-    class GameObjectSwitchEventEffect: crate::UnityEngine::MonoBehaviour {
+    class GameObjectSwitchEventEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _deactivateOnBoostObjects: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::GameObject>>>,
             pub _activateOnBoostObjects: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::GameObject>>>,

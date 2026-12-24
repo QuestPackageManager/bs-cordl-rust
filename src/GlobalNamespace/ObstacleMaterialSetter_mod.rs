@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ObstacleMaterialSetter")]
 cordl_type! {
     #[il2cpp("", "ObstacleMaterialSetter", feature = "ObstacleMaterialSetter")]
-    class ObstacleMaterialSetter: crate::UnityEngine::MonoBehaviour {
+    class ObstacleMaterialSetter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _lwCoreMaterial: __il::Gc<crate::UnityEngine::Material>,
             pub _hwCoreMaterial: __il::Gc<crate::UnityEngine::Material>,

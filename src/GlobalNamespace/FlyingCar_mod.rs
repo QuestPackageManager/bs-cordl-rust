@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FlyingCar")]
 cordl_type! {
     #[il2cpp("", "FlyingCar", feature = "FlyingCar")]
-    class FlyingCar: crate::UnityEngine::MonoBehaviour {
+    class FlyingCar: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _startZ: f32,
             pub _endZ: f32,

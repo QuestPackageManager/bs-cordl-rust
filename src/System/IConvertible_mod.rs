@@ -2,12 +2,12 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+IConvertible")]
 cordl_type! {
     #[il2cpp("System", "IConvertible", feature = "System+IConvertible")]
-    interface IConvertible {
+    interface IConvertible, contract = IConvertible_Methods {
         methods {
             virtual(0) fn GetTypeCode() -> crate::System::TypeCode;
             virtual(1) fn ToBoolean(provider: __il::Gc<crate::System::IFormatProvider>) -> bool;
             virtual(4) fn ToByte(provider: __il::Gc<crate::System::IFormatProvider>) -> u8;
-            virtual(2) fn ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> char;
+            virtual(2) fn ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> __il::Il2CppChar;
             virtual(14) fn ToDateTime(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::DateTime;
             virtual(13) fn ToDecimal(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::Decimal;
             virtual(12) fn ToDouble(provider: __il::Gc<crate::System::IFormatProvider>) -> f64;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomFogParamsAnimator")]
 cordl_type! {
     #[il2cpp("", "BloomFogParamsAnimator", feature = "BloomFogParamsAnimator")]
-    class BloomFogParamsAnimator: crate::UnityEngine::MonoBehaviour {
+    class BloomFogParamsAnimator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _bloomFog: __il::Gc<crate::GlobalNamespace::BloomFogSO>,
         }

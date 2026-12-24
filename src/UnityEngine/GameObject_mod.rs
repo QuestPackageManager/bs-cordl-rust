@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+GameObject")]
 cordl_type! {
     #[il2cpp("UnityEngine", "GameObject", feature = "UnityEngine+GameObject")]
-    class GameObject: crate::UnityEngine::Object {
+    class GameObject: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             inst fn AddComponentInternal(className: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::UnityEngine::Component>;
             static fn AddComponentInternal_Injected(_unity_self: crate::System::IntPtr, className: __il::ByRefMut<crate::UnityEngine::Bindings::ManagedSpanWrapper>) -> crate::System::IntPtr;

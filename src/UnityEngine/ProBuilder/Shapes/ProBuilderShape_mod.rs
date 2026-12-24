@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+Shapes+ProBuilderShape")]
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder.Shapes", "ProBuilderShape", feature = "UnityEngine+ProBuilder+Shapes+ProBuilderShape")]
-    class ProBuilderShape: crate::UnityEngine::MonoBehaviour {
+    class ProBuilderShape: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_Shape: __il::Gc<crate::UnityEngine::ProBuilder::Shapes::Shape>,
             pub m_ShapeRotation: crate::UnityEngine::Quaternion,

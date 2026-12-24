@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EulaViewController")]
 cordl_type! {
     #[il2cpp("", "EulaViewController", feature = "EulaViewController")]
-    class EulaViewController: crate::GlobalNamespace::CompletableViewController_1<crate::GlobalNamespace::EulaViewController_ButtonType> {
+    class EulaViewController: crate::GlobalNamespace::CompletableViewController_1<crate::GlobalNamespace::EulaViewController_ButtonType>, marker = UnityObject {
         fields {
             pub _agreeButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _doNotAgreeButton: __il::Gc<crate::UnityEngine::UI::Button>,

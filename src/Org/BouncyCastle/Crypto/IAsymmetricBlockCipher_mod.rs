@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+IAsymmetricBlockCipher")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto", "IAsymmetricBlockCipher", feature = "Org+BouncyCastle+Crypto+IAsymmetricBlockCipher")]
-    interface IAsymmetricBlockCipher {
+    interface IAsymmetricBlockCipher, contract = IAsymmetricBlockCipher_Methods {
         methods {
             virtual(2) fn GetInputBlockSize() -> i32;
             virtual(3) fn GetOutputBlockSize() -> i32;

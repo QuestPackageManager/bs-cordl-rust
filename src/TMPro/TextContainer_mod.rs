@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TMPro+TextContainer")]
 cordl_type! {
     #[il2cpp("TMPro", "TextContainer", feature = "TMPro+TextContainer")]
-    class TextContainer: crate::UnityEngine::EventSystems::UIBehaviour {
+    class TextContainer: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         fields {
             pub m_hasChanged: bool,
             pub m_pivot: crate::UnityEngine::Vector2,

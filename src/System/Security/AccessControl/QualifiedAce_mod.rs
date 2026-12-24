@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+AccessControl+QualifiedAce")]
 cordl_type! {
     #[il2cpp("System.Security.AccessControl", "QualifiedAce", feature = "System+Security+AccessControl+QualifiedAce")]
-    class QualifiedAce: crate::System::Security::AccessControl::KnownAce {
+    class QualifiedAce: crate::System::Security::AccessControl::KnownAce, contract = QualifiedAce_Methods {
         fields {
             pub opaque: __il::Gc<__il::Il2CppArray<u8>>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ISaberSwingRatingCounter")]
 cordl_type! {
     #[il2cpp("", "ISaberSwingRatingCounter", feature = "ISaberSwingRatingCounter")]
-    interface ISaberSwingRatingCounter {
+    interface ISaberSwingRatingCounter, contract = ISaberSwingRatingCounter_Methods {
         methods {
             virtual(2) fn RegisterDidChangeReceiver(receiver: __il::Gc<crate::GlobalNamespace::ISaberSwingRatingCounterDidChangeReceiver>);
             virtual(3) fn RegisterDidFinishReceiver(receiver: __il::Gc<crate::GlobalNamespace::ISaberSwingRatingCounterDidFinishReceiver>);

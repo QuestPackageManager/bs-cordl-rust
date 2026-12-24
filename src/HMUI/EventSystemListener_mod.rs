@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+EventSystemListener")]
 cordl_type! {
     #[il2cpp("HMUI", "EventSystemListener", feature = "HMUI+EventSystemListener")]
-    class EventSystemListener: crate::UnityEngine::MonoBehaviour {
+    class EventSystemListener: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerEnterHandler,

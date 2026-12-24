@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+NoTransitionCircleSlider")]
 cordl_type! {
     #[il2cpp("HMUI", "NoTransitionCircleSlider", feature = "HMUI+NoTransitionCircleSlider")]
-    class NoTransitionCircleSlider: crate::HMUI::CircleSlider {
+    class NoTransitionCircleSlider: crate::HMUI::CircleSlider, marker = UnityObject {
         fields {
             pub selectionStateDidChangeEvent: __il::Gc<crate::System::Action_1<crate::HMUI::NoTransitionCircleSlider_SelectionState>>,
             pub _selectionState: crate::HMUI::NoTransitionCircleSlider_SelectionState,

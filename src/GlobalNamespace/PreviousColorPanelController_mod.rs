@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PreviousColorPanelController")]
 cordl_type! {
     #[il2cpp("", "PreviousColorPanelController", feature = "PreviousColorPanelController")]
-    class PreviousColorPanelController: crate::UnityEngine::MonoBehaviour {
+    class PreviousColorPanelController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _graphics: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::UI::Graphic>>>,
             pub _button: __il::Gc<crate::UnityEngine::UI::Button>,

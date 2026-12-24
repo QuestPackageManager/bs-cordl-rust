@@ -16,7 +16,7 @@ cordl_type! {
             static fn ParseCommandLine(args: __il::Gc<crate::System::Collections::Generic::IReadOnlyList_1<__il::Gc<__il::Il2CppString>>>, options: __il::Gc<__il::Il2CppArray<crate::BGLib::DotnetExtension::CommandLine::ArgumentOption>>) -> crate::BGLib::DotnetExtension::CommandLine::CommandLineParserResult;
             static fn ParseEnvironmentCommandLine(options: __il::Gc<__il::Il2CppArray<crate::BGLib::DotnetExtension::CommandLine::ArgumentOption>>) -> crate::BGLib::DotnetExtension::CommandLine::CommandLineParserResult;
             static fn SelectRequiredOptions(options: __il::Gc<crate::System::Collections::Generic::IEnumerable_1<crate::BGLib::DotnetExtension::CommandLine::ArgumentOption>>) -> __il::Gc<crate::System::Collections::Generic::HashSet_1<crate::BGLib::DotnetExtension::CommandLine::ArgumentOption>>;
-            static fn TokenizeCommandLine(commandLine: __il::Gc<__il::Il2CppString>, isSeparator: __il::Gc<crate::System::Func_2<char, bool>>) -> __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<__il::Il2CppString>>>;
+            static fn TokenizeCommandLine(commandLine: __il::Gc<__il::Il2CppString>, isSeparator: __il::Gc<crate::System::Func_2<__il::Il2CppChar, bool>>) -> __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<__il::Il2CppString>>>;
             static fn _TokenizeCommandLine_g__Flush_3_0(currentString: __il::Gc<crate::System::Text::StringBuilder>, output: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<__il::Il2CppString>>>, shouldFlushEmptyString: bool) = "<TokenizeCommandLine>g__Flush|3_0";
         }
     }

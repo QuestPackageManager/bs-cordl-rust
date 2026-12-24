@@ -13,12 +13,12 @@ cordl_type! {
             pub mCrc: __il::Gc<crate::Org::BouncyCastle::Apache::Bzip2::CRC>,
             pub inUse: __il::Gc<__il::Il2CppArray<bool>>,
             pub nInUse: i32,
-            pub seqToUnseq: __il::Gc<__il::Il2CppArray<char>>,
-            pub unseqToSeq: __il::Gc<__il::Il2CppArray<char>>,
-            pub selector: __il::Gc<__il::Il2CppArray<char>>,
-            pub selectorMtf: __il::Gc<__il::Il2CppArray<char>>,
+            pub seqToUnseq: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
+            pub unseqToSeq: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
+            pub selector: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
+            pub selectorMtf: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub tt: __il::Gc<__il::Il2CppArray<i32>>,
-            pub ll8: __il::Gc<__il::Il2CppArray<char>>,
+            pub ll8: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub unzftab: __il::Gc<__il::Il2CppArray<i32>>,
             pub limit: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppArray<i32>>>>,
             pub basev: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppArray<i32>>>>,
@@ -41,7 +41,7 @@ cordl_type! {
             pub rNToGo: i32,
             pub rTPos: i32,
             pub j2: i32,
-            pub z: u16,
+            pub z: __il::Il2CppChar,
         }
         consts {
             NO_RAND_PART_A_STATE: i32 = 5i32;
@@ -58,7 +58,7 @@ cordl_type! {
             inst fn BsFinishedWithStream();
             inst fn BsGetInt32() -> i32;
             inst fn BsGetIntVS(numBits: i32) -> i32;
-            inst fn BsGetUChar() -> char;
+            inst fn BsGetUChar() -> __il::Il2CppChar;
             inst fn BsGetint() -> i32;
             inst fn BsR(n: i32) -> i32;
             inst fn BsSetStream(f: __il::Gc<crate::System::IO::Stream>);
@@ -69,9 +69,9 @@ cordl_type! {
             inst fn EndBlock();
             virtual(23) fn Flush();
             inst fn GetAndMoveToFrontDecode();
-            inst fn HbCreateDecodeTables(limit: __il::Gc<__il::Il2CppArray<i32>>, basev: __il::Gc<__il::Il2CppArray<i32>>, perm: __il::Gc<__il::Il2CppArray<i32>>, length: __il::Gc<__il::Il2CppArray<char>>, minLen: i32, maxLen: i32, alphaSize: i32);
+            inst fn HbCreateDecodeTables(limit: __il::Gc<__il::Il2CppArray<i32>>, basev: __il::Gc<__il::Il2CppArray<i32>>, perm: __il::Gc<__il::Il2CppArray<i32>>, length: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, minLen: i32, maxLen: i32, alphaSize: i32);
             inst fn InitBlock();
-            static fn InitCharArray(n1: i32, n2: i32) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppArray<char>>>>;
+            static fn InitCharArray(n1: i32, n2: i32) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppArray<__il::Il2CppChar>>>>;
             static fn InitIntArray(n1: i32, n2: i32) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppArray<i32>>>>;
             inst fn Initialize();
             inst fn MakeMaps();

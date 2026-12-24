@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerIntroAnimationController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerIntroAnimationController", feature = "MultiplayerIntroAnimationController")]
-    class MultiplayerIntroAnimationController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerIntroAnimationController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _introPlayableDirector: __il::Gc<crate::UnityEngine::Playables::PlayableDirector>,
             pub _playerTimelineTrackNames: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>,

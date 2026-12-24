@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+AvatarCore+AvatarShadowController")]
 cordl_type! {
     #[il2cpp("BeatSaber.AvatarCore", "AvatarShadowController", feature = "BeatSaber+AvatarCore+AvatarShadowController")]
-    class AvatarShadowController: crate::UnityEngine::MonoBehaviour {
+    class AvatarShadowController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _spriteRenderer: __il::Gc<crate::UnityEngine::SpriteRenderer>,
             pub _distanceScale: f32,

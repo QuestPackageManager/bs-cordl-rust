@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameEnergyCounter")]
 cordl_type! {
     #[il2cpp("", "GameEnergyCounter", feature = "GameEnergyCounter")]
-    class GameEnergyCounter: crate::UnityEngine::MonoBehaviour {
+    class GameEnergyCounter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IGameEnergyCounter,
         }

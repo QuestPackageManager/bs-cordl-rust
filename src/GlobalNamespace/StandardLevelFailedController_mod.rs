@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StandardLevelFailedController")]
 cordl_type! {
     #[il2cpp("", "StandardLevelFailedController", feature = "StandardLevelFailedController")]
-    class StandardLevelFailedController: crate::UnityEngine::MonoBehaviour {
+    class StandardLevelFailedController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _levelFailedTextEffect: __il::Gc<crate::GlobalNamespace::LevelFailedTextEffect>,
             pub _standardLevelSceneSetupData: __il::Gc<crate::GlobalNamespace::StandardLevelScenesTransitionSetupData>,

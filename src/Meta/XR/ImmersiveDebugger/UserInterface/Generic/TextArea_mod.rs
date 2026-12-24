@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+TextArea")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "TextArea", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+TextArea")]
-    class TextArea: crate::Meta::XR::ImmersiveDebugger::UserInterface::Value {
+    class TextArea: crate::Meta::XR::ImmersiveDebugger::UserInterface::Value, marker = UnityObject {
         methods {
             inst fn CalculateHeight(textWidth: f32) -> f32;
             ctor fn New();

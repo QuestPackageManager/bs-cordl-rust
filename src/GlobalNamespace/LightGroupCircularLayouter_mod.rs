@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightGroupCircularLayouter")]
 cordl_type! {
     #[il2cpp("", "LightGroupCircularLayouter", feature = "LightGroupCircularLayouter")]
-    class LightGroupCircularLayouter: crate::GlobalNamespace::LightGroupSubsystem {
+    class LightGroupCircularLayouter: crate::GlobalNamespace::LightGroupSubsystem, marker = UnityObject {
         fields {
             pub _radius: f32,
             pub _angle: f32,

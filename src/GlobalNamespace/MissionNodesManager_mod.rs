@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionNodesManager")]
 cordl_type! {
     #[il2cpp("", "MissionNodesManager", feature = "MissionNodesManager")]
-    class MissionNodesManager: crate::UnityEngine::MonoBehaviour {
+    class MissionNodesManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IMissionNodesManager,
         }

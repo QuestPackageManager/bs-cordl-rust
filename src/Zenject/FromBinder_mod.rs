@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+FromBinder")]
 cordl_type! {
     #[il2cpp("Zenject", "FromBinder", feature = "Zenject+FromBinder")]
-    class FromBinder: crate::Zenject::ScopeConcreteIdArgConditionCopyNonLazyBinder {
+    class FromBinder: crate::Zenject::ScopeConcreteIdArgConditionCopyNonLazyBinder, contract = FromBinder_Methods {
         fields {
             pub _BindContainer_k__BackingField: __il::Gc<crate::Zenject::DiContainer>,
             pub _BindStatement_k__BackingField: __il::Gc<crate::Zenject::BindStatement>,

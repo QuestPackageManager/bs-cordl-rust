@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Mono+Net+Security+MobileTlsContext")]
 cordl_type! {
     #[il2cpp("Mono.Net.Security", "MobileTlsContext", feature = "Mono+Net+Security+MobileTlsContext")]
-    class MobileTlsContext: __il::Il2CppObject {
+    class MobileTlsContext: __il::Il2CppObject, contract = MobileTlsContext_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -22,26 +22,26 @@ cordl_type! {
             inst fn Dispose_0() = "Dispose";
             virtual(16) fn Dispose__cordl_bool1(disposing: bool) = "Dispose";
             virtual(1) fn Finalize();
-            virtual(8) fn FinishHandshake();
+            abstract(8) fn FinishHandshake();
             ctor fn New(parent: __il::Gc<crate::Mono::Net::Security::MobileAuthenticatedStream>, options: __il::Gc<crate::Mono::Net::Security::MonoSslAuthenticationOptions>);
-            virtual(14) fn PendingRenegotiation() -> bool;
-            virtual(7) fn ProcessHandshake() -> bool;
-            virtual(11) fn Read(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) -> crate::System::ValueTuple_2<i32, bool>;
-            virtual(15) fn Renegotiate();
+            abstract(14) fn PendingRenegotiation() -> bool;
+            abstract(7) fn ProcessHandshake() -> bool;
+            abstract(11) fn Read(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) -> crate::System::ValueTuple_2<i32, bool>;
+            abstract(15) fn Renegotiate();
             inst fn SelectClientCertificate(acceptableIssuers: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>) -> __il::Gc<crate::System::Security::Cryptography::X509Certificates::X509Certificate>;
-            virtual(13) fn Shutdown();
-            virtual(6) fn StartHandshake();
+            abstract(13) fn Shutdown();
+            abstract(6) fn StartHandshake();
             inst fn ValidateCertificate(leaf: __il::Gc<crate::System::Security::Cryptography::X509Certificates::X509Certificate2>, chain: __il::Gc<crate::System::Security::Cryptography::X509Certificates::X509Chain>) -> bool;
-            virtual(12) fn Write(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) -> crate::System::ValueTuple_2<i32, bool>;
+            abstract(12) fn Write(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) -> crate::System::ValueTuple_2<i32, bool>;
             inst fn _ctor(parent: __il::Gc<crate::Mono::Net::Security::MobileAuthenticatedStream>, options: __il::Gc<crate::Mono::Net::Security::MonoSslAuthenticationOptions>) = ".ctor";
             inst fn get_AskForClientCertificate() -> bool;
             inst fn get_ClientCertificates() -> __il::Gc<crate::System::Security::Cryptography::X509Certificates::X509CertificateCollection>;
-            virtual(5) fn get_IsAuthenticated() -> bool;
+            abstract(5) fn get_IsAuthenticated() -> bool;
             inst fn get_IsServer() -> bool;
-            virtual(9) fn get_LocalClientCertificate() -> __il::Gc<crate::System::Security::Cryptography::X509Certificates::X509Certificate>;
+            abstract(9) fn get_LocalClientCertificate() -> __il::Gc<crate::System::Security::Cryptography::X509Certificates::X509Certificate>;
             inst fn get_LocalServerCertificate() -> __il::Gc<crate::System::Security::Cryptography::X509Certificates::X509Certificate>;
             inst fn get_Parent() -> __il::Gc<crate::Mono::Net::Security::MobileAuthenticatedStream>;
-            virtual(10) fn get_RemoteCertificate() -> __il::Gc<crate::System::Security::Cryptography::X509Certificates::X509Certificate2>;
+            abstract(10) fn get_RemoteCertificate() -> __il::Gc<crate::System::Security::Cryptography::X509Certificates::X509Certificate2>;
             inst fn get_ServerName() -> __il::Gc<__il::Il2CppString>;
             inst fn get_Settings() -> __il::Gc<crate::Mono::Security::Interface::MonoTlsSettings>;
             inst fn get_TargetHost() -> __il::Gc<__il::Il2CppString>;

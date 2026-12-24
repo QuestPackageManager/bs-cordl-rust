@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IAdditionalContentEntitlementModel")]
 cordl_type! {
     #[il2cpp("", "IAdditionalContentEntitlementModel", feature = "IAdditionalContentEntitlementModel")]
-    interface IAdditionalContentEntitlementModel {
+    interface IAdditionalContentEntitlementModel, contract = IAdditionalContentEntitlementModel_Methods {
         implements {
             crate::GlobalNamespace::IAdditionalContentModel,
         }

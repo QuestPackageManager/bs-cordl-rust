@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AchievementsEvaluationHandler")]
 cordl_type! {
     #[il2cpp("", "AchievementsEvaluationHandler", feature = "AchievementsEvaluationHandler")]
-    class AchievementsEvaluationHandler: crate::UnityEngine::MonoBehaviour {
+    class AchievementsEvaluationHandler: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _clearedLevel100Achievement: __il::Gc<crate::GlobalNamespace::AchievementSO>,
             pub _totalScore100MillionAchievement: __il::Gc<crate::GlobalNamespace::AchievementSO>,

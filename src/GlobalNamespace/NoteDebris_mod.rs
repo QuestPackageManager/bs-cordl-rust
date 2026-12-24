@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteDebris")]
 cordl_type! {
     #[il2cpp("", "NoteDebris", feature = "NoteDebris")]
-    class NoteDebris: crate::UnityEngine::MonoBehaviour {
+    class NoteDebris: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _meshTransform: __il::Gc<crate::UnityEngine::Transform>,
             pub _physics: __il::Gc<crate::GlobalNamespace::NoteDebrisPhysics>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Utilities+Collections+CollectionUtilities")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Utilities.Collections", "CollectionUtilities", feature = "Org+BouncyCastle+Utilities+Collections+CollectionUtilities")]
-    class CollectionUtilities: __il::Il2CppObject {
+    class CollectionUtilities: __il::Il2CppObject, contract = CollectionUtilities_Methods {
         methods {
             static fn AddRange(to: __il::Gc<crate::System::Collections::IList>, range: __il::Gc<crate::System::Collections::IEnumerable>);
             static fn CheckElementsAreOfType(e: __il::Gc<crate::System::Collections::IEnumerable>, t: __il::Gc<crate::System::Type>) -> bool;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightBakingPersistentSettingsSO")]
 cordl_type! {
     #[il2cpp("", "LightBakingPersistentSettingsSO", feature = "LightBakingPersistentSettingsSO")]
-    class LightBakingPersistentSettingsSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class LightBakingPersistentSettingsSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _settingsApplicator: __il::Gc<crate::GlobalNamespace::SettingsApplicatorSO>,
             pub _reflectionsCount: i32,

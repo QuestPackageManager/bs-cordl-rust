@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomPrePassBackgroundNonLightDynamicRenderer")]
 cordl_type! {
     #[il2cpp("", "BloomPrePassBackgroundNonLightDynamicRenderer", feature = "BloomPrePassBackgroundNonLightDynamicRenderer")]
-    class BloomPrePassBackgroundNonLightDynamicRenderer: crate::GlobalNamespace::BloomPrePassBackgroundNonLightRendererCore {
+    class BloomPrePassBackgroundNonLightDynamicRenderer: crate::GlobalNamespace::BloomPrePassBackgroundNonLightRendererCore, marker = UnityObject {
         fields {
             pub _renderer: __il::Gc<crate::UnityEngine::Renderer>,
         }

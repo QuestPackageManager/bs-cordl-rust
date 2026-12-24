@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+StandaloneInputModule")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "StandaloneInputModule", feature = "UnityEngine+EventSystems+StandaloneInputModule")]
-    class StandaloneInputModule: crate::UnityEngine::EventSystems::PointerInputModule {
+    class StandaloneInputModule: crate::UnityEngine::EventSystems::PointerInputModule, marker = UnityObject {
         fields {
             pub m_PrevActionTime: f32,
             pub m_LastMoveVector: crate::UnityEngine::Vector2,

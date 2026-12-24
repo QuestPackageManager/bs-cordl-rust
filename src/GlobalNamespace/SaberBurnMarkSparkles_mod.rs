@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SaberBurnMarkSparkles")]
 cordl_type! {
     #[il2cpp("", "SaberBurnMarkSparkles", feature = "SaberBurnMarkSparkles")]
-    class SaberBurnMarkSparkles: crate::UnityEngine::MonoBehaviour {
+    class SaberBurnMarkSparkles: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub kRenderOffset: crate::UnityEngine::Vector3,
             pub _sparklesPS: __il::Gc<crate::UnityEngine::ParticleSystem>,

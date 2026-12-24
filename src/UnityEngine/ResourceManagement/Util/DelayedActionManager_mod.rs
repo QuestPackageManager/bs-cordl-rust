@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ResourceManagement+Util+DelayedActionManager")]
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.Util", "DelayedActionManager", feature = "UnityEngine+ResourceManagement+Util+DelayedActionManager")]
-    class DelayedActionManager: crate::UnityEngine::ResourceManagement::Util::ComponentSingleton_1<__il::Gc<crate::UnityEngine::ResourceManagement::Util::DelayedActionManager>> {
+    class DelayedActionManager: crate::UnityEngine::ResourceManagement::Util::ComponentSingleton_1<__il::Gc<crate::UnityEngine::ResourceManagement::Util::DelayedActionManager>>, marker = UnityObject {
         fields {
             pub m_Actions: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::ResourceManagement::Util::DelayedActionManager_DelegateInfo>>>>,
             pub m_DelayedActions: __il::Gc<crate::System::Collections::Generic::LinkedList_1<crate::UnityEngine::ResourceManagement::Util::DelayedActionManager_DelegateInfo>>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PromoBannerInfoSO")]
 cordl_type! {
     #[il2cpp("", "PromoBannerInfoSO", feature = "PromoBannerInfoSO")]
-    class PromoBannerInfoSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class PromoBannerInfoSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _bannerImage: __il::Gc<crate::UnityEngine::Sprite>,
             pub _bannerPromoText: __il::Gc<__il::Il2CppString>,

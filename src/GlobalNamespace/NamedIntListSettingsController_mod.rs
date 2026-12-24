@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NamedIntListSettingsController")]
 cordl_type! {
     #[il2cpp("", "NamedIntListSettingsController", feature = "NamedIntListSettingsController")]
-    class NamedIntListSettingsController: crate::GlobalNamespace::ListSettingsController {
+    class NamedIntListSettingsController: crate::GlobalNamespace::ListSettingsController, marker = UnityObject {
         fields {
             pub _textValuePairs: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::NamedIntListSettingsController_TextValuePair>>>,
             pub valueDidChangeEvent: __il::Gc<crate::System::Action_1<i32>>,

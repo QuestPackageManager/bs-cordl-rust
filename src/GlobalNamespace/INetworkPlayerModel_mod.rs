@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_INetworkPlayerModel")]
 cordl_type! {
     #[il2cpp("", "INetworkPlayerModel", feature = "INetworkPlayerModel")]
-    interface INetworkPlayerModel {
+    interface INetworkPlayerModel, contract = INetworkPlayerModel_Methods {
         methods {
             virtual(22) fn CreatePartyConnection<T>(config: __il::Gc<crate::GlobalNamespace::INetworkPlayerModelPartyConfig_1<T>>) -> bool;
             virtual(23) fn DestroyPartyConnection();

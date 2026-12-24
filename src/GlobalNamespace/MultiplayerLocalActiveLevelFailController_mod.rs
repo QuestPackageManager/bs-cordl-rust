@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLocalActiveLevelFailController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLocalActiveLevelFailController", feature = "MultiplayerLocalActiveLevelFailController")]
-    class MultiplayerLocalActiveLevelFailController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLocalActiveLevelFailController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _levelFailedTextEffect: __il::Gc<crate::GlobalNamespace::LevelFailedTextEffect>,
             pub _levelEndActionsPublisher: __il::Gc<crate::GlobalNamespace::IMultiplayerLevelEndActionsPublisher>,

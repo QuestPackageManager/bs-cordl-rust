@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HelpFlowCoordinator")]
 cordl_type! {
     #[il2cpp("", "HelpFlowCoordinator", feature = "HelpFlowCoordinator")]
-    class HelpFlowCoordinator: crate::HMUI::FlowCoordinator {
+    class HelpFlowCoordinator: crate::HMUI::FlowCoordinator, marker = UnityObject {
         fields {
             pub _helpMenuViewController: __il::Gc<crate::GlobalNamespace::HelpMenuViewController>,
             pub _menuTransitionsHelper: __il::Gc<crate::GlobalNamespace::MenuTransitionsHelper>,

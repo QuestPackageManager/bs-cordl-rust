@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+Cryptography+TripleDES")]
 cordl_type! {
     #[il2cpp("System.Security.Cryptography", "TripleDES", feature = "System+Security+Cryptography+TripleDES")]
-    class TripleDES: crate::System::Security::Cryptography::SymmetricAlgorithm {
+    class TripleDES: crate::System::Security::Cryptography::SymmetricAlgorithm, contract = TripleDES_Methods {
         methods {
             static fn Create() -> __il::Gc<crate::System::Security::Cryptography::TripleDES>;
             static fn EqualBytes(rgbKey: __il::Gc<__il::Il2CppArray<u8>>, start1: i32, start2: i32, count: i32) -> bool;

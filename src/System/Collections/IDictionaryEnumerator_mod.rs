@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Collections+IDictionaryEnumerator")]
 cordl_type! {
     #[il2cpp("System.Collections", "IDictionaryEnumerator", feature = "System+Collections+IDictionaryEnumerator")]
-    interface IDictionaryEnumerator {
+    interface IDictionaryEnumerator, contract = IDictionaryEnumerator_Methods {
         implements {
             crate::System::Collections::IEnumerator,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+VerticalVirtualizationController_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "VerticalVirtualizationController`1", feature = "UnityEngine+UIElements+VerticalVirtualizationController_1")]
-    class VerticalVirtualizationController_1<T>: crate::UnityEngine::UIElements::CollectionVirtualizationController {
+    class VerticalVirtualizationController_1<T>: crate::UnityEngine::UIElements::CollectionVirtualizationController, contract = VerticalVirtualizationController_1_Methods {
         fields {
             pub m_Pool: __il::Gc<crate::UnityEngine::Pool::ObjectPool_1<T>>,
             pub m_CollectionView: __il::Gc<crate::UnityEngine::UIElements::BaseVerticalCollectionView>,

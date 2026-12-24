@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+FiniteFieldDheGroup")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "FiniteFieldDheGroup", feature = "Org+BouncyCastle+Crypto+Tls+FiniteFieldDheGroup")]
-    class FiniteFieldDheGroup: __il::Il2CppObject {
+    class FiniteFieldDheGroup: __il::Il2CppObject, contract = FiniteFieldDheGroup_Methods {
         consts {
             ffdhe2432: u8 = 0u8;
             ffdhe3072: u8 = 1u8;

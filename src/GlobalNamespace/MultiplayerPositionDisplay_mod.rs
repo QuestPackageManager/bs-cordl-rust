@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerPositionDisplay")]
 cordl_type! {
     #[il2cpp("", "MultiplayerPositionDisplay", feature = "MultiplayerPositionDisplay")]
-    class MultiplayerPositionDisplay: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerPositionDisplay: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _text: __il::Gc<crate::TMPro::TextMeshPro>,
             pub _normalColor: crate::UnityEngine::Color,

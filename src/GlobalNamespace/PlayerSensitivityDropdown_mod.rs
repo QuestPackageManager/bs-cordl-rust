@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlayerSensitivityDropdown")]
 cordl_type! {
     #[il2cpp("", "PlayerSensitivityDropdown", feature = "PlayerSensitivityDropdown")]
-    class PlayerSensitivityDropdown: crate::GlobalNamespace::ValueDropdownController_1<crate::GlobalNamespace::PlayerSensitivityFlag> {
+    class PlayerSensitivityDropdown: crate::GlobalNamespace::ValueDropdownController_1<crate::GlobalNamespace::PlayerSensitivityFlag>, marker = UnityObject {
         consts {
             kFilterContentRatingAllLocalizationKey: &'static str = "FILTER_CONTENT_RATING_ALL";
         }

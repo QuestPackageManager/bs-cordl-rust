@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+DebugUtilsFeature")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features", "DebugUtilsFeature", feature = "UnityEngine+XR+OpenXR+Features+DebugUtilsFeature")]
-    class DebugUtilsFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature {
+    class DebugUtilsFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, marker = UnityObject {
         fields {
             pub callback: __il::Gc<crate::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_DebugCallbackDelegate>,
             pub m_MessageSeverity: crate::UnityEngine::XR::OpenXR::Features::DebugUtilsFeature_MessageSeverity,

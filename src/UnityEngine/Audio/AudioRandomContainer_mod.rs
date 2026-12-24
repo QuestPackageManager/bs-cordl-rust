@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Audio+AudioRandomContainer")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "AudioRandomContainer", feature = "UnityEngine+Audio+AudioRandomContainer")]
-    class AudioRandomContainer: crate::UnityEngine::Audio::AudioResource {
+    class AudioRandomContainer: crate::UnityEngine::Audio::AudioResource, marker = UnityObject {
         implements {
             crate::UnityEngine::Audio::GeneratorInstance_ICapabilities,
             crate::UnityEngine::Audio::IAudioGenerator,

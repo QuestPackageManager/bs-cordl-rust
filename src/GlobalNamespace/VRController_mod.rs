@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VRController")]
 cordl_type! {
     #[il2cpp("", "VRController", feature = "VRController")]
-    class VRController: crate::UnityEngine::MonoBehaviour {
+    class VRController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _node: crate::UnityEngine::XR::XRNode,
             pub _nodeIndex: i32,

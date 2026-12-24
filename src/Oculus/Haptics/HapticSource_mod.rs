@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Oculus+Haptics+HapticSource")]
 cordl_type! {
     #[il2cpp("Oculus.Haptics", "HapticSource", feature = "Oculus+Haptics+HapticSource")]
-    class HapticSource: crate::UnityEngine::MonoBehaviour {
+    class HapticSource: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
         }

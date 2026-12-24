@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+ScrollView")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "ScrollView", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+ScrollView")]
-    class ScrollView: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::InteractableController {
+    class ScrollView: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::InteractableController, marker = UnityObject {
         fields {
             pub _scrollRect: __il::Gc<crate::UnityEngine::UI::ScrollRect>,
             pub _viewport: __il::Gc<crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ScrollViewport>,

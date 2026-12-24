@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlayerSettingsPanelController")]
 cordl_type! {
     #[il2cpp("", "PlayerSettingsPanelController", feature = "PlayerSettingsPanelController")]
-    class PlayerSettingsPanelController: crate::UnityEngine::MonoBehaviour {
+    class PlayerSettingsPanelController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IRefreshable,
         }

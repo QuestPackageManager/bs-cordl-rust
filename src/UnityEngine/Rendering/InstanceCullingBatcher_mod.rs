@@ -42,7 +42,7 @@ cordl_type! {
             inst fn UpdateInstanceDataBufferLayoutVersion();
             inst fn _ctor(batcherContext: __il::Gc<crate::UnityEngine::Rendering::RenderersBatchersContext>, desc: crate::UnityEngine::Rendering::InstanceCullingBatcherDesc, onFinishedCulling: __il::Gc<crate::UnityEngine::Rendering::BatchRendererGroup_OnFinishedCulling>) = ".ctor";
             inst fn get_batchMaterialHash() -> crate::Unity::Collections::NativeParallelHashMap_2<crate::UnityEngine::EntityId, crate::UnityEngine::Rendering::BatchMaterialID>;
-            inst fn get_culler() -> __il::ByRefMut<crate::UnityEngine::Rendering::InstanceCuller>;
+            inst fn get_culler() -> crate::UnityEngine::Rendering::InstanceCuller as __il::ByRefMut<crate::UnityEngine::Rendering::InstanceCuller>;
             inst fn get_packedMaterialHash() -> crate::Unity::Collections::NativeParallelHashMap_2<crate::UnityEngine::EntityId, crate::UnityEngine::Rendering::GPUDrivenPackedMaterialData>;
         }
     }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IReadonlyBeatmapData")]
 cordl_type! {
     #[il2cpp("", "IReadonlyBeatmapData", feature = "IReadonlyBeatmapData")]
-    interface IReadonlyBeatmapData {
+    interface IReadonlyBeatmapData, contract = IReadonlyBeatmapData_Methods {
         methods {
             virtual(8) fn GetBeatmapDataItems<T>(subtypeGroupIdentifier: i32) -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<T>>;
             virtual(15) fn GetCopy() -> __il::Gc<crate::GlobalNamespace::BeatmapData>;

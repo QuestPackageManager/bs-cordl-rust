@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerModeSelectionFlowCoordinator")]
 cordl_type! {
     #[il2cpp("", "MultiplayerModeSelectionFlowCoordinator", feature = "MultiplayerModeSelectionFlowCoordinator")]
-    class MultiplayerModeSelectionFlowCoordinator: crate::HMUI::FlowCoordinator {
+    class MultiplayerModeSelectionFlowCoordinator: crate::HMUI::FlowCoordinator, marker = UnityObject {
         fields {
             pub _ambienceAudioClip: __il::Gc<crate::UnityEngine::AudioClip>,
             pub _songPackMasksModel: __il::Gc<crate::GlobalNamespace::SongPackMasksModel>,

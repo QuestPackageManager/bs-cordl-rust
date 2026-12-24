@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+DatagramTransport")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "DatagramTransport", feature = "Org+BouncyCastle+Crypto+Tls+DatagramTransport")]
-    interface DatagramTransport {
+    interface DatagramTransport, contract = DatagramTransport_Methods {
         implements {
             crate::Org::BouncyCastle::Crypto::Tls::TlsCloseable,
         }

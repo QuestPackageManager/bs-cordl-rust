@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+KdTree+ITypeMath_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder.KdTree", "ITypeMath`1", feature = "UnityEngine+ProBuilder+KdTree+ITypeMath_1")]
-    interface ITypeMath_1<T> {
+    interface ITypeMath_1<T>, contract = ITypeMath_1_Methods {
         methods {
             virtual(7) fn Add(a: T, b: T) -> T;
             virtual(6) fn AreEqual_Il2CppArray_Il2CppArray1(a: __il::Gc<__il::Il2CppArray<T>>, b: __il::Gc<__il::Il2CppArray<T>>) -> bool = "AreEqual";

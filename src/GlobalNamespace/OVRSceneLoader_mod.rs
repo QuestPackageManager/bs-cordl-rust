@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSceneLoader")]
 cordl_type! {
     #[il2cpp("", "OVRSceneLoader", feature = "OVRSceneLoader")]
-    class OVRSceneLoader: crate::UnityEngine::MonoBehaviour {
+    class OVRSceneLoader: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub sceneCheckIntervalSeconds: f32,
             pub logCloseTime: f32,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+IPrefabInstantiator")]
 cordl_type! {
     #[il2cpp("Zenject", "IPrefabInstantiator", feature = "Zenject+IPrefabInstantiator")]
-    interface IPrefabInstantiator {
+    interface IPrefabInstantiator, contract = IPrefabInstantiator_Methods {
         methods {
             virtual(4) fn GetPrefab() -> __il::Gc<crate::UnityEngine::Object>;
             virtual(3) fn Instantiate(context: __il::Gc<crate::Zenject::InjectContext>, args: __il::Gc<crate::System::Collections::Generic::List_1<crate::Zenject::TypeValuePair>>, injectAction: __il::ByRefMut<__il::Gc<crate::System::Action>>) -> __il::Gc<crate::UnityEngine::GameObject>;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapObjectManager")]
 cordl_type! {
     #[il2cpp("", "BeatmapObjectManager", feature = "BeatmapObjectManager")]
-    class BeatmapObjectManager: __il::Il2CppObject {
+    class BeatmapObjectManager: __il::Il2CppObject, contract = BeatmapObjectManager_Methods {
         implements {
             crate::GlobalNamespace::IBeatmapObjectSpawner,
             crate::GlobalNamespace::INoteControllerNoteDidDissolveEvent,
@@ -42,9 +42,9 @@ cordl_type! {
             inst fn AddSpawnedNoteController(noteController: __il::Gc<crate::GlobalNamespace::NoteController>, noteSpawnData: crate::GlobalNamespace::NoteSpawnData);
             inst fn AddSpawnedObstacleController(obstacleController: __il::Gc<crate::GlobalNamespace::ObstacleController>, obstacleSpawnData: crate::GlobalNamespace::ObstacleSpawnData);
             inst fn AddSpawnedSliderController(sliderController: __il::Gc<crate::GlobalNamespace::SliderController>, sliderSpawnData: crate::GlobalNamespace::SliderSpawnData);
-            virtual(19) fn DespawnInternal_NoteController0(noteController: __il::Gc<crate::GlobalNamespace::NoteController>) = "DespawnInternal";
-            virtual(20) fn DespawnInternal_ObstacleController1(obstacleController: __il::Gc<crate::GlobalNamespace::ObstacleController>) = "DespawnInternal";
-            virtual(21) fn DespawnInternal_SliderController2(sliderNoteController: __il::Gc<crate::GlobalNamespace::SliderController>) = "DespawnInternal";
+            abstract(19) fn DespawnInternal_NoteController0(noteController: __il::Gc<crate::GlobalNamespace::NoteController>) = "DespawnInternal";
+            abstract(20) fn DespawnInternal_ObstacleController1(obstacleController: __il::Gc<crate::GlobalNamespace::ObstacleController>) = "DespawnInternal";
+            abstract(21) fn DespawnInternal_SliderController2(sliderNoteController: __il::Gc<crate::GlobalNamespace::SliderController>) = "DespawnInternal";
             inst fn Despawn_NoteController0(noteController: __il::Gc<crate::GlobalNamespace::NoteController>) = "Despawn";
             inst fn Despawn_ObstacleController1(obstacleController: __il::Gc<crate::GlobalNamespace::ObstacleController>) = "Despawn";
             inst fn Despawn_SliderController2(sliderNoteController: __il::Gc<crate::GlobalNamespace::SliderController>) = "Despawn";
@@ -65,9 +65,9 @@ cordl_type! {
             inst fn INoteControllerNoteWasCutEvent_HandleNoteControllerNoteWasCut(noteController: __il::Gc<crate::GlobalNamespace::NoteController>, noteCutInfo: __il::ByRef<crate::GlobalNamespace::NoteCutInfo>) = "INoteControllerNoteWasCutEvent.HandleNoteControllerNoteWasCut";
             ctor fn New();
             inst fn PauseAllBeatmapObjects(pause: bool);
-            virtual(17) fn ProcessNoteData(noteData: __il::Gc<crate::GlobalNamespace::NoteData>, noteSpawnData: __il::ByRef<crate::GlobalNamespace::NoteSpawnData>, forceIsFirstNoteBehaviour: bool);
-            virtual(16) fn ProcessObstacleData(obstacleData: __il::Gc<crate::GlobalNamespace::ObstacleData>, obstacleSpawnData: __il::ByRef<crate::GlobalNamespace::ObstacleSpawnData>);
-            virtual(18) fn ProcessSliderData(sliderData: __il::Gc<crate::GlobalNamespace::SliderData>, sliderSpawnData: __il::ByRef<crate::GlobalNamespace::SliderSpawnData>);
+            abstract(17) fn ProcessNoteData(noteData: __il::Gc<crate::GlobalNamespace::NoteData>, noteSpawnData: __il::ByRef<crate::GlobalNamespace::NoteSpawnData>, forceIsFirstNoteBehaviour: bool);
+            abstract(16) fn ProcessObstacleData(obstacleData: __il::Gc<crate::GlobalNamespace::ObstacleData>, obstacleSpawnData: __il::ByRef<crate::GlobalNamespace::ObstacleSpawnData>);
+            abstract(18) fn ProcessSliderData(sliderData: __il::Gc<crate::GlobalNamespace::SliderData>, sliderSpawnData: __il::ByRef<crate::GlobalNamespace::SliderSpawnData>);
             inst fn RemoveNoteControllerEventCallbacks(noteController: __il::Gc<crate::GlobalNamespace::NoteController>);
             inst fn RemoveObstacleEventCallbacks(obstacleController: __il::Gc<crate::GlobalNamespace::ObstacleController>);
             inst fn RemoveSliderNoteControllerEventCallbacks(sliderNoteController: __il::Gc<crate::GlobalNamespace::SliderController>);
@@ -91,7 +91,7 @@ cordl_type! {
             inst fn add_sliderWasAddedEvent(value: __il::Gc<crate::System::Action_2<__il::Gc<crate::GlobalNamespace::SliderData>, crate::GlobalNamespace::SliderSpawnData>>);
             inst fn add_sliderWasDespawnedEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::SliderController>>>);
             inst fn add_sliderWasSpawnedEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::SliderController>>>);
-            virtual(15) fn get_activeObstacleControllers() -> __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::ObstacleController>>>;
+            abstract(15) fn get_activeObstacleControllers() -> __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::ObstacleController>>>;
             inst fn get_spawnHidden() -> bool;
             inst fn remove_didHideAllBeatmapObjectsEvent(value: __il::Gc<crate::System::Action_1<bool>>);
             inst fn remove_noteDidStartDissolvingEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::NoteControllerBase>>>);

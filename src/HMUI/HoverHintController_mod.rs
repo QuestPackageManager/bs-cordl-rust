@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+HoverHintController")]
 cordl_type! {
     #[il2cpp("HMUI", "HoverHintController", feature = "HMUI+HoverHintController")]
-    class HoverHintController: crate::UnityEngine::MonoBehaviour {
+    class HoverHintController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _hoverHintPanel: __il::Gc<crate::HMUI::HoverHintPanel>,
             pub _isHiding: bool,

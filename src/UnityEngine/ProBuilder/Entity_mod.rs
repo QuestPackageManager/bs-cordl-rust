@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+Entity")]
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "Entity", feature = "UnityEngine+ProBuilder+Entity")]
-    class Entity: crate::UnityEngine::MonoBehaviour {
+    class Entity: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_EntityType: crate::UnityEngine::ProBuilder::EntityType,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StandardLevelGameplayManager")]
 cordl_type! {
     #[il2cpp("", "StandardLevelGameplayManager", feature = "StandardLevelGameplayManager")]
-    class StandardLevelGameplayManager: crate::UnityEngine::MonoBehaviour {
+    class StandardLevelGameplayManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::ILevelEndActions,
             crate::GlobalNamespace::ILevelStartController,

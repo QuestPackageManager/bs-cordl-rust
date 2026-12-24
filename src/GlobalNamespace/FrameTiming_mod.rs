@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FrameTiming")]
 cordl_type! {
     #[il2cpp("", "FrameTiming", feature = "FrameTiming")]
-    class FrameTiming: crate::UnityEngine::MonoBehaviour {
+    class FrameTiming: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub lastRefreshFrame: i32,
             pub playerLoopRecorder: crate::Unity::Profiling::ProfilerRecorder,

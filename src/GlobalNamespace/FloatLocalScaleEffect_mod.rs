@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FloatLocalScaleEffect")]
 cordl_type! {
     #[il2cpp("", "FloatLocalScaleEffect", feature = "FloatLocalScaleEffect")]
-    class FloatLocalScaleEffect: crate::GlobalNamespace::FloatFxGroupEffectTarget {
+    class FloatLocalScaleEffect: crate::GlobalNamespace::FloatFxGroupEffectTarget, marker = UnityObject {
         fields {
             pub _transforms: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Transform>>>,
             pub _valueBounds: crate::UnityEngine::Vector2,

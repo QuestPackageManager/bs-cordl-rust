@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapObjectsInstaller")]
 cordl_type! {
     #[il2cpp("", "BeatmapObjectsInstaller", feature = "BeatmapObjectsInstaller")]
-    class BeatmapObjectsInstaller: crate::Zenject::MonoInstaller {
+    class BeatmapObjectsInstaller: crate::Zenject::MonoInstaller, marker = UnityObject {
         fields {
             pub _normalBasicNotePrefab: __il::Gc<crate::GlobalNamespace::GameNoteController>,
             pub _proModeNotePrefab: __il::Gc<crate::GlobalNamespace::GameNoteController>,

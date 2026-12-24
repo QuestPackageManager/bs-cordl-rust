@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+UI+DebugUIHandlerBitField")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UI", "DebugUIHandlerBitField", feature = "UnityEngine+Rendering+UI+DebugUIHandlerBitField")]
-    class DebugUIHandlerBitField: crate::UnityEngine::Rendering::UI::DebugUIHandlerWidget {
+    class DebugUIHandlerBitField: crate::UnityEngine::Rendering::UI::DebugUIHandlerWidget, marker = UnityObject {
         fields {
             pub nameLabel: __il::Gc<crate::UnityEngine::UI::Text>,
             pub valueToggle: __il::Gc<crate::UnityEngine::Rendering::UI::UIFoldout>,

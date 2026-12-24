@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameplayModifiersPanelController")]
 cordl_type! {
     #[il2cpp("", "GameplayModifiersPanelController", feature = "GameplayModifiersPanelController")]
-    class GameplayModifiersPanelController: crate::UnityEngine::MonoBehaviour {
+    class GameplayModifiersPanelController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IRefreshable,
         }

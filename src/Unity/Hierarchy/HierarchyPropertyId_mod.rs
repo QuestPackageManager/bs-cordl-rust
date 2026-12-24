@@ -16,7 +16,7 @@ cordl_type! {
             virtual(3) fn ToString() -> __il::Gc<__il::Il2CppString>;
             inst fn _ctor() = ".ctor";
             inst fn get_Id() -> i32;
-            static fn get_Null() -> __il::ByRefMut<crate::Unity::Hierarchy::HierarchyPropertyId>;
+            static fn get_Null() -> crate::Unity::Hierarchy::HierarchyPropertyId as __il::ByRefMut<crate::Unity::Hierarchy::HierarchyPropertyId>;
             static fn op_Equality(lhs: __il::ByRef<crate::Unity::Hierarchy::HierarchyPropertyId>, rhs: __il::ByRef<crate::Unity::Hierarchy::HierarchyPropertyId>) -> bool;
         }
     }

@@ -4,12 +4,12 @@ cordl_type! {
     #[il2cpp("System.Data", "ExpressionParser", feature = "System+Data+ExpressionParser")]
     class ExpressionParser: __il::Il2CppObject {
         fields {
-            pub _escape: u16,
-            pub _decimalSeparator: u16,
-            pub _listSeparator: u16,
-            pub _exponentL: u16,
-            pub _exponentU: u16,
-            pub _text: __il::Gc<__il::Il2CppArray<char>>,
+            pub _escape: __il::Il2CppChar,
+            pub _decimalSeparator: __il::Il2CppChar,
+            pub _listSeparator: __il::Il2CppChar,
+            pub _exponentL: __il::Il2CppChar,
+            pub _exponentU: __il::Il2CppChar,
+            pub _text: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub _pos: i32,
             pub _start: i32,
             pub _token: crate::System::Data::Tokens,
@@ -29,10 +29,10 @@ cordl_type! {
         methods {
             inst fn BuildExpression(pri: i32);
             inst fn CheckToken(token: crate::System::Data::Tokens);
-            inst fn IsAlpha(ch: char) -> bool;
-            inst fn IsAlphaNumeric(ch: char) -> bool;
-            inst fn IsDigit(ch: char) -> bool;
-            inst fn IsWhiteSpace(ch: char) -> bool;
+            inst fn IsAlpha(ch: __il::Il2CppChar) -> bool;
+            inst fn IsAlphaNumeric(ch: __il::Il2CppChar) -> bool;
+            inst fn IsDigit(ch: __il::Il2CppChar) -> bool;
+            inst fn IsWhiteSpace(ch: __il::Il2CppChar) -> bool;
             inst fn LoadExpression(data: __il::Gc<__il::Il2CppString>);
             ctor fn New(table: __il::Gc<crate::System::Data::DataTable>);
             inst fn NodePeek() -> __il::Gc<crate::System::Data::ExpressionNode>;
@@ -44,10 +44,10 @@ cordl_type! {
             inst fn ScanBinaryConstant();
             inst fn ScanDate();
             inst fn ScanName_0() = "ScanName";
-            inst fn ScanName__cordl_char__cordl_char_Il2CppString1(chEnd: char, esc: char, charsToEscape: __il::Gc<__il::Il2CppString>) = "ScanName";
+            inst fn ScanName_Il2CppChar_Il2CppChar_Il2CppString1(chEnd: __il::Il2CppChar, esc: __il::Il2CppChar, charsToEscape: __il::Gc<__il::Il2CppString>) = "ScanName";
             inst fn ScanNumeric();
             inst fn ScanReserved();
-            inst fn ScanString(escape: char);
+            inst fn ScanString(escape: __il::Il2CppChar);
             inst fn ScanToken(token: crate::System::Data::Tokens);
             inst fn ScanWhite();
             inst fn StartScan();

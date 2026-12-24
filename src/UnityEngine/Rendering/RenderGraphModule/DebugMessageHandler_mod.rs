@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+RenderGraphModule+DebugMessageHandler")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule", "DebugMessageHandler", feature = "UnityEngine+Rendering+RenderGraphModule+DebugMessageHandler")]
-    class DebugMessageHandler: crate::UnityEngine::ScriptableObject {
+    class DebugMessageHandler: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub m_UserCallback: __il::Gc<crate::System::Action_2<crate::UnityEngine::Rendering::RenderGraphModule::DebugMessageHandler_MessageType, __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::DebugMessageHandler_IPayload>>>,
         }
@@ -70,7 +70,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+RenderGraphModule+DebugMessageHandler+IPayload")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule", "DebugMessageHandler/IPayload", feature = "UnityEngine+Rendering+RenderGraphModule+DebugMessageHandler+IPayload")]
-    class DebugMessageHandler_IPayload: __il::Il2CppObject {
+    class DebugMessageHandler_IPayload: __il::Il2CppObject, contract = DebugMessageHandler_IPayload_Methods {
         fields {
             pub version: i32,
         }

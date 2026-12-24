@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnvironmentOverrideSettingsPanelController")]
 cordl_type! {
     #[il2cpp("", "EnvironmentOverrideSettingsPanelController", feature = "EnvironmentOverrideSettingsPanelController")]
-    class EnvironmentOverrideSettingsPanelController: crate::UnityEngine::MonoBehaviour {
+    class EnvironmentOverrideSettingsPanelController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IRefreshable,
         }

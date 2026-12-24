@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AppInit")]
 cordl_type! {
     #[il2cpp("", "AppInit", feature = "AppInit")]
-    class AppInit: crate::Zenject::MonoInstaller {
+    class AppInit: crate::Zenject::MonoInstaller, contract = AppInit_Methods, marker = UnityObject {
         fields {
             pub _cameraGO: __il::Gc<crate::UnityEngine::GameObject>,
             pub _asyncSceneContext: __il::Gc<crate::BGLib::AppFlow::Initialization::AsyncSceneContext>,
@@ -14,11 +14,11 @@ cordl_type! {
             inst fn InitializeAsync(container: __il::Gc<crate::Zenject::DiContainer>) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             ctor fn New();
             inst fn OnDestroy();
-            virtual(9) fn PreInitializeAsync(container: __il::Gc<crate::Zenject::DiContainer>) -> __il::Gc<crate::System::Threading::Tasks::Task>;
+            abstract(9) fn PreInitializeAsync(container: __il::Gc<crate::Zenject::DiContainer>) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             static fn Quit(exitCode: i32);
-            virtual(10) fn RepeatableSetupAsync() -> __il::Gc<crate::System::Threading::Tasks::Task>;
+            abstract(10) fn RepeatableSetupAsync() -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn StartGameAsync() -> __il::Gc<crate::System::Threading::Tasks::Task>;
-            virtual(11) fn TransitionToNextSceneAsync() -> __il::Gc<crate::System::Threading::Tasks::Task>;
+            abstract(11) fn TransitionToNextSceneAsync() -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn _InitializeAsync_b__10_0() -> bool = "<InitializeAsync>b__10_0";
             inst fn _ctor() = ".ctor";
             inst fn get_asyncSceneContext() -> __il::Gc<crate::BGLib::AppFlow::Initialization::AsyncSceneContext>;

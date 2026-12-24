@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MenuNeonLightsGenerator")]
 cordl_type! {
     #[il2cpp("", "MenuNeonLightsGenerator", feature = "MenuNeonLightsGenerator")]
-    class MenuNeonLightsGenerator: crate::UnityEngine::MonoBehaviour {
+    class MenuNeonLightsGenerator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _generate: bool,
             pub _radius: f32,

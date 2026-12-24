@@ -195,7 +195,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+ApiLayers+IPlatformSupport")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR", "ApiLayers/IPlatformSupport", feature = "UnityEngine+XR+OpenXR+ApiLayers+IPlatformSupport")]
-    interface ApiLayers_IPlatformSupport {
+    interface ApiLayers_IPlatformSupport, contract = ApiLayers_IPlatformSupport_Methods {
         implements {
             crate::UnityEngine::XR::OpenXR::ApiLayers_ISupport,
         }
@@ -210,7 +210,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+ApiLayers+ISupport")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR", "ApiLayers/ISupport", feature = "UnityEngine+XR+OpenXR+ApiLayers+ISupport")]
-    interface ApiLayers_ISupport {
+    interface ApiLayers_ISupport, contract = ApiLayers_ISupport_Methods {
         methods {
             virtual(0) fn Setup(hookGetInstanceProcAddr: crate::System::IntPtr);
             virtual(1) fn Teardown(xrInstance: u64);
@@ -220,7 +220,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+ApiLayers+LogSupport")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR", "ApiLayers/LogSupport", feature = "UnityEngine+XR+OpenXR+ApiLayers+LogSupport")]
-    class ApiLayers_LogSupport: __il::Il2CppObject {
+    class ApiLayers_LogSupport: __il::Il2CppObject, contract = ApiLayers_LogSupport_Methods {
         implements {
             crate::UnityEngine::XR::OpenXR::ApiLayers_ISupport,
         }
@@ -229,7 +229,7 @@ cordl_type! {
         }
         consts {
             k_LogsDir: &'static str = "Logs~";
-            k_NewLineChar: char = '\n';
+            k_NewLineChar: __il::Il2CppChar = __il::Il2CppChar('\n' as u16);
             k_TextExportType: &'static str = "text";
         }
         methods {
@@ -238,11 +238,11 @@ cordl_type! {
             inst fn ProcessLog();
             inst fn ProcessLogFile(filePath: __il::Gc<__il::Il2CppString>, maxLines: i32);
             virtual(8) fn Setup(hookGetInstanceProcAddr: crate::System::IntPtr);
-            virtual(10) fn SetupLog();
+            abstract(10) fn SetupLog();
             virtual(9) fn Teardown(xrInstance: u64);
             inst fn _ctor() = ".ctor";
-            virtual(6) fn get_LogFileName() -> __il::Gc<__il::Il2CppString>;
-            virtual(7) fn get_LogPrefix() -> __il::Gc<__il::Il2CppString>;
+            abstract(6) fn get_LogFileName() -> __il::Gc<__il::Il2CppString>;
+            abstract(7) fn get_LogPrefix() -> __il::Gc<__il::Il2CppString>;
         }
     }
 }

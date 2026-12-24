@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+BuildingBlocks+ControllerButtonsMapper")]
 cordl_type! {
     #[il2cpp("Meta.XR.BuildingBlocks", "ControllerButtonsMapper", feature = "Meta+XR+BuildingBlocks+ControllerButtonsMapper")]
-    class ControllerButtonsMapper: crate::UnityEngine::MonoBehaviour {
+    class ControllerButtonsMapper: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _buttonClickActions: __il::Gc<crate::System::Collections::Generic::List_1<crate::Meta::XR::BuildingBlocks::ControllerButtonsMapper_ButtonClickAction>>,
         }

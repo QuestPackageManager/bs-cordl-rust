@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Serialization+XmlSerializationWriter")]
 cordl_type! {
     #[il2cpp("System.Xml.Serialization", "XmlSerializationWriter", feature = "System+Xml+Serialization+XmlSerializationWriter")]
-    class XmlSerializationWriter: crate::System::Xml::Serialization::XmlSerializationGeneratedCode {
+    class XmlSerializationWriter: crate::System::Xml::Serialization::XmlSerializationGeneratedCode, contract = XmlSerializationWriter_Methods {
         fields {
             pub idGenerator: __il::Gc<crate::System::Runtime::Serialization::ObjectIDGenerator>,
             pub qnameCount: i32,
@@ -28,7 +28,7 @@ cordl_type! {
             inst fn GetId(o: __il::Gc<__il::Il2CppObject>, addToReferencesList: bool) -> __il::Gc<__il::Il2CppString>;
             inst fn GetNamespacePrefix(ns: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             inst fn GetQualifiedName(name: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
-            virtual(4) fn InitCallbacks();
+            abstract(4) fn InitCallbacks();
             inst fn Initialize(writer: __il::Gc<crate::System::Xml::XmlWriter>, nss: __il::Gc<crate::System::Xml::Serialization::XmlSerializerNamespaces>);
             inst fn IsPrimitiveArray(td: __il::Gc<crate::System::Xml::Serialization::TypeData>) -> bool;
             ctor fn New();

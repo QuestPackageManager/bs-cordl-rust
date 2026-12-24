@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+AppFlow+Initialization+FeatureAsyncInstaller")]
 cordl_type! {
     #[il2cpp("BGLib.AppFlow.Initialization", "FeatureAsyncInstaller", feature = "BGLib+AppFlow+Initialization+FeatureAsyncInstaller")]
-    class FeatureAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::Zenject::ScriptableObjectInstaller>> {
+    class FeatureAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::Zenject::ScriptableObjectInstaller>>, marker = UnityObject {
         consts {
             kFeatureAsyncInstallerLabel: &'static str = "FeatureInstaller";
         }

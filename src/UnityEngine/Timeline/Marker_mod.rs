@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+Marker")]
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "Marker", feature = "UnityEngine+Timeline+Marker")]
-    class Marker: crate::UnityEngine::ScriptableObject {
+    class Marker: crate::UnityEngine::ScriptableObject, contract = Marker_Methods, marker = UnityObject {
         implements {
             crate::UnityEngine::Timeline::IMarker,
         }

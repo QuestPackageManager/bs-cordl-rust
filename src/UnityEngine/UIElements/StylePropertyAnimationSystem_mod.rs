@@ -196,18 +196,18 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+StylePropertyAnimationSystem+Values")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "StylePropertyAnimationSystem/Values", feature = "UnityEngine+UIElements+StylePropertyAnimationSystem+Values")]
-    class StylePropertyAnimationSystem_Values: __il::Il2CppObject {
+    class StylePropertyAnimationSystem_Values: __il::Il2CppObject, contract = StylePropertyAnimationSystem_Values_Methods {
         methods {
-            virtual(4) fn CancelAllAnimations_0() = "CancelAllAnimations";
-            virtual(5) fn CancelAllAnimations_VisualElement1(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>) = "CancelAllAnimations";
-            virtual(6) fn CancelAnimation(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, id: crate::UnityEngine::UIElements::StyleSheets::StylePropertyId);
-            virtual(8) fn GetAllAnimations(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, outPropertyIds: __il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::UIElements::StyleSheets::StylePropertyId>>);
+            abstract(4) fn CancelAllAnimations_0() = "CancelAllAnimations";
+            abstract(5) fn CancelAllAnimations_VisualElement1(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>) = "CancelAllAnimations";
+            abstract(6) fn CancelAnimation(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, id: crate::UnityEngine::UIElements::StyleSheets::StylePropertyId);
+            abstract(8) fn GetAllAnimations(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, outPropertyIds: __il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::UIElements::StyleSheets::StylePropertyId>>);
             ctor fn New();
-            virtual(9) fn Update(currentTime: f64);
-            virtual(7) fn UpdateAnimation(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, id: crate::UnityEngine::UIElements::StyleSheets::StylePropertyId);
-            virtual(11) fn UpdateComputedStyle_0() = "UpdateComputedStyle";
-            virtual(12) fn UpdateComputedStyle_i32_1(i: i32) = "UpdateComputedStyle";
-            virtual(10) fn UpdateValues();
+            abstract(9) fn Update(currentTime: f64);
+            abstract(7) fn UpdateAnimation(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, id: crate::UnityEngine::UIElements::StyleSheets::StylePropertyId);
+            abstract(11) fn UpdateComputedStyle_0() = "UpdateComputedStyle";
+            abstract(12) fn UpdateComputedStyle_i32_1(i: i32) = "UpdateComputedStyle";
+            abstract(10) fn UpdateValues();
             inst fn _ctor() = ".ctor";
         }
     }
@@ -306,7 +306,7 @@ cordl_type! {
         __cordl_parent_m_NextFrameEventsState: __il::Gc<crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1_TransitionEventsFrameState<T>>,
         __cordl_parent_running: crate::UnityEngine::UIElements::StylePropertyAnimationSystem_AnimationDataSet_2<crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1_TimingData<T>, crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1_StyleData<T>>,
         __cordl_parent_completed: crate::UnityEngine::UIElements::StylePropertyAnimationSystem_AnimationDataSet_2<crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1_EmptyData<T>, T>,
-    } {
+    }, contract = StylePropertyAnimationSystem_ValuesDiscrete_1_Methods {
         fields {
             pub _SameFunc_k__BackingField: __il::Gc<crate::System::Func_3<T, T, bool>>,
         }
@@ -589,7 +589,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+StylePropertyAnimationSystem+Values_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "StylePropertyAnimationSystem/Values`1", feature = "UnityEngine+UIElements+StylePropertyAnimationSystem+Values_1")]
-    class StylePropertyAnimationSystem_Values_1<T>: crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values {
+    class StylePropertyAnimationSystem_Values_1<T>: crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values, contract = StylePropertyAnimationSystem_Values_1_Methods {
         fields {
             pub m_CurrentTime: f64,
             pub m_CurrentFrameEventsState: __il::Gc<crate::UnityEngine::UIElements::StylePropertyAnimationSystem_Values_1_TransitionEventsFrameState<T>>,
@@ -633,7 +633,7 @@ cordl_type! {
             inst fn UpdateAnimation(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, id: crate::UnityEngine::UIElements::StyleSheets::StylePropertyId);
             inst fn UpdateProgress(currentTime: f64);
             inst fn _ctor() = ".ctor";
-            virtual(13) fn get_SameFunc() -> __il::Gc<crate::System::Func_3<T, T, bool>>;
+            abstract(13) fn get_SameFunc() -> __il::Gc<crate::System::Func_3<T, T, bool>>;
             inst fn get_isEmpty() -> bool;
         }
     }

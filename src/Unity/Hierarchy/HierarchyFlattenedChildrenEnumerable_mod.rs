@@ -33,7 +33,7 @@ cordl_type! {
             inst fn MoveNext() -> bool;
             inst fn ThrowIfVersionChanged();
             inst fn _ctor(enumerable: crate::Unity::Hierarchy::HierarchyFlattenedChildrenEnumerable) = ".ctor";
-            inst fn get_Current() -> __il::ByRefMut<crate::Unity::Hierarchy::HierarchyFlattenedNode>;
+            inst fn get_Current() -> crate::Unity::Hierarchy::HierarchyFlattenedNode as __il::ByRefMut<crate::Unity::Hierarchy::HierarchyFlattenedNode>;
         }
     }
 }

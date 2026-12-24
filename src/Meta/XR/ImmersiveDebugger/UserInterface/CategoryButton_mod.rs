@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+CategoryButton")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface", "CategoryButton", feature = "Meta+XR+ImmersiveDebugger+UserInterface+CategoryButton")]
-    class CategoryButton: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Toggle {
+    class CategoryButton: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Toggle, marker = UnityObject {
         fields {
             pub _category: crate::Meta::XR::ImmersiveDebugger::Manager::Category,
             pub _counter: i32,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ParticleSystemEventController")]
 cordl_type! {
     #[il2cpp("", "ParticleSystemEventController", feature = "ParticleSystemEventController")]
-    class ParticleSystemEventController: crate::UnityEngine::MonoBehaviour {
+    class ParticleSystemEventController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _particleSystem: __il::Gc<crate::UnityEngine::ParticleSystem>,
             pub _particleSystemFullDuration: f32,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+AccessControl+AccessRule")]
 cordl_type! {
     #[il2cpp("System.Security.AccessControl", "AccessRule", feature = "System+Security+AccessControl+AccessRule")]
-    class AccessRule: crate::System::Security::AccessControl::AuthorizationRule {
+    class AccessRule: crate::System::Security::AccessControl::AuthorizationRule, contract = AccessRule_Methods {
         fields {
             pub _cordl_type: crate::System::Security::AccessControl::AccessControlType,
         }

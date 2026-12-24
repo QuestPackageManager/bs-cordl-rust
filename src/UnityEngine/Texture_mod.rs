@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Texture")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Texture", feature = "UnityEngine+Texture")]
-    class Texture: crate::UnityEngine::Object {
+    class Texture: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             inst fn CreateNativeArrayLengthOverflowException() -> __il::Gc<crate::UnityEngine::UnityException>;
             inst fn CreateNonReadableException(t: __il::Gc<crate::UnityEngine::Texture>) -> __il::Gc<crate::UnityEngine::UnityException>;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ServerPasswordEntryViewController")]
 cordl_type! {
     #[il2cpp("", "ServerPasswordEntryViewController", feature = "ServerPasswordEntryViewController")]
-    class ServerPasswordEntryViewController: crate::HMUI::ViewController {
+    class ServerPasswordEntryViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _passwordInput: __il::Gc<crate::HMUI::InputFieldView>,
             pub _uiKeyboard: __il::Gc<crate::HMUI::UIKeyboard>,

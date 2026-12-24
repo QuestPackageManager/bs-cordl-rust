@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Newtonsoft+Json+Linq+JToken")]
 cordl_type! {
     #[il2cpp("Newtonsoft.Json.Linq", "JToken", feature = "Newtonsoft+Json+Linq+JToken")]
-    class JToken: __il::Il2CppObject {
+    class JToken: __il::Il2CppObject, contract = JToken_Methods {
         implements {
             crate::Newtonsoft::Json::IJsonLineInfo,
             crate::Newtonsoft::Json::Linq::IJEnumerable_1<__il::Gc<crate::Newtonsoft::Json::Linq::JToken>>,
@@ -35,19 +35,19 @@ cordl_type! {
             inst fn BeforeSelf() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::Newtonsoft::Json::Linq::JToken>>>;
             virtual(22) fn Children_0() -> crate::Newtonsoft::Json::Linq::JEnumerable_1<__il::Gc<crate::Newtonsoft::Json::Linq::JToken>> = "Children";
             inst fn Children_1<T>() -> crate::Newtonsoft::Json::Linq::JEnumerable_1<T> = "Children";
-            virtual(13) fn CloneToken(settings: __il::Gc<crate::Newtonsoft::Json::Linq::JsonCloneSettings>) -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken>;
+            abstract(13) fn CloneToken(settings: __il::Gc<crate::Newtonsoft::Json::Linq::JsonCloneSettings>) -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken>;
             inst fn CopyAnnotations(target: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>, source: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>);
             inst fn CreateReader() -> __il::Gc<crate::Newtonsoft::Json::JsonReader>;
             inst fn DeepClone_0() -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken> = "DeepClone";
             inst fn DeepClone_JsonCloneSettings1(settings: __il::Gc<crate::Newtonsoft::Json::Linq::JsonCloneSettings>) -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken> = "DeepClone";
-            virtual(14) fn DeepEquals_JToken0(node: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> bool = "DeepEquals";
+            abstract(14) fn DeepEquals_JToken0(node: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> bool = "DeepEquals";
             static fn DeepEquals_JToken1(t1: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>, t2: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> bool = "DeepEquals";
             static fn EnsureValue(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> __il::Gc<crate::Newtonsoft::Json::Linq::JValue>;
             static fn FromObjectInternal(o: __il::Gc<__il::Il2CppObject>, jsonSerializer: __il::Gc<crate::Newtonsoft::Json::JsonSerializer>) -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken>;
             static fn FromObject_Il2CppObject0(o: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken> = "FromObject";
             static fn FromObject_JsonSerializer1(o: __il::Gc<__il::Il2CppObject>, jsonSerializer: __il::Gc<crate::Newtonsoft::Json::JsonSerializer>) -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken> = "FromObject";
             inst fn GetAncestors(_cordl_self: bool) -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::Newtonsoft::Json::Linq::JToken>>>;
-            virtual(25) fn GetDeepHashCode() -> i32;
+            abstract(25) fn GetDeepHashCode() -> i32;
             virtual(26) fn GetMetaObject(parameter: __il::Gc<crate::System::Linq::Expressions::Expression>) -> __il::Gc<crate::System::Dynamic::DynamicMetaObject>;
             static fn GetType(token: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> __il::Gc<__il::Il2CppString>;
             static fn LoadAsync_CancellationToken0(reader: __il::Gc<crate::Newtonsoft::Json::JsonReader>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<__il::Gc<crate::Newtonsoft::Json::Linq::JToken>>> = "LoadAsync";
@@ -92,13 +92,13 @@ cordl_type! {
             static fn ValidateToken(o: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>, validTypes: __il::Gc<__il::Il2CppArray<crate::Newtonsoft::Json::Linq::JTokenType>>, nullable: bool) -> bool;
             virtual(19) fn Value<T>(key: __il::Gc<__il::Il2CppObject>) -> T;
             virtual(23) fn Values<T>() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<T>>;
-            virtual(24) fn WriteTo(writer: __il::Gc<crate::Newtonsoft::Json::JsonWriter>, converters: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Newtonsoft::Json::JsonConverter>>>);
+            abstract(24) fn WriteTo(writer: __il::Gc<crate::Newtonsoft::Json::JsonWriter>, converters: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Newtonsoft::Json::JsonConverter>>>);
             virtual(12) fn WriteToAsync_CancellationToken_Il2CppArray0(writer: __il::Gc<crate::Newtonsoft::Json::JsonWriter>, cancellationToken: crate::System::Threading::CancellationToken, converters: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Newtonsoft::Json::JsonConverter>>>) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteToAsync";
             inst fn WriteToAsync_Il2CppArray1(writer: __il::Gc<crate::Newtonsoft::Json::JsonWriter>, converters: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Newtonsoft::Json::JsonConverter>>>) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteToAsync";
             inst fn _ctor() = ".ctor";
             static fn get_EqualityComparer() -> __il::Gc<crate::Newtonsoft::Json::Linq::JTokenEqualityComparer>;
             virtual(20) fn get_First() -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken>;
-            virtual(16) fn get_HasValues() -> bool;
+            abstract(16) fn get_HasValues() -> bool;
             virtual(17) fn get_Item(key: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken>;
             virtual(21) fn get_Last() -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken>;
             inst fn get_Next() -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken>;
@@ -106,12 +106,12 @@ cordl_type! {
             inst fn get_Path() -> __il::Gc<__il::Il2CppString>;
             inst fn get_Previous() -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken>;
             inst fn get_Root() -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken>;
-            virtual(15) fn get_Type() -> crate::Newtonsoft::Json::Linq::JTokenType;
+            abstract(15) fn get_Type() -> crate::Newtonsoft::Json::Linq::JTokenType;
             static fn op_Explicit_JToken0(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> bool = "op_Explicit";
             static fn op_Explicit_JToken1(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> crate::System::DateTimeOffset = "op_Explicit";
             static fn op_Explicit_JToken10(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> i16 = "op_Explicit";
             static fn op_Explicit_JToken11(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> u16 = "op_Explicit";
-            static fn op_Explicit_JToken12(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> char = "op_Explicit";
+            static fn op_Explicit_JToken12(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> __il::Il2CppChar = "op_Explicit";
             static fn op_Explicit_JToken13(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> u8 = "op_Explicit";
             static fn op_Explicit_JToken14(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> i8 = "op_Explicit";
             static fn op_Explicit_JToken15(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> crate::System::Nullable_1<i32> = "op_Explicit";
@@ -142,7 +142,7 @@ cordl_type! {
             static fn op_Explicit_JToken5(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> crate::System::Nullable_1<crate::System::DateTimeOffset> = "op_Explicit";
             static fn op_Explicit_JToken6(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> crate::System::Nullable_1<crate::System::Decimal> = "op_Explicit";
             static fn op_Explicit_JToken7(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> crate::System::Nullable_1<f64> = "op_Explicit";
-            static fn op_Explicit_JToken8(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> crate::System::Nullable_1<char> = "op_Explicit";
+            static fn op_Explicit_JToken8(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> crate::System::Nullable_1<__il::Il2CppChar> = "op_Explicit";
             static fn op_Explicit_JToken9(value: __il::Gc<crate::Newtonsoft::Json::Linq::JToken>) -> i32 = "op_Explicit";
             static fn op_Implicit_DateTime16(value: crate::System::DateTime) -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken> = "op_Implicit";
             static fn op_Implicit_DateTimeOffset1(value: crate::System::DateTimeOffset) -> __il::Gc<crate::Newtonsoft::Json::Linq::JToken> = "op_Implicit";

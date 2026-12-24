@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+StaticMemoryPoolBaseBase_1")]
 cordl_type! {
     #[il2cpp("Zenject", "StaticMemoryPoolBaseBase`1", feature = "Zenject+StaticMemoryPoolBaseBase_1")]
-    class StaticMemoryPoolBaseBase_1<TValue>: __il::Il2CppObject {
+    class StaticMemoryPoolBaseBase_1<TValue>: __il::Il2CppObject, contract = StaticMemoryPoolBaseBase_1_Methods {
         implements {
             crate::System::IDisposable,
             crate::Zenject::IDespawnableMemoryPool_1<TValue>,
@@ -14,7 +14,7 @@ cordl_type! {
             pub _activeCount: i32,
         }
         methods {
-            virtual(15) fn Alloc() -> TValue;
+            abstract(15) fn Alloc() -> TValue;
             inst fn Clear();
             inst fn ClearActiveCount();
             inst fn Despawn(element: TValue);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionNodeVisualController")]
 cordl_type! {
     #[il2cpp("", "MissionNodeVisualController", feature = "MissionNodeVisualController")]
-    class MissionNodeVisualController: crate::UnityEngine::MonoBehaviour {
+    class MissionNodeVisualController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _missionToggle: __il::Gc<crate::GlobalNamespace::MissionToggle>,
             pub _missionNode: __il::Gc<crate::GlobalNamespace::MissionNode>,

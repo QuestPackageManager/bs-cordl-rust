@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+OnScreen+OnScreenButton")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.OnScreen", "OnScreenButton", feature = "UnityEngine+InputSystem+OnScreen+OnScreenButton")]
-    class OnScreenButton: crate::UnityEngine::InputSystem::OnScreen::OnScreenControl {
+    class OnScreenButton: crate::UnityEngine::InputSystem::OnScreen::OnScreenControl, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerDownHandler,

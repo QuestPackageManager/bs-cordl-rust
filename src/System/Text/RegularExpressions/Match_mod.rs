@@ -17,9 +17,9 @@ cordl_type! {
         methods {
             virtual(7) fn AddMatch(cap: i32, start: i32, len: i32);
             virtual(8) fn BalanceMatch(cap: i32);
-            virtual(6) fn GroupToStringImpl(groupnum: i32) -> crate::System::ReadOnlySpan_1<char>;
+            virtual(6) fn GroupToStringImpl(groupnum: i32) -> crate::System::ReadOnlySpan_1<__il::Il2CppChar>;
             virtual(10) fn IsMatched(cap: i32) -> bool;
-            inst fn LastGroupToStringImpl() -> crate::System::ReadOnlySpan_1<char>;
+            inst fn LastGroupToStringImpl() -> crate::System::ReadOnlySpan_1<__il::Il2CppChar>;
             virtual(11) fn MatchIndex(cap: i32) -> i32;
             virtual(12) fn MatchLength(cap: i32) -> i32;
             ctor fn New_1();

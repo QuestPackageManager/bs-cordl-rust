@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Mesh")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Mesh", feature = "UnityEngine+Mesh")]
-    class Mesh: crate::UnityEngine::Object {
+    class Mesh: crate::UnityEngine::Object, marker = UnityObject {
         types {
             #[cfg(feature = "UnityEngine+Mesh+LodSelectionCurve")]
             pub LodSelectionCurve = crate::UnityEngine::Mesh_LodSelectionCurve;

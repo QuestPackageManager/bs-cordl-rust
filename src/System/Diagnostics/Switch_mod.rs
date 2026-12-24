@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Diagnostics+Switch")]
 cordl_type! {
     #[il2cpp("System.Diagnostics", "Switch", feature = "System+Diagnostics+Switch")]
-    class Switch: __il::Il2CppObject {
+    class Switch: __il::Il2CppObject, contract = Switch_Methods {
         fields {
             pub switchSettings: __il::Gc<__il::Il2CppObject>,
             pub description: __il::Gc<__il::Il2CppString>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelScenesTransitionSetupData")]
 cordl_type! {
     #[il2cpp("", "LevelScenesTransitionSetupData", feature = "LevelScenesTransitionSetupData")]
-    class LevelScenesTransitionSetupData: crate::GlobalNamespace::ScenesTransitionSetupData {
+    class LevelScenesTransitionSetupData: crate::GlobalNamespace::ScenesTransitionSetupData, contract = LevelScenesTransitionSetupData_Methods {
         fields {
             pub _telemetryModel: __il::Gc<crate::Analytics::Model::TelemetryModel>,
             pub _gameplayCoreSceneSetupData_k__BackingField: __il::Gc<crate::GlobalNamespace::GameplayCoreSceneSetupData>,

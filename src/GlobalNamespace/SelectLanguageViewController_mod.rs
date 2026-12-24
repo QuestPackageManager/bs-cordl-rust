@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SelectLanguageViewController")]
 cordl_type! {
     #[il2cpp("", "SelectLanguageViewController", feature = "SelectLanguageViewController")]
-    class SelectLanguageViewController: crate::GlobalNamespace::CompletableViewController {
+    class SelectLanguageViewController: crate::GlobalNamespace::CompletableViewController, marker = UnityObject {
         fields {
             pub _continueButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _languageSettingsController: __il::Gc<crate::GlobalNamespace::LanguageSettingsController>,

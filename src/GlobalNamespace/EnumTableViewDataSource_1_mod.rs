@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnumTableViewDataSource_1")]
 cordl_type! {
     #[il2cpp("", "EnumTableViewDataSource`1", feature = "EnumTableViewDataSource_1")]
-    class EnumTableViewDataSource_1<T>: crate::UnityEngine::MonoBehaviour {
+    class EnumTableViewDataSource_1<T>: crate::UnityEngine::MonoBehaviour, contract = EnumTableViewDataSource_1_Methods, marker = UnityObject {
         implements {
             crate::HMUI::TableView_IDataSource,
         }
@@ -19,7 +19,7 @@ cordl_type! {
             inst fn CellSize(idx: i32) -> f32;
             inst fn GetIdForValue(value: T) -> i32;
             inst fn GetLabelForId(id: i32) -> __il::Gc<__il::Il2CppString>;
-            virtual(7) fn GetLabelForValue(value: T) -> __il::Gc<__il::Il2CppString>;
+            abstract(7) fn GetLabelForValue(value: T) -> __il::Gc<__il::Il2CppString>;
             inst fn GetValueForId(id: i32) -> T;
             ctor fn New();
             inst fn NumberOfCells() -> i32;

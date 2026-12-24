@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Linq+XObject")]
 cordl_type! {
     #[il2cpp("System.Xml.Linq", "XObject", feature = "System+Xml+Linq+XObject")]
-    class XObject: __il::Il2CppObject {
+    class XObject: __il::Il2CppObject, contract = XObject_Methods {
         implements {
             crate::System::Xml::IXmlLineInfo,
         }
@@ -27,7 +27,7 @@ cordl_type! {
             inst fn _ctor() = ".ctor";
             inst fn get_BaseUri() -> __il::Gc<__il::Il2CppString>;
             inst fn get_HasBaseUri() -> bool;
-            virtual(7) fn get_NodeType() -> crate::System::Xml::XmlNodeType;
+            abstract(7) fn get_NodeType() -> crate::System::Xml::XmlNodeType;
             inst fn get_Parent() -> __il::Gc<crate::System::Xml::Linq::XElement>;
         }
     }

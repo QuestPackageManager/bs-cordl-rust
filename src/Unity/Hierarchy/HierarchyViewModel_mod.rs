@@ -70,7 +70,7 @@ cordl_type! {
             inst fn get_Count() -> i32;
             inst fn get_FlattenedNodes() -> crate::Unity::Hierarchy::ReadOnlyNativeVector_1<crate::Unity::Hierarchy::HierarchyFlattenedNode>;
             inst fn get_IsCreated() -> bool;
-            inst fn get_Item(index: i32) -> __il::ByRefMut<crate::Unity::Hierarchy::HierarchyNode>;
+            inst fn get_Item(index: i32) -> crate::Unity::Hierarchy::HierarchyNode as __il::ByRefMut<crate::Unity::Hierarchy::HierarchyNode>;
             inst fn get_Query() -> __il::Gc<crate::Unity::Hierarchy::HierarchySearchQueryDescriptor>;
             static fn get_Query_Injected(_unity_self: crate::System::IntPtr) -> __il::Gc<crate::Unity::Hierarchy::HierarchySearchQueryDescriptor>;
             inst fn get_UpdateNeeded() -> bool;
@@ -102,7 +102,7 @@ cordl_type! {
         methods {
             inst fn MoveNext() -> bool;
             inst fn _ctor(hierarchyViewModel: __il::Gc<crate::Unity::Hierarchy::HierarchyViewModel>) = ".ctor";
-            inst fn get_Current() -> __il::ByRefMut<crate::Unity::Hierarchy::HierarchyNode>;
+            inst fn get_Current() -> crate::Unity::Hierarchy::HierarchyNode as __il::ByRefMut<crate::Unity::Hierarchy::HierarchyNode>;
         }
     }
 }

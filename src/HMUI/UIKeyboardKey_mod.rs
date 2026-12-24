@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+UIKeyboardKey")]
 cordl_type! {
     #[il2cpp("HMUI", "UIKeyboardKey", feature = "HMUI+UIKeyboardKey")]
-    class UIKeyboardKey: crate::UnityEngine::MonoBehaviour {
+    class UIKeyboardKey: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _keyCode: crate::UnityEngine::KeyCode,
             pub _text: __il::Gc<crate::TMPro::TextMeshProUGUI>,

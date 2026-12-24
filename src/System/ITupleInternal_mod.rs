@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+ITupleInternal")]
 cordl_type! {
     #[il2cpp("System", "ITupleInternal", feature = "System+ITupleInternal")]
-    interface ITupleInternal {
+    interface ITupleInternal, contract = ITupleInternal_Methods {
         implements {
             crate::System::Runtime::CompilerServices::ITuple,
         }

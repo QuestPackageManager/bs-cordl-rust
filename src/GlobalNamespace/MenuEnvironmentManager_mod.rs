@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MenuEnvironmentManager")]
 cordl_type! {
     #[il2cpp("", "MenuEnvironmentManager", feature = "MenuEnvironmentManager")]
-    class MenuEnvironmentManager: crate::UnityEngine::MonoBehaviour {
+    class MenuEnvironmentManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _data: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::MenuEnvironmentManager_MenuEnvironmentObjects>>>,
             pub _prevMenuEnvironmentType: crate::GlobalNamespace::MenuEnvironmentManager_MenuEnvironmentType,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+ControlPlayableAsset")]
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "ControlPlayableAsset", feature = "UnityEngine+Timeline+ControlPlayableAsset")]
-    class ControlPlayableAsset: crate::UnityEngine::Playables::PlayableAsset {
+    class ControlPlayableAsset: crate::UnityEngine::Playables::PlayableAsset, marker = UnityObject {
         implements {
             crate::UnityEngine::Timeline::IPropertyPreview,
             crate::UnityEngine::Timeline::ITimelineClipAsset,

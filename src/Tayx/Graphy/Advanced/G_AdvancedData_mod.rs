@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tayx+Graphy+Advanced+G_AdvancedData")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy.Advanced", "G_AdvancedData", feature = "Tayx+Graphy+Advanced+G_AdvancedData")]
-    class G_AdvancedData: crate::UnityEngine::MonoBehaviour {
+    class G_AdvancedData: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::Tayx::Graphy::UI::IModifiableState,
             crate::Tayx::Graphy::UI::IMovable,

@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "CastInstruction/CastInstructionNoT", feature = "System+Linq+Expressions+Interpreter+CastInstruction+CastInstructionNoT")]
-    class CastInstruction_CastInstructionNoT: crate::System::Linq::Expressions::Interpreter::CastInstruction {
+    class CastInstruction_CastInstructionNoT: crate::System::Linq::Expressions::Interpreter::CastInstruction, contract = CastInstruction_CastInstructionNoT_Methods {
         fields {
             pub _t: __il::Gc<crate::System::Type>,
         }
@@ -15,7 +15,7 @@ cordl_type! {
             pub Value = crate::System::Linq::Expressions::Interpreter::CastInstruction_CastInstructionNoT_Value;
         }
         methods {
-            virtual(11) fn ConvertNull(frame: __il::Gc<crate::System::Linq::Expressions::Interpreter::InterpretedFrame>);
+            abstract(11) fn ConvertNull(frame: __il::Gc<crate::System::Linq::Expressions::Interpreter::InterpretedFrame>);
             static fn Create(t: __il::Gc<crate::System::Type>) -> __il::Gc<crate::System::Linq::Expressions::Interpreter::CastInstruction>;
             ctor fn New(t: __il::Gc<crate::System::Type>);
             virtual(8) fn Run(frame: __il::Gc<crate::System::Linq::Expressions::Interpreter::InterpretedFrame>) -> i32;

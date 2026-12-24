@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+DropdownMenuItem")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "DropdownMenuItem", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+DropdownMenuItem")]
-    class DropdownMenuItem: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ButtonWithLabel {
+    class DropdownMenuItem: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ButtonWithLabel, marker = UnityObject {
         fields {
             pub _dropdown: __il::Gc<crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Dropdown>,
         }

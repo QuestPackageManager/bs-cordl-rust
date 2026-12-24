@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AvatarSystemSelectionFlowCoordinator")]
 cordl_type! {
     #[il2cpp("", "AvatarSystemSelectionFlowCoordinator", feature = "AvatarSystemSelectionFlowCoordinator")]
-    class AvatarSystemSelectionFlowCoordinator: crate::HMUI::FlowCoordinator {
+    class AvatarSystemSelectionFlowCoordinator: crate::HMUI::FlowCoordinator, marker = UnityObject {
         fields {
             pub _selectAvatarSystemViewController: __il::Gc<crate::GlobalNamespace::SelectAvatarSystemViewController>,
             pub _avatarSystemCollection: __il::Gc<crate::BeatSaber::AvatarCore::AvatarSystemCollection>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BaseRuntimePanel")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BaseRuntimePanel", feature = "UnityEngine+UIElements+BaseRuntimePanel")]
-    class BaseRuntimePanel: crate::UnityEngine::UIElements::Panel {
+    class BaseRuntimePanel: crate::UnityEngine::UIElements::Panel, contract = BaseRuntimePanel_Methods {
         fields {
             pub m_SelectableGameObject: __il::Gc<crate::UnityEngine::GameObject>,
             pub m_RuntimePanelCreationIndex: i32,

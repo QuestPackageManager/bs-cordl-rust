@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TMPro+TMP_Settings")]
 cordl_type! {
     #[il2cpp("TMPro", "TMP_Settings", feature = "TMPro+TMP_Settings")]
-    class TMP_Settings: crate::UnityEngine::ScriptableObject {
+    class TMP_Settings: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub assetVersion: __il::Gc<__il::Il2CppString>,
             pub m_TextWrappingMode: crate::TMPro::TextWrappingModes,

@@ -24,7 +24,7 @@ cordl_type! {
         __cordl_parent_m_CachedInspectorElement: __il::Gc<crate::UnityEngine::UIElements::VisualElement>,
         __cordl_parent__UnityEngine_UIElements_IEditableElement_editingStarted_k__BackingField: __il::Gc<crate::System::Action>,
         __cordl_parent__UnityEngine_UIElements_IEditableElement_editingEnded_k__BackingField: __il::Gc<crate::System::Action>,
-    } {
+    }, contract = BaseSlider_1_Methods {
         implements {
             crate::UnityEngine::UIElements::IValueField_1<TValueType>,
         }
@@ -62,7 +62,7 @@ cordl_type! {
             inst fn ClampValue();
             virtual(175) fn ComputeValueAndDirectionFromClick(sliderLength: f32, dragElementLength: f32, dragElementPos: f32, dragElementLastPos: f32);
             inst fn ComputeValueAndDirectionFromDrag(sliderLength: f32, dragElementLength: f32, dragElementPos: f32);
-            virtual(174) fn ComputeValueFromKey(sliderKey: crate::UnityEngine::UIElements::BaseSlider_1_SliderKey<TValueType>, isShift: bool);
+            abstract(174) fn ComputeValueFromKey(sliderKey: crate::UnityEngine::UIElements::BaseSlider_1_SliderKey<TValueType>, isShift: bool);
             virtual(12) fn ExecuteDefaultAction(evt: __il::Gc<crate::UnityEngine::UIElements::EventBase>);
             inst fn GetClampedValue(newValue: TValueType) -> TValueType;
             static fn GetClosestPowerOfTen(positiveNumber: f32) -> f32;
@@ -77,7 +77,7 @@ cordl_type! {
             inst fn OnTextFieldFocusOut(evt: __il::Gc<crate::UnityEngine::UIElements::FocusOutEvent>);
             inst fn OnTextFieldValueChange(evt: __il::Gc<crate::UnityEngine::UIElements::ChangeEvent_1<__il::Gc<__il::Il2CppString>>>);
             virtual(135) fn OnViewDataReady();
-            virtual(173) fn ParseStringToValue(previousValue: __il::Gc<__il::Il2CppString>, newValue: __il::Gc<__il::Il2CppString>) -> TValueType;
+            abstract(173) fn ParseStringToValue(previousValue: __il::Gc<__il::Il2CppString>, newValue: __il::Gc<__il::Il2CppString>) -> TValueType;
             virtual(156) fn RegisterEditingCallbacks();
             static fn RoundToMultipleOf(value: f32, roundingValue: f32) -> f32;
             inst fn SameValues(a: f32, b: f32, epsilon: f32) -> bool;
@@ -86,9 +86,9 @@ cordl_type! {
             inst fn SetSliderValueFromDrag();
             virtual(159) fn SetValueWithoutNotify(newValue: TValueType);
             inst fn SliderLerpDirectionalUnclamped(a: TValueType, b: TValueType, positionInterpolant: f32) -> TValueType;
-            virtual(170) fn SliderLerpUnclamped(a: TValueType, b: TValueType, interpolant: f32) -> TValueType;
-            virtual(171) fn SliderNormalizeValue(currentValue: TValueType, lowerValue: TValueType, higherValue: TValueType) -> f32;
-            virtual(172) fn SliderRange() -> TValueType;
+            abstract(170) fn SliderLerpUnclamped(a: TValueType, b: TValueType, interpolant: f32) -> TValueType;
+            abstract(171) fn SliderNormalizeValue(currentValue: TValueType, lowerValue: TValueType, higherValue: TValueType) -> f32;
+            abstract(172) fn SliderRange() -> TValueType;
             inst fn UnityEngine_UIElements_IValueField_TValueType__StartDragging() = "UnityEngine.UIElements.IValueField<TValueType>.StartDragging";
             inst fn UnityEngine_UIElements_IValueField_TValueType__StopDragging() = "UnityEngine.UIElements.IValueField<TValueType>.StopDragging";
             virtual(157) fn UnregisterEditingCallbacks();

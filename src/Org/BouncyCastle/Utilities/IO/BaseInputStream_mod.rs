@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Utilities+IO+BaseInputStream")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Utilities.IO", "BaseInputStream", feature = "Org+BouncyCastle+Utilities+IO+BaseInputStream")]
-    class BaseInputStream: crate::System::IO::Stream {
+    class BaseInputStream: crate::System::IO::Stream, contract = BaseInputStream_Methods {
         fields {
             pub closed: bool,
         }

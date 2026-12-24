@@ -39,7 +39,7 @@ cordl_type! {
             inst fn ToString_Il2CppString_IFormatProvider2(format: __il::Gc<__il::Il2CppString>, formatProvider: __il::Gc<crate::System::IFormatProvider>) -> __il::Gc<__il::Il2CppString> = "ToString";
             inst fn ToUniversalTime() -> crate::System::DateTimeOffset;
             inst fn ToUnixTimeSeconds() -> i64;
-            inst fn TryFormat(destination: crate::System::Span_1<char>, charsWritten: __il::ByRefMut<i32>, format: crate::System::ReadOnlySpan_1<char>, formatProvider: __il::Gc<crate::System::IFormatProvider>) -> bool;
+            inst fn TryFormat(destination: crate::System::Span_1<__il::Il2CppChar>, charsWritten: __il::ByRefMut<i32>, format: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, formatProvider: __il::Gc<crate::System::IFormatProvider>) -> bool;
             static fn TryParse(input: __il::Gc<__il::Il2CppString>, formatProvider: __il::Gc<crate::System::IFormatProvider>, styles: crate::System::Globalization::DateTimeStyles, result: __il::ByRefMut<crate::System::DateTimeOffset>) -> bool;
             static fn TryParseExact_Il2CppArray1(input: __il::Gc<__il::Il2CppString>, formats: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>, formatProvider: __il::Gc<crate::System::IFormatProvider>, styles: crate::System::Globalization::DateTimeStyles, result: __il::ByRefMut<crate::System::DateTimeOffset>) -> bool = "TryParseExact";
             static fn TryParseExact_Il2CppString0(input: __il::Gc<__il::Il2CppString>, format: __il::Gc<__il::Il2CppString>, formatProvider: __il::Gc<crate::System::IFormatProvider>, styles: crate::System::Globalization::DateTimeStyles, result: __il::ByRefMut<crate::System::DateTimeOffset>) -> bool = "TryParseExact";

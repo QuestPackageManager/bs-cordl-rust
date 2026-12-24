@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tayx+Graphy+Fps+G_FpsMonitor")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy.Fps", "G_FpsMonitor", feature = "Tayx+Graphy+Fps+G_FpsMonitor")]
-    class G_FpsMonitor: crate::UnityEngine::MonoBehaviour {
+    class G_FpsMonitor: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_fpsSamples: __il::Gc<__il::Il2CppArray<i16>>,
             pub m_fpsSamplesSorted: __il::Gc<__il::Il2CppArray<i16>>,

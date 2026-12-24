@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionLevelRestartController")]
 cordl_type! {
     #[il2cpp("", "MissionLevelRestartController", feature = "MissionLevelRestartController")]
-    class MissionLevelRestartController: crate::UnityEngine::MonoBehaviour {
+    class MissionLevelRestartController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::ILevelRestartController,
         }

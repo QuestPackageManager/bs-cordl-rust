@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IBeatSaberConnectedPlayer")]
 cordl_type! {
     #[il2cpp("", "IBeatSaberConnectedPlayer", feature = "IBeatSaberConnectedPlayer")]
-    interface IBeatSaberConnectedPlayer {
+    interface IBeatSaberConnectedPlayer, contract = IBeatSaberConnectedPlayer_Methods {
         implements {
             crate::GlobalNamespace::IConnectedPlayer,
         }

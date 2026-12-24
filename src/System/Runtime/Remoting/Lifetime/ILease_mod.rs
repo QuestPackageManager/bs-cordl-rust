@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+Remoting+Lifetime+ILease")]
 cordl_type! {
     #[il2cpp("System.Runtime.Remoting.Lifetime", "ILease", feature = "System+Runtime+Remoting+Lifetime+ILease")]
-    interface ILease {
+    interface ILease, contract = ILease_Methods {
         methods {
             virtual(3) fn Renew(renewalTime: crate::System::TimeSpan) -> crate::System::TimeSpan;
             virtual(0) fn get_CurrentLeaseTime() -> crate::System::TimeSpan;

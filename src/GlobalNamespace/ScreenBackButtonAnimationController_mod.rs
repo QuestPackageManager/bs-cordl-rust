@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ScreenBackButtonAnimationController")]
 cordl_type! {
     #[il2cpp("", "ScreenBackButtonAnimationController", feature = "ScreenBackButtonAnimationController")]
-    class ScreenBackButtonAnimationController: crate::UnityEngine::MonoBehaviour {
+    class ScreenBackButtonAnimationController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _animator: __il::Gc<crate::UnityEngine::Animator>,
             pub _animationHashes: __il::Gc<crate::System::Collections::Generic::Dictionary_2<crate::GlobalNamespace::ScreenBackButtonAnimationController_AnimationType, i32>>,

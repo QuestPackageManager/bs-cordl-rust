@@ -59,7 +59,7 @@ cordl_type! {
             inst fn EndExecute();
             inst fn FlushLogs();
             inst fn GetBufferResourceCount() -> i32;
-            inst fn GetBufferResourceDesc(handle: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::ResourceHandle>, noThrowOnInvalidDesc: bool) -> __il::ByRefMut<crate::UnityEngine::Rendering::RenderGraphModule::BufferDesc>;
+            inst fn GetBufferResourceDesc(handle: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::ResourceHandle>, noThrowOnInvalidDesc: bool) -> crate::UnityEngine::Rendering::RenderGraphModule::BufferDesc as __il::ByRefMut<crate::UnityEngine::Rendering::RenderGraphModule::BufferDesc>;
             inst fn GetBufferResource_ByRef0(handle: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::ResourceHandle>) -> __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::BufferResource> = "GetBufferResource";
             inst fn GetBufferResource_i32_1(index: i32) -> __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::BufferResource> = "GetBufferResource";
             inst fn GetBuffer_ByRef0(handle: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::BufferHandle>) -> __il::Gc<crate::UnityEngine::GraphicsBuffer> = "GetBuffer";
@@ -78,7 +78,7 @@ cordl_type! {
             inst fn GetResourceLowLevel(res: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::ResourceHandle>) -> __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::IRenderGraphResource>;
             inst fn GetSharedResourceCount(_cordl_type: crate::UnityEngine::Rendering::RenderGraphModule::RenderGraphResourceType) -> i32;
             inst fn GetTextureResourceCount() -> i32;
-            inst fn GetTextureResourceDesc(handle: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::ResourceHandle>, noThrowOnInvalidDesc: bool) -> __il::ByRefMut<crate::UnityEngine::Rendering::RenderGraphModule::TextureDesc>;
+            inst fn GetTextureResourceDesc(handle: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::ResourceHandle>, noThrowOnInvalidDesc: bool) -> crate::UnityEngine::Rendering::RenderGraphModule::TextureDesc as __il::ByRefMut<crate::UnityEngine::Rendering::RenderGraphModule::TextureDesc>;
             inst fn GetTextureResource_ByRef0(handle: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::ResourceHandle>) -> __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::TextureResource> = "GetTextureResource";
             inst fn GetTextureResource_i32_1(index: i32) -> __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::TextureResource> = "GetTextureResource";
             inst fn GetTexture_ByRef0(handle: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::TextureHandle>) -> __il::Gc<crate::UnityEngine::Rendering::RTHandle> = "GetTexture";

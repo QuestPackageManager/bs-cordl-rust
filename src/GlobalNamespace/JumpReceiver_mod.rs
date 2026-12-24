@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_JumpReceiver")]
 cordl_type! {
     #[il2cpp("", "JumpReceiver", feature = "JumpReceiver")]
-    class JumpReceiver: crate::UnityEngine::MonoBehaviour {
+    class JumpReceiver: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::Playables::INotificationReceiver,
         }

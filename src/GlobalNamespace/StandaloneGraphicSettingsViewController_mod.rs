@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StandaloneGraphicSettingsViewController")]
 cordl_type! {
     #[il2cpp("", "StandaloneGraphicSettingsViewController", feature = "StandaloneGraphicSettingsViewController")]
-    class StandaloneGraphicSettingsViewController: crate::GlobalNamespace::GraphicSettingsViewController {
+    class StandaloneGraphicSettingsViewController: crate::GlobalNamespace::GraphicSettingsViewController, marker = UnityObject {
         fields {
             pub _antiAliasingLevel: __il::Gc<crate::GlobalNamespace::NamedIntListSettingsController>,
             pub _vrRenderingScale: __il::Gc<crate::GlobalNamespace::FormattedFloatListSettingsController>,

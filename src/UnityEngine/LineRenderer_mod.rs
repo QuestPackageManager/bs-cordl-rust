@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+LineRenderer")]
 cordl_type! {
     #[il2cpp("UnityEngine", "LineRenderer", feature = "UnityEngine+LineRenderer")]
-    class LineRenderer: crate::UnityEngine::Renderer {
+    class LineRenderer: crate::UnityEngine::Renderer, marker = UnityObject {
         methods {
             ctor fn New();
             inst fn SetPosition(index: i32, position: crate::UnityEngine::Vector3);

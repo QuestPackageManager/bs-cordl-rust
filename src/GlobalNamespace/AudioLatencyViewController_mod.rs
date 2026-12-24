@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AudioLatencyViewController")]
 cordl_type! {
     #[il2cpp("", "AudioLatencyViewController", feature = "AudioLatencyViewController")]
-    class AudioLatencyViewController: crate::HMUI::ViewController {
+    class AudioLatencyViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _setupCanvasGroup: __il::Gc<crate::UnityEngine::CanvasGroup>,
             pub _volumeSettingsList: __il::Gc<crate::GlobalNamespace::FormattedFloatListSettingsController>,

@@ -25,7 +25,7 @@ cordl_type! {
             static fn GetFormatFlagUseSpaceInMonthNames(monthNames: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>, genitveMonthNames: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>, abbrevMonthNames: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>, genetiveAbbrevMonthNames: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>) -> crate::System::Globalization::FORMATFLAGS;
             ctor fn New();
             inst fn ScanDateWord(pattern: __il::Gc<__il::Il2CppString>);
-            static fn ScanRepeatChar(pattern: __il::Gc<__il::Il2CppString>, ch: char, index: i32, count: __il::ByRefMut<i32>) -> i32;
+            static fn ScanRepeatChar(pattern: __il::Gc<__il::Il2CppString>, ch: __il::Il2CppChar, index: i32, count: __il::ByRefMut<i32>) -> i32;
             static fn SkipWhiteSpacesAndNonLetter(pattern: __il::Gc<__il::Il2CppString>, currentIndex: i32) -> i32;
             inst fn _ctor() = ".ctor";
             static fn get_KnownWords() -> __il::Gc<crate::System::Collections::Generic::Dictionary_2<__il::Gc<__il::Il2CppString>, __il::Gc<__il::Il2CppString>>>;

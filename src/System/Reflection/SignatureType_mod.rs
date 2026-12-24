@@ -2,9 +2,9 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Reflection+SignatureType")]
 cordl_type! {
     #[il2cpp("System.Reflection", "SignatureType", feature = "System+Reflection+SignatureType")]
-    class SignatureType: crate::System::Type {
+    class SignatureType: crate::System::Type, contract = SignatureType_Methods {
         methods {
-            virtual(47) fn GetArrayRank() -> i32;
+            abstract(47) fn GetArrayRank() -> i32;
             inst fn GetAttributeFlagsImpl() -> crate::System::Reflection::TypeAttributes;
             inst fn GetConstructorImpl(bindingAttr: crate::System::Reflection::BindingFlags, binder: __il::Gc<crate::System::Reflection::Binder>, callConvention: crate::System::Reflection::CallingConventions, types: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Type>>>, modifiers: __il::Gc<__il::Il2CppArray<crate::System::Reflection::ParameterModifier>>) -> __il::Gc<crate::System::Reflection::ConstructorInfo>;
             inst fn GetConstructors(bindingAttr: crate::System::Reflection::BindingFlags) -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Reflection::ConstructorInfo>>>;
@@ -19,9 +19,9 @@ cordl_type! {
             inst fn GetEvents(bindingAttr: crate::System::Reflection::BindingFlags) -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Reflection::EventInfo>>>;
             inst fn GetField(name: __il::Gc<__il::Il2CppString>, bindingAttr: crate::System::Reflection::BindingFlags) -> __il::Gc<crate::System::Reflection::FieldInfo>;
             inst fn GetFields(bindingAttr: crate::System::Reflection::BindingFlags) -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Reflection::FieldInfo>>>;
-            virtual(50) fn GetGenericArguments() -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Type>>>;
+            abstract(50) fn GetGenericArguments() -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Type>>>;
             inst fn GetGenericParameterConstraints() -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Type>>>;
-            virtual(48) fn GetGenericTypeDefinition() -> __il::Gc<crate::System::Type>;
+            abstract(48) fn GetGenericTypeDefinition() -> __il::Gc<crate::System::Type>;
             inst fn GetInterface(name: __il::Gc<__il::Il2CppString>, ignoreCase: bool) -> __il::Gc<crate::System::Type>;
             inst fn GetInterfaceMap(interfaceType: __il::Gc<crate::System::Type>) -> crate::System::Reflection::InterfaceMapping;
             inst fn GetInterfaces() -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Type>>>;
@@ -34,11 +34,11 @@ cordl_type! {
             inst fn GetProperties(bindingAttr: crate::System::Reflection::BindingFlags) -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Reflection::PropertyInfo>>>;
             inst fn GetPropertyImpl(name: __il::Gc<__il::Il2CppString>, bindingAttr: crate::System::Reflection::BindingFlags, binder: __il::Gc<crate::System::Reflection::Binder>, returnType: __il::Gc<crate::System::Type>, types: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Type>>>, modifiers: __il::Gc<__il::Il2CppArray<crate::System::Reflection::ParameterModifier>>) -> __il::Gc<crate::System::Reflection::PropertyInfo>;
             inst fn GetTypeCodeImpl() -> crate::System::TypeCode;
-            virtual(45) fn HasElementTypeImpl() -> bool;
+            abstract(45) fn HasElementTypeImpl() -> bool;
             inst fn InvokeMember(name: __il::Gc<__il::Il2CppString>, invokeAttr: crate::System::Reflection::BindingFlags, binder: __il::Gc<crate::System::Reflection::Binder>, target: __il::Gc<__il::Il2CppObject>, args: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppObject>>>, modifiers: __il::Gc<__il::Il2CppArray<crate::System::Reflection::ParameterModifier>>, culture: __il::Gc<crate::System::Globalization::CultureInfo>, namedParameters: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>) -> __il::Gc<__il::Il2CppObject>;
-            virtual(32) fn IsArrayImpl() -> bool;
+            abstract(32) fn IsArrayImpl() -> bool;
             inst fn IsAssignableFrom(c: __il::Gc<crate::System::Type>) -> bool;
-            virtual(34) fn IsByRefImpl() -> bool;
+            abstract(34) fn IsByRefImpl() -> bool;
             inst fn IsCOMObjectImpl() -> bool;
             inst fn IsContextfulImpl() -> bool;
             inst fn IsDefined(attributeType: __il::Gc<crate::System::Type>, inherit: bool) -> bool;
@@ -46,7 +46,7 @@ cordl_type! {
             inst fn IsEquivalentTo(other: __il::Gc<crate::System::Type>) -> bool;
             inst fn IsInstanceOfType(o: __il::Gc<__il::Il2CppObject>) -> bool;
             inst fn IsMarshalByRefImpl() -> bool;
-            virtual(36) fn IsPointerImpl() -> bool;
+            abstract(36) fn IsPointerImpl() -> bool;
             inst fn IsPrimitiveImpl() -> bool;
             inst fn IsSubclassOf(c: __il::Gc<crate::System::Type>) -> bool;
             inst fn IsValueTypeImpl() -> bool;
@@ -56,35 +56,35 @@ cordl_type! {
             inst fn MakeGenericType(typeArguments: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Type>>>) -> __il::Gc<crate::System::Type>;
             inst fn MakePointerType() -> __il::Gc<crate::System::Type>;
             ctor fn New();
-            virtual(3) fn ToString() -> __il::Gc<__il::Il2CppString>;
+            abstract(3) fn ToString() -> __il::Gc<__il::Il2CppString>;
             inst fn _ctor() = ".ctor";
             inst fn get_Assembly() -> __il::Gc<crate::System::Reflection::Assembly>;
             inst fn get_AssemblyQualifiedName() -> __il::Gc<__il::Il2CppString>;
             inst fn get_BaseType() -> __il::Gc<crate::System::Type>;
-            virtual(20) fn get_ContainsGenericParameters() -> bool;
+            abstract(20) fn get_ContainsGenericParameters() -> bool;
             inst fn get_DeclaringMethod() -> __il::Gc<crate::System::Reflection::MethodBase>;
             inst fn get_DeclaringType() -> __il::Gc<crate::System::Type>;
-            virtual(137) fn get_ElementType() -> __il::Gc<crate::System::Reflection::SignatureType>;
+            abstract(137) fn get_ElementType() -> __il::Gc<crate::System::Reflection::SignatureType>;
             inst fn get_FullName() -> __il::Gc<__il::Il2CppString>;
             inst fn get_GUID() -> crate::System::Guid;
             inst fn get_GenericParameterAttributes() -> crate::System::Reflection::GenericParameterAttributes;
-            virtual(51) fn get_GenericParameterPosition() -> i32;
-            virtual(49) fn get_GenericTypeArguments() -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Type>>>;
-            virtual(37) fn get_IsConstructedGenericType() -> bool;
+            abstract(51) fn get_GenericParameterPosition() -> i32;
+            abstract(49) fn get_GenericTypeArguments() -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Type>>>;
+            abstract(37) fn get_IsConstructedGenericType() -> bool;
             inst fn get_IsEnum() -> bool;
-            virtual(39) fn get_IsGenericMethodParameter() -> bool;
-            virtual(38) fn get_IsGenericParameter() -> bool;
+            abstract(39) fn get_IsGenericMethodParameter() -> bool;
+            abstract(38) fn get_IsGenericParameter() -> bool;
             inst fn get_IsGenericType() -> bool;
-            virtual(41) fn get_IsGenericTypeDefinition() -> bool;
-            virtual(42) fn get_IsSZArray() -> bool;
+            abstract(41) fn get_IsGenericTypeDefinition() -> bool;
+            abstract(42) fn get_IsSZArray() -> bool;
             inst fn get_IsSerializable() -> bool;
             inst fn get_IsSignatureType() -> bool;
-            virtual(43) fn get_IsVariableBoundArray() -> bool;
+            abstract(43) fn get_IsVariableBoundArray() -> bool;
             inst fn get_MemberType() -> crate::System::Reflection::MemberTypes;
             inst fn get_MetadataToken() -> i32;
             inst fn get_Module() -> __il::Gc<crate::System::Reflection::Module>;
-            virtual(8) fn get_Name() -> __il::Gc<__il::Il2CppString>;
-            virtual(24) fn get_Namespace() -> __il::Gc<__il::Il2CppString>;
+            abstract(8) fn get_Name() -> __il::Gc<__il::Il2CppString>;
+            abstract(24) fn get_Namespace() -> __il::Gc<__il::Il2CppString>;
             inst fn get_ReflectedType() -> __il::Gc<crate::System::Type>;
             inst fn get_TypeHandle() -> crate::System::RuntimeTypeHandle;
             inst fn get_UnderlyingSystemType() -> __il::Gc<crate::System::Type>;

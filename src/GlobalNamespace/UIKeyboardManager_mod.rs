@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UIKeyboardManager")]
 cordl_type! {
     #[il2cpp("", "UIKeyboardManager", feature = "UIKeyboardManager")]
-    class UIKeyboardManager: crate::UnityEngine::MonoBehaviour {
+    class UIKeyboardManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _uiKeyboard: __il::Gc<crate::HMUI::UIKeyboard>,
             pub _keyboardModalView: __il::Gc<crate::HMUI::ModalViewBase>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MovementBeatmapEventEffect")]
 cordl_type! {
     #[il2cpp("", "MovementBeatmapEventEffect", feature = "MovementBeatmapEventEffect")]
-    class MovementBeatmapEventEffect: crate::UnityEngine::MonoBehaviour {
+    class MovementBeatmapEventEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _beatmapEventType: crate::GlobalNamespace::BasicBeatmapEventType,
             pub _transitionSpeed: f32,

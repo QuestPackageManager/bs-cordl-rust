@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+EventTrigger")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "EventTrigger", feature = "UnityEngine+EventSystems+EventTrigger")]
-    class EventTrigger: crate::UnityEngine::MonoBehaviour {
+    class EventTrigger: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IBeginDragHandler,
             crate::UnityEngine::EventSystems::ICancelHandler,

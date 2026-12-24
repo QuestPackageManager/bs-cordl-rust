@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+PlayerInput")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "PlayerInput", feature = "UnityEngine+InputSystem+PlayerInput")]
-    class PlayerInput: crate::UnityEngine::MonoBehaviour {
+    class PlayerInput: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_AllMapsHashCode: i32,
             pub m_Actions: __il::Gc<crate::UnityEngine::InputSystem::InputActionAsset>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SliderMeshController")]
 cordl_type! {
     #[il2cpp("", "SliderMeshController", feature = "SliderMeshController")]
-    class SliderMeshController: crate::UnityEngine::MonoBehaviour {
+    class SliderMeshController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _numberOfFixedVertexPathSegments: i32,
             pub _controlPointDistancePerSqrtNotesDistance: f32,

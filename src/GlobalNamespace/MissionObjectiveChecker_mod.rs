@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionObjectiveChecker")]
 cordl_type! {
     #[il2cpp("", "MissionObjectiveChecker", feature = "MissionObjectiveChecker")]
-    class MissionObjectiveChecker: crate::UnityEngine::MonoBehaviour {
+    class MissionObjectiveChecker: crate::UnityEngine::MonoBehaviour, contract = MissionObjectiveChecker_Methods, marker = UnityObject {
         fields {
             pub _missionObjectiveType: __il::Gc<crate::GlobalNamespace::MissionObjectiveTypeSO>,
             pub statusDidChangeEvent: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::MissionObjectiveChecker>>>,
@@ -17,7 +17,7 @@ cordl_type! {
             pub Status = crate::GlobalNamespace::MissionObjectiveChecker_Status;
         }
         methods {
-            virtual(4) fn Init();
+            abstract(4) fn Init();
             ctor fn New();
             inst fn SetCheckedMissionObjective(missionObjective: __il::Gc<crate::GlobalNamespace::MissionObjective>);
             inst fn _ctor() = ".ctor";

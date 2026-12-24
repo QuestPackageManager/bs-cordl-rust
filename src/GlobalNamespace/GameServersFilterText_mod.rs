@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameServersFilterText")]
 cordl_type! {
     #[il2cpp("", "GameServersFilterText", feature = "GameServersFilterText")]
-    class GameServersFilterText: crate::UnityEngine::MonoBehaviour {
+    class GameServersFilterText: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _text: __il::Gc<crate::HMUI::CurvedTextMeshPro>,
             pub _songPackMasksModel: __il::Gc<crate::GlobalNamespace::SongPackMasksModel>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRMRAudioFilter")]
 cordl_type! {
     #[il2cpp("", "OVRMRAudioFilter", feature = "OVRMRAudioFilter")]
-    class OVRMRAudioFilter: crate::UnityEngine::MonoBehaviour {
+    class OVRMRAudioFilter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub running: bool,
             pub composition: __il::Gc<crate::GlobalNamespace::OVRExternalComposition>,

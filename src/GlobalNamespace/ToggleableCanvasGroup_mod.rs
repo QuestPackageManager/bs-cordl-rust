@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ToggleableCanvasGroup")]
 cordl_type! {
     #[il2cpp("", "ToggleableCanvasGroup", feature = "ToggleableCanvasGroup")]
-    class ToggleableCanvasGroup: crate::UnityEngine::MonoBehaviour {
+    class ToggleableCanvasGroup: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _canvasGroup: __il::Gc<crate::UnityEngine::CanvasGroup>,
             pub _toggle: __il::Gc<crate::UnityEngine::UI::Toggle>,

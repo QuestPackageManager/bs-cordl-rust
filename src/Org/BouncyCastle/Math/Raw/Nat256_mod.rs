@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Math+Raw+Nat256")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Math.Raw", "Nat256", feature = "Org+BouncyCastle+Math+Raw+Nat256")]
-    class Nat256: __il::Il2CppObject {
+    class Nat256: __il::Il2CppObject, contract = Nat256_Methods {
         consts {
             M: u64 = 4294967295u64;
         }

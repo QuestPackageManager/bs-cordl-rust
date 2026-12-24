@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ILightWithId")]
 cordl_type! {
     #[il2cpp("", "ILightWithId", feature = "ILightWithId")]
-    interface ILightWithId {
+    interface ILightWithId, contract = ILightWithId_Methods {
         methods {
             virtual(6) fn ColorWasSet(color: crate::UnityEngine::Color);
             virtual(1) fn __SetIsRegistered();

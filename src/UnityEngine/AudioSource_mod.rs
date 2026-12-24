@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+AudioSource")]
 cordl_type! {
     #[il2cpp("UnityEngine", "AudioSource", feature = "UnityEngine+AudioSource")]
-    class AudioSource: crate::UnityEngine::AudioBehaviour {
+    class AudioSource: crate::UnityEngine::AudioBehaviour, marker = UnityObject {
         methods {
             inst fn GetAmbisonicDecoderFloat(index: i32, value: __il::ByRefMut<f32>) -> bool;
             static fn GetAmbisonicDecoderFloat_Injected(_unity_self: crate::System::IntPtr, index: i32, value: __il::ByRefMut<f32>) -> bool;

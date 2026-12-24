@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StretchableObstacle")]
 cordl_type! {
     #[il2cpp("", "StretchableObstacle", feature = "StretchableObstacle")]
-    class StretchableObstacle: crate::UnityEngine::MonoBehaviour {
+    class StretchableObstacle: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _edgeSize: f32,
             pub _coreOffset: crate::UnityEngine::Vector3,

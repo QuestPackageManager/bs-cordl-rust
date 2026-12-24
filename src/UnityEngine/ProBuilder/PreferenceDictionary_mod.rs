@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+PreferenceDictionary")]
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "PreferenceDictionary", feature = "UnityEngine+ProBuilder+PreferenceDictionary")]
-    class PreferenceDictionary: crate::UnityEngine::ScriptableObject {
+    class PreferenceDictionary: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
             crate::UnityEngine::ProBuilder::IHasDefault,

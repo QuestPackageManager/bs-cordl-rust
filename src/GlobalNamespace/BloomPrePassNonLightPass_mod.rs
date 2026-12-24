@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomPrePassNonLightPass")]
 cordl_type! {
     #[il2cpp("", "BloomPrePassNonLightPass", feature = "BloomPrePassNonLightPass")]
-    class BloomPrePassNonLightPass: crate::UnityEngine::MonoBehaviour {
+    class BloomPrePassNonLightPass: crate::UnityEngine::MonoBehaviour, contract = BloomPrePassNonLightPass_Methods, marker = UnityObject {
         fields {
             pub _executionTimeType: crate::GlobalNamespace::BloomPrePassNonLightPass_ExecutionTimeType,
             pub _registeredExecutionTimeType: crate::GlobalNamespace::BloomPrePassNonLightPass_ExecutionTimeType,
@@ -17,7 +17,7 @@ cordl_type! {
             virtual(4) fn OnEnable();
             virtual(6) fn OnValidate();
             inst fn Register();
-            virtual(7) fn Render(cmd: __il::Gc<crate::UnityEngine::Rendering::CommandBuffer>, dest: __il::Gc<crate::UnityEngine::Rendering::RTHandle>, viewMatrix: crate::UnityEngine::Matrix4x4, projectionMatrix: crate::UnityEngine::Matrix4x4);
+            abstract(7) fn Render(cmd: __il::Gc<crate::UnityEngine::Rendering::CommandBuffer>, dest: __il::Gc<crate::UnityEngine::Rendering::RTHandle>, viewMatrix: crate::UnityEngine::Matrix4x4, projectionMatrix: crate::UnityEngine::Matrix4x4);
             inst fn Unregister();
             inst fn _ctor() = ".ctor";
             static fn get_bloomPrePassAfterBlurList() -> __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::BloomPrePassNonLightPass>>>;

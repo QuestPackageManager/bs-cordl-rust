@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BaseBoolField")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BaseBoolField", feature = "UnityEngine+UIElements+BaseBoolField")]
-    class BaseBoolField: crate::UnityEngine::UIElements::BaseField_1<bool> {
+    class BaseBoolField: crate::UnityEngine::UIElements::BaseField_1<bool>, contract = BaseBoolField_Methods {
         fields {
             pub m_Label: __il::Gc<crate::UnityEngine::UIElements::Label>,
             pub m_CheckMark: __il::Gc<crate::UnityEngine::UIElements::VisualElement>,

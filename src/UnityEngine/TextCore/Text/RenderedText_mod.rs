@@ -12,7 +12,7 @@ cordl_type! {
             pub valueStart: i32,
             pub valueLength: i32,
             pub suffix: __il::Gc<__il::Il2CppString>,
-            pub repeat: u16,
+            pub repeat: __il::Il2CppChar,
             pub repeatCount: i32,
         }
         types {
@@ -26,10 +26,10 @@ cordl_type! {
             inst fn Equals_RenderedText0(other: crate::UnityEngine::TextCore::Text::RenderedText) -> bool = "Equals";
             inst fn GetEnumerator() -> crate::UnityEngine::TextCore::Text::RenderedText_Enumerator;
             virtual(2) fn GetHashCode() -> i32;
+            inst fn _ctor_Il2CppChar_i32_Il2CppString3(repeat: __il::Il2CppChar, repeatCount: i32, suffix: __il::Gc<__il::Il2CppString>) = ".ctor";
             inst fn _ctor_Il2CppString0(value: __il::Gc<__il::Il2CppString>) = ".ctor";
             inst fn _ctor_Il2CppString_Il2CppString1(value: __il::Gc<__il::Il2CppString>, suffix: __il::Gc<__il::Il2CppString>) = ".ctor";
             inst fn _ctor_Il2CppString_i32_i32_Il2CppString2(value: __il::Gc<__il::Il2CppString>, start: i32, length: i32, suffix: __il::Gc<__il::Il2CppString>) = ".ctor";
-            inst fn _ctor__cordl_char_i32_Il2CppString3(repeat: char, repeatCount: i32, suffix: __il::Gc<__il::Il2CppString>) = ".ctor";
             inst fn get_CharacterCount() -> i32;
         }
     }
@@ -42,12 +42,12 @@ cordl_type! {
             pub m_Source: crate::UnityEngine::TextCore::Text::RenderedText,
             pub m_Stage: i32,
             pub m_StageIndex: i32,
-            pub m_Current: u16,
+            pub m_Current: __il::Il2CppChar,
         }
         methods {
             inst fn MoveNext() -> bool;
             inst fn _ctor(source: __il::ByRef<crate::UnityEngine::TextCore::Text::RenderedText>) = ".ctor";
-            inst fn get_Current() -> char;
+            inst fn get_Current() -> __il::Il2CppChar;
         }
     }
 }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+IXof")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto", "IXof", feature = "Org+BouncyCastle+Crypto+IXof")]
-    interface IXof {
+    interface IXof, contract = IXof_Methods {
         implements {
             crate::Org::BouncyCastle::Crypto::IDigest,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SliderController")]
 cordl_type! {
     #[il2cpp("", "SliderController", feature = "SliderController")]
-    class SliderController: crate::GlobalNamespace::SliderControllerBase {
+    class SliderController: crate::GlobalNamespace::SliderControllerBase, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IBeatmapObjectController,
         }

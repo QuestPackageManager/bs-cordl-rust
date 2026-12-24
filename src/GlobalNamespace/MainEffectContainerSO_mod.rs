@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MainEffectContainerSO")]
 cordl_type! {
     #[il2cpp("", "MainEffectContainerSO", feature = "MainEffectContainerSO")]
-    class MainEffectContainerSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class MainEffectContainerSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _mainEffect: __il::Gc<crate::GlobalNamespace::MainEffectSO>,
             pub _mainEffectDisabled: __il::Gc<crate::GlobalNamespace::MainEffectSO>,

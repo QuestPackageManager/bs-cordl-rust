@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelFilteringNavigationController")]
 cordl_type! {
     #[il2cpp("", "LevelFilteringNavigationController", feature = "LevelFilteringNavigationController")]
-    class LevelFilteringNavigationController: crate::HMUI::NavigationController {
+    class LevelFilteringNavigationController: crate::HMUI::NavigationController, marker = UnityObject {
         fields {
             pub _emptyFavoritesListInfoPrefab: __il::Gc<crate::UnityEngine::GameObject>,
             pub _emptyCustomSongListInfoPrefab: __il::Gc<crate::UnityEngine::GameObject>,

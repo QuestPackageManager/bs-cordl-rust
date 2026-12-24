@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugUpdater")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DebugUpdater", feature = "UnityEngine+Rendering+DebugUpdater")]
-    class DebugUpdater: crate::UnityEngine::MonoBehaviour {
+    class DebugUpdater: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_Orientation: crate::UnityEngine::ScreenOrientation,
             pub m_RuntimeUiWasVisibleLastFrame: bool,

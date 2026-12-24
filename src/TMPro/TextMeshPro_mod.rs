@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TMPro+TextMeshPro")]
 cordl_type! {
     #[il2cpp("TMPro", "TextMeshPro", feature = "TMPro+TextMeshPro")]
-    class TextMeshPro: crate::TMPro::TMP_Text {
+    class TextMeshPro: crate::TMPro::TMP_Text, marker = UnityObject {
         implements {
             crate::UnityEngine::UI::ILayoutElement,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tweening+SongTimeTweeningManager")]
 cordl_type! {
     #[il2cpp("Tweening", "SongTimeTweeningManager", feature = "Tweening+SongTimeTweeningManager")]
-    class SongTimeTweeningManager: crate::Tweening::TweeningManager {
+    class SongTimeTweeningManager: crate::Tweening::TweeningManager, marker = UnityObject {
         fields {
             pub _audioTimeSource: __il::Gc<crate::GlobalNamespace::IAudioTimeSource>,
         }

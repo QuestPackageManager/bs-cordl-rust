@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TMPro+TMP_ColorGradient")]
 cordl_type! {
     #[il2cpp("TMPro", "TMP_ColorGradient", feature = "TMPro+TMP_ColorGradient")]
-    class TMP_ColorGradient: crate::UnityEngine::ScriptableObject {
+    class TMP_ColorGradient: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub colorMode: crate::TMPro::ColorMode,
             pub topLeft: crate::UnityEngine::Color,

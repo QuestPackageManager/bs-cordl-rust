@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+ProbeVolumePerSceneData")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeVolumePerSceneData", feature = "UnityEngine+Rendering+ProbeVolumePerSceneData")]
-    class ProbeVolumePerSceneData: crate::UnityEngine::MonoBehaviour {
+    class ProbeVolumePerSceneData: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub serializedBakingSet: __il::Gc<crate::UnityEngine::Rendering::ProbeVolumeBakingSet>,
             pub sceneGUID: __il::Gc<__il::Il2CppString>,

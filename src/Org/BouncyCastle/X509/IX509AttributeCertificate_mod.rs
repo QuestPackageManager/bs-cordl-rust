@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+X509+IX509AttributeCertificate")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.X509", "IX509AttributeCertificate", feature = "Org+BouncyCastle+X509+IX509AttributeCertificate")]
-    interface IX509AttributeCertificate {
+    interface IX509AttributeCertificate, contract = IX509AttributeCertificate_Methods {
         implements {
             crate::Org::BouncyCastle::X509::IX509Extension,
         }

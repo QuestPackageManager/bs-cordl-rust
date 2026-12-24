@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLobbyCenterStageManager")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLobbyCenterStageManager", feature = "MultiplayerLobbyCenterStageManager")]
-    class MultiplayerLobbyCenterStageManager: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLobbyCenterStageManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _centerObjectTransform: __il::Gc<crate::UnityEngine::Transform>,
             pub _centerStageScreenController: __il::Gc<crate::GlobalNamespace::CenterStageScreenController>,

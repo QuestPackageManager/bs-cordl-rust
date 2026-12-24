@@ -18,7 +18,7 @@ cordl_type! {
             ctor fn New(reader: __il::Gc<crate::Newtonsoft::Json::Serialization::JsonSerializerInternalReader>, contract: __il::Gc<crate::Newtonsoft::Json::Serialization::JsonISerializableContract>, member: __il::Gc<crate::Newtonsoft::Json::Serialization::JsonProperty>);
             inst fn ToBoolean(value: __il::Gc<__il::Il2CppObject>) -> bool;
             inst fn ToByte(value: __il::Gc<__il::Il2CppObject>) -> u8;
-            inst fn ToChar(value: __il::Gc<__il::Il2CppObject>) -> char;
+            inst fn ToChar(value: __il::Gc<__il::Il2CppObject>) -> __il::Il2CppChar;
             inst fn ToDateTime(value: __il::Gc<__il::Il2CppObject>) -> crate::System::DateTime;
             inst fn ToDecimal(value: __il::Gc<__il::Il2CppObject>) -> crate::System::Decimal;
             inst fn ToDouble(value: __il::Gc<__il::Il2CppObject>) -> f64;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PosesRecorder")]
 cordl_type! {
     #[il2cpp("", "PosesRecorder", feature = "PosesRecorder")]
-    class PosesRecorder: crate::UnityEngine::MonoBehaviour {
+    class PosesRecorder: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioTimeSyncController: __il::Gc<crate::GlobalNamespace::AudioTimeSyncController>,
             pub _transforms: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Transform>>>,

@@ -15,7 +15,7 @@ cordl_type! {
             virtual(8) fn HandleEventBubbleUp(evt: __il::Gc<crate::UnityEngine::UIElements::EventBase>);
             ctor fn New_0();
             ctor fn New_Il2CppString1(label: __il::Gc<__il::Il2CppString>);
-            ctor fn New_Il2CppString_i32__cordl_bool__cordl_bool__cordl_char2(label: __il::Gc<__il::Il2CppString>, maxLength: i32, multiline: bool, isPasswordField: bool, maskChar: char);
+            ctor fn New_Il2CppString_i32__cordl_bool__cordl_bool_Il2CppChar2(label: __il::Gc<__il::Il2CppString>, maxLength: i32, multiline: bool, isPasswordField: bool, maskChar: __il::Il2CppChar);
             virtual(135) fn OnViewDataReady();
             virtual(159) fn SetValueWithoutNotify(newValue: __il::Gc<__il::Il2CppString>);
             virtual(162) fn StringToValue(str: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
@@ -23,7 +23,7 @@ cordl_type! {
             virtual(161) fn ValueToString(value: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             inst fn _ctor_0() = ".ctor";
             inst fn _ctor_Il2CppString1(label: __il::Gc<__il::Il2CppString>) = ".ctor";
-            inst fn _ctor_Il2CppString_i32__cordl_bool__cordl_bool__cordl_char2(label: __il::Gc<__il::Il2CppString>, maxLength: i32, multiline: bool, isPasswordField: bool, maskChar: char) = ".ctor";
+            inst fn _ctor_Il2CppString_i32__cordl_bool__cordl_bool_Il2CppChar2(label: __il::Gc<__il::Il2CppString>, maxLength: i32, multiline: bool, isPasswordField: bool, maskChar: __il::Il2CppChar) = ".ctor";
             inst fn get_multiline() -> bool;
             inst fn get_textInput() -> __il::Gc<crate::UnityEngine::UIElements::TextField_TextInput>;
             virtual(148) fn get_value() -> __il::Gc<__il::Il2CppString>;

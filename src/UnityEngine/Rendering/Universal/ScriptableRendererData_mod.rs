@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ScriptableRendererData")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ScriptableRendererData", feature = "UnityEngine+Rendering+Universal+ScriptableRendererData")]
-    class ScriptableRendererData: crate::UnityEngine::ScriptableObject {
+    class ScriptableRendererData: crate::UnityEngine::ScriptableObject, contract = ScriptableRendererData_Methods, marker = UnityObject {
         fields {
             pub debugShaders: __il::Gc<crate::UnityEngine::Rendering::Universal::ScriptableRendererData_DebugShaderResources>,
             pub probeVolumeResources: __il::Gc<crate::UnityEngine::Rendering::Universal::ScriptableRendererData_ProbeVolumeResources>,
@@ -20,7 +20,7 @@ cordl_type! {
             pub ProbeVolumeResources = crate::UnityEngine::Rendering::Universal::ScriptableRendererData_ProbeVolumeResources;
         }
         methods {
-            virtual(8) fn Create() -> __il::Gc<crate::UnityEngine::Rendering::Universal::ScriptableRenderer>;
+            abstract(8) fn Create() -> __il::Gc<crate::UnityEngine::Rendering::Universal::ScriptableRenderer>;
             inst fn InternalCreateRenderer() -> __il::Gc<crate::UnityEngine::Rendering::Universal::ScriptableRenderer>;
             ctor fn New();
             virtual(10) fn OnEnable();

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+NoTransitionsToggle")]
 cordl_type! {
     #[il2cpp("HMUI", "NoTransitionsToggle", feature = "HMUI+NoTransitionsToggle")]
-    class NoTransitionsToggle: crate::UnityEngine::UI::Toggle {
+    class NoTransitionsToggle: crate::UnityEngine::UI::Toggle, marker = UnityObject {
         fields {
             pub selectionStateDidChangeEvent: __il::Gc<crate::System::Action_1<crate::HMUI::UISelectionState>>,
             pub _selectionState: crate::HMUI::UISelectionState,

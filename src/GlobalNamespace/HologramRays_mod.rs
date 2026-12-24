@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HologramRays")]
 cordl_type! {
     #[il2cpp("", "HologramRays", feature = "HologramRays")]
-    class HologramRays: crate::UnityEngine::MonoBehaviour {
+    class HologramRays: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _bloomLight: __il::Gc<crate::GlobalNamespace::TubeBloomPrePassLight>,
             pub _raysMeshRenderer: __il::Gc<crate::UnityEngine::MeshRenderer>,

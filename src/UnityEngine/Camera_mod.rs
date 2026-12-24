@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Camera")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Camera", feature = "UnityEngine+Camera")]
-    class Camera: crate::UnityEngine::Behaviour {
+    class Camera: crate::UnityEngine::Behaviour, marker = UnityObject {
         fields {
             pub m_NonSerializedVersion: u32,
         }

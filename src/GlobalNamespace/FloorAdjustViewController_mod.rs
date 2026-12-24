@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FloorAdjustViewController")]
 cordl_type! {
     #[il2cpp("", "FloorAdjustViewController", feature = "FloorAdjustViewController")]
-    class FloorAdjustViewController: crate::HMUI::ViewController {
+    class FloorAdjustViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _yIncButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _yDecButton: __il::Gc<crate::UnityEngine::UI::Button>,

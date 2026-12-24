@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SoloModeSelectionViewController")]
 cordl_type! {
     #[il2cpp("", "SoloModeSelectionViewController", feature = "SoloModeSelectionViewController")]
-    class SoloModeSelectionViewController: crate::HMUI::ViewController {
+    class SoloModeSelectionViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _freePlayModeButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _oneSaberModeButton: __il::Gc<crate::UnityEngine::UI::Button>,

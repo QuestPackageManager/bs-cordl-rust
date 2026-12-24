@@ -35,8 +35,8 @@ cordl_type! {
             inst fn GetLineHeightFromCharacterIndex(index: i32) -> f32;
             inst fn GetLineInfoFromCharacterIndex(index: i32) -> crate::UnityEngine::TextCore::Text::LineInfo;
             inst fn GetLineNumber(index: i32) -> i32;
-            inst fn IndexOf(value: char, startIndex: i32) -> i32;
-            inst fn LastIndexOf(value: char, startIndex: i32) -> i32;
+            inst fn IndexOf(value: __il::Il2CppChar, startIndex: i32) -> i32;
+            inst fn LastIndexOf(value: __il::Il2CppChar, startIndex: i32) -> i32;
             inst fn LineDownCharacterPosition(originalPos: i32) -> i32;
             inst fn LineUpCharacterPosition(originalPos: i32) -> i32;
             ctor fn New();

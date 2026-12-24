@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Data+Common+DataStorage")]
 cordl_type! {
     #[il2cpp("System.Data.Common", "DataStorage", feature = "System+Data+Common+DataStorage")]
-    class DataStorage: __il::Il2CppObject {
+    class DataStorage: __il::Il2CppObject, contract = DataStorage_Methods {
         fields {
             pub _column: __il::Gc<crate::System::Data::DataColumn>,
             pub _table: __il::Gc<crate::System::Data::DataTable>,
@@ -19,23 +19,23 @@ cordl_type! {
         methods {
             virtual(4) fn Aggregate(recordNos: __il::Gc<__il::Il2CppArray<i32>>, kind: crate::System::Data::AggregateType) -> __il::Gc<__il::Il2CppObject>;
             inst fn AggregateCount(recordNos: __il::Gc<__il::Il2CppArray<i32>>) -> __il::Gc<__il::Il2CppObject>;
-            virtual(5) fn Compare(recordNo1: i32, recordNo2: i32) -> i32;
+            abstract(5) fn Compare(recordNo1: i32, recordNo2: i32) -> i32;
             inst fn CompareBits(recordNo1: i32, recordNo2: i32) -> i32;
-            virtual(6) fn CompareValueTo(recordNo1: i32, value: __il::Gc<__il::Il2CppObject>) -> i32;
-            virtual(16) fn ConvertObjectToXml_Il2CppObject0(value: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppString> = "ConvertObjectToXml";
+            abstract(6) fn CompareValueTo(recordNo1: i32, value: __il::Gc<__il::Il2CppObject>) -> i32;
+            abstract(16) fn ConvertObjectToXml_Il2CppObject0(value: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppString> = "ConvertObjectToXml";
             virtual(17) fn ConvertObjectToXml_XmlWriter_XmlRootAttribute1(value: __il::Gc<__il::Il2CppObject>, xmlWriter: __il::Gc<crate::System::Xml::XmlWriter>, xmlAttrib: __il::Gc<crate::System::Xml::Serialization::XmlRootAttribute>) = "ConvertObjectToXml";
             virtual(7) fn ConvertValue(value: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppObject>;
-            virtual(14) fn ConvertXmlToObject_Il2CppString0(s: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppObject> = "ConvertXmlToObject";
+            abstract(14) fn ConvertXmlToObject_Il2CppString0(s: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppObject> = "ConvertXmlToObject";
             virtual(15) fn ConvertXmlToObject_XmlReader_XmlRootAttribute1(xmlReader: __il::Gc<crate::System::Xml::XmlReader>, xmlAttrib: __il::Gc<crate::System::Xml::Serialization::XmlRootAttribute>) -> __il::Gc<__il::Il2CppObject> = "ConvertXmlToObject";
-            virtual(8) fn Copy(recordNo1: i32, recordNo2: i32);
+            abstract(8) fn Copy(recordNo1: i32, recordNo2: i32);
             inst fn CopyBits(srcRecordNo: i32, dstRecordNo: i32);
-            virtual(19) fn CopyValue(record: i32, store: __il::Gc<__il::Il2CppObject>, nullbits: __il::Gc<crate::System::Collections::BitArray>, storeIndex: i32);
+            abstract(19) fn CopyValue(record: i32, store: __il::Gc<__il::Il2CppObject>, nullbits: __il::Gc<crate::System::Collections::BitArray>, storeIndex: i32);
             inst fn CopyValueInternal(record: i32, store: __il::Gc<__il::Il2CppObject>, nullbits: __il::Gc<crate::System::Collections::BitArray>, storeIndex: i32);
             static fn CreateStorage(column: __il::Gc<crate::System::Data::DataColumn>, dataType: __il::Gc<crate::System::Type>, typeCode: crate::System::Data::Common::StorageType) -> __il::Gc<crate::System::Data::Common::DataStorage>;
             static fn DetermineIfValueType(typeCode: crate::System::Data::Common::StorageType, dataType: __il::Gc<crate::System::Type>) -> bool;
-            virtual(9) fn Get(recordNo: i32) -> __il::Gc<__il::Il2CppObject>;
+            abstract(9) fn Get(recordNo: i32) -> __il::Gc<__il::Il2CppObject>;
             inst fn GetBits(recordNo: i32) -> __il::Gc<__il::Il2CppObject>;
-            virtual(18) fn GetEmptyStorage(recordCount: i32) -> __il::Gc<__il::Il2CppObject>;
+            abstract(18) fn GetEmptyStorage(recordCount: i32) -> __il::Gc<__il::Il2CppObject>;
             inst fn GetEmptyStorageInternal(recordCount: i32) -> __il::Gc<__il::Il2CppObject>;
             static fn GetQualifiedName(_cordl_type: __il::Gc<crate::System::Type>) -> __il::Gc<__il::Il2CppString>;
             static fn GetStorageType(dataType: __il::Gc<crate::System::Type>) -> crate::System::Data::Common::StorageType;
@@ -56,11 +56,11 @@ cordl_type! {
             ctor fn New_Il2CppObject_StorageType1(column: __il::Gc<crate::System::Data::DataColumn>, _cordl_type: __il::Gc<crate::System::Type>, defaultValue: __il::Gc<__il::Il2CppObject>, nullValue: __il::Gc<__il::Il2CppObject>, storageType: crate::System::Data::Common::StorageType);
             ctor fn New_Il2CppObject__cordl_bool_StorageType2(column: __il::Gc<crate::System::Data::DataColumn>, _cordl_type: __il::Gc<crate::System::Type>, defaultValue: __il::Gc<__il::Il2CppObject>, nullValue: __il::Gc<__il::Il2CppObject>, isICloneable: bool, storageType: crate::System::Data::Common::StorageType);
             ctor fn New_StorageType0(column: __il::Gc<crate::System::Data::DataColumn>, _cordl_type: __il::Gc<crate::System::Type>, defaultValue: __il::Gc<__il::Il2CppObject>, storageType: crate::System::Data::Common::StorageType);
-            virtual(12) fn Set(recordNo: i32, value: __il::Gc<__il::Il2CppObject>);
+            abstract(12) fn Set(recordNo: i32, value: __il::Gc<__il::Il2CppObject>);
             virtual(13) fn SetCapacity(capacity: i32);
             inst fn SetNullBit(recordNo: i32, flag: bool);
             inst fn SetNullStorage(nullbits: __il::Gc<crate::System::Collections::BitArray>);
-            virtual(20) fn SetStorage(store: __il::Gc<__il::Il2CppObject>, nullbits: __il::Gc<crate::System::Collections::BitArray>);
+            abstract(20) fn SetStorage(store: __il::Gc<__il::Il2CppObject>, nullbits: __il::Gc<crate::System::Collections::BitArray>);
             inst fn SetStorageInternal(store: __il::Gc<__il::Il2CppObject>, nullbits: __il::Gc<crate::System::Collections::BitArray>);
             inst fn _ctor_Il2CppObject_StorageType1(column: __il::Gc<crate::System::Data::DataColumn>, _cordl_type: __il::Gc<crate::System::Type>, defaultValue: __il::Gc<__il::Il2CppObject>, nullValue: __il::Gc<__il::Il2CppObject>, storageType: crate::System::Data::Common::StorageType) = ".ctor";
             inst fn _ctor_Il2CppObject__cordl_bool_StorageType2(column: __il::Gc<crate::System::Data::DataColumn>, _cordl_type: __il::Gc<crate::System::Type>, defaultValue: __il::Gc<__il::Il2CppObject>, nullValue: __il::Gc<__il::Il2CppObject>, isICloneable: bool, storageType: crate::System::Data::Common::StorageType) = ".ctor";

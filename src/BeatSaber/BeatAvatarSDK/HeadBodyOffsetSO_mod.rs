@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+BeatAvatarSDK+HeadBodyOffsetSO")]
 cordl_type! {
     #[il2cpp("BeatSaber.BeatAvatarSDK", "HeadBodyOffsetSO", feature = "BeatSaber+BeatAvatarSDK+HeadBodyOffsetSO")]
-    class HeadBodyOffsetSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class HeadBodyOffsetSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _headNeckOffset: crate::UnityEngine::Vector3,
             pub _verticalOffset: f32,

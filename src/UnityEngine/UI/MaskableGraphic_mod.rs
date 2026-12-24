@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+MaskableGraphic")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "MaskableGraphic", feature = "UnityEngine+UI+MaskableGraphic")]
-    class MaskableGraphic: crate::UnityEngine::UI::Graphic, fields_at = 0xa1 {
+    class MaskableGraphic: crate::UnityEngine::UI::Graphic, fields_at = 0xa1, contract = MaskableGraphic_Methods, marker = UnityObject {
         implements {
             crate::UnityEngine::UI::IClippable,
             crate::UnityEngine::UI::IMaskable,

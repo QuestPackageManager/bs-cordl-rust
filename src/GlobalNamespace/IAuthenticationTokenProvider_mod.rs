@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IAuthenticationTokenProvider")]
 cordl_type! {
     #[il2cpp("", "IAuthenticationTokenProvider", feature = "IAuthenticationTokenProvider")]
-    interface IAuthenticationTokenProvider {
+    interface IAuthenticationTokenProvider, contract = IAuthenticationTokenProvider_Methods {
         implements {
             crate::BGNet::Core::IPlatformAccessTokenFetcher,
         }

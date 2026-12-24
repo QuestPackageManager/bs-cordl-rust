@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Environments+Definitions+ColorSchemesAsyncInstaller")]
 cordl_type! {
     #[il2cpp("Environments.Definitions", "ColorSchemesAsyncInstaller", feature = "Environments+Definitions+ColorSchemesAsyncInstaller")]
-    class ColorSchemesAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::GlobalNamespace::ColorSchemeSO>> {
+    class ColorSchemesAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::GlobalNamespace::ColorSchemeSO>>, marker = UnityObject {
         fields {
             pub _colorSchemes: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::ColorSchemeSO>>>,
         }

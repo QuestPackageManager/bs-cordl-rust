@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ModifiersSelectionView")]
 cordl_type! {
     #[il2cpp("", "ModifiersSelectionView", feature = "ModifiersSelectionView")]
-    class ModifiersSelectionView: crate::UnityEngine::MonoBehaviour {
+    class ModifiersSelectionView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _modifierInfoList: __il::Gc<crate::GlobalNamespace::GameplayModifierInfoListItemsList>,
             pub _noModifiersText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRProfile")]
 cordl_type! {
     #[il2cpp("", "OVRProfile", feature = "OVRProfile")]
-    class OVRProfile: crate::UnityEngine::Object {
+    class OVRProfile: crate::UnityEngine::Object, marker = UnityObject {
         types {
             #[cfg(feature = "OVRProfile+State")]
             pub State = crate::GlobalNamespace::OVRProfile_State;

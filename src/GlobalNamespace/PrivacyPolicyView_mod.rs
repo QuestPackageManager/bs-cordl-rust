@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PrivacyPolicyView")]
 cordl_type! {
     #[il2cpp("", "PrivacyPolicyView", feature = "PrivacyPolicyView")]
-    class PrivacyPolicyView: crate::UnityEngine::MonoBehaviour {
+    class PrivacyPolicyView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _openLinkButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _privacyPolicyTextMesh: __il::Gc<crate::TMPro::TextMeshProUGUI>,

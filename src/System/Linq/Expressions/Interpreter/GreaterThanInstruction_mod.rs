@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+GreaterThanInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "GreaterThanInstruction", feature = "System+Linq+Expressions+Interpreter+GreaterThanInstruction")]
-    class GreaterThanInstruction: crate::System::Linq::Expressions::Interpreter::Instruction {
+    class GreaterThanInstruction: crate::System::Linq::Expressions::Interpreter::Instruction, contract = GreaterThanInstruction_Methods {
         fields {
             pub _nullValue: __il::Gc<__il::Il2CppObject>,
         }

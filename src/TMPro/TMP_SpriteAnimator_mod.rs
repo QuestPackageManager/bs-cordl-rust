@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TMPro+TMP_SpriteAnimator")]
 cordl_type! {
     #[il2cpp("TMPro", "TMP_SpriteAnimator", feature = "TMPro+TMP_SpriteAnimator")]
-    class TMP_SpriteAnimator: crate::UnityEngine::MonoBehaviour {
+    class TMP_SpriteAnimator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_animations: __il::Gc<crate::System::Collections::Generic::Dictionary_2<i32, bool>>,
             pub m_TextComponent: __il::Gc<crate::TMPro::TMP_Text>,

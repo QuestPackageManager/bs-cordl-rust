@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ChannelMixer")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ChannelMixer", feature = "UnityEngine+Rendering+Universal+ChannelMixer")]
-    class ChannelMixer: crate::UnityEngine::Rendering::VolumeComponent {
+    class ChannelMixer: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

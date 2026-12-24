@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVROverlayCanvasSettings")]
 cordl_type! {
     #[il2cpp("", "OVROverlayCanvasSettings", feature = "OVROverlayCanvasSettings")]
-    class OVROverlayCanvasSettings: crate::GlobalNamespace::OVRRuntimeAssetsBase {
+    class OVROverlayCanvasSettings: crate::GlobalNamespace::OVRRuntimeAssetsBase, marker = UnityObject {
         fields {
             pub _overrideCanvasShader: __il::Gc<crate::UnityEngine::Shader>,
             pub _transparentImposterShader: __il::Gc<crate::UnityEngine::Shader>,

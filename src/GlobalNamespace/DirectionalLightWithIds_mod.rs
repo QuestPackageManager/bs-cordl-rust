@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DirectionalLightWithIds")]
 cordl_type! {
     #[il2cpp("", "DirectionalLightWithIds", feature = "DirectionalLightWithIds")]
-    class DirectionalLightWithIds: crate::GlobalNamespace::RuntimeLightWithIds {
+    class DirectionalLightWithIds: crate::GlobalNamespace::RuntimeLightWithIds, marker = UnityObject {
         fields {
             pub _directionalLight: __il::Gc<crate::GlobalNamespace::DirectionalLight>,
             pub _setIntensityOnly: bool,

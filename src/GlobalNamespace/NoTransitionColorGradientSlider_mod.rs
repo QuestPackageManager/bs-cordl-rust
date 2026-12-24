@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoTransitionColorGradientSlider")]
 cordl_type! {
     #[il2cpp("", "NoTransitionColorGradientSlider", feature = "NoTransitionColorGradientSlider")]
-    class NoTransitionColorGradientSlider: crate::HMUI::NoTransitionTextSlider {
+    class NoTransitionColorGradientSlider: crate::HMUI::NoTransitionTextSlider, marker = UnityObject {
         fields {
             pub _textPrefix: __il::Gc<__il::Il2CppString>,
             pub _color0: crate::UnityEngine::Color,

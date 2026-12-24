@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tayx+Graphy+Ram+G_RamManager")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy.Ram", "G_RamManager", feature = "Tayx+Graphy+Ram+G_RamManager")]
-    class G_RamManager: crate::UnityEngine::MonoBehaviour {
+    class G_RamManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::Tayx::Graphy::UI::IModifiableState,
             crate::Tayx::Graphy::UI::IMovable,

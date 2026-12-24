@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+ContentSizeFitter")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "ContentSizeFitter", feature = "UnityEngine+UI+ContentSizeFitter")]
-    class ContentSizeFitter: crate::UnityEngine::EventSystems::UIBehaviour {
+    class ContentSizeFitter: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::UI::ILayoutController,
             crate::UnityEngine::UI::ILayoutSelfController,

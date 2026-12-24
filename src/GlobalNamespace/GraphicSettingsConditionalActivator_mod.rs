@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GraphicSettingsConditionalActivator")]
 cordl_type! {
     #[il2cpp("", "GraphicSettingsConditionalActivator", feature = "GraphicSettingsConditionalActivator")]
-    class GraphicSettingsConditionalActivator: crate::UnityEngine::MonoBehaviour {
+    class GraphicSettingsConditionalActivator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _activatorType: crate::GlobalNamespace::GraphicSettingsConditionalActivator_ActivatorType,
             pub _activateOnFalse: bool,

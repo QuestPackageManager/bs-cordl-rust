@@ -831,7 +831,7 @@ cordl_type! {
             static fn GetSpaceDynamicObjectData(space: u64, data: __il::ByRefMut<crate::GlobalNamespace::OVRPlugin_DynamicObjectData>) -> crate::GlobalNamespace::OVRPlugin_Result;
             static fn GetSpaceRoomLayout(space: u64, roomLayout: __il::ByRefMut<crate::GlobalNamespace::OVRPlugin_RoomLayout>) -> bool;
             static fn GetSpaceSemanticLabels(space: u64, labels: __il::ByRefMut<__il::Gc<__il::Il2CppString>>) -> bool;
-            static fn GetSpaceSemanticLabelsNonAlloc(space: u64, buffer: __il::ByRefMut<__il::Gc<__il::Il2CppArray<char>>>, length: __il::ByRefMut<i32>) -> bool;
+            static fn GetSpaceSemanticLabelsNonAlloc(space: u64, buffer: __il::ByRefMut<__il::Gc<__il::Il2CppArray<__il::Il2CppChar>>>, length: __il::ByRefMut<i32>) -> bool;
             static fn GetSpaceTriangleMesh(space: u64, vertices: crate::Unity::Collections::NativeArray_1<crate::UnityEngine::Vector3>, triangles: crate::Unity::Collections::NativeArray_1<i32>) -> bool;
             static fn GetSpaceTriangleMeshCounts(space: u64, vertexCount: __il::ByRefMut<i32>, triangleCount: __il::ByRefMut<i32>) -> bool;
             static fn GetSpaceUserId(spaceUserHandle: u64, spaceUserId: __il::ByRefMut<u64>) -> bool;
@@ -3538,7 +3538,7 @@ cordl_type! {
             static fn ovrp_GetExternalCameraCount(cameraCount: __il::ByRefMut<i32>) -> crate::GlobalNamespace::OVRPlugin_Result;
             static fn ovrp_GetExternalCameraExtrinsics(cameraId: i32, cameraExtrinsics: __il::ByRefMut<crate::GlobalNamespace::OVRPlugin_CameraExtrinsics>) -> crate::GlobalNamespace::OVRPlugin_Result;
             static fn ovrp_GetExternalCameraIntrinsics(cameraId: i32, cameraIntrinsics: __il::ByRefMut<crate::GlobalNamespace::OVRPlugin_CameraIntrinsics>) -> crate::GlobalNamespace::OVRPlugin_Result;
-            static fn ovrp_GetExternalCameraName(cameraId: i32, cameraName: __il::Gc<__il::Il2CppArray<char>>) -> crate::GlobalNamespace::OVRPlugin_Result;
+            static fn ovrp_GetExternalCameraName(cameraId: i32, cameraName: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> crate::GlobalNamespace::OVRPlugin_Result;
             static fn ovrp_GetEyeTextureArrayEnabled() -> crate::GlobalNamespace::OVRPlugin_Bool;
             static fn ovrp_GetLayerTexturePtr(layerId: i32, stage: i32, eyeId: crate::GlobalNamespace::OVRPlugin_Eye, textureHandle: __il::ByRefMut<crate::System::IntPtr>) -> crate::GlobalNamespace::OVRPlugin_Result;
             static fn ovrp_GetLayerTextureStageCount(layerId: i32, layerTextureStageCount: __il::ByRefMut<i32>) -> crate::GlobalNamespace::OVRPlugin_Result;
@@ -3892,7 +3892,7 @@ cordl_type! {
             static fn ovrp_Media_EncodeMrcFrameWithPoseTime(rawBuffer: crate::System::IntPtr, audioDataPtr: crate::System::IntPtr, audioDataLen: i32, audioChannels: i32, timestamp: f64, poseTime: f64, outSyncId: __il::ByRefMut<i32>) -> crate::GlobalNamespace::OVRPlugin_Result;
             static fn ovrp_Media_EnumerateCameraAnchorHandles(anchorCount: __il::ByRefMut<i32>, CameraAnchorHandle: __il::ByRefMut<crate::System::IntPtr>) -> crate::GlobalNamespace::OVRPlugin_Result;
             static fn ovrp_Media_GetCameraAnchorHandle(anchorName: crate::System::IntPtr, anchorHandle: __il::ByRefMut<crate::System::IntPtr>) -> crate::GlobalNamespace::OVRPlugin_Result;
-            static fn ovrp_Media_GetCameraAnchorName(anchorHandle: crate::System::IntPtr, cameraName: __il::Gc<__il::Il2CppArray<char>>) -> crate::GlobalNamespace::OVRPlugin_Result;
+            static fn ovrp_Media_GetCameraAnchorName(anchorHandle: crate::System::IntPtr, cameraName: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> crate::GlobalNamespace::OVRPlugin_Result;
             static fn ovrp_Media_GetCameraAnchorType(anchorHandle: crate::System::IntPtr, anchorType: __il::ByRefMut<crate::GlobalNamespace::OVRPlugin_CameraAnchorType>) -> crate::GlobalNamespace::OVRPlugin_Result;
             static fn ovrp_Media_GetCameraMinMaxDistance(anchorHandle: crate::System::IntPtr, minDistance: __il::ByRefMut<f64>, maxDistance: __il::ByRefMut<f64>) -> crate::GlobalNamespace::OVRPlugin_Result;
             static fn ovrp_Media_GetCurrentCameraAnchorHandle(anchorHandle: __il::ByRefMut<crate::System::IntPtr>) -> crate::GlobalNamespace::OVRPlugin_Result;

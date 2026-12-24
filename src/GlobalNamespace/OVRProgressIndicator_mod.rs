@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRProgressIndicator")]
 cordl_type! {
     #[il2cpp("", "OVRProgressIndicator", feature = "OVRProgressIndicator")]
-    class OVRProgressIndicator: crate::UnityEngine::MonoBehaviour {
+    class OVRProgressIndicator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub progressImage: __il::Gc<crate::UnityEngine::MeshRenderer>,
             pub currentProgress: f32,

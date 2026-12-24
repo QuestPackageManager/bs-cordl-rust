@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Saber")]
 cordl_type! {
     #[il2cpp("", "Saber", feature = "Saber")]
-    class Saber: crate::UnityEngine::MonoBehaviour {
+    class Saber: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _timeHelper: __il::Gc<crate::GlobalNamespace::TimeHelper>,
             pub _saberBladeTopTransform: __il::Gc<crate::UnityEngine::Transform>,

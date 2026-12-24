@@ -10,15 +10,15 @@ cordl_type! {
             pub formatting: crate::System::Xml::Formatting,
             pub indented: bool,
             pub indentation: i32,
-            pub indentChar: u16,
+            pub indentChar: __il::Il2CppChar,
             pub stack: __il::Gc<__il::Il2CppArray<crate::System::Xml::XmlTextWriter_TagInfo>>,
             pub top: i32,
             pub stateTable: __il::Gc<__il::Il2CppArray<crate::System::Xml::XmlTextWriter_State>>,
             pub currentState: crate::System::Xml::XmlTextWriter_State,
             pub lastToken: crate::System::Xml::XmlTextWriter_Token,
             pub base64Encoder: __il::Gc<crate::System::Xml::XmlTextWriterBase64Encoder>,
-            pub quoteChar: u16,
-            pub curQuoteChar: u16,
+            pub quoteChar: __il::Il2CppChar,
+            pub curQuoteChar: __il::Il2CppChar,
             pub namespaces: bool,
             pub specialAttr: crate::System::Xml::XmlTextWriter_SpecialAttr,
             pub prefixForXmlNs: __il::Gc<__il::Il2CppString>,
@@ -74,8 +74,8 @@ cordl_type! {
             virtual(25) fn WriteBase64(buffer: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32);
             virtual(26) fn WriteBinHex(buffer: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32);
             virtual(14) fn WriteCData(text: __il::Gc<__il::Il2CppString>);
-            virtual(18) fn WriteCharEntity(ch: char);
-            virtual(22) fn WriteChars(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32);
+            virtual(18) fn WriteCharEntity(ch: __il::Il2CppChar);
+            virtual(22) fn WriteChars(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32);
             virtual(15) fn WriteComment(text: __il::Gc<__il::Il2CppString>);
             virtual(8) fn WriteDocType(name: __il::Gc<__il::Il2CppString>, pubid: __il::Gc<__il::Il2CppString>, sysid: __il::Gc<__il::Il2CppString>, subset: __il::Gc<__il::Il2CppString>);
             virtual(13) fn WriteEndAttribute();
@@ -87,14 +87,14 @@ cordl_type! {
             virtual(11) fn WriteFullEndElement();
             virtual(16) fn WriteProcessingInstruction(name: __il::Gc<__il::Il2CppString>, text: __il::Gc<__il::Il2CppString>);
             virtual(33) fn WriteQualifiedName(localName: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>);
-            virtual(23) fn WriteRaw_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) = "WriteRaw";
+            virtual(23) fn WriteRaw_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) = "WriteRaw";
             virtual(24) fn WriteRaw_Il2CppString1(data: __il::Gc<__il::Il2CppString>) = "WriteRaw";
             virtual(12) fn WriteStartAttribute(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>);
             virtual(5) fn WriteStartDocument_0() = "WriteStartDocument";
             virtual(6) fn WriteStartDocument__cordl_bool1(standalone: bool) = "WriteStartDocument";
             virtual(9) fn WriteStartElement(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>);
             virtual(20) fn WriteString(text: __il::Gc<__il::Il2CppString>);
-            virtual(21) fn WriteSurrogateCharEntity(lowChar: char, highChar: char);
+            virtual(21) fn WriteSurrogateCharEntity(lowChar: __il::Il2CppChar, highChar: __il::Il2CppChar);
             virtual(19) fn WriteWhitespace(ws: __il::Gc<__il::Il2CppString>);
             inst fn _ctor_0() = ".ctor";
             inst fn _ctor_Il2CppString_Encoding2(filename: __il::Gc<__il::Il2CppString>, encoding: __il::Gc<crate::System::Text::Encoding>) = ".ctor";
@@ -106,7 +106,7 @@ cordl_type! {
             virtual(31) fn get_XmlSpace() -> crate::System::Xml::XmlSpace;
             inst fn set_Formatting(value: crate::System::Xml::Formatting);
             inst fn set_Namespaces(value: bool);
-            inst fn set_QuoteChar(value: char);
+            inst fn set_QuoteChar(value: __il::Il2CppChar);
         }
     }
 }

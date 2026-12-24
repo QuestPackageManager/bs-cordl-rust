@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLocalPlayerScoreDiffTextManager")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLocalPlayerScoreDiffTextManager", feature = "MultiplayerLocalPlayerScoreDiffTextManager")]
-    class MultiplayerLocalPlayerScoreDiffTextManager: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLocalPlayerScoreDiffTextManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _scoreDiffText: __il::Gc<crate::GlobalNamespace::MultiplayerScoreDiffText>,
             pub _multiplayerController: __il::Gc<crate::GlobalNamespace::MultiplayerController>,

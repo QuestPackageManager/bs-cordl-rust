@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+TableView")]
 cordl_type! {
     #[il2cpp("HMUI", "TableView", feature = "HMUI+TableView")]
-    class TableView: crate::UnityEngine::MonoBehaviour {
+    class TableView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::HMUI::ITableCellOwner,
         }
@@ -135,7 +135,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_HMUI+TableView+IDataSource")]
 cordl_type! {
     #[il2cpp("HMUI", "TableView/IDataSource", feature = "HMUI+TableView+IDataSource")]
-    interface TableView_IDataSource {
+    interface TableView_IDataSource, contract = TableView_IDataSource_Methods {
         methods {
             virtual(2) fn CellForIdx(tableView: __il::Gc<crate::HMUI::TableView>, idx: i32) -> __il::Gc<crate::HMUI::TableCell>;
             virtual(0) fn CellSize(idx: i32) -> f32;

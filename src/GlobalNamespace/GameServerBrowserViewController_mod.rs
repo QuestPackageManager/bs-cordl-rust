@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameServerBrowserViewController")]
 cordl_type! {
     #[il2cpp("", "GameServerBrowserViewController", feature = "GameServerBrowserViewController")]
-    class GameServerBrowserViewController: crate::HMUI::ViewController {
+    class GameServerBrowserViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _filterServersButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _filterText: __il::Gc<crate::GlobalNamespace::GameServersFilterText>,

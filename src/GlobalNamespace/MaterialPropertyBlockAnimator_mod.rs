@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MaterialPropertyBlockAnimator")]
 cordl_type! {
     #[il2cpp("", "MaterialPropertyBlockAnimator", feature = "MaterialPropertyBlockAnimator")]
-    class MaterialPropertyBlockAnimator: crate::UnityEngine::MonoBehaviour {
+    class MaterialPropertyBlockAnimator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _property: __il::Gc<__il::Il2CppString>,
             pub _materialPropertyBlockController: __il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>,

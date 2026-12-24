@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TMPro+TMP_Text")]
 cordl_type! {
     #[il2cpp("TMPro", "TMP_Text", feature = "TMPro+TMP_Text")]
-    class TMP_Text: crate::UnityEngine::UI::MaskableGraphic {
+    class TMP_Text: crate::UnityEngine::UI::MaskableGraphic, contract = TMP_Text_Methods, marker = UnityObject {
         fields {
             pub m_text: __il::Gc<__il::Il2CppString>,
             pub m_IsTextBackingStringDirty: bool,
@@ -242,8 +242,8 @@ cordl_type! {
             virtual(129) fn ClearMesh_0() = "ClearMesh";
             virtual(130) fn ClearMesh__cordl_bool1(uploadGeometry: bool) = "ClearMesh";
             virtual(119) fn ComputeMarginSize();
-            inst fn ConvertToFloat_ByRefMut1(chars: __il::Gc<__il::Il2CppArray<char>>, startIndex: i32, length: i32, lastIndex: __il::ByRefMut<i32>) -> f32 = "ConvertToFloat";
-            inst fn ConvertToFloat_Il2CppArray_i32_i32_0(chars: __il::Gc<__il::Il2CppArray<char>>, startIndex: i32, length: i32) -> f32 = "ConvertToFloat";
+            inst fn ConvertToFloat_ByRefMut1(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, startIndex: i32, length: i32, lastIndex: __il::ByRefMut<i32>) -> f32 = "ConvertToFloat";
+            inst fn ConvertToFloat_Il2CppArray_i32_i32_0(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, startIndex: i32, length: i32) -> f32 = "ConvertToFloat";
             virtual(96) fn CreateMaterialInstance(source: __il::Gc<crate::UnityEngine::Material>) -> __il::Gc<crate::UnityEngine::Material>;
             virtual(49) fn CrossFadeAlpha(alpha: f32, duration: f32, ignoreTimeScale: bool);
             virtual(47) fn CrossFadeColor(targetColor: crate::UnityEngine::Color, duration: f32, ignoreTimeScale: bool, useAlpha: bool);
@@ -255,7 +255,7 @@ cordl_type! {
             virtual(122) fn FillCharacterVertexBuffers_i32_0(i: i32) = "FillCharacterVertexBuffers";
             virtual(124) fn FillSpriteVertexBuffers(i: i32);
             virtual(106) fn ForceMeshUpdate(ignoreActiveState: bool, forceTextReparsing: bool);
-            inst fn GetAttributeParameters(chars: __il::Gc<__il::Il2CppArray<char>>, startIndex: i32, length: i32, parameters: __il::ByRefMut<__il::Gc<__il::Il2CppArray<f32>>>) -> i32;
+            inst fn GetAttributeParameters(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, startIndex: i32, length: i32, parameters: __il::ByRefMut<__il::Gc<__il::Il2CppArray<f32>>>) -> i32;
             virtual(117) fn GetCanvasSpaceClippingRect() -> crate::UnityEngine::Rect;
             virtual(116) fn GetCompoundBounds() -> crate::UnityEngine::Bounds;
             inst fn GetEllipsisSpecialCharacter(fontAsset: __il::Gc<crate::TMPro::TMP_FontAsset>);
@@ -297,9 +297,9 @@ cordl_type! {
             inst fn GetUTF32_Il2CppArray0(text: __il::Gc<__il::Il2CppArray<u32>>, i: i32) -> u32 = "GetUTF32";
             inst fn GetUTF32_TMP_Text_TextBackingContainer1(text: crate::TMPro::TMP_Text_TextBackingContainer, i: i32) -> u32 = "GetUTF32";
             inst fn GetUnderlineSpecialCharacter(fontAsset: __il::Gc<crate::TMPro::TMP_FontAsset>);
-            inst fn HexCharsToColor_Il2CppArray_i32_0(hexChars: __il::Gc<__il::Il2CppArray<char>>, tagCount: i32) -> crate::UnityEngine::Color32 = "HexCharsToColor";
-            inst fn HexCharsToColor_i32_1(hexChars: __il::Gc<__il::Il2CppArray<char>>, startIndex: i32, length: i32) -> crate::UnityEngine::Color32 = "HexCharsToColor";
-            inst fn HexToInt(hex: char) -> u32;
+            inst fn HexCharsToColor_Il2CppArray_i32_0(hexChars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, tagCount: i32) -> crate::UnityEngine::Color32 = "HexCharsToColor";
+            inst fn HexCharsToColor_i32_1(hexChars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, startIndex: i32, length: i32) -> crate::UnityEngine::Color32 = "HexCharsToColor";
+            inst fn HexToInt(hex: __il::Il2CppChar) -> u32;
             inst fn InsertClosingStyleTag(charBuffer: __il::ByRefMut<__il::Gc<__il::Il2CppArray<crate::TMPro::TMP_Text_TextProcessingElement>>>, writeIndex: __il::ByRefMut<i32>);
             inst fn InsertClosingTextStyle(style: __il::Gc<crate::TMPro::TMP_Style>, charBuffer: __il::ByRefMut<__il::Gc<__il::Il2CppArray<crate::TMPro::TMP_Text_TextProcessingElement>>>, writeIndex: __il::ByRefMut<i32>);
             inst fn InsertNewLine(i: i32, baseScale: f32, currentElementScale: f32, currentEmScale: f32, boldSpacingAdjustment: f32, characterSpacingAdjustment: f32, width: f32, lineGap: f32, isMaxVisibleDescenderSet: __il::ByRefMut<bool>, maxVisibleDescender: __il::ByRefMut<f32>);
@@ -319,7 +319,7 @@ cordl_type! {
             inst fn PackUV_f32_0(x: f32, y: f32, scale: f32) -> crate::UnityEngine::Vector2 = "PackUV";
             inst fn PackUV_f32_f32_1(x: f32, y: f32) -> f32 = "PackUV";
             inst fn ParseInputText();
-            inst fn PopulateTextBackingArray_Il2CppArray_i32_i32_3(sourceText: __il::Gc<__il::Il2CppArray<char>>, start: i32, length: i32) = "PopulateTextBackingArray";
+            inst fn PopulateTextBackingArray_Il2CppArray_i32_i32_3(sourceText: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, start: i32, length: i32) = "PopulateTextBackingArray";
             inst fn PopulateTextBackingArray_Il2CppString0(sourceText: __il::Gc<__il::Il2CppString>) = "PopulateTextBackingArray";
             inst fn PopulateTextBackingArray_Il2CppString_i32_i32_1(sourceText: __il::Gc<__il::Il2CppString>, start: i32, length: i32) = "PopulateTextBackingArray";
             inst fn PopulateTextBackingArray_StringBuilder_i32_i32_2(sourceText: __il::Gc<crate::System::Text::StringBuilder>, start: i32, length: i32) = "PopulateTextBackingArray";
@@ -328,7 +328,7 @@ cordl_type! {
             inst fn ReplaceClosingStyleTag(charBuffer: __il::ByRefMut<__il::Gc<__il::Il2CppArray<crate::TMPro::TMP_Text_TextProcessingElement>>>, writeIndex: __il::ByRefMut<i32>);
             inst fn ReplaceOpeningStyleTag_ByRefMut_i32_ByRefMut_ByRefMut_ByRefMut0(sourceText: __il::ByRefMut<crate::TMPro::TMP_Text_TextBackingContainer>, srcIndex: i32, srcOffset: __il::ByRefMut<i32>, charBuffer: __il::ByRefMut<__il::Gc<__il::Il2CppArray<crate::TMPro::TMP_Text_TextProcessingElement>>>, writeIndex: __il::ByRefMut<i32>) -> bool = "ReplaceOpeningStyleTag";
             inst fn ReplaceOpeningStyleTag_ByRefMut_i32_ByRefMut_ByRefMut_ByRefMut1(sourceText: __il::ByRefMut<__il::Gc<__il::Il2CppArray<u32>>>, srcIndex: i32, srcOffset: __il::ByRefMut<i32>, charBuffer: __il::ByRefMut<__il::Gc<__il::Il2CppArray<crate::TMPro::TMP_Text_TextProcessingElement>>>, writeIndex: __il::ByRefMut<i32>) -> bool = "ReplaceOpeningStyleTag";
-            inst fn ReplaceTagWithCharacter(chars: __il::Gc<__il::Il2CppArray<i32>>, insertionIndex: i32, tagLength: i32, c: char);
+            inst fn ReplaceTagWithCharacter(chars: __il::Gc<__il::Il2CppArray<i32>>, insertionIndex: i32, tagLength: i32, c: __il::Il2CppChar);
             inst fn ResizeInternalArray_ByRefMut0<T>(array: __il::ByRefMut<__il::Gc<__il::Il2CppArray<T>>>) = "ResizeInternalArray";
             inst fn ResizeInternalArray_i32_1<T>(array: __il::ByRefMut<__il::Gc<__il::Il2CppArray<T>>>, _cordl_size: i32) = "ResizeInternalArray";
             inst fn ResizeLineExtents(_cordl_size: i32);
@@ -338,8 +338,8 @@ cordl_type! {
             inst fn SaveWordWrappingState(state: __il::ByRefMut<crate::TMPro::WordWrapState>, index: i32, count: i32);
             virtual(127) fn SetActiveSubMeshes(state: bool);
             virtual(114) fn SetArraySizes(unicodeChars: __il::Gc<__il::Il2CppArray<crate::TMPro::TMP_Text_TextProcessingElement>>) -> i32;
-            inst fn SetCharArray_Il2CppArray0(sourceText: __il::Gc<__il::Il2CppArray<char>>) = "SetCharArray";
-            inst fn SetCharArray_i32_i32_1(sourceText: __il::Gc<__il::Il2CppArray<char>>, start: i32, length: i32) = "SetCharArray";
+            inst fn SetCharArray_Il2CppArray0(sourceText: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) = "SetCharArray";
+            inst fn SetCharArray_i32_i32_1(sourceText: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, start: i32, length: i32) = "SetCharArray";
             virtual(101) fn SetCulling();
             virtual(97) fn SetFaceColor(color: crate::UnityEngine::Color32);
             virtual(92) fn SetFontBaseMaterial(mat: __il::Gc<crate::UnityEngine::Material>);
@@ -351,8 +351,8 @@ cordl_type! {
             inst fn SetTextInternal(sourceText: __il::Gc<__il::Il2CppString>);
             inst fn SetTextSortingOrder_Il2CppArray1(order: __il::Gc<__il::Il2CppArray<i32>>) = "SetTextSortingOrder";
             inst fn SetTextSortingOrder_VertexSortingOrder0(order: crate::TMPro::VertexSortingOrder) = "SetTextSortingOrder";
-            inst fn SetText_Il2CppArray12(sourceText: __il::Gc<__il::Il2CppArray<char>>) = "SetText";
-            inst fn SetText_Il2CppArray_i32_i32_13(sourceText: __il::Gc<__il::Il2CppArray<char>>, start: i32, length: i32) = "SetText";
+            inst fn SetText_Il2CppArray12(sourceText: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) = "SetText";
+            inst fn SetText_Il2CppArray_i32_i32_13(sourceText: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, start: i32, length: i32) = "SetText";
             inst fn SetText_Il2CppString0(sourceText: __il::Gc<__il::Il2CppString>) = "SetText";
             inst fn SetText_Il2CppString__cordl_bool1(sourceText: __il::Gc<__il::Il2CppString>, syncTextInputBox: bool) = "SetText";
             inst fn SetText_Il2CppString_f32_2(sourceText: __il::Gc<__il::Il2CppString>, arg0: f32) = "SetText";

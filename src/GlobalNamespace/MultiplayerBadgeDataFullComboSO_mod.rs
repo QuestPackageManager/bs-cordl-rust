@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerBadgeDataFullComboSO")]
 cordl_type! {
     #[il2cpp("", "MultiplayerBadgeDataFullComboSO", feature = "MultiplayerBadgeDataFullComboSO")]
-    class MultiplayerBadgeDataFullComboSO: crate::GlobalNamespace::MultiplayerBadgeDataSO {
+    class MultiplayerBadgeDataFullComboSO: crate::GlobalNamespace::MultiplayerBadgeDataSO, marker = UnityObject {
         fields {
             pub _weight: f32,
         }

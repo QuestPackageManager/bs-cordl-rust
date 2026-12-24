@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CampaignFlowCoordinator")]
 cordl_type! {
     #[il2cpp("", "CampaignFlowCoordinator", feature = "CampaignFlowCoordinator")]
-    class CampaignFlowCoordinator: crate::HMUI::FlowCoordinator {
+    class CampaignFlowCoordinator: crate::HMUI::FlowCoordinator, marker = UnityObject {
         fields {
             pub _defaultLightsPreset: __il::Gc<crate::GlobalNamespace::MenuLightsPresetSO>,
             pub _resultsClearedLightsPreset: __il::Gc<crate::GlobalNamespace::MenuLightsPresetSO>,

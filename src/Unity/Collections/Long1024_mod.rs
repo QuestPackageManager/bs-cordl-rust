@@ -11,7 +11,7 @@ cordl_type! {
             pub f1: crate::Unity::Collections::Long512,
         }
         methods {
-            inst fn ElementAt(index: i32) -> __il::ByRefMut<i64>;
+            inst fn ElementAt(index: i32) -> i64 as __il::ByRefMut<i64>;
             inst fn get_Length() -> i32;
             inst fn set_Length(value: i32);
         }

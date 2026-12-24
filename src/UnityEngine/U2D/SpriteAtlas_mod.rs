@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+U2D+SpriteAtlas")]
 cordl_type! {
     #[il2cpp("UnityEngine.U2D", "SpriteAtlas", feature = "UnityEngine+U2D+SpriteAtlas")]
-    class SpriteAtlas: crate::UnityEngine::Object {
+    class SpriteAtlas: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             inst fn CanBindTo(sprite: __il::Gc<crate::UnityEngine::Sprite>) -> bool;
             static fn CanBindTo_Injected(_unity_self: crate::System::IntPtr, sprite: crate::System::IntPtr) -> bool;

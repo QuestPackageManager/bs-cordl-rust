@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PracticeViewController")]
 cordl_type! {
     #[il2cpp("", "PracticeViewController", feature = "PracticeViewController")]
-    class PracticeViewController: crate::HMUI::ViewController {
+    class PracticeViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _levelBar: __il::Gc<crate::GlobalNamespace::LevelBar>,
             pub _songStartSlider: __il::Gc<crate::HMUI::TimeSlider>,

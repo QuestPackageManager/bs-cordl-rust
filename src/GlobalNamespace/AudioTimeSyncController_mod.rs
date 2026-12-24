@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AudioTimeSyncController")]
 cordl_type! {
     #[il2cpp("", "AudioTimeSyncController", feature = "AudioTimeSyncController")]
-    class AudioTimeSyncController: crate::UnityEngine::MonoBehaviour {
+    class AudioTimeSyncController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IAudioTimeSource,
         }

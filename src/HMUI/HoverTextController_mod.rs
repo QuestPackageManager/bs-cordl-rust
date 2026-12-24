@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+HoverTextController")]
 cordl_type! {
     #[il2cpp("HMUI", "HoverTextController", feature = "HMUI+HoverTextController")]
-    class HoverTextController: crate::UnityEngine::MonoBehaviour {
+    class HoverTextController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _textMesh: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _fadeInDelay: f32,

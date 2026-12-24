@@ -7,7 +7,7 @@ cordl_type! {
             pub _modifiers_k__BackingField: crate::UnityEngine::EventModifiers,
             pub _mousePosition_k__BackingField: crate::UnityEngine::Vector2,
             pub _localMousePosition_k__BackingField: crate::UnityEngine::Vector2,
-            pub _character_k__BackingField: u16,
+            pub _character_k__BackingField: __il::Il2CppChar,
             pub _keyCode_k__BackingField: crate::UnityEngine::KeyCode,
         }
         methods {

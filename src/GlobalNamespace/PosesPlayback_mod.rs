@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PosesPlayback")]
 cordl_type! {
     #[il2cpp("", "PosesPlayback", feature = "PosesPlayback")]
-    class PosesPlayback: crate::UnityEngine::MonoBehaviour {
+    class PosesPlayback: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioTimeSyncController: __il::Gc<crate::GlobalNamespace::AudioTimeSyncController>,
             pub _logger: __il::Gc<crate::GlobalNamespace::IBeatSaberLogger>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLobbyAvatarPlaceManager")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLobbyAvatarPlaceManager", feature = "MultiplayerLobbyAvatarPlaceManager")]
-    class MultiplayerLobbyAvatarPlaceManager: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLobbyAvatarPlaceManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _lobbyStateDataModel: __il::Gc<crate::GlobalNamespace::ILobbyStateDataModel>,
             pub _avatarPlacesPool: __il::Gc<crate::GlobalNamespace::MultiplayerLobbyAvatarPlace_Pool>,

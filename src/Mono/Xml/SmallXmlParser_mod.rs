@@ -10,7 +10,7 @@ cordl_type! {
             pub xmlSpaces: __il::Gc<crate::System::Collections::Stack>,
             pub xmlSpace: __il::Gc<__il::Il2CppString>,
             pub buffer: __il::Gc<crate::System::Text::StringBuilder>,
-            pub nameBuffer: __il::Gc<__il::Il2CppArray<char>>,
+            pub nameBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub isWhitespace: bool,
             pub attributes: __il::Gc<crate::Mono::Xml::SmallXmlParser_AttrListImpl>,
             pub line: i32,
@@ -31,7 +31,7 @@ cordl_type! {
             inst fn Expect(c: i32);
             inst fn HandleBufferedContent();
             inst fn HandleWhitespaces();
-            inst fn IsNameChar(c: char, start: bool) -> bool;
+            inst fn IsNameChar(c: __il::Il2CppChar, start: bool) -> bool;
             inst fn IsWhitespace(c: i32) -> bool;
             ctor fn New();
             inst fn Parse(input: __il::Gc<crate::System::IO::TextReader>, handler: __il::Gc<crate::Mono::Xml::SmallXmlParser_IContentHandler>);
@@ -45,7 +45,7 @@ cordl_type! {
             inst fn ReadContent();
             inst fn ReadName() -> __il::Gc<__il::Il2CppString>;
             inst fn ReadReference();
-            inst fn ReadUntil(until: char, handleReferences: bool) -> __il::Gc<__il::Il2CppString>;
+            inst fn ReadUntil(until: __il::Il2CppChar, handleReferences: bool) -> __il::Gc<__il::Il2CppString>;
             inst fn SkipWhitespaces_0() = "SkipWhitespaces";
             inst fn SkipWhitespaces__cordl_bool1(expected: bool) = "SkipWhitespaces";
             inst fn UnexpectedEndError() -> __il::Gc<crate::System::Exception>;
@@ -81,7 +81,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Mono+Xml+SmallXmlParser+IAttrList")]
 cordl_type! {
     #[il2cpp("Mono.Xml", "SmallXmlParser/IAttrList", feature = "Mono+Xml+SmallXmlParser+IAttrList")]
-    interface SmallXmlParser_IAttrList {
+    interface SmallXmlParser_IAttrList, contract = SmallXmlParser_IAttrList_Methods {
         methods {
             virtual(1) fn GetName(i: i32) -> __il::Gc<__il::Il2CppString>;
             virtual(3) fn GetValue_Il2CppString1(name: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "GetValue";
@@ -95,7 +95,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Mono+Xml+SmallXmlParser+IContentHandler")]
 cordl_type! {
     #[il2cpp("Mono.Xml", "SmallXmlParser/IContentHandler", feature = "Mono+Xml+SmallXmlParser+IContentHandler")]
-    interface SmallXmlParser_IContentHandler {
+    interface SmallXmlParser_IContentHandler, contract = SmallXmlParser_IContentHandler_Methods {
         methods {
             virtual(5) fn OnChars(text: __il::Gc<__il::Il2CppString>);
             virtual(3) fn OnEndElement(name: __il::Gc<__il::Il2CppString>);

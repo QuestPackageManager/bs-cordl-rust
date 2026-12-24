@@ -19,7 +19,7 @@ cordl_type! {
             static fn GetOrCreate_u32_0<TContext>(alignment: u32) -> crate::Unity::Burst::SharedStatic_1<T> = "GetOrCreate";
             static fn GetOrCreate_u32_1<TContext, TSubContext>(alignment: u32) -> crate::Unity::Burst::SharedStatic_1<T> = "GetOrCreate";
             inst fn _ctor(buffer: __il::Gc<__il::Il2CppObject>) = ".ctor";
-            inst fn get_Data() -> __il::ByRefMut<T>;
+            inst fn get_Data() -> T as __il::ByRefMut<T>;
             inst fn get_UnsafeDataPointer() -> __il::Gc<__il::Il2CppObject>;
         }
     }

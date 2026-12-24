@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSceneObjectTransformType")]
 cordl_type! {
     #[il2cpp("", "OVRSceneObjectTransformType", feature = "OVRSceneObjectTransformType")]
-    class OVRSceneObjectTransformType: crate::UnityEngine::MonoBehaviour {
+    class OVRSceneObjectTransformType: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub TransformType: crate::GlobalNamespace::OVRSceneObjectTransformType_Transformation,
         }

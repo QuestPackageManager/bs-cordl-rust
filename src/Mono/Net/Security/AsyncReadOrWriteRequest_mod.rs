@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Mono+Net+Security+AsyncReadOrWriteRequest")]
 cordl_type! {
     #[il2cpp("Mono.Net.Security", "AsyncReadOrWriteRequest", feature = "Mono+Net+Security+AsyncReadOrWriteRequest")]
-    class AsyncReadOrWriteRequest: crate::Mono::Net::Security::AsyncProtocolRequest {
+    class AsyncReadOrWriteRequest: crate::Mono::Net::Security::AsyncProtocolRequest, contract = AsyncReadOrWriteRequest_Methods {
         fields {
             pub _UserBuffer_k__BackingField: __il::Gc<crate::Mono::Net::Security::BufferOffsetSize>,
             pub _CurrentSize_k__BackingField: i32,

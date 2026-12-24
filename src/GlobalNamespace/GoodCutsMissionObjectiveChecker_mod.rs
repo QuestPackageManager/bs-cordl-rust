@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GoodCutsMissionObjectiveChecker")]
 cordl_type! {
     #[il2cpp("", "GoodCutsMissionObjectiveChecker", feature = "GoodCutsMissionObjectiveChecker")]
-    class GoodCutsMissionObjectiveChecker: crate::GlobalNamespace::SimpleValueMissionObjectiveChecker {
+    class GoodCutsMissionObjectiveChecker: crate::GlobalNamespace::SimpleValueMissionObjectiveChecker, marker = UnityObject {
         fields {
             pub _beatmapObjectManager: __il::Gc<crate::GlobalNamespace::BeatmapObjectManager>,
         }

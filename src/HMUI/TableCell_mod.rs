@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+TableCell")]
 cordl_type! {
     #[il2cpp("HMUI", "TableCell", feature = "HMUI+TableCell")]
-    class TableCell: crate::HMUI::SelectableCell, fields_at = 0x64 {
+    class TableCell: crate::HMUI::SelectableCell, fields_at = 0x64, marker = UnityObject {
         fields {
             pub _idx_k__BackingField: i32,
             pub _reuseIdentifier: __il::Gc<__il::Il2CppString>,

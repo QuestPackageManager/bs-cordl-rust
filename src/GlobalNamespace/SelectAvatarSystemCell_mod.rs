@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SelectAvatarSystemCell")]
 cordl_type! {
     #[il2cpp("", "SelectAvatarSystemCell", feature = "SelectAvatarSystemCell")]
-    class SelectAvatarSystemCell: crate::HMUI::TableCell {
+    class SelectAvatarSystemCell: crate::HMUI::TableCell, marker = UnityObject {
         fields {
             pub _avatarSystemCollection: __il::Gc<crate::BeatSaber::AvatarCore::AvatarSystemCollection>,
             pub didSetAvatarSystemPreferredEvent: __il::Gc<crate::System::Action_1<__il::Gc<crate::BeatSaber::AvatarCore::IAvatarSystemMetadata>>>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+CurvedCanvasSettings")]
 cordl_type! {
     #[il2cpp("HMUI", "CurvedCanvasSettings", feature = "HMUI+CurvedCanvasSettings")]
-    class CurvedCanvasSettings: crate::UnityEngine::UI::Graphic, fields_at = 0xa4 {
+    class CurvedCanvasSettings: crate::UnityEngine::UI::Graphic, fields_at = 0xa4, marker = UnityObject {
         fields {
             pub _radius: f32,
             pub _useFlatInEditMode: bool,

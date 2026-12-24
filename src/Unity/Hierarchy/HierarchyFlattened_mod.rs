@@ -42,7 +42,7 @@ cordl_type! {
             inst fn _ctor_Hierarchy0(hierarchy: __il::Gc<crate::Unity::Hierarchy::Hierarchy>) = ".ctor";
             inst fn _ctor_IntPtr_Hierarchy_IntPtr_i32_i32_1(nativePtr: crate::System::IntPtr, hierarchy: __il::Gc<crate::Unity::Hierarchy::Hierarchy>, flattenedNodesPtr: crate::System::IntPtr, flattenedNodesCount: i32, version: i32) = ".ctor";
             inst fn get_IsCreated() -> bool;
-            inst fn get_Item(index: i32) -> __il::ByRefMut<crate::Unity::Hierarchy::HierarchyFlattenedNode>;
+            inst fn get_Item(index: i32) -> crate::Unity::Hierarchy::HierarchyFlattenedNode as __il::ByRefMut<crate::Unity::Hierarchy::HierarchyFlattenedNode>;
             inst fn get_UpdateNeeded() -> bool;
             static fn get_UpdateNeeded_Injected(_unity_self: crate::System::IntPtr) -> bool;
             inst fn get_Version() -> i32;
@@ -71,7 +71,7 @@ cordl_type! {
         methods {
             inst fn MoveNext() -> bool;
             inst fn _ctor(hierarchyFlattened: __il::Gc<crate::Unity::Hierarchy::HierarchyFlattened>) = ".ctor";
-            inst fn get_Current() -> __il::ByRefMut<crate::Unity::Hierarchy::HierarchyFlattenedNode>;
+            inst fn get_Current() -> crate::Unity::Hierarchy::HierarchyFlattenedNode as __il::ByRefMut<crate::Unity::Hierarchy::HierarchyFlattenedNode>;
         }
     }
 }

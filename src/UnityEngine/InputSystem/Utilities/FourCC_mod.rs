@@ -16,8 +16,8 @@ cordl_type! {
             virtual(2) fn GetHashCode() -> i32;
             static fn ToInt32(fourCC: crate::UnityEngine::InputSystem::Utilities::FourCC) -> i32;
             virtual(3) fn ToString() -> __il::Gc<__il::Il2CppString>;
+            inst fn _ctor_Il2CppChar_Il2CppChar_Il2CppChar_Il2CppChar1(a: __il::Il2CppChar, b: __il::Il2CppChar, c: __il::Il2CppChar, d: __il::Il2CppChar) = ".ctor";
             inst fn _ctor_Il2CppString2(str: __il::Gc<__il::Il2CppString>) = ".ctor";
-            inst fn _ctor__cordl_char__cordl_char__cordl_char__cordl_char1(a: char, b: char, c: char, d: char) = ".ctor";
             inst fn _ctor_i32_0(code: i32) = ".ctor";
             static fn op_Equality(left: crate::UnityEngine::InputSystem::Utilities::FourCC, right: crate::UnityEngine::InputSystem::Utilities::FourCC) -> bool;
             static fn op_Implicit_FourCC0(fourCC: crate::UnityEngine::InputSystem::Utilities::FourCC) -> i32 = "op_Implicit";

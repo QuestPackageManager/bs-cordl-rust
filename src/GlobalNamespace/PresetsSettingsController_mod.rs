@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PresetsSettingsController")]
 cordl_type! {
     #[il2cpp("", "PresetsSettingsController", feature = "PresetsSettingsController")]
-    class PresetsSettingsController: crate::GlobalNamespace::ListSettingsController {
+    class PresetsSettingsController: crate::GlobalNamespace::ListSettingsController, marker = UnityObject {
         fields {
             pub _presets: __il::Gc<crate::GlobalNamespace::NamedPresetsSO>,
             pub _limitNumberOfElements: bool,

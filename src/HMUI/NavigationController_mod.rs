@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+NavigationController")]
 cordl_type! {
     #[il2cpp("HMUI", "NavigationController", feature = "HMUI+NavigationController")]
-    class NavigationController: crate::HMUI::ContainerViewController {
+    class NavigationController: crate::HMUI::ContainerViewController, marker = UnityObject {
         fields {
             pub _orientation: crate::HMUI::NavigationController_Orientation,
             pub _reversedStacking: bool,

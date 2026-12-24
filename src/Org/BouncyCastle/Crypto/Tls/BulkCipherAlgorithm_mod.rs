@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+BulkCipherAlgorithm")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "BulkCipherAlgorithm", feature = "Org+BouncyCastle+Crypto+Tls+BulkCipherAlgorithm")]
-    class BulkCipherAlgorithm: __il::Il2CppObject {
+    class BulkCipherAlgorithm: __il::Il2CppObject, contract = BulkCipherAlgorithm_Methods {
         consts {
             aes: i32 = 6i32;
             cls_3des: i32 = 4i32;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StandardLevelDetailView")]
 cordl_type! {
     #[il2cpp("", "StandardLevelDetailView", feature = "StandardLevelDetailView")]
-    class StandardLevelDetailView: crate::UnityEngine::MonoBehaviour {
+    class StandardLevelDetailView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _actionButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _actionButtonText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OSCE+Analytics+AnalyticsManager")]
 cordl_type! {
     #[il2cpp("OSCE.Analytics", "AnalyticsManager", feature = "OSCE+Analytics+AnalyticsManager")]
-    class AnalyticsManager: crate::UnityEngine::MonoBehaviour {
+    class AnalyticsManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _graphApiBaseUrl: __il::Gc<__il::Il2CppString>,
             pub _activeModeAfterAuth: crate::OSCE::Analytics::AnalyticsSystemModeEnum,

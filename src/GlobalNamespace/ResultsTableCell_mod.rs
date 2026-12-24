@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ResultsTableCell")]
 cordl_type! {
     #[il2cpp("", "ResultsTableCell", feature = "ResultsTableCell")]
-    class ResultsTableCell: crate::GlobalNamespace::TableCellWithSeparator {
+    class ResultsTableCell: crate::GlobalNamespace::TableCellWithSeparator, marker = UnityObject {
         fields {
             pub _border: __il::Gc<crate::UnityEngine::GameObject>,
             pub _orderText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

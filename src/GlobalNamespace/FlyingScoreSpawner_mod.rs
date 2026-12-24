@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FlyingScoreSpawner")]
 cordl_type! {
     #[il2cpp("", "FlyingScoreSpawner", feature = "FlyingScoreSpawner")]
-    class FlyingScoreSpawner: crate::UnityEngine::MonoBehaviour {
+    class FlyingScoreSpawner: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IFlyingObjectEffectDidFinishEvent,
         }

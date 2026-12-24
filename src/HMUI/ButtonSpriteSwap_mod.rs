@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+ButtonSpriteSwap")]
 cordl_type! {
     #[il2cpp("HMUI", "ButtonSpriteSwap", feature = "HMUI+ButtonSpriteSwap")]
-    class ButtonSpriteSwap: crate::UnityEngine::MonoBehaviour {
+    class ButtonSpriteSwap: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _normalStateSprite: __il::Gc<crate::UnityEngine::Sprite>,
             pub _highlightStateSprite: __il::Gc<crate::UnityEngine::Sprite>,

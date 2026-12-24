@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnvironmentStartEndSongAudioEffect")]
 cordl_type! {
     #[il2cpp("", "EnvironmentStartEndSongAudioEffect", feature = "EnvironmentStartEndSongAudioEffect")]
-    class EnvironmentStartEndSongAudioEffect: crate::UnityEngine::MonoBehaviour {
+    class EnvironmentStartEndSongAudioEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _playStartSongForNonZeroStartSongTime: bool,
             pub _songFinishedAheadTime: f32,

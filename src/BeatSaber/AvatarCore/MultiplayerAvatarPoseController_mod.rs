@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+AvatarCore+MultiplayerAvatarPoseController")]
 cordl_type! {
     #[il2cpp("BeatSaber.AvatarCore", "MultiplayerAvatarPoseController", feature = "BeatSaber+AvatarCore+MultiplayerAvatarPoseController")]
-    class MultiplayerAvatarPoseController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerAvatarPoseController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _leftSaberTransform: __il::Gc<crate::UnityEngine::Transform>,
             pub _rightSaberTransform: __il::Gc<crate::UnityEngine::Transform>,

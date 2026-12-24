@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+SpawnOverDistance")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX", "SpawnOverDistance", feature = "UnityEngine+VFX+SpawnOverDistance")]
-    class SpawnOverDistance: crate::UnityEngine::VFX::VFXSpawnerCallbacks {
+    class SpawnOverDistance: crate::UnityEngine::VFX::VFXSpawnerCallbacks, marker = UnityObject {
         fields {
             pub m_OldPosition: crate::UnityEngine::Vector3,
         }

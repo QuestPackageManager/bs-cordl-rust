@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SteamLevelProductPacksSO")]
 cordl_type! {
     #[il2cpp("", "SteamLevelProductPacksSO", feature = "SteamLevelProductPacksSO")]
-    class SteamLevelProductPacksSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class SteamLevelProductPacksSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         implements {
             crate::GlobalNamespace::ILevelPackProductDataContainer_2<__il::Gc<crate::GlobalNamespace::SteamLevelProductCollectionModel_LevelPackProductData>, __il::Gc<crate::GlobalNamespace::SteamLevelProductCollectionModel_LevelProductData>>,
         }

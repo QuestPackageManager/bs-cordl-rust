@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+PolyShape")]
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "PolyShape", feature = "UnityEngine+ProBuilder+PolyShape")]
-    class PolyShape: crate::UnityEngine::MonoBehaviour {
+    class PolyShape: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_Mesh: __il::Gc<crate::UnityEngine::ProBuilder::ProBuilderMesh>,
             pub m_Points: __il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::Vector3>>,

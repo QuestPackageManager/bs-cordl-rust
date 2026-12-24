@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+Cryptography+ICryptoTransform")]
 cordl_type! {
     #[il2cpp("System.Security.Cryptography", "ICryptoTransform", feature = "System+Security+Cryptography+ICryptoTransform")]
-    interface ICryptoTransform {
+    interface ICryptoTransform, contract = ICryptoTransform_Methods {
         implements {
             crate::System::IDisposable,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+SpriteRenderer")]
 cordl_type! {
     #[il2cpp("UnityEngine", "SpriteRenderer", feature = "UnityEngine+SpriteRenderer")]
-    class SpriteRenderer: crate::UnityEngine::Renderer {
+    class SpriteRenderer: crate::UnityEngine::Renderer, marker = UnityObject {
         fields {
             pub m_SpriteChangeEvent: __il::Gc<crate::UnityEngine::Events::UnityEvent_1<__il::Gc<crate::UnityEngine::SpriteRenderer>>>,
         }

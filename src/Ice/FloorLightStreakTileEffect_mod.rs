@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Ice+FloorLightStreakTileEffect")]
 cordl_type! {
     #[il2cpp("Ice", "FloorLightStreakTileEffect", feature = "Ice+FloorLightStreakTileEffect")]
-    class FloorLightStreakTileEffect: crate::GlobalNamespace::AbstractPoolContainer {
+    class FloorLightStreakTileEffect: crate::GlobalNamespace::AbstractPoolContainer, marker = UnityObject {
         fields {
             pub _stayOnTileDuration: f32,
             pub _floorLightTilesGrid: __il::Gc<crate::Ice::FloorLightTilesGrid>,

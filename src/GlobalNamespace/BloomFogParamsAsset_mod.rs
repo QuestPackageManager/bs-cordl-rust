@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomFogParamsAsset")]
 cordl_type! {
     #[il2cpp("", "BloomFogParamsAsset", feature = "BloomFogParamsAsset")]
-    class BloomFogParamsAsset: crate::UnityEngine::Playables::PlayableAsset {
+    class BloomFogParamsAsset: crate::UnityEngine::Playables::PlayableAsset, marker = UnityObject {
         implements {
             crate::UnityEngine::Timeline::ITimelineClipAsset,
         }

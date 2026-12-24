@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+SubOvfInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "SubOvfInstruction", feature = "System+Linq+Expressions+Interpreter+SubOvfInstruction")]
-    class SubOvfInstruction: crate::System::Linq::Expressions::Interpreter::Instruction {
+    class SubOvfInstruction: crate::System::Linq::Expressions::Interpreter::Instruction, contract = SubOvfInstruction_Methods {
         types {
             #[cfg(feature = "System+Linq+Expressions+Interpreter+SubOvfInstruction+SubOvfInt16")]
             pub SubOvfInt16 = crate::System::Linq::Expressions::Interpreter::SubOvfInstruction_SubOvfInt16;

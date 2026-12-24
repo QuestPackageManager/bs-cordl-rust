@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+DepthOfField")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "DepthOfField", feature = "UnityEngine+Rendering+Universal+DepthOfField")]
-    class DepthOfField: crate::UnityEngine::Rendering::VolumeComponent {
+    class DepthOfField: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

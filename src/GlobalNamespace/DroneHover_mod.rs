@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DroneHover")]
 cordl_type! {
     #[il2cpp("", "DroneHover", feature = "DroneHover")]
-    class DroneHover: crate::UnityEngine::MonoBehaviour {
+    class DroneHover: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _hoverAreaPerAxis: crate::UnityEngine::Vector3,
             pub _speed: f32,

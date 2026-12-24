@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BasicUIAudioManager")]
 cordl_type! {
     #[il2cpp("", "BasicUIAudioManager", feature = "BasicUIAudioManager")]
-    class BasicUIAudioManager: crate::UnityEngine::MonoBehaviour {
+    class BasicUIAudioManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _buttonClickEvents: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::Signal>>>,
             pub _audioSources: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::AudioSource>>>,

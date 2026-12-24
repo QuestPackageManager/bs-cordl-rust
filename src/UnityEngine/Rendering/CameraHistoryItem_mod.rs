@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+CameraHistoryItem")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "CameraHistoryItem", feature = "UnityEngine+Rendering+CameraHistoryItem")]
-    class CameraHistoryItem: crate::UnityEngine::Rendering::ContextItem {
+    class CameraHistoryItem: crate::UnityEngine::Rendering::ContextItem, contract = CameraHistoryItem_Methods {
         fields {
             pub m_owner: __il::Gc<crate::UnityEngine::Rendering::BufferedRTHandleSystem>,
             pub m_TypeId: u32,

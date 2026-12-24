@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+NameType")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "NameType", feature = "Org+BouncyCastle+Crypto+Tls+NameType")]
-    class NameType: __il::Il2CppObject {
+    class NameType: __il::Il2CppObject, contract = NameType_Methods {
         consts {
             host_name: u8 = 0u8;
         }

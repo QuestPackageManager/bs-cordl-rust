@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+FlowCoordinator")]
 cordl_type! {
     #[il2cpp("HMUI", "FlowCoordinator", feature = "HMUI+FlowCoordinator")]
-    class FlowCoordinator: crate::UnityEngine::MonoBehaviour {
+    class FlowCoordinator: crate::UnityEngine::MonoBehaviour, contract = FlowCoordinator_Methods, marker = UnityObject {
         fields {
             pub _baseInputModule: __il::Gc<crate::UnityEngine::EventSystems::BaseInputModule>,
             pub _screenSystem: __il::Gc<crate::HMUI::ScreenSystem>,
@@ -31,7 +31,7 @@ cordl_type! {
             virtual(10) fn BackButtonWasPressed(topViewController: __il::Gc<crate::HMUI::ViewController>);
             inst fn CanPressBackButton() -> bool;
             inst fn Deactivate(removedFromHierarchy: bool, screenSystemDisabling: bool);
-            virtual(4) fn DidActivate(firstActivation: bool, addedToHierarchy: bool, screenSystemEnabling: bool);
+            abstract(4) fn DidActivate(firstActivation: bool, addedToHierarchy: bool, screenSystemEnabling: bool);
             virtual(5) fn DidDeactivate(removedFromHierarchy: bool, screenSystemDisabling: bool);
             inst fn DismissChildFlowCoordinatorsRecursively(immediately: bool) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn DismissChildViewControllersRecursively(immediately: bool) -> __il::Gc<crate::System::Threading::Tasks::Task>;

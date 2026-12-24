@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnterPlayerGuestNameViewController")]
 cordl_type! {
     #[il2cpp("", "EnterPlayerGuestNameViewController", feature = "EnterPlayerGuestNameViewController")]
-    class EnterPlayerGuestNameViewController: crate::HMUI::ViewController {
+    class EnterPlayerGuestNameViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _playerNameWasEnteredSignal: __il::Gc<crate::GlobalNamespace::StringSignal>,
             pub _uiKeyboard: __il::Gc<crate::HMUI::UIKeyboard>,

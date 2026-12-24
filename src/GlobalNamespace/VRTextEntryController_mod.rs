@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VRTextEntryController")]
 cordl_type! {
     #[il2cpp("", "VRTextEntryController", feature = "VRTextEntryController")]
-    class VRTextEntryController: crate::UnityEngine::MonoBehaviour {
+    class VRTextEntryController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _uiKeyboard: __il::Gc<crate::GlobalNamespace::UIKeyboard>,
             pub _text: __il::Gc<crate::TMPro::TextMeshProUGUI>,
@@ -18,7 +18,7 @@ cordl_type! {
             inst fn Awake();
             inst fn BlinkCursor() -> __il::Gc<crate::System::Collections::IEnumerator>;
             inst fn HandleUIKeyboardDeleteButtonWasPressed();
-            inst fn HandleUIKeyboardTextKeyWasPressed(key: char);
+            inst fn HandleUIKeyboardTextKeyWasPressed(key: __il::Il2CppChar);
             ctor fn New();
             inst fn OnDisable();
             inst fn OnEnable();

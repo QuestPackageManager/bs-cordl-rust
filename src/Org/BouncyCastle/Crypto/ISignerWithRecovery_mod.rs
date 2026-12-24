@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+ISignerWithRecovery")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto", "ISignerWithRecovery", feature = "Org+BouncyCastle+Crypto+ISignerWithRecovery")]
-    interface ISignerWithRecovery {
+    interface ISignerWithRecovery, contract = ISignerWithRecovery_Methods {
         implements {
             crate::Org::BouncyCastle::Crypto::ISigner,
         }

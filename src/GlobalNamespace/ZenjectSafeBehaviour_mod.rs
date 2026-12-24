@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ZenjectSafeBehaviour")]
 cordl_type! {
     #[il2cpp("", "ZenjectSafeBehaviour", feature = "ZenjectSafeBehaviour")]
-    class ZenjectSafeBehaviour: crate::UnityEngine::MonoBehaviour {
+    class ZenjectSafeBehaviour: crate::UnityEngine::MonoBehaviour, contract = ZenjectSafeBehaviour_Methods, marker = UnityObject {
         fields {
             pub _isInjected: bool,
             pub _wasOnEnableCalled: bool,

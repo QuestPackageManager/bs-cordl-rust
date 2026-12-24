@@ -19,7 +19,7 @@ cordl_type! {
             inst fn CopyToNativeArray(buffer: crate::Unity::Collections::NativeArray_1<crate::UnityEngine::ContactPairPoint>);
             inst fn ExtractContacts(managedContainer: __il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::ContactPoint>>, flipped: bool) -> i32;
             inst fn ExtractContactsArray(managedContainer: __il::Gc<__il::Il2CppArray<crate::UnityEngine::ContactPoint>>, flipped: bool) -> i32;
-            inst fn GetContactPoint(index: i32) -> __il::ByRefMut<crate::UnityEngine::ContactPairPoint>;
+            inst fn GetContactPoint(index: i32) -> crate::UnityEngine::ContactPairPoint as __il::ByRefMut<crate::UnityEngine::ContactPairPoint>;
             inst fn GetContactPointFaceIndex(contactIndex: i32) -> u32;
             inst fn GetContactPoint_Internal(index: i32) -> __il::Gc<__il::Il2CppObject>;
             inst fn get_Collider() -> __il::Gc<crate::UnityEngine::Collider>;

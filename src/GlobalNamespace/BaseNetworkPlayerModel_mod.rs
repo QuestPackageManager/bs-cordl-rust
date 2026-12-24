@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BaseNetworkPlayerModel")]
 cordl_type! {
     #[il2cpp("", "BaseNetworkPlayerModel", feature = "BaseNetworkPlayerModel")]
-    class BaseNetworkPlayerModel: crate::GlobalNamespace::StandaloneMonobehavior {
+    class BaseNetworkPlayerModel: crate::GlobalNamespace::StandaloneMonobehavior, contract = BaseNetworkPlayerModel_Methods, marker = UnityObject {
         implements {
             crate::GlobalNamespace::INetworkPlayerModel,
         }

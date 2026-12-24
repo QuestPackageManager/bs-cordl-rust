@@ -6,16 +6,16 @@ cordl_type! {
         fields {
             pub value: __il::Gc<__il::Il2CppString>,
             pub index: i32,
-            pub separator: u16,
+            pub separator: __il::Il2CppChar,
             pub buffer: __il::Gc<crate::System::Text::StringBuilder>,
         }
         methods {
             inst fn HasMoreTokens() -> bool;
+            ctor fn New_Il2CppChar1(oid: __il::Gc<__il::Il2CppString>, separator: __il::Il2CppChar);
             ctor fn New_Il2CppString0(oid: __il::Gc<__il::Il2CppString>);
-            ctor fn New__cordl_char1(oid: __il::Gc<__il::Il2CppString>, separator: char);
             inst fn NextToken() -> __il::Gc<__il::Il2CppString>;
+            inst fn _ctor_Il2CppChar1(oid: __il::Gc<__il::Il2CppString>, separator: __il::Il2CppChar) = ".ctor";
             inst fn _ctor_Il2CppString0(oid: __il::Gc<__il::Il2CppString>) = ".ctor";
-            inst fn _ctor__cordl_char1(oid: __il::Gc<__il::Il2CppString>, separator: char) = ".ctor";
         }
     }
 }

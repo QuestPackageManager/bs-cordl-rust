@@ -5,7 +5,7 @@ cordl_type! {
     class AndroidJNISafe: __il::Il2CppObject {
         methods {
             static fn CallBooleanMethod(obj: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> bool;
-            static fn CallCharMethod(obj: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> char;
+            static fn CallCharMethod(obj: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> __il::Il2CppChar;
             static fn CallDoubleMethod(obj: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> f64;
             static fn CallFloatMethod(obj: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> f32;
             static fn CallIntMethod(obj: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> i32;
@@ -15,7 +15,7 @@ cordl_type! {
             static fn CallSByteMethod(obj: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> i8;
             static fn CallShortMethod(obj: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> i16;
             static fn CallStaticBooleanMethod(clazz: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> bool;
-            static fn CallStaticCharMethod(clazz: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> char;
+            static fn CallStaticCharMethod(clazz: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> __il::Il2CppChar;
             static fn CallStaticDoubleMethod(clazz: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> f64;
             static fn CallStaticFloatMethod(clazz: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> f32;
             static fn CallStaticIntMethod(clazz: crate::System::IntPtr, methodID: crate::System::IntPtr, args: crate::System::Span_1<crate::UnityEngine::jvalue>) -> i32;
@@ -35,7 +35,7 @@ cordl_type! {
             static fn FindClass(name: __il::Gc<__il::Il2CppString>) -> crate::System::IntPtr;
             static fn FromBooleanArray(array: crate::System::IntPtr) -> __il::Gc<__il::Il2CppArray<bool>>;
             static fn FromByteArray(array: crate::System::IntPtr) -> __il::Gc<__il::Il2CppArray<u8>>;
-            static fn FromCharArray(array: crate::System::IntPtr) -> __il::Gc<__il::Il2CppArray<char>>;
+            static fn FromCharArray(array: crate::System::IntPtr) -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             static fn FromDoubleArray(array: crate::System::IntPtr) -> __il::Gc<__il::Il2CppArray<f64>>;
             static fn FromFloatArray(array: crate::System::IntPtr) -> __il::Gc<__il::Il2CppArray<f32>>;
             static fn FromIntArray(array: crate::System::IntPtr) -> __il::Gc<__il::Il2CppArray<i32>>;
@@ -45,7 +45,7 @@ cordl_type! {
             static fn FromShortArray(array: crate::System::IntPtr) -> __il::Gc<__il::Il2CppArray<i16>>;
             static fn GetArrayLength(array: crate::System::IntPtr) -> i32;
             static fn GetBooleanField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr) -> bool;
-            static fn GetCharField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr) -> char;
+            static fn GetCharField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr) -> __il::Il2CppChar;
             static fn GetDoubleField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr) -> f64;
             static fn GetFieldID(clazz: crate::System::IntPtr, name: __il::Gc<__il::Il2CppString>, sig: __il::Gc<__il::Il2CppString>) -> crate::System::IntPtr;
             static fn GetFloatField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr) -> f32;
@@ -58,7 +58,7 @@ cordl_type! {
             static fn GetSByteField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr) -> i8;
             static fn GetShortField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr) -> i16;
             static fn GetStaticBooleanField(clazz: crate::System::IntPtr, fieldID: crate::System::IntPtr) -> bool;
-            static fn GetStaticCharField(clazz: crate::System::IntPtr, fieldID: crate::System::IntPtr) -> char;
+            static fn GetStaticCharField(clazz: crate::System::IntPtr, fieldID: crate::System::IntPtr) -> __il::Il2CppChar;
             static fn GetStaticDoubleField(clazz: crate::System::IntPtr, fieldID: crate::System::IntPtr) -> f64;
             static fn GetStaticFieldID(clazz: crate::System::IntPtr, name: __il::Gc<__il::Il2CppString>, sig: __il::Gc<__il::Il2CppString>) -> crate::System::IntPtr;
             static fn GetStaticFloatField(clazz: crate::System::IntPtr, fieldID: crate::System::IntPtr) -> f32;
@@ -76,7 +76,7 @@ cordl_type! {
             static fn PushLocalFrame(capacity: i32);
             static fn QueueDeleteGlobalRef(globalref: crate::System::IntPtr);
             static fn SetBooleanField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: bool);
-            static fn SetCharField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: char);
+            static fn SetCharField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: __il::Il2CppChar);
             static fn SetDoubleField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: f64);
             static fn SetFloatField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: f32);
             static fn SetIntField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: i32);
@@ -85,7 +85,7 @@ cordl_type! {
             static fn SetSByteField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: i8);
             static fn SetShortField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: i16);
             static fn SetStaticBooleanField(clazz: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: bool);
-            static fn SetStaticCharField(clazz: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: char);
+            static fn SetStaticCharField(clazz: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: __il::Il2CppChar);
             static fn SetStaticDoubleField(clazz: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: f64);
             static fn SetStaticFloatField(clazz: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: f32);
             static fn SetStaticIntField(clazz: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: i32);
@@ -97,7 +97,7 @@ cordl_type! {
             static fn SetStringField(obj: crate::System::IntPtr, fieldID: crate::System::IntPtr, val: __il::Gc<__il::Il2CppString>);
             static fn ToBooleanArray(array: __il::Gc<__il::Il2CppArray<bool>>) -> crate::System::IntPtr;
             static fn ToByteArray(array: __il::Gc<__il::Il2CppArray<u8>>) -> crate::System::IntPtr;
-            static fn ToCharArray(array: __il::Gc<__il::Il2CppArray<char>>) -> crate::System::IntPtr;
+            static fn ToCharArray(array: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> crate::System::IntPtr;
             static fn ToDoubleArray(array: __il::Gc<__il::Il2CppArray<f64>>) -> crate::System::IntPtr;
             static fn ToFloatArray(array: __il::Gc<__il::Il2CppArray<f32>>) -> crate::System::IntPtr;
             static fn ToIntArray(array: __il::Gc<__il::Il2CppArray<i32>>) -> crate::System::IntPtr;

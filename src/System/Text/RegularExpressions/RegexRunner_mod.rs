@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Text+RegularExpressions+RegexRunner")]
 cordl_type! {
     #[il2cpp("System.Text.RegularExpressions", "RegexRunner", feature = "System+Text+RegularExpressions+RegexRunner")]
-    class RegexRunner: __il::Il2CppObject {
+    class RegexRunner: __il::Il2CppObject, contract = RegexRunner_Methods {
         fields {
             pub runtextbeg: i32,
             pub runtextend: i32,
@@ -36,10 +36,10 @@ cordl_type! {
             inst fn DoubleStack();
             inst fn DoubleTrack();
             inst fn EnsureStorage();
-            virtual(5) fn FindFirstChar() -> bool;
-            virtual(4) fn Go();
+            abstract(5) fn FindFirstChar() -> bool;
+            abstract(4) fn Go();
             inst fn InitMatch();
-            virtual(6) fn InitTrackCount();
+            abstract(6) fn InitTrackCount();
             inst fn IsBoundary(index: i32, startpos: i32, endpos: i32) -> bool;
             inst fn IsECMABoundary(index: i32, startpos: i32, endpos: i32) -> bool;
             inst fn IsMatched(cap: i32) -> bool;

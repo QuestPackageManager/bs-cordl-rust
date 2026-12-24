@@ -108,7 +108,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Audio+ProcessorInstance+IContext")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "ProcessorInstance/IContext", feature = "UnityEngine+Audio+ProcessorInstance+IContext")]
-    interface ProcessorInstance_IContext {
+    interface ProcessorInstance_IContext, contract = ProcessorInstance_IContext_Methods {
         methods {
             virtual(0) fn GetAvailableData(handle: crate::Unity::Audio::Handle) -> crate::UnityEngine::Audio::ProcessorInstance_AvailableData;
             virtual(1) fn SendData(handle: crate::Unity::Audio::Handle, data: __il::Gc<__il::Il2CppObject>, _cordl_size: i32, align: i32, typehash: i64) -> bool;
@@ -118,7 +118,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Audio+ProcessorInstance+IControl_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "ProcessorInstance/IControl`1", feature = "UnityEngine+Audio+ProcessorInstance+IControl_1")]
-    interface ProcessorInstance_IControl_1<TRealtime> {
+    interface ProcessorInstance_IControl_1<TRealtime>, contract = ProcessorInstance_IControl_1_Methods {
         methods {
             virtual(0) fn Dispose(context: crate::UnityEngine::Audio::ControlContext, realtime: __il::ByRefMut<TRealtime>);
             virtual(2) fn OnMessage(context: crate::UnityEngine::Audio::ControlContext, pipe: crate::UnityEngine::Audio::ProcessorInstance_Pipe, message: crate::UnityEngine::Audio::ProcessorInstance_Message) -> crate::UnityEngine::Audio::ProcessorInstance_Response;
@@ -129,12 +129,12 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Audio+ProcessorInstance+IProcessor")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "ProcessorInstance/IProcessor", feature = "UnityEngine+Audio+ProcessorInstance+IProcessor")]
-    interface ProcessorInstance_IProcessor {}
+    interface ProcessorInstance_IProcessor, contract = ProcessorInstance_IProcessor_Methods {}
 }
 #[cfg(feature = "cordl_class_UnityEngine+Audio+ProcessorInstance+IRealtime")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "ProcessorInstance/IRealtime", feature = "UnityEngine+Audio+ProcessorInstance+IRealtime")]
-    interface ProcessorInstance_IRealtime {
+    interface ProcessorInstance_IRealtime, contract = ProcessorInstance_IRealtime_Methods {
         methods {
             virtual(0) fn Update(context: crate::UnityEngine::Audio::ProcessorInstance_UpdatedDataContext, pipe: crate::UnityEngine::Audio::ProcessorInstance_Pipe);
         }
@@ -160,7 +160,7 @@ cordl_type! {
             pub ManagedHandle: crate::System::IntPtr,
         }
         methods {
-            inst fn Get<T>() -> __il::ByRefMut<T>;
+            inst fn Get<T>() -> T as __il::ByRefMut<T>;
             inst fn Is<T>() -> bool;
         }
     }

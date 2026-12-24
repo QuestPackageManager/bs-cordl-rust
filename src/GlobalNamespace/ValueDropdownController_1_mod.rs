@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ValueDropdownController_1")]
 cordl_type! {
     #[il2cpp("", "ValueDropdownController`1", feature = "ValueDropdownController_1")]
-    class ValueDropdownController_1<T>: crate::UnityEngine::MonoBehaviour {
+    class ValueDropdownController_1<T>: crate::UnityEngine::MonoBehaviour, contract = ValueDropdownController_1_Methods, marker = UnityObject {
         fields {
             pub _simpleTextDropdown: __il::Gc<crate::HMUI::SimpleTextDropdown>,
             pub didSelectCellWithIdxEvent: __il::Gc<crate::System::Action_2<i32, T>>,
@@ -10,7 +10,7 @@ cordl_type! {
         }
         methods {
             inst fn GetIdxForValue(value: T) -> i32;
-            virtual(4) fn GetNamedValues() -> __il::Gc<crate::System::Collections::Generic::IReadOnlyList_1<__il::Gc<crate::System::Tuple_2<T, __il::Gc<__il::Il2CppString>>>>>;
+            abstract(4) fn GetNamedValues() -> __il::Gc<crate::System::Collections::Generic::IReadOnlyList_1<__il::Gc<crate::System::Tuple_2<T, __il::Gc<__il::Il2CppString>>>>>;
             inst fn GetSelectedItemValue() -> T;
             inst fn HandleSimpleTextDropdownDidSelectCellWithIdx(dropdownWithTableView: __il::Gc<crate::HMUI::DropdownWithTableView>, idx: i32);
             ctor fn New();

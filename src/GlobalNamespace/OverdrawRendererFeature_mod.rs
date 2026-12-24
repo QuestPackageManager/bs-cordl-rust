@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OverdrawRendererFeature")]
 cordl_type! {
     #[il2cpp("", "OverdrawRendererFeature", feature = "OverdrawRendererFeature")]
-    class OverdrawRendererFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature {
+    class OverdrawRendererFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, marker = UnityObject {
         fields {
             pub _pass: __il::Gc<crate::GlobalNamespace::OverdrawComputePass>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightGroup")]
 cordl_type! {
     #[il2cpp("", "LightGroup", feature = "LightGroup")]
-    class LightGroup: crate::UnityEngine::MonoBehaviour {
+    class LightGroup: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _lightGroupSO: __il::Gc<crate::GlobalNamespace::LightGroupSO>,
             pub _lightWithIdManager: __il::Gc<crate::GlobalNamespace::LightWithIdManager>,

@@ -76,7 +76,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+DefaultInputActions+IPlayerActions")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "DefaultInputActions/IPlayerActions", feature = "UnityEngine+InputSystem+DefaultInputActions+IPlayerActions")]
-    interface DefaultInputActions_IPlayerActions {
+    interface DefaultInputActions_IPlayerActions, contract = DefaultInputActions_IPlayerActions_Methods {
         methods {
             virtual(2) fn OnFire(context: crate::UnityEngine::InputSystem::InputAction_CallbackContext);
             virtual(1) fn OnLook(context: crate::UnityEngine::InputSystem::InputAction_CallbackContext);
@@ -87,7 +87,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+DefaultInputActions+IUIActions")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "DefaultInputActions/IUIActions", feature = "UnityEngine+InputSystem+DefaultInputActions+IUIActions")]
-    interface DefaultInputActions_IUIActions {
+    interface DefaultInputActions_IUIActions, contract = DefaultInputActions_IUIActions_Methods {
         methods {
             virtual(2) fn OnCancel(context: crate::UnityEngine::InputSystem::InputAction_CallbackContext);
             virtual(4) fn OnClick(context: crate::UnityEngine::InputSystem::InputAction_CallbackContext);

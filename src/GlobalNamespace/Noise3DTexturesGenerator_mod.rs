@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Noise3DTexturesGenerator")]
 cordl_type! {
     #[il2cpp("", "Noise3DTexturesGenerator", feature = "Noise3DTexturesGenerator")]
-    class Noise3DTexturesGenerator: crate::UnityEngine::MonoBehaviour {
+    class Noise3DTexturesGenerator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _data: __il::Gc<__il::Il2CppArray<crate::GlobalNamespace::Noise3DTexturesGenerator_MaterialTextureParamsCouple>>,
         }

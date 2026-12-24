@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+IO+Stream")]
 cordl_type! {
     #[il2cpp("System.IO", "Stream", feature = "System+IO+Stream")]
-    class Stream: crate::System::MarshalByRefObject {
+    class Stream: crate::System::MarshalByRefObject, contract = Stream_Methods {
         implements {
             crate::System::IAsyncDisposable,
             crate::System::IDisposable,
@@ -49,7 +49,7 @@ cordl_type! {
             inst fn EnsureAsyncActiveSemaphoreInitialized() -> __il::Gc<crate::System::Threading::SemaphoreSlim>;
             inst fn FinishTrackingAsyncOperation();
             inst fn FinishWriteAsync(writeTask: __il::Gc<crate::System::Threading::Tasks::Task>, localBuffer: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<crate::System::Threading::Tasks::Task>;
-            virtual(23) fn Flush();
+            abstract(23) fn Flush();
             inst fn FlushAsync_0() -> __il::Gc<crate::System::Threading::Tasks::Task> = "FlushAsync";
             virtual(24) fn FlushAsync_CancellationToken1(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "FlushAsync";
             inst fn GetCopyBufferSize() -> i32;
@@ -60,29 +60,29 @@ cordl_type! {
             virtual(27) fn ReadAsync_Il2CppArray_i32_i32_CancellationToken1(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<i32>> = "ReadAsync";
             virtual(28) fn ReadAsync_Memory_1_CancellationToken2(buffer: crate::System::Memory_1<u8>, cancellationToken: crate::System::Threading::CancellationToken) -> crate::System::Threading::Tasks::ValueTask_1<i32> = "ReadAsync";
             virtual(37) fn ReadByte() -> i32;
-            virtual(35) fn Read_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) -> i32 = "Read";
+            abstract(35) fn Read_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) -> i32 = "Read";
             virtual(36) fn Read_Span_1_1(buffer: crate::System::Span_1<u8>) -> i32 = "Read";
             inst fn RunReadWriteTask(readWriteTask: __il::Gc<crate::System::IO::Stream_ReadWriteTask>);
             inst fn RunReadWriteTaskWhenReady(asyncWaiter: __il::Gc<crate::System::Threading::Tasks::Task>, readWriteTask: __il::Gc<crate::System::IO::Stream_ReadWriteTask>);
-            virtual(33) fn Seek(offset: i64, origin: crate::System::IO::SeekOrigin) -> i64;
-            virtual(34) fn SetLength(value: i64);
+            abstract(33) fn Seek(offset: i64, origin: crate::System::IO::SeekOrigin) -> i64;
+            abstract(34) fn SetLength(value: i64);
             inst fn WriteAsync_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteAsync";
             virtual(31) fn WriteAsync_Il2CppArray_i32_i32_CancellationToken1(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteAsync";
             virtual(32) fn WriteAsync_ReadOnlyMemory_1_CancellationToken2(buffer: crate::System::ReadOnlyMemory_1<u8>, cancellationToken: crate::System::Threading::CancellationToken) -> crate::System::Threading::Tasks::ValueTask = "WriteAsync";
             virtual(40) fn WriteByte(value: u8);
-            virtual(38) fn Write_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) = "Write";
+            abstract(38) fn Write_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) = "Write";
             virtual(39) fn Write_ReadOnlySpan_1_1(buffer: crate::System::ReadOnlySpan_1<u8>) = "Write";
             static fn _ReadAsync_g__FinishReadAsync_44_0(readTask: __il::Gc<crate::System::Threading::Tasks::Task_1<i32>>, localBuffer: __il::Gc<__il::Il2CppArray<u8>>, localDestination: crate::System::Memory_1<u8>) -> crate::System::Threading::Tasks::ValueTask_1<i32> = "<ReadAsync>g__FinishReadAsync|44_0";
             inst fn _ctor() = ".ctor";
-            virtual(8) fn get_CanRead() -> bool;
-            virtual(9) fn get_CanSeek() -> bool;
+            abstract(8) fn get_CanRead() -> bool;
+            abstract(9) fn get_CanSeek() -> bool;
             virtual(10) fn get_CanTimeout() -> bool;
-            virtual(11) fn get_CanWrite() -> bool;
-            virtual(12) fn get_Length() -> i64;
-            virtual(13) fn get_Position() -> i64;
+            abstract(11) fn get_CanWrite() -> bool;
+            abstract(12) fn get_Length() -> i64;
+            abstract(13) fn get_Position() -> i64;
             virtual(15) fn get_ReadTimeout() -> i32;
             virtual(17) fn get_WriteTimeout() -> i32;
-            virtual(14) fn set_Position(value: i64);
+            abstract(14) fn set_Position(value: i64);
             virtual(16) fn set_ReadTimeout(value: i32);
             virtual(18) fn set_WriteTimeout(value: i32);
         }

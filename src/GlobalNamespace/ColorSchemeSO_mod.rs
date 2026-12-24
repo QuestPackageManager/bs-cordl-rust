@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ColorSchemeSO")]
 cordl_type! {
     #[il2cpp("", "ColorSchemeSO", feature = "ColorSchemeSO")]
-    class ColorSchemeSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class ColorSchemeSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _colorScheme: __il::Gc<crate::GlobalNamespace::ColorScheme>,
             pub _order: i32,

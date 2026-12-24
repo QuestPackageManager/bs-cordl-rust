@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnvironmentShaderWarmup")]
 cordl_type! {
     #[il2cpp("", "EnvironmentShaderWarmup", feature = "EnvironmentShaderWarmup")]
-    class EnvironmentShaderWarmup: crate::UnityEngine::MonoBehaviour {
+    class EnvironmentShaderWarmup: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _materials: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Material>>>,
             pub _mainCamera: __il::Gc<crate::GlobalNamespace::MainCamera>,

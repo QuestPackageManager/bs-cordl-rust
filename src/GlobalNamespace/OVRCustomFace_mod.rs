@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRCustomFace")]
 cordl_type! {
     #[il2cpp("", "OVRCustomFace", feature = "OVRCustomFace")]
-    class OVRCustomFace: crate::GlobalNamespace::OVRFace {
+    class OVRCustomFace: crate::GlobalNamespace::OVRFace, marker = UnityObject {
         fields {
             pub _mappings: __il::Gc<__il::Il2CppArray<crate::GlobalNamespace::OVRFaceExpressions_FaceExpression>>,
             pub retargetingType: crate::GlobalNamespace::OVRCustomFace_RetargetingType,

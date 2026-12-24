@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SelectRegionViewController")]
 cordl_type! {
     #[il2cpp("", "SelectRegionViewController", feature = "SelectRegionViewController")]
-    class SelectRegionViewController: crate::GlobalNamespace::CompletableViewController_1<crate::GlobalNamespace::Region> {
+    class SelectRegionViewController: crate::GlobalNamespace::CompletableViewController_1<crate::GlobalNamespace::Region>, marker = UnityObject {
         fields {
             pub _continueButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _regionSelectionDropdown: __il::Gc<crate::HMUI::SimpleTextDropdown>,

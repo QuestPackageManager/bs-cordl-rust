@@ -8,8 +8,8 @@ cordl_type! {
             pub m_CurrentTokenIndex: i32,
         }
         methods {
-            static fn GlobCharacter(s: __il::Gc<__il::Il2CppString>, index: i32, c: char) -> i32;
-            static fn IsNextCharacter(s: __il::Gc<__il::Il2CppString>, index: i32, c: char) -> bool;
+            static fn GlobCharacter(s: __il::Gc<__il::Il2CppString>, index: i32, c: __il::Il2CppChar) -> i32;
+            static fn IsNextCharacter(s: __il::Gc<__il::Il2CppString>, index: i32, c: __il::Il2CppChar) -> bool;
             static fn IsNextLetterOrDash(s: __il::Gc<__il::Il2CppString>, index: i32) -> bool;
             static fn IsNextNumber(s: __il::Gc<__il::Il2CppString>, index: i32) -> bool;
             inst fn MoveNext() -> crate::UnityEngine::UIElements::StyleSheets::Syntax::StyleSyntaxToken;

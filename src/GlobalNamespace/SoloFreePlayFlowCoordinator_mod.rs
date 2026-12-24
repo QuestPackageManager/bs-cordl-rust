@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SoloFreePlayFlowCoordinator")]
 cordl_type! {
     #[il2cpp("", "SoloFreePlayFlowCoordinator", feature = "SoloFreePlayFlowCoordinator")]
-    class SoloFreePlayFlowCoordinator: crate::GlobalNamespace::SinglePlayerLevelSelectionFlowCoordinator {
+    class SoloFreePlayFlowCoordinator: crate::GlobalNamespace::SinglePlayerLevelSelectionFlowCoordinator, marker = UnityObject {
         fields {
             pub _defaultLightsPreset: __il::Gc<crate::GlobalNamespace::MenuLightsPresetSO>,
             pub _resultsClearedLightsPreset: __il::Gc<crate::GlobalNamespace::MenuLightsPresetSO>,

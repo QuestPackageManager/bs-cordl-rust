@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+XmlBaseReader")]
 cordl_type! {
     #[il2cpp("System.Xml", "XmlBaseReader", feature = "System+Xml+XmlBaseReader")]
-    class XmlBaseReader: crate::System::Xml::XmlDictionaryReader {
+    class XmlBaseReader: crate::System::Xml::XmlDictionaryReader, contract = XmlBaseReader_Methods {
         fields {
             pub bufferReader: __il::Gc<crate::System::Xml::XmlBufferReader>,
             pub node: __il::Gc<crate::System::Xml::XmlBaseReader_XmlNode>,
@@ -22,14 +22,14 @@ cordl_type! {
             pub commentNode: __il::Gc<crate::System::Xml::XmlBaseReader_XmlCommentNode>,
             pub rootElementNode: __il::Gc<crate::System::Xml::XmlBaseReader_XmlElementNode>,
             pub attributeIndex: i32,
-            pub chars: __il::Gc<__il::Il2CppArray<char>>,
+            pub chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub prefix: __il::Gc<__il::Il2CppString>,
             pub localName: __il::Gc<__il::Il2CppString>,
             pub ns: __il::Gc<__il::Il2CppString>,
             pub value: __il::Gc<__il::Il2CppString>,
             pub trailCharCount: i32,
             pub trailByteCount: i32,
-            pub trailChars: __il::Gc<__il::Il2CppArray<char>>,
+            pub trailChars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub trailBytes: __il::Gc<__il::Il2CppArray<u8>>,
             pub rootElement: bool,
             pub readingElement: bool,
@@ -98,7 +98,7 @@ cordl_type! {
             virtual(40) fn GetAttribute_Il2CppString1(name: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "GetAttribute";
             virtual(41) fn GetAttribute_Il2CppString_Il2CppString2(localName: __il::Gc<__il::Il2CppString>, namespaceUri: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "GetAttribute";
             virtual(42) fn GetAttribute_i32_0(index: i32) -> __il::Gc<__il::Il2CppString> = "GetAttribute";
-            inst fn GetCharBuffer(count: i32) -> __il::Gc<__il::Il2CppArray<char>>;
+            inst fn GetCharBuffer(count: i32) -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             inst fn GetLocalName(enforceAtomization: bool) -> __il::Gc<__il::Il2CppString>;
             inst fn GetNamespaceUri(enforceAtomization: bool) -> __il::Gc<__il::Il2CppString>;
             inst fn GetOpenElements() -> __il::Gc<__il::Il2CppString>;
@@ -156,7 +156,7 @@ cordl_type! {
             virtual(68) fn ReadEndElement();
             virtual(66) fn ReadStartElement();
             virtual(85) fn ReadValueAsBase64(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) -> i32;
-            virtual(63) fn ReadValueChunk(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) -> i32;
+            virtual(63) fn ReadValueChunk(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) -> i32;
             virtual(58) fn ResolveEntity();
             inst fn SignAttribute(writer: __il::Gc<crate::System::Xml::XmlSigningNodeWriter>, attributeNode: __il::Gc<crate::System::Xml::XmlBaseReader_XmlAttributeNode>);
             inst fn SignEndElement(writer: __il::Gc<crate::System::Xml::XmlSigningNodeWriter>);
@@ -190,7 +190,7 @@ cordl_type! {
             inst fn get_OutsideRootElement() -> bool;
             virtual(10) fn get_Prefix() -> __il::Gc<__il::Il2CppString>;
             virtual(76) fn get_Quotas() -> __il::Gc<crate::System::Xml::XmlDictionaryReaderQuotas>;
-            virtual(16) fn get_QuoteChar() -> char;
+            virtual(16) fn get_QuoteChar() -> __il::Il2CppChar;
             virtual(53) fn get_ReadState() -> crate::System::Xml::ReadState;
             inst fn get_Signing() -> bool;
             virtual(11) fn get_Value() -> __il::Gc<__il::Il2CppString>;
@@ -335,10 +335,10 @@ cordl_type! {
             pub charCount: i32,
         }
         methods {
-            virtual(6) fn Add_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) -> __il::Gc<__il::Il2CppString> = "Add";
+            virtual(6) fn Add_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) -> __il::Gc<__il::Il2CppString> = "Add";
             virtual(7) fn Add_Il2CppString2(value: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "Add";
             inst fn Add_i32_0(charCount: i32) = "Add";
-            virtual(4) fn Get_Il2CppArray_i32_i32_0(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) -> __il::Gc<__il::Il2CppString> = "Get";
+            virtual(4) fn Get_Il2CppArray_i32_i32_0(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) -> __il::Gc<__il::Il2CppString> = "Get";
             virtual(5) fn Get_Il2CppString1(value: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "Get";
             ctor fn New(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>, maxCharCount: i32);
             inst fn _ctor(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>, maxCharCount: i32) = ".ctor";
@@ -500,7 +500,7 @@ cordl_type! {
             pub qnameType: crate::System::Xml::XmlBaseReader_QNameType,
             pub hasContent: bool,
             pub isEmptyElement: bool,
-            pub quoteChar: u16,
+            pub quoteChar: __il::Il2CppChar,
         }
         types {
             #[cfg(feature = "System+Xml+XmlBaseReader+XmlNode+XmlNodeFlags")]
@@ -531,7 +531,7 @@ cordl_type! {
             inst fn get_NodeType() -> crate::System::Xml::XmlNodeType;
             inst fn get_Prefix() -> __il::Gc<crate::System::Xml::PrefixHandle>;
             inst fn get_QNameType() -> crate::System::Xml::XmlBaseReader_QNameType;
-            inst fn get_QuoteChar() -> char;
+            inst fn get_QuoteChar() -> __il::Il2CppChar;
             inst fn get_ReadState() -> crate::System::Xml::ReadState;
             inst fn get_SkipValue() -> bool;
             inst fn get_Value() -> __il::Gc<crate::System::Xml::ValueHandle>;
@@ -542,7 +542,7 @@ cordl_type! {
             inst fn set_Namespace(value: __il::Gc<crate::System::Xml::XmlBaseReader_Namespace>);
             inst fn set_NodeType(value: crate::System::Xml::XmlNodeType);
             inst fn set_QNameType(value: crate::System::Xml::XmlBaseReader_QNameType);
-            inst fn set_QuoteChar(value: char);
+            inst fn set_QuoteChar(value: __il::Il2CppChar);
         }
     }
 }

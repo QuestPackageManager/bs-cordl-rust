@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ColorGraphicStateTransition")]
 cordl_type! {
     #[il2cpp("", "ColorGraphicStateTransition", feature = "ColorGraphicStateTransition")]
-    class ColorGraphicStateTransition: crate::GlobalNamespace::ColorStateTransition_1<__il::Gc<crate::UnityEngine::UI::Graphic>> {
+    class ColorGraphicStateTransition: crate::GlobalNamespace::ColorStateTransition_1<__il::Gc<crate::UnityEngine::UI::Graphic>>, marker = UnityObject {
         fields {
             pub _colorTween: __il::Gc<crate::Tweening::ColorTween>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Audio+AudioMixer")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "AudioMixer", feature = "UnityEngine+Audio+AudioMixer")]
-    class AudioMixer: crate::UnityEngine::Object {
+    class AudioMixer: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             inst fn ClearFloat(name: __il::Gc<__il::Il2CppString>) -> bool;
             static fn ClearFloat_Injected(_unity_self: crate::System::IntPtr, name: __il::ByRefMut<crate::UnityEngine::Bindings::ManagedSpanWrapper>) -> bool;

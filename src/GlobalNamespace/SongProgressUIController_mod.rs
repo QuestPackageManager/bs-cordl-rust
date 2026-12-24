@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SongProgressUIController")]
 cordl_type! {
     #[il2cpp("", "SongProgressUIController", feature = "SongProgressUIController")]
-    class SongProgressUIController: crate::UnityEngine::MonoBehaviour {
+    class SongProgressUIController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _slider: __il::Gc<crate::UnityEngine::UI::Slider>,
             pub _progressImage: __il::Gc<crate::UnityEngine::UI::Image>,

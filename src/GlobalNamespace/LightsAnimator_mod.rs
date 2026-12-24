@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightsAnimator")]
 cordl_type! {
     #[il2cpp("", "LightsAnimator", feature = "LightsAnimator")]
-    class LightsAnimator: crate::UnityEngine::MonoBehaviour {
+    class LightsAnimator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _lights: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::TubeBloomPrePassLight>>>,
             pub _directionalLights: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::DirectionalLight>>>,

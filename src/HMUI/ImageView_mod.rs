@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+ImageView")]
 cordl_type! {
     #[il2cpp("HMUI", "ImageView", feature = "HMUI+ImageView")]
-    class ImageView: crate::HMUI::ImageViewBase {
+    class ImageView: crate::HMUI::ImageViewBase, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IComponentRefresher,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EditColorSchemeController")]
 cordl_type! {
     #[il2cpp("", "EditColorSchemeController", feature = "EditColorSchemeController")]
-    class EditColorSchemeController: crate::UnityEngine::MonoBehaviour {
+    class EditColorSchemeController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _colorSchemeColorsToggleGroup: __il::Gc<crate::GlobalNamespace::ColorSchemeColorsToggleGroup>,
             pub _rgbPanelController: __il::Gc<crate::GlobalNamespace::RGBPanelController>,

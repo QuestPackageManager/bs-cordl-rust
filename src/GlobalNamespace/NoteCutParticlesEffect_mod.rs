@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteCutParticlesEffect")]
 cordl_type! {
     #[il2cpp("", "NoteCutParticlesEffect", feature = "NoteCutParticlesEffect")]
-    class NoteCutParticlesEffect: crate::UnityEngine::MonoBehaviour {
+    class NoteCutParticlesEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _sparklesPS: __il::Gc<crate::UnityEngine::ParticleSystem>,
             pub _explosionPS: __il::Gc<crate::UnityEngine::ParticleSystem>,

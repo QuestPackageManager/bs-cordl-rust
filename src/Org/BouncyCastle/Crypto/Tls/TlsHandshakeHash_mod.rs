@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+TlsHandshakeHash")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "TlsHandshakeHash", feature = "Org+BouncyCastle+Crypto+Tls+TlsHandshakeHash")]
-    interface TlsHandshakeHash {
+    interface TlsHandshakeHash, contract = TlsHandshakeHash_Methods {
         implements {
             crate::Org::BouncyCastle::Crypto::IDigest,
         }

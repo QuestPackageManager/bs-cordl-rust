@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MainSystemInit")]
 cordl_type! {
     #[il2cpp("", "MainSystemInit", feature = "MainSystemInit")]
-    class MainSystemInit: crate::UnityEngine::MonoBehaviour {
+    class MainSystemInit: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _songPackMasksModel: __il::Gc<crate::GlobalNamespace::SongPackMasksModelSO>,
             pub _playerDataFileManager: __il::Gc<crate::GlobalNamespace::PlayerDataFileManagerSO>,

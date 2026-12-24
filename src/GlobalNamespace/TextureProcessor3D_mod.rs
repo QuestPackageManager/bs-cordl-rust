@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TextureProcessor3D")]
 cordl_type! {
     #[il2cpp("", "TextureProcessor3D", feature = "TextureProcessor3D")]
-    class TextureProcessor3D: crate::UnityEngine::MonoBehaviour {
+    class TextureProcessor3D: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _textureGenCompute: __il::Gc<crate::UnityEngine::ComputeShader>,
             pub _writeTexturesCompute: __il::Gc<crate::UnityEngine::ComputeShader>,
@@ -56,7 +56,7 @@ cordl_type! {
             static fn _ApplyIntention_g__ApplyChannelIntention_161_0(channel: __il::ByRefMut<crate::GlobalNamespace::TextureProcessor3D_ChannelParams>, channelIntention: __il::ByRefMut<crate::GlobalNamespace::TextureProcessor3D_ChannelParamsChangeIntention>) = "<ApplyIntention>g__ApplyChannelIntention|161_0";
             static fn _ApplyIntention_g__ApplyParamIntention_161_1<T>(param: __il::ByRefMut<T>, intention: __il::ByRefMut<crate::System::Nullable_1<T>>) = "<ApplyIntention>g__ApplyParamIntention|161_1";
             inst fn _ctor() = ".ctor";
-            inst fn get__activePreset() -> __il::ByRefMut<crate::GlobalNamespace::TextureProcessor3D_MotionPreset>;
+            inst fn get__activePreset() -> crate::GlobalNamespace::TextureProcessor3D_MotionPreset as __il::ByRefMut<crate::GlobalNamespace::TextureProcessor3D_MotionPreset>;
             inst fn get_activePresetIndex() -> i32;
             inst fn get_columnSize() -> i32;
             inst fn get_computeKernelA() -> crate::GlobalNamespace::TextureProcessor3D_ComputeKernel;

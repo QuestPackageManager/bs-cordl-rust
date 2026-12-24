@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AudioPitchGainEffect")]
 cordl_type! {
     #[il2cpp("", "AudioPitchGainEffect", feature = "AudioPitchGainEffect")]
-    class AudioPitchGainEffect: crate::UnityEngine::MonoBehaviour {
+    class AudioPitchGainEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioSource: __il::Gc<crate::UnityEngine::AudioSource>,
             pub _duration: f32,

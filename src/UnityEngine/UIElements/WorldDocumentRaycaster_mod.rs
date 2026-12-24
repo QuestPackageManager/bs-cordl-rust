@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+WorldDocumentRaycaster")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "WorldDocumentRaycaster", feature = "UnityEngine+UIElements+WorldDocumentRaycaster")]
-    class WorldDocumentRaycaster: crate::UnityEngine::EventSystems::BaseRaycaster {
+    class WorldDocumentRaycaster: crate::UnityEngine::EventSystems::BaseRaycaster, marker = UnityObject {
         fields {
             pub m_EventCamera: __il::Gc<crate::UnityEngine::Camera>,
         }

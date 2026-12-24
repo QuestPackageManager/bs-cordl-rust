@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapDifficultySegmentedControlController")]
 cordl_type! {
     #[il2cpp("", "BeatmapDifficultySegmentedControlController", feature = "BeatmapDifficultySegmentedControlController")]
-    class BeatmapDifficultySegmentedControlController: crate::UnityEngine::MonoBehaviour {
+    class BeatmapDifficultySegmentedControlController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _difficultySegmentedControl: __il::Gc<crate::HMUI::TextSegmentedControl>,
             pub didSelectDifficultyEvent: __il::Gc<crate::System::Action_2<__il::Gc<crate::GlobalNamespace::BeatmapDifficultySegmentedControlController>, crate::GlobalNamespace::BeatmapDifficulty>>,

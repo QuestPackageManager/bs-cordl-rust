@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+ExtensionType")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "ExtensionType", feature = "Org+BouncyCastle+Crypto+Tls+ExtensionType")]
-    class ExtensionType: __il::Il2CppObject {
+    class ExtensionType: __il::Il2CppObject, contract = ExtensionType_Methods {
         consts {
             application_layer_protocol_negotiation: i32 = 16i32;
             cached_info: i32 = 25i32;

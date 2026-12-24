@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+KeyExchangeAlgorithm")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "KeyExchangeAlgorithm", feature = "Org+BouncyCastle+Crypto+Tls+KeyExchangeAlgorithm")]
-    class KeyExchangeAlgorithm: __il::Il2CppObject {
+    class KeyExchangeAlgorithm: __il::Il2CppObject, contract = KeyExchangeAlgorithm_Methods {
         consts {
             DHE_DSS: i32 = 3i32;
             DHE_DSS_EXPORT: i32 = 4i32;

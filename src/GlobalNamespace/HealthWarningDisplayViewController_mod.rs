@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HealthWarningDisplayViewController")]
 cordl_type! {
     #[il2cpp("", "HealthWarningDisplayViewController", feature = "HealthWarningDisplayViewController")]
-    class HealthWarningDisplayViewController: crate::HMUI::ViewController {
+    class HealthWarningDisplayViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _healthAndSafetyTextMesh: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _healthAndSafetyFullLocalizationKey: __il::Gc<__il::Il2CppString>,

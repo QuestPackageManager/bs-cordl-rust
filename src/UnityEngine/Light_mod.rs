@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Light")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Light", feature = "UnityEngine+Light")]
-    class Light: crate::UnityEngine::Behaviour {
+    class Light: crate::UnityEngine::Behaviour, marker = UnityObject {
         fields {
             pub _shape_k__BackingField: crate::UnityEngine::LightShape,
             pub m_BakedIndex: i32,

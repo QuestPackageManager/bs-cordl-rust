@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LanguageSettingsController")]
 cordl_type! {
     #[il2cpp("", "LanguageSettingsController", feature = "LanguageSettingsController")]
-    class LanguageSettingsController: crate::GlobalNamespace::DropdownSettingsController {
+    class LanguageSettingsController: crate::GlobalNamespace::DropdownSettingsController, marker = UnityObject {
         fields {
             pub _settingsManager: __il::Gc<crate::GlobalNamespace::SettingsManager>,
             pub _language: crate::BGLib::Polyglot::LocalizationLanguage,

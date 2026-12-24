@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ISaberMovementData")]
 cordl_type! {
     #[il2cpp("", "ISaberMovementData", feature = "ISaberMovementData")]
-    interface ISaberMovementData {
+    interface ISaberMovementData, contract = ISaberMovementData_Methods {
         methods {
             virtual(1) fn AddDataProcessor(dataProcessor: __il::Gc<crate::GlobalNamespace::ISaberMovementDataProcessor>);
             virtual(5) fn ComputeSwingRating_1() -> f32 = "ComputeSwingRating";

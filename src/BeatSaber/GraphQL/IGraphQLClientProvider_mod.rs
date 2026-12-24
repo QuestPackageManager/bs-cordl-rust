@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+GraphQL+IGraphQLClientProvider")]
 cordl_type! {
     #[il2cpp("BeatSaber.GraphQL", "IGraphQLClientProvider", feature = "BeatSaber+GraphQL+IGraphQLClientProvider")]
-    interface IGraphQLClientProvider {
+    interface IGraphQLClientProvider, contract = IGraphQLClientProvider_Methods {
         methods {
             virtual(2) fn InitializeAsync(ctx: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             virtual(7) fn add_globalRequestFailureEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::OculusStudios::GraphQL::ClientInterface::Request>>>);

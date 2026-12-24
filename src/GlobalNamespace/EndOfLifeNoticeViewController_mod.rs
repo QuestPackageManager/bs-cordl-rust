@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EndOfLifeNoticeViewController")]
 cordl_type! {
     #[il2cpp("", "EndOfLifeNoticeViewController", feature = "EndOfLifeNoticeViewController")]
-    class EndOfLifeNoticeViewController: crate::GlobalNamespace::CompletableViewController {
+    class EndOfLifeNoticeViewController: crate::GlobalNamespace::CompletableViewController, marker = UnityObject {
         fields {
             pub _okButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _duration: f32,

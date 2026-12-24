@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tweening+TweeningManager")]
 cordl_type! {
     #[il2cpp("Tweening", "TweeningManager", feature = "Tweening+TweeningManager")]
-    class TweeningManager: crate::UnityEngine::MonoBehaviour {
+    class TweeningManager: crate::UnityEngine::MonoBehaviour, contract = TweeningManager_Methods, marker = UnityObject {
         fields {
             pub _activeTweens: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::Tweening::Tween>>>,
             pub _activeTweensSet: __il::Gc<crate::System::Collections::Generic::HashSet_1<__il::Gc<crate::Tweening::Tween>>>,
@@ -17,7 +17,7 @@ cordl_type! {
             inst fn AddTween(tween: __il::Gc<crate::Tweening::Tween>, owner: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::Tweening::Tween>;
             inst fn AddTweenToDataStructures(tween: __il::Gc<crate::Tweening::Tween>, owner: __il::Gc<__il::Il2CppObject>) -> bool;
             inst fn AddTweenToOwnerDictionary(tween: __il::Gc<crate::Tweening::Tween>, owner: __il::Gc<__il::Il2CppObject>);
-            virtual(4) fn GetTime() -> f32;
+            abstract(4) fn GetTime() -> f32;
             inst fn KillAllTweens(owner: __il::Gc<__il::Il2CppObject>);
             inst fn LateUpdate();
             ctor fn New();

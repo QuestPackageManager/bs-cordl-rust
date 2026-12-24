@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomPrePassBloomTextureEffectSO")]
 cordl_type! {
     #[il2cpp("", "BloomPrePassBloomTextureEffectSO", feature = "BloomPrePassBloomTextureEffectSO")]
-    class BloomPrePassBloomTextureEffectSO: crate::GlobalNamespace::BloomPrePassEffectSO, fields_at = 0x2c {
+    class BloomPrePassBloomTextureEffectSO: crate::GlobalNamespace::BloomPrePassEffectSO, fields_at = 0x2c, marker = UnityObject {
         fields {
             pub _radius: f32,
             pub _intensity: f32,

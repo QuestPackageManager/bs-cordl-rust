@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PerformanceRecorder")]
 cordl_type! {
     #[il2cpp("", "PerformanceRecorder", feature = "PerformanceRecorder")]
-    class PerformanceRecorder: crate::UnityEngine::MonoBehaviour {
+    class PerformanceRecorder: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _ReportDescriptor_k__BackingField: __il::Gc<__il::Il2CppString>,
             pub _StartEnabled_k__BackingField: bool,

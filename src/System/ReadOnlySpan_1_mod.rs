@@ -11,7 +11,7 @@ cordl_type! {
             inst fn CopyTo(destination: crate::System::Span_1<T>);
             virtual(0) fn Equals(obj: __il::Gc<__il::Il2CppObject>) -> bool;
             virtual(2) fn GetHashCode() -> i32;
-            inst fn GetPinnableReference() -> __il::ByRefMut<T>;
+            inst fn GetPinnableReference() -> T as __il::ByRefMut<T>;
             inst fn Slice_i32_0(start: i32) -> crate::System::ReadOnlySpan_1<T> = "Slice";
             inst fn Slice_i32_1(start: i32, length: i32) -> crate::System::ReadOnlySpan_1<T> = "Slice";
             inst fn ToArray() -> __il::Gc<__il::Il2CppArray<T>>;
@@ -23,7 +23,7 @@ cordl_type! {
             inst fn _ctor_Il2CppObject_i32_2(pointer: __il::Gc<__il::Il2CppObject>, length: i32) = ".ctor";
             static fn get_Empty() -> crate::System::ReadOnlySpan_1<T>;
             inst fn get_IsEmpty() -> bool;
-            inst fn get_Item(index: i32) -> __il::ByRefMut<T>;
+            inst fn get_Item(index: i32) -> T as __il::ByRefMut<T>;
             inst fn get_Length() -> i32;
             static fn op_Equality(left: crate::System::ReadOnlySpan_1<T>, right: crate::System::ReadOnlySpan_1<T>) -> bool;
             static fn op_Implicit(array: __il::Gc<__il::Il2CppArray<T>>) -> crate::System::ReadOnlySpan_1<T>;

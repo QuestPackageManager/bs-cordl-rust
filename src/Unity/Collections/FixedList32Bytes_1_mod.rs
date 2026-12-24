@@ -38,7 +38,7 @@ cordl_type! {
             inst fn CompareTo_FixedList4096Bytes_1_4(other: crate::Unity::Collections::FixedList4096Bytes_1<T>) -> i32 = "CompareTo";
             inst fn CompareTo_FixedList512Bytes_1_3(other: crate::Unity::Collections::FixedList512Bytes_1<T>) -> i32 = "CompareTo";
             inst fn CompareTo_FixedList64Bytes_1_1(other: crate::Unity::Collections::FixedList64Bytes_1<T>) -> i32 = "CompareTo";
-            inst fn ElementAt(index: i32) -> __il::ByRefMut<T>;
+            inst fn ElementAt(index: i32) -> T as __il::ByRefMut<T>;
             inst fn Equals_FixedList128Bytes_1_2(other: crate::Unity::Collections::FixedList128Bytes_1<T>) -> bool = "Equals";
             inst fn Equals_FixedList32Bytes_1_0(other: crate::Unity::Collections::FixedList32Bytes_1<T>) -> bool = "Equals";
             inst fn Equals_FixedList4096Bytes_1_4(other: crate::Unity::Collections::FixedList4096Bytes_1<T>) -> bool = "Equals";

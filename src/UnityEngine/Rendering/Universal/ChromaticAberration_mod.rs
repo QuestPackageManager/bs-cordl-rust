@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ChromaticAberration")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ChromaticAberration", feature = "UnityEngine+Rendering+Universal+ChromaticAberration")]
-    class ChromaticAberration: crate::UnityEngine::Rendering::VolumeComponent {
+    class ChromaticAberration: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

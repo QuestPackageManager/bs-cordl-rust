@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MaterialLightWithIds")]
 cordl_type! {
     #[il2cpp("", "MaterialLightWithIds", feature = "MaterialLightWithIds")]
-    class MaterialLightWithIds: crate::GlobalNamespace::RuntimeLightWithIds {
+    class MaterialLightWithIds: crate::GlobalNamespace::RuntimeLightWithIds, marker = UnityObject {
         fields {
             pub _meshRenderer: __il::Gc<crate::UnityEngine::MeshRenderer>,
             pub _setAlphaOnly: bool,

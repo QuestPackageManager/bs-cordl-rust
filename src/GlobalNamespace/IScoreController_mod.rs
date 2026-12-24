@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IScoreController")]
 cordl_type! {
     #[il2cpp("", "IScoreController", feature = "IScoreController")]
-    interface IScoreController {
+    interface IScoreController, contract = IScoreController_Methods {
         methods {
             virtual(13) fn SetEnabled(enabled: bool);
             virtual(2) fn add_multiplierDidChangeEvent(value: __il::Gc<crate::System::Action_2<i32, f32>>);

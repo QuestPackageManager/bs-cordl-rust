@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PerceivedLoudnessSO")]
 cordl_type! {
     #[il2cpp("", "PerceivedLoudnessSO", feature = "PerceivedLoudnessSO")]
-    class PerceivedLoudnessSO: crate::UnityEngine::ScriptableObject {
+    class PerceivedLoudnessSO: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub _perceivedLoudnessPerLevel: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::PerceivedLoudnessSO_PerceivedLevelLoudnessPair>>>,
         }

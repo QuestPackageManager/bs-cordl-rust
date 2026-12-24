@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+UIDocument")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "UIDocument", feature = "UnityEngine+UIElements+UIDocument")]
-    class UIDocument: crate::UnityEngine::MonoBehaviour {
+    class UIDocument: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_UIDocumentCreationIndex: i32,
             pub m_PanelSettings: __il::Gc<crate::UnityEngine::UIElements::PanelSettings>,

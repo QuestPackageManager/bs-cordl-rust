@@ -10,8 +10,8 @@ cordl_type! {
             pub PemMode = crate::Org::BouncyCastle::OpenSsl::PemUtilities_PemMode;
         }
         methods {
-            static fn Crypt(encrypt: bool, bytes: __il::Gc<__il::Il2CppArray<u8>>, password: __il::Gc<__il::Il2CppArray<char>>, dekAlgName: __il::Gc<__il::Il2CppString>, iv: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<u8>>;
-            static fn GetCipherParameters(password: __il::Gc<__il::Il2CppArray<char>>, baseAlg: crate::Org::BouncyCastle::OpenSsl::PemUtilities_PemBaseAlg, salt: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::ICipherParameters>;
+            static fn Crypt(encrypt: bool, bytes: __il::Gc<__il::Il2CppArray<u8>>, password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, dekAlgName: __il::Gc<__il::Il2CppString>, iv: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<u8>>;
+            static fn GetCipherParameters(password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, baseAlg: crate::Org::BouncyCastle::OpenSsl::PemUtilities_PemBaseAlg, salt: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::ICipherParameters>;
             ctor fn New();
             static fn ParseDekAlgName(dekAlgName: __il::Gc<__il::Il2CppString>, baseAlg: __il::ByRefMut<crate::Org::BouncyCastle::OpenSsl::PemUtilities_PemBaseAlg>, mode: __il::ByRefMut<crate::Org::BouncyCastle::OpenSsl::PemUtilities_PemMode>);
             inst fn _ctor() = ".ctor";

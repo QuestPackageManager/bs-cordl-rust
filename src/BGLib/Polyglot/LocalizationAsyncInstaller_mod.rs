@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+Polyglot+LocalizationAsyncInstaller")]
 cordl_type! {
     #[il2cpp("BGLib.Polyglot", "LocalizationAsyncInstaller", feature = "BGLib+Polyglot+LocalizationAsyncInstaller")]
-    class LocalizationAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::UnityEngine::TextAsset>> {
+    class LocalizationAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::UnityEngine::TextAsset>>, marker = UnityObject {
         fields {
             pub _mainPolyglotAsset: __il::Gc<crate::BGLib::Polyglot::Localization>,
             pub _inputFiles: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::BGLib::Polyglot::LocalizationAsset>>>,

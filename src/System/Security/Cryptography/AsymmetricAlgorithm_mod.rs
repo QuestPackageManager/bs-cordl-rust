@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+Cryptography+AsymmetricAlgorithm")]
 cordl_type! {
     #[il2cpp("System.Security.Cryptography", "AsymmetricAlgorithm", feature = "System+Security+Cryptography+AsymmetricAlgorithm")]
-    class AsymmetricAlgorithm: __il::Il2CppObject {
+    class AsymmetricAlgorithm: __il::Il2CppObject, contract = AsymmetricAlgorithm_Methods {
         implements {
             crate::System::IDisposable,
         }

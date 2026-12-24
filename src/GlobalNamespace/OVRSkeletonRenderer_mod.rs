@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSkeletonRenderer")]
 cordl_type! {
     #[il2cpp("", "OVRSkeletonRenderer", feature = "OVRSkeletonRenderer")]
-    class OVRSkeletonRenderer: crate::UnityEngine::MonoBehaviour {
+    class OVRSkeletonRenderer: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _dataProvider: __il::Gc<crate::GlobalNamespace::OVRSkeletonRenderer_IOVRSkeletonRendererDataProvider>,
             pub _confidenceBehavior: crate::GlobalNamespace::OVRSkeletonRenderer_ConfidenceBehavior,
@@ -110,7 +110,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRSkeletonRenderer+IOVRSkeletonRendererDataProvider")]
 cordl_type! {
     #[il2cpp("", "OVRSkeletonRenderer/IOVRSkeletonRendererDataProvider", feature = "OVRSkeletonRenderer+IOVRSkeletonRendererDataProvider")]
-    interface OVRSkeletonRenderer_IOVRSkeletonRendererDataProvider {
+    interface OVRSkeletonRenderer_IOVRSkeletonRendererDataProvider, contract = OVRSkeletonRenderer_IOVRSkeletonRendererDataProvider_Methods {
         methods {
             virtual(0) fn GetSkeletonRendererData() -> crate::GlobalNamespace::OVRSkeletonRenderer_SkeletonRendererData;
         }

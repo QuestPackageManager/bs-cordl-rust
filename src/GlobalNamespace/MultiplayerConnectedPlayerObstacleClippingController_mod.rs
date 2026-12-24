@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerConnectedPlayerObstacleClippingController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerConnectedPlayerObstacleClippingController", feature = "MultiplayerConnectedPlayerObstacleClippingController")]
-    class MultiplayerConnectedPlayerObstacleClippingController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerConnectedPlayerObstacleClippingController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _materialPropertyBlockControllers: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>>>,
         }

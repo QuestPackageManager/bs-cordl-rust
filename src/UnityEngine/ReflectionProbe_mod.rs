@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ReflectionProbe")]
 cordl_type! {
     #[il2cpp("UnityEngine", "ReflectionProbe", feature = "UnityEngine+ReflectionProbe")]
-    class ReflectionProbe: crate::UnityEngine::Behaviour {
+    class ReflectionProbe: crate::UnityEngine::Behaviour, marker = UnityObject {
         types {
             #[cfg(feature = "UnityEngine+ReflectionProbe+ReflectionProbeEvent")]
             pub ReflectionProbeEvent = crate::UnityEngine::ReflectionProbe_ReflectionProbeEvent;

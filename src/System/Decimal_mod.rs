@@ -22,7 +22,7 @@ cordl_type! {
         methods {
             static fn Abs(d: __il::ByRefMut<crate::System::Decimal>) -> crate::System::Decimal;
             static fn Add(d1: crate::System::Decimal, d2: crate::System::Decimal) -> crate::System::Decimal;
-            static fn AsMutable(d: __il::ByRefMut<crate::System::Decimal>) -> __il::ByRefMut<crate::System::Decimal_DecCalc>;
+            static fn AsMutable(d: __il::ByRefMut<crate::System::Decimal>) -> crate::System::Decimal_DecCalc as __il::ByRefMut<crate::System::Decimal_DecCalc>;
             static fn Compare(d1: crate::System::Decimal, d2: crate::System::Decimal) -> i32;
             inst fn CompareTo_Decimal1(value: crate::System::Decimal) -> i32 = "CompareTo";
             inst fn CompareTo_Il2CppObject0(value: __il::Gc<__il::Il2CppObject>) -> i32 = "CompareTo";
@@ -34,8 +34,8 @@ cordl_type! {
             virtual(2) fn GetHashCode() -> i32;
             inst fn GetTypeCode() -> crate::System::TypeCode;
             static fn IsValid(flags: i32) -> bool;
-            static fn Max(d1: __il::ByRefMut<crate::System::Decimal>, d2: __il::ByRefMut<crate::System::Decimal>) -> __il::ByRefMut<crate::System::Decimal>;
-            static fn Min(d1: __il::ByRefMut<crate::System::Decimal>, d2: __il::ByRefMut<crate::System::Decimal>) -> __il::ByRefMut<crate::System::Decimal>;
+            static fn Max(d1: __il::ByRefMut<crate::System::Decimal>, d2: __il::ByRefMut<crate::System::Decimal>) -> crate::System::Decimal as __il::ByRefMut<crate::System::Decimal>;
+            static fn Min(d1: __il::ByRefMut<crate::System::Decimal>, d2: __il::ByRefMut<crate::System::Decimal>) -> crate::System::Decimal as __il::ByRefMut<crate::System::Decimal>;
             static fn Multiply(d1: crate::System::Decimal, d2: crate::System::Decimal) -> crate::System::Decimal;
             static fn Negate(d: crate::System::Decimal) -> crate::System::Decimal;
             static fn Parse_IFormatProvider0(s: __il::Gc<__il::Il2CppString>, provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::Decimal = "Parse";
@@ -44,7 +44,7 @@ cordl_type! {
             static fn Round_Decimal0(d: crate::System::Decimal, decimals: i32) -> crate::System::Decimal = "Round";
             inst fn System_IConvertible_ToBoolean(provider: __il::Gc<crate::System::IFormatProvider>) -> bool = "System.IConvertible.ToBoolean";
             inst fn System_IConvertible_ToByte(provider: __il::Gc<crate::System::IFormatProvider>) -> u8 = "System.IConvertible.ToByte";
-            inst fn System_IConvertible_ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> char = "System.IConvertible.ToChar";
+            inst fn System_IConvertible_ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> __il::Il2CppChar = "System.IConvertible.ToChar";
             inst fn System_IConvertible_ToDateTime(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::DateTime = "System.IConvertible.ToDateTime";
             inst fn System_IConvertible_ToDecimal(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::Decimal = "System.IConvertible.ToDecimal";
             inst fn System_IConvertible_ToDouble(provider: __il::Gc<crate::System::IFormatProvider>) -> f64 = "System.IConvertible.ToDouble";
@@ -73,7 +73,7 @@ cordl_type! {
             static fn ToUInt64(d: crate::System::Decimal) -> u64;
             static fn Truncate_ByRefMut1(d: __il::ByRefMut<crate::System::Decimal>) = "Truncate";
             static fn Truncate_Decimal0(d: crate::System::Decimal) -> crate::System::Decimal = "Truncate";
-            inst fn TryFormat(destination: crate::System::Span_1<char>, charsWritten: __il::ByRefMut<i32>, format: crate::System::ReadOnlySpan_1<char>, provider: __il::Gc<crate::System::IFormatProvider>) -> bool;
+            inst fn TryFormat(destination: crate::System::Span_1<__il::Il2CppChar>, charsWritten: __il::ByRefMut<i32>, format: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, provider: __il::Gc<crate::System::IFormatProvider>) -> bool;
             static fn TryParse(s: __il::Gc<__il::Il2CppString>, style: crate::System::Globalization::NumberStyles, provider: __il::Gc<crate::System::IFormatProvider>, result: __il::ByRefMut<crate::System::Decimal>) -> bool;
             inst fn _ctor_ByRef_i32_8(d: __il::ByRef<crate::System::Decimal>, flags: i32) = ".ctor";
             inst fn _ctor_Il2CppArray6(bits: __il::Gc<__il::Il2CppArray<i32>>) = ".ctor";
@@ -102,7 +102,7 @@ cordl_type! {
             static fn op_Explicit_f64_1(value: f64) -> crate::System::Decimal = "op_Explicit";
             static fn op_GreaterThan(d1: crate::System::Decimal, d2: crate::System::Decimal) -> bool;
             static fn op_GreaterThanOrEqual(d1: crate::System::Decimal, d2: crate::System::Decimal) -> bool;
-            static fn op_Implicit__cordl_char4(value: char) -> crate::System::Decimal = "op_Implicit";
+            static fn op_Implicit_Il2CppChar4(value: __il::Il2CppChar) -> crate::System::Decimal = "op_Implicit";
             static fn op_Implicit_i16_2(value: i16) -> crate::System::Decimal = "op_Implicit";
             static fn op_Implicit_i32_5(value: i32) -> crate::System::Decimal = "op_Implicit";
             static fn op_Implicit_i64_7(value: i64) -> crate::System::Decimal = "op_Implicit";

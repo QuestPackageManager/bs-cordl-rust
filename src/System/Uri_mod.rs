@@ -16,8 +16,8 @@ cordl_type! {
             pub m_iriParsing: bool,
         }
         consts {
-            c_DummyChar: char = '\u{ffff}';
-            c_EOL: char = '\u{fffe}';
+            c_DummyChar: __il::Il2CppChar = __il::Il2CppChar('\u{ffff}' as u16);
+            c_EOL: __il::Il2CppChar = __il::Il2CppChar('\u{fffe}' as u16);
             c_Max16BitUtf8SequenceLength: i32 = 12i32;
             c_MaxUriBufferSize: i32 = 65520i32;
             c_MaxUriSchemeName: i32 = 1024i32;
@@ -40,7 +40,7 @@ cordl_type! {
             inst fn CheckAuthorityHelper(pString: __il::Gc<__il::Il2CppObject>, idx: u16, length: u16, err: __il::ByRefMut<crate::System::ParsingError>, flags: __il::ByRefMut<crate::System::Uri_Flags>, syntax: __il::Gc<crate::System::UriParser>, newHost: __il::ByRefMut<__il::Gc<__il::Il2CppString>>) -> u16;
             inst fn CheckAuthorityHelperHandleAnyHostIri(pString: __il::Gc<__il::Il2CppObject>, startInput: i32, end: i32, iriParsing: bool, hasUnicode: bool, syntax: __il::Gc<crate::System::UriParser>, flags: __il::ByRefMut<crate::System::Uri_Flags>, newHost: __il::ByRefMut<__il::Gc<__il::Il2CppString>>, err: __il::ByRefMut<crate::System::ParsingError>);
             inst fn CheckAuthorityHelperHandleDnsIri(pString: __il::Gc<__il::Il2CppObject>, start: u16, end: i32, startInput: i32, iriParsing: bool, hasUnicode: bool, syntax: __il::Gc<crate::System::UriParser>, userInfoString: __il::Gc<__il::Il2CppString>, flags: __il::ByRefMut<crate::System::Uri_Flags>, justNormalized: __il::ByRefMut<bool>, newHost: __il::ByRefMut<__il::Gc<__il::Il2CppString>>, err: __il::ByRefMut<crate::System::ParsingError>);
-            inst fn CheckCanonical(str: __il::Gc<__il::Il2CppObject>, idx: __il::ByRefMut<u16>, end: u16, delim: char) -> crate::System::Uri_Check;
+            inst fn CheckCanonical(str: __il::Gc<__il::Il2CppObject>, idx: __il::ByRefMut<u16>, end: u16, delim: __il::Il2CppChar) -> crate::System::Uri_Check;
             static fn CheckForColonInFirstPathSegment(uriString: __il::Gc<__il::Il2CppString>) -> bool;
             inst fn CheckForConfigLoad(data: __il::Gc<__il::Il2CppString>) -> bool;
             inst fn CheckForEscapedUnreserved(data: __il::Gc<__il::Il2CppString>) -> bool;
@@ -49,7 +49,7 @@ cordl_type! {
             static fn CheckSchemeName(schemeName: __il::Gc<__il::Il2CppString>) -> bool;
             static fn CheckSchemeSyntax(ptr: __il::Gc<__il::Il2CppObject>, length: u16, syntax: __il::ByRefMut<__il::Gc<crate::System::UriParser>>) -> crate::System::ParsingError;
             static fn CombineUri(basePart: __il::Gc<crate::System::Uri>, relativePart: __il::Gc<__il::Il2CppString>, uriFormat: crate::System::UriFormat) -> __il::Gc<__il::Il2CppString>;
-            static fn Compress(dest: __il::Gc<__il::Il2CppArray<char>>, start: u16, destLength: __il::ByRefMut<i32>, syntax: __il::Gc<crate::System::UriParser>) -> __il::Gc<__il::Il2CppArray<char>>;
+            static fn Compress(dest: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, start: u16, destLength: __il::ByRefMut<i32>, syntax: __il::Gc<crate::System::UriParser>) -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             static fn CreateHelper(uriString: __il::Gc<__il::Il2CppString>, dontEscape: bool, uriKind: crate::System::UriKind, e: __il::ByRefMut<__il::Gc<crate::System::UriFormatException>>) -> __il::Gc<crate::System::Uri>;
             inst fn CreateHostString();
             static fn CreateHostStringHelper(str: __il::Gc<__il::Il2CppString>, idx: u16, end: u16, flags: __il::ByRefMut<crate::System::Uri_Flags>, scopeId: __il::ByRefMut<__il::Gc<__il::Il2CppString>>) -> __il::Gc<__il::Il2CppString>;
@@ -64,10 +64,10 @@ cordl_type! {
             static fn EscapeDataString(stringToEscape: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             inst fn EscapeUnescapeIri(input: __il::Gc<__il::Il2CppString>, start: i32, end: i32, component: crate::System::UriComponents) -> __il::Gc<__il::Il2CppString>;
             static fn EscapeUriString(stringToEscape: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
-            inst fn FindEndOfComponent_Il2CppObject1(str: __il::Gc<__il::Il2CppObject>, idx: __il::ByRefMut<u16>, end: u16, delim: char) = "FindEndOfComponent";
-            inst fn FindEndOfComponent_Il2CppString0(input: __il::Gc<__il::Il2CppString>, idx: __il::ByRefMut<u16>, end: u16, delim: char) = "FindEndOfComponent";
-            static fn FromHex(digit: char) -> i32;
-            inst fn GetCanonicalPath(dest: __il::Gc<__il::Il2CppArray<char>>, pos: __il::ByRefMut<i32>, formatAs: crate::System::UriFormat) -> __il::Gc<__il::Il2CppArray<char>>;
+            inst fn FindEndOfComponent_Il2CppObject1(str: __il::Gc<__il::Il2CppObject>, idx: __il::ByRefMut<u16>, end: u16, delim: __il::Il2CppChar) = "FindEndOfComponent";
+            inst fn FindEndOfComponent_Il2CppString0(input: __il::Gc<__il::Il2CppString>, idx: __il::ByRefMut<u16>, end: u16, delim: __il::Il2CppChar) = "FindEndOfComponent";
+            static fn FromHex(digit: __il::Il2CppChar) -> i32;
+            inst fn GetCanonicalPath(dest: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, pos: __il::ByRefMut<i32>, formatAs: crate::System::UriFormat) -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             static fn GetCombinedString(baseUri: __il::Gc<crate::System::Uri>, relativeStr: __il::Gc<__il::Il2CppString>, dontEscape: bool, result: __il::ByRefMut<__il::Gc<__il::Il2CppString>>) -> crate::System::ParsingError;
             inst fn GetComponents(components: crate::System::UriComponents, format: crate::System::UriFormat) -> __il::Gc<__il::Il2CppString>;
             inst fn GetComponentsHelper(uriComponents: crate::System::UriComponents, uriFormat: crate::System::UriFormat) -> __il::Gc<__il::Il2CppString>;
@@ -81,22 +81,22 @@ cordl_type! {
             inst fn GetRelativeSerializationString(format: crate::System::UriFormat) -> __il::Gc<__il::Il2CppString>;
             inst fn GetUnescapedParts(uriParts: crate::System::UriComponents, formatAs: crate::System::UriFormat) -> __il::Gc<__il::Il2CppString>;
             inst fn GetUriPartsFromUserString(uriParts: crate::System::UriComponents) -> __il::Gc<__il::Il2CppString>;
-            static fn HexEscape(character: char) -> __il::Gc<__il::Il2CppString>;
+            static fn HexEscape(character: __il::Il2CppChar) -> __il::Gc<__il::Il2CppString>;
             inst fn InFact(flags: crate::System::Uri_Flags) -> bool;
             inst fn InitializeUri(err: crate::System::ParsingError, uriKind: crate::System::UriKind, e: __il::ByRefMut<__il::Gc<crate::System::UriFormatException>>);
             static fn InitializeUriConfig();
             static fn InternalEscapeString(rawString: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             inst fn InternalIsWellFormedOriginalString() -> bool;
             static fn IriParsingStatic(syntax: __il::Gc<crate::System::UriParser>) -> bool;
-            static fn IsAsciiLetter(character: char) -> bool;
-            static fn IsAsciiLetterOrDigit(character: char) -> bool;
+            static fn IsAsciiLetter(character: __il::Il2CppChar) -> bool;
+            static fn IsAsciiLetterOrDigit(character: __il::Il2CppChar) -> bool;
             inst fn IsBaseOf(uri: __il::Gc<crate::System::Uri>) -> bool;
             inst fn IsBaseOfHelper(uriLink: __il::Gc<crate::System::Uri>) -> bool;
-            static fn IsBidiControlCharacter(ch: char) -> bool;
-            static fn IsGenDelim(ch: char) -> bool;
-            static fn IsHexDigit(character: char) -> bool;
+            static fn IsBidiControlCharacter(ch: __il::Il2CppChar) -> bool;
+            static fn IsGenDelim(ch: __il::Il2CppChar) -> bool;
+            static fn IsHexDigit(character: __il::Il2CppChar) -> bool;
             inst fn IsIntranet(schemeHost: __il::Gc<__il::Il2CppString>) -> bool;
-            static fn IsLWS(ch: char) -> bool;
+            static fn IsLWS(ch: __il::Il2CppChar) -> bool;
             inst fn IsWellFormedOriginalString() -> bool;
             static fn IsWellFormedUriString(uriString: __il::Gc<__il::Il2CppString>, uriKind: crate::System::UriKind) -> bool;
             ctor fn New_Il2CppString0(uriString: __il::Gc<__il::Il2CppString>);
@@ -125,7 +125,7 @@ cordl_type! {
             static fn TryCreate_Uri_Il2CppString1(baseUri: __il::Gc<crate::System::Uri>, relativeUri: __il::Gc<__il::Il2CppString>, result: __il::ByRefMut<__il::Gc<crate::System::Uri>>) -> bool = "TryCreate";
             static fn TryCreate_Uri_Uri2(baseUri: __il::Gc<crate::System::Uri>, relativeUri: __il::Gc<crate::System::Uri>, result: __il::ByRefMut<__il::Gc<crate::System::Uri>>) -> bool = "TryCreate";
             static fn UnescapeDataString(stringToUnescape: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
-            static fn UnescapeOnly(pch: __il::Gc<__il::Il2CppObject>, start: i32, end: __il::ByRefMut<i32>, ch1: char, ch2: char, ch3: char);
+            static fn UnescapeOnly(pch: __il::Gc<__il::Il2CppObject>, start: i32, end: __il::ByRefMut<i32>, ch1: __il::Il2CppChar, ch2: __il::Il2CppChar, ch3: __il::Il2CppChar);
             inst fn _ctor_Il2CppString0(uriString: __il::Gc<__il::Il2CppString>) = ".ctor";
             inst fn _ctor_Il2CppString_UriKind1(uriString: __il::Gc<__il::Il2CppString>, uriKind: crate::System::UriKind) = ".ctor";
             inst fn _ctor_SerializationInfo_StreamingContext4(serializationInfo: __il::Gc<crate::System::Runtime::Serialization::SerializationInfo>, streamingContext: crate::System::Runtime::Serialization::StreamingContext) = ".ctor";

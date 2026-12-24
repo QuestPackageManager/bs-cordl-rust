@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+FilterFunctionDefinition")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "FilterFunctionDefinition", feature = "UnityEngine+UIElements+FilterFunctionDefinition")]
-    class FilterFunctionDefinition: crate::UnityEngine::ScriptableObject {
+    class FilterFunctionDefinition: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub m_FilterName: __il::Gc<__il::Il2CppString>,
             pub m_Parameters: __il::Gc<__il::Il2CppArray<crate::UnityEngine::UIElements::FilterParameterDeclaration>>,

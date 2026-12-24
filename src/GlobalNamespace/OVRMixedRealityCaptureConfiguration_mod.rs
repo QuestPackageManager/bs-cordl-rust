@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRMixedRealityCaptureConfiguration")]
 cordl_type! {
     #[il2cpp("", "OVRMixedRealityCaptureConfiguration", feature = "OVRMixedRealityCaptureConfiguration")]
-    interface OVRMixedRealityCaptureConfiguration {
+    interface OVRMixedRealityCaptureConfiguration, contract = OVRMixedRealityCaptureConfiguration_Methods {
         methods {
             virtual(14) fn get_capturingCameraDevice() -> crate::GlobalNamespace::OVRManager_CameraDevice;
             virtual(26) fn get_chromaKeyColor() -> crate::UnityEngine::Color;

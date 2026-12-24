@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PackDefinitionAsyncInstaller")]
 cordl_type! {
     #[il2cpp("", "PackDefinitionAsyncInstaller", feature = "PackDefinitionAsyncInstaller")]
-    class PackDefinitionAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::GlobalNamespace::PackDefinitionSO>> {
+    class PackDefinitionAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::GlobalNamespace::PackDefinitionSO>>, marker = UnityObject {
         fields {
             pub _packDefinitions: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::PackDefinitionSO>>>,
         }

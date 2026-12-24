@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+ScheduledItem")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ScheduledItem", feature = "UnityEngine+UIElements+ScheduledItem")]
-    class ScheduledItem: __il::Il2CppObject {
+    class ScheduledItem: __il::Il2CppObject, contract = ScheduledItem_Methods {
         fields {
             pub timerUpdateStopCondition: __il::Gc<crate::System::Func_1<bool>>,
             pub _startMs_k__BackingField: i64,
@@ -13,7 +13,7 @@ cordl_type! {
         methods {
             ctor fn New(startMs: i64);
             virtual(5) fn OnItemUnscheduled();
-            virtual(4) fn PerformTimerUpdate(state: crate::UnityEngine::UIElements::TimerState);
+            abstract(4) fn PerformTimerUpdate(state: crate::UnityEngine::UIElements::TimerState);
             inst fn ResetStartTime(startMs: i64);
             virtual(6) fn ShouldUnschedule() -> bool;
             inst fn _ctor(startMs: i64) = ".ctor";

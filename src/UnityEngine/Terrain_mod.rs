@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Terrain")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Terrain", feature = "UnityEngine+Terrain")]
-    class Terrain: crate::UnityEngine::Behaviour {
+    class Terrain: crate::UnityEngine::Behaviour, marker = UnityObject {
         methods {
             ctor fn New();
             inst fn SetNeighbors(left: __il::Gc<crate::UnityEngine::Terrain>, top: __il::Gc<crate::UnityEngine::Terrain>, right: __il::Gc<crate::UnityEngine::Terrain>, bottom: __il::Gc<crate::UnityEngine::Terrain>);

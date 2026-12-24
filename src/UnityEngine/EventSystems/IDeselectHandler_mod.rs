@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+IDeselectHandler")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "IDeselectHandler", feature = "UnityEngine+EventSystems+IDeselectHandler")]
-    interface IDeselectHandler {
+    interface IDeselectHandler, contract = IDeselectHandler_Methods {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
         }

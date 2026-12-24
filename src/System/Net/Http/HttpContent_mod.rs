@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Net+Http+HttpContent")]
 cordl_type! {
     #[il2cpp("System.Net.Http", "HttpContent", feature = "System+Net+Http+HttpContent")]
-    class HttpContent: __il::Il2CppObject {
+    class HttpContent: __il::Il2CppObject, contract = HttpContent_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -30,10 +30,10 @@ cordl_type! {
             inst fn ReadAsByteArrayAsync() -> __il::Gc<crate::System::Threading::Tasks::Task_1<__il::Gc<__il::Il2CppArray<u8>>>>;
             inst fn ReadAsStreamAsync() -> __il::Gc<crate::System::Threading::Tasks::Task_1<__il::Gc<crate::System::IO::Stream>>>;
             inst fn ReadAsStringAsync() -> __il::Gc<crate::System::Threading::Tasks::Task_1<__il::Gc<__il::Il2CppString>>>;
-            virtual(7) fn SerializeToStreamAsync(stream: __il::Gc<crate::System::IO::Stream>, context: __il::Gc<crate::System::Net::TransportContext>) -> __il::Gc<crate::System::Threading::Tasks::Task>;
+            abstract(7) fn SerializeToStreamAsync(stream: __il::Gc<crate::System::IO::Stream>, context: __il::Gc<crate::System::Net::TransportContext>) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn SerializeToStreamAsync_internal(stream: __il::Gc<crate::System::IO::Stream>, context: __il::Gc<crate::System::Net::TransportContext>) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             static fn StartsWith(array: __il::Gc<__il::Il2CppArray<u8>>, length: i32, value: __il::Gc<__il::Il2CppArray<u8>>) -> i32;
-            virtual(8) fn TryComputeLength(length: __il::ByRefMut<i64>) -> bool;
+            abstract(8) fn TryComputeLength(length: __il::ByRefMut<i64>) -> bool;
             inst fn _ctor() = ".ctor";
             inst fn get_Headers() -> __il::Gc<crate::System::Net::Http::Headers::HttpContentHeaders>;
             inst fn get_LoadedBufferLength() -> crate::System::Nullable_1<i64>;

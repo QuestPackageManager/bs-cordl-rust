@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRVirtualKeyboardInputFieldTextHandler")]
 cordl_type! {
     #[il2cpp("", "OVRVirtualKeyboardInputFieldTextHandler", feature = "OVRVirtualKeyboardInputFieldTextHandler")]
-    class OVRVirtualKeyboardInputFieldTextHandler: crate::GlobalNamespace::OVRVirtualKeyboard_AbstractTextHandler {
+    class OVRVirtualKeyboardInputFieldTextHandler: crate::GlobalNamespace::OVRVirtualKeyboard_AbstractTextHandler, marker = UnityObject {
         fields {
             pub inputField: __il::Gc<crate::UnityEngine::UI::InputField>,
             pub _isSelected: bool,

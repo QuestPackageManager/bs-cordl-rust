@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+NoTransitionsButton")]
 cordl_type! {
     #[il2cpp("HMUI", "NoTransitionsButton", feature = "HMUI+NoTransitionsButton")]
-    class NoTransitionsButton: crate::UnityEngine::UI::Button {
+    class NoTransitionsButton: crate::UnityEngine::UI::Button, marker = UnityObject {
         implements {
             crate::HMUI::IForcedHighlightHandler,
         }

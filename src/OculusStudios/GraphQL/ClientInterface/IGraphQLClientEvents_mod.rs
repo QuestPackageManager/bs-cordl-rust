@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+GraphQL+ClientInterface+IGraphQLClientEvents")]
 cordl_type! {
     #[il2cpp("OculusStudios.GraphQL.ClientInterface", "IGraphQLClientEvents", feature = "OculusStudios+GraphQL+ClientInterface+IGraphQLClientEvents")]
-    interface IGraphQLClientEvents {
+    interface IGraphQLClientEvents, contract = IGraphQLClientEvents_Methods {
         methods {
             virtual(5) fn LogError_Exception1(exception: __il::Gc<crate::System::Exception>) = "LogError";
             virtual(4) fn LogError_Il2CppString0(message: __il::Gc<__il::Il2CppString>) = "LogError";

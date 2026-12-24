@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapDifficultyDropdown")]
 cordl_type! {
     #[il2cpp("", "BeatmapDifficultyDropdown", feature = "BeatmapDifficultyDropdown")]
-    class BeatmapDifficultyDropdown: crate::UnityEngine::MonoBehaviour {
+    class BeatmapDifficultyDropdown: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _simpleTextDropdown: __il::Gc<crate::HMUI::SimpleTextDropdown>,
             pub didSelectCellWithIdxEvent: __il::Gc<crate::System::Action_1<i32>>,

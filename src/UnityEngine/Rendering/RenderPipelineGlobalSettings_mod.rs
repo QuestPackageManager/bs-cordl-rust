@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+RenderPipelineGlobalSettings")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "RenderPipelineGlobalSettings", feature = "UnityEngine+Rendering+RenderPipelineGlobalSettings")]
-    class RenderPipelineGlobalSettings: crate::UnityEngine::ScriptableObject {
+    class RenderPipelineGlobalSettings: crate::UnityEngine::ScriptableObject, contract = RenderPipelineGlobalSettings_Methods, marker = UnityObject {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
         }

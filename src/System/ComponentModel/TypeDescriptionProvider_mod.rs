@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+ComponentModel+TypeDescriptionProvider")]
 cordl_type! {
     #[il2cpp("System.ComponentModel", "TypeDescriptionProvider", feature = "System+ComponentModel+TypeDescriptionProvider")]
-    class TypeDescriptionProvider: __il::Il2CppObject {
+    class TypeDescriptionProvider: __il::Il2CppObject, contract = TypeDescriptionProvider_Methods {
         fields {
             pub _parent: __il::Gc<crate::System::ComponentModel::TypeDescriptionProvider>,
             pub _emptyDescriptor: __il::Gc<crate::System::ComponentModel::TypeDescriptionProvider_EmptyCustomTypeDescriptor>,

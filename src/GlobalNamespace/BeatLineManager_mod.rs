@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatLineManager")]
 cordl_type! {
     #[il2cpp("", "BeatLineManager", feature = "BeatLineManager")]
-    class BeatLineManager: crate::UnityEngine::MonoBehaviour {
+    class BeatLineManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _linesYPosition: f32,
             pub _beatmapObjectManager: __il::Gc<crate::GlobalNamespace::BeatmapObjectManager>,

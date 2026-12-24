@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+Cryptography+DES")]
 cordl_type! {
     #[il2cpp("System.Security.Cryptography", "DES", feature = "System+Security+Cryptography+DES")]
-    class DES: crate::System::Security::Cryptography::SymmetricAlgorithm {
+    class DES: crate::System::Security::Cryptography::SymmetricAlgorithm, contract = DES_Methods {
         methods {
             static fn Create() -> __il::Gc<crate::System::Security::Cryptography::DES>;
             static fn IsLegalKeySize(rgbKey: __il::Gc<__il::Il2CppArray<u8>>) -> bool;

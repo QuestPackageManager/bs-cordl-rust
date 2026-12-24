@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+SelectableCell")]
 cordl_type! {
     #[il2cpp("HMUI", "SelectableCell", feature = "HMUI+SelectableCell")]
-    class SelectableCell: crate::HMUI::Interactable {
+    class SelectableCell: crate::HMUI::Interactable, contract = SelectableCell_Methods, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerClickHandler,
@@ -25,7 +25,7 @@ cordl_type! {
         methods {
             inst fn ClearHighlight(transitionType: crate::HMUI::SelectableCell_TransitionType);
             virtual(23) fn HighlightDidChange(transitionType: crate::HMUI::SelectableCell_TransitionType);
-            virtual(21) fn InternalToggle();
+            abstract(21) fn InternalToggle();
             ctor fn New();
             virtual(7) fn OnDisable();
             virtual(24) fn OnPointerClick(eventData: __il::Gc<crate::UnityEngine::EventSystems::PointerEventData>);

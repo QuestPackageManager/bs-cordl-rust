@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoTransitionColorSaturationValueSlider")]
 cordl_type! {
     #[il2cpp("", "NoTransitionColorSaturationValueSlider", feature = "NoTransitionColorSaturationValueSlider")]
-    class NoTransitionColorSaturationValueSlider: crate::HMUI::NoTransitionSlider2D, fields_at = 0x13c {
+    class NoTransitionColorSaturationValueSlider: crate::HMUI::NoTransitionSlider2D, fields_at = 0x13c, marker = UnityObject {
         fields {
             pub _hue: f32,
             pub _graphics: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::UI::Graphic>>>,

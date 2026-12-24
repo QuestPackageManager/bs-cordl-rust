@@ -9,7 +9,7 @@ cordl_type! {
         }
         methods {
             static fn GetNextUnicodeScalarValueFromUtf16Surrogate(pch: __il::ByRefMut<__il::Gc<__il::Il2CppObject>>, charsRemaining: __il::ByRefMut<i32>) -> i32;
-            static fn HexToInt(h: char) -> i32;
+            static fn HexToInt(h: __il::Il2CppChar) -> i32;
             static fn HtmlEncode_Il2CppString0(value: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "HtmlEncode";
             static fn HtmlEncode_TextWriter1(value: __il::Gc<__il::Il2CppString>, output: __il::Gc<crate::System::IO::TextWriter>) = "HtmlEncode";
             static fn IndexOfHtmlEncodingChars(s: __il::Gc<__il::Il2CppString>, startPos: i32) -> i32;
@@ -26,14 +26,14 @@ cordl_type! {
         fields {
             pub _bufferSize: i32,
             pub _numChars: i32,
-            pub _charBuffer: __il::Gc<__il::Il2CppArray<char>>,
+            pub _charBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub _numBytes: i32,
             pub _byteBuffer: __il::Gc<__il::Il2CppArray<u8>>,
             pub _encoding: __il::Gc<crate::System::Text::Encoding>,
         }
         methods {
             inst fn AddByte(b: u8);
-            inst fn AddChar(ch: char);
+            inst fn AddChar(ch: __il::Il2CppChar);
             inst fn FlushBytes();
             inst fn GetString() -> __il::Gc<__il::Il2CppString>;
             ctor fn New(bufferSize: i32, encoding: __il::Gc<crate::System::Text::Encoding>);

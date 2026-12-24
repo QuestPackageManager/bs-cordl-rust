@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FloatSDFPointScaleEffect")]
 cordl_type! {
     #[il2cpp("", "FloatSDFPointScaleEffect", feature = "FloatSDFPointScaleEffect")]
-    class FloatSDFPointScaleEffect: crate::GlobalNamespace::FloatFxGroupEffectTarget {
+    class FloatSDFPointScaleEffect: crate::GlobalNamespace::FloatFxGroupEffectTarget, marker = UnityObject {
         fields {
             pub _colorPoints: __il::Gc<crate::GlobalNamespace::SDFPoint>,
             pub _valueBounds: crate::UnityEngine::Vector2,

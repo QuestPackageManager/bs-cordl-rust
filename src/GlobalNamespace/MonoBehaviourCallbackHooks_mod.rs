@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MonoBehaviourCallbackHooks")]
 cordl_type! {
     #[il2cpp("", "MonoBehaviourCallbackHooks", feature = "MonoBehaviourCallbackHooks")]
-    class MonoBehaviourCallbackHooks: crate::UnityEngine::ResourceManagement::Util::ComponentSingleton_1<__il::Gc<crate::GlobalNamespace::MonoBehaviourCallbackHooks>> {
+    class MonoBehaviourCallbackHooks: crate::UnityEngine::ResourceManagement::Util::ComponentSingleton_1<__il::Gc<crate::GlobalNamespace::MonoBehaviourCallbackHooks>>, marker = UnityObject {
         fields {
             pub m_OnUpdateDelegate: __il::Gc<crate::System::Action_1<f32>>,
             pub m_OnLateUpdateDelegate: __il::Gc<crate::System::Action_1<f32>>,

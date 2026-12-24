@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+UIItemsList_1")]
 cordl_type! {
     #[il2cpp("HMUI", "UIItemsList`1", feature = "HMUI+UIItemsList_1")]
-    class UIItemsList_1<T>: crate::UnityEngine::MonoBehaviour {
+    class UIItemsList_1<T>: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _prefab: T,
             pub _itemsContainer: __il::Gc<crate::UnityEngine::Transform>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapObjectExecutionRatingsRecorder")]
 cordl_type! {
     #[il2cpp("", "BeatmapObjectExecutionRatingsRecorder", feature = "BeatmapObjectExecutionRatingsRecorder")]
-    class BeatmapObjectExecutionRatingsRecorder: crate::UnityEngine::MonoBehaviour {
+    class BeatmapObjectExecutionRatingsRecorder: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _scoreController: __il::Gc<crate::GlobalNamespace::IScoreController>,
             pub _beatmapObjectManager: __il::Gc<crate::GlobalNamespace::BeatmapObjectManager>,

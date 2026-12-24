@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+RangeValuesTextSlider")]
 cordl_type! {
     #[il2cpp("HMUI", "RangeValuesTextSlider", feature = "HMUI+RangeValuesTextSlider")]
-    class RangeValuesTextSlider: crate::HMUI::TextSlider, fields_at = 0x144 {
+    class RangeValuesTextSlider: crate::HMUI::TextSlider, fields_at = 0x144, marker = UnityObject {
         fields {
             pub _minValue: f32,
             pub _maxValue: f32,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VRControllersValueSettingsOffsets")]
 cordl_type! {
     #[il2cpp("", "VRControllersValueSettingsOffsets", feature = "VRControllersValueSettingsOffsets")]
-    class VRControllersValueSettingsOffsets: crate::GlobalNamespace::VRControllerTransformOffset {
+    class VRControllersValueSettingsOffsets: crate::GlobalNamespace::VRControllerTransformOffset, marker = UnityObject {
         fields {
             pub _controllersProfile: __il::Gc<crate::BeatSaber::GameSettings::ControllerProfilesModel>,
         }

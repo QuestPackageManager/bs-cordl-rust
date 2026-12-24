@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_QuestBoostController")]
 cordl_type! {
     #[il2cpp("", "QuestBoostController", feature = "QuestBoostController")]
-    class QuestBoostController: crate::UnityEngine::MonoBehaviour {
+    class QuestBoostController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IPerformanceBoostController,
         }

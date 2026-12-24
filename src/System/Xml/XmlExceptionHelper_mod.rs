@@ -30,8 +30,8 @@ cordl_type! {
             static fn ThrowProcessingInstructionNotSupported(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>);
             static fn ThrowStartElementExpected(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>);
             static fn ThrowTagMismatch(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>, expectedPrefix: __il::Gc<__il::Il2CppString>, expectedLocalName: __il::Gc<__il::Il2CppString>, foundPrefix: __il::Gc<__il::Il2CppString>, foundLocalName: __il::Gc<__il::Il2CppString>);
+            static fn ThrowTokenExpected_Il2CppChar0(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>, expected: __il::Gc<__il::Il2CppString>, found: __il::Il2CppChar) = "ThrowTokenExpected";
             static fn ThrowTokenExpected_Il2CppString1(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>, expected: __il::Gc<__il::Il2CppString>, found: __il::Gc<__il::Il2CppString>) = "ThrowTokenExpected";
-            static fn ThrowTokenExpected__cordl_char0(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>, expected: __il::Gc<__il::Il2CppString>, found: char) = "ThrowTokenExpected";
             static fn ThrowUndefinedPrefix(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>, prefix: __il::Gc<__il::Il2CppString>);
             static fn ThrowUnexpectedEndElement(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>);
             static fn ThrowUnexpectedEndOfFile(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>);

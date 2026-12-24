@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+UnityExtension+BezierCurves+GenericBezierCurve")]
 cordl_type! {
     #[il2cpp("BGLib.UnityExtension.BezierCurves", "GenericBezierCurve", feature = "BGLib+UnityExtension+BezierCurves+GenericBezierCurve")]
-    class GenericBezierCurve: crate::BGLib::UnityExtension::BezierCurves::BaseBezierCurve_1<__il::Gc<crate::BGLib::UnityExtension::BezierCurves::GenericBezierCurveData>> {
+    class GenericBezierCurve: crate::BGLib::UnityExtension::BezierCurves::BaseBezierCurve_1<__il::Gc<crate::BGLib::UnityExtension::BezierCurves::GenericBezierCurveData>>, marker = UnityObject {
         methods {
             virtual(5) fn GetBezierCurveData() -> crate::BGLib::UnityExtension::BezierCurves::CurveData;
             ctor fn New();

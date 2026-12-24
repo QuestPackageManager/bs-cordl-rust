@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PerformanceToolLauncher")]
 cordl_type! {
     #[il2cpp("", "PerformanceToolLauncher", feature = "PerformanceToolLauncher")]
-    class PerformanceToolLauncher: crate::UnityEngine::MonoBehaviour {
+    class PerformanceToolLauncher: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _assets: crate::GlobalNamespace::PerformanceToolLauncher_Assets,
         }

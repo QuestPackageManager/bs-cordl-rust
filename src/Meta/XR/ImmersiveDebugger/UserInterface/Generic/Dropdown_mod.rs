@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+Dropdown")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "Dropdown", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+Dropdown")]
-    class Dropdown: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller {
+    class Dropdown: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller, marker = UnityObject {
         fields {
             pub _flex: __il::Gc<crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Flex>,
             pub _tweak: __il::Gc<crate::Meta::XR::ImmersiveDebugger::Manager::TweakEnum>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SmoothCameraSmoothnessSettingsController")]
 cordl_type! {
     #[il2cpp("", "SmoothCameraSmoothnessSettingsController", feature = "SmoothCameraSmoothnessSettingsController")]
-    class SmoothCameraSmoothnessSettingsController: crate::GlobalNamespace::ListSettingsController {
+    class SmoothCameraSmoothnessSettingsController: crate::GlobalNamespace::ListSettingsController, marker = UnityObject {
         fields {
             pub _settingsManager: __il::Gc<crate::GlobalNamespace::SettingsManager>,
         }

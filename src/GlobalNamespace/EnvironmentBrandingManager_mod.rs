@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnvironmentBrandingManager")]
 cordl_type! {
     #[il2cpp("", "EnvironmentBrandingManager", feature = "EnvironmentBrandingManager")]
-    class EnvironmentBrandingManager: crate::UnityEngine::MonoBehaviour {
+    class EnvironmentBrandingManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _brandingObjects: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::GameObject>>>,
             pub _replacementBrandingObjects: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::GameObject>>>,

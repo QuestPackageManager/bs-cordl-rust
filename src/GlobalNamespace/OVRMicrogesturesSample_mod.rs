@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRMicrogesturesSample")]
 cordl_type! {
     #[il2cpp("", "OVRMicrogesturesSample", feature = "OVRMicrogesturesSample")]
-    class OVRMicrogesturesSample: crate::UnityEngine::MonoBehaviour {
+    class OVRMicrogesturesSample: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub leftGestureSource: __il::Gc<crate::GlobalNamespace::OVRMicrogestureEventSource>,
             pub rightGestureSource: __il::Gc<crate::GlobalNamespace::OVRMicrogestureEventSource>,

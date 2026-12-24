@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Ice+NoteCutFloorLightStreakTileEffectSpawnerLightWithId")]
 cordl_type! {
     #[il2cpp("Ice", "NoteCutFloorLightStreakTileEffectSpawnerLightWithId", feature = "Ice+NoteCutFloorLightStreakTileEffectSpawnerLightWithId")]
-    class NoteCutFloorLightStreakTileEffectSpawnerLightWithId: crate::GlobalNamespace::LightWithIdMonoBehaviour {
+    class NoteCutFloorLightStreakTileEffectSpawnerLightWithId: crate::GlobalNamespace::LightWithIdMonoBehaviour, marker = UnityObject {
         fields {
             pub _noteCutFloorLightStreakTileEffectSpawner: __il::Gc<crate::Ice::NoteCutFloorLightStreakTileEffectSpawner>,
         }

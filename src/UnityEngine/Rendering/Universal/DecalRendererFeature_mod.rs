@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+DecalRendererFeature")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "DecalRendererFeature", feature = "UnityEngine+Rendering+Universal+DecalRendererFeature")]
-    class DecalRendererFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature {
+    class DecalRendererFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, marker = UnityObject {
         fields {
             pub m_Settings: __il::Gc<crate::UnityEngine::Rendering::Universal::DecalSettings>,
             pub m_Technique: crate::UnityEngine::Rendering::Universal::DecalTechnique,
@@ -49,7 +49,7 @@ cordl_type! {
             inst fn get_intermediateRendering() -> bool;
             static fn get_isGLDevice() -> bool;
             inst fn get_requiresDecalLayers() -> bool;
-            inst fn get_settings() -> __il::ByRefMut<__il::Gc<crate::UnityEngine::Rendering::Universal::DecalSettings>>;
+            inst fn get_settings() -> __il::Gc<crate::UnityEngine::Rendering::Universal::DecalSettings> as __il::ByRefMut<__il::Gc<crate::UnityEngine::Rendering::Universal::DecalSettings>>;
             static fn get_sharedDecalEntityManager() -> __il::Gc<crate::UnityEngine::Rendering::Universal::SharedDecalEntityManager>;
         }
     }

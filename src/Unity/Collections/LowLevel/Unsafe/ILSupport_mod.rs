@@ -5,7 +5,7 @@ cordl_type! {
     class ILSupport: __il::Il2CppObject {
         methods {
             static fn AddressOf<T>(thing: __il::ByRef<T>) -> __il::Gc<__il::Il2CppObject>;
-            static fn AsRef<T>(thing: __il::ByRef<T>) -> __il::ByRefMut<T>;
+            static fn AsRef<T>(thing: __il::ByRef<T>) -> T as __il::ByRefMut<T>;
         }
     }
 }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+ProjectKernel")]
 cordl_type! {
     #[il2cpp("Zenject", "ProjectKernel", feature = "Zenject+ProjectKernel")]
-    class ProjectKernel: crate::Zenject::MonoKernel {
+    class ProjectKernel: crate::Zenject::MonoKernel, marker = UnityObject {
         fields {
             pub _settings: __il::Gc<crate::Zenject::ZenjectSettings>,
             pub _contextRegistry: __il::Gc<crate::Zenject::SceneContextRegistry>,

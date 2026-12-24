@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Interactions", "AndroidMouseInteractionProfile", feature = "UnityEngine+XR+OpenXR+Features+Interactions+AndroidMouseInteractionProfile")]
-    class AndroidMouseInteractionProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature {
+    class AndroidMouseInteractionProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature, marker = UnityObject {
         consts {
             aimPath: &'static str = "/input/aim/pose";
             clickPath: &'static str = "/input/select/click";

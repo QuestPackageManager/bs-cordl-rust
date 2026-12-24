@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+RectMask2D")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "RectMask2D", feature = "UnityEngine+UI+RectMask2D")]
-    class RectMask2D: crate::UnityEngine::EventSystems::UIBehaviour {
+    class RectMask2D: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::ICanvasRaycastFilter,
             crate::UnityEngine::UI::IClipper,

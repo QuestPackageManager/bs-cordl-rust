@@ -13,7 +13,7 @@ cordl_type! {
         }
         methods {
             static fn ConstructMapBase64() -> __il::Gc<__il::Il2CppArray<u8>>;
-            virtual(7) fn Decode_Il2CppArray_i32_i32_0(chars: __il::Gc<__il::Il2CppArray<char>>, startPos: i32, len: i32) -> i32 = "Decode";
+            virtual(7) fn Decode_Il2CppArray_i32_i32_0(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, startPos: i32, len: i32) -> i32 = "Decode";
             inst fn Decode_Il2CppObject_Il2CppObject_Il2CppObject_Il2CppObject_ByRefMut_ByRefMut2(pChars: __il::Gc<__il::Il2CppObject>, pCharsEndPos: __il::Gc<__il::Il2CppObject>, pBytes: __il::Gc<__il::Il2CppObject>, pBytesEndPos: __il::Gc<__il::Il2CppObject>, charsDecoded: __il::ByRefMut<i32>, bytesDecoded: __il::ByRefMut<i32>) = "Decode";
             virtual(8) fn Decode_Il2CppString_i32_i32_1(str: __il::Gc<__il::Il2CppString>, startPos: i32, len: i32) -> i32 = "Decode";
             ctor fn New();

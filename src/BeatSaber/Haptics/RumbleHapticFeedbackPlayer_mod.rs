@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+Haptics+RumbleHapticFeedbackPlayer")]
 cordl_type! {
     #[il2cpp("BeatSaber.Haptics", "RumbleHapticFeedbackPlayer", feature = "BeatSaber+Haptics+RumbleHapticFeedbackPlayer")]
-    class RumbleHapticFeedbackPlayer: crate::UnityEngine::MonoBehaviour {
+    class RumbleHapticFeedbackPlayer: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _vrPlatformHelper: __il::Gc<crate::GlobalNamespace::IVRPlatformHelper>,
             pub _rumblesByNode: __il::Gc<crate::System::Collections::Generic::Dictionary_2<crate::UnityEngine::XR::XRNode, __il::Gc<crate::System::Collections::Generic::Dictionary_2<__il::Gc<__il::Il2CppObject>, __il::Gc<crate::BeatSaber::Haptics::RumbleData>>>>>,

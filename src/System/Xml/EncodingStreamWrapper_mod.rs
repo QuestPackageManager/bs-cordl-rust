@@ -10,7 +10,7 @@ cordl_type! {
             pub dec: __il::Gc<crate::System::Text::Decoder>,
             pub isReading: bool,
             pub stream: __il::Gc<crate::System::IO::Stream>,
-            pub chars: __il::Gc<__il::Il2CppArray<char>>,
+            pub chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub bytes: __il::Gc<__il::Il2CppArray<u8>>,
             pub byteOffset: i32,
             pub byteCount: i32,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Math+EC+Rfc7748+X448")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Math.EC.Rfc7748", "X448", feature = "Org+BouncyCastle+Math+EC+Rfc7748+X448")]
-    class X448: __il::Il2CppObject {
+    class X448: __il::Il2CppObject, contract = X448_Methods {
         consts {
             C_A: u32 = 156326u32;
             C_A24: u32 = 39082u32;

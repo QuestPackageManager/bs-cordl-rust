@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HowToPlayViewController")]
 cordl_type! {
     #[il2cpp("", "HowToPlayViewController", feature = "HowToPlayViewController")]
-    class HowToPlayViewController: crate::HMUI::ViewController {
+    class HowToPlayViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _tutorialButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _creditsButton: __il::Gc<crate::UnityEngine::UI::Button>,

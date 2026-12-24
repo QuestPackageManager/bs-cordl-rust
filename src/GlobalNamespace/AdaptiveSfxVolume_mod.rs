@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AdaptiveSfxVolume")]
 cordl_type! {
     #[il2cpp("", "AdaptiveSfxVolume", feature = "AdaptiveSfxVolume")]
-    class AdaptiveSfxVolume: crate::UnityEngine::MonoBehaviour {
+    class AdaptiveSfxVolume: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioManager: __il::Gc<crate::GlobalNamespace::AudioManager>,
             pub _initData: __il::Gc<crate::GlobalNamespace::AdaptiveSfxVolume_InitData>,

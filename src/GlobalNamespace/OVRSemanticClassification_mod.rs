@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSemanticClassification")]
 cordl_type! {
     #[il2cpp("", "OVRSemanticClassification", feature = "OVRSemanticClassification")]
-    class OVRSemanticClassification: crate::UnityEngine::MonoBehaviour {
+    class OVRSemanticClassification: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IOVRSceneComponent,
         }
@@ -10,7 +10,7 @@ cordl_type! {
             pub _labels: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<__il::Il2CppString>>>,
         }
         consts {
-            LabelSeparator: char = ',';
+            LabelSeparator: __il::Il2CppChar = __il::Il2CppChar(',' as u16);
         }
         methods {
             inst fn Awake();

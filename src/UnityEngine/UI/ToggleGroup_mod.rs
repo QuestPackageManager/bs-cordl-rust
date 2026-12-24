@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+ToggleGroup")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "ToggleGroup", feature = "UnityEngine+UI+ToggleGroup")]
-    class ToggleGroup: crate::UnityEngine::EventSystems::UIBehaviour {
+    class ToggleGroup: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         fields {
             pub m_AllowSwitchOff: bool,
             pub m_Toggles: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::UnityEngine::UI::Toggle>>>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+RenderPipelineAsset_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "RenderPipelineAsset`1", feature = "UnityEngine+Rendering+RenderPipelineAsset_1")]
-    class RenderPipelineAsset_1<TRenderPipeline>: crate::UnityEngine::Rendering::RenderPipelineAsset {
+    class RenderPipelineAsset_1<TRenderPipeline>: crate::UnityEngine::Rendering::RenderPipelineAsset, contract = RenderPipelineAsset_1_Methods, marker = UnityObject {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";

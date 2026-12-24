@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SimpleTextTableCell")]
 cordl_type! {
     #[il2cpp("", "SimpleTextTableCell", feature = "SimpleTextTableCell")]
-    class SimpleTextTableCell: crate::HMUI::TableCell {
+    class SimpleTextTableCell: crate::HMUI::TableCell, marker = UnityObject {
         fields {
             pub _text: __il::Gc<crate::TMPro::TextMeshProUGUI>,
         }

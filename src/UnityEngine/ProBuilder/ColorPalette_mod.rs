@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+ColorPalette")]
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "ColorPalette", feature = "UnityEngine+ProBuilder+ColorPalette")]
-    class ColorPalette: crate::UnityEngine::ScriptableObject {
+    class ColorPalette: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         implements {
             crate::UnityEngine::ProBuilder::IHasDefault,
         }

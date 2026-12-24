@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRGrabber")]
 cordl_type! {
     #[il2cpp("", "OVRGrabber", feature = "OVRGrabber")]
-    class OVRGrabber: crate::UnityEngine::MonoBehaviour {
+    class OVRGrabber: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub grabBegin: f32,
             pub grabEnd: f32,

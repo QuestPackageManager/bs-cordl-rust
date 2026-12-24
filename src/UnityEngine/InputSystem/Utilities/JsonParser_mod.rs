@@ -27,7 +27,7 @@ cordl_type! {
             inst fn ParseNumber(result: __il::ByRefMut<crate::UnityEngine::InputSystem::Utilities::JsonParser_JsonValue>) -> bool;
             inst fn ParseObjectValue(result: __il::ByRefMut<crate::UnityEngine::InputSystem::Utilities::JsonParser_JsonValue>) -> bool;
             inst fn ParseStringValue(result: __il::ByRefMut<crate::UnityEngine::InputSystem::Utilities::JsonParser_JsonValue>) -> bool;
-            inst fn ParseToken(token: char) -> bool;
+            inst fn ParseToken(token: __il::Il2CppChar) -> bool;
             inst fn ParseValue_0() -> bool = "ParseValue";
             inst fn ParseValue_ByRefMut1(result: __il::ByRefMut<crate::UnityEngine::InputSystem::Utilities::JsonParser_JsonValue>) -> bool = "ParseValue";
             inst fn Reset();

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Data+DataRelationCollection")]
 cordl_type! {
     #[il2cpp("System.Data", "DataRelationCollection", feature = "System+Data+DataRelationCollection")]
-    class DataRelationCollection: crate::System::Data::InternalDataCollectionBase {
+    class DataRelationCollection: crate::System::Data::InternalDataCollectionBase, contract = DataRelationCollection_Methods {
         fields {
             pub _inTransition: __il::Gc<crate::System::Data::DataRelation>,
             pub _defaultNameIndex: i32,
@@ -22,7 +22,7 @@ cordl_type! {
             inst fn AssignName() -> __il::Gc<__il::Il2CppString>;
             virtual(16) fn Clear();
             virtual(17) fn Contains(name: __il::Gc<__il::Il2CppString>) -> bool;
-            virtual(18) fn GetDataSet() -> __il::Gc<crate::System::Data::DataSet>;
+            abstract(18) fn GetDataSet() -> __il::Gc<crate::System::Data::DataSet>;
             inst fn InternalIndexOf(name: __il::Gc<__il::Il2CppString>) -> i32;
             inst fn MakeName(index: i32) -> __il::Gc<__il::Il2CppString>;
             ctor fn New();
@@ -35,8 +35,8 @@ cordl_type! {
             inst fn UnregisterName(name: __il::Gc<__il::Il2CppString>);
             inst fn _ctor() = ".ctor";
             inst fn add_CollectionChanged(value: __il::Gc<crate::System::ComponentModel::CollectionChangeEventHandler>);
-            virtual(14) fn get_Item_Il2CppString1(name: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::System::Data::DataRelation> = "get_Item";
-            virtual(13) fn get_Item_i32_0(index: i32) -> __il::Gc<crate::System::Data::DataRelation> = "get_Item";
+            abstract(14) fn get_Item_Il2CppString1(name: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::System::Data::DataRelation> = "get_Item";
+            abstract(13) fn get_Item_i32_0(index: i32) -> __il::Gc<crate::System::Data::DataRelation> = "get_Item";
             inst fn get_ObjectID() -> i32;
             inst fn remove_CollectionChanged(value: __il::Gc<crate::System::ComponentModel::CollectionChangeEventHandler>);
         }

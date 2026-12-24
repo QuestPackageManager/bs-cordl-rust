@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Vector3TransitionSO")]
 cordl_type! {
     #[il2cpp("", "Vector3TransitionSO", feature = "Vector3TransitionSO")]
-    class Vector3TransitionSO: crate::GlobalNamespace::BaseTransitionSO {
+    class Vector3TransitionSO: crate::GlobalNamespace::BaseTransitionSO, marker = UnityObject {
         fields {
             pub _normalState: crate::UnityEngine::Vector3,
             pub _highlightedState: crate::UnityEngine::Vector3,

@@ -13,7 +13,7 @@ cordl_type! {
             inst fn Process(streamCalculator: __il::Gc<crate::Org::BouncyCastle::Crypto::IStreamCalculator>) -> __il::Gc<__il::Il2CppObject>;
             inst fn ToAsn1Message() -> __il::Gc<crate::Org::BouncyCastle::Asn1::Cmp::PkiMessage>;
             inst fn Verify_IVerifierFactory0(verifierFactory: __il::Gc<crate::Org::BouncyCastle::Crypto::IVerifierFactory>) -> bool = "Verify";
-            inst fn Verify_PKMacBuilder_Il2CppArray1(pkMacBuilder: __il::Gc<crate::Org::BouncyCastle::Crmf::PKMacBuilder>, password: __il::Gc<__il::Il2CppArray<char>>) -> bool = "Verify";
+            inst fn Verify_PKMacBuilder_Il2CppArray1(pkMacBuilder: __il::Gc<crate::Org::BouncyCastle::Crmf::PKMacBuilder>, password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> bool = "Verify";
             inst fn _ctor_GeneralPkiMessage0(pkiMessage: __il::Gc<crate::Org::BouncyCastle::Cmp::GeneralPkiMessage>) = ".ctor";
             inst fn _ctor_PkiMessage1(pkiMessage: __il::Gc<crate::Org::BouncyCastle::Asn1::Cmp::PkiMessage>) = ".ctor";
             inst fn get_Body() -> __il::Gc<crate::Org::BouncyCastle::Asn1::Cmp::PkiBody>;

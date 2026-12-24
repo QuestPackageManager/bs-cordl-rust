@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ScaleAnimator")]
 cordl_type! {
     #[il2cpp("", "ScaleAnimator", feature = "ScaleAnimator")]
-    class ScaleAnimator: crate::UnityEngine::MonoBehaviour {
+    class ScaleAnimator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _displayedScale: f32,
             pub _targetTransform: __il::Gc<crate::UnityEngine::Transform>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EditableBeatmapSelectionView")]
 cordl_type! {
     #[il2cpp("", "EditableBeatmapSelectionView", feature = "EditableBeatmapSelectionView")]
-    class EditableBeatmapSelectionView: crate::GlobalNamespace::BeatmapSelectionView {
+    class EditableBeatmapSelectionView: crate::GlobalNamespace::BeatmapSelectionView, marker = UnityObject {
         fields {
             pub _editButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _clearButton: __il::Gc<crate::UnityEngine::UI::Button>,

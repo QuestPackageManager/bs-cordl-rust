@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlayerHeightSettingsController")]
 cordl_type! {
     #[il2cpp("", "PlayerHeightSettingsController", feature = "PlayerHeightSettingsController")]
-    class PlayerHeightSettingsController: crate::UnityEngine::MonoBehaviour {
+    class PlayerHeightSettingsController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _text: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _setButton: __il::Gc<crate::UnityEngine::UI::Button>,

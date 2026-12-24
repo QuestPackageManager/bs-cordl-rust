@@ -6,7 +6,7 @@ cordl_type! {
         fields {
             pub code: crate::System::Runtime::Serialization::Formatters::Binary::InternalPrimitiveTypeE,
             pub booleanA: __il::Gc<__il::Il2CppArray<bool>>,
-            pub charA: __il::Gc<__il::Il2CppArray<char>>,
+            pub charA: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub doubleA: __il::Gc<__il::Il2CppArray<f64>>,
             pub int16A: __il::Gc<__il::Il2CppArray<i16>>,
             pub int32A: __il::Gc<__il::Il2CppArray<i32>>,

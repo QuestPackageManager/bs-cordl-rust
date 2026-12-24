@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Newtonsoft+Json+JsonContainerAttribute")]
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "JsonContainerAttribute", feature = "Newtonsoft+Json+JsonContainerAttribute")]
-    class JsonContainerAttribute: crate::System::Attribute {
+    class JsonContainerAttribute: crate::System::Attribute, contract = JsonContainerAttribute_Methods {
         fields {
             pub _Id_k__BackingField: __il::Gc<__il::Il2CppString>,
             pub _Title_k__BackingField: __il::Gc<__il::Il2CppString>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputActionAsset")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputActionAsset", feature = "UnityEngine+InputSystem+InputActionAsset")]
-    class InputActionAsset: crate::UnityEngine::ScriptableObject {
+    class InputActionAsset: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         implements {
             crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::UnityEngine::InputSystem::InputAction>>,
             crate::System::Collections::IEnumerable,

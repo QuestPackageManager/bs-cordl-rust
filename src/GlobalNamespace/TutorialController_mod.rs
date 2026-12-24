@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TutorialController")]
 cordl_type! {
     #[il2cpp("", "TutorialController", feature = "TutorialController")]
-    class TutorialController: crate::UnityEngine::MonoBehaviour {
+    class TutorialController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::ILevelStartController,
         }

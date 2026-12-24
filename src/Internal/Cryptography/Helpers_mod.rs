@@ -5,8 +5,8 @@ cordl_type! {
     class Helpers: __il::Il2CppObject {
         methods {
             static fn CloneByteArray(src: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<u8>>;
-            static fn NibbleToHex(b: u8) -> char;
-            static fn ToHexArrayUpper(bytes: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<char>>;
+            static fn NibbleToHex(b: u8) -> __il::Il2CppChar;
+            static fn ToHexArrayUpper(bytes: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             static fn ToHexStringUpper(bytes: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppString>;
         }
     }

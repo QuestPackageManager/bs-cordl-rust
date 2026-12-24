@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SliderInteractionManager")]
 cordl_type! {
     #[il2cpp("", "SliderInteractionManager", feature = "SliderInteractionManager")]
-    class SliderInteractionManager: crate::UnityEngine::MonoBehaviour {
+    class SliderInteractionManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _colorType: crate::GlobalNamespace::ColorType,
             pub _beatmapObjectManager: __il::Gc<crate::GlobalNamespace::BeatmapObjectManager>,

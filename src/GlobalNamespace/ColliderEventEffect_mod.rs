@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ColliderEventEffect")]
 cordl_type! {
     #[il2cpp("", "ColliderEventEffect", feature = "ColliderEventEffect")]
-    class ColliderEventEffect: crate::GlobalNamespace::FloatFxGroupEffectTarget {
+    class ColliderEventEffect: crate::GlobalNamespace::FloatFxGroupEffectTarget, marker = UnityObject {
         fields {
             pub _effectCollider: __il::Gc<crate::UnityEngine::Collider>,
             pub _value: f32,

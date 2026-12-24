@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+MeshFilter")]
 cordl_type! {
     #[il2cpp("UnityEngine", "MeshFilter", feature = "UnityEngine+MeshFilter")]
-    class MeshFilter: crate::UnityEngine::Component {
+    class MeshFilter: crate::UnityEngine::Component, marker = UnityObject {
         methods {
             inst fn DontStripMeshFilter();
             ctor fn New();

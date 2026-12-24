@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomPrePassBackgroundColorsGradientElementWithLightId")]
 cordl_type! {
     #[il2cpp("", "BloomPrePassBackgroundColorsGradientElementWithLightId", feature = "BloomPrePassBackgroundColorsGradientElementWithLightId")]
-    class BloomPrePassBackgroundColorsGradientElementWithLightId: crate::GlobalNamespace::LightWithIdMonoBehaviour {
+    class BloomPrePassBackgroundColorsGradientElementWithLightId: crate::GlobalNamespace::LightWithIdMonoBehaviour, marker = UnityObject {
         fields {
             pub _bloomPrePassBackgroundColorsGradient: __il::Gc<crate::GlobalNamespace::BloomPrePassBackgroundColorsGradient>,
             pub _elements: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::BloomPrePassBackgroundColorsGradientElementWithLightId_Elements>>>,

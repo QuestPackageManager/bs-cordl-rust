@@ -10,7 +10,7 @@ cordl_type! {
             static fn CreateWrapper(encAlgorithm: crate::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag) -> __il::Gc<crate::Org::BouncyCastle::Crypto::IWrapper>;
             static fn DoMakeKeyFromPassPhrase(algorithm: crate::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag, s2k: __il::Gc<crate::Org::BouncyCastle::Bcpg::S2k>, rawPassPhrase: __il::Gc<__il::Il2CppArray<u8>>, clearPassPhrase: bool) -> __il::Gc<crate::Org::BouncyCastle::Crypto::Parameters::KeyParameter>;
             static fn DsaSigToMpi(encoding: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::Org::BouncyCastle::Bcpg::MPInteger>>>;
-            static fn EncodePassPhrase(passPhrase: __il::Gc<__il::Il2CppArray<char>>, utf8: bool) -> __il::Gc<__il::Il2CppArray<u8>>;
+            static fn EncodePassPhrase(passPhrase: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, utf8: bool) -> __il::Gc<__il::Il2CppArray<u8>>;
             static fn GenerateIV(length: i32, random: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>) -> __il::Gc<__il::Il2CppArray<u8>>;
             static fn GenerateS2k(hashAlgorithm: crate::Org::BouncyCastle::Bcpg::HashAlgorithmTag, s2kCount: i32, random: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>) -> __il::Gc<crate::Org::BouncyCastle::Bcpg::S2k>;
             static fn GetDecoderStream(inputStream: __il::Gc<crate::System::IO::Stream>) -> __il::Gc<crate::System::IO::Stream>;
@@ -20,15 +20,15 @@ cordl_type! {
             static fn GetSymmetricCipherName(algorithm: crate::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag) -> __il::Gc<__il::Il2CppString>;
             static fn IsPossiblyBase64(ch: i32) -> bool;
             static fn MakeKey(algorithm: crate::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag, keyBytes: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::Parameters::KeyParameter>;
-            static fn MakeKeyFromPassPhrase(algorithm: crate::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag, s2k: __il::Gc<crate::Org::BouncyCastle::Bcpg::S2k>, passPhrase: __il::Gc<__il::Il2CppArray<char>>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::Parameters::KeyParameter>;
+            static fn MakeKeyFromPassPhrase(algorithm: crate::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag, s2k: __il::Gc<crate::Org::BouncyCastle::Bcpg::S2k>, passPhrase: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::Parameters::KeyParameter>;
             static fn MakeKeyFromPassPhraseRaw(algorithm: crate::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag, s2k: __il::Gc<crate::Org::BouncyCastle::Bcpg::S2k>, rawPassPhrase: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::Parameters::KeyParameter>;
-            static fn MakeKeyFromPassPhraseUtf8(algorithm: crate::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag, s2k: __il::Gc<crate::Org::BouncyCastle::Bcpg::S2k>, passPhrase: __il::Gc<__il::Il2CppArray<char>>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::Parameters::KeyParameter>;
+            static fn MakeKeyFromPassPhraseUtf8(algorithm: crate::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag, s2k: __il::Gc<crate::Org::BouncyCastle::Bcpg::S2k>, passPhrase: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::Parameters::KeyParameter>;
             static fn MakeRandomKey(algorithm: crate::Org::BouncyCastle::Bcpg::SymmetricKeyAlgorithmTag, random: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::Parameters::KeyParameter>;
             ctor fn New();
             static fn PipeFileContents(file: __il::Gc<crate::System::IO::FileInfo>, pOut: __il::Gc<crate::System::IO::Stream>, bufSize: i32);
             static fn RsaSigToMpi(encoding: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::Org::BouncyCastle::Bcpg::MPInteger>>>;
-            static fn WriteFileToLiteralData_Il2CppArray1(output: __il::Gc<crate::System::IO::Stream>, fileType: char, file: __il::Gc<crate::System::IO::FileInfo>, buffer: __il::Gc<__il::Il2CppArray<u8>>) = "WriteFileToLiteralData";
-            static fn WriteFileToLiteralData_Stream__cordl_char_FileInfo0(output: __il::Gc<crate::System::IO::Stream>, fileType: char, file: __il::Gc<crate::System::IO::FileInfo>) = "WriteFileToLiteralData";
+            static fn WriteFileToLiteralData_Il2CppArray1(output: __il::Gc<crate::System::IO::Stream>, fileType: __il::Il2CppChar, file: __il::Gc<crate::System::IO::FileInfo>, buffer: __il::Gc<__il::Il2CppArray<u8>>) = "WriteFileToLiteralData";
+            static fn WriteFileToLiteralData_Stream_Il2CppChar_FileInfo0(output: __il::Gc<crate::System::IO::Stream>, fileType: __il::Il2CppChar, file: __il::Gc<crate::System::IO::FileInfo>) = "WriteFileToLiteralData";
             inst fn _ctor() = ".ctor";
         }
     }

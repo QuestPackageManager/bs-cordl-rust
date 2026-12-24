@@ -20,10 +20,10 @@ cordl_type! {
             virtual(2) fn GetHashCode() -> i32;
             inst fn GetTypeCode() -> crate::System::TypeCode;
             static fn Parse_Il2CppString0(value: __il::Gc<__il::Il2CppString>) -> bool = "Parse";
-            static fn Parse_ReadOnlySpan_1_1(value: crate::System::ReadOnlySpan_1<char>) -> bool = "Parse";
+            static fn Parse_ReadOnlySpan_1_1(value: crate::System::ReadOnlySpan_1<__il::Il2CppChar>) -> bool = "Parse";
             inst fn System_IConvertible_ToBoolean(provider: __il::Gc<crate::System::IFormatProvider>) -> bool = "System.IConvertible.ToBoolean";
             inst fn System_IConvertible_ToByte(provider: __il::Gc<crate::System::IFormatProvider>) -> u8 = "System.IConvertible.ToByte";
-            inst fn System_IConvertible_ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> char = "System.IConvertible.ToChar";
+            inst fn System_IConvertible_ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> __il::Il2CppChar = "System.IConvertible.ToChar";
             inst fn System_IConvertible_ToDateTime(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::DateTime = "System.IConvertible.ToDateTime";
             inst fn System_IConvertible_ToDecimal(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::Decimal = "System.IConvertible.ToDecimal";
             inst fn System_IConvertible_ToDouble(provider: __il::Gc<crate::System::IFormatProvider>) -> f64 = "System.IConvertible.ToDouble";
@@ -38,9 +38,9 @@ cordl_type! {
             inst fn System_IConvertible_ToUInt64(provider: __il::Gc<crate::System::IFormatProvider>) -> u64 = "System.IConvertible.ToUInt64";
             virtual(3) fn ToString_0() -> __il::Gc<__il::Il2CppString> = "ToString";
             inst fn ToString_IFormatProvider1(provider: __il::Gc<crate::System::IFormatProvider>) -> __il::Gc<__il::Il2CppString> = "ToString";
-            static fn TrimWhiteSpaceAndNull(value: crate::System::ReadOnlySpan_1<char>) -> crate::System::ReadOnlySpan_1<char>;
+            static fn TrimWhiteSpaceAndNull(value: crate::System::ReadOnlySpan_1<__il::Il2CppChar>) -> crate::System::ReadOnlySpan_1<__il::Il2CppChar>;
             static fn TryParse_Il2CppString0(value: __il::Gc<__il::Il2CppString>, result: __il::ByRefMut<bool>) -> bool = "TryParse";
-            static fn TryParse_ReadOnlySpan_1_1(value: crate::System::ReadOnlySpan_1<char>, result: __il::ByRefMut<bool>) -> bool = "TryParse";
+            static fn TryParse_ReadOnlySpan_1_1(value: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, result: __il::ByRefMut<bool>) -> bool = "TryParse";
         }
     }
 }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DlcPromoPanelDataSO")]
 cordl_type! {
     #[il2cpp("", "DlcPromoPanelDataSO", feature = "DlcPromoPanelDataSO")]
-    class DlcPromoPanelDataSO: crate::UnityEngine::ScriptableObject {
+    class DlcPromoPanelDataSO: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub _cutOffTest: i32,
             pub _minNumberOfNotOwnedPacks: i32,

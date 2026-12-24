@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+IDtdEntityInfo")]
 cordl_type! {
     #[il2cpp("System.Xml", "IDtdEntityInfo", feature = "System+Xml+IDtdEntityInfo")]
-    interface IDtdEntityInfo {
+    interface IDtdEntityInfo, contract = IDtdEntityInfo_Methods {
         methods {
             virtual(5) fn get_BaseUriString() -> __il::Gc<__il::Il2CppString>;
             virtual(6) fn get_DeclaredUriString() -> __il::Gc<__il::Il2CppString>;

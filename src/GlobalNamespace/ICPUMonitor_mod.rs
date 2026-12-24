@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ICPUMonitor")]
 cordl_type! {
     #[il2cpp("", "ICPUMonitor", feature = "ICPUMonitor")]
-    interface ICPUMonitor {
+    interface ICPUMonitor, contract = ICPUMonitor_Methods {
         implements {
             crate::GlobalNamespace::IPollable,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVROverlayMeshGenerator")]
 cordl_type! {
     #[il2cpp("", "OVROverlayMeshGenerator", feature = "OVROverlayMeshGenerator")]
-    class OVROverlayMeshGenerator: crate::UnityEngine::MonoBehaviour {
+    class OVROverlayMeshGenerator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _Tris: __il::Gc<crate::System::Collections::Generic::List_1<i32>>,
             pub _UV: __il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::Vector2>>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Schema+XmlBaseConverter")]
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "XmlBaseConverter", feature = "System+Xml+Schema+XmlBaseConverter")]
-    class XmlBaseConverter: crate::System::Xml::Schema::XmlValueConverter {
+    class XmlBaseConverter: crate::System::Xml::Schema::XmlValueConverter, contract = XmlBaseConverter_Methods {
         fields {
             pub schemaType: __il::Gc<crate::System::Xml::Schema::XmlSchemaType>,
             pub typeCode: crate::System::Xml::Schema::XmlTypeCode,

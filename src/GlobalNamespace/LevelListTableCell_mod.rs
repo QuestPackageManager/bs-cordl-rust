@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelListTableCell")]
 cordl_type! {
     #[il2cpp("", "LevelListTableCell", feature = "LevelListTableCell")]
-    class LevelListTableCell: crate::HMUI::TableCell {
+    class LevelListTableCell: crate::HMUI::TableCell, marker = UnityObject {
         fields {
             pub _backgroundImage: __il::Gc<crate::UnityEngine::UI::Image>,
             pub _canvasGroup: __il::Gc<crate::UnityEngine::CanvasGroup>,

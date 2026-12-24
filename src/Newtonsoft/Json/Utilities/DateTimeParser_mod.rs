@@ -14,17 +14,17 @@ cordl_type! {
             pub ZoneHour: i32,
             pub ZoneMinute: i32,
             pub Zone: crate::Newtonsoft::Json::Utilities::ParserTimeZone,
-            pub _text: __il::Gc<__il::Il2CppArray<char>>,
+            pub _text: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub _end: i32,
         }
         consts {
             MaxFractionDigits: i16 = 7i16;
         }
         methods {
-            inst fn Parse(text: __il::Gc<__il::Il2CppArray<char>>, startIndex: i32, length: i32) -> bool;
+            inst fn Parse(text: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, startIndex: i32, length: i32) -> bool;
             inst fn Parse2Digit(start: i32, num: __il::ByRefMut<i32>) -> bool;
             inst fn Parse4Digit(start: i32, num: __il::ByRefMut<i32>) -> bool;
-            inst fn ParseChar(start: i32, ch: char) -> bool;
+            inst fn ParseChar(start: i32, ch: __il::Il2CppChar) -> bool;
             inst fn ParseDate(start: i32) -> bool;
             inst fn ParseTime(start: __il::ByRefMut<i32>) -> bool;
             inst fn ParseTimeAndZoneAndWhitespace(start: i32) -> bool;

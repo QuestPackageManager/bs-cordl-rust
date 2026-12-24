@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+IndexedBranchInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "IndexedBranchInstruction", feature = "System+Linq+Expressions+Interpreter+IndexedBranchInstruction")]
-    class IndexedBranchInstruction: crate::System::Linq::Expressions::Interpreter::Instruction {
+    class IndexedBranchInstruction: crate::System::Linq::Expressions::Interpreter::Instruction, contract = IndexedBranchInstruction_Methods {
         fields {
             pub _labelIndex: i32,
         }

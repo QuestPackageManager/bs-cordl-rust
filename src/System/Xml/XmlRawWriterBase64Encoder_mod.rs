@@ -8,7 +8,7 @@ cordl_type! {
         }
         methods {
             ctor fn New(rawWriter: __il::Gc<crate::System::Xml::XmlRawWriter>);
-            virtual(4) fn WriteChars(chars: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32);
+            virtual(4) fn WriteChars(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32);
             inst fn _ctor(rawWriter: __il::Gc<crate::System::Xml::XmlRawWriter>) = ".ctor";
         }
     }

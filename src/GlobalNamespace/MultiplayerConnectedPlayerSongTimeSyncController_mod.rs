@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerConnectedPlayerSongTimeSyncController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerConnectedPlayerSongTimeSyncController", feature = "MultiplayerConnectedPlayerSongTimeSyncController")]
-    class MultiplayerConnectedPlayerSongTimeSyncController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerConnectedPlayerSongTimeSyncController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IAudioTimeSource,
         }

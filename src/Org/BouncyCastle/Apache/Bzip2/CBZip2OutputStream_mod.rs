@@ -15,11 +15,11 @@ cordl_type! {
             pub mCrc: __il::Gc<crate::Org::BouncyCastle::Apache::Bzip2::CRC>,
             pub inUse: __il::Gc<__il::Il2CppArray<bool>>,
             pub nInUse: i32,
-            pub seqToUnseq: __il::Gc<__il::Il2CppArray<char>>,
-            pub unseqToSeq: __il::Gc<__il::Il2CppArray<char>>,
-            pub selector: __il::Gc<__il::Il2CppArray<char>>,
-            pub selectorMtf: __il::Gc<__il::Il2CppArray<char>>,
-            pub block: __il::Gc<__il::Il2CppArray<char>>,
+            pub seqToUnseq: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
+            pub unseqToSeq: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
+            pub selector: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
+            pub selectorMtf: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
+            pub block: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub quadrant: __il::Gc<__il::Il2CppArray<i32>>,
             pub zptr: __il::Gc<__il::Il2CppArray<i32>>,
             pub szptr: __il::Gc<__il::Il2CppArray<i16>>,
@@ -69,13 +69,13 @@ cordl_type! {
             virtual(23) fn Flush();
             inst fn FullGtU(i1: i32, i2: i32) -> bool;
             inst fn GenerateMTFValues();
-            inst fn HbAssignCodes(code: __il::Gc<__il::Il2CppArray<i32>>, length: __il::Gc<__il::Il2CppArray<char>>, minLen: i32, maxLen: i32, alphaSize: i32);
-            static fn HbMakeCodeLengths(len: __il::Gc<__il::Il2CppArray<char>>, freq: __il::Gc<__il::Il2CppArray<i32>>, alphaSize: i32, maxLen: i32);
+            inst fn HbAssignCodes(code: __il::Gc<__il::Il2CppArray<i32>>, length: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, minLen: i32, maxLen: i32, alphaSize: i32);
+            static fn HbMakeCodeLengths(len: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, freq: __il::Gc<__il::Il2CppArray<i32>>, alphaSize: i32, maxLen: i32);
             inst fn InitBlock();
             inst fn Initialize();
             inst fn MainSort();
             inst fn MakeMaps();
-            inst fn Med3(a: char, b: char, c: char) -> char;
+            inst fn Med3(a: __il::Il2CppChar, b: __il::Il2CppChar, c: __il::Il2CppChar) -> __il::Il2CppChar;
             inst fn MoveToFrontCodeAndSend();
             ctor fn New_Stream0(inStream: __il::Gc<crate::System::IO::Stream>);
             ctor fn New_i32_1(inStream: __il::Gc<crate::System::IO::Stream>, inBlockSize: i32);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+CollectionViewController")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "CollectionViewController", feature = "UnityEngine+UIElements+CollectionViewController")]
-    class CollectionViewController: __il::Il2CppObject {
+    class CollectionViewController: __il::Il2CppObject, contract = CollectionViewController_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -13,8 +13,8 @@ cordl_type! {
             pub itemIndexChanged: __il::Gc<crate::System::Action_2<i32, i32>>,
         }
         methods {
-            virtual(21) fn BindItem(element: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, index: i32);
-            virtual(23) fn DestroyItem(element: __il::Gc<crate::UnityEngine::UIElements::VisualElement>);
+            abstract(21) fn BindItem(element: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, index: i32);
+            abstract(23) fn DestroyItem(element: __il::Gc<crate::UnityEngine::UIElements::VisualElement>);
             virtual(8) fn Dispose();
             virtual(12) fn GetIdForIndex(index: i32) -> i32;
             virtual(11) fn GetIndexForId(id: i32) -> i32;
@@ -25,7 +25,7 @@ cordl_type! {
             virtual(18) fn InvokeDestroyItem(reusableItem: __il::Gc<crate::UnityEngine::UIElements::ReusableCollectionItem>);
             virtual(14) fn InvokeMakeItem(reusableItem: __il::Gc<crate::UnityEngine::UIElements::ReusableCollectionItem>);
             virtual(17) fn InvokeUnbindItem(reusableItem: __il::Gc<crate::UnityEngine::UIElements::ReusableCollectionItem>, index: i32);
-            virtual(20) fn MakeItem() -> __il::Gc<crate::UnityEngine::UIElements::VisualElement>;
+            abstract(20) fn MakeItem() -> __il::Gc<crate::UnityEngine::UIElements::VisualElement>;
             ctor fn New();
             virtual(19) fn PreRefresh();
             virtual(7) fn PrepareView();
@@ -34,7 +34,7 @@ cordl_type! {
             virtual(15) fn SetBindingContext(reusableItem: __il::Gc<crate::UnityEngine::UIElements::ReusableCollectionItem>, index: i32);
             inst fn SetHierarchyViewModelWithoutNotify(source: __il::Gc<crate::Unity::Hierarchy::HierarchyViewModel>);
             inst fn SetView(collectionView: __il::Gc<crate::UnityEngine::UIElements::BaseVerticalCollectionView>);
-            virtual(22) fn UnbindItem(element: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, index: i32);
+            abstract(22) fn UnbindItem(element: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, index: i32);
             inst fn _ctor() = ".ctor";
             inst fn add_itemIndexChanged(value: __il::Gc<crate::System::Action_2<i32, i32>>);
             inst fn add_itemsSourceChanged(value: __il::Gc<crate::System::Action>);

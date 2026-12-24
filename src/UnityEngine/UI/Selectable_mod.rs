@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+Selectable")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Selectable", feature = "UnityEngine+UI+Selectable")]
-    class Selectable: crate::UnityEngine::EventSystems::UIBehaviour {
+    class Selectable: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IDeselectHandler,
             crate::UnityEngine::EventSystems::IEventSystemHandler,

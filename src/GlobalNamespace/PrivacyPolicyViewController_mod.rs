@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PrivacyPolicyViewController")]
 cordl_type! {
     #[il2cpp("", "PrivacyPolicyViewController", feature = "PrivacyPolicyViewController")]
-    class PrivacyPolicyViewController: crate::GlobalNamespace::CompletableViewController {
+    class PrivacyPolicyViewController: crate::GlobalNamespace::CompletableViewController, marker = UnityObject {
         fields {
             pub _okButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _iAcceptButton: __il::Gc<crate::UnityEngine::UI::Button>,

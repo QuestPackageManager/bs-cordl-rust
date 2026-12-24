@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Newtonsoft+Json+JsonWriter")]
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "JsonWriter", feature = "Newtonsoft+Json+JsonWriter")]
-    class JsonWriter: __il::Il2CppObject {
+    class JsonWriter: __il::Il2CppObject, contract = JsonWriter_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -46,7 +46,7 @@ cordl_type! {
             virtual(5) fn CloseAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             static fn CreateUnsupportedTypeException(writer: __il::Gc<crate::Newtonsoft::Json::JsonWriter>, value: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::Newtonsoft::Json::JsonWriterException>;
             virtual(126) fn Dispose(disposing: bool);
-            virtual(66) fn Flush();
+            abstract(66) fn Flush();
             virtual(6) fn FlushAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn GetCloseTokenForType(_cordl_type: crate::Newtonsoft::Json::JsonContainerType) -> crate::Newtonsoft::Json::JsonToken;
             inst fn InternalWriteComment();
@@ -127,6 +127,7 @@ cordl_type! {
             virtual(36) fn WriteValueAsync_Decimal_CancellationToken11(value: crate::System::Decimal, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(42) fn WriteValueAsync_Guid_CancellationToken17(value: crate::System::Guid, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(29) fn WriteValueAsync_Il2CppArray_CancellationToken4(value: __il::Gc<__il::Il2CppArray<u8>>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
+            virtual(30) fn WriteValueAsync_Il2CppChar_CancellationToken5(value: __il::Il2CppChar, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(48) fn WriteValueAsync_Il2CppObject_CancellationToken23(value: __il::Gc<__il::Il2CppObject>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(53) fn WriteValueAsync_Il2CppString_CancellationToken28(value: __il::Gc<__il::Il2CppString>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             static fn WriteValueAsync_JsonWriter_PrimitiveTypeCode_Il2CppObject_CancellationToken38(writer: __il::Gc<crate::Newtonsoft::Json::JsonWriter>, typeCode: crate::Newtonsoft::Json::Utilities::PrimitiveTypeCode, value: __il::Gc<__il::Il2CppObject>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
@@ -145,12 +146,11 @@ cordl_type! {
             virtual(57) fn WriteValueAsync_Nullable_1_CancellationToken32(value: crate::System::Nullable_1<u32>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(59) fn WriteValueAsync_Nullable_1_CancellationToken34(value: crate::System::Nullable_1<u64>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(62) fn WriteValueAsync_Nullable_1_CancellationToken37(value: crate::System::Nullable_1<u16>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
-            virtual(31) fn WriteValueAsync_Nullable_1_CancellationToken6(value: crate::System::Nullable_1<char>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
+            virtual(31) fn WriteValueAsync_Nullable_1_CancellationToken6(value: crate::System::Nullable_1<__il::Il2CppChar>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(33) fn WriteValueAsync_Nullable_1_CancellationToken8(value: crate::System::Nullable_1<crate::System::DateTime>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(54) fn WriteValueAsync_TimeSpan_CancellationToken29(value: crate::System::TimeSpan, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(60) fn WriteValueAsync_Uri_CancellationToken35(value: __il::Gc<crate::System::Uri>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(25) fn WriteValueAsync__cordl_bool_CancellationToken0(value: bool, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
-            virtual(30) fn WriteValueAsync__cordl_char_CancellationToken5(value: char, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(40) fn WriteValueAsync_f32_CancellationToken15(value: f32, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(38) fn WriteValueAsync_f64_CancellationToken13(value: f64, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
             virtual(51) fn WriteValueAsync_i16_CancellationToken26(value: i16, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task> = "WriteValueAsync";
@@ -168,6 +168,7 @@ cordl_type! {
             virtual(99) fn WriteValue_Decimal13(value: crate::System::Decimal) = "WriteValue";
             virtual(102) fn WriteValue_Guid16(value: crate::System::Guid) = "WriteValue";
             virtual(121) fn WriteValue_Il2CppArray35(value: __il::Gc<__il::Il2CppArray<u8>>) = "WriteValue";
+            virtual(96) fn WriteValue_Il2CppChar10(value: __il::Il2CppChar) = "WriteValue";
             virtual(123) fn WriteValue_Il2CppObject37(value: __il::Gc<__il::Il2CppObject>) = "WriteValue";
             virtual(86) fn WriteValue_Il2CppString0(value: __il::Gc<__il::Il2CppString>) = "WriteValue";
             static fn WriteValue_JsonWriter_PrimitiveTypeCode_Il2CppObject38(writer: __il::Gc<crate::Newtonsoft::Json::JsonWriter>, typeCode: crate::Newtonsoft::Json::Utilities::PrimitiveTypeCode, value: __il::Gc<__il::Il2CppObject>) = "WriteValue";
@@ -180,7 +181,7 @@ cordl_type! {
             virtual(110) fn WriteValue_Nullable_1_24(value: crate::System::Nullable_1<bool>) = "WriteValue";
             virtual(111) fn WriteValue_Nullable_1_25(value: crate::System::Nullable_1<i16>) = "WriteValue";
             virtual(112) fn WriteValue_Nullable_1_26(value: crate::System::Nullable_1<u16>) = "WriteValue";
-            virtual(113) fn WriteValue_Nullable_1_27(value: crate::System::Nullable_1<char>) = "WriteValue";
+            virtual(113) fn WriteValue_Nullable_1_27(value: crate::System::Nullable_1<__il::Il2CppChar>) = "WriteValue";
             virtual(114) fn WriteValue_Nullable_1_28(value: crate::System::Nullable_1<u8>) = "WriteValue";
             virtual(115) fn WriteValue_Nullable_1_29(value: crate::System::Nullable_1<i8>) = "WriteValue";
             virtual(116) fn WriteValue_Nullable_1_30(value: crate::System::Nullable_1<crate::System::Decimal>) = "WriteValue";
@@ -191,7 +192,6 @@ cordl_type! {
             virtual(103) fn WriteValue_TimeSpan17(value: crate::System::TimeSpan) = "WriteValue";
             virtual(122) fn WriteValue_Uri36(value: __il::Gc<crate::System::Uri>) = "WriteValue";
             virtual(93) fn WriteValue__cordl_bool7(value: bool) = "WriteValue";
-            virtual(96) fn WriteValue__cordl_char10(value: char) = "WriteValue";
             virtual(91) fn WriteValue_f32_5(value: f32) = "WriteValue";
             virtual(92) fn WriteValue_f64_6(value: f64) = "WriteValue";
             virtual(94) fn WriteValue_i16_8(value: i16) = "WriteValue";

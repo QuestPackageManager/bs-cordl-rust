@@ -50,7 +50,7 @@ cordl_type! {
             static fn Internal_TrySetControllerLateLatchAction(deviceId: u32, actionId: u64) -> bool;
             static fn RegisterDevices(actionMaps: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature_ActionMapConfig>>>, isAdditive: bool) -> bool;
             static fn RegisterLayouts();
-            static fn SanitizeCharForOpenXRPath(c: char) -> char;
+            static fn SanitizeCharForOpenXRPath(c: __il::Il2CppChar) -> __il::Il2CppChar;
             static fn SanitizeStringForOpenXRPath(input: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             static fn SendHapticImpulse_InputActionReference_InputDevice0(actionRef: __il::Gc<crate::UnityEngine::InputSystem::InputActionReference>, amplitude: f32, duration: f32, inputDevice: __il::Gc<crate::UnityEngine::InputSystem::InputDevice>) = "SendHapticImpulse";
             static fn SendHapticImpulse_InputActionReference_f32_InputDevice1(actionRef: __il::Gc<crate::UnityEngine::InputSystem::InputActionReference>, amplitude: f32, frequency: f32, duration: f32, inputDevice: __il::Gc<crate::UnityEngine::InputSystem::InputDevice>) = "SendHapticImpulse";

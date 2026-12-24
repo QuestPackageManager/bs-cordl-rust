@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+MultiplayerBlocks+Colocation+AnchorDebugVisual")]
 cordl_type! {
     #[il2cpp("Meta.XR.MultiplayerBlocks.Colocation", "AnchorDebugVisual", feature = "Meta+XR+MultiplayerBlocks+Colocation+AnchorDebugVisual")]
-    class AnchorDebugVisual: crate::UnityEngine::MonoBehaviour {
+    class AnchorDebugVisual: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         methods {
             inst fn Awake();
             ctor fn New();

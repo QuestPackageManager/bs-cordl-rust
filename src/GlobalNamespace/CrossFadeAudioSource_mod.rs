@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CrossFadeAudioSource")]
 cordl_type! {
     #[il2cpp("", "CrossFadeAudioSource", feature = "CrossFadeAudioSource")]
-    class CrossFadeAudioSource: crate::UnityEngine::MonoBehaviour {
+    class CrossFadeAudioSource: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _duration: f32,
             pub _audioSource1: __il::Gc<crate::UnityEngine::AudioSource>,

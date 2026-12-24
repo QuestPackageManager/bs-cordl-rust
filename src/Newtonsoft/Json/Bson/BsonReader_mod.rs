@@ -7,7 +7,7 @@ cordl_type! {
             pub _reader: __il::Gc<crate::System::IO::BinaryReader>,
             pub _stack: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::Newtonsoft::Json::Bson::BsonReader_ContainerContext>>>,
             pub _byteBuffer: __il::Gc<__il::Il2CppArray<u8>>,
-            pub _charBuffer: __il::Gc<__il::Il2CppArray<char>>,
+            pub _charBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub _currentElementType: crate::Newtonsoft::Json::Bson::BsonType,
             pub _bsonReaderState: crate::Newtonsoft::Json::Bson::BsonReader_BsonReaderState,
             pub _currentContext: __il::Gc<crate::Newtonsoft::Json::Bson::BsonReader_ContainerContext>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapSaveDataVersion3+BeatmapSaveDataItem")]
 cordl_type! {
     #[il2cpp("BeatmapSaveDataVersion3", "BeatmapSaveDataItem", feature = "BeatmapSaveDataVersion3+BeatmapSaveDataItem")]
-    class BeatmapSaveDataItem: __il::Il2CppObject {
+    class BeatmapSaveDataItem: __il::Il2CppObject, contract = BeatmapSaveDataItem_Methods {
         implements {
             crate::BeatmapSaveDataCommon::IBeat,
             crate::System::IComparable_1<__il::Gc<crate::BeatmapSaveDataCommon::IBeat>>,

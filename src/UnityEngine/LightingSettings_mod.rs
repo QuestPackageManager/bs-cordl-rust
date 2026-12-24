@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+LightingSettings")]
 cordl_type! {
     #[il2cpp("UnityEngine", "LightingSettings", feature = "UnityEngine+LightingSettings")]
-    class LightingSettings: crate::UnityEngine::Object {
+    class LightingSettings: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             static fn GetActiveSettings() -> __il::Gc<crate::UnityEngine::LightingSettings>;
             static fn GetActiveSettings_Injected() -> crate::System::IntPtr;

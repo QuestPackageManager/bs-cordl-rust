@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+PanelInputConfiguration")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "PanelInputConfiguration", feature = "UnityEngine+UIElements+PanelInputConfiguration")]
-    class PanelInputConfiguration: crate::UnityEngine::MonoBehaviour {
+    class PanelInputConfiguration: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_Settings: crate::UnityEngine::UIElements::PanelInputConfiguration_Settings,
         }

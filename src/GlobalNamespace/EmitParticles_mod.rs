@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EmitParticles")]
 cordl_type! {
     #[il2cpp("", "EmitParticles", feature = "EmitParticles")]
-    class EmitParticles: crate::UnityEngine::MonoBehaviour {
+    class EmitParticles: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _particleSystem: __il::Gc<crate::UnityEngine::ParticleSystem>,
         }

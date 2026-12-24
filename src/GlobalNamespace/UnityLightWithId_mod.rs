@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityLightWithId")]
 cordl_type! {
     #[il2cpp("", "UnityLightWithId", feature = "UnityLightWithId")]
-    class UnityLightWithId: crate::GlobalNamespace::LightWithIdMonoBehaviour {
+    class UnityLightWithId: crate::GlobalNamespace::LightWithIdMonoBehaviour, marker = UnityObject {
         fields {
             pub _light: __il::Gc<crate::UnityEngine::Light>,
             pub _intensity: f32,

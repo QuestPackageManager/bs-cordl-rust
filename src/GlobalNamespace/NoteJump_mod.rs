@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteJump")]
 cordl_type! {
     #[il2cpp("", "NoteJump", feature = "NoteJump")]
-    class NoteJump: crate::UnityEngine::MonoBehaviour {
+    class NoteJump: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _rotatedObject: __il::Gc<crate::UnityEngine::Transform>,
             pub _yAvoidanceUp: f32,

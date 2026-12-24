@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+UIRenderer")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "UIRenderer", feature = "UnityEngine+UIElements+UIRenderer")]
-    class UIRenderer: crate::UnityEngine::Renderer {
+    class UIRenderer: crate::UnityEngine::Renderer, marker = UnityObject {
         fields {
             pub commandLists: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::UnityEngine::UIElements::UIR::CommandList>>>>>,
             pub skipRendering: bool,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SetApplicationVersionText")]
 cordl_type! {
     #[il2cpp("", "SetApplicationVersionText", feature = "SetApplicationVersionText")]
-    class SetApplicationVersionText: crate::UnityEngine::MonoBehaviour {
+    class SetApplicationVersionText: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _versionText: __il::Gc<crate::TMPro::TextMeshPro>,
             pub _labelText: __il::Gc<crate::TMPro::TextMeshPro>,

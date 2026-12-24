@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Rotate")]
 cordl_type! {
     #[il2cpp("", "Rotate", feature = "Rotate")]
-    class Rotate: crate::UnityEngine::MonoBehaviour {
+    class Rotate: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _rotationVector: crate::UnityEngine::Vector3,
             pub _speed: f32,

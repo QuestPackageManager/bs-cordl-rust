@@ -10,13 +10,13 @@ cordl_type! {
             pub linkIdLength: i32,
             pub linkTextfirstCharacterIndex: i32,
             pub linkTextLength: i32,
-            pub linkID: __il::Gc<__il::Il2CppArray<char>>,
+            pub linkID: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
         }
         methods {
             inst fn GetLink() -> __il::Gc<__il::Il2CppString>;
             inst fn GetLinkID() -> __il::Gc<__il::Il2CppString>;
             inst fn GetLinkText() -> __il::Gc<__il::Il2CppString>;
-            inst fn SetLinkID(text: __il::Gc<__il::Il2CppArray<char>>, startIndex: i32, length: i32);
+            inst fn SetLinkID(text: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, startIndex: i32, length: i32);
         }
     }
 }

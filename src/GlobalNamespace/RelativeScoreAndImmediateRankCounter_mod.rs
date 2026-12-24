@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RelativeScoreAndImmediateRankCounter")]
 cordl_type! {
     #[il2cpp("", "RelativeScoreAndImmediateRankCounter", feature = "RelativeScoreAndImmediateRankCounter")]
-    class RelativeScoreAndImmediateRankCounter: crate::UnityEngine::MonoBehaviour {
+    class RelativeScoreAndImmediateRankCounter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _gameplayModifiersModel: __il::Gc<crate::GlobalNamespace::GameplayModifiersModelSO>,
             pub _gameplayModifiers: __il::Gc<crate::GlobalNamespace::GameplayModifiers>,

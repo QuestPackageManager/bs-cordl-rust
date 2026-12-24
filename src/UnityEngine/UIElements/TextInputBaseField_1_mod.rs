@@ -24,7 +24,7 @@ cordl_type! {
         __cordl_parent_m_CachedInspectorElement: __il::Gc<crate::UnityEngine::UIElements::VisualElement>,
         __cordl_parent__UnityEngine_UIElements_IEditableElement_editingStarted_k__BackingField: __il::Gc<crate::System::Action>,
         __cordl_parent__UnityEngine_UIElements_IEditableElement_editingEnded_k__BackingField: __il::Gc<crate::System::Action>,
-    } {
+    }, contract = TextInputBaseField_1_Methods {
         implements {
             crate::UnityEngine::UIElements::IDelayedField,
         }
@@ -40,17 +40,17 @@ cordl_type! {
         }
         methods {
             virtual(8) fn HandleEventBubbleUp(evt: __il::Gc<crate::UnityEngine::UIElements::EventBase>);
-            ctor fn New(label: __il::Gc<__il::Il2CppString>, maxLength: i32, maskChar: char, textInputBase: __il::Gc<crate::UnityEngine::UIElements::TextInputBaseField_1_TextInputBase<TValueType>>);
+            ctor fn New(label: __il::Gc<__il::Il2CppString>, maxLength: i32, maskChar: __il::Il2CppChar, textInputBase: __il::Gc<crate::UnityEngine::UIElements::TextInputBaseField_1_TextInputBase<TValueType>>);
             inst fn OnFieldCustomStyleResolved(e: __il::Gc<crate::UnityEngine::UIElements::CustomStyleResolvedEvent>);
             inst fn OnPlaceholderChanged();
             virtual(159) fn SetValueWithoutNotify(newValue: TValueType);
-            virtual(162) fn StringToValue(str: __il::Gc<__il::Il2CppString>) -> TValueType;
+            abstract(162) fn StringToValue(str: __il::Gc<__il::Il2CppString>) -> TValueType;
             virtual(158) fn UpdateMixedValueContent();
             inst fn UpdatePlaceholderClassList(evt: __il::Gc<crate::UnityEngine::UIElements::ChangeEvent_1<TValueType>>);
             virtual(164) fn UpdateTextFromValue();
             virtual(163) fn UpdateValueFromText();
-            virtual(161) fn ValueToString(value: TValueType) -> __il::Gc<__il::Il2CppString>;
-            inst fn _ctor(label: __il::Gc<__il::Il2CppString>, maxLength: i32, maskChar: char, textInputBase: __il::Gc<crate::UnityEngine::UIElements::TextInputBaseField_1_TextInputBase<TValueType>>) = ".ctor";
+            abstract(161) fn ValueToString(value: TValueType) -> __il::Gc<__il::Il2CppString>;
+            inst fn _ctor(label: __il::Gc<__il::Il2CppString>, maxLength: i32, maskChar: __il::Il2CppChar, textInputBase: __il::Gc<crate::UnityEngine::UIElements::TextInputBaseField_1_TextInputBase<TValueType>>) = ".ctor";
             inst fn get_autoCorrection() -> bool;
             virtual(154) fn get_canSwitchToMixedValue() -> bool;
             inst fn get_cursorIndex() -> i32;
@@ -64,7 +64,7 @@ cordl_type! {
             inst fn get_isPasswordField() -> bool;
             inst fn get_isReadOnly() -> bool;
             inst fn get_keyboardType() -> crate::UnityEngine::TouchScreenKeyboardType;
-            inst fn get_maskChar() -> char;
+            inst fn get_maskChar() -> __il::Il2CppChar;
             inst fn get_maxLength() -> i32;
             inst fn get_onIsReadOnlyChanged() -> __il::Gc<crate::System::Action_1<bool>>;
             inst fn get_placeholderText() -> __il::Gc<__il::Il2CppString>;
@@ -88,7 +88,7 @@ cordl_type! {
             inst fn set_isPasswordField(value: bool);
             inst fn set_isReadOnly(value: bool);
             inst fn set_keyboardType(value: crate::UnityEngine::TouchScreenKeyboardType);
-            inst fn set_maskChar(value: char);
+            inst fn set_maskChar(value: __il::Il2CppChar);
             inst fn set_maxLength(value: i32);
             inst fn set_onIsReadOnlyChanged(value: __il::Gc<crate::System::Action_1<bool>>);
             inst fn set_password(value: bool);
@@ -106,7 +106,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+TextInputBaseField_1+TextInputBase")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "TextInputBaseField`1/TextInputBase", feature = "UnityEngine+UIElements+TextInputBaseField_1+TextInputBase")]
-    class TextInputBaseField_1_TextInputBase<TValueType>: crate::UnityEngine::UIElements::VisualElement {
+    class TextInputBaseField_1_TextInputBase<TValueType>: crate::UnityEngine::UIElements::VisualElement, contract = TextInputBaseField_1_TextInputBase_Methods {
         fields {
             pub _textElement_k__BackingField: __il::Gc<crate::UnityEngine::UIElements::TextElement>,
             pub scrollView: __il::Gc<crate::UnityEngine::UIElements::ScrollView>,
@@ -118,7 +118,7 @@ cordl_type! {
             pub verticalScrollerVisibility: crate::UnityEngine::UIElements::ScrollerVisibility,
         }
         methods {
-            virtual(142) fn AcceptCharacter(c: char) -> bool;
+            virtual(142) fn AcceptCharacter(c: __il::Il2CppChar) -> bool;
             inst fn GetDefaultValueType() -> __il::Gc<__il::Il2CppString>;
             inst fn GetScrollOffset(xOffset: f32, yOffset: f32, contentViewportWidth: f32, isBackspace: bool, widthChanged: bool) -> crate::UnityEngine::Vector2;
             inst fn MakeSureScrollViewDoesNotLeakEvents(evt: __il::Gc<crate::UnityEngine::UIElements::ChangeEvent_1<f32>>);

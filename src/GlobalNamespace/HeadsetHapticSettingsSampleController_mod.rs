@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HeadsetHapticSettingsSampleController")]
 cordl_type! {
     #[il2cpp("", "HeadsetHapticSettingsSampleController", feature = "HeadsetHapticSettingsSampleController")]
-    class HeadsetHapticSettingsSampleController: crate::UnityEngine::MonoBehaviour {
+    class HeadsetHapticSettingsSampleController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _formattedFloatListSettingsController: __il::Gc<crate::GlobalNamespace::FormattedFloatListSettingsController>,
             pub _hapticSamplePlayDelay: f32,

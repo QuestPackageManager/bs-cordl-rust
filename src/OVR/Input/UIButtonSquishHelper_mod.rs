@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVR+Input+UIButtonSquishHelper")]
 cordl_type! {
     #[il2cpp("OVR.Input", "UIButtonSquishHelper", feature = "OVR+Input+UIButtonSquishHelper")]
-    class UIButtonSquishHelper: crate::UnityEngine::MonoBehaviour {
+    class UIButtonSquishHelper: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerDownHandler,

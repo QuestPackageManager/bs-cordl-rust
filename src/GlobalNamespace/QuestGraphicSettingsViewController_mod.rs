@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_QuestGraphicSettingsViewController")]
 cordl_type! {
     #[il2cpp("", "QuestGraphicSettingsViewController", feature = "QuestGraphicSettingsViewController")]
-    class QuestGraphicSettingsViewController: crate::GlobalNamespace::GraphicSettingsViewController {
+    class QuestGraphicSettingsViewController: crate::GlobalNamespace::GraphicSettingsViewController, marker = UnityObject {
         fields {
             pub _mirror: __il::Gc<crate::GlobalNamespace::PresetsSettingsController>,
             pub _120HzMode: __il::Gc<crate::UnityEngine::UI::Toggle>,

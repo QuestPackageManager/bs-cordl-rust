@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+DtlsProtocol")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "DtlsProtocol", feature = "Org+BouncyCastle+Crypto+Tls+DtlsProtocol")]
-    class DtlsProtocol: __il::Il2CppObject {
+    class DtlsProtocol: __il::Il2CppObject, contract = DtlsProtocol_Methods {
         fields {
             pub mSecureRandom: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+Polyglot+LocalizedTextMeshProUGUI")]
 cordl_type! {
     #[il2cpp("BGLib.Polyglot", "LocalizedTextMeshProUGUI", feature = "BGLib+Polyglot+LocalizedTextMeshProUGUI")]
-    class LocalizedTextMeshProUGUI: crate::BGLib::Polyglot::LocalizedTextComponent_1<__il::Gc<crate::TMPro::TextMeshProUGUI>> {
+    class LocalizedTextMeshProUGUI: crate::BGLib::Polyglot::LocalizedTextComponent_1<__il::Gc<crate::TMPro::TextMeshProUGUI>>, marker = UnityObject {
         methods {
             static fn IsAlignmentLeft(alignment: crate::TMPro::TextAlignmentOptions) -> bool;
             static fn IsAlignmentRight(alignment: crate::TMPro::TextAlignmentOptions) -> bool;

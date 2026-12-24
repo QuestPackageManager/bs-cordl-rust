@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+TextCore+Text+TextAsset")]
 cordl_type! {
     #[il2cpp("UnityEngine.TextCore.Text", "TextAsset", feature = "UnityEngine+TextCore+Text+TextAsset")]
-    class TextAsset: crate::UnityEngine::ScriptableObject {
+    class TextAsset: crate::UnityEngine::ScriptableObject, contract = TextAsset_Methods, marker = UnityObject {
         fields {
             pub m_Version: __il::Gc<__il::Il2CppString>,
             pub m_EntityId: crate::UnityEngine::EntityId,

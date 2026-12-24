@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapCharacteristicSO")]
 cordl_type! {
     #[il2cpp("", "BeatmapCharacteristicSO", feature = "BeatmapCharacteristicSO")]
-    class BeatmapCharacteristicSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class BeatmapCharacteristicSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _icon: __il::Gc<crate::UnityEngine::Sprite>,
             pub _descriptionLocalizationKey: __il::Gc<__il::Il2CppString>,

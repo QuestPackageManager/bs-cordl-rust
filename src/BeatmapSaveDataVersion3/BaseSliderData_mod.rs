@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapSaveDataVersion3+BaseSliderData")]
 cordl_type! {
     #[il2cpp("BeatmapSaveDataVersion3", "BaseSliderData", feature = "BeatmapSaveDataVersion3+BaseSliderData")]
-    class BaseSliderData: crate::BeatmapSaveDataVersion3::BeatmapSaveDataItem, fields_at = 0x14 {
+    class BaseSliderData: crate::BeatmapSaveDataVersion3::BeatmapSaveDataItem, fields_at = 0x14, contract = BaseSliderData_Methods {
         fields {
             pub c: crate::BeatmapSaveDataCommon::NoteColorType,
             pub x: i32,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ScoreSyncStateManager")]
 cordl_type! {
     #[il2cpp("", "ScoreSyncStateManager", feature = "ScoreSyncStateManager")]
-    class ScoreSyncStateManager: crate::GlobalNamespace::MultiplayerSyncStateManager_5<crate::GlobalNamespace::StandardScoreSyncState, crate::GlobalNamespace::StandardScoreSyncState_Score, i32, __il::Gc<crate::GlobalNamespace::StandardScoreSyncStateNetSerializable>, __il::Gc<crate::GlobalNamespace::StandardScoreSyncStateDeltaNetSerializable>> {
+    class ScoreSyncStateManager: crate::GlobalNamespace::MultiplayerSyncStateManager_5<crate::GlobalNamespace::StandardScoreSyncState, crate::GlobalNamespace::StandardScoreSyncState_Score, i32, __il::Gc<crate::GlobalNamespace::StandardScoreSyncStateNetSerializable>, __il::Gc<crate::GlobalNamespace::StandardScoreSyncStateDeltaNetSerializable>>, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IScoreSyncStateManager,
             crate::GlobalNamespace::IScoreSyncStateManager_5<crate::GlobalNamespace::StandardScoreSyncState, crate::GlobalNamespace::StandardScoreSyncState_Score, i32, __il::Gc<crate::GlobalNamespace::StandardScoreSyncStateNetSerializable>, __il::Gc<crate::GlobalNamespace::StandardScoreSyncStateDeltaNetSerializable>>,

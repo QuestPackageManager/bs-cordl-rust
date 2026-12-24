@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+IVolumeDebugSettings")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "IVolumeDebugSettings", feature = "UnityEngine+Rendering+IVolumeDebugSettings")]
-    interface IVolumeDebugSettings {
+    interface IVolumeDebugSettings, contract = IVolumeDebugSettings_Methods {
         methods {
             virtual(14) fn GetVolumeWeight(volume: __il::Gc<crate::UnityEngine::Rendering::Volume>) -> f32;
             virtual(11) fn GetVolumes() -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Rendering::Volume>>>;

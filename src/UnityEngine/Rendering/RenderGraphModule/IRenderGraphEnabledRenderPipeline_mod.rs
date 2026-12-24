@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule", "IRenderGraphEnabledRenderPipeline", feature = "UnityEngine+Rendering+RenderGraphModule+IRenderGraphEnabledRenderPipeline")]
-    interface IRenderGraphEnabledRenderPipeline {
+    interface IRenderGraphEnabledRenderPipeline, contract = IRenderGraphEnabledRenderPipeline_Methods {
         methods {
             virtual(0) fn get_isImmediateModeSupported() -> bool;
         }

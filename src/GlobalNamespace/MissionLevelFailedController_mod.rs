@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionLevelFailedController")]
 cordl_type! {
     #[il2cpp("", "MissionLevelFailedController", feature = "MissionLevelFailedController")]
-    class MissionLevelFailedController: crate::UnityEngine::MonoBehaviour {
+    class MissionLevelFailedController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _levelFailedTextEffect: __il::Gc<crate::GlobalNamespace::LevelFailedTextEffect>,
             pub _prepareLevelCompletionResults: __il::Gc<crate::GlobalNamespace::PrepareLevelCompletionResults>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TrackLaneRingsManager")]
 cordl_type! {
     #[il2cpp("", "TrackLaneRingsManager", feature = "TrackLaneRingsManager")]
-    class TrackLaneRingsManager: crate::UnityEngine::MonoBehaviour {
+    class TrackLaneRingsManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _trackLaneRingPrefab: __il::Gc<crate::GlobalNamespace::TrackLaneRing>,
             pub _ringCount: i32,

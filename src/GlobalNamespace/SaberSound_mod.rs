@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SaberSound")]
 cordl_type! {
     #[il2cpp("", "SaberSound", feature = "SaberSound")]
-    class SaberSound: crate::UnityEngine::MonoBehaviour {
+    class SaberSound: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _saberTop: __il::Gc<crate::UnityEngine::Transform>,
             pub _audioSource: __il::Gc<crate::UnityEngine::AudioSource>,

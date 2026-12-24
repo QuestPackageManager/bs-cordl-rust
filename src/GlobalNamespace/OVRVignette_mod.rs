@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRVignette")]
 cordl_type! {
     #[il2cpp("", "OVRVignette", feature = "OVRVignette")]
-    class OVRVignette: crate::UnityEngine::MonoBehaviour {
+    class OVRVignette: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub VignetteShader: __il::Gc<crate::UnityEngine::Shader>,
             pub MeshComplexity: crate::GlobalNamespace::OVRVignette_MeshComplexityLevel,

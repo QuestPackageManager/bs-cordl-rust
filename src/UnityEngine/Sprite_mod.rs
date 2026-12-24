@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Sprite")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Sprite", feature = "UnityEngine+Sprite")]
-    class Sprite: crate::UnityEngine::Object {
+    class Sprite: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             inst fn AddScriptableObject(obj: __il::Gc<crate::UnityEngine::ScriptableObject>) -> bool;
             static fn AddScriptableObject_Injected(_unity_self: crate::System::IntPtr, obj: crate::System::IntPtr) -> bool;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BasicSpectrogramData")]
 cordl_type! {
     #[il2cpp("", "BasicSpectrogramData", feature = "BasicSpectrogramData")]
-    class BasicSpectrogramData: crate::UnityEngine::MonoBehaviour {
+    class BasicSpectrogramData: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _determinismConfig: __il::Gc<crate::GlobalNamespace::DeterminismConfig>,
             pub _timeHelper: __il::Gc<crate::GlobalNamespace::TimeHelper>,

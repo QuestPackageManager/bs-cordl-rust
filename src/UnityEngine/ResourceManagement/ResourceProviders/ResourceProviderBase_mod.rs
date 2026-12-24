@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.ResourceProviders", "ResourceProviderBase", feature = "UnityEngine+ResourceManagement+ResourceProviders+ResourceProviderBase")]
-    class ResourceProviderBase: __il::Il2CppObject {
+    class ResourceProviderBase: __il::Il2CppObject, contract = ResourceProviderBase_Methods {
         implements {
             crate::UnityEngine::ResourceManagement::ResourceProviders::IResourceProvider,
             crate::UnityEngine::ResourceManagement::Util::IInitializableObject,
@@ -23,7 +23,7 @@ cordl_type! {
             virtual(13) fn Initialize(id: __il::Gc<__il::Il2CppString>, data: __il::Gc<__il::Il2CppString>) -> bool;
             virtual(18) fn InitializeAsync(rm: __il::Gc<crate::UnityEngine::ResourceManagement::ResourceManager>, id: __il::Gc<__il::Il2CppString>, data: __il::Gc<__il::Il2CppString>) -> crate::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<bool>;
             ctor fn New();
-            virtual(17) fn Provide(provideHandle: crate::UnityEngine::ResourceManagement::ResourceProviders::ProvideHandle);
+            abstract(17) fn Provide(provideHandle: crate::UnityEngine::ResourceManagement::ResourceProviders::ProvideHandle);
             virtual(15) fn Release(location: __il::Gc<crate::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation>, obj: __il::Gc<__il::Il2CppObject>);
             virtual(3) fn ToString() -> __il::Gc<__il::Il2CppString>;
             inst fn UnityEngine_ResourceManagement_ResourceProviders_IResourceProvider_get_BehaviourFlags() -> crate::UnityEngine::ResourceManagement::ResourceProviders::ProviderBehaviourFlags = "UnityEngine.ResourceManagement.ResourceProviders.IResourceProvider.get_BehaviourFlags";

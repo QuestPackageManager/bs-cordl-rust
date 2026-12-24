@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MirrorRendererGraphicsSettingsPresets")]
 cordl_type! {
     #[il2cpp("", "MirrorRendererGraphicsSettingsPresets", feature = "MirrorRendererGraphicsSettingsPresets")]
-    class MirrorRendererGraphicsSettingsPresets: crate::GlobalNamespace::NamedPresetsSO {
+    class MirrorRendererGraphicsSettingsPresets: crate::GlobalNamespace::NamedPresetsSO, marker = UnityObject {
         fields {
             pub _presets: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::MirrorRendererGraphicsSettingsPresets_Preset>>>,
         }

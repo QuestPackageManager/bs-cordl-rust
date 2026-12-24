@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+PostProcessData")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "PostProcessData", feature = "UnityEngine+Rendering+Universal+PostProcessData")]
-    class PostProcessData: crate::UnityEngine::ScriptableObject {
+    class PostProcessData: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub shaders: __il::Gc<crate::UnityEngine::Rendering::Universal::PostProcessData_ShaderResources>,
             pub textures: __il::Gc<crate::UnityEngine::Rendering::Universal::PostProcessData_TextureResources>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+ProbeVolumesOptions")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeVolumesOptions", feature = "UnityEngine+Rendering+ProbeVolumesOptions")]
-    class ProbeVolumesOptions: crate::UnityEngine::Rendering::VolumeComponent {
+    class ProbeVolumesOptions: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         fields {
             pub normalBias: __il::Gc<crate::UnityEngine::Rendering::ClampedFloatParameter>,
             pub viewBias: __il::Gc<crate::UnityEngine::Rendering::ClampedFloatParameter>,

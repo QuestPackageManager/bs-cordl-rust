@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PositionRectTransformViewStateTransition")]
 cordl_type! {
     #[il2cpp("", "PositionRectTransformViewStateTransition", feature = "PositionRectTransformViewStateTransition")]
-    class PositionRectTransformViewStateTransition: crate::GlobalNamespace::BaseStateTransition_1<__il::Gc<crate::UnityEngine::RectTransform>> {
+    class PositionRectTransformViewStateTransition: crate::GlobalNamespace::BaseStateTransition_1<__il::Gc<crate::UnityEngine::RectTransform>>, marker = UnityObject {
         fields {
             pub _transition: __il::Gc<crate::GlobalNamespace::Vector3TransitionSO>,
             pub _vectorTween: __il::Gc<crate::Tweening::Vector3Tween>,

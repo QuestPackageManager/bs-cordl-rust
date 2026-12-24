@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IMultiplayerRichPresenceData")]
 cordl_type! {
     #[il2cpp("", "IMultiplayerRichPresenceData", feature = "IMultiplayerRichPresenceData")]
-    interface IMultiplayerRichPresenceData {
+    interface IMultiplayerRichPresenceData, contract = IMultiplayerRichPresenceData_Methods {
         implements {
             crate::GlobalNamespace::IRichPresenceData,
         }

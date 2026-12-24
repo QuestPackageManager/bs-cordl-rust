@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionDataSO")]
 cordl_type! {
     #[il2cpp("", "MissionDataSO", feature = "MissionDataSO")]
-    class MissionDataSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class MissionDataSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _levelId: __il::Gc<__il::Il2CppString>,
             pub _songName: __il::Gc<__il::Il2CppString>,

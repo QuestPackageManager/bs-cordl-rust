@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SaberBurnMarkArea")]
 cordl_type! {
     #[il2cpp("", "SaberBurnMarkArea", feature = "SaberBurnMarkArea")]
-    class SaberBurnMarkArea: crate::UnityEngine::MonoBehaviour {
+    class SaberBurnMarkArea: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _textureWidth: i32,
             pub _textureHeight: i32,

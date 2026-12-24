@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LeaderboardTableView")]
 cordl_type! {
     #[il2cpp("", "LeaderboardTableView", feature = "LeaderboardTableView")]
-    class LeaderboardTableView: crate::UnityEngine::MonoBehaviour {
+    class LeaderboardTableView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::HMUI::TableView_IDataSource,
         }

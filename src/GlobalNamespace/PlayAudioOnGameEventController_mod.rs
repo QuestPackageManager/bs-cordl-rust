@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlayAudioOnGameEventController")]
 cordl_type! {
     #[il2cpp("", "PlayAudioOnGameEventController", feature = "PlayAudioOnGameEventController")]
-    class PlayAudioOnGameEventController: crate::UnityEngine::MonoBehaviour {
+    class PlayAudioOnGameEventController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioClipQueue: __il::Gc<crate::GlobalNamespace::AudioClipQueue>,
             pub _eventAudioBindings: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::PlayAudioOnGameEventController_EventAudioBinding>>>,

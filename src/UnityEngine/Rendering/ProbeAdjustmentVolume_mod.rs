@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+ProbeAdjustmentVolume")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeAdjustmentVolume", feature = "UnityEngine+Rendering+ProbeAdjustmentVolume")]
-    class ProbeAdjustmentVolume: crate::UnityEngine::MonoBehaviour {
+    class ProbeAdjustmentVolume: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
         }

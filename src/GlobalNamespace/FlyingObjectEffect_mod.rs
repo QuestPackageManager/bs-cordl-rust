@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FlyingObjectEffect")]
 cordl_type! {
     #[il2cpp("", "FlyingObjectEffect", feature = "FlyingObjectEffect")]
-    class FlyingObjectEffect: crate::UnityEngine::MonoBehaviour {
+    class FlyingObjectEffect: crate::UnityEngine::MonoBehaviour, contract = FlyingObjectEffect_Methods, marker = UnityObject {
         fields {
             pub _moveAnimationCurve: __il::Gc<crate::UnityEngine::AnimationCurve>,
             pub _shakeFrequency: f32,
@@ -20,7 +20,7 @@ cordl_type! {
         }
         methods {
             inst fn InitAndPresent(duration: f32, targetPos: crate::UnityEngine::Vector3, rotation: crate::UnityEngine::Quaternion, shake: bool);
-            virtual(4) fn ManualUpdate(t: f32);
+            abstract(4) fn ManualUpdate(t: f32);
             ctor fn New();
             inst fn Update();
             inst fn _ctor() = ".ctor";

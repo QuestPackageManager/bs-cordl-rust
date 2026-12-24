@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Math+EC+AbstractF2mCurve")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Math.EC", "AbstractF2mCurve", feature = "Org+BouncyCastle+Math+EC+AbstractF2mCurve")]
-    class AbstractF2mCurve: crate::Org::BouncyCastle::Math::EC::ECCurve {
+    class AbstractF2mCurve: crate::Org::BouncyCastle::Math::EC::ECCurve, contract = AbstractF2mCurve_Methods {
         fields {
             pub si: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Org::BouncyCastle::Math::BigInteger>>>,
         }

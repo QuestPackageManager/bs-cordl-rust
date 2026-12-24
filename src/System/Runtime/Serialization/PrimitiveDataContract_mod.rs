@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+Serialization+PrimitiveDataContract")]
 cordl_type! {
     #[il2cpp("System.Runtime.Serialization", "PrimitiveDataContract", feature = "System+Runtime+Serialization+PrimitiveDataContract")]
-    class PrimitiveDataContract: crate::System::Runtime::Serialization::DataContract {
+    class PrimitiveDataContract: crate::System::Runtime::Serialization::DataContract, contract = PrimitiveDataContract_Methods {
         fields {
             pub helper: __il::Gc<crate::System::Runtime::Serialization::PrimitiveDataContract_PrimitiveDataContractCriticalHelper>,
         }
@@ -22,9 +22,9 @@ cordl_type! {
             virtual(13) fn get_CanContainReferences() -> bool;
             virtual(4) fn get_IsBuiltInDataContract() -> bool;
             virtual(14) fn get_IsPrimitive() -> bool;
-            virtual(21) fn get_ReadMethodName() -> __il::Gc<__il::Il2CppString>;
+            abstract(21) fn get_ReadMethodName() -> __il::Gc<__il::Il2CppString>;
             virtual(12) fn get_TopLevelElementNamespace() -> __il::Gc<crate::System::Xml::XmlDictionaryString>;
-            virtual(20) fn get_WriteMethodName() -> __il::Gc<__il::Il2CppString>;
+            abstract(20) fn get_WriteMethodName() -> __il::Gc<__il::Il2CppString>;
             inst fn get_XmlFormatContentWriterMethod() -> __il::Gc<crate::System::Reflection::MethodInfo>;
             inst fn get_XmlFormatReaderMethod() -> __il::Gc<crate::System::Reflection::MethodInfo>;
             inst fn get_XmlFormatWriterMethod() -> __il::Gc<crate::System::Reflection::MethodInfo>;

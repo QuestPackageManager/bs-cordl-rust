@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+StackedController")]
 cordl_type! {
     #[il2cpp("HMUI", "StackedController", feature = "HMUI+StackedController")]
-    class StackedController: crate::HMUI::ContainerViewController {
+    class StackedController: crate::HMUI::ContainerViewController, marker = UnityObject {
         methods {
             virtual(12) fn LayoutViewControllers(viewControllers: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::HMUI::ViewController>>>);
             ctor fn New();

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+OpenXRLoaderBase")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR", "OpenXRLoaderBase", feature = "UnityEngine+XR+OpenXR+OpenXRLoaderBase")]
-    class OpenXRLoaderBase: crate::UnityEngine::XR::Management::XRLoaderHelper {
+    class OpenXRLoaderBase: crate::UnityEngine::XR::Management::XRLoaderHelper, marker = UnityObject {
         fields {
             pub featureLoggingInfo: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::UnityEngine::XR::OpenXR::OpenXRLoaderBase_FeatureLoggingInfo>>>,
             pub _currentLoaderState_k__BackingField: crate::UnityEngine::XR::OpenXR::OpenXRLoaderBase_LoaderState,

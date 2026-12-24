@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Ice+FloorLightTile")]
 cordl_type! {
     #[il2cpp("Ice", "FloorLightTile", feature = "Ice+FloorLightTile")]
-    class FloorLightTile: crate::UnityEngine::MonoBehaviour {
+    class FloorLightTile: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _colorSetter: __il::Gc<crate::GlobalNamespace::MaterialPropertyBlockColorSetter>,
             pub _tubeBloomPrePassLight: __il::Gc<crate::GlobalNamespace::TubeBloomPrePassLight>,

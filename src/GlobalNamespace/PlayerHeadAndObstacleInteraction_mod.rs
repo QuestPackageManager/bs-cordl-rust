@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlayerHeadAndObstacleInteraction")]
 cordl_type! {
     #[il2cpp("", "PlayerHeadAndObstacleInteraction", feature = "PlayerHeadAndObstacleInteraction")]
-    class PlayerHeadAndObstacleInteraction: crate::UnityEngine::MonoBehaviour {
+    class PlayerHeadAndObstacleInteraction: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _playerTransforms: __il::Gc<crate::GlobalNamespace::PlayerTransforms>,
             pub _beatmapObjectManager: __il::Gc<crate::GlobalNamespace::BeatmapObjectManager>,

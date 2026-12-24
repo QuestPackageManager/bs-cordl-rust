@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRFace")]
 cordl_type! {
     #[il2cpp("", "OVRFace", feature = "OVRFace")]
-    class OVRFace: crate::UnityEngine::MonoBehaviour {
+    class OVRFace: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _faceExpressions: __il::Gc<crate::GlobalNamespace::OVRFaceExpressions>,
             pub _blendShapeStrengthMultiplier: f32,
@@ -36,7 +36,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRFace+IMeshWeightsProvider")]
 cordl_type! {
     #[il2cpp("", "OVRFace/IMeshWeightsProvider", feature = "OVRFace+IMeshWeightsProvider")]
-    interface OVRFace_IMeshWeightsProvider {
+    interface OVRFace_IMeshWeightsProvider, contract = OVRFace_IMeshWeightsProvider_Methods {
         methods {
             virtual(1) fn GetWeightValue(blendshapeIndex: i32, weightValue: __il::ByRefMut<f32>) -> bool;
             virtual(0) fn UpdateWeights(faceExpressions: __il::Gc<crate::GlobalNamespace::OVRFaceExpressions>);

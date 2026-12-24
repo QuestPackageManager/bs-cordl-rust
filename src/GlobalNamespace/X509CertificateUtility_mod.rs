@@ -24,10 +24,10 @@ cordl_type! {
             crate::Org::BouncyCastle::OpenSsl::IPasswordFinder,
         }
         fields {
-            pub _password: __il::Gc<__il::Il2CppArray<char>>,
+            pub _password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
         }
         methods {
-            inst fn GetPassword() -> __il::Gc<__il::Il2CppArray<char>>;
+            inst fn GetPassword() -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             ctor fn New_Il2CppArray0(password: __il::Gc<__il::Il2CppArray<u8>>);
             ctor fn New_Il2CppString1(password: __il::Gc<__il::Il2CppString>);
             inst fn _ctor_Il2CppArray0(password: __il::Gc<__il::Il2CppArray<u8>>) = ".ctor";

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Microsoft+Win32+SafeHandles+SafeHandleMinusOneIsInvalid")]
 cordl_type! {
     #[il2cpp("Microsoft.Win32.SafeHandles", "SafeHandleMinusOneIsInvalid", feature = "Microsoft+Win32+SafeHandles+SafeHandleMinusOneIsInvalid")]
-    class SafeHandleMinusOneIsInvalid: crate::System::Runtime::InteropServices::SafeHandle {
+    class SafeHandleMinusOneIsInvalid: crate::System::Runtime::InteropServices::SafeHandle, contract = SafeHandleMinusOneIsInvalid_Methods {
         methods {
             ctor fn New(ownsHandle: bool);
             inst fn _ctor(ownsHandle: bool) = ".ctor";

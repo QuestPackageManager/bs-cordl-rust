@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatEffect")]
 cordl_type! {
     #[il2cpp("", "BeatEffect", feature = "BeatEffect")]
-    class BeatEffect: crate::UnityEngine::MonoBehaviour {
+    class BeatEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _spriteRenderer: __il::Gc<crate::UnityEngine::SpriteRenderer>,
             pub _spriteTransform: __il::Gc<crate::UnityEngine::Transform>,

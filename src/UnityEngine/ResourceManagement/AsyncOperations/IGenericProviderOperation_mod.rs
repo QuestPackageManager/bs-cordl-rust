@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.AsyncOperations", "IGenericProviderOperation", feature = "UnityEngine+ResourceManagement+AsyncOperations+IGenericProviderOperation")]
-    interface IGenericProviderOperation {
+    interface IGenericProviderOperation, contract = IGenericProviderOperation_Methods {
         methods {
             virtual(5) fn GetDependencies(dstList: __il::Gc<crate::System::Collections::Generic::IList_1<__il::Gc<__il::Il2CppObject>>>);
             virtual(6) fn GetDependency<TDepObject>(index: i32) -> TDepObject;

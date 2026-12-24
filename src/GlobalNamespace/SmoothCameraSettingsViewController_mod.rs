@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SmoothCameraSettingsViewController")]
 cordl_type! {
     #[il2cpp("", "SmoothCameraSettingsViewController", feature = "SmoothCameraSettingsViewController")]
-    class SmoothCameraSettingsViewController: crate::HMUI::ViewController {
+    class SmoothCameraSettingsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _enabledToggle: __il::Gc<crate::UnityEngine::UI::Toggle>,
             pub _fovSettingsList: __il::Gc<crate::GlobalNamespace::FormattedFloatListSettingsController>,

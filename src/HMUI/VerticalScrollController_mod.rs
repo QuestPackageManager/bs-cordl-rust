@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+VerticalScrollController")]
 cordl_type! {
     #[il2cpp("HMUI", "VerticalScrollController", feature = "HMUI+VerticalScrollController")]
-    class VerticalScrollController: crate::UnityEngine::MonoBehaviour {
+    class VerticalScrollController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IDragHandler,
             crate::UnityEngine::EventSystems::IEventSystemHandler,

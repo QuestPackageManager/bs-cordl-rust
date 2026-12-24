@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnvironmentInfoSO")]
 cordl_type! {
     #[il2cpp("", "EnvironmentInfoSO", feature = "EnvironmentInfoSO")]
-    class EnvironmentInfoSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class EnvironmentInfoSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IEnvironmentInfo,
         }

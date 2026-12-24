@@ -7,7 +7,7 @@ cordl_type! {
             pub LineNo: i32,
             pub _inProcessingTag: i32,
             pub _inBytes: __il::Gc<__il::Il2CppArray<u8>>,
-            pub _inChars: __il::Gc<__il::Il2CppArray<char>>,
+            pub _inChars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub _inString: __il::Gc<__il::Il2CppString>,
             pub _inIndex: i32,
             pub _inSize: i32,
@@ -45,7 +45,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Security+Util+Tokenizer+ITokenReader")]
 cordl_type! {
     #[il2cpp("System.Security.Util", "Tokenizer/ITokenReader", feature = "System+Security+Util+Tokenizer+ITokenReader")]
-    interface Tokenizer_ITokenReader {
+    interface Tokenizer_ITokenReader, contract = Tokenizer_ITokenReader_Methods {
         methods {
             virtual(0) fn Read() -> i32;
         }
@@ -79,12 +79,12 @@ cordl_type! {
             pub cStringsMax: u32,
             pub cStringsUsed: u32,
             pub _outStringBuilder: __il::Gc<crate::System::Text::StringBuilder>,
-            pub _outChars: __il::Gc<__il::Il2CppArray<char>>,
+            pub _outChars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub _outIndex: i32,
         }
         methods {
-            inst fn CompareStringAndChars(str: __il::Gc<__il::Il2CppString>, a: __il::Gc<__il::Il2CppArray<char>>, l: i32) -> bool;
-            static fn HashCharArray(a: __il::Gc<__il::Il2CppArray<char>>, l: i32) -> u32;
+            inst fn CompareStringAndChars(str: __il::Gc<__il::Il2CppString>, a: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, l: i32) -> bool;
+            static fn HashCharArray(a: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, l: i32) -> u32;
             static fn HashString(str: __il::Gc<__il::Il2CppString>) -> u32;
             inst fn MakeString() -> __il::Gc<__il::Il2CppString>;
             ctor fn New();

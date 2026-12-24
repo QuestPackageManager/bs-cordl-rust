@@ -28,10 +28,10 @@ cordl_type! {
             pub IgnoresCaseHashtable = crate::Org::BouncyCastle::Pkcs::Pkcs12Store_IgnoresCaseHashtable;
         }
         methods {
-            static fn CalculatePbeMac(oid: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, salt: __il::Gc<__il::Il2CppArray<u8>>, itCount: i32, password: __il::Gc<__il::Il2CppArray<char>>, wrongPkcs12Zero: bool, data: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<u8>>;
+            static fn CalculatePbeMac(oid: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, salt: __il::Gc<__il::Il2CppArray<u8>>, itCount: i32, password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, wrongPkcs12Zero: bool, data: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<u8>>;
             inst fn ContainsAlias(alias: __il::Gc<__il::Il2CppString>) -> bool;
             static fn CreateSubjectKeyID(pubKey: __il::Gc<crate::Org::BouncyCastle::Crypto::AsymmetricKeyParameter>) -> __il::Gc<crate::Org::BouncyCastle::Asn1::X509::SubjectKeyIdentifier>;
-            static fn CryptPbeData(forEncryption: bool, algId: __il::Gc<crate::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier>, password: __il::Gc<__il::Il2CppArray<char>>, wrongPkcs12Zero: bool, data: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<u8>>;
+            static fn CryptPbeData(forEncryption: bool, algId: __il::Gc<crate::Org::BouncyCastle::Asn1::X509::AlgorithmIdentifier>, password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, wrongPkcs12Zero: bool, data: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<u8>>;
             inst fn DeleteEntry(alias: __il::Gc<__il::Il2CppString>);
             inst fn GetAliasesTable() -> __il::Gc<crate::System::Collections::IDictionary>;
             inst fn GetCertificate(alias: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::Org::BouncyCastle::Pkcs::X509CertificateEntry>;
@@ -41,21 +41,21 @@ cordl_type! {
             inst fn IsCertificateEntry(alias: __il::Gc<__il::Il2CppString>) -> bool;
             inst fn IsEntryOfType(alias: __il::Gc<__il::Il2CppString>, entryType: __il::Gc<crate::System::Type>) -> bool;
             inst fn IsKeyEntry(alias: __il::Gc<__il::Il2CppString>) -> bool;
-            inst fn Load(input: __il::Gc<crate::System::IO::Stream>, password: __il::Gc<__il::Il2CppArray<char>>);
+            inst fn Load(input: __il::Gc<crate::System::IO::Stream>, password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>);
             virtual(4) fn LoadKeyBag(privKeyInfo: __il::Gc<crate::Org::BouncyCastle::Asn1::Pkcs::PrivateKeyInfo>, bagAttributes: __il::Gc<crate::Org::BouncyCastle::Asn1::Asn1Set>);
-            virtual(5) fn LoadPkcs8ShroudedKeyBag(encPrivKeyInfo: __il::Gc<crate::Org::BouncyCastle::Asn1::Pkcs::EncryptedPrivateKeyInfo>, bagAttributes: __il::Gc<crate::Org::BouncyCastle::Asn1::Asn1Set>, password: __il::Gc<__il::Il2CppArray<char>>, wrongPkcs12Zero: bool);
+            virtual(5) fn LoadPkcs8ShroudedKeyBag(encPrivKeyInfo: __il::Gc<crate::Org::BouncyCastle::Asn1::Pkcs::EncryptedPrivateKeyInfo>, bagAttributes: __il::Gc<crate::Org::BouncyCastle::Asn1::Asn1Set>, password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, wrongPkcs12Zero: bool);
             ctor fn New_2();
             ctor fn New_DerObjectIdentifier_DerObjectIdentifier_DerObjectIdentifier_DerObjectIdentifier__cordl_bool1(keyAlgorithm: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, keyPrfAlgorithm: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, certAlgorithm: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, certPrfAlgorithm: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, useDerEncoding: bool);
             ctor fn New_DerObjectIdentifier_DerObjectIdentifier__cordl_bool0(keyAlgorithm: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, certAlgorithm: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, useDerEncoding: bool);
-            ctor fn New_Stream_Il2CppArray3(input: __il::Gc<crate::System::IO::Stream>, password: __il::Gc<__il::Il2CppArray<char>>);
-            inst fn Save(stream: __il::Gc<crate::System::IO::Stream>, password: __il::Gc<__il::Il2CppArray<char>>, random: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>);
+            ctor fn New_Stream_Il2CppArray3(input: __il::Gc<crate::System::IO::Stream>, password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>);
+            inst fn Save(stream: __il::Gc<crate::System::IO::Stream>, password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, random: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>);
             inst fn SetCertificateEntry(alias: __il::Gc<__il::Il2CppString>, certEntry: __il::Gc<crate::Org::BouncyCastle::Pkcs::X509CertificateEntry>);
             inst fn SetKeyEntry(alias: __il::Gc<__il::Il2CppString>, keyEntry: __il::Gc<crate::Org::BouncyCastle::Pkcs::AsymmetricKeyEntry>, chain: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Org::BouncyCastle::Pkcs::X509CertificateEntry>>>);
             inst fn Size() -> i32;
             inst fn _ctor_2() = ".ctor";
             inst fn _ctor_DerObjectIdentifier_DerObjectIdentifier_DerObjectIdentifier_DerObjectIdentifier__cordl_bool1(keyAlgorithm: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, keyPrfAlgorithm: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, certAlgorithm: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, certPrfAlgorithm: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, useDerEncoding: bool) = ".ctor";
             inst fn _ctor_DerObjectIdentifier_DerObjectIdentifier__cordl_bool0(keyAlgorithm: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, certAlgorithm: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, useDerEncoding: bool) = ".ctor";
-            inst fn _ctor_Stream_Il2CppArray3(input: __il::Gc<crate::System::IO::Stream>, password: __il::Gc<__il::Il2CppArray<char>>) = ".ctor";
+            inst fn _ctor_Stream_Il2CppArray3(input: __il::Gc<crate::System::IO::Stream>, password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) = ".ctor";
             inst fn get_Aliases() -> __il::Gc<crate::System::Collections::IEnumerable>;
             inst fn get_Count() -> i32;
         }

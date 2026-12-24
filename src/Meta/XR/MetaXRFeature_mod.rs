@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+MetaXRFeature")]
 cordl_type! {
     #[il2cpp("Meta.XR", "MetaXRFeature", feature = "Meta+XR+MetaXRFeature")]
-    class MetaXRFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature {
+    class MetaXRFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, marker = UnityObject {
         consts {
             featureId: &'static str = "com.meta.openxr.feature.metaxr";
         }

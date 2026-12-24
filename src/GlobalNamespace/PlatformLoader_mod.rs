@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlatformLoader")]
 cordl_type! {
     #[il2cpp("", "PlatformLoader", feature = "PlatformLoader")]
-    class PlatformLoader: crate::BGLib::AppFlow::Initialization::AsyncLoader {
+    class PlatformLoader: crate::BGLib::AppFlow::Initialization::AsyncLoader, marker = UnityObject {
         fields {
             pub _appIdentification: __il::Gc<crate::GlobalNamespace::AppIdentificationSO>,
             pub _mainSettingsAsyncLoader: __il::Gc<crate::GlobalNamespace::MainSettingsAsyncLoader>,

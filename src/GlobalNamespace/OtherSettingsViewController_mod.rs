@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OtherSettingsViewController")]
 cordl_type! {
     #[il2cpp("", "OtherSettingsViewController", feature = "OtherSettingsViewController")]
-    class OtherSettingsViewController: crate::HMUI::ViewController {
+    class OtherSettingsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _hideExplicitWarning: __il::Gc<crate::UnityEngine::GameObject>,
             pub _hideExplicitToggle: __il::Gc<crate::UnityEngine::UI::Toggle>,

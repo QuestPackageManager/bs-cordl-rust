@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SignalOnPointerClick")]
 cordl_type! {
     #[il2cpp("", "SignalOnPointerClick", feature = "SignalOnPointerClick")]
-    class SignalOnPointerClick: crate::UnityEngine::MonoBehaviour {
+    class SignalOnPointerClick: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerClickHandler,

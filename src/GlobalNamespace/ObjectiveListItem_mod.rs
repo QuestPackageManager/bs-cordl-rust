@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ObjectiveListItem")]
 cordl_type! {
     #[il2cpp("", "ObjectiveListItem", feature = "ObjectiveListItem")]
-    class ObjectiveListItem: crate::UnityEngine::MonoBehaviour {
+    class ObjectiveListItem: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _titleText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _conditionText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

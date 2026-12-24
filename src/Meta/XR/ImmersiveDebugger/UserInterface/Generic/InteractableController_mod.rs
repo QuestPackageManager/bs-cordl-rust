@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "InteractableController", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+InteractableController")]
-    class InteractableController: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller {
+    class InteractableController: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller, marker = UnityObject {
         fields {
             pub _handler: __il::Gc<crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::PointerHandler>,
             pub _hover: bool,

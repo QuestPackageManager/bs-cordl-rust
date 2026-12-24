@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+TextCore+Text+SpriteAsset")]
 cordl_type! {
     #[il2cpp("UnityEngine.TextCore.Text", "SpriteAsset", feature = "UnityEngine+TextCore+Text+SpriteAsset")]
-    class SpriteAsset: crate::UnityEngine::TextCore::Text::TextAsset {
+    class SpriteAsset: crate::UnityEngine::TextCore::Text::TextAsset, marker = UnityObject {
         fields {
             pub m_NameLookup: __il::Gc<crate::System::Collections::Generic::Dictionary_2<i32, i32>>,
             pub m_GlyphIndexLookup: __il::Gc<crate::System::Collections::Generic::Dictionary_2<u32, i32>>,

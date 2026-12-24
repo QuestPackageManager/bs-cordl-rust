@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Cloth")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Cloth", feature = "UnityEngine+Cloth")]
-    class Cloth: crate::UnityEngine::Component {
+    class Cloth: crate::UnityEngine::Component, marker = UnityObject {
         fields {
             pub _useContinuousCollision_k__BackingField: f32,
             pub _selfCollision_k__BackingField: bool,

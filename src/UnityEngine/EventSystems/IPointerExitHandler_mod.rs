@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+IPointerExitHandler")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "IPointerExitHandler", feature = "UnityEngine+EventSystems+IPointerExitHandler")]
-    interface IPointerExitHandler {
+    interface IPointerExitHandler, contract = IPointerExitHandler_Methods {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
         }

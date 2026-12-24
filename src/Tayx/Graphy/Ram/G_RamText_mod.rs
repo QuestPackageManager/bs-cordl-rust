@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tayx+Graphy+Ram+G_RamText")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy.Ram", "G_RamText", feature = "Tayx+Graphy+Ram+G_RamText")]
-    class G_RamText: crate::UnityEngine::MonoBehaviour {
+    class G_RamText: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_allocatedSystemMemorySizeText: __il::Gc<crate::UnityEngine::UI::Text>,
             pub m_reservedSystemMemorySizeText: __il::Gc<crate::UnityEngine::UI::Text>,

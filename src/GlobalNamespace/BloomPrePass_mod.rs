@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomPrePass")]
 cordl_type! {
     #[il2cpp("", "BloomPrePass", feature = "BloomPrePass")]
-    class BloomPrePass: crate::UnityEngine::MonoBehaviour {
+    class BloomPrePass: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _bloomPrepassRenderer: __il::Gc<crate::GlobalNamespace::BloomPrePassRendererSO>,
             pub _bloomPrePassEffectContainer: __il::Gc<crate::GlobalNamespace::BloomPrePassEffectContainerSO>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SliderParticleInteractionEffect")]
 cordl_type! {
     #[il2cpp("", "SliderParticleInteractionEffect", feature = "SliderParticleInteractionEffect")]
-    class SliderParticleInteractionEffect: crate::GlobalNamespace::SliderInteractionEffect {
+    class SliderParticleInteractionEffect: crate::GlobalNamespace::SliderInteractionEffect, marker = UnityObject {
         fields {
             pub _particleSystems: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::ParticleSystem>>>,
             pub _colorManager: __il::Gc<crate::GlobalNamespace::ColorManager>,

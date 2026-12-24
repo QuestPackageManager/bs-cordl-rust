@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rigidbody")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Rigidbody", feature = "UnityEngine+Rigidbody")]
-    class Rigidbody: crate::UnityEngine::Component {
+    class Rigidbody: crate::UnityEngine::Component, marker = UnityObject {
         methods {
             static fn AddExplosionForce_Injected(_unity_self: crate::System::IntPtr, explosionForce: f32, explosionPosition: __il::ByRef<crate::UnityEngine::Vector3>, explosionRadius: f32, upwardsModifier: f32, mode: crate::UnityEngine::ForceMode);
             inst fn AddExplosionForce_f32_1(explosionForce: f32, explosionPosition: crate::UnityEngine::Vector3, explosionRadius: f32, upwardsModifier: f32) = "AddExplosionForce";

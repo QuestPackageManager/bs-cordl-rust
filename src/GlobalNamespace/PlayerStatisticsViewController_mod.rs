@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlayerStatisticsViewController")]
 cordl_type! {
     #[il2cpp("", "PlayerStatisticsViewController", feature = "PlayerStatisticsViewController")]
-    class PlayerStatisticsViewController: crate::HMUI::ViewController {
+    class PlayerStatisticsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _statsScopeSegmentedControl: __il::Gc<crate::HMUI::TextSegmentedControl>,
             pub _playedLevelsCountText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

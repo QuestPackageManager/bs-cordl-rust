@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TMPro+TMP_FontAsset")]
 cordl_type! {
     #[il2cpp("TMPro", "TMP_FontAsset", feature = "TMPro+TMP_FontAsset")]
-    class TMP_FontAsset: crate::TMPro::TMP_Asset {
+    class TMP_FontAsset: crate::TMPro::TMP_Asset, marker = UnityObject {
         fields {
             pub m_SourceFontFileGUID: __il::Gc<__il::Il2CppString>,
             pub m_CreationSettings: crate::TMPro::FontAssetCreationSettings,
@@ -85,10 +85,10 @@ cordl_type! {
             static fn GetCharactersArray(fontAsset: __il::Gc<crate::TMPro::TMP_FontAsset>) -> __il::Gc<__il::Il2CppArray<i32>>;
             inst fn GetGlyphIndex(unicode: u32) -> u32;
             inst fn GetGlyphVariantIndex(unicode: u32, variantSelectorUnicode: u32) -> u32;
+            inst fn HasCharacter_Il2CppChar__cordl_bool__cordl_bool1(character: __il::Il2CppChar, searchFallbacks: bool, tryAddCharacter: bool) -> bool = "HasCharacter";
             inst fn HasCharacter_Internal(character: u32, searchFallbacks: bool, tryAddCharacter: bool) -> bool;
-            inst fn HasCharacter__cordl_char__cordl_bool__cordl_bool1(character: char, searchFallbacks: bool, tryAddCharacter: bool) -> bool = "HasCharacter";
             inst fn HasCharacter_i32_0(character: i32) -> bool = "HasCharacter";
-            inst fn HasCharacters_ByRefMut0(text: __il::Gc<__il::Il2CppString>, missingCharacters: __il::ByRefMut<__il::Gc<crate::System::Collections::Generic::List_1<char>>>) -> bool = "HasCharacters";
+            inst fn HasCharacters_ByRefMut0(text: __il::Gc<__il::Il2CppString>, missingCharacters: __il::ByRefMut<__il::Gc<crate::System::Collections::Generic::List_1<__il::Il2CppChar>>>) -> bool = "HasCharacters";
             inst fn HasCharacters_ByRefMut__cordl_bool__cordl_bool1(text: __il::Gc<__il::Il2CppString>, missingCharacters: __il::ByRefMut<__il::Gc<__il::Il2CppArray<u32>>>, searchFallbacks: bool, tryAddCharacter: bool) -> bool = "HasCharacters";
             inst fn HasCharacters_Il2CppString2(text: __il::Gc<__il::Il2CppString>) -> bool = "HasCharacters";
             inst fn ImportFontFeatures();

@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("BGLib.AppFlow.Initialization", "ScriptableObjectReferenceAsyncInstaller`1", feature = "BGLib+AppFlow+Initialization+ScriptableObjectReferenceAsyncInstaller_1")]
-    class ScriptableObjectReferenceAsyncInstaller_1<T>: crate::BGLib::AppFlow::Initialization::AsyncInstaller {
+    class ScriptableObjectReferenceAsyncInstaller_1<T>: crate::BGLib::AppFlow::Initialization::AsyncInstaller, contract = ScriptableObjectReferenceAsyncInstaller_1_Methods, marker = UnityObject {
         fields {
             pub _operationHandle: crate::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle_1<T>,
         }
@@ -15,7 +15,7 @@ cordl_type! {
             ctor fn New();
             inst fn OnDestroy();
             inst fn _ctor() = ".ctor";
-            virtual(11) fn get_assetRuntimeKey() -> __il::Gc<__il::Il2CppString>;
+            abstract(11) fn get_assetRuntimeKey() -> __il::Gc<__il::Il2CppString>;
         }
     }
 }

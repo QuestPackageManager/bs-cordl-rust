@@ -12,10 +12,10 @@ cordl_type! {
         }
         methods {
             inst fn _ctor(frameData: __il::Gc<crate::UnityEngine::Rendering::ContextContainer>) = ".ctor";
-            inst fn get_cullResults() -> __il::ByRefMut<crate::UnityEngine::Rendering::CullingResults>;
-            inst fn get_perObjectData() -> __il::ByRefMut<crate::UnityEngine::Rendering::PerObjectData>;
-            inst fn get_postProcessingEnabled() -> __il::ByRefMut<bool>;
-            inst fn get_supportsDynamicBatching() -> __il::ByRefMut<bool>;
+            inst fn get_cullResults() -> crate::UnityEngine::Rendering::CullingResults as __il::ByRefMut<crate::UnityEngine::Rendering::CullingResults>;
+            inst fn get_perObjectData() -> crate::UnityEngine::Rendering::PerObjectData as __il::ByRefMut<crate::UnityEngine::Rendering::PerObjectData>;
+            inst fn get_postProcessingEnabled() -> bool as __il::ByRefMut<bool>;
+            inst fn get_supportsDynamicBatching() -> bool as __il::ByRefMut<bool>;
             inst fn get_universalRenderingData() -> __il::Gc<crate::UnityEngine::Rendering::Universal::UniversalRenderingData>;
         }
     }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Math+EC+Endo+GlvEndomorphism")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Math.EC.Endo", "GlvEndomorphism", feature = "Org+BouncyCastle+Math+EC+Endo+GlvEndomorphism")]
-    interface GlvEndomorphism {
+    interface GlvEndomorphism, contract = GlvEndomorphism_Methods {
         implements {
             crate::Org::BouncyCastle::Math::EC::Endo::ECEndomorphism,
         }

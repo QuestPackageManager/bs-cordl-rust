@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DirectionalLightWithIdsGroupEntry")]
 cordl_type! {
     #[il2cpp("", "DirectionalLightWithIdsGroupEntry", feature = "DirectionalLightWithIdsGroupEntry")]
-    class DirectionalLightWithIdsGroupEntry: crate::UnityEngine::MonoBehaviour {
+    class DirectionalLightWithIdsGroupEntry: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _directionalLightWithIds: __il::Gc<crate::GlobalNamespace::DirectionalLightWithIds>,
             pub _groupLightData: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::DirectionalLightWithIdsGroupEntry_GroupLightData>>>,

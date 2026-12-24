@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+Platform+Core+ProductDefinitionSO")]
 cordl_type! {
     #[il2cpp("OculusStudios.Platform.Core", "ProductDefinitionSO", feature = "OculusStudios+Platform+Core+ProductDefinitionSO")]
-    class ProductDefinitionSO: crate::UnityEngine::ScriptableObject {
+    class ProductDefinitionSO: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         implements {
             crate::OculusStudios::Platform::Core::IProductDefinition,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TutorialReturnToMenuController")]
 cordl_type! {
     #[il2cpp("", "TutorialReturnToMenuController", feature = "TutorialReturnToMenuController")]
-    class TutorialReturnToMenuController: crate::UnityEngine::MonoBehaviour {
+    class TutorialReturnToMenuController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IReturnToMenuController,
         }

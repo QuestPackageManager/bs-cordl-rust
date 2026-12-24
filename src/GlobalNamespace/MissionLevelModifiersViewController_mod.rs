@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionLevelModifiersViewController")]
 cordl_type! {
     #[il2cpp("", "MissionLevelModifiersViewController", feature = "MissionLevelModifiersViewController")]
-    class MissionLevelModifiersViewController: crate::HMUI::ViewController {
+    class MissionLevelModifiersViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _gameplayModifiersModel: __il::Gc<crate::GlobalNamespace::GameplayModifiersModelSO>,
             pub _gameplayModifierInfoListItemsList: __il::Gc<crate::GlobalNamespace::GameplayModifierInfoListItemsList>,

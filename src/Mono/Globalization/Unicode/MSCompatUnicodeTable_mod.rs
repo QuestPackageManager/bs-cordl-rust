@@ -10,12 +10,12 @@ cordl_type! {
             static fn FillCJKCore(culture: __il::Gc<__il::Il2CppString>, cjkIndexer: __il::ByRefMut<__il::Gc<crate::Mono::Globalization::Unicode::CodePointIndexer>>, catTable: __il::ByRefMut<__il::Gc<__il::Il2CppObject>>, lv1Table: __il::ByRefMut<__il::Gc<__il::Il2CppObject>>, cjkLv2Indexer: __il::ByRefMut<__il::Gc<crate::Mono::Globalization::Unicode::CodePointIndexer>>, lv2Table: __il::ByRefMut<__il::Gc<__il::Il2CppObject>>);
             static fn GetResource(name: __il::Gc<__il::Il2CppString>) -> crate::System::IntPtr;
             static fn GetTailoringInfo(lcid: i32) -> __il::Gc<crate::Mono::Globalization::Unicode::TailoringInfo>;
-            static fn HasSpecialWeight(c: char) -> bool;
-            static fn IsHalfWidthKana(c: char) -> bool;
-            static fn IsHiragana(c: char) -> bool;
+            static fn HasSpecialWeight(c: __il::Il2CppChar) -> bool;
+            static fn IsHalfWidthKana(c: __il::Il2CppChar) -> bool;
+            static fn IsHiragana(c: __il::Il2CppChar) -> bool;
             static fn IsIgnorable(cp: i32, flag: u8) -> bool;
             static fn IsIgnorableNonSpacing(cp: i32) -> bool;
-            static fn IsJapaneseSmallLetter(c: char) -> bool;
+            static fn IsJapaneseSmallLetter(c: __il::Il2CppChar) -> bool;
             static fn Level1(cp: i32) -> u8;
             static fn Level2(cp: i32) -> u8;
             static fn Level3(cp: i32) -> u8;

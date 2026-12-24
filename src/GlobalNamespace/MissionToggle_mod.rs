@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionToggle")]
 cordl_type! {
     #[il2cpp("", "MissionToggle", feature = "MissionToggle")]
-    class MissionToggle: crate::UnityEngine::EventSystems::UIBehaviour {
+    class MissionToggle: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerClickHandler,

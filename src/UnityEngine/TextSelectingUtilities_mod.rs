@@ -21,7 +21,7 @@ cordl_type! {
         }
         consts {
             kMoveDownHeight: i32 = 5i32;
-            kNewLineChar: char = '\n';
+            kNewLineChar: __il::Il2CppChar = __il::Il2CppChar('\n' as u16);
         }
         types {
             #[cfg(feature = "UnityEngine+TextSelectingUtilities+CharacterType")]

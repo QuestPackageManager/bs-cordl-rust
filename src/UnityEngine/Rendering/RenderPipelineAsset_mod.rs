@@ -2,12 +2,12 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+RenderPipelineAsset")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "RenderPipelineAsset", feature = "UnityEngine+Rendering+RenderPipelineAsset")]
-    class RenderPipelineAsset: crate::UnityEngine::ScriptableObject {
+    class RenderPipelineAsset: crate::UnityEngine::ScriptableObject, contract = RenderPipelineAsset_Methods, marker = UnityObject {
         fields {
             pub _requiresCompatibleRenderPipelineGlobalSettings_k__BackingField: bool,
         }
         methods {
-            virtual(24) fn CreatePipeline() -> __il::Gc<crate::UnityEngine::Rendering::RenderPipeline>;
+            abstract(24) fn CreatePipeline() -> __il::Gc<crate::UnityEngine::Rendering::RenderPipeline>;
             virtual(26) fn EnsureGlobalSettings();
             inst fn InternalCreatePipeline() -> __il::Gc<crate::UnityEngine::Rendering::RenderPipeline>;
             ctor fn New();

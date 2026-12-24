@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IMultiplayerSessionManager_1")]
 cordl_type! {
     #[il2cpp("", "IMultiplayerSessionManager`1", feature = "IMultiplayerSessionManager_1")]
-    interface IMultiplayerSessionManager_1<TConnectedPlayer> {
+    interface IMultiplayerSessionManager_1<TConnectedPlayer>, contract = IMultiplayerSessionManager_1_Methods {
         types {
             #[cfg(feature = "IMultiplayerSessionManager_1+IMultiplayerSessionInitializer")]
             IMultiplayerSessionInitializer = crate::GlobalNamespace::IMultiplayerSessionManager_1_IMultiplayerSessionInitializer<TConnectedPlayer>;
@@ -57,7 +57,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_IMultiplayerSessionManager_1+IMultiplayerSessionInitializer")]
 cordl_type! {
     #[il2cpp("", "IMultiplayerSessionManager`1/IMultiplayerSessionInitializer", feature = "IMultiplayerSessionManager_1+IMultiplayerSessionInitializer")]
-    interface IMultiplayerSessionManager_1_IMultiplayerSessionInitializer<TConnectedPlayer> {
+    interface IMultiplayerSessionManager_1_IMultiplayerSessionInitializer<TConnectedPlayer>, contract = IMultiplayerSessionManager_1_IMultiplayerSessionInitializer_Methods {
         methods {
             virtual(0) fn InitializeLocalPlayerSessionState();
         }

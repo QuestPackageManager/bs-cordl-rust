@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MirroredObstacleController")]
 cordl_type! {
     #[il2cpp("", "MirroredObstacleController", feature = "MirroredObstacleController")]
-    class MirroredObstacleController: crate::GlobalNamespace::ObstacleControllerBase {
+    class MirroredObstacleController: crate::GlobalNamespace::ObstacleControllerBase, marker = UnityObject {
         fields {
             pub _stretchableObstacle: __il::Gc<crate::GlobalNamespace::StretchableObstacle>,
             pub _followedObstacle: __il::Gc<crate::GlobalNamespace::ObstacleController>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tayx+Graphy+GraphyManager")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy", "GraphyManager", feature = "Tayx+Graphy+GraphyManager")]
-    class GraphyManager: crate::Tayx::Graphy::Utils::G_Singleton_1<__il::Gc<crate::Tayx::Graphy::GraphyManager>> {
+    class GraphyManager: crate::Tayx::Graphy::Utils::G_Singleton_1<__il::Gc<crate::Tayx::Graphy::GraphyManager>>, marker = UnityObject {
         fields {
             pub m_graphyMode: crate::Tayx::Graphy::GraphyManager_Mode,
             pub m_enableOnStartup: bool,

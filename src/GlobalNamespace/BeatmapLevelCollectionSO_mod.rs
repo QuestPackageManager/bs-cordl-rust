@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapLevelCollectionSO")]
 cordl_type! {
     #[il2cpp("", "BeatmapLevelCollectionSO", feature = "BeatmapLevelCollectionSO")]
-    class BeatmapLevelCollectionSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class BeatmapLevelCollectionSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _beatmapLevels: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::BeatmapLevelSO>>>,
         }

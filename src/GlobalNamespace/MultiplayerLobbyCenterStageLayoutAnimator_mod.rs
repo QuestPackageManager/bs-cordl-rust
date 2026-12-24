@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLobbyCenterStageLayoutAnimator")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLobbyCenterStageLayoutAnimator", feature = "MultiplayerLobbyCenterStageLayoutAnimator")]
-    class MultiplayerLobbyCenterStageLayoutAnimator: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLobbyCenterStageLayoutAnimator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _nextLevelTransform: __il::Gc<crate::UnityEngine::RectTransform>,
             pub _nextLevelBasePosition: __il::Gc<crate::UnityEngine::RectTransform>,

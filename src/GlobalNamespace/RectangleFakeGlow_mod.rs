@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RectangleFakeGlow")]
 cordl_type! {
     #[il2cpp("", "RectangleFakeGlow", feature = "RectangleFakeGlow")]
-    class RectangleFakeGlow: crate::UnityEngine::MonoBehaviour {
+    class RectangleFakeGlow: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _size: crate::UnityEngine::Vector2,
             pub _edgeSize: f32,

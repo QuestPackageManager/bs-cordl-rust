@@ -55,7 +55,7 @@ cordl_type! {
         }
         methods {
             inst fn Deserialize(reader: __il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Reader>, t: __il::Gc<crate::System::Type>, offset: u32, _cordl_size: __il::ByRefMut<u32>) -> __il::Gc<__il::Il2CppObject>;
-            inst fn FindBestSeparator(str: __il::Gc<__il::Il2CppString>, seps: __il::Gc<__il::Il2CppArray<char>>) -> char;
+            inst fn FindBestSeparator(str: __il::Gc<__il::Il2CppString>, seps: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> __il::Il2CppChar;
             ctor fn New();
             inst fn Serialize(writer: __il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Writer>, val: __il::Gc<__il::Il2CppObject>) -> u32;
             inst fn _ctor() = ".ctor";
@@ -71,7 +71,7 @@ cordl_type! {
     struct BinaryStorageBuffer_BuiltinTypesSerializer_ObjectToStringRemap {
         fields {
             pub stringId: u32,
-            pub separator: u16,
+            pub separator: __il::Il2CppChar,
         }
     }
 }
@@ -92,7 +92,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.Util", "BinaryStorageBuffer/ISerializationAdapter", feature = "UnityEngine+ResourceManagement+Util+BinaryStorageBuffer+ISerializationAdapter")]
-    interface BinaryStorageBuffer_ISerializationAdapter {
+    interface BinaryStorageBuffer_ISerializationAdapter, contract = BinaryStorageBuffer_ISerializationAdapter_Methods {
         methods {
             virtual(2) fn Deserialize(reader: __il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Reader>, t: __il::Gc<crate::System::Type>, offset: u32, _cordl_size: __il::ByRefMut<u32>) -> __il::Gc<__il::Il2CppObject>;
             virtual(1) fn Serialize(writer: __il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Writer>, val: __il::Gc<__il::Il2CppObject>) -> u32;
@@ -105,7 +105,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.Util", "BinaryStorageBuffer/ISerializationAdapter`1", feature = "UnityEngine+ResourceManagement+Util+BinaryStorageBuffer+ISerializationAdapter_1")]
-    interface BinaryStorageBuffer_ISerializationAdapter_1<T> {
+    interface BinaryStorageBuffer_ISerializationAdapter_1<T>, contract = BinaryStorageBuffer_ISerializationAdapter_1_Methods {
         implements {
             crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_ISerializationAdapter,
         }
@@ -140,18 +140,18 @@ cordl_type! {
         }
         methods {
             inst fn AddSerializationAdapter(a: __il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_ISerializationAdapter>);
-            inst fn ComputeStringLength(id: u32, sep: char) -> i32;
+            inst fn ComputeStringLength(id: u32, sep: __il::Il2CppChar) -> i32;
             inst fn GetAutoEncodedStringLength(id: u32) -> i32;
             inst fn GetBuffer() -> __il::Gc<__il::Il2CppArray<u8>>;
             inst fn GetCacheStats(reqCount: __il::ByRefMut<i32>, reqHits: __il::ByRefMut<i32>);
-            inst fn GetDynamicStringLength(id: u32, sep: char) -> i32;
+            inst fn GetDynamicStringLength(id: u32, sep: __il::Il2CppChar) -> i32;
             inst fn GetStringLengthInternal(offset: u32, enc: __il::Gc<crate::System::Text::Encoding>) -> i32;
             inst fn Init(data: __il::Gc<__il::Il2CppArray<u8>>, maxCachedObjects: i32, minCachedObjSize: u32, adapters: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_ISerializationAdapter>>>);
             ctor fn New_Il2CppArray_i32_u32_Il2CppArray0(data: __il::Gc<__il::Il2CppArray<u8>>, maxCachedObjects: i32, minCachedObjSize: u32, adapters: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_ISerializationAdapter>>>);
             ctor fn New_Stream_u32_i32_u32_Il2CppArray1(inputStream: __il::Gc<crate::System::IO::Stream>, bufferSize: u32, maxCachedObjects: i32, minCachedObjSize: u32, adapters: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_ISerializationAdapter>>>);
             inst fn ProcessObjectArray<T, C>(id: u32, _cordl_size: __il::ByRefMut<u32>, context: C, procFunc: __il::Gc<crate::System::Action_4<T, C, i32, i32>>, cacheValues: bool) -> u32;
             inst fn ReadAutoEncodedString(id: u32, _cordl_size: __il::ByRefMut<u32>, cacheValue: bool) -> __il::Gc<__il::Il2CppString>;
-            inst fn ReadDynamicString(id: u32, _cordl_size: __il::ByRefMut<u32>, sep: char, cacheValue: bool) -> __il::Gc<__il::Il2CppString>;
+            inst fn ReadDynamicString(id: u32, _cordl_size: __il::ByRefMut<u32>, sep: __il::Il2CppChar, cacheValue: bool) -> __il::Gc<__il::Il2CppString>;
             inst fn ReadObjectArray_ByRefMut_u32_ByRefMut0<T>(results: __il::ByRefMut<__il::Gc<crate::System::Collections::Generic::List_1<T>>>, id: u32, _cordl_size: __il::ByRefMut<u32>, cacheValues: bool) -> u32 = "ReadObjectArray";
             inst fn ReadObjectArray_Type_u32_ByRefMut__cordl_bool2(t: __il::Gc<crate::System::Type>, id: u32, _cordl_size: __il::ByRefMut<u32>, cacheValues: bool, cacheFullArray: bool) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppObject>>> = "ReadObjectArray";
             inst fn ReadObjectArray_u32_ByRefMut__cordl_bool1(id: u32, _cordl_size: __il::ByRefMut<u32>, cacheValues: bool, cacheFullArray: bool) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppObject>>> = "ReadObjectArray";
@@ -159,14 +159,14 @@ cordl_type! {
             inst fn ReadObject_Type_u32_ByRefMut__cordl_bool2(t: __il::Gc<crate::System::Type>, id: u32, _cordl_size: __il::ByRefMut<u32>, cacheValue: bool) -> __il::Gc<__il::Il2CppObject> = "ReadObject";
             inst fn ReadObject_u32_ByRefMut__cordl_bool0(id: u32, _cordl_size: __il::ByRefMut<u32>, cacheValue: bool) -> __il::Gc<__il::Il2CppObject> = "ReadObject";
             inst fn ReadObject_u32_ByRefMut__cordl_bool1<T>(id: u32, _cordl_size: __il::ByRefMut<u32>, cacheValue: bool) -> T = "ReadObject";
-            inst fn ReadString(id: u32, _cordl_size: __il::ByRefMut<u32>, sep: char, cacheValue: bool) -> __il::Gc<__il::Il2CppString>;
+            inst fn ReadString(id: u32, _cordl_size: __il::ByRefMut<u32>, sep: __il::Il2CppChar, cacheValue: bool) -> __il::Gc<__il::Il2CppString>;
             inst fn ReadStringInternal(offset: u32, _cordl_size: __il::ByRefMut<u32>, enc: __il::Gc<crate::System::Text::Encoding>, cacheValue: bool) -> __il::Gc<__il::Il2CppString>;
             inst fn ReadValue<T>(id: u32, _cordl_size: __il::ByRefMut<u32>) -> T;
             inst fn ReadValueArray<T>(id: u32, readSize: __il::ByRefMut<u32>, cacheValue: bool) -> __il::Gc<__il::Il2CppArray<T>>;
             inst fn ResetCache(maxCachedObjects: i32, minCachedObjSize: u32);
             inst fn TryGetCachedValue_Type_u32_ByRefMut0(t: __il::Gc<crate::System::Type>, offset: u32, val: __il::ByRefMut<__il::Gc<__il::Il2CppObject>>) -> bool = "TryGetCachedValue";
             inst fn TryGetCachedValue_u32_ByRefMut1<T>(offset: u32, val: __il::ByRefMut<T>) -> bool = "TryGetCachedValue";
-            inst fn _ReadDynamicString_b__33_0(chars: crate::System::Span_1<char>, state: __il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Reader_StringCreationState>) = "<ReadDynamicString>b__33_0";
+            inst fn _ReadDynamicString_b__33_0(chars: crate::System::Span_1<__il::Il2CppChar>, state: __il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Reader_StringCreationState>) = "<ReadDynamicString>b__33_0";
             inst fn _ctor_Il2CppArray_i32_u32_Il2CppArray0(data: __il::Gc<__il::Il2CppArray<u8>>, maxCachedObjects: i32, minCachedObjSize: u32, adapters: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_ISerializationAdapter>>>) = ".ctor";
             inst fn _ctor_Stream_u32_i32_u32_Il2CppArray1(inputStream: __il::Gc<crate::System::IO::Stream>, bufferSize: u32, maxCachedObjects: i32, minCachedObjSize: u32, adapters: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_ISerializationAdapter>>>) = ".ctor";
         }
@@ -180,7 +180,7 @@ cordl_type! {
     class BinaryStorageBuffer_Reader_StringCreationState: __il::Il2CppObject {
         fields {
             pub id: u32,
-            pub sep: u16,
+            pub sep: __il::Il2CppChar,
             pub length: i32,
             pub _cordl_size: u32,
         }
@@ -247,19 +247,19 @@ cordl_type! {
             inst fn FindChunkWithSpace(length: u32) -> __il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Writer_Chunk>;
             static fn IsUnicode(str: __il::Gc<__il::Il2CppString>) -> bool;
             ctor fn New(chunkSize: i32, adapters: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_ISerializationAdapter>>>);
-            inst fn RecurseDynamicStringParts(parts: __il::Gc<__il::Il2CppArray<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Writer_StringParts>>, index: i32, sep: char, minSize: u32) -> u32;
+            inst fn RecurseDynamicStringParts(parts: __il::Gc<__il::Il2CppArray<crate::UnityEngine::ResourceManagement::Util::BinaryStorageBuffer_Writer_StringParts>>, index: i32, sep: __il::Il2CppChar, minSize: u32) -> u32;
             inst fn ReserveInternal(dataSize: u32, prefixSize: bool) -> u32;
             inst fn Reserve_0<T>() -> u32 = "Reserve";
             inst fn Reserve_u32_1<T>(count: u32) -> u32 = "Reserve";
             inst fn SerializeToByteArray() -> __il::Gc<__il::Il2CppArray<u8>>;
             inst fn SerializeToStream(str: __il::Gc<crate::System::IO::Stream>) -> u32;
             inst fn WriteAutoEncodedString(str: __il::Gc<__il::Il2CppString>) -> u32;
-            inst fn WriteDynamicString(str: __il::Gc<__il::Il2CppString>, sep: char) -> u32;
+            inst fn WriteDynamicString(str: __il::Gc<__il::Il2CppString>, sep: __il::Il2CppChar) -> u32;
             inst fn WriteInternal_Il2CppObject_u32__cordl_bool0(pData: __il::Gc<__il::Il2CppObject>, dataSize: u32, prefixSize: bool) -> u32 = "WriteInternal";
             inst fn WriteInternal_u32_Il2CppObject_u32__cordl_bool1(id: u32, pData: __il::Gc<__il::Il2CppObject>, dataSize: u32, prefixSize: bool) = "WriteInternal";
             inst fn WriteObject(obj: __il::Gc<__il::Il2CppObject>, serializeTypeData: bool) -> u32;
             inst fn WriteObjects<T>(objs: __il::Gc<crate::System::Collections::Generic::IEnumerable_1<T>>, serizalizeTypeData: bool) -> u32;
-            inst fn WriteString(str: __il::Gc<__il::Il2CppString>, sep: char) -> u32;
+            inst fn WriteString(str: __il::Gc<__il::Il2CppString>, sep: __il::Il2CppChar) -> u32;
             inst fn WriteStringInternal(val: __il::Gc<__il::Il2CppString>, enc: __il::Gc<crate::System::Text::Encoding>) -> u32;
             inst fn WriteUnicodeString(str: __il::Gc<__il::Il2CppString>) -> u32;
             inst fn Write_ByRef0<T>(val: __il::ByRef<T>) -> u32 = "Write";

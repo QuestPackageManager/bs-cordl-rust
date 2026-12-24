@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+ImageWithHint")]
 cordl_type! {
     #[il2cpp("HMUI", "ImageWithHint", feature = "HMUI+ImageWithHint")]
-    class ImageWithHint: crate::UnityEngine::MonoBehaviour {
+    class ImageWithHint: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _image: __il::Gc<crate::UnityEngine::UI::Image>,
             pub _hoverHint: __il::Gc<crate::HMUI::HoverHint>,

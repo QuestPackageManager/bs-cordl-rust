@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+Cryptography+HashAlgorithm")]
 cordl_type! {
     #[il2cpp("System.Security.Cryptography", "HashAlgorithm", feature = "System+Security+Cryptography+HashAlgorithm")]
-    class HashAlgorithm: __il::Il2CppObject {
+    class HashAlgorithm: __il::Il2CppObject, contract = HashAlgorithm_Methods {
         implements {
             crate::System::IDisposable,
             crate::System::Security::Cryptography::ICryptoTransform,
@@ -22,9 +22,9 @@ cordl_type! {
             static fn Create(hashName: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::System::Security::Cryptography::HashAlgorithm>;
             inst fn Dispose_0() = "Dispose";
             virtual(12) fn Dispose__cordl_bool1(disposing: bool) = "Dispose";
-            virtual(16) fn HashCore(array: __il::Gc<__il::Il2CppArray<u8>>, ibStart: i32, cbSize: i32);
-            virtual(17) fn HashFinal() -> __il::Gc<__il::Il2CppArray<u8>>;
-            virtual(18) fn Initialize();
+            abstract(16) fn HashCore(array: __il::Gc<__il::Il2CppArray<u8>>, ibStart: i32, cbSize: i32);
+            abstract(17) fn HashFinal() -> __il::Gc<__il::Il2CppArray<u8>>;
+            abstract(18) fn Initialize();
             ctor fn New();
             inst fn TransformBlock(inputBuffer: __il::Gc<__il::Il2CppArray<u8>>, inputOffset: i32, inputCount: i32, outputBuffer: __il::Gc<__il::Il2CppArray<u8>>, outputOffset: i32) -> i32;
             inst fn TransformFinalBlock(inputBuffer: __il::Gc<__il::Il2CppArray<u8>>, inputOffset: i32, inputCount: i32) -> __il::Gc<__il::Il2CppArray<u8>>;

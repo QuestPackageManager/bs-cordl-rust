@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IVariableMovementDataProvider")]
 cordl_type! {
     #[il2cpp("", "IVariableMovementDataProvider", feature = "IVariableMovementDataProvider")]
-    interface IVariableMovementDataProvider {
+    interface IVariableMovementDataProvider, contract = IVariableMovementDataProvider_Methods {
         methods {
             virtual(12) fn CalculateCurrentNoteJumpGravity(gravityBase: f32) -> f32;
             virtual(11) fn Init(startHalfJumpDurationInBeats: f32, maxHalfJumpDistance: f32, noteJumpMovementSpeed: f32, minRelativeNoteJumpSpeed: f32, bpm: f32, noteJumpValueType: crate::GlobalNamespace::BeatmapObjectSpawnMovementData_NoteJumpValueType, noteJumpValue: f32, centerPosition: crate::UnityEngine::Vector3, forwardVector: crate::UnityEngine::Vector3);

@@ -14,7 +14,7 @@ cordl_type! {
             inst fn GetStringValue_Token0(token: crate::System::Net::Http::Headers::Token) -> __il::Gc<__il::Il2CppString> = "GetStringValue";
             inst fn GetStringValue_Token1(start: crate::System::Net::Http::Headers::Token, end: crate::System::Net::Http::Headers::Token) -> __il::Gc<__il::Il2CppString> = "GetStringValue";
             inst fn IsStarStringValue(token: crate::System::Net::Http::Headers::Token) -> bool;
-            static fn IsValidCharacter(input: char) -> bool;
+            static fn IsValidCharacter(input: __il::Il2CppChar) -> bool;
             static fn IsValidToken(input: __il::Gc<__il::Il2CppString>) -> bool;
             ctor fn New(stream: __il::Gc<__il::Il2CppString>);
             inst fn PeekChar() -> i32;

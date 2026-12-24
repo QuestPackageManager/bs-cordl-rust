@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Ice+FloorLightTilesGrid")]
 cordl_type! {
     #[il2cpp("Ice", "FloorLightTilesGrid", feature = "Ice+FloorLightTilesGrid")]
-    class FloorLightTilesGrid: crate::GlobalNamespace::AbstractPoolContainer {
+    class FloorLightTilesGrid: crate::GlobalNamespace::AbstractPoolContainer, marker = UnityObject {
         fields {
             pub _floorLightTileMemoryPool: __il::Gc<crate::Ice::FloorLightTile_Pool>,
             pub _floorLightTileMemoryPoolContainer: __il::Gc<crate::GlobalNamespace::MemoryPoolContainer_1<__il::Gc<crate::Ice::FloorLightTile>>>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ColorSchemeTableCell")]
 cordl_type! {
     #[il2cpp("", "ColorSchemeTableCell", feature = "ColorSchemeTableCell")]
-    class ColorSchemeTableCell: crate::HMUI::TableCell {
+    class ColorSchemeTableCell: crate::HMUI::TableCell, marker = UnityObject {
         fields {
             pub _text: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _colorSchemeView: __il::Gc<crate::GlobalNamespace::ColorSchemeView>,

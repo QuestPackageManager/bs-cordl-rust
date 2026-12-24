@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Utilities+Collections+ISet")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Utilities.Collections", "ISet", feature = "Org+BouncyCastle+Utilities+Collections+ISet")]
-    interface ISet {
+    interface ISet, contract = ISet_Methods {
         implements {
             crate::System::Collections::ICollection,
             crate::System::Collections::IEnumerable,

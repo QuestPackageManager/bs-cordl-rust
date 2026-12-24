@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLocalActivePlayerInGameMenuController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLocalActivePlayerInGameMenuController", feature = "MultiplayerLocalActivePlayerInGameMenuController")]
-    class MultiplayerLocalActivePlayerInGameMenuController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLocalActivePlayerInGameMenuController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _inGameMenuViewController: __il::Gc<crate::GlobalNamespace::MultiplayerLocalActivePlayerInGameMenuViewController>,
             pub _menuButtonTrigger: __il::Gc<crate::GlobalNamespace::IMenuButtonTrigger>,

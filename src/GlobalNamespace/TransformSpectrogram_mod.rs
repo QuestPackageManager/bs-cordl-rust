@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TransformSpectrogram")]
 cordl_type! {
     #[il2cpp("", "TransformSpectrogram", feature = "TransformSpectrogram")]
-    class TransformSpectrogram: crate::UnityEngine::MonoBehaviour {
+    class TransformSpectrogram: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _transforms: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Transform>>>,
             pub _axis: crate::GlobalNamespace::LightAxis,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+AudioTrack")]
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "AudioTrack", feature = "UnityEngine+Timeline+AudioTrack")]
-    class AudioTrack: crate::UnityEngine::Timeline::TrackAsset {
+    class AudioTrack: crate::UnityEngine::Timeline::TrackAsset, marker = UnityObject {
         fields {
             pub m_TrackProperties: __il::Gc<crate::UnityEngine::Timeline::AudioMixerProperties>,
         }

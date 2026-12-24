@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnabledTransitionSO")]
 cordl_type! {
     #[il2cpp("", "EnabledTransitionSO", feature = "EnabledTransitionSO")]
-    class EnabledTransitionSO: crate::GlobalNamespace::BaseTransitionSO {
+    class EnabledTransitionSO: crate::GlobalNamespace::BaseTransitionSO, marker = UnityObject {
         fields {
             pub _normalState: bool,
             pub _highlightedState: bool,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TrackLaneRing")]
 cordl_type! {
     #[il2cpp("", "TrackLaneRing", feature = "TrackLaneRing")]
-    class TrackLaneRing: crate::UnityEngine::MonoBehaviour {
+    class TrackLaneRing: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _prevRotZ: f32,
             pub _rotZ: f32,

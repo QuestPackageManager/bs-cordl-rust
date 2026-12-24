@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PhysicsPositionsMovementEventEffect")]
 cordl_type! {
     #[il2cpp("", "PhysicsPositionsMovementEventEffect", feature = "PhysicsPositionsMovementEventEffect")]
-    class PhysicsPositionsMovementEventEffect: crate::UnityEngine::MonoBehaviour {
+    class PhysicsPositionsMovementEventEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _event: crate::GlobalNamespace::BasicBeatmapEventType,
             pub _movementVector: crate::UnityEngine::Vector3,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerConnectedPlayerNoteController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerConnectedPlayerNoteController", feature = "MultiplayerConnectedPlayerNoteController")]
-    class MultiplayerConnectedPlayerNoteController: crate::GlobalNamespace::NoteController {
+    class MultiplayerConnectedPlayerNoteController: crate::GlobalNamespace::NoteController, marker = UnityObject {
         fields {
             pub _visualsWrapperGo: __il::Gc<crate::UnityEngine::GameObject>,
         }

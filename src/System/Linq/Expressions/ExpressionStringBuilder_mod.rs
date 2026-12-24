@@ -17,8 +17,8 @@ cordl_type! {
             static fn IsBool(node: __il::Gc<crate::System::Linq::Expressions::Expression>) -> bool;
             ctor fn New();
             inst fn OutMember(instance: __il::Gc<crate::System::Linq::Expressions::Expression>, member: __il::Gc<crate::System::Reflection::MemberInfo>);
+            inst fn Out_Il2CppChar1(c: __il::Il2CppChar) = "Out";
             inst fn Out_Il2CppString0(s: __il::Gc<__il::Il2CppString>) = "Out";
-            inst fn Out__cordl_char1(c: char) = "Out";
             virtual(3) fn ToString() -> __il::Gc<__il::Il2CppString>;
             virtual(5) fn VisitBinary(node: __il::Gc<crate::System::Linq::Expressions::BinaryExpression>) -> __il::Gc<crate::System::Linq::Expressions::Expression>;
             virtual(6) fn VisitBlock(node: __il::Gc<crate::System::Linq::Expressions::BlockExpression>) -> __il::Gc<crate::System::Linq::Expressions::Expression>;
@@ -26,8 +26,8 @@ cordl_type! {
             virtual(7) fn VisitConditional(node: __il::Gc<crate::System::Linq::Expressions::ConditionalExpression>) -> __il::Gc<crate::System::Linq::Expressions::Expression>;
             virtual(8) fn VisitConstant(node: __il::Gc<crate::System::Linq::Expressions::ConstantExpression>) -> __il::Gc<crate::System::Linq::Expressions::Expression>;
             virtual(9) fn VisitDefault(node: __il::Gc<crate::System::Linq::Expressions::DefaultExpression>) -> __il::Gc<crate::System::Linq::Expressions::Expression>;
-            inst fn VisitExpressions_Il2CppString1<T>(open: char, expressions: __il::Gc<crate::System::Collections::ObjectModel::ReadOnlyCollection_1<T>>, close: char, seperator: __il::Gc<__il::Il2CppString>) = "VisitExpressions";
-            inst fn VisitExpressions__cordl_char_ReadOnlyCollection_1__cordl_char0<T>(open: char, expressions: __il::Gc<crate::System::Collections::ObjectModel::ReadOnlyCollection_1<T>>, close: char) = "VisitExpressions";
+            inst fn VisitExpressions_Il2CppChar_ReadOnlyCollection_1_Il2CppChar0<T>(open: __il::Il2CppChar, expressions: __il::Gc<crate::System::Collections::ObjectModel::ReadOnlyCollection_1<T>>, close: __il::Il2CppChar) = "VisitExpressions";
+            inst fn VisitExpressions_Il2CppString1<T>(open: __il::Il2CppChar, expressions: __il::Gc<crate::System::Collections::ObjectModel::ReadOnlyCollection_1<T>>, close: __il::Il2CppChar, seperator: __il::Gc<__il::Il2CppString>) = "VisitExpressions";
             virtual(10) fn VisitExtension(node: __il::Gc<crate::System::Linq::Expressions::Expression>) -> __il::Gc<crate::System::Linq::Expressions::Expression>;
             virtual(11) fn VisitGoto(node: __il::Gc<crate::System::Linq::Expressions::GotoExpression>) -> __il::Gc<crate::System::Linq::Expressions::Expression>;
             virtual(18) fn VisitIndex(node: __il::Gc<crate::System::Linq::Expressions::IndexExpression>) -> __il::Gc<crate::System::Linq::Expressions::Expression>;

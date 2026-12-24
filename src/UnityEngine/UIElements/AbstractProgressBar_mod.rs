@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+AbstractProgressBar")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "AbstractProgressBar", feature = "UnityEngine+UIElements+AbstractProgressBar")]
-    class AbstractProgressBar: crate::UnityEngine::UIElements::BindableElement {
+    class AbstractProgressBar: crate::UnityEngine::UIElements::BindableElement, contract = AbstractProgressBar_Methods {
         implements {
             crate::UnityEngine::UIElements::INotifyValueChanged_1<f32>,
         }

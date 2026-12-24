@@ -12,9 +12,9 @@ cordl_type! {
         methods {
             static fn AddressOf<T>(output: __il::ByRefMut<T>) -> __il::Gc<__il::Il2CppObject>;
             static fn AlignOf<T>() -> i32;
-            static fn ArrayElementAsRef<T>(ptr: __il::Gc<__il::Il2CppObject>, index: i32) -> __il::ByRefMut<T>;
-            static fn AsRef<T>(ptr: __il::Gc<__il::Il2CppObject>) -> __il::ByRefMut<T>;
-            static fn As_ByRefMut0<U, T>(from: __il::ByRefMut<U>) -> __il::ByRefMut<T> = "As";
+            static fn ArrayElementAsRef<T>(ptr: __il::Gc<__il::Il2CppObject>, index: i32) -> T as __il::ByRefMut<T>;
+            static fn AsRef<T>(ptr: __il::Gc<__il::Il2CppObject>) -> T as __il::ByRefMut<T>;
+            static fn As_ByRefMut0<U, T>(from: __il::ByRefMut<U>) -> T as __il::ByRefMut<T> = "As";
             static fn As_Il2CppObject1<T>(from: __il::Gc<__il::Il2CppObject>) -> T = "As";
             static fn CopyPtrToStructure<T>(ptr: __il::Gc<__il::Il2CppObject>, output: __il::ByRefMut<T>);
             static fn CopyStructureToPtr<T>(input: __il::ByRefMut<T>, ptr: __il::Gc<__il::Il2CppObject>);

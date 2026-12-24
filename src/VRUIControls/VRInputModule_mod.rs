@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VRUIControls+VRInputModule")]
 cordl_type! {
     #[il2cpp("VRUIControls", "VRInputModule", feature = "VRUIControls+VRInputModule")]
-    class VRInputModule: crate::UnityEngine::EventSystems::BaseInputModule {
+    class VRInputModule: crate::UnityEngine::EventSystems::BaseInputModule, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IVRInputModule,
         }

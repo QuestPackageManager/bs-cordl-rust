@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+AtlasBase")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "AtlasBase", feature = "UnityEngine+UIElements+AtlasBase")]
-    class AtlasBase: __il::Il2CppObject {
+    class AtlasBase: __il::Il2CppObject, contract = AtlasBase_Methods {
         fields {
             pub textureRegistry: __il::Gc<crate::UnityEngine::UIElements::TextureRegistry>,
         }

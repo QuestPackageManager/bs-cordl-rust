@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GridElementController")]
 cordl_type! {
     #[il2cpp("", "GridElementController", feature = "GridElementController")]
-    class GridElementController: crate::UnityEngine::MonoBehaviour {
+    class GridElementController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _gridPivotAnchor: __il::Gc<crate::UnityEngine::Transform>,
             pub _materialPropertyBlockController: __il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>,

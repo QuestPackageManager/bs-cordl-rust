@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SliderHapticFeedbackInteractionEffect")]
 cordl_type! {
     #[il2cpp("", "SliderHapticFeedbackInteractionEffect", feature = "SliderHapticFeedbackInteractionEffect")]
-    class SliderHapticFeedbackInteractionEffect: crate::GlobalNamespace::SliderInteractionEffect {
+    class SliderHapticFeedbackInteractionEffect: crate::GlobalNamespace::SliderInteractionEffect, marker = UnityObject {
         fields {
             pub _hapticPreset: __il::Gc<crate::BeatSaber::Haptics::HapticPresetSO>,
             pub _hapticFeedbackManager: __il::Gc<crate::BeatSaber::Haptics::HapticFeedbackManager>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ICertificateEncryptionProvider")]
 cordl_type! {
     #[il2cpp("", "ICertificateEncryptionProvider", feature = "ICertificateEncryptionProvider")]
-    interface ICertificateEncryptionProvider {
+    interface ICertificateEncryptionProvider, contract = ICertificateEncryptionProvider_Methods {
         implements {
             crate::System::IDisposable,
         }

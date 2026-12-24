@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+HierarchyItemButton")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface", "HierarchyItemButton", feature = "Meta+XR+ImmersiveDebugger+UserInterface+HierarchyItemButton")]
-    class HierarchyItemButton: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Flex {
+    class HierarchyItemButton: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Flex, marker = UnityObject {
         fields {
             pub _item: __il::Gc<crate::Meta::XR::ImmersiveDebugger::Hierarchy::Item>,
             pub _counter: i32,

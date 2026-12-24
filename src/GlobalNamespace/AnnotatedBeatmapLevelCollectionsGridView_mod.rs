@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AnnotatedBeatmapLevelCollectionsGridView")]
 cordl_type! {
     #[il2cpp("", "AnnotatedBeatmapLevelCollectionsGridView", feature = "AnnotatedBeatmapLevelCollectionsGridView")]
-    class AnnotatedBeatmapLevelCollectionsGridView: crate::UnityEngine::MonoBehaviour {
+    class AnnotatedBeatmapLevelCollectionsGridView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::GridView_IDataSource,
             crate::UnityEngine::EventSystems::IEventSystemHandler,

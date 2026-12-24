@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+Serialization+XmlObjectSerializer")]
 cordl_type! {
     #[il2cpp("System.Runtime.Serialization", "XmlObjectSerializer", feature = "System+Runtime+Serialization+XmlObjectSerializer")]
-    class XmlObjectSerializer: __il::Il2CppObject {
+    class XmlObjectSerializer: __il::Il2CppObject, contract = XmlObjectSerializer_Methods {
         methods {
             inst fn CheckIfNeedsContractNsAtRoot(name: __il::Gc<crate::System::Xml::XmlDictionaryString>, ns: __il::Gc<crate::System::Xml::XmlDictionaryString>, contract: __il::Gc<crate::System::Runtime::Serialization::DataContract>) -> bool;
             static fn CheckNull(obj: __il::Gc<__il::Il2CppObject>, name: __il::Gc<__il::Il2CppString>);
@@ -30,15 +30,15 @@ cordl_type! {
             inst fn ReadObjectHandleExceptions_XmlReaderDelegator__cordl_bool0(reader: __il::Gc<crate::System::Runtime::Serialization::XmlReaderDelegator>, verifyObjectName: bool) -> __il::Gc<__il::Il2CppObject> = "ReadObjectHandleExceptions";
             virtual(18) fn ReadObject_Stream0(stream: __il::Gc<crate::System::IO::Stream>) -> __il::Gc<__il::Il2CppObject> = "ReadObject";
             virtual(19) fn ReadObject_XmlDictionaryReader1(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>) -> __il::Gc<__il::Il2CppObject> = "ReadObject";
-            virtual(21) fn ReadObject_XmlDictionaryReader__cordl_bool3(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>, verifyObjectName: bool) -> __il::Gc<__il::Il2CppObject> = "ReadObject";
+            abstract(21) fn ReadObject_XmlDictionaryReader__cordl_bool3(reader: __il::Gc<crate::System::Xml::XmlDictionaryReader>, verifyObjectName: bool) -> __il::Gc<__il::Il2CppObject> = "ReadObject";
             virtual(20) fn ReadObject_XmlReader__cordl_bool2(reader: __il::Gc<crate::System::Xml::XmlReader>, verifyObjectName: bool) -> __il::Gc<__il::Il2CppObject> = "ReadObject";
             static fn TryAddLineInfo(reader: __il::Gc<crate::System::Runtime::Serialization::XmlReaderDelegator>, errorMessage: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             inst fn WriteEndObjectHandleExceptions(writer: __il::Gc<crate::System::Runtime::Serialization::XmlWriterDelegator>);
-            virtual(6) fn WriteEndObject_XmlDictionaryWriter0(writer: __il::Gc<crate::System::Xml::XmlDictionaryWriter>) = "WriteEndObject";
+            abstract(6) fn WriteEndObject_XmlDictionaryWriter0(writer: __il::Gc<crate::System::Xml::XmlDictionaryWriter>) = "WriteEndObject";
             virtual(10) fn WriteEndObject_XmlWriter1(writer: __il::Gc<crate::System::Xml::XmlWriter>) = "WriteEndObject";
             static fn WriteNull(writer: __il::Gc<crate::System::Runtime::Serialization::XmlWriterDelegator>);
             inst fn WriteObjectContentHandleExceptions(writer: __il::Gc<crate::System::Runtime::Serialization::XmlWriterDelegator>, graph: __il::Gc<__il::Il2CppObject>);
-            virtual(5) fn WriteObjectContent_XmlDictionaryWriter0(writer: __il::Gc<crate::System::Xml::XmlDictionaryWriter>, graph: __il::Gc<__il::Il2CppObject>) = "WriteObjectContent";
+            abstract(5) fn WriteObjectContent_XmlDictionaryWriter0(writer: __il::Gc<crate::System::Xml::XmlDictionaryWriter>, graph: __il::Gc<__il::Il2CppObject>) = "WriteObjectContent";
             virtual(9) fn WriteObjectContent_XmlWriter1(writer: __il::Gc<crate::System::Xml::XmlWriter>, graph: __il::Gc<__il::Il2CppObject>) = "WriteObjectContent";
             inst fn WriteObjectHandleExceptions_DataContractResolver1(writer: __il::Gc<crate::System::Runtime::Serialization::XmlWriterDelegator>, graph: __il::Gc<__il::Il2CppObject>, dataContractResolver: __il::Gc<crate::System::Runtime::Serialization::DataContractResolver>) = "WriteObjectHandleExceptions";
             inst fn WriteObjectHandleExceptions_XmlWriterDelegator_Il2CppObject0(writer: __il::Gc<crate::System::Runtime::Serialization::XmlWriterDelegator>, graph: __il::Gc<__il::Il2CppObject>) = "WriteObjectHandleExceptions";
@@ -46,7 +46,7 @@ cordl_type! {
             virtual(11) fn WriteObject_XmlDictionaryWriter1(writer: __il::Gc<crate::System::Xml::XmlDictionaryWriter>, graph: __il::Gc<__il::Il2CppObject>) = "WriteObject";
             inst fn WriteRootElement(writer: __il::Gc<crate::System::Runtime::Serialization::XmlWriterDelegator>, contract: __il::Gc<crate::System::Runtime::Serialization::DataContract>, name: __il::Gc<crate::System::Xml::XmlDictionaryString>, ns: __il::Gc<crate::System::Xml::XmlDictionaryString>, needsContractNsAtRoot: bool);
             inst fn WriteStartObjectHandleExceptions(writer: __il::Gc<crate::System::Runtime::Serialization::XmlWriterDelegator>, graph: __il::Gc<__il::Il2CppObject>);
-            virtual(4) fn WriteStartObject_XmlDictionaryWriter0(writer: __il::Gc<crate::System::Xml::XmlDictionaryWriter>, graph: __il::Gc<__il::Il2CppObject>) = "WriteStartObject";
+            abstract(4) fn WriteStartObject_XmlDictionaryWriter0(writer: __il::Gc<crate::System::Xml::XmlDictionaryWriter>, graph: __il::Gc<__il::Il2CppObject>) = "WriteStartObject";
             virtual(8) fn WriteStartObject_XmlWriter1(writer: __il::Gc<crate::System::Xml::XmlWriter>, graph: __il::Gc<__il::Il2CppObject>) = "WriteStartObject";
             inst fn _ctor() = ".ctor";
             static fn get_FormatterConverter() -> __il::Gc<crate::System::Runtime::Serialization::IFormatterConverter>;

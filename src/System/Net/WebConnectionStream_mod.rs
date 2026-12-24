@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Net+WebConnectionStream")]
 cordl_type! {
     #[il2cpp("System.Net", "WebConnectionStream", feature = "System+Net+WebConnectionStream")]
-    class WebConnectionStream: crate::System::IO::Stream {
+    class WebConnectionStream: crate::System::IO::Stream, contract = WebConnectionStream_Methods {
         fields {
             pub closed: bool,
             pub disposed: bool,
@@ -17,7 +17,7 @@ cordl_type! {
             virtual(25) fn BeginRead(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32, cb: __il::Gc<crate::System::AsyncCallback>, state: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::System::IAsyncResult>;
             virtual(29) fn BeginWrite(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32, cb: __il::Gc<crate::System::AsyncCallback>, state: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::System::IAsyncResult>;
             virtual(21) fn Close();
-            virtual(43) fn Close_internal(disposed: __il::ByRefMut<bool>);
+            abstract(43) fn Close_internal(disposed: __il::ByRefMut<bool>);
             virtual(26) fn EndRead(r: __il::Gc<crate::System::IAsyncResult>) -> i32;
             virtual(30) fn EndWrite(r: __il::Gc<crate::System::IAsyncResult>);
             virtual(23) fn Flush();
@@ -28,7 +28,7 @@ cordl_type! {
             virtual(35) fn Read(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) -> i32;
             virtual(33) fn Seek(a: i64, b: crate::System::IO::SeekOrigin) -> i64;
             virtual(34) fn SetLength(a: i64);
-            virtual(42) fn TryReadFromBufferedContent(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32, result: __il::ByRefMut<i32>) -> bool;
+            abstract(42) fn TryReadFromBufferedContent(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32, result: __il::ByRefMut<i32>) -> bool;
             virtual(38) fn Write(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32);
             inst fn _ctor(cnc: __il::Gc<crate::System::Net::WebConnection>, operation: __il::Gc<crate::System::Net::WebOperation>) = ".ctor";
             virtual(9) fn get_CanSeek() -> bool;

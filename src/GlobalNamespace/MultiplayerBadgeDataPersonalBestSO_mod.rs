@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerBadgeDataPersonalBestSO")]
 cordl_type! {
     #[il2cpp("", "MultiplayerBadgeDataPersonalBestSO", feature = "MultiplayerBadgeDataPersonalBestSO")]
-    class MultiplayerBadgeDataPersonalBestSO: crate::GlobalNamespace::MultiplayerBadgeDataSO {
+    class MultiplayerBadgeDataPersonalBestSO: crate::GlobalNamespace::MultiplayerBadgeDataSO, marker = UnityObject {
         fields {
             pub _weight: f32,
         }

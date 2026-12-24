@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+EnhancedTouch+TouchSimulation")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.EnhancedTouch", "TouchSimulation", feature = "UnityEngine+InputSystem+EnhancedTouch+TouchSimulation")]
-    class TouchSimulation: crate::UnityEngine::MonoBehaviour {
+    class TouchSimulation: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::InputSystem::LowLevel::IInputStateChangeMonitor,
         }

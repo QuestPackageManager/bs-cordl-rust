@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CanvasGroupTransitionSO")]
 cordl_type! {
     #[il2cpp("", "CanvasGroupTransitionSO", feature = "CanvasGroupTransitionSO")]
-    class CanvasGroupTransitionSO: crate::GlobalNamespace::BaseTransitionSO {
+    class CanvasGroupTransitionSO: crate::GlobalNamespace::BaseTransitionSO, marker = UnityObject {
         fields {
             pub _normalAlpha: f32,
             pub _highlightedAlpha: f32,

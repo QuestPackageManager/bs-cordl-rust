@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ConditionalImageMaterialSwitcher")]
 cordl_type! {
     #[il2cpp("", "ConditionalImageMaterialSwitcher", feature = "ConditionalImageMaterialSwitcher")]
-    class ConditionalImageMaterialSwitcher: crate::UnityEngine::MonoBehaviour {
+    class ConditionalImageMaterialSwitcher: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _material0: __il::Gc<crate::UnityEngine::Material>,
             pub _material1: __il::Gc<crate::UnityEngine::Material>,

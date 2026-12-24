@@ -17,7 +17,7 @@ cordl_type! {
             inst fn AddRangeNoResize(ptr: __il::Gc<__il::Il2CppObject>, length: i32);
             inst fn AddReplicate(value: __il::ByRef<T>, count: i32);
             inst fn Clear();
-            inst fn ElementAt(index: i32) -> __il::ByRefMut<T>;
+            inst fn ElementAt(index: i32) -> T as __il::ByRefMut<T>;
             virtual(2) fn GetHashCode() -> i32;
             inst fn Insert(index: i32, item: __il::ByRef<T>);
             inst fn InsertRange(index: i32, count: i32);

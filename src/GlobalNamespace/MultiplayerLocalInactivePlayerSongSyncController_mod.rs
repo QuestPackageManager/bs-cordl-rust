@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLocalInactivePlayerSongSyncController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLocalInactivePlayerSongSyncController", feature = "MultiplayerLocalInactivePlayerSongSyncController")]
-    class MultiplayerLocalInactivePlayerSongSyncController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLocalInactivePlayerSongSyncController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IStartSeekSongController,
         }

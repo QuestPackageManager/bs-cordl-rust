@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+PlaceholderFactoryBase_1")]
 cordl_type! {
     #[il2cpp("Zenject", "PlaceholderFactoryBase`1", feature = "Zenject+PlaceholderFactoryBase_1")]
-    class PlaceholderFactoryBase_1<TValue>: __il::Il2CppObject {
+    class PlaceholderFactoryBase_1<TValue>: __il::Il2CppObject, contract = PlaceholderFactoryBase_1_Methods {
         implements {
             crate::Zenject::IPlaceholderFactory,
             crate::Zenject::IValidatable,
@@ -19,7 +19,7 @@ cordl_type! {
             static fn __zenCreateInjectTypeInfo() -> __il::Gc<crate::Zenject::InjectTypeInfo>;
             static fn __zenInjectMethod0(P_0: __il::Gc<__il::Il2CppObject>, P_1: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppObject>>>);
             inst fn _ctor() = ".ctor";
-            virtual(6) fn get_ParamTypes() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::System::Type>>>;
+            abstract(6) fn get_ParamTypes() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::System::Type>>>;
         }
     }
 }

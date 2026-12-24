@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRPlatformMenu")]
 cordl_type! {
     #[il2cpp("", "OVRPlatformMenu", feature = "OVRPlatformMenu")]
-    class OVRPlatformMenu: crate::UnityEngine::MonoBehaviour {
+    class OVRPlatformMenu: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub inputCode: crate::GlobalNamespace::OVRInput_RawButton,
             pub shortPressHandler: crate::GlobalNamespace::OVRPlatformMenu_eHandler,

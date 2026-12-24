@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ResourceManagement+AsyncOperations+IAsyncOperation")]
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.AsyncOperations", "IAsyncOperation", feature = "UnityEngine+ResourceManagement+AsyncOperations+IAsyncOperation")]
-    interface IAsyncOperation {
+    interface IAsyncOperation, contract = IAsyncOperation_Methods {
         methods {
             virtual(4) fn DecrementReferenceCount();
             virtual(13) fn GetDependencies(deps: __il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle>>);

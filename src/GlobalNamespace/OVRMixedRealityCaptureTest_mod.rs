@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRMixedRealityCaptureTest")]
 cordl_type! {
     #[il2cpp("", "OVRMixedRealityCaptureTest", feature = "OVRMixedRealityCaptureTest")]
-    class OVRMixedRealityCaptureTest: crate::UnityEngine::MonoBehaviour {
+    class OVRMixedRealityCaptureTest: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub inited: bool,
             pub currentMode: crate::GlobalNamespace::OVRMixedRealityCaptureTest_CameraMode,

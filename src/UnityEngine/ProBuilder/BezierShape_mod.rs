@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+BezierShape")]
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "BezierShape", feature = "UnityEngine+ProBuilder+BezierShape")]
-    class BezierShape: crate::UnityEngine::MonoBehaviour {
+    class BezierShape: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub points: __il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::ProBuilder::BezierPoint>>,
             pub closeLoop: bool,

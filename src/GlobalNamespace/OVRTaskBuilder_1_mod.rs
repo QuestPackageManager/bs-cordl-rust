@@ -29,7 +29,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRTaskBuilder_1+PooledStateMachine")]
 cordl_type! {
     #[il2cpp("", "OVRTaskBuilder`1/PooledStateMachine", feature = "OVRTaskBuilder_1+PooledStateMachine")]
-    class OVRTaskBuilder_1_PooledStateMachine<T>: __il::Il2CppObject {
+    class OVRTaskBuilder_1_PooledStateMachine<T>: __il::Il2CppObject, contract = OVRTaskBuilder_1_PooledStateMachine_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -38,7 +38,7 @@ cordl_type! {
             pub MoveNext: __il::Gc<crate::System::Action>,
         }
         methods {
-            virtual(5) fn Dispose();
+            abstract(5) fn Dispose();
             ctor fn New();
             inst fn _ctor() = ".ctor";
         }

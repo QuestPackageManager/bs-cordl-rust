@@ -9,13 +9,13 @@ cordl_type! {
             pub charEntityIndex: i32,
         }
         methods {
-            virtual(5) fn Fallback__cordl_char_i32_1(charUnknownHigh: char, charUnknownLow: char, index: i32) -> bool = "Fallback";
-            virtual(4) fn Fallback_i32_0(charUnknown: char, index: i32) -> bool = "Fallback";
-            virtual(6) fn GetNextChar() -> char;
+            virtual(5) fn Fallback_Il2CppChar_i32_1(charUnknownHigh: __il::Il2CppChar, charUnknownLow: __il::Il2CppChar, index: i32) -> bool = "Fallback";
+            virtual(4) fn Fallback_i32_0(charUnknown: __il::Il2CppChar, index: i32) -> bool = "Fallback";
+            virtual(6) fn GetNextChar() -> __il::Il2CppChar;
             virtual(7) fn MovePrevious() -> bool;
             ctor fn New(parent: __il::Gc<crate::System::Xml::CharEntityEncoderFallback>);
             virtual(9) fn Reset();
-            inst fn SurrogateCharToUtf32(highSurrogate: char, lowSurrogate: char) -> i32;
+            inst fn SurrogateCharToUtf32(highSurrogate: __il::Il2CppChar, lowSurrogate: __il::Il2CppChar) -> i32;
             inst fn _ctor(parent: __il::Gc<crate::System::Xml::CharEntityEncoderFallback>) = ".ctor";
             virtual(8) fn get_Remaining() -> i32;
         }

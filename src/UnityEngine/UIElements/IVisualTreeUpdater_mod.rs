@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+IVisualTreeUpdater")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "IVisualTreeUpdater", feature = "UnityEngine+UIElements+IVisualTreeUpdater")]
-    interface IVisualTreeUpdater {
+    interface IVisualTreeUpdater, contract = IVisualTreeUpdater_Methods {
         implements {
             crate::System::IDisposable,
         }

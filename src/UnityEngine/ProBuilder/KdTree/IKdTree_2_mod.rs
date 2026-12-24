@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+KdTree+IKdTree_2")]
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder.KdTree", "IKdTree`2", feature = "UnityEngine+ProBuilder+KdTree+IKdTree_2")]
-    interface IKdTree_2<TKey, TValue> {
+    interface IKdTree_2<TKey, TValue>, contract = IKdTree_2_Methods {
         implements {
             crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::UnityEngine::ProBuilder::KdTree::KdTreeNode_2<TKey, TValue>>>,
             crate::System::Collections::IEnumerable,

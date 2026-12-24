@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BombNoteController")]
 cordl_type! {
     #[il2cpp("", "BombNoteController", feature = "BombNoteController")]
-    class BombNoteController: crate::GlobalNamespace::NoteController {
+    class BombNoteController: crate::GlobalNamespace::NoteController, marker = UnityObject {
         fields {
             pub _cuttableBySaber: __il::Gc<crate::GlobalNamespace::CuttableBySaber>,
             pub _wrapperGO: __il::Gc<crate::UnityEngine::GameObject>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ColorsOverrideSettingsPanelController")]
 cordl_type! {
     #[il2cpp("", "ColorsOverrideSettingsPanelController", feature = "ColorsOverrideSettingsPanelController")]
-    class ColorsOverrideSettingsPanelController: crate::UnityEngine::MonoBehaviour {
+    class ColorsOverrideSettingsPanelController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IRefreshable,
         }

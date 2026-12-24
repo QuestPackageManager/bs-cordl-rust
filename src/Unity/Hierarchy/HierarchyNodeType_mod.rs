@@ -15,7 +15,7 @@ cordl_type! {
             virtual(2) fn GetHashCode() -> i32;
             virtual(3) fn ToString() -> __il::Gc<__il::Il2CppString>;
             inst fn get_Id() -> i32;
-            static fn get_Null() -> __il::ByRefMut<crate::Unity::Hierarchy::HierarchyNodeType>;
+            static fn get_Null() -> crate::Unity::Hierarchy::HierarchyNodeType as __il::ByRefMut<crate::Unity::Hierarchy::HierarchyNodeType>;
             static fn op_Equality(lhs: __il::ByRef<crate::Unity::Hierarchy::HierarchyNodeType>, rhs: __il::ByRef<crate::Unity::Hierarchy::HierarchyNodeType>) -> bool;
         }
     }

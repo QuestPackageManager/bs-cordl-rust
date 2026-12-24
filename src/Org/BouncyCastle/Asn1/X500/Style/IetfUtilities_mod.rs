@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Asn1+X500+Style+IetfUtilities")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Asn1.X500.Style", "IetfUtilities", feature = "Org+BouncyCastle+Asn1+X500+Style+IetfUtilities")]
-    class IetfUtilities: __il::Il2CppObject {
+    class IetfUtilities: __il::Il2CppObject, contract = IetfUtilities_Methods {
         methods {
             static fn AtvAreEqual(atv1: __il::Gc<crate::Org::BouncyCastle::Asn1::X500::AttributeTypeAndValue>, atv2: __il::Gc<crate::Org::BouncyCastle::Asn1::X500::AttributeTypeAndValue>) -> bool;
             static fn CanonicalString(value: __il::Gc<crate::Org::BouncyCastle::Asn1::Asn1Encodable>) -> __il::Gc<__il::Il2CppString>;

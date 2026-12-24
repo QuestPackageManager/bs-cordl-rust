@@ -5,7 +5,7 @@ cordl_type! {
     class XmlBinaryWriter: crate::System::Xml::XmlBaseWriter {
         fields {
             pub writer: __il::Gc<crate::System::Xml::XmlBinaryNodeWriter>,
-            pub chars: __il::Gc<__il::Il2CppArray<char>>,
+            pub chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub bytes: __il::Gc<__il::Il2CppArray<u8>>,
         }
         methods {

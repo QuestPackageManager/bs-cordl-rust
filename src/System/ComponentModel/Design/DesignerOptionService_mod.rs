@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+ComponentModel+Design+DesignerOptionService")]
 cordl_type! {
     #[il2cpp("System.ComponentModel.Design", "DesignerOptionService", feature = "System+ComponentModel+Design+DesignerOptionService")]
-    class DesignerOptionService: __il::Il2CppObject {
+    class DesignerOptionService: __il::Il2CppObject, contract = DesignerOptionService_Methods {
         types {
             #[cfg(feature = "System+ComponentModel+Design+DesignerOptionService+DesignerOptionCollection")]
             pub DesignerOptionCollection = crate::System::ComponentModel::Design::DesignerOptionService_DesignerOptionCollection;

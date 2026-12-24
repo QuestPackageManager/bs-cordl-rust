@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+Controller")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "Controller", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+Controller")]
-    class Controller: crate::UnityEngine::MonoBehaviour {
+    class Controller: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _visibility: bool,
             pub _refreshLayoutRequested: bool,

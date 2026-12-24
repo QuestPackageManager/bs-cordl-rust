@@ -31,6 +31,7 @@ cordl_type! {
             virtual(99) fn WriteValue_Decimal0(value: crate::System::Decimal) = "WriteValue";
             virtual(102) fn WriteValue_Guid17(value: crate::System::Guid) = "WriteValue";
             virtual(121) fn WriteValue_Il2CppArray8(value: __il::Gc<__il::Il2CppArray<u8>>) = "WriteValue";
+            virtual(96) fn WriteValue_Il2CppChar6(value: __il::Il2CppChar) = "WriteValue";
             virtual(123) fn WriteValue_Il2CppObject23(value: __il::Gc<__il::Il2CppObject>) = "WriteValue";
             virtual(86) fn WriteValue_Il2CppString28(value: __il::Gc<__il::Il2CppString>) = "WriteValue";
             virtual(116) fn WriteValue_Nullable_1_1(value: crate::System::Nullable_1<crate::System::Decimal>) = "WriteValue";
@@ -49,11 +50,10 @@ cordl_type! {
             virtual(107) fn WriteValue_Nullable_1_34(value: crate::System::Nullable_1<u64>) = "WriteValue";
             virtual(112) fn WriteValue_Nullable_1_37(value: crate::System::Nullable_1<u16>) = "WriteValue";
             virtual(114) fn WriteValue_Nullable_1_5(value: crate::System::Nullable_1<u8>) = "WriteValue";
-            virtual(113) fn WriteValue_Nullable_1_7(value: crate::System::Nullable_1<char>) = "WriteValue";
+            virtual(113) fn WriteValue_Nullable_1_7(value: crate::System::Nullable_1<__il::Il2CppChar>) = "WriteValue";
             virtual(103) fn WriteValue_TimeSpan29(value: crate::System::TimeSpan) = "WriteValue";
             virtual(122) fn WriteValue_Uri35(value: __il::Gc<crate::System::Uri>) = "WriteValue";
             virtual(93) fn WriteValue__cordl_bool2(value: bool) = "WriteValue";
-            virtual(96) fn WriteValue__cordl_char6(value: char) = "WriteValue";
             virtual(91) fn WriteValue_f32_15(value: f32) = "WriteValue";
             virtual(92) fn WriteValue_f64_13(value: f64) = "WriteValue";
             virtual(94) fn WriteValue_i16_26(value: i16) = "WriteValue";

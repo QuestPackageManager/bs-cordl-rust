@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+FullScreenPassRendererFeature")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "FullScreenPassRendererFeature", feature = "UnityEngine+Rendering+Universal+FullScreenPassRendererFeature")]
-    class FullScreenPassRendererFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, fields_at = 0x1c {
+    class FullScreenPassRendererFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, fields_at = 0x1c, marker = UnityObject {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
         }

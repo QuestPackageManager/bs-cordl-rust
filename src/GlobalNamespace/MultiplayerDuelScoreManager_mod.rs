@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerDuelScoreManager")]
 cordl_type! {
     #[il2cpp("", "MultiplayerDuelScoreManager", feature = "MultiplayerDuelScoreManager")]
-    class MultiplayerDuelScoreManager: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerDuelScoreManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _scoreItem: __il::Gc<crate::GlobalNamespace::MultiplayerScoreItem>,
             pub _delayBetweenScoreUpdates: f32,

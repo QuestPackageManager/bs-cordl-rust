@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsLowLevelSettings2D")]
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsLowLevelSettings2D", feature = "UnityEngine+LowLevelPhysics2D+PhysicsLowLevelSettings2D")]
-    class PhysicsLowLevelSettings2D: crate::UnityEngine::ScriptableObject {
+    class PhysicsLowLevelSettings2D: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub m_PhysicsLayerNames: __il::Gc<crate::UnityEngine::LowLevelPhysics2D::PhysicsLayers_LayerNames>,
             pub m_UseFullLayers: bool,

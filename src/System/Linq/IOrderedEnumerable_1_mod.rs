@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+IOrderedEnumerable_1")]
 cordl_type! {
     #[il2cpp("System.Linq", "IOrderedEnumerable`1", feature = "System+Linq+IOrderedEnumerable_1")]
-    interface IOrderedEnumerable_1<TElement> {
+    interface IOrderedEnumerable_1<TElement>, contract = IOrderedEnumerable_1_Methods {
         implements {
             crate::System::Collections::Generic::IEnumerable_1<TElement>,
             crate::System::Collections::IEnumerable,

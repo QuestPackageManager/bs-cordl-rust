@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatAvatarEditorFlowCoordinator")]
 cordl_type! {
     #[il2cpp("", "BeatAvatarEditorFlowCoordinator", feature = "BeatAvatarEditorFlowCoordinator")]
-    class BeatAvatarEditorFlowCoordinator: crate::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator {
+    class BeatAvatarEditorFlowCoordinator: crate::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator, marker = UnityObject {
         fields {
             pub _avatarTweenController: __il::Gc<crate::BeatSaber::BeatAvatarAdapter::AvatarEditor::AvatarTweenController>,
             pub _avatarContainerGameObject: __il::Gc<crate::UnityEngine::GameObject>,

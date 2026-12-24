@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ShadowsMidtonesHighlights")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ShadowsMidtonesHighlights", feature = "UnityEngine+Rendering+Universal+ShadowsMidtonesHighlights")]
-    class ShadowsMidtonesHighlights: crate::UnityEngine::Rendering::VolumeComponent {
+    class ShadowsMidtonesHighlights: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

@@ -25,7 +25,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_BGNet+Logging+Debug+ILogger")]
 cordl_type! {
     #[il2cpp("BGNet.Logging", "Debug/ILogger", feature = "BGNet+Logging+Debug+ILogger")]
-    interface Debug_ILogger {
+    interface Debug_ILogger, contract = Debug_ILogger_Methods {
         methods {
             virtual(1) fn LogError(message: __il::Gc<__il::Il2CppString>);
             virtual(2) fn LogException(exception: __il::Gc<crate::System::Exception>, message: __il::Gc<__il::Il2CppString>);

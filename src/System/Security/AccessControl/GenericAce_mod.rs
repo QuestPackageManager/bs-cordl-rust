@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+AccessControl+GenericAce")]
 cordl_type! {
     #[il2cpp("System.Security.AccessControl", "GenericAce", feature = "System+Security+AccessControl+GenericAce")]
-    class GenericAce: __il::Il2CppObject {
+    class GenericAce: __il::Il2CppObject, contract = GenericAce_Methods {
         fields {
             pub ace_flags: crate::System::Security::AccessControl::AceFlags,
             pub ace_type: crate::System::Security::AccessControl::AceType,
@@ -10,7 +10,7 @@ cordl_type! {
         methods {
             static fn CreateFromBinaryForm(binaryForm: __il::Gc<__il::Il2CppArray<u8>>, offset: i32) -> __il::Gc<crate::System::Security::AccessControl::GenericAce>;
             inst fn Equals(o: __il::Gc<__il::Il2CppObject>) -> bool;
-            virtual(5) fn GetBinaryForm(binaryForm: __il::Gc<__il::Il2CppArray<u8>>, offset: i32);
+            abstract(5) fn GetBinaryForm(binaryForm: __il::Gc<__il::Il2CppArray<u8>>, offset: i32);
             inst fn GetHashCode() -> i32;
             static fn IsObjectType(_cordl_type: crate::System::Security::AccessControl::AceType) -> bool;
             ctor fn New_AceType_AceFlags0(_cordl_type: crate::System::Security::AccessControl::AceType, flags: crate::System::Security::AccessControl::AceFlags);
@@ -24,7 +24,7 @@ cordl_type! {
             inst fn get_AceFlags() -> crate::System::Security::AccessControl::AceFlags;
             inst fn get_AceType() -> crate::System::Security::AccessControl::AceType;
             inst fn get_AuditFlags() -> crate::System::Security::AccessControl::AuditFlags;
-            virtual(4) fn get_BinaryLength() -> i32;
+            abstract(4) fn get_BinaryLength() -> i32;
             inst fn get_InheritanceFlags() -> crate::System::Security::AccessControl::InheritanceFlags;
             inst fn get_IsInherited() -> bool;
             inst fn get_PropagationFlags() -> crate::System::Security::AccessControl::PropagationFlags;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRMeshRenderer")]
 cordl_type! {
     #[il2cpp("", "OVRMeshRenderer", feature = "OVRMeshRenderer")]
-    class OVRMeshRenderer: crate::UnityEngine::MonoBehaviour {
+    class OVRMeshRenderer: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _dataProvider: __il::Gc<crate::GlobalNamespace::OVRMeshRenderer_IOVRMeshRendererDataProvider>,
             pub _ovrMesh: __il::Gc<crate::GlobalNamespace::OVRMesh>,
@@ -58,7 +58,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRMeshRenderer+IOVRMeshRendererDataProvider")]
 cordl_type! {
     #[il2cpp("", "OVRMeshRenderer/IOVRMeshRendererDataProvider", feature = "OVRMeshRenderer+IOVRMeshRendererDataProvider")]
-    interface OVRMeshRenderer_IOVRMeshRendererDataProvider {
+    interface OVRMeshRenderer_IOVRMeshRendererDataProvider, contract = OVRMeshRenderer_IOVRMeshRendererDataProvider_Methods {
         methods {
             virtual(0) fn GetMeshRendererData() -> crate::GlobalNamespace::OVRMeshRenderer_MeshRendererData;
         }

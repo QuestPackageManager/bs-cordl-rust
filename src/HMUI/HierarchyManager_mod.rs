@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+HierarchyManager")]
 cordl_type! {
     #[il2cpp("HMUI", "HierarchyManager", feature = "HMUI+HierarchyManager")]
-    class HierarchyManager: crate::UnityEngine::MonoBehaviour {
+    class HierarchyManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _screenSystem: __il::Gc<crate::HMUI::ScreenSystem>,
             pub _gameScenesManager: __il::Gc<crate::GlobalNamespace::GameScenesManager>,

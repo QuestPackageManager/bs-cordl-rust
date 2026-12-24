@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ChangeGlobalValue")]
 cordl_type! {
     #[il2cpp("", "ChangeGlobalValue", feature = "ChangeGlobalValue")]
-    class ChangeGlobalValue: crate::UnityEngine::MonoBehaviour {
+    class ChangeGlobalValue: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _floatValues: __il::Gc<__il::Il2CppArray<crate::GlobalNamespace::ChangeGlobalValue_ShaderValue_1<f32>>>,
             pub _colorValues: __il::Gc<__il::Il2CppArray<crate::GlobalNamespace::ChangeGlobalValue_ShaderValue_1<crate::UnityEngine::Color>>>,

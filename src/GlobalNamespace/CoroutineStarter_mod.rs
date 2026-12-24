@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CoroutineStarter")]
 cordl_type! {
     #[il2cpp("", "CoroutineStarter", feature = "CoroutineStarter")]
-    class CoroutineStarter: crate::UnityEngine::MonoBehaviour {
+    class CoroutineStarter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::ICoroutineStarter,
         }

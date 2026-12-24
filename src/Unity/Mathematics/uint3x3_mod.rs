@@ -29,7 +29,7 @@ cordl_type! {
             inst fn _ctor_u32_2(v: u32) = ".ctor";
             inst fn _ctor_u32_u32_u32_u32_u32_u32_u32_u32_u32_1(m00: u32, m01: u32, m02: u32, m10: u32, m11: u32, m12: u32, m20: u32, m21: u32, m22: u32) = ".ctor";
             inst fn _ctor_uint3_uint3_uint3_0(c0: crate::Unity::Mathematics::uint3, c1: crate::Unity::Mathematics::uint3, c2: crate::Unity::Mathematics::uint3) = ".ctor";
-            inst fn get_Item(index: i32) -> __il::ByRefMut<crate::Unity::Mathematics::uint3>;
+            inst fn get_Item(index: i32) -> crate::Unity::Mathematics::uint3 as __il::ByRefMut<crate::Unity::Mathematics::uint3>;
             static fn op_Addition_u32_uint3x3_2(lhs: u32, rhs: crate::Unity::Mathematics::uint3x3) -> crate::Unity::Mathematics::uint3x3 = "op_Addition";
             static fn op_Addition_uint3x3_u32_1(lhs: crate::Unity::Mathematics::uint3x3, rhs: u32) -> crate::Unity::Mathematics::uint3x3 = "op_Addition";
             static fn op_Addition_uint3x3_uint3x3_0(lhs: crate::Unity::Mathematics::uint3x3, rhs: crate::Unity::Mathematics::uint3x3) -> crate::Unity::Mathematics::uint3x3 = "op_Addition";

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+ButtonSpriteSwapCapsLockState")]
 cordl_type! {
     #[il2cpp("HMUI", "ButtonSpriteSwapCapsLockState", feature = "HMUI+ButtonSpriteSwapCapsLockState")]
-    class ButtonSpriteSwapCapsLockState: crate::UnityEngine::MonoBehaviour {
+    class ButtonSpriteSwapCapsLockState: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _lowercaseSprite: __il::Gc<crate::UnityEngine::Sprite>,
             pub _uppercaseOnceSprite: __il::Gc<crate::UnityEngine::Sprite>,

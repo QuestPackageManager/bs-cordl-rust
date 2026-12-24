@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DynamicString")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DynamicString", feature = "UnityEngine+Rendering+DynamicString")]
-    class DynamicString: crate::UnityEngine::Rendering::DynamicArray_1<char> {
+    class DynamicString: crate::UnityEngine::Rendering::DynamicArray_1<__il::Il2CppChar> {
         methods {
             inst fn Append_DynamicString1(s: __il::Gc<crate::UnityEngine::Rendering::DynamicString>) = "Append";
             inst fn Append_Il2CppString0(s: __il::Gc<__il::Il2CppString>) = "Append";

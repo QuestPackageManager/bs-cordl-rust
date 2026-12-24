@@ -8,7 +8,7 @@ cordl_type! {
     #[il2cpp("", "ColorStateTransition`1", feature = "ColorStateTransition_1")]
     class ColorStateTransition_1<T>: crate::GlobalNamespace::BaseStateTransition_1<T>, parent_fields = 0x2c {
         __cordl_parent__component: T,
-    } {
+    }, contract = ColorStateTransition_1_Methods, marker = UnityObject {
         fields {
             pub _transition: __il::Gc<crate::GlobalNamespace::ColorTransitionSO>,
         }

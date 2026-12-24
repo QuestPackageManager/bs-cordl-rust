@@ -11,8 +11,8 @@ cordl_type! {
             pub TrieNode = crate::GlobalNamespace::ProfanityFilter_TrieNode;
         }
         methods {
-            static fn GetLeetEquivalent(c: char) -> char;
-            static fn GetLookalikeLetters(c: char) -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<char>>;
+            static fn GetLeetEquivalent(c: __il::Il2CppChar) -> __il::Il2CppChar;
+            static fn GetLookalikeLetters(c: __il::Il2CppChar) -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Il2CppChar>>;
             inst fn IsProfane(word: __il::Gc<__il::Il2CppString>) -> bool;
             ctor fn New(wordList: __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<__il::Il2CppString>>>);
             inst fn _ctor(wordList: __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<__il::Il2CppString>>>) = ".ctor";
@@ -24,7 +24,7 @@ cordl_type! {
     #[il2cpp("", "ProfanityFilter/TrieNode", feature = "ProfanityFilter+TrieNode")]
     class ProfanityFilter_TrieNode: __il::Il2CppObject {
         fields {
-            pub _children: __il::Gc<crate::System::Collections::Generic::Dictionary_2<char, __il::Gc<crate::GlobalNamespace::ProfanityFilter_TrieNode>>>,
+            pub _children: __il::Gc<crate::System::Collections::Generic::Dictionary_2<__il::Il2CppChar, __il::Gc<crate::GlobalNamespace::ProfanityFilter_TrieNode>>>,
             pub _shortestWord: i32,
         }
         methods {

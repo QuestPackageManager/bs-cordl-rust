@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AlphaSO")]
 cordl_type! {
     #[il2cpp("", "AlphaSO", feature = "AlphaSO")]
-    class AlphaSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class AlphaSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub alphaValue: f32,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+TitleViewController")]
 cordl_type! {
     #[il2cpp("HMUI", "TitleViewController", feature = "HMUI+TitleViewController")]
-    class TitleViewController: crate::HMUI::ViewController {
+    class TitleViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _text: __il::Gc<crate::TMPro::TextMeshProUGUI>,
         }

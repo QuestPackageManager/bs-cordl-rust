@@ -9,7 +9,7 @@ cordl_type! {
     class Cvar_1<T>: crate::GlobalNamespace::ObservableVariable_1<T>, parent_fields = 0x10 {
         __cordl_parent_didChangeEvent: __il::Gc<crate::System::Action>,
         __cordl_parent__value: T,
-    } {
+    }, contract = Cvar_1_Methods {
         fields {
             pub _initialValue: T,
         }

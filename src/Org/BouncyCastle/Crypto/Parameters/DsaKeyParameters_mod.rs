@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Parameters+DsaKeyParameters")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Parameters", "DsaKeyParameters", feature = "Org+BouncyCastle+Crypto+Parameters+DsaKeyParameters")]
-    class DsaKeyParameters: crate::Org::BouncyCastle::Crypto::AsymmetricKeyParameter {
+    class DsaKeyParameters: crate::Org::BouncyCastle::Crypto::AsymmetricKeyParameter, contract = DsaKeyParameters_Methods {
         fields {
             pub parameters: __il::Gc<crate::Org::BouncyCastle::Crypto::Parameters::DsaParameters>,
         }

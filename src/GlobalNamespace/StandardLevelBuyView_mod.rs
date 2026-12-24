@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StandardLevelBuyView")]
 cordl_type! {
     #[il2cpp("", "StandardLevelBuyView", feature = "StandardLevelBuyView")]
-    class StandardLevelBuyView: crate::UnityEngine::MonoBehaviour {
+    class StandardLevelBuyView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _levelBar: __il::Gc<crate::GlobalNamespace::LevelBar>,
             pub _steamMessageGameObject: __il::Gc<crate::UnityEngine::GameObject>,

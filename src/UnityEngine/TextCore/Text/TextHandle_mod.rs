@@ -44,13 +44,13 @@ cordl_type! {
             inst fn GetLineNumber(index: i32) -> i32;
             virtual(4) fn GetPixelsPerPoint() -> f32;
             inst fn GetStartOfNextWord(currentIndex: i32) -> i32;
-            inst fn IndexOf(value: char, startIndex: i32) -> i32;
+            inst fn IndexOf(value: __il::Il2CppChar, startIndex: i32) -> i32;
             static fn InitArray<T>(array: __il::ByRefMut<__il::Gc<__il::Il2CppArray<T>>>, createInstance: __il::Gc<crate::System::Func_1<T>>);
             static fn InitThreadArrays();
             virtual(10) fn IsAdvancedTextEnabledForElement() -> bool;
             inst fn IsDirty(hashCode: i32) -> bool;
             inst fn IsMainDirectionRTL() -> bool;
-            inst fn LastIndexOf(value: char, startIndex: i32) -> i32;
+            inst fn LastIndexOf(value: __il::Il2CppChar, startIndex: i32) -> i32;
             inst fn LineDownCharacterPosition(originalLogicalPos: i32) -> i32;
             inst fn LineUpCharacterPosition(originalLogicalPos: i32) -> i32;
             ctor fn New();

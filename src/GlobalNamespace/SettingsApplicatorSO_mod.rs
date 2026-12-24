@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SettingsApplicatorSO")]
 cordl_type! {
     #[il2cpp("", "SettingsApplicatorSO", feature = "SettingsApplicatorSO")]
-    class SettingsApplicatorSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class SettingsApplicatorSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _mirrorRendererGraphicsSettingsPresets: __il::Gc<crate::GlobalNamespace::MirrorRendererGraphicsSettingsPresets>,
             pub _mainEffectGraphicsSettingsPresets: __il::Gc<crate::GlobalNamespace::MainEffectGraphicsSettingsPresetsSO>,

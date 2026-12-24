@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PresentHiddenSettingsAfterNClicks")]
 cordl_type! {
     #[il2cpp("", "PresentHiddenSettingsAfterNClicks", feature = "PresentHiddenSettingsAfterNClicks")]
-    class PresentHiddenSettingsAfterNClicks: crate::UnityEngine::MonoBehaviour {
+    class PresentHiddenSettingsAfterNClicks: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _hiddenSettingsButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _hiddenSettingsViewController: __il::Gc<crate::HMUI::ViewController>,

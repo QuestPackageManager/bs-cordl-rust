@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StandardLevelBuyInfoView")]
 cordl_type! {
     #[il2cpp("", "StandardLevelBuyInfoView", feature = "StandardLevelBuyInfoView")]
-    class StandardLevelBuyInfoView: crate::UnityEngine::MonoBehaviour {
+    class StandardLevelBuyInfoView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _text: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _buyLevelButton: __il::Gc<crate::UnityEngine::UI::Button>,

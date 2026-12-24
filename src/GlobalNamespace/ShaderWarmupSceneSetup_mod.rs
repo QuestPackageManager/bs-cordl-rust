@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ShaderWarmupSceneSetup")]
 cordl_type! {
     #[il2cpp("", "ShaderWarmupSceneSetup", feature = "ShaderWarmupSceneSetup")]
-    class ShaderWarmupSceneSetup: crate::Zenject::MonoInstaller {
+    class ShaderWarmupSceneSetup: crate::Zenject::MonoInstaller, marker = UnityObject {
         fields {
             pub _sharedWarmupColorScheme: __il::Gc<crate::GlobalNamespace::ColorSchemeSO>,
         }

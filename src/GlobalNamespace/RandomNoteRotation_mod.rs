@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RandomNoteRotation")]
 cordl_type! {
     #[il2cpp("", "RandomNoteRotation", feature = "RandomNoteRotation")]
-    class RandomNoteRotation: crate::UnityEngine::MonoBehaviour {
+    class RandomNoteRotation: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::INoteControllerDidInitEvent,
         }

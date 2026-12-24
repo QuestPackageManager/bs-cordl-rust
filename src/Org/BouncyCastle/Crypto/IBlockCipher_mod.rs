@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+IBlockCipher")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto", "IBlockCipher", feature = "Org+BouncyCastle+Crypto+IBlockCipher")]
-    interface IBlockCipher {
+    interface IBlockCipher, contract = IBlockCipher_Methods {
         methods {
             virtual(2) fn GetBlockSize() -> i32;
             virtual(1) fn Init(forEncryption: bool, parameters: __il::Gc<crate::Org::BouncyCastle::Crypto::ICipherParameters>);

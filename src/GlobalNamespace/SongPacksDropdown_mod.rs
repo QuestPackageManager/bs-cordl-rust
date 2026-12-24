@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SongPacksDropdown")]
 cordl_type! {
     #[il2cpp("", "SongPacksDropdown", feature = "SongPacksDropdown")]
-    class SongPacksDropdown: crate::UnityEngine::MonoBehaviour {
+    class SongPacksDropdown: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _simpleTextDropdown: __il::Gc<crate::HMUI::SimpleTextDropdown>,
             pub _songPackMasksModel: __il::Gc<crate::GlobalNamespace::SongPackMasksModel>,

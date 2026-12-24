@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FloatFxGroup")]
 cordl_type! {
     #[il2cpp("", "FloatFxGroup", feature = "FloatFxGroup")]
-    class FloatFxGroup: crate::GlobalNamespace::LightGroupSubsystem {
+    class FloatFxGroup: crate::GlobalNamespace::LightGroupSubsystem, marker = UnityObject {
         fields {
             pub _isTriggerOnly: bool,
             pub _targets: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::FloatFxGroupEffectTarget>>>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnvironmentLightSimpleController")]
 cordl_type! {
     #[il2cpp("", "EnvironmentLightSimpleController", feature = "EnvironmentLightSimpleController")]
-    class EnvironmentLightSimpleController: crate::UnityEngine::MonoBehaviour {
+    class EnvironmentLightSimpleController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _color: crate::UnityEngine::Color,
             pub _colorId: i32,

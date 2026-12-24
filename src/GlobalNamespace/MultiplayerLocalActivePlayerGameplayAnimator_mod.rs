@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLocalActivePlayerGameplayAnimator")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLocalActivePlayerGameplayAnimator", feature = "MultiplayerLocalActivePlayerGameplayAnimator")]
-    class MultiplayerLocalActivePlayerGameplayAnimator: crate::GlobalNamespace::MultiplayerGameplayAnimator {
+    class MultiplayerLocalActivePlayerGameplayAnimator: crate::GlobalNamespace::MultiplayerGameplayAnimator, marker = UnityObject {
         fields {
             pub _coreGameHUDController: __il::Gc<crate::GlobalNamespace::CoreGameHUDController>,
             pub _multiplayerPositionHUDController: __il::Gc<crate::GlobalNamespace::MultiplayerPositionHUDController>,

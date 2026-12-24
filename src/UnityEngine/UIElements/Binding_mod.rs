@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+Binding")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "Binding", feature = "UnityEngine+UIElements+Binding")]
-    class Binding: __il::Il2CppObject {
+    class Binding: __il::Il2CppObject, contract = Binding_Methods {
         fields {
             pub m_Dirty: bool,
             pub m_UpdateTrigger: crate::UnityEngine::UIElements::BindingUpdateTrigger,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+ISubmitHandler")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "ISubmitHandler", feature = "UnityEngine+EventSystems+ISubmitHandler")]
-    interface ISubmitHandler {
+    interface ISubmitHandler, contract = ISubmitHandler_Methods {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
         }

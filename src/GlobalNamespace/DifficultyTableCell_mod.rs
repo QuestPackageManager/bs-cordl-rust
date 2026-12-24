@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DifficultyTableCell")]
 cordl_type! {
     #[il2cpp("", "DifficultyTableCell", feature = "DifficultyTableCell")]
-    class DifficultyTableCell: crate::HMUI::TableCell {
+    class DifficultyTableCell: crate::HMUI::TableCell, marker = UnityObject {
         fields {
             pub _difficultyText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _bgImage: __il::Gc<crate::UnityEngine::UI::Image>,

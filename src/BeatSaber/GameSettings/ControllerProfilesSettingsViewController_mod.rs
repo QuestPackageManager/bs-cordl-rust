@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+GameSettings+ControllerProfilesSettingsViewController")]
 cordl_type! {
     #[il2cpp("BeatSaber.GameSettings", "ControllerProfilesSettingsViewController", feature = "BeatSaber+GameSettings+ControllerProfilesSettingsViewController")]
-    class ControllerProfilesSettingsViewController: crate::HMUI::ViewController {
+    class ControllerProfilesSettingsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _profilesDropdown: __il::Gc<crate::HMUI::SimpleTextDropdown>,
             pub _handlingToggle: __il::Gc<crate::UnityEngine::UI::Toggle>,

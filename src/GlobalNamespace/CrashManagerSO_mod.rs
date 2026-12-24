@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CrashManagerSO")]
 cordl_type! {
     #[il2cpp("", "CrashManagerSO", feature = "CrashManagerSO")]
-    class CrashManagerSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class CrashManagerSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _logString: __il::Gc<__il::Il2CppString>,
             pub _stackTrace: __il::Gc<__il::Il2CppString>,

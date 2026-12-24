@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteFloorMovement")]
 cordl_type! {
     #[il2cpp("", "NoteFloorMovement", feature = "NoteFloorMovement")]
-    class NoteFloorMovement: crate::UnityEngine::MonoBehaviour {
+    class NoteFloorMovement: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _rotatedObject: __il::Gc<crate::UnityEngine::Transform>,
             pub _playerTransforms: __il::Gc<crate::GlobalNamespace::PlayerTransforms>,

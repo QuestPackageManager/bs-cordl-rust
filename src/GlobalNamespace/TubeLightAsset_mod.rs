@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TubeLightAsset")]
 cordl_type! {
     #[il2cpp("", "TubeLightAsset", feature = "TubeLightAsset")]
-    class TubeLightAsset: crate::UnityEngine::Playables::PlayableAsset {
+    class TubeLightAsset: crate::UnityEngine::Playables::PlayableAsset, marker = UnityObject {
         implements {
             crate::UnityEngine::Timeline::ITimelineClipAsset,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ObstacleControllerBase")]
 cordl_type! {
     #[il2cpp("", "ObstacleControllerBase", feature = "ObstacleControllerBase")]
-    class ObstacleControllerBase: crate::UnityEngine::MonoBehaviour {
+    class ObstacleControllerBase: crate::UnityEngine::MonoBehaviour, contract = ObstacleControllerBase_Methods, marker = UnityObject {
         fields {
             pub _variableMovementDataProvider: __il::Gc<crate::GlobalNamespace::IVariableMovementDataProvider>,
             pub didInitEvent: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::ObstacleControllerBase>>>,

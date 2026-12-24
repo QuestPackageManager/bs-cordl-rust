@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Utilities+Platform")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Utilities", "Platform", feature = "Org+BouncyCastle+Utilities+Platform")]
-    class Platform: __il::Il2CppObject {
+    class Platform: __il::Il2CppObject, contract = Platform_Methods {
         methods {
             static fn CreateArrayList_0() -> __il::Gc<crate::System::Collections::IList> = "CreateArrayList";
             static fn CreateArrayList_ICollection2(collection: __il::Gc<crate::System::Collections::ICollection>) -> __il::Gc<crate::System::Collections::IList> = "CreateArrayList";

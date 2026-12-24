@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+TouchInputModule")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "TouchInputModule", feature = "UnityEngine+EventSystems+TouchInputModule")]
-    class TouchInputModule: crate::UnityEngine::EventSystems::PointerInputModule {
+    class TouchInputModule: crate::UnityEngine::EventSystems::PointerInputModule, marker = UnityObject {
         fields {
             pub m_LastMousePosition: crate::UnityEngine::Vector2,
             pub m_MousePosition: crate::UnityEngine::Vector2,

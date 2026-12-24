@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+TlsExtensionsUtilities")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "TlsExtensionsUtilities", feature = "Org+BouncyCastle+Crypto+Tls+TlsExtensionsUtilities")]
-    class TlsExtensionsUtilities: __il::Il2CppObject {
+    class TlsExtensionsUtilities: __il::Il2CppObject, contract = TlsExtensionsUtilities_Methods {
         methods {
             static fn AddClientCertificateTypeExtensionClient(extensions: __il::Gc<crate::System::Collections::IDictionary>, certificateTypes: __il::Gc<__il::Il2CppArray<u8>>);
             static fn AddClientCertificateTypeExtensionServer(extensions: __il::Gc<crate::System::Collections::IDictionary>, certificateType: u8);

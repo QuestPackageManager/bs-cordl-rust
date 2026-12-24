@@ -95,7 +95,7 @@ cordl_type! {
             inst fn Subtract(value: crate::System::DateTime) -> crate::System::TimeSpan;
             inst fn System_IConvertible_ToBoolean(provider: __il::Gc<crate::System::IFormatProvider>) -> bool = "System.IConvertible.ToBoolean";
             inst fn System_IConvertible_ToByte(provider: __il::Gc<crate::System::IFormatProvider>) -> u8 = "System.IConvertible.ToByte";
-            inst fn System_IConvertible_ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> char = "System.IConvertible.ToChar";
+            inst fn System_IConvertible_ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> __il::Il2CppChar = "System.IConvertible.ToChar";
             inst fn System_IConvertible_ToDateTime(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::DateTime = "System.IConvertible.ToDateTime";
             inst fn System_IConvertible_ToDecimal(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::Decimal = "System.IConvertible.ToDecimal";
             inst fn System_IConvertible_ToDouble(provider: __il::Gc<crate::System::IFormatProvider>) -> f64 = "System.IConvertible.ToDouble";
@@ -120,7 +120,7 @@ cordl_type! {
             inst fn ToString_Il2CppString_IFormatProvider3(format: __il::Gc<__il::Il2CppString>, provider: __il::Gc<crate::System::IFormatProvider>) -> __il::Gc<__il::Il2CppString> = "ToString";
             inst fn ToUniversalTime() -> crate::System::DateTime;
             static fn TryCreate(year: i32, month: i32, day: i32, hour: i32, minute: i32, second: i32, millisecond: i32, result: __il::ByRefMut<crate::System::DateTime>) -> bool;
-            inst fn TryFormat(destination: crate::System::Span_1<char>, charsWritten: __il::ByRefMut<i32>, format: crate::System::ReadOnlySpan_1<char>, provider: __il::Gc<crate::System::IFormatProvider>) -> bool;
+            inst fn TryFormat(destination: crate::System::Span_1<__il::Il2CppChar>, charsWritten: __il::ByRefMut<i32>, format: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, provider: __il::Gc<crate::System::IFormatProvider>) -> bool;
             static fn TryParse(s: __il::Gc<__il::Il2CppString>, provider: __il::Gc<crate::System::IFormatProvider>, styles: crate::System::Globalization::DateTimeStyles, result: __il::ByRefMut<crate::System::DateTime>) -> bool;
             static fn TryParseExact(s: __il::Gc<__il::Il2CppString>, format: __il::Gc<__il::Il2CppString>, provider: __il::Gc<crate::System::IFormatProvider>, style: crate::System::Globalization::DateTimeStyles, result: __il::ByRefMut<crate::System::DateTime>) -> bool;
             inst fn _ctor_SerializationInfo_StreamingContext10(info: __il::Gc<crate::System::Runtime::Serialization::SerializationInfo>, context: crate::System::Runtime::Serialization::StreamingContext) = ".ctor";

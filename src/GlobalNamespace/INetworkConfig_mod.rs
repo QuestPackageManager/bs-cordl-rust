@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_INetworkConfig")]
 cordl_type! {
     #[il2cpp("", "INetworkConfig", feature = "INetworkConfig")]
-    interface INetworkConfig {
+    interface INetworkConfig, contract = INetworkConfig_Methods {
         methods {
             virtual(15) fn get_customLocation() -> __il::Gc<__il::Il2CppString>;
             virtual(1) fn get_discoveryPort() -> i32;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+ProbeVolume")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeVolume", feature = "UnityEngine+Rendering+ProbeVolume")]
-    class ProbeVolume: crate::UnityEngine::MonoBehaviour {
+    class ProbeVolume: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub version: crate::UnityEngine::Rendering::ProbeVolume_Version,
             pub globalVolume: bool,

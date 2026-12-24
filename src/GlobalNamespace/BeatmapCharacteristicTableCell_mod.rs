@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapCharacteristicTableCell")]
 cordl_type! {
     #[il2cpp("", "BeatmapCharacteristicTableCell", feature = "BeatmapCharacteristicTableCell")]
-    class BeatmapCharacteristicTableCell: crate::HMUI::TableCell {
+    class BeatmapCharacteristicTableCell: crate::HMUI::TableCell, marker = UnityObject {
         fields {
             pub _nameText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _iconImage: __il::Gc<crate::UnityEngine::UI::Image>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+TlsUtilities")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "TlsUtilities", feature = "Org+BouncyCastle+Crypto+Tls+TlsUtilities")]
-    class TlsUtilities: __il::Il2CppObject {
+    class TlsUtilities: __il::Il2CppObject, contract = TlsUtilities_Methods {
         methods {
             static fn AddSignatureAlgorithmsExtension(extensions: __il::Gc<crate::System::Collections::IDictionary>, supportedSignatureAlgorithms: __il::Gc<crate::System::Collections::IList>);
             static fn CalculateKeyBlock(context: __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsContext>, _cordl_size: i32) -> __il::Gc<__il::Il2CppArray<u8>>;

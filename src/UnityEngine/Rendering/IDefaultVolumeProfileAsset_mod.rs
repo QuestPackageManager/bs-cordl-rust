@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+IDefaultVolumeProfileAsset")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "IDefaultVolumeProfileAsset", feature = "UnityEngine+Rendering+IDefaultVolumeProfileAsset")]
-    interface IDefaultVolumeProfileAsset {
+    interface IDefaultVolumeProfileAsset, contract = IDefaultVolumeProfileAsset_Methods {
         implements {
             crate::UnityEngine::Rendering::IRenderPipelineGraphicsSettings,
         }

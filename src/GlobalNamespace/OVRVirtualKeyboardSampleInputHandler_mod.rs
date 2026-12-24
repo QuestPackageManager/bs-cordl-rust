@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRVirtualKeyboardSampleInputHandler")]
 cordl_type! {
     #[il2cpp("", "OVRVirtualKeyboardSampleInputHandler", feature = "OVRVirtualKeyboardSampleInputHandler")]
-    class OVRVirtualKeyboardSampleInputHandler: crate::UnityEngine::MonoBehaviour {
+    class OVRVirtualKeyboardSampleInputHandler: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub OVRVirtualKeyboard: __il::Gc<crate::GlobalNamespace::OVRVirtualKeyboard>,
             pub raycaster: __il::Gc<crate::GlobalNamespace::OVRRaycaster>,

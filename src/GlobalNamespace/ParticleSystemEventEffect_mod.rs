@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ParticleSystemEventEffect")]
 cordl_type! {
     #[il2cpp("", "ParticleSystemEventEffect", feature = "ParticleSystemEventEffect")]
-    class ParticleSystemEventEffect: crate::UnityEngine::MonoBehaviour {
+    class ParticleSystemEventEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _lightColor0: __il::Gc<crate::GlobalNamespace::ColorSO>,
             pub _lightColor1: __il::Gc<crate::GlobalNamespace::ColorSO>,

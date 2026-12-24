@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelStatsView")]
 cordl_type! {
     #[il2cpp("", "LevelStatsView", feature = "LevelStatsView")]
-    class LevelStatsView: crate::UnityEngine::MonoBehaviour {
+    class LevelStatsView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _highScoreText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _maxComboText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

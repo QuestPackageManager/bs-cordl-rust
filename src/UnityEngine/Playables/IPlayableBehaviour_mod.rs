@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Playables+IPlayableBehaviour")]
 cordl_type! {
     #[il2cpp("UnityEngine.Playables", "IPlayableBehaviour", feature = "UnityEngine+Playables+IPlayableBehaviour")]
-    interface IPlayableBehaviour {
+    interface IPlayableBehaviour, contract = IPlayableBehaviour_Methods {
         methods {
             virtual(5) fn OnBehaviourPause(playable: crate::UnityEngine::Playables::Playable, info: crate::UnityEngine::Playables::FrameData);
             virtual(4) fn OnBehaviourPlay(playable: crate::UnityEngine::Playables::Playable, info: crate::UnityEngine::Playables::FrameData);

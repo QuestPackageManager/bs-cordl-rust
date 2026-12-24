@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Reflection+TypeInfo")]
 cordl_type! {
     #[il2cpp("System.Reflection", "TypeInfo", feature = "System+Reflection+TypeInfo")]
-    class TypeInfo: crate::System::Type {
+    class TypeInfo: crate::System::Type, contract = TypeInfo_Methods {
         implements {
             crate::System::Reflection::IReflectableType,
         }

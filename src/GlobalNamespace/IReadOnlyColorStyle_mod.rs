@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IReadOnlyColorStyle")]
 cordl_type! {
     #[il2cpp("", "IReadOnlyColorStyle", feature = "IReadOnlyColorStyle")]
-    interface IReadOnlyColorStyle {
+    interface IReadOnlyColorStyle, contract = IReadOnlyColorStyle_Methods {
         methods {
             virtual(1) fn get_color() -> crate::UnityEngine::Color;
             virtual(4) fn get_color0() -> crate::UnityEngine::Color;

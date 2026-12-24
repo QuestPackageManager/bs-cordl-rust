@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+Manager+SubManagerForAddon")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.Manager", "SubManagerForAddon", feature = "Meta+XR+ImmersiveDebugger+Manager+SubManagerForAddon")]
-    class SubManagerForAddon: __il::Il2CppObject {
+    class SubManagerForAddon: __il::Il2CppObject, contract = SubManagerForAddon_Methods {
         implements {
             crate::Meta::XR::ImmersiveDebugger::Manager::IDebugManager,
         }
@@ -17,10 +17,10 @@ cordl_type! {
             inst fn ProcessType(_cordl_type: __il::Gc<crate::System::Type>);
             inst fn ProcessTypeFromHierarchy(item: __il::Gc<crate::Meta::XR::ImmersiveDebugger::Hierarchy::Item>, memberInfo: __il::Gc<crate::System::Reflection::MemberInfo>);
             inst fn ProcessTypeFromInspector(_cordl_type: __il::Gc<crate::System::Type>, handle: crate::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle, memberInfo: __il::Gc<crate::System::Reflection::MemberInfo>, memberAttribute: __il::Gc<crate::Meta::XR::ImmersiveDebugger::DebugMember>);
-            virtual(10) fn RegisterSpecialisedWidget(member: __il::Gc<crate::Meta::XR::ImmersiveDebugger::UserInterface::IMember>, memberInfo: __il::Gc<crate::System::Reflection::MemberInfo>, memberAttribute: __il::Gc<crate::Meta::XR::ImmersiveDebugger::DebugMember>, handle: crate::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle) -> bool;
+            abstract(10) fn RegisterSpecialisedWidget(member: __il::Gc<crate::Meta::XR::ImmersiveDebugger::UserInterface::IMember>, memberInfo: __il::Gc<crate::System::Reflection::MemberInfo>, memberAttribute: __il::Gc<crate::Meta::XR::ImmersiveDebugger::DebugMember>, handle: crate::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle) -> bool;
             inst fn Setup(panel: __il::Gc<crate::Meta::XR::ImmersiveDebugger::UserInterface::IDebugUIPanel>, cache: __il::Gc<crate::Meta::XR::ImmersiveDebugger::Utils::InstanceCache>);
             inst fn _ctor() = ".ctor";
-            virtual(11) fn get_TelemetryAnnotation() -> __il::Gc<__il::Il2CppString>;
+            abstract(11) fn get_TelemetryAnnotation() -> __il::Gc<__il::Il2CppString>;
         }
     }
 }

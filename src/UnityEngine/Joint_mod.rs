@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Joint")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Joint", feature = "UnityEngine+Joint")]
-    class Joint: crate::UnityEngine::Component {
+    class Joint: crate::UnityEngine::Component, marker = UnityObject {
         methods {
             inst fn GetCurrentForces(linearForce: __il::ByRefMut<crate::UnityEngine::Vector3>, angularForce: __il::ByRefMut<crate::UnityEngine::Vector3>);
             static fn GetCurrentForces_Injected(_unity_self: crate::System::IntPtr, linearForce: __il::ByRefMut<crate::UnityEngine::Vector3>, angularForce: __il::ByRefMut<crate::UnityEngine::Vector3>);

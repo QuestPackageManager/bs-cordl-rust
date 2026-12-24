@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+DropdownWithTableView")]
 cordl_type! {
     #[il2cpp("HMUI", "DropdownWithTableView", feature = "HMUI+DropdownWithTableView")]
-    class DropdownWithTableView: crate::UnityEngine::MonoBehaviour {
+    class DropdownWithTableView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _button: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _tableView: __il::Gc<crate::HMUI::TableView>,

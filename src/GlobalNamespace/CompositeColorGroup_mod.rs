@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CompositeColorGroup")]
 cordl_type! {
     #[il2cpp("", "CompositeColorGroup", feature = "CompositeColorGroup")]
-    class CompositeColorGroup: crate::UnityEngine::MonoBehaviour {
+    class CompositeColorGroup: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _colorTargets: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::LightWithIdMonoBehaviour>>>,
         }

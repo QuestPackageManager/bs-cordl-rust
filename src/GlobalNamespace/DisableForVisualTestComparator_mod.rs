@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DisableForVisualTestComparator")]
 cordl_type! {
     #[il2cpp("", "DisableForVisualTestComparator", feature = "DisableForVisualTestComparator")]
-    class DisableForVisualTestComparator: crate::UnityEngine::MonoBehaviour {
+    class DisableForVisualTestComparator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _determinismConfig: __il::Gc<crate::GlobalNamespace::DeterminismConfig>,
             pub _disableEntireGameObject: bool,

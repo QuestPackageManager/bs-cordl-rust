@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomPrePassRendererFeature")]
 cordl_type! {
     #[il2cpp("", "BloomPrePassRendererFeature", feature = "BloomPrePassRendererFeature")]
-    class BloomPrePassRendererFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, fields_at = 0x1c {
+    class BloomPrePassRendererFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, fields_at = 0x1c, marker = UnityObject {
         fields {
             pub _renderPassEvent: crate::UnityEngine::Rendering::Universal::RenderPassEvent,
             pub _effectOverrideRef: __il::Gc<crate::UnityEngine::AddressableAssets::AssetReferenceT_1<__il::Gc<crate::GlobalNamespace::BloomPrePassEffectSO>>>,

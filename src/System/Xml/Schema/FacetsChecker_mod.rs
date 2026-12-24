@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Schema+FacetsChecker")]
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "FacetsChecker", feature = "System+Xml+Schema+FacetsChecker")]
-    class FacetsChecker: __il::Il2CppObject {
+    class FacetsChecker: __il::Il2CppObject, contract = FacetsChecker_Methods {
         types {
             #[cfg(feature = "System+Xml+Schema+FacetsChecker+FacetsCompiler")]
             pub FacetsCompiler = crate::System::Xml::Schema::FacetsChecker_FacetsCompiler;
@@ -84,11 +84,11 @@ cordl_type! {
     #[il2cpp("System.Xml.Schema", "FacetsChecker/FacetsCompiler/Map", feature = "System+Xml+Schema+FacetsChecker+FacetsCompiler+Map")]
     struct FacetsChecker_FacetsCompiler_Map {
         fields {
-            pub _cordl_match: u16,
+            pub _cordl_match: __il::Il2CppChar,
             pub replacement: __il::Gc<__il::Il2CppString>,
         }
         methods {
-            inst fn _ctor(m: char, r: __il::Gc<__il::Il2CppString>) = ".ctor";
+            inst fn _ctor(m: __il::Il2CppChar, r: __il::Gc<__il::Il2CppString>) = ".ctor";
         }
     }
 }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+AbstractTlsServer")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "AbstractTlsServer", feature = "Org+BouncyCastle+Crypto+Tls+AbstractTlsServer")]
-    class AbstractTlsServer: crate::Org::BouncyCastle::Crypto::Tls::AbstractTlsPeer {
+    class AbstractTlsServer: crate::Org::BouncyCastle::Crypto::Tls::AbstractTlsPeer, contract = AbstractTlsServer_Methods {
         implements {
             crate::Org::BouncyCastle::Crypto::Tls::TlsPeer,
             crate::Org::BouncyCastle::Crypto::Tls::TlsServer,
@@ -32,11 +32,11 @@ cordl_type! {
             virtual(65) fn GetCertificateRequest() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::CertificateRequest>;
             virtual(63) fn GetCertificateStatus() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::CertificateStatus>;
             virtual(22) fn GetCipher() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsCipher>;
-            virtual(47) fn GetCipherSuites() -> __il::Gc<__il::Il2CppArray<i32>>;
+            abstract(47) fn GetCipherSuites() -> __il::Gc<__il::Il2CppArray<i32>>;
             virtual(21) fn GetCompression() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsCompression>;
             inst fn GetCompressionMethods() -> __il::Gc<__il::Il2CppArray<u8>>;
-            virtual(62) fn GetCredentials() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsCredentials>;
-            virtual(64) fn GetKeyExchange() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsKeyExchange>;
+            abstract(62) fn GetCredentials() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsCredentials>;
+            abstract(64) fn GetKeyExchange() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsKeyExchange>;
             virtual(68) fn GetNewSessionTicket() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::NewSessionTicket>;
             virtual(58) fn GetSelectedCipherSuite() -> i32;
             virtual(59) fn GetSelectedCompressionMethod() -> u8;

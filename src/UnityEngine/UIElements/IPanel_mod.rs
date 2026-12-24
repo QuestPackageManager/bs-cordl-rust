@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+IPanel")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "IPanel", feature = "UnityEngine+UIElements+IPanel")]
-    interface IPanel {
+    interface IPanel, contract = IPanel_Methods {
         implements {
             crate::System::IDisposable,
         }

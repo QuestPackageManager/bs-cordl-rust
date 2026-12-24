@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionNodeGizmos")]
 cordl_type! {
     #[il2cpp("", "MissionNodeGizmos", feature = "MissionNodeGizmos")]
-    class MissionNodeGizmos: crate::UnityEngine::MonoBehaviour {
+    class MissionNodeGizmos: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _missionNode: __il::Gc<crate::GlobalNamespace::MissionNode>,
             pub _gameplayModifiersModel: __il::Gc<crate::GlobalNamespace::GameplayModifiersModelSO>,

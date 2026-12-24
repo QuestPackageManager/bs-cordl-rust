@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+ZenAutoInjecter")]
 cordl_type! {
     #[il2cpp("Zenject", "ZenAutoInjecter", feature = "Zenject+ZenAutoInjecter")]
-    class ZenAutoInjecter: crate::UnityEngine::MonoBehaviour {
+    class ZenAutoInjecter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _containerSource: crate::Zenject::ZenAutoInjecter_ContainerSources,
             pub _hasInjected: bool,

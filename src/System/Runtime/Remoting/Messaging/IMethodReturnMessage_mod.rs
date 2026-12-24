@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+Remoting+Messaging+IMethodReturnMessage")]
 cordl_type! {
     #[il2cpp("System.Runtime.Remoting.Messaging", "IMethodReturnMessage", feature = "System+Runtime+Remoting+Messaging+IMethodReturnMessage")]
-    interface IMethodReturnMessage {
+    interface IMethodReturnMessage, contract = IMethodReturnMessage_Methods {
         implements {
             crate::System::Runtime::Remoting::Messaging::IMessage,
             crate::System::Runtime::Remoting::Messaging::IMethodMessage,

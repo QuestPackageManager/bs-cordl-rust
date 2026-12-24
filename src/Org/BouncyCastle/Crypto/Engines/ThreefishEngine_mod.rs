@@ -214,14 +214,14 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Engines+ThreefishEngine+ThreefishCipher")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Engines", "ThreefishEngine/ThreefishCipher", feature = "Org+BouncyCastle+Crypto+Engines+ThreefishEngine+ThreefishCipher")]
-    class ThreefishEngine_ThreefishCipher: __il::Il2CppObject {
+    class ThreefishEngine_ThreefishCipher: __il::Il2CppObject, contract = ThreefishEngine_ThreefishCipher_Methods {
         fields {
             pub t: __il::Gc<__il::Il2CppArray<u64>>,
             pub kw: __il::Gc<__il::Il2CppArray<u64>>,
         }
         methods {
-            virtual(5) fn DecryptBlock(block: __il::Gc<__il::Il2CppArray<u64>>, outWords: __il::Gc<__il::Il2CppArray<u64>>);
-            virtual(4) fn EncryptBlock(block: __il::Gc<__il::Il2CppArray<u64>>, outWords: __il::Gc<__il::Il2CppArray<u64>>);
+            abstract(5) fn DecryptBlock(block: __il::Gc<__il::Il2CppArray<u64>>, outWords: __il::Gc<__il::Il2CppArray<u64>>);
+            abstract(4) fn EncryptBlock(block: __il::Gc<__il::Il2CppArray<u64>>, outWords: __il::Gc<__il::Il2CppArray<u64>>);
             ctor fn New(kw: __il::Gc<__il::Il2CppArray<u64>>, t: __il::Gc<__il::Il2CppArray<u64>>);
             inst fn _ctor(kw: __il::Gc<__il::Il2CppArray<u64>>, t: __il::Gc<__il::Il2CppArray<u64>>) = ".ctor";
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+DecalChunk")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "DecalChunk", feature = "UnityEngine+Rendering+Universal+DecalChunk")]
-    class DecalChunk: __il::Il2CppObject {
+    class DecalChunk: __il::Il2CppObject, contract = DecalChunk_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -17,9 +17,9 @@ cordl_type! {
             virtual(5) fn Push();
             inst fn RemoveAtSwapBack_ByRefMut_i32_i32_1<T>(array: __il::ByRefMut<crate::Unity::Collections::NativeArray_1<T>>, index: i32, count: i32) = "RemoveAtSwapBack";
             inst fn RemoveAtSwapBack_ByRefMut_i32_i32_2<T>(array: __il::ByRefMut<__il::Gc<__il::Il2CppArray<T>>>, index: i32, count: i32) = "RemoveAtSwapBack";
-            virtual(6) fn RemoveAtSwapBack_i32_0(index: i32) = "RemoveAtSwapBack";
+            abstract(6) fn RemoveAtSwapBack_i32_0(index: i32) = "RemoveAtSwapBack";
             inst fn ResizeNativeArray(array: __il::ByRefMut<crate::UnityEngine::Jobs::TransformAccessArray>, decalProjectors: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Rendering::Universal::DecalProjector>>>, capacity: i32);
-            virtual(7) fn SetCapacity(capacity: i32);
+            abstract(7) fn SetCapacity(capacity: i32);
             inst fn _ctor() = ".ctor";
             inst fn get_capacity() -> i32;
             inst fn get_count() -> i32;

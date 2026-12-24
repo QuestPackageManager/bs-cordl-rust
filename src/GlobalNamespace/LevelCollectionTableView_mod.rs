@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelCollectionTableView")]
 cordl_type! {
     #[il2cpp("", "LevelCollectionTableView", feature = "LevelCollectionTableView")]
-    class LevelCollectionTableView: crate::UnityEngine::MonoBehaviour {
+    class LevelCollectionTableView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::HMUI::TableView_IDataSource,
         }

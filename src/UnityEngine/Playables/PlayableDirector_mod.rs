@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Playables+PlayableDirector")]
 cordl_type! {
     #[il2cpp("UnityEngine.Playables", "PlayableDirector", feature = "UnityEngine+Playables+PlayableDirector")]
-    class PlayableDirector: crate::UnityEngine::Behaviour {
+    class PlayableDirector: crate::UnityEngine::Behaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::IExposedPropertyTable,
         }

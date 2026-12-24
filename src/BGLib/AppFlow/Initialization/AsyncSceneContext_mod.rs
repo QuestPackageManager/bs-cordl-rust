@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+AppFlow+Initialization+AsyncSceneContext")]
 cordl_type! {
     #[il2cpp("BGLib.AppFlow.Initialization", "AsyncSceneContext", feature = "BGLib+AppFlow+Initialization+AsyncSceneContext")]
-    class AsyncSceneContext: crate::Zenject::SceneContext, fields_at = 0xbc {
+    class AsyncSceneContext: crate::Zenject::SceneContext, fields_at = 0xbc, marker = UnityObject {
         fields {
             pub _state: crate::BGLib::AppFlow::Initialization::AsyncSceneContext_State,
             pub _registry: __il::Gc<crate::BGLib::AppFlow::Initialization::AsyncInstallerRegistry>,

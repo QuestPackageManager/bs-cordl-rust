@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SpawnRotationChevron")]
 cordl_type! {
     #[il2cpp("", "SpawnRotationChevron", feature = "SpawnRotationChevron")]
-    class SpawnRotationChevron: crate::GlobalNamespace::LightWithIdMonoBehaviour {
+    class SpawnRotationChevron: crate::GlobalNamespace::LightWithIdMonoBehaviour, marker = UnityObject {
         fields {
             pub _lights: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::TubeBloomPrePassLight>>>,
             pub _color: crate::UnityEngine::Color,

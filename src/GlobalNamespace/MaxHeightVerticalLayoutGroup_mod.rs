@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MaxHeightVerticalLayoutGroup")]
 cordl_type! {
     #[il2cpp("", "MaxHeightVerticalLayoutGroup", feature = "MaxHeightVerticalLayoutGroup")]
-    class MaxHeightVerticalLayoutGroup: crate::UnityEngine::UI::HorizontalOrVerticalLayoutGroup, fields_at = 0x6b {
+    class MaxHeightVerticalLayoutGroup: crate::UnityEngine::UI::HorizontalOrVerticalLayoutGroup, fields_at = 0x6b, marker = UnityObject {
         fields {
             pub _useMaxHeight: bool,
             pub _maxHeight: f32,

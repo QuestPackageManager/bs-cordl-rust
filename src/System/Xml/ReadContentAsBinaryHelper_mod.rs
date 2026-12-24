@@ -9,7 +9,7 @@ cordl_type! {
             pub valueOffset: i32,
             pub isEnd: bool,
             pub canReadValueChunk: bool,
-            pub valueChunk: __il::Gc<__il::Il2CppArray<char>>,
+            pub valueChunk: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub valueChunkLength: i32,
             pub decoder: __il::Gc<crate::System::Xml::IncrementalReadDecoder>,
             pub base64Decoder: __il::Gc<crate::System::Xml::Base64Decoder>,

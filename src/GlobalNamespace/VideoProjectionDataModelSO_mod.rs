@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VideoProjectionDataModelSO")]
 cordl_type! {
     #[il2cpp("", "VideoProjectionDataModelSO", feature = "VideoProjectionDataModelSO")]
-    class VideoProjectionDataModelSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class VideoProjectionDataModelSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _videoClipsWithId: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::VideoProjectionDataModelSO_VideoClipWithId>>>,
         }

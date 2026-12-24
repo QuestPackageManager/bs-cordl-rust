@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Array")]
 cordl_type! {
     #[il2cpp("System", "Array", feature = "System+Array")]
-    class Array: __il::Il2CppObject {
+    class Array: __il::Il2CppObject, contract = Array_Methods {
         implements {
             crate::System::Collections::ICollection,
             crate::System::Collections::IEnumerable,
@@ -78,7 +78,7 @@ cordl_type! {
             inst fn GetLowerBound(dimension: i32) -> i32;
             static fn GetMedian(low: i32, hi: i32) -> i32;
             inst fn GetRank() -> i32;
-            inst fn GetRawSzArrayData() -> __il::ByRefMut<u8>;
+            inst fn GetRawSzArrayData() -> u8 as __il::ByRefMut<u8>;
             inst fn GetUpperBound(dimension: i32) -> i32;
             inst fn GetValueImpl(pos: i32) -> __il::Gc<__il::Il2CppObject>;
             inst fn GetValue_Il2CppArray3(indices: __il::Gc<__il::Il2CppArray<i64>>) -> __il::Gc<__il::Il2CppObject> = "GetValue";

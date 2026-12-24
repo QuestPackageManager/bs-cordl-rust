@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+UI+DebugUIHandlerIndirectFloatField")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UI", "DebugUIHandlerIndirectFloatField", feature = "UnityEngine+Rendering+UI+DebugUIHandlerIndirectFloatField")]
-    class DebugUIHandlerIndirectFloatField: crate::UnityEngine::Rendering::UI::DebugUIHandlerWidget {
+    class DebugUIHandlerIndirectFloatField: crate::UnityEngine::Rendering::UI::DebugUIHandlerWidget, marker = UnityObject {
         fields {
             pub nameLabel: __il::Gc<crate::UnityEngine::UI::Text>,
             pub valueLabel: __il::Gc<crate::UnityEngine::UI::Text>,

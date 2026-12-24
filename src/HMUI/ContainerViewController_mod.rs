@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+ContainerViewController")]
 cordl_type! {
     #[il2cpp("HMUI", "ContainerViewController", feature = "HMUI+ContainerViewController")]
-    class ContainerViewController: crate::HMUI::ViewController {
+    class ContainerViewController: crate::HMUI::ViewController, contract = ContainerViewController_Methods, marker = UnityObject {
         fields {
             pub _controllersContainer: __il::Gc<crate::UnityEngine::RectTransform>,
             pub _viewControllers: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::HMUI::ViewController>>>,
@@ -14,7 +14,7 @@ cordl_type! {
             virtual(11) fn DeactivateGameObject();
             inst fn GetNewXPositionsForViewControllers(viewControllers: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::HMUI::ViewController>>>, exludeFromEndCount: i32) -> __il::Gc<__il::Il2CppArray<f32>>;
             inst fn IsChildInTransition() -> bool;
-            virtual(12) fn LayoutViewControllers(viewControllers: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::HMUI::ViewController>>>);
+            abstract(12) fn LayoutViewControllers(viewControllers: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::HMUI::ViewController>>>);
             ctor fn New();
             inst fn RemoveViewControllers(viewControllers: __il::Gc<__il::Il2CppArray<__il::Gc<crate::HMUI::ViewController>>>, finishedCallback: __il::Gc<crate::System::Action>, animationLayouter: __il::Gc<crate::System::Action_3<f32, __il::Gc<__il::Il2CppArray<__il::Gc<crate::HMUI::ViewController>>>, __il::Gc<crate::System::Collections::Generic::HashSet_1<__il::Gc<crate::HMUI::ViewController>>>>>, immediately: bool);
             inst fn RemoveViewControllersCoroutine(viewControllersToRemove: __il::Gc<__il::Il2CppArray<__il::Gc<crate::HMUI::ViewController>>>, finishedCallback: __il::Gc<crate::System::Action>, animationLayouter: __il::Gc<crate::System::Action_3<f32, __il::Gc<__il::Il2CppArray<__il::Gc<crate::HMUI::ViewController>>>, __il::Gc<crate::System::Collections::Generic::HashSet_1<__il::Gc<crate::HMUI::ViewController>>>>>, immediately: bool) -> __il::Gc<crate::System::Collections::IEnumerator>;

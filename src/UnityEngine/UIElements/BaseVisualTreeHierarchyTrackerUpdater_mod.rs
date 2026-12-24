@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BaseVisualTreeHierarchyTrackerUpdater")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BaseVisualTreeHierarchyTrackerUpdater", feature = "UnityEngine+UIElements+BaseVisualTreeHierarchyTrackerUpdater")]
-    class BaseVisualTreeHierarchyTrackerUpdater: crate::UnityEngine::UIElements::BaseVisualTreeUpdater {
+    class BaseVisualTreeHierarchyTrackerUpdater: crate::UnityEngine::UIElements::BaseVisualTreeUpdater, contract = BaseVisualTreeHierarchyTrackerUpdater_Methods {
         fields {
             pub m_State: crate::UnityEngine::UIElements::BaseVisualTreeHierarchyTrackerUpdater_State,
             pub m_CurrentChangeElement: __il::Gc<crate::UnityEngine::UIElements::VisualElement>,
@@ -14,7 +14,7 @@ cordl_type! {
         }
         methods {
             ctor fn New();
-            virtual(16) fn OnHierarchyChange(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, _cordl_type: crate::UnityEngine::UIElements::HierarchyChangeType);
+            abstract(16) fn OnHierarchyChange(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, _cordl_type: crate::UnityEngine::UIElements::HierarchyChangeType);
             virtual(15) fn OnVersionChanged(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>, versionChangeType: crate::UnityEngine::UIElements::VersionChangeType);
             inst fn ProcessAddOrMove(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>);
             inst fn ProcessNewChange(ve: __il::Gc<crate::UnityEngine::UIElements::VisualElement>);

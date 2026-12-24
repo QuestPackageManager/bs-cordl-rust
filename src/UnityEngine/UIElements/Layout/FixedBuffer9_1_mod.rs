@@ -15,7 +15,7 @@ cordl_type! {
             pub __8: T,
         }
         methods {
-            inst fn get_Item(index: i32) -> __il::ByRefMut<T>;
+            inst fn get_Item(index: i32) -> T as __il::ByRefMut<T>;
         }
     }
 }

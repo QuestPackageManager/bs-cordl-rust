@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionNodeConnection")]
 cordl_type! {
     #[il2cpp("", "MissionNodeConnection", feature = "MissionNodeConnection")]
-    class MissionNodeConnection: crate::UnityEngine::MonoBehaviour {
+    class MissionNodeConnection: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _separator: f32,
             pub _width: f32,

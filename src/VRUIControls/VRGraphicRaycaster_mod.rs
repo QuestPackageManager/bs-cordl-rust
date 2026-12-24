@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VRUIControls+VRGraphicRaycaster")]
 cordl_type! {
     #[il2cpp("VRUIControls", "VRGraphicRaycaster", feature = "VRUIControls+VRGraphicRaycaster")]
-    class VRGraphicRaycaster: crate::UnityEngine::EventSystems::BaseRaycaster {
+    class VRGraphicRaycaster: crate::UnityEngine::EventSystems::BaseRaycaster, marker = UnityObject {
         fields {
             pub _blockingMask: crate::UnityEngine::LayerMask,
             pub _physicsRaycaster: __il::Gc<crate::VRUIControls::PhysicsRaycasterWithCache>,

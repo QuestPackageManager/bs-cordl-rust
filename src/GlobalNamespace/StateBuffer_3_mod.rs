@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StateBuffer_3")]
 cordl_type! {
     #[il2cpp("", "StateBuffer`3", feature = "StateBuffer_3")]
-    class StateBuffer_3<TStateTable, TType, TState>: __il::Il2CppObject {
+    class StateBuffer_3<TStateTable, TType, TState>: __il::Il2CppObject, contract = StateBuffer_3_Methods {
         fields {
             pub _currentIndex: i32,
             pub _buffer: __il::Gc<__il::Il2CppArray<crate::GlobalNamespace::StateBuffer_3_TimestampedStateTable<TStateTable, TType, TState>>>,

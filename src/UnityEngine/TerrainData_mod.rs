@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+TerrainData")]
 cordl_type! {
     #[il2cpp("UnityEngine", "TerrainData", feature = "UnityEngine+TerrainData")]
-    class TerrainData: crate::UnityEngine::Object {
+    class TerrainData: crate::UnityEngine::Object, marker = UnityObject {
         types {
             #[cfg(feature = "UnityEngine+TerrainData+BoundaryValueType")]
             pub BoundaryValueType = crate::UnityEngine::TerrainData_BoundaryValueType;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CreditsSetupSO")]
 cordl_type! {
     #[il2cpp("", "CreditsSetupSO", feature = "CreditsSetupSO")]
-    class CreditsSetupSO: crate::UnityEngine::ScriptableObject {
+    class CreditsSetupSO: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub normalTextPrefab: __il::Gc<crate::UnityEngine::GameObject>,
             pub normalLocalizedTextPrefab: __il::Gc<crate::UnityEngine::GameObject>,

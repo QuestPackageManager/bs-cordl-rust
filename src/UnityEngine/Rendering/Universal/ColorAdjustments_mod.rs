@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ColorAdjustments")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ColorAdjustments", feature = "UnityEngine+Rendering+Universal+ColorAdjustments")]
-    class ColorAdjustments: crate::UnityEngine::Rendering::VolumeComponent {
+    class ColorAdjustments: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

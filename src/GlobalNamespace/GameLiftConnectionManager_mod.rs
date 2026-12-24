@@ -122,7 +122,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_GameLiftConnectionManager+GameLiftConnectionManagerParamsBase")]
 cordl_type! {
     #[il2cpp("", "GameLiftConnectionManager/GameLiftConnectionManagerParamsBase", feature = "GameLiftConnectionManager+GameLiftConnectionManagerParamsBase")]
-    class GameLiftConnectionManager_GameLiftConnectionManagerParamsBase: __il::Il2CppObject {
+    class GameLiftConnectionManager_GameLiftConnectionManagerParamsBase: __il::Il2CppObject, contract = GameLiftConnectionManager_GameLiftConnectionManagerParamsBase_Methods {
         implements {
             crate::GlobalNamespace::IConnectionInitParams_1<__il::Gc<crate::GlobalNamespace::GameLiftConnectionManager>>,
         }

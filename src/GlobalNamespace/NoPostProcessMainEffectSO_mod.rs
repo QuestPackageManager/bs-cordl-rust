@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoPostProcessMainEffectSO")]
 cordl_type! {
     #[il2cpp("", "NoPostProcessMainEffectSO", feature = "NoPostProcessMainEffectSO")]
-    class NoPostProcessMainEffectSO: crate::GlobalNamespace::MainEffectSO {
+    class NoPostProcessMainEffectSO: crate::GlobalNamespace::MainEffectSO, marker = UnityObject {
         fields {
             pub _fadeShader: __il::Gc<crate::UnityEngine::Shader>,
             pub _setAlphaShader: __il::Gc<crate::UnityEngine::Shader>,

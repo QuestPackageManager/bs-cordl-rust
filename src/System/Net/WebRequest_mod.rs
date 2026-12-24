@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Net+WebRequest")]
 cordl_type! {
     #[il2cpp("System.Net", "WebRequest", feature = "System+Net+WebRequest")]
-    class WebRequest: crate::System::MarshalByRefObject {
+    class WebRequest: crate::System::MarshalByRefObject, contract = WebRequest_Methods {
         implements {
             crate::System::Runtime::Serialization::ISerializable,
         }

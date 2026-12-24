@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+IPointerEvent")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "IPointerEvent", feature = "UnityEngine+UIElements+IPointerEvent")]
-    interface IPointerEvent {
+    interface IPointerEvent, contract = IPointerEvent_Methods {
         methods {
             virtual(24) fn get_actionKey() -> bool;
             virtual(23) fn get_altKey() -> bool;

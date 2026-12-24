@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerScoreDiffText")]
 cordl_type! {
     #[il2cpp("", "MultiplayerScoreDiffText", feature = "MultiplayerScoreDiffText")]
-    class MultiplayerScoreDiffText: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerScoreDiffText: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _activeTextColor: crate::UnityEngine::Color,
             pub _normalBackgroundColor: crate::UnityEngine::Color,

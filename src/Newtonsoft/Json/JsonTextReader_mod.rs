@@ -9,7 +9,7 @@ cordl_type! {
         fields {
             pub _safeAsync: bool,
             pub _reader: __il::Gc<crate::System::IO::TextReader>,
-            pub _chars: __il::Gc<__il::Il2CppArray<char>>,
+            pub _chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub _charsUsed: i32,
             pub _charPos: i32,
             pub _lineStartPos: i32,
@@ -17,21 +17,21 @@ cordl_type! {
             pub _isEndOfFile: bool,
             pub _stringBuffer: crate::Newtonsoft::Json::Utilities::StringBuffer,
             pub _stringReference: crate::Newtonsoft::Json::Utilities::StringReference,
-            pub _arrayPool: __il::Gc<crate::Newtonsoft::Json::IArrayPool_1<char>>,
+            pub _arrayPool: __il::Gc<crate::Newtonsoft::Json::IArrayPool_1<__il::Il2CppChar>>,
             pub _PropertyNameTable_k__BackingField: __il::Gc<crate::Newtonsoft::Json::JsonNameTable>,
         }
         consts {
             LargeBufferLength: i32 = 1073741823i32;
             MaximumJavascriptIntegerCharacterLength: i32 = 380i32;
-            UnicodeReplacementChar: char = '\u{fffd}';
+            UnicodeReplacementChar: __il::Il2CppChar = __il::Il2CppChar('\u{fffd}' as u16);
         }
         methods {
             static fn BigIntegerParse(number: __il::Gc<__il::Il2CppString>, culture: __il::Gc<crate::System::Globalization::CultureInfo>) -> __il::Gc<__il::Il2CppObject>;
-            static fn BlockCopyChars(src: __il::Gc<__il::Il2CppArray<char>>, srcOffset: i32, dst: __il::Gc<__il::Il2CppArray<char>>, dstOffset: i32, count: i32);
+            static fn BlockCopyChars(src: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, srcOffset: i32, dst: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, dstOffset: i32, count: i32);
             inst fn ClearRecentString();
             virtual(31) fn Close();
-            inst fn ConvertUnicode(enoughChars: bool) -> char;
-            inst fn CreateUnexpectedCharacterException(c: char) -> __il::Gc<crate::Newtonsoft::Json::JsonReaderException>;
+            inst fn ConvertUnicode(enoughChars: bool) -> __il::Il2CppChar;
+            inst fn CreateUnexpectedCharacterException(c: __il::Il2CppChar) -> __il::Gc<crate::Newtonsoft::Json::JsonReaderException>;
             inst fn DoReadAsBooleanAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<crate::System::Nullable_1<bool>>>;
             inst fn DoReadAsBytesAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<__il::Gc<__il::Il2CppArray<u8>>>>;
             inst fn DoReadAsDateTimeAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<crate::System::Nullable_1<crate::System::DateTime>>>;
@@ -55,7 +55,7 @@ cordl_type! {
             inst fn HandleNull();
             inst fn HandleNullAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn HasLineInfo() -> bool;
-            inst fn IsSeparator(c: char) -> bool;
+            inst fn IsSeparator(c: __il::Il2CppChar) -> bool;
             inst fn MatchAndSetAsync(value: __il::Gc<__il::Il2CppString>, newToken: crate::Newtonsoft::Json::JsonToken, tokenValue: __il::Gc<__il::Il2CppObject>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn MatchValueAsync(value: __il::Gc<__il::Il2CppString>, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<bool>>;
             inst fn MatchValueWithTrailingSeparator(value: __il::Gc<__il::Il2CppString>) -> bool;
@@ -89,16 +89,16 @@ cordl_type! {
             inst fn ParsePostValueAsync(ignoreComments: bool, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<bool>>;
             inst fn ParseProperty() -> bool;
             inst fn ParsePropertyAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<bool>>;
-            inst fn ParseReadNumber(readType: crate::Newtonsoft::Json::ReadType, firstChar: char, initialPosition: i32);
-            inst fn ParseReadString(quote: char, readType: crate::Newtonsoft::Json::ReadType);
-            inst fn ParseString(quote: char, readType: crate::Newtonsoft::Json::ReadType);
-            inst fn ParseStringAsync(quote: char, readType: crate::Newtonsoft::Json::ReadType, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
+            inst fn ParseReadNumber(readType: crate::Newtonsoft::Json::ReadType, firstChar: __il::Il2CppChar, initialPosition: i32);
+            inst fn ParseReadString(quote: __il::Il2CppChar, readType: crate::Newtonsoft::Json::ReadType);
+            inst fn ParseString(quote: __il::Il2CppChar, readType: crate::Newtonsoft::Json::ReadType);
+            inst fn ParseStringAsync(quote: __il::Il2CppChar, readType: crate::Newtonsoft::Json::ReadType, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn ParseTrue();
             inst fn ParseTrueAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn ParseUndefined();
             inst fn ParseUndefinedAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
-            inst fn ParseUnicode() -> char;
-            inst fn ParseUnicodeAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<char>>;
+            inst fn ParseUnicode() -> __il::Il2CppChar;
+            inst fn ParseUnicodeAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<__il::Il2CppChar>>;
             inst fn ParseUnquotedProperty();
             inst fn ParseUnquotedPropertyAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn ParseValue() -> bool;
@@ -139,27 +139,27 @@ cordl_type! {
             inst fn ReadIntoWrappedTypeObjectAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn ReadNullChar() -> bool;
             inst fn ReadNullCharAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<bool>>;
-            inst fn ReadNumberCharIntoBuffer(currentChar: char, charPos: i32) -> bool;
+            inst fn ReadNumberCharIntoBuffer(currentChar: __il::Il2CppChar, charPos: i32) -> bool;
             inst fn ReadNumberIntoBuffer();
             inst fn ReadNumberIntoBufferAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn ReadNumberValue(readType: crate::Newtonsoft::Json::ReadType) -> __il::Gc<__il::Il2CppObject>;
             inst fn ReadNumberValueAsync(readType: crate::Newtonsoft::Json::ReadType, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<__il::Gc<__il::Il2CppObject>>>;
-            inst fn ReadStringIntoBuffer(quote: char);
-            inst fn ReadStringIntoBufferAsync(quote: char, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
+            inst fn ReadStringIntoBuffer(quote: __il::Il2CppChar);
+            inst fn ReadStringIntoBufferAsync(quote: __il::Il2CppChar, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn ReadStringValue(readType: crate::Newtonsoft::Json::ReadType) -> __il::Gc<__il::Il2CppObject>;
             inst fn ReadStringValueAsync(readType: crate::Newtonsoft::Json::ReadType, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<__il::Gc<__il::Il2CppObject>>>;
-            inst fn ReadUnquotedPropertyReportIfDone(currentChar: char, initialPosition: i32) -> bool;
+            inst fn ReadUnquotedPropertyReportIfDone(currentChar: __il::Il2CppChar, initialPosition: i32) -> bool;
             inst fn SetNewLine(hasNextChar: bool);
             inst fn ShiftBufferIfNeeded();
             inst fn ThrowReaderError(message: __il::Gc<__il::Il2CppString>, ex: __il::Gc<crate::System::Exception>) -> __il::Gc<crate::Newtonsoft::Json::JsonReaderException>;
-            inst fn ValidIdentifierChar(value: char) -> bool;
-            inst fn WriteCharToBuffer(writeChar: char, lastWritePosition: i32, writeToPosition: i32);
+            inst fn ValidIdentifierChar(value: __il::Il2CppChar) -> bool;
+            inst fn WriteCharToBuffer(writeChar: __il::Il2CppChar, lastWritePosition: i32, writeToPosition: i32);
             inst fn _ctor(reader: __il::Gc<crate::System::IO::TextReader>) = ".ctor";
-            inst fn get_ArrayPool() -> __il::Gc<crate::Newtonsoft::Json::IArrayPool_1<char>>;
+            inst fn get_ArrayPool() -> __il::Gc<crate::Newtonsoft::Json::IArrayPool_1<__il::Il2CppChar>>;
             inst fn get_LineNumber() -> i32;
             inst fn get_LinePosition() -> i32;
             inst fn get_PropertyNameTable() -> __il::Gc<crate::Newtonsoft::Json::JsonNameTable>;
-            inst fn set_ArrayPool(value: __il::Gc<crate::Newtonsoft::Json::IArrayPool_1<char>>);
+            inst fn set_ArrayPool(value: __il::Gc<crate::Newtonsoft::Json::IArrayPool_1<__il::Il2CppChar>>);
             inst fn set_PropertyNameTable(value: __il::Gc<crate::Newtonsoft::Json::JsonNameTable>);
         }
     }

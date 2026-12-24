@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+OVRInputModule")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "OVRInputModule", feature = "UnityEngine+EventSystems+OVRInputModule")]
-    class OVRInputModule: crate::UnityEngine::EventSystems::PointerInputModule {
+    class OVRInputModule: crate::UnityEngine::EventSystems::PointerInputModule, marker = UnityObject {
         fields {
             pub rayTransform: __il::Gc<crate::UnityEngine::Transform>,
             pub m_Cursor: __il::Gc<crate::GlobalNamespace::OVRCursor>,
@@ -102,7 +102,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+OVRInputModule+InputSource")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "OVRInputModule/InputSource", feature = "UnityEngine+EventSystems+OVRInputModule+InputSource")]
-    interface OVRInputModule_InputSource {
+    interface OVRInputModule_InputSource, contract = OVRInputModule_InputSource_Methods {
         methods {
             virtual(6) fn GetHand() -> crate::GlobalNamespace::OVRPlugin_Hand;
             virtual(2) fn GetPointerRayTransform() -> __il::Gc<crate::UnityEngine::Transform>;

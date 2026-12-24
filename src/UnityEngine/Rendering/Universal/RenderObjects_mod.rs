@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+RenderObjects")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "RenderObjects", feature = "UnityEngine+Rendering+Universal+RenderObjects")]
-    class RenderObjects: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature {
+    class RenderObjects: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, marker = UnityObject {
         fields {
             pub settings: __il::Gc<crate::UnityEngine::Rendering::Universal::RenderObjects_RenderObjectsSettings>,
             pub renderObjectsPass: __il::Gc<crate::UnityEngine::Rendering::Universal::RenderObjectsPass>,

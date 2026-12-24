@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+CharacterController")]
 cordl_type! {
     #[il2cpp("UnityEngine", "CharacterController", feature = "UnityEngine+CharacterController")]
-    class CharacterController: crate::UnityEngine::Collider {
+    class CharacterController: crate::UnityEngine::Collider, marker = UnityObject {
         methods {
             inst fn Move(motion: crate::UnityEngine::Vector3) -> crate::UnityEngine::CollisionFlags;
             static fn Move_Injected(_unity_self: crate::System::IntPtr, motion: __il::ByRef<crate::UnityEngine::Vector3>) -> crate::UnityEngine::CollisionFlags;

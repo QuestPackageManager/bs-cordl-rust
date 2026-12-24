@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BaseVerticalCollectionView")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BaseVerticalCollectionView", feature = "UnityEngine+UIElements+BaseVerticalCollectionView")]
-    class BaseVerticalCollectionView: crate::UnityEngine::UIElements::BindableElement {
+    class BaseVerticalCollectionView: crate::UnityEngine::UIElements::BindableElement, contract = BaseVerticalCollectionView_Methods {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
         }
@@ -62,9 +62,9 @@ cordl_type! {
             inst fn Apply__cordl_bool__cordl_bool0(op: crate::UnityEngine::UIElements::KeyboardNavigationOperation, shiftKey: bool, altKey: bool) -> bool = "Apply";
             inst fn ClearSelection();
             inst fn ClearSelectionWithoutValidation();
-            virtual(149) fn CreateDragAndDropController() -> __il::Gc<crate::UnityEngine::UIElements::ICollectionDragAndDropController>;
+            abstract(149) fn CreateDragAndDropController() -> __il::Gc<crate::UnityEngine::UIElements::ICollectionDragAndDropController>;
             virtual(148) fn CreateDragger() -> __il::Gc<crate::UnityEngine::UIElements::ListViewDragger>;
-            virtual(146) fn CreateViewController() -> __il::Gc<crate::UnityEngine::UIElements::CollectionViewController>;
+            abstract(146) fn CreateViewController() -> __il::Gc<crate::UnityEngine::UIElements::CollectionViewController>;
             virtual(145) fn CreateVirtualizationController_0() = "CreateVirtualizationController";
             inst fn CreateVirtualizationController_1<T>() = "CreateVirtualizationController";
             inst fn DoRangeSelection(rangeSelectionFinalIndex: i32);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+Toggle")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Toggle", feature = "UnityEngine+UI+Toggle")]
-    class Toggle: crate::UnityEngine::UI::Selectable {
+    class Toggle: crate::UnityEngine::UI::Selectable, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerClickHandler,

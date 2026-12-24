@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TimelineArrayReference")]
 cordl_type! {
     #[il2cpp("", "TimelineArrayReference", feature = "TimelineArrayReference")]
-    class TimelineArrayReference: crate::UnityEngine::MonoBehaviour {
+    class TimelineArrayReference: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub arrayType: crate::GlobalNamespace::TimelineArrayReference_ArrayTypes,
             pub _tubeLightArray: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::TubeBloomPrePassLight>>>,

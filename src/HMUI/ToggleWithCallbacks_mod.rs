@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+ToggleWithCallbacks")]
 cordl_type! {
     #[il2cpp("HMUI", "ToggleWithCallbacks", feature = "HMUI+ToggleWithCallbacks")]
-    class ToggleWithCallbacks: crate::UnityEngine::UI::Toggle {
+    class ToggleWithCallbacks: crate::UnityEngine::UI::Toggle, marker = UnityObject {
         fields {
             pub stateDidChangeEvent: __il::Gc<crate::System::Action_1<crate::HMUI::ToggleWithCallbacks_SelectionState>>,
         }

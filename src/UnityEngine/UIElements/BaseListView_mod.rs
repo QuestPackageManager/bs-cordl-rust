@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BaseListView")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BaseListView", feature = "UnityEngine+UIElements+BaseListView")]
-    class BaseListView: crate::UnityEngine::UIElements::BaseVerticalCollectionView, fields_at = 0x3c4 {
+    class BaseListView: crate::UnityEngine::UIElements::BaseVerticalCollectionView, fields_at = 0x3c4, contract = BaseListView_Methods {
         fields {
             pub m_ShowBoundCollectionSize: bool,
             pub m_ShowFoldoutHeader: bool,

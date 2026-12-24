@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Material")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Material", feature = "UnityEngine+Material")]
-    class Material: crate::UnityEngine::Object {
+    class Material: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             inst fn ComputeCRC() -> i32;
             static fn ComputeCRC_Injected(_unity_self: crate::System::IntPtr) -> i32;

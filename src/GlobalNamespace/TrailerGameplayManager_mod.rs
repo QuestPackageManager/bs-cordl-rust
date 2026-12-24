@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TrailerGameplayManager")]
 cordl_type! {
     #[il2cpp("", "TrailerGameplayManager", feature = "TrailerGameplayManager")]
-    class TrailerGameplayManager: crate::UnityEngine::MonoBehaviour {
+    class TrailerGameplayManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _disableMainCamera: bool,
             pub _gameScenesManager: __il::Gc<crate::GlobalNamespace::GameScenesManager>,

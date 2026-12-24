@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FormattedIntListSettingsController")]
 cordl_type! {
     #[il2cpp("", "FormattedIntListSettingsController", feature = "FormattedIntListSettingsController")]
-    class FormattedIntListSettingsController: crate::GlobalNamespace::ListSettingsController {
+    class FormattedIntListSettingsController: crate::GlobalNamespace::ListSettingsController, marker = UnityObject {
         fields {
             pub _minValue: i32,
             pub _maxValue: i32,

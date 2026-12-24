@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightmappingGameplayManager")]
 cordl_type! {
     #[il2cpp("", "LightmappingGameplayManager", feature = "LightmappingGameplayManager")]
-    class LightmappingGameplayManager: crate::UnityEngine::MonoBehaviour {
+    class LightmappingGameplayManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _beatmapCallbacksController: __il::Gc<crate::GlobalNamespace::BeatmapCallbacksController>,
         }

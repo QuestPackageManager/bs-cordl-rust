@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SliderIntensityEffect")]
 cordl_type! {
     #[il2cpp("", "SliderIntensityEffect", feature = "SliderIntensityEffect")]
-    class SliderIntensityEffect: crate::UnityEngine::MonoBehaviour {
+    class SliderIntensityEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _longSliderHeadIntensity: f32,
             pub _shortSliderHeadIntensity: f32,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IGameNoteMirrorable")]
 cordl_type! {
     #[il2cpp("", "IGameNoteMirrorable", feature = "IGameNoteMirrorable")]
-    interface IGameNoteMirrorable {
+    interface IGameNoteMirrorable, contract = IGameNoteMirrorable_Methods {
         implements {
             crate::GlobalNamespace::INoteMirrorable,
         }

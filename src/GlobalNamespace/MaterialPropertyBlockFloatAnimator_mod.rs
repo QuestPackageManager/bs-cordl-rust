@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MaterialPropertyBlockFloatAnimator")]
 cordl_type! {
     #[il2cpp("", "MaterialPropertyBlockFloatAnimator", feature = "MaterialPropertyBlockFloatAnimator")]
-    class MaterialPropertyBlockFloatAnimator: crate::GlobalNamespace::MaterialPropertyBlockAnimator {
+    class MaterialPropertyBlockFloatAnimator: crate::GlobalNamespace::MaterialPropertyBlockAnimator, marker = UnityObject {
         fields {
             pub _value: f32,
         }

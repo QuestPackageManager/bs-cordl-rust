@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+ILayoutElement")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "ILayoutElement", feature = "UnityEngine+UI+ILayoutElement")]
-    interface ILayoutElement {
+    interface ILayoutElement, contract = ILayoutElement_Methods {
         methods {
             virtual(0) fn CalculateLayoutInputHorizontal();
             virtual(1) fn CalculateLayoutInputVertical();

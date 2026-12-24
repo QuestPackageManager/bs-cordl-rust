@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+XRSystemData")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "XRSystemData", feature = "UnityEngine+Rendering+Universal+XRSystemData")]
-    class XRSystemData: crate::UnityEngine::ScriptableObject {
+    class XRSystemData: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub shaders: __il::Gc<crate::UnityEngine::Rendering::Universal::XRSystemData_ShaderResources>,
         }

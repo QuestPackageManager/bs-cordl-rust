@@ -16,8 +16,8 @@ cordl_type! {
         methods {
             static fn CountRunes(utf8Buffer: __il::Gc<__il::Il2CppObject>, utf8Length: i32, maxRunes: i32) -> i32;
             static fn FindUtf8CharStartInReverse(ptr: __il::Gc<__il::Il2CppObject>, index: __il::ByRefMut<i32>) -> i32;
-            static fn IsLeadingSurrogate(c: char) -> bool;
-            static fn IsTrailingSurrogate(c: char) -> bool;
+            static fn IsLeadingSurrogate(c: __il::Il2CppChar) -> bool;
+            static fn IsTrailingSurrogate(c: __il::Il2CppChar) -> bool;
             static fn IsValidCodePoint(codepoint: i32) -> bool;
             static fn NotTrailer(b: u8) -> bool;
             static fn UcsToUcs(rune: __il::ByRefMut<crate::Unity::Collections::Unicode_Rune>, buffer: __il::Gc<__il::Il2CppObject>, index: __il::ByRefMut<i32>, capacity: i32) -> crate::Unity::Collections::ConversionError;
@@ -54,7 +54,7 @@ cordl_type! {
             inst fn ToUpperAscii() -> crate::Unity::Collections::Unicode_Rune;
             inst fn _ctor(codepoint: i32) = ".ctor";
             static fn op_Equality(lhs: crate::Unity::Collections::Unicode_Rune, rhs: crate::Unity::Collections::Unicode_Rune) -> bool;
-            static fn op_Implicit(codepoint: char) -> crate::Unity::Collections::Unicode_Rune;
+            static fn op_Implicit(codepoint: __il::Il2CppChar) -> crate::Unity::Collections::Unicode_Rune;
             static fn op_Inequality(lhs: crate::Unity::Collections::Unicode_Rune, rhs: crate::Unity::Collections::Unicode_Rune) -> bool;
         }
     }

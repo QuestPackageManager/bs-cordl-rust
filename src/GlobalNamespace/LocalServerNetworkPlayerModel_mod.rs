@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LocalServerNetworkPlayerModel")]
 cordl_type! {
     #[il2cpp("", "LocalServerNetworkPlayerModel", feature = "LocalServerNetworkPlayerModel")]
-    class LocalServerNetworkPlayerModel: crate::GlobalNamespace::NetworkPlayerModel_1<__il::Gc<crate::GlobalNamespace::LocalServerConnectionManager>> {
+    class LocalServerNetworkPlayerModel: crate::GlobalNamespace::NetworkPlayerModel_1<__il::Gc<crate::GlobalNamespace::LocalServerConnectionManager>>, marker = UnityObject {
         fields {
             pub _cachedConnectToServerParams: __il::Gc<crate::GlobalNamespace::LocalServerConnectionManager_LocalServerConnectionManagerConnectToServerParams>,
             pub _cachedStartClientParams: __il::Gc<crate::GlobalNamespace::LocalServerConnectionManager_LocalServerConnectionManagerStartClientParams>,

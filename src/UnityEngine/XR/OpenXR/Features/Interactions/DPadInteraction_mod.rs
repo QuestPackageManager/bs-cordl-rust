@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+Interactions+DPadInteraction")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Interactions", "DPadInteraction", feature = "UnityEngine+XR+OpenXR+Features+Interactions+DPadInteraction")]
-    class DPadInteraction: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature, fields_at = 0x6c {
+    class DPadInteraction: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature, fields_at = 0x6c, marker = UnityObject {
         fields {
             pub forceThresholdLeft: f32,
             pub forceThresholdReleaseLeft: f32,

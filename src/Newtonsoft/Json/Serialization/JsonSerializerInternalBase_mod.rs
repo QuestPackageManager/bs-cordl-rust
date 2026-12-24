@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Newtonsoft+Json+Serialization+JsonSerializerInternalBase")]
 cordl_type! {
     #[il2cpp("Newtonsoft.Json.Serialization", "JsonSerializerInternalBase", feature = "Newtonsoft+Json+Serialization+JsonSerializerInternalBase")]
-    class JsonSerializerInternalBase: __il::Il2CppObject {
+    class JsonSerializerInternalBase: __il::Il2CppObject, contract = JsonSerializerInternalBase_Methods {
         fields {
             pub _currentErrorContext: __il::Gc<crate::Newtonsoft::Json::Serialization::ErrorContext>,
             pub _mappings: __il::Gc<crate::Newtonsoft::Json::Utilities::BidirectionalDictionary_2<__il::Gc<__il::Il2CppString>, __il::Gc<__il::Il2CppObject>>>,

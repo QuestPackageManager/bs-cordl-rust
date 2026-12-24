@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SpriteLightWithId")]
 cordl_type! {
     #[il2cpp("", "SpriteLightWithId", feature = "SpriteLightWithId")]
-    class SpriteLightWithId: crate::GlobalNamespace::LightWithIdMonoBehaviour {
+    class SpriteLightWithId: crate::GlobalNamespace::LightWithIdMonoBehaviour, marker = UnityObject {
         fields {
             pub _spriteRenderer: __il::Gc<crate::UnityEngine::SpriteRenderer>,
             pub _hideIfAlphaOutOfRange: bool,

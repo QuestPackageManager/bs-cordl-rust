@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+ComponentModel+TypeListConverter")]
 cordl_type! {
     #[il2cpp("System.ComponentModel", "TypeListConverter", feature = "System+ComponentModel+TypeListConverter")]
-    class TypeListConverter: crate::System::ComponentModel::TypeConverter {
+    class TypeListConverter: crate::System::ComponentModel::TypeConverter, contract = TypeListConverter_Methods {
         fields {
             pub _types: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Type>>>,
             pub _values: __il::Gc<crate::System::ComponentModel::TypeConverter_StandardValuesCollection>,

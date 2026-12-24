@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+Manager+Hook")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.Manager", "Hook", feature = "Meta+XR+ImmersiveDebugger+Manager+Hook")]
-    class Hook: __il::Il2CppObject {
+    class Hook: __il::Il2CppObject, contract = Hook_Methods {
         fields {
             pub _instanceHandle: crate::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle,
             pub _attribute: __il::Gc<crate::Meta::XR::ImmersiveDebugger::DebugMember>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerBigAvatarAnimator")]
 cordl_type! {
     #[il2cpp("", "MultiplayerBigAvatarAnimator", feature = "MultiplayerBigAvatarAnimator")]
-    class MultiplayerBigAvatarAnimator: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerBigAvatarAnimator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _displayedScale: f32,
             pub _hologramRays: __il::Gc<crate::GlobalNamespace::HologramRays>,

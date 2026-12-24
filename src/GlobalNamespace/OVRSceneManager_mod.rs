@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSceneManager")]
 cordl_type! {
     #[il2cpp("", "OVRSceneManager", feature = "OVRSceneManager")]
-    class OVRSceneManager: crate::UnityEngine::MonoBehaviour {
+    class OVRSceneManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub PlanePrefab: __il::Gc<crate::GlobalNamespace::OVRSceneAnchor>,
             pub VolumePrefab: __il::Gc<crate::GlobalNamespace::OVRSceneAnchor>,

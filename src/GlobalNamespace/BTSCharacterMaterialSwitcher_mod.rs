@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BTSCharacterMaterialSwitcher")]
 cordl_type! {
     #[il2cpp("", "BTSCharacterMaterialSwitcher", feature = "BTSCharacterMaterialSwitcher")]
-    class BTSCharacterMaterialSwitcher: crate::UnityEngine::MonoBehaviour {
+    class BTSCharacterMaterialSwitcher: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _rendererMaterialsPairs: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::BTSCharacterMaterialSwitcher_RendererMaterialsPairs>>>,
         }

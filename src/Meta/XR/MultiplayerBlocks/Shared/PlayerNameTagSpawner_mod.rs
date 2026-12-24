@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+MultiplayerBlocks+Shared+PlayerNameTagSpawner")]
 cordl_type! {
     #[il2cpp("Meta.XR.MultiplayerBlocks.Shared", "PlayerNameTagSpawner", feature = "Meta+XR+MultiplayerBlocks+Shared+PlayerNameTagSpawner")]
-    class PlayerNameTagSpawner: crate::UnityEngine::MonoBehaviour {
+    class PlayerNameTagSpawner: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub namePrefix: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>,
             pub namePostfix: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>,

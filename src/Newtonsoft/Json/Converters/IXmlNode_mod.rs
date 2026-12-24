@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Newtonsoft+Json+Converters+IXmlNode")]
 cordl_type! {
     #[il2cpp("Newtonsoft.Json.Converters", "IXmlNode", feature = "Newtonsoft+Json+Converters+IXmlNode")]
-    interface IXmlNode {
+    interface IXmlNode, contract = IXmlNode_Methods {
         methods {
             virtual(7) fn AppendChild(newChild: __il::Gc<crate::Newtonsoft::Json::Converters::IXmlNode>) -> __il::Gc<crate::Newtonsoft::Json::Converters::IXmlNode>;
             virtual(3) fn get_Attributes() -> __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::Newtonsoft::Json::Converters::IXmlNode>>>;

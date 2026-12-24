@@ -19,7 +19,7 @@ cordl_type! {
             static fn ClearUnicode(ptr: crate::System::IntPtr);
             static fn Copy_Il2CppArray_i32_IntPtr0(source: __il::Gc<__il::Il2CppArray<u8>>, startIndex: i32, destination: crate::System::IntPtr, length: i32) = "Copy";
             static fn Copy_IntPtr_Il2CppArray_i32_1(source: crate::System::IntPtr, destination: __il::Gc<__il::Il2CppArray<u8>>, startIndex: i32, length: i32) = "Copy";
-            static fn Copy_IntPtr_Il2CppArray_i32_2(source: crate::System::IntPtr, destination: __il::Gc<__il::Il2CppArray<char>>, startIndex: i32, length: i32) = "Copy";
+            static fn Copy_IntPtr_Il2CppArray_i32_2(source: crate::System::IntPtr, destination: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, startIndex: i32, length: i32) = "Copy";
             static fn Copy_IntPtr_Il2CppArray_i32_3(source: crate::System::IntPtr, destination: __il::Gc<__il::Il2CppArray<i32>>, startIndex: i32, length: i32) = "Copy";
             static fn Copy_IntPtr_Il2CppArray_i32_4(source: crate::System::IntPtr, destination: __il::Gc<__il::Il2CppArray<f32>>, startIndex: i32, length: i32) = "Copy";
             static fn FreeBSTR(ptr: crate::System::IntPtr);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Digests+LongDigest")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Digests", "LongDigest", feature = "Org+BouncyCastle+Crypto+Digests+LongDigest")]
-    class LongDigest: __il::Il2CppObject {
+    class LongDigest: __il::Il2CppObject, contract = LongDigest_Methods {
         implements {
             crate::Org::BouncyCastle::Crypto::IDigest,
             crate::Org::BouncyCastle::Utilities::IMemoable,
@@ -28,12 +28,12 @@ cordl_type! {
             inst fn AdjustByteCounts();
             inst fn BlockUpdate(input: __il::Gc<__il::Il2CppArray<u8>>, inOff: i32, length: i32);
             static fn Ch(x: u64, y: u64, z: u64) -> u64;
-            virtual(17) fn Copy() -> __il::Gc<crate::Org::BouncyCastle::Utilities::IMemoable>;
+            abstract(17) fn Copy() -> __il::Gc<crate::Org::BouncyCastle::Utilities::IMemoable>;
             inst fn CopyIn(t: __il::Gc<crate::Org::BouncyCastle::Crypto::Digests::LongDigest>);
-            virtual(16) fn DoFinal(output: __il::Gc<__il::Il2CppArray<u8>>, outOff: i32) -> i32;
+            abstract(16) fn DoFinal(output: __il::Gc<__il::Il2CppArray<u8>>, outOff: i32) -> i32;
             inst fn Finish();
             inst fn GetByteLength() -> i32;
-            virtual(15) fn GetDigestSize() -> i32;
+            abstract(15) fn GetDigestSize() -> i32;
             static fn Maj(x: u64, y: u64, z: u64) -> u64;
             ctor fn New_0();
             ctor fn New_LongDigest1(t: __il::Gc<crate::Org::BouncyCastle::Crypto::Digests::LongDigest>);
@@ -41,7 +41,7 @@ cordl_type! {
             inst fn ProcessLength(lowW: i64, hiW: i64);
             inst fn ProcessWord(input: __il::Gc<__il::Il2CppArray<u8>>, inOff: i32);
             virtual(13) fn Reset_0() = "Reset";
-            virtual(18) fn Reset_IMemoable1(t: __il::Gc<crate::Org::BouncyCastle::Utilities::IMemoable>) = "Reset";
+            abstract(18) fn Reset_IMemoable1(t: __il::Gc<crate::Org::BouncyCastle::Utilities::IMemoable>) = "Reset";
             static fn Sigma0(x: u64) -> u64;
             static fn Sigma1(x: u64) -> u64;
             static fn Sum0(x: u64) -> u64;
@@ -49,7 +49,7 @@ cordl_type! {
             inst fn Update(input: u8);
             inst fn _ctor_0() = ".ctor";
             inst fn _ctor_LongDigest1(t: __il::Gc<crate::Org::BouncyCastle::Crypto::Digests::LongDigest>) = ".ctor";
-            virtual(14) fn get_AlgorithmName() -> __il::Gc<__il::Il2CppString>;
+            abstract(14) fn get_AlgorithmName() -> __il::Gc<__il::Il2CppString>;
         }
     }
 }

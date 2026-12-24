@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ConditionalSpriteSwitcher")]
 cordl_type! {
     #[il2cpp("", "ConditionalSpriteSwitcher", feature = "ConditionalSpriteSwitcher")]
-    class ConditionalSpriteSwitcher: crate::UnityEngine::MonoBehaviour {
+    class ConditionalSpriteSwitcher: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _sprite0: __il::Gc<crate::UnityEngine::Sprite>,
             pub _material0: __il::Gc<crate::UnityEngine::Material>,

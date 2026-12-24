@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TextureIntSwitchEventEffect")]
 cordl_type! {
     #[il2cpp("", "TextureIntSwitchEventEffect", feature = "TextureIntSwitchEventEffect")]
-    class TextureIntSwitchEventEffect: crate::UnityEngine::MonoBehaviour {
+    class TextureIntSwitchEventEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _materialPropertyBlockController: __il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>,
             pub _texturePropertyName: __il::Gc<__il::Il2CppString>,

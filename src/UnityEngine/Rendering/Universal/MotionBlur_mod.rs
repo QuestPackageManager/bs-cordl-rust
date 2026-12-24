@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+MotionBlur")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "MotionBlur", feature = "UnityEngine+Rendering+Universal+MotionBlur")]
-    class MotionBlur: crate::UnityEngine::Rendering::VolumeComponent {
+    class MotionBlur: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

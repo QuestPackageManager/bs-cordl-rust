@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+XmlNode")]
 cordl_type! {
     #[il2cpp("System.Xml", "XmlNode", feature = "System+Xml+XmlNode")]
-    class XmlNode: __il::Il2CppObject {
+    class XmlNode: __il::Il2CppObject, contract = XmlNode_Methods {
         implements {
             crate::System::Collections::IEnumerable,
             crate::System::ICloneable,
@@ -19,7 +19,7 @@ cordl_type! {
             virtual(52) fn BeforeEvent(args: __il::Gc<crate::System::Xml::XmlNodeChangedEventArgs>);
             virtual(30) fn CanInsertAfter(newChild: __il::Gc<crate::System::Xml::XmlNode>, refChild: __il::Gc<crate::System::Xml::XmlNode>) -> bool;
             virtual(29) fn CanInsertBefore(newChild: __il::Gc<crate::System::Xml::XmlNode>, refChild: __il::Gc<crate::System::Xml::XmlNode>) -> bool;
-            virtual(32) fn CloneNode(deep: bool) -> __il::Gc<crate::System::Xml::XmlNode>;
+            abstract(32) fn CloneNode(deep: bool) -> __il::Gc<crate::System::Xml::XmlNode>;
             virtual(33) fn CopyChildren(doc: __il::Gc<crate::System::Xml::XmlDocument>, container: __il::Gc<crate::System::Xml::XmlNode>, deep: bool);
             virtual(6) fn CreateNavigator() -> __il::Gc<crate::System::Xml::XPath::XPathNavigator>;
             virtual(50) fn FindChild(_cordl_type: crate::System::Xml::XmlNodeType) -> __il::Gc<crate::System::Xml::XmlNode>;
@@ -43,8 +43,8 @@ cordl_type! {
             inst fn System_Collections_IEnumerable_GetEnumerator() -> __il::Gc<crate::System::Collections::IEnumerator> = "System.Collections.IEnumerable.GetEnumerator";
             inst fn System_ICloneable_Clone() -> __il::Gc<__il::Il2CppObject> = "System.ICloneable.Clone";
             static fn UnnestTextNodes(prevNode: __il::Gc<crate::System::Xml::XmlNode>, nextNode: __il::Gc<crate::System::Xml::XmlNode>);
-            virtual(45) fn WriteContentTo(w: __il::Gc<crate::System::Xml::XmlWriter>);
-            virtual(44) fn WriteTo(w: __il::Gc<crate::System::Xml::XmlWriter>);
+            abstract(45) fn WriteContentTo(w: __il::Gc<crate::System::Xml::XmlWriter>);
+            abstract(44) fn WriteTo(w: __il::Gc<crate::System::Xml::XmlWriter>);
             inst fn _ctor_0() = ".ctor";
             inst fn _ctor_XmlDocument1(doc: __il::Gc<crate::System::Xml::XmlDocument>) = ".ctor";
             virtual(15) fn get_Attributes() -> __il::Gc<crate::System::Xml::XmlAttributeCollection>;
@@ -59,11 +59,11 @@ cordl_type! {
             virtual(58) fn get_IsText() -> bool;
             virtual(18) fn get_LastChild() -> __il::Gc<crate::System::Xml::XmlNode>;
             virtual(20) fn get_LastNode() -> __il::Gc<crate::System::Xml::XmlLinkedNode>;
-            virtual(37) fn get_LocalName() -> __il::Gc<__il::Il2CppString>;
-            virtual(7) fn get_Name() -> __il::Gc<__il::Il2CppString>;
+            abstract(37) fn get_LocalName() -> __il::Gc<__il::Il2CppString>;
+            abstract(7) fn get_Name() -> __il::Gc<__il::Il2CppString>;
             virtual(34) fn get_NamespaceURI() -> __il::Gc<__il::Il2CppString>;
             virtual(14) fn get_NextSibling() -> __il::Gc<crate::System::Xml::XmlNode>;
-            virtual(10) fn get_NodeType() -> crate::System::Xml::XmlNodeType;
+            abstract(10) fn get_NodeType() -> crate::System::Xml::XmlNodeType;
             virtual(16) fn get_OwnerDocument() -> __il::Gc<crate::System::Xml::XmlDocument>;
             virtual(11) fn get_ParentNode() -> __il::Gc<crate::System::Xml::XmlNode>;
             virtual(35) fn get_Prefix() -> __il::Gc<__il::Il2CppString>;

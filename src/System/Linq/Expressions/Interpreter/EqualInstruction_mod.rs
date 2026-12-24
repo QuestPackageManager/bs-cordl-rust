@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+EqualInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "EqualInstruction", feature = "System+Linq+Expressions+Interpreter+EqualInstruction")]
-    class EqualInstruction: crate::System::Linq::Expressions::Interpreter::Instruction {
+    class EqualInstruction: crate::System::Linq::Expressions::Interpreter::Instruction, contract = EqualInstruction_Methods {
         types {
             #[cfg(feature = "System+Linq+Expressions+Interpreter+EqualInstruction+EqualBoolean")]
             pub EqualBoolean = crate::System::Linq::Expressions::Interpreter::EqualInstruction_EqualBoolean;

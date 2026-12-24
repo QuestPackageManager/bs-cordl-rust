@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_JumpMarker")]
 cordl_type! {
     #[il2cpp("", "JumpMarker", feature = "JumpMarker")]
-    class JumpMarker: crate::UnityEngine::Timeline::Marker {
+    class JumpMarker: crate::UnityEngine::Timeline::Marker, marker = UnityObject {
         implements {
             crate::UnityEngine::Playables::INotification,
         }

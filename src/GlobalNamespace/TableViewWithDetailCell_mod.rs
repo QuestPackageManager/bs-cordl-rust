@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TableViewWithDetailCell")]
 cordl_type! {
     #[il2cpp("", "TableViewWithDetailCell", feature = "TableViewWithDetailCell")]
-    class TableViewWithDetailCell: crate::HMUI::TableView {
+    class TableViewWithDetailCell: crate::HMUI::TableView, marker = UnityObject {
         implements {
             crate::HMUI::TableView_IDataSource,
         }
@@ -37,7 +37,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_TableViewWithDetailCell+IDataSource")]
 cordl_type! {
     #[il2cpp("", "TableViewWithDetailCell/IDataSource", feature = "TableViewWithDetailCell+IDataSource")]
-    interface TableViewWithDetailCell_IDataSource {
+    interface TableViewWithDetailCell_IDataSource, contract = TableViewWithDetailCell_IDataSource_Methods {
         methods {
             virtual(2) fn CellForContent(tableView: __il::Gc<crate::GlobalNamespace::TableViewWithDetailCell>, idx: i32, detailOpened: bool) -> __il::Gc<crate::HMUI::TableCell>;
             virtual(3) fn CellForDetail(tableView: __il::Gc<crate::GlobalNamespace::TableViewWithDetailCell>, contentIdx: i32) -> __il::Gc<crate::HMUI::TableCell>;

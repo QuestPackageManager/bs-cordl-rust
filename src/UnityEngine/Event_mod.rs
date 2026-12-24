@@ -44,8 +44,8 @@ cordl_type! {
             inst fn get_button() -> i32;
             static fn get_button_Injected(_unity_self: crate::System::IntPtr) -> i32;
             inst fn get_capsLock() -> bool;
-            inst fn get_character() -> char;
-            static fn get_character_Injected(_unity_self: crate::System::IntPtr) -> char;
+            inst fn get_character() -> __il::Il2CppChar;
+            static fn get_character_Injected(_unity_self: crate::System::IntPtr) -> __il::Il2CppChar;
             inst fn get_clickCount() -> i32;
             static fn get_clickCount_Injected(_unity_self: crate::System::IntPtr) -> i32;
             inst fn get_command() -> bool;

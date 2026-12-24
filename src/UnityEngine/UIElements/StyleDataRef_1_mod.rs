@@ -20,10 +20,10 @@ cordl_type! {
             virtual(0) fn Equals_Il2CppObject1(obj: __il::Gc<__il::Il2CppObject>) -> bool = "Equals";
             inst fn Equals_StyleDataRef_1_0(other: crate::UnityEngine::UIElements::StyleDataRef_1<T>) -> bool = "Equals";
             virtual(2) fn GetHashCode() -> i32;
-            inst fn Read() -> __il::ByRefMut<T>;
+            inst fn Read() -> T as __il::ByRefMut<T>;
             inst fn ReferenceEquals(other: crate::UnityEngine::UIElements::StyleDataRef_1<T>) -> bool;
             inst fn Release();
-            inst fn Write() -> __il::ByRefMut<T>;
+            inst fn Write() -> T as __il::ByRefMut<T>;
             static fn op_Equality(lhs: crate::UnityEngine::UIElements::StyleDataRef_1<T>, rhs: crate::UnityEngine::UIElements::StyleDataRef_1<T>) -> bool;
         }
     }

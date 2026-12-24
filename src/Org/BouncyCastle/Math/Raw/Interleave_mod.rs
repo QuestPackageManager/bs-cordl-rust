@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Math+Raw+Interleave")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Math.Raw", "Interleave", feature = "Org+BouncyCastle+Math+Raw+Interleave")]
-    class Interleave: __il::Il2CppObject {
+    class Interleave: __il::Il2CppObject, contract = Interleave_Methods {
         consts {
             M32: u64 = 1431655765u64;
             M64: u64 = 6148914691236517205u64;

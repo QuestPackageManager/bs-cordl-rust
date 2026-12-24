@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+AvatarCore+AvatarSelectionView")]
 cordl_type! {
     #[il2cpp("BeatSaber.AvatarCore", "AvatarSelectionView", feature = "BeatSaber+AvatarCore+AvatarSelectionView")]
-    class AvatarSelectionView: crate::UnityEngine::MonoBehaviour {
+    class AvatarSelectionView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _createButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _editButton: __il::Gc<crate::UnityEngine::UI::Button>,

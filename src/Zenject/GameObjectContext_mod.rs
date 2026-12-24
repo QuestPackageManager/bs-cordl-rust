@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+GameObjectContext")]
 cordl_type! {
     #[il2cpp("Zenject", "GameObjectContext", feature = "Zenject+GameObjectContext")]
-    class GameObjectContext: crate::Zenject::RunnableContext {
+    class GameObjectContext: crate::Zenject::RunnableContext, marker = UnityObject {
         fields {
             pub PreInstall: __il::Gc<crate::System::Action>,
             pub PostInstall: __il::Gc<crate::System::Action>,

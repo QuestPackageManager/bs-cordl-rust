@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tweening+Tween")]
 cordl_type! {
     #[il2cpp("Tweening", "Tween", feature = "Tweening+Tween")]
-    class Tween: __il::Il2CppObject {
+    class Tween: __il::Il2CppObject, contract = Tween_Methods {
         fields {
             pub onStart: __il::Gc<crate::System::Action>,
             pub onCompleted: __il::Gc<crate::System::Action>,
@@ -26,9 +26,9 @@ cordl_type! {
             ctor fn New();
             inst fn Restart(startTime: f32);
             inst fn Resume();
-            virtual(5) fn Sample(t: f32);
+            abstract(5) fn Sample(t: f32);
             inst fn SetStartTimeAndEndTime(startTime: f32, endTime: f32);
-            virtual(4) fn Update(currentTime: f32);
+            abstract(4) fn Update(currentTime: f32);
             inst fn _ctor() = ".ctor";
             inst fn get_animationCurve() -> __il::Gc<crate::UnityEngine::AnimationCurve>;
             inst fn get_delay() -> f32;

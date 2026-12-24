@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+Serialization+IFormatterConverter")]
 cordl_type! {
     #[il2cpp("System.Runtime.Serialization", "IFormatterConverter", feature = "System+Runtime+Serialization+IFormatterConverter")]
-    interface IFormatterConverter {
+    interface IFormatterConverter, contract = IFormatterConverter_Methods {
         methods {
             virtual(0) fn Convert(value: __il::Gc<__il::Il2CppObject>, _cordl_type: __il::Gc<crate::System::Type>) -> __il::Gc<__il::Il2CppObject>;
             virtual(1) fn ToBoolean(value: __il::Gc<__il::Il2CppObject>) -> bool;

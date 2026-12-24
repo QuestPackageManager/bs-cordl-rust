@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Dynamic+BindingRestrictions")]
 cordl_type! {
     #[il2cpp("System.Dynamic", "BindingRestrictions", feature = "System+Dynamic+BindingRestrictions")]
-    class BindingRestrictions: __il::Il2CppObject {
+    class BindingRestrictions: __il::Il2CppObject, contract = BindingRestrictions_Methods {
         types {
             #[cfg(feature = "System+Dynamic+BindingRestrictions+BindingRestrictionsProxy")]
             pub BindingRestrictionsProxy = crate::System::Dynamic::BindingRestrictions_BindingRestrictionsProxy;
@@ -18,7 +18,7 @@ cordl_type! {
             pub TypeRestriction = crate::System::Dynamic::BindingRestrictions_TypeRestriction;
         }
         methods {
-            virtual(4) fn GetExpression() -> __il::Gc<crate::System::Linq::Expressions::Expression>;
+            abstract(4) fn GetExpression() -> __il::Gc<crate::System::Linq::Expressions::Expression>;
             static fn GetInstanceRestriction(expression: __il::Gc<crate::System::Linq::Expressions::Expression>, instance: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::System::Dynamic::BindingRestrictions>;
             static fn GetTypeRestriction_DynamicMetaObject1(obj: __il::Gc<crate::System::Dynamic::DynamicMetaObject>) -> __il::Gc<crate::System::Dynamic::BindingRestrictions> = "GetTypeRestriction";
             static fn GetTypeRestriction_Expression_Type0(expression: __il::Gc<crate::System::Linq::Expressions::Expression>, _cordl_type: __il::Gc<crate::System::Type>) -> __il::Gc<crate::System::Dynamic::BindingRestrictions> = "GetTypeRestriction";

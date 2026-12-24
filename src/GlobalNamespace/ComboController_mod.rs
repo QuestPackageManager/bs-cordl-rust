@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ComboController")]
 cordl_type! {
     #[il2cpp("", "ComboController", feature = "ComboController")]
-    class ComboController: crate::UnityEngine::MonoBehaviour {
+    class ComboController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IComboController,
         }

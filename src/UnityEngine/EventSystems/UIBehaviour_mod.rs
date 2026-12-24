@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+UIBehaviour")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "UIBehaviour", feature = "UnityEngine+EventSystems+UIBehaviour")]
-    class UIBehaviour: crate::UnityEngine::MonoBehaviour {
+    class UIBehaviour: crate::UnityEngine::MonoBehaviour, contract = UIBehaviour_Methods, marker = UnityObject {
         methods {
             virtual(4) fn Awake();
             virtual(9) fn IsActive() -> bool;

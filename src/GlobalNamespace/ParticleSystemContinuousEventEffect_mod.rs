@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ParticleSystemContinuousEventEffect")]
 cordl_type! {
     #[il2cpp("", "ParticleSystemContinuousEventEffect", feature = "ParticleSystemContinuousEventEffect")]
-    class ParticleSystemContinuousEventEffect: crate::UnityEngine::MonoBehaviour {
+    class ParticleSystemContinuousEventEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _beatmapEvent: crate::GlobalNamespace::BasicBeatmapEventType,
             pub _particleSystems: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::ParticleSystem>>>,

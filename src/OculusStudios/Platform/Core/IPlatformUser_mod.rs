@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+Platform+Core+IPlatformUser")]
 cordl_type! {
     #[il2cpp("OculusStudios.Platform.Core", "IPlatformUser", feature = "OculusStudios+Platform+Core+IPlatformUser")]
-    interface IPlatformUser {
+    interface IPlatformUser, contract = IPlatformUser_Methods {
         methods {
             virtual(10) fn FlushAchievements();
             virtual(2) fn GetAccessTokenAsync() -> __il::Gc<crate::System::Threading::Tasks::Task_1<__il::Gc<__il::Il2CppString>>>;

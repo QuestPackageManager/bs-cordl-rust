@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+Cursor")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "Cursor", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+Cursor")]
-    class Cursor: crate::GlobalNamespace::OVRCursor {
+    class Cursor: crate::GlobalNamespace::OVRCursor, marker = UnityObject {
         fields {
             pub _forward: crate::UnityEngine::Vector3,
             pub _endPoint: crate::UnityEngine::Vector3,

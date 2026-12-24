@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MainAudioEffects")]
 cordl_type! {
     #[il2cpp("", "MainAudioEffects", feature = "MainAudioEffects")]
-    class MainAudioEffects: crate::UnityEngine::MonoBehaviour {
+    class MainAudioEffects: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioLowPassFilter: __il::Gc<crate::UnityEngine::AudioLowPassFilter>,
             pub _smooth: f32,

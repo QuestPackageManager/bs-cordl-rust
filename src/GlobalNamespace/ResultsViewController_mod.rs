@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ResultsViewController")]
 cordl_type! {
     #[il2cpp("", "ResultsViewController", feature = "ResultsViewController")]
-    class ResultsViewController: crate::HMUI::ViewController {
+    class ResultsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _restartButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _continueButton: __il::Gc<crate::UnityEngine::UI::Button>,

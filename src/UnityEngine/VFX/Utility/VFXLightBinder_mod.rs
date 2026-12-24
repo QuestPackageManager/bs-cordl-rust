@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+Utility+VFXLightBinder")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXLightBinder", feature = "UnityEngine+VFX+Utility+VFXLightBinder")]
-    class VFXLightBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase {
+    class VFXLightBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase, marker = UnityObject {
         fields {
             pub m_ColorProperty: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,
             pub m_BrightnessProperty: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,

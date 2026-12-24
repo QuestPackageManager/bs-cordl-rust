@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerPositionHUDController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerPositionHUDController", feature = "MultiplayerPositionHUDController")]
-    class MultiplayerPositionHUDController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerPositionHUDController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _playerCountText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _positionText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

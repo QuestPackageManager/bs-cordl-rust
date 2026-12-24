@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Object")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Object", feature = "UnityEngine+Object")]
-    class Object: __il::Il2CppObject {
+    class Object: __il::Il2CppObject, marker = UnityObject {
         fields {
             pub m_CachedPtr: crate::System::IntPtr,
         }

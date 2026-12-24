@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameplayModifiersDropdown")]
 cordl_type! {
     #[il2cpp("", "GameplayModifiersDropdown", feature = "GameplayModifiersDropdown")]
-    class GameplayModifiersDropdown: crate::UnityEngine::MonoBehaviour {
+    class GameplayModifiersDropdown: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _simpleTextDropdown: __il::Gc<crate::HMUI::SimpleTextDropdown>,
             pub _gameplayModifiersModel: __il::Gc<crate::GlobalNamespace::GameplayModifiersModelSO>,

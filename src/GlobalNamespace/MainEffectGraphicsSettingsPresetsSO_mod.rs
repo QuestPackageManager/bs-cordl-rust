@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MainEffectGraphicsSettingsPresetsSO")]
 cordl_type! {
     #[il2cpp("", "MainEffectGraphicsSettingsPresetsSO", feature = "MainEffectGraphicsSettingsPresetsSO")]
-    class MainEffectGraphicsSettingsPresetsSO: crate::GlobalNamespace::NamedPresetsSO {
+    class MainEffectGraphicsSettingsPresetsSO: crate::GlobalNamespace::NamedPresetsSO, marker = UnityObject {
         fields {
             pub _presets: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::MainEffectGraphicsSettingsPresetsSO_Preset>>>,
         }

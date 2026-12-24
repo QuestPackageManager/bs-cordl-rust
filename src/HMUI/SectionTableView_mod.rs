@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+SectionTableView")]
 cordl_type! {
     #[il2cpp("HMUI", "SectionTableView", feature = "HMUI+SectionTableView")]
-    class SectionTableView: crate::HMUI::TableView, fields_at = 0xc2 {
+    class SectionTableView: crate::HMUI::TableView, fields_at = 0xc2, marker = UnityObject {
         implements {
             crate::HMUI::TableView_IDataSource,
         }
@@ -47,7 +47,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_HMUI+SectionTableView+IDataSource")]
 cordl_type! {
     #[il2cpp("HMUI", "SectionTableView/IDataSource", feature = "HMUI+SectionTableView+IDataSource")]
-    interface SectionTableView_IDataSource {
+    interface SectionTableView_IDataSource, contract = SectionTableView_IDataSource_Methods {
         methods {
             virtual(4) fn CellForRowInSection(section: i32, row: i32) -> __il::Gc<crate::HMUI::TableCell>;
             virtual(3) fn CellForSectionHeader(section: i32, unfolded: bool) -> __il::Gc<crate::HMUI::TableCell>;

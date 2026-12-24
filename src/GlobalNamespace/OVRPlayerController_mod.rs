@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRPlayerController")]
 cordl_type! {
     #[il2cpp("", "OVRPlayerController", feature = "OVRPlayerController")]
-    class OVRPlayerController: crate::UnityEngine::MonoBehaviour {
+    class OVRPlayerController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub Acceleration: f32,
             pub Damping: f32,

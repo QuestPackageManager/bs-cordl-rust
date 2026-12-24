@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ObstacleController")]
 cordl_type! {
     #[il2cpp("", "ObstacleController", feature = "ObstacleController")]
-    class ObstacleController: crate::GlobalNamespace::ObstacleControllerBase {
+    class ObstacleController: crate::GlobalNamespace::ObstacleControllerBase, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IBeatmapObjectController,
         }

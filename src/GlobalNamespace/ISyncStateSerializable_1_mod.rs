@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ISyncStateSerializable_1")]
 cordl_type! {
     #[il2cpp("", "ISyncStateSerializable`1", feature = "ISyncStateSerializable_1")]
-    interface ISyncStateSerializable_1<T> {
+    interface ISyncStateSerializable_1<T>, contract = ISyncStateSerializable_1_Methods {
         methods {
             virtual(0) fn get_id() -> crate::GlobalNamespace::SyncStateId;
             virtual(4) fn get_state() -> T;

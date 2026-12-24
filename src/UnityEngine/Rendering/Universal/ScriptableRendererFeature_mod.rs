@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ScriptableRendererFeature")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ScriptableRendererFeature", feature = "UnityEngine+Rendering+Universal+ScriptableRendererFeature")]
-    class ScriptableRendererFeature: crate::UnityEngine::ScriptableObject {
+    class ScriptableRendererFeature: crate::UnityEngine::ScriptableObject, contract = ScriptableRendererFeature_Methods, marker = UnityObject {
         implements {
             crate::System::IDisposable,
         }
@@ -14,8 +14,8 @@ cordl_type! {
             pub IntermediateTextureUsage = crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature_IntermediateTextureUsage;
         }
         methods {
-            virtual(9) fn AddRenderPasses(renderer: __il::Gc<crate::UnityEngine::Rendering::Universal::ScriptableRenderer>, renderingData: __il::ByRefMut<crate::UnityEngine::Rendering::Universal::RenderingData>);
-            virtual(7) fn Create();
+            abstract(9) fn AddRenderPasses(renderer: __il::Gc<crate::UnityEngine::Rendering::Universal::ScriptableRenderer>, renderingData: __il::ByRefMut<crate::UnityEngine::Rendering::Universal::RenderingData>);
+            abstract(7) fn Create();
             inst fn Dispose_0() = "Dispose";
             virtual(11) fn Dispose__cordl_bool1(disposing: bool) = "Dispose";
             ctor fn New();

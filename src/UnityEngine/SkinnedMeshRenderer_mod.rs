@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+SkinnedMeshRenderer")]
 cordl_type! {
     #[il2cpp("UnityEngine", "SkinnedMeshRenderer", feature = "UnityEngine+SkinnedMeshRenderer")]
-    class SkinnedMeshRenderer: crate::UnityEngine::Renderer {
+    class SkinnedMeshRenderer: crate::UnityEngine::Renderer, marker = UnityObject {
         methods {
             static fn BakeMesh_Injected(_unity_self: crate::System::IntPtr, mesh: crate::System::IntPtr, useScale: bool);
             inst fn BakeMesh_Mesh0(mesh: __il::Gc<crate::UnityEngine::Mesh>) = "BakeMesh";

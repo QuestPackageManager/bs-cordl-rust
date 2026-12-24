@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BlueNoiseDitheringUpdater")]
 cordl_type! {
     #[il2cpp("", "BlueNoiseDitheringUpdater", feature = "BlueNoiseDitheringUpdater")]
-    class BlueNoiseDitheringUpdater: crate::UnityEngine::MonoBehaviour {
+    class BlueNoiseDitheringUpdater: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _blueNoiseDithering: __il::Gc<crate::GlobalNamespace::BlueNoiseDithering>,
             pub _randomValueToShader: __il::Gc<crate::GlobalNamespace::RandomValueToShader>,

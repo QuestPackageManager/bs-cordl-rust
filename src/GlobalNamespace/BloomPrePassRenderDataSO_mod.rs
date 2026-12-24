@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomPrePassRenderDataSO")]
 cordl_type! {
     #[il2cpp("", "BloomPrePassRenderDataSO", feature = "BloomPrePassRenderDataSO")]
-    class BloomPrePassRenderDataSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class BloomPrePassRenderDataSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub data: __il::Gc<crate::GlobalNamespace::BloomPrePassRenderDataSO_Data>,
         }

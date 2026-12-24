@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightWithIds")]
 cordl_type! {
     #[il2cpp("", "LightWithIds", feature = "LightWithIds")]
-    class LightWithIds: crate::UnityEngine::MonoBehaviour {
+    class LightWithIds: crate::UnityEngine::MonoBehaviour, contract = LightWithIds_Methods, marker = UnityObject {
         fields {
             pub _lightManager: __il::Gc<crate::GlobalNamespace::LightWithIdManager>,
             pub _lightWithIds: __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::GlobalNamespace::LightWithIds_LightWithId>>>,
@@ -15,13 +15,13 @@ cordl_type! {
         }
         methods {
             virtual(4) fn Awake();
-            virtual(6) fn GetLightWithIds() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::GlobalNamespace::LightWithIds_LightWithId>>>;
+            abstract(6) fn GetLightWithIds() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::GlobalNamespace::LightWithIds_LightWithId>>>;
             inst fn HandleLightManagerDidChangeSomeColorsThisFrame();
             inst fn MarkChildrenColorAsSet();
             ctor fn New();
             inst fn OnDisable();
             virtual(5) fn OnEnable();
-            virtual(7) fn ProcessNewColorData();
+            abstract(7) fn ProcessNewColorData();
             inst fn RegisterForColorChanges();
             inst fn SetNewLightsWithIds(lightsWithIds: __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::GlobalNamespace::LightWithIds_LightWithId>>>);
             inst fn Start();
@@ -34,7 +34,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_LightWithIds+LightWithId")]
 cordl_type! {
     #[il2cpp("", "LightWithIds/LightWithId", feature = "LightWithIds+LightWithId")]
-    class LightWithIds_LightWithId: __il::Il2CppObject {
+    class LightWithIds_LightWithId: __il::Il2CppObject, contract = LightWithIds_LightWithId_Methods {
         implements {
             crate::GlobalNamespace::ILightWithId,
         }

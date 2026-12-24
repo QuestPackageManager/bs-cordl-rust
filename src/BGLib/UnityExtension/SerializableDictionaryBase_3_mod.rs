@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+UnityExtension+SerializableDictionaryBase_3")]
 cordl_type! {
     #[il2cpp("BGLib.UnityExtension", "SerializableDictionaryBase`3", feature = "BGLib+UnityExtension+SerializableDictionaryBase_3")]
-    class SerializableDictionaryBase_3<TKey, TValue, TValueStorage>: crate::BGLib::UnityExtension::SerializableDictionaryBase {
+    class SerializableDictionaryBase_3<TKey, TValue, TValueStorage>: crate::BGLib::UnityExtension::SerializableDictionaryBase, contract = SerializableDictionaryBase_3_Methods {
         implements {
             crate::System::Collections::Generic::ICollection_1<crate::System::Collections::Generic::KeyValuePair_2<TKey, TValue>>,
             crate::System::Collections::Generic::IDictionary_2<TKey, TValue>,
@@ -32,7 +32,7 @@ cordl_type! {
             inst fn CopyTo_Il2CppArray0(array: __il::Gc<__il::Il2CppArray<crate::System::Collections::Generic::KeyValuePair_2<TKey, TValue>>>, arrayIndex: i32) = "CopyTo";
             inst fn GetEnumerator() -> __il::Gc<crate::System::Collections::Generic::IEnumerator_1<crate::System::Collections::Generic::KeyValuePair_2<TKey, TValue>>>;
             inst fn GetObjectData(info: __il::Gc<crate::System::Runtime::Serialization::SerializationInfo>, context: crate::System::Runtime::Serialization::StreamingContext);
-            virtual(41) fn GetValue(storage: __il::Gc<__il::Il2CppArray<TValueStorage>>, i: i32) -> TValue;
+            abstract(41) fn GetValue(storage: __il::Gc<__il::Il2CppArray<TValueStorage>>, i: i32) -> TValue;
             ctor fn New_0();
             ctor fn New_IDictionary_2_1(dict: __il::Gc<crate::System::Collections::Generic::IDictionary_2<TKey, TValue>>);
             ctor fn New_SerializationInfo_StreamingContext2(info: __il::Gc<crate::System::Runtime::Serialization::SerializationInfo>, context: crate::System::Runtime::Serialization::StreamingContext);
@@ -42,7 +42,7 @@ cordl_type! {
             inst fn Remove_Il2CppObject2(key: __il::Gc<__il::Il2CppObject>) = "Remove";
             inst fn Remove_KeyValuePair_2_1(item: crate::System::Collections::Generic::KeyValuePair_2<TKey, TValue>) -> bool = "Remove";
             inst fn Remove_TKey0(key: TKey) -> bool = "Remove";
-            virtual(40) fn SetValue(storage: __il::Gc<__il::Il2CppArray<TValueStorage>>, i: i32, value: TValue);
+            abstract(40) fn SetValue(storage: __il::Gc<__il::Il2CppArray<TValueStorage>>, i: i32, value: TValue);
             inst fn System_Collections_IDictionary_GetEnumerator() -> __il::Gc<crate::System::Collections::IDictionaryEnumerator> = "System.Collections.IDictionary.GetEnumerator";
             inst fn System_Collections_IDictionary_get_Keys() -> __il::Gc<crate::System::Collections::ICollection> = "System.Collections.IDictionary.get_Keys";
             inst fn System_Collections_IDictionary_get_Values() -> __il::Gc<crate::System::Collections::ICollection> = "System.Collections.IDictionary.get_Values";

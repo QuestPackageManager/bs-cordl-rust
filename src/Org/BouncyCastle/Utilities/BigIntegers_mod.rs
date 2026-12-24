@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Utilities+BigIntegers")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Utilities", "BigIntegers", feature = "Org+BouncyCastle+Utilities+BigIntegers")]
-    class BigIntegers: __il::Il2CppObject {
+    class BigIntegers: __il::Il2CppObject, contract = BigIntegers_Methods {
         consts {
             MaxIterations: i32 = 1000i32;
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnvironmentSpawnRotation")]
 cordl_type! {
     #[il2cpp("", "EnvironmentSpawnRotation", feature = "EnvironmentSpawnRotation")]
-    class EnvironmentSpawnRotation: crate::UnityEngine::MonoBehaviour {
+    class EnvironmentSpawnRotation: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _aheadTime: f32,
             pub _smooth: f32,

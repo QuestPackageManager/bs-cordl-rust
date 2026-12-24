@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Net+Http+Headers+HttpHeaders")]
 cordl_type! {
     #[il2cpp("System.Net.Http.Headers", "HttpHeaders", feature = "System+Net+Http+Headers+HttpHeaders")]
-    class HttpHeaders: __il::Il2CppObject {
+    class HttpHeaders: __il::Il2CppObject, contract = HttpHeaders_Methods {
         implements {
             crate::System::Collections::Generic::IEnumerable_1<crate::System::Collections::Generic::KeyValuePair_2<__il::Gc<__il::Il2CppString>, __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<__il::Il2CppString>>>>>,
             crate::System::Collections::IEnumerable,

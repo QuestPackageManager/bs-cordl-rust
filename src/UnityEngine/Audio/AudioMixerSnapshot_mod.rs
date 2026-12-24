@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Audio+AudioMixerSnapshot")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "AudioMixerSnapshot", feature = "UnityEngine+Audio+AudioMixerSnapshot")]
-    class AudioMixerSnapshot: crate::UnityEngine::Object {
+    class AudioMixerSnapshot: crate::UnityEngine::Object, marker = UnityObject {
         implements {
             crate::UnityEngine::Internal::ISubAssetNotDuplicatable,
         }

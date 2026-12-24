@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+PanelInputModule")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface", "PanelInputModule", feature = "Meta+XR+ImmersiveDebugger+UserInterface+PanelInputModule")]
-    class PanelInputModule: crate::UnityEngine::EventSystems::OVRInputModule {
+    class PanelInputModule: crate::UnityEngine::EventSystems::OVRInputModule, marker = UnityObject {
         fields {
             pub _debugInterface: __il::Gc<crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Interface>,
             pub _controller: crate::GlobalNamespace::OVRInput_Controller,

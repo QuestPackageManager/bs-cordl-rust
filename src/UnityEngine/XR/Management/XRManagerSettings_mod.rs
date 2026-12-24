@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+Management+XRManagerSettings")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.Management", "XRManagerSettings", feature = "UnityEngine+XR+Management+XRManagerSettings")]
-    class XRManagerSettings: crate::UnityEngine::ScriptableObject {
+    class XRManagerSettings: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub m_InitializationComplete: bool,
             pub m_RequiresSettingsUpdate: bool,

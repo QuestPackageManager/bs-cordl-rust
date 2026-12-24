@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRHeadsetEmulator")]
 cordl_type! {
     #[il2cpp("", "OVRHeadsetEmulator", feature = "OVRHeadsetEmulator")]
-    class OVRHeadsetEmulator: crate::UnityEngine::MonoBehaviour {
+    class OVRHeadsetEmulator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub opMode: crate::GlobalNamespace::OVRHeadsetEmulator_OpMode,
             pub resetHmdPoseOnRelease: bool,

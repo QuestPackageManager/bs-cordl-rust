@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ConnectedPlayer_3")]
 cordl_type! {
     #[il2cpp("", "ConnectedPlayer`3", feature = "ConnectedPlayer_3")]
-    class ConnectedPlayer_3<TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>: __il::Il2CppObject {
+    class ConnectedPlayer_3<TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>: __il::Il2CppObject, contract = ConnectedPlayer_3_Methods {
         implements {
             crate::GlobalNamespace::IConnectedPlayer,
         }
@@ -32,7 +32,7 @@ cordl_type! {
         }
         methods {
             inst fn Disconnect(disconnectedReason: crate::GlobalNamespace::DisconnectedReason);
-            virtual(17) fn GetGameSpecificPlayerIdentityData() -> TGameSpecificIdentityData;
+            abstract(17) fn GetGameSpecificPlayerIdentityData() -> TGameSpecificIdentityData;
             inst fn GetPlayerConnectedPacket() -> __il::Gc<crate::GlobalNamespace::PlayerConnectedPacket>;
             inst fn GetPlayerIdentityPacket() -> __il::Gc<crate::GlobalNamespace::PlayerIdentityPacket_1<TGameSpecificIdentityData>>;
             inst fn GetPlayerSortOrderPacket() -> __il::Gc<crate::GlobalNamespace::PlayerSortOrderPacket>;

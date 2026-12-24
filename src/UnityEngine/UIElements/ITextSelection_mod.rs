@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+ITextSelection")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ITextSelection", feature = "UnityEngine+UIElements+ITextSelection")]
-    interface ITextSelection {
+    interface ITextSelection, contract = ITextSelection_Methods {
         methods {
             virtual(10) fn HasSelection() -> bool;
             virtual(11) fn SelectAll();

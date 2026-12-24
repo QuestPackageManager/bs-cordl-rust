@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NetworkPlayersViewController")]
 cordl_type! {
     #[il2cpp("", "NetworkPlayersViewController", feature = "NetworkPlayersViewController")]
-    class NetworkPlayersViewController: crate::HMUI::ViewController {
+    class NetworkPlayersViewController: crate::HMUI::ViewController, contract = NetworkPlayersViewController_Methods, marker = UnityObject {
         fields {
             pub _networkPlayersTableView: __il::Gc<crate::GlobalNamespace::NetworkPlayersTableView>,
             pub _refreshIsNeeded: bool,
@@ -23,9 +23,9 @@ cordl_type! {
             inst fn _ctor() = ".ctor";
             inst fn add_onInviteRequestEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::INetworkPlayer>>>);
             inst fn add_onJoinRequestEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::INetworkPlayer>>>);
-            virtual(12) fn get_myPartyTitle() -> __il::Gc<__il::Il2CppString>;
-            virtual(14) fn get_networkPlayerModel() -> __il::Gc<crate::GlobalNamespace::INetworkPlayerModel>;
-            virtual(13) fn get_otherPlayersTitle() -> __il::Gc<__il::Il2CppString>;
+            abstract(12) fn get_myPartyTitle() -> __il::Gc<__il::Il2CppString>;
+            abstract(14) fn get_networkPlayerModel() -> __il::Gc<crate::GlobalNamespace::INetworkPlayerModel>;
+            abstract(13) fn get_otherPlayersTitle() -> __il::Gc<__il::Il2CppString>;
             inst fn remove_onInviteRequestEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::INetworkPlayer>>>);
             inst fn remove_onJoinRequestEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::INetworkPlayer>>>);
         }

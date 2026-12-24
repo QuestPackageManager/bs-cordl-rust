@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+SplitToning")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "SplitToning", feature = "UnityEngine+Rendering+Universal+SplitToning")]
-    class SplitToning: crate::UnityEngine::Rendering::VolumeComponent {
+    class SplitToning: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

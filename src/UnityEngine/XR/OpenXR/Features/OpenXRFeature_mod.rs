@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+OpenXRFeature")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features", "OpenXRFeature", feature = "UnityEngine+XR+OpenXR+Features+OpenXRFeature")]
-    class OpenXRFeature: crate::UnityEngine::ScriptableObject {
+    class OpenXRFeature: crate::UnityEngine::ScriptableObject, contract = OpenXRFeature_Methods, marker = UnityObject {
         fields {
             pub m_enabled: bool,
             pub _failedInitialization_k__BackingField: bool,

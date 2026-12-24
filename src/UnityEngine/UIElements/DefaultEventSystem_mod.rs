@@ -166,7 +166,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "DefaultEventSystem/LegacyInputProcessor/IInput", feature = "UnityEngine+UIElements+DefaultEventSystem+LegacyInputProcessor+IInput")]
-    interface DefaultEventSystem_LegacyInputProcessor_IInput {
+    interface DefaultEventSystem_LegacyInputProcessor_IInput, contract = DefaultEventSystem_LegacyInputProcessor_IInput_Methods {
         methods {
             virtual(2) fn ClearLastPenContactEvent();
             virtual(1) fn GetAxisRaw(axis: __il::Gc<__il::Il2CppString>) -> f32;

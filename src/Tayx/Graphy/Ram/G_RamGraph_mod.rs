@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tayx+Graphy+Ram+G_RamGraph")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy.Ram", "G_RamGraph", feature = "Tayx+Graphy+Ram+G_RamGraph")]
-    class G_RamGraph: crate::Tayx::Graphy::Graph::G_Graph {
+    class G_RamGraph: crate::Tayx::Graphy::Graph::G_Graph, marker = UnityObject {
         fields {
             pub m_imageAllocated: __il::Gc<crate::UnityEngine::UI::Image>,
             pub m_imageReserved: __il::Gc<crate::UnityEngine::UI::Image>,

@@ -42,7 +42,7 @@ cordl_type! {
             static fn Destroy(listData: __il::Gc<__il::Il2CppObject>);
             inst fn Dispose_0() = "Dispose";
             inst fn Dispose_JobHandle1(inputDeps: crate::Unity::Jobs::JobHandle) -> crate::Unity::Jobs::JobHandle = "Dispose";
-            inst fn ElementAt(index: i32) -> __il::ByRefMut<__il::Gc<__il::Il2CppObject>>;
+            inst fn ElementAt(index: i32) -> __il::Gc<__il::Il2CppObject> as __il::ByRefMut<__il::Gc<__il::Il2CppObject>>;
             inst fn IndexOf(ptr: __il::Gc<__il::Il2CppObject>) -> i32;
             inst fn InsertRangeWithBeginEnd(begin: i32, end: i32);
             inst fn RemoveAt(index: i32);

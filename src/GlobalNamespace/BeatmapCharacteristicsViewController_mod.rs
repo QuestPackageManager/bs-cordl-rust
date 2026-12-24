@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapCharacteristicsViewController")]
 cordl_type! {
     #[il2cpp("", "BeatmapCharacteristicsViewController", feature = "BeatmapCharacteristicsViewController")]
-    class BeatmapCharacteristicsViewController: crate::HMUI::ViewController {
+    class BeatmapCharacteristicsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _beatmapCharacteristicsTableView: __il::Gc<crate::GlobalNamespace::BeatmapCharacteristicsTableView>,
             pub didSelectBeatmapCharacteristicEvent: __il::Gc<crate::System::Action_1<crate::GlobalNamespace::BeatmapCharacteristic>>,

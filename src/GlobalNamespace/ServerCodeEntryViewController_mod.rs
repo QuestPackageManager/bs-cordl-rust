@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ServerCodeEntryViewController")]
 cordl_type! {
     #[il2cpp("", "ServerCodeEntryViewController", feature = "ServerCodeEntryViewController")]
-    class ServerCodeEntryViewController: crate::HMUI::ViewController {
+    class ServerCodeEntryViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _uiKeyboard: __il::Gc<crate::HMUI::UIKeyboard>,
             pub _codeInputField: __il::Gc<crate::HMUI::InputFieldView>,

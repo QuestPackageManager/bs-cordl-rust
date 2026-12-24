@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TMPro+TMP_Asset")]
 cordl_type! {
     #[il2cpp("TMPro", "TMP_Asset", feature = "TMPro+TMP_Asset")]
-    class TMP_Asset: crate::UnityEngine::ScriptableObject {
+    class TMP_Asset: crate::UnityEngine::ScriptableObject, contract = TMP_Asset_Methods, marker = UnityObject {
         fields {
             pub m_Version: __il::Gc<__il::Il2CppString>,
             pub m_InstanceID: i32,

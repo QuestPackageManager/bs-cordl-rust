@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Reflection+FieldInfo")]
 cordl_type! {
     #[il2cpp("System.Reflection", "FieldInfo", feature = "System+Reflection+FieldInfo")]
-    class FieldInfo: crate::System::Reflection::MemberInfo {
+    class FieldInfo: crate::System::Reflection::MemberInfo, contract = FieldInfo_Methods {
         methods {
             virtual(0) fn Equals(obj: __il::Gc<__il::Il2CppObject>) -> bool;
             static fn GetFieldFromHandle_RuntimeFieldHandle0(handle: crate::System::RuntimeFieldHandle) -> __il::Gc<crate::System::Reflection::FieldInfo> = "GetFieldFromHandle";
@@ -12,15 +12,15 @@ cordl_type! {
             inst fn GetPseudoCustomAttributes() -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppObject>>>;
             inst fn GetPseudoCustomAttributesData() -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Reflection::CustomAttributeData>>>;
             virtual(30) fn GetRawConstantValue() -> __il::Gc<__il::Il2CppObject>;
-            virtual(26) fn GetValue(obj: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppObject>;
+            abstract(26) fn GetValue(obj: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppObject>;
             ctor fn New();
             virtual(29) fn SetValueDirect(obj: crate::System::TypedReference, value: __il::Gc<__il::Il2CppObject>);
-            virtual(28) fn SetValue_BindingFlags_Binder_CultureInfo1(obj: __il::Gc<__il::Il2CppObject>, value: __il::Gc<__il::Il2CppObject>, invokeAttr: crate::System::Reflection::BindingFlags, binder: __il::Gc<crate::System::Reflection::Binder>, culture: __il::Gc<crate::System::Globalization::CultureInfo>) = "SetValue";
+            abstract(28) fn SetValue_BindingFlags_Binder_CultureInfo1(obj: __il::Gc<__il::Il2CppObject>, value: __il::Gc<__il::Il2CppObject>, invokeAttr: crate::System::Reflection::BindingFlags, binder: __il::Gc<crate::System::Reflection::Binder>, culture: __il::Gc<crate::System::Globalization::CultureInfo>) = "SetValue";
             inst fn SetValue_Il2CppObject_Il2CppObject0(obj: __il::Gc<__il::Il2CppObject>, value: __il::Gc<__il::Il2CppObject>) = "SetValue";
             inst fn _ctor() = ".ctor";
-            virtual(16) fn get_Attributes() -> crate::System::Reflection::FieldAttributes;
-            virtual(25) fn get_FieldHandle() -> crate::System::RuntimeFieldHandle;
-            virtual(17) fn get_FieldType() -> __il::Gc<crate::System::Type>;
+            abstract(16) fn get_Attributes() -> crate::System::Reflection::FieldAttributes;
+            abstract(25) fn get_FieldHandle() -> crate::System::RuntimeFieldHandle;
+            abstract(17) fn get_FieldType() -> __il::Gc<crate::System::Type>;
             inst fn get_IsFamily() -> bool;
             inst fn get_IsInitOnly() -> bool;
             inst fn get_IsLiteral() -> bool;

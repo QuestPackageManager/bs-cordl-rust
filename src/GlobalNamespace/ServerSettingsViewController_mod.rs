@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ServerSettingsViewController")]
 cordl_type! {
     #[il2cpp("", "ServerSettingsViewController", feature = "ServerSettingsViewController")]
-    class ServerSettingsViewController: crate::HMUI::ViewController {
+    class ServerSettingsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _enabled: __il::Gc<crate::UnityEngine::UI::Toggle>,
             pub _hostName: __il::Gc<crate::HMUI::InputFieldView>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ColorSchemeDropdown")]
 cordl_type! {
     #[il2cpp("", "ColorSchemeDropdown", feature = "ColorSchemeDropdown")]
-    class ColorSchemeDropdown: crate::HMUI::DropdownWithTableView {
+    class ColorSchemeDropdown: crate::HMUI::DropdownWithTableView, marker = UnityObject {
         implements {
             crate::HMUI::TableView_IDataSource,
         }

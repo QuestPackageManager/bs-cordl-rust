@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SharedSpatialAnchorErrorHandler")]
 cordl_type! {
     #[il2cpp("", "SharedSpatialAnchorErrorHandler", feature = "SharedSpatialAnchorErrorHandler")]
-    class SharedSpatialAnchorErrorHandler: crate::UnityEngine::MonoBehaviour {
+    class SharedSpatialAnchorErrorHandler: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub DisableRuntimeGUIAlerts: bool,
             pub AlertViewHUDPrefab: __il::Gc<crate::UnityEngine::GameObject>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EditableModifiersSelectionView")]
 cordl_type! {
     #[il2cpp("", "EditableModifiersSelectionView", feature = "EditableModifiersSelectionView")]
-    class EditableModifiersSelectionView: crate::GlobalNamespace::ModifiersSelectionView {
+    class EditableModifiersSelectionView: crate::GlobalNamespace::ModifiersSelectionView, marker = UnityObject {
         fields {
             pub _editButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _clearButton: __il::Gc<crate::UnityEngine::UI::Button>,

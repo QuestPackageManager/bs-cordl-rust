@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DepthTextureController")]
 cordl_type! {
     #[il2cpp("", "DepthTextureController", feature = "DepthTextureController")]
-    class DepthTextureController: crate::UnityEngine::MonoBehaviour {
+    class DepthTextureController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         consts {
             kDepthTextureEnabledKeyword: &'static str = "DEPTH_TEXTURE_ENABLED";
         }

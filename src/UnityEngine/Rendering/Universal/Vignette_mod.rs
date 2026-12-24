@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+Vignette")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "Vignette", feature = "UnityEngine+Rendering+Universal+Vignette")]
-    class Vignette: crate::UnityEngine::Rendering::VolumeComponent {
+    class Vignette: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Asn1+LimitedInputStream")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Asn1", "LimitedInputStream", feature = "Org+BouncyCastle+Asn1+LimitedInputStream")]
-    class LimitedInputStream: crate::Org::BouncyCastle::Utilities::IO::BaseInputStream {
+    class LimitedInputStream: crate::Org::BouncyCastle::Utilities::IO::BaseInputStream, contract = LimitedInputStream_Methods {
         fields {
             pub _in: __il::Gc<crate::System::IO::Stream>,
             pub _limit: i32,

@@ -17,7 +17,7 @@ cordl_type! {
             static fn From<TValue>(value: TValue) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue;
             static fn FromBoolean(value: bool) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue;
             static fn FromByte(value: u8) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue;
-            static fn FromChar(value: char) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue;
+            static fn FromChar(value: __il::Il2CppChar) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue;
             static fn FromDouble(value: f64) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue;
             static fn FromInt16(value: i16) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue;
             static fn FromInt32(value: i32) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue;
@@ -33,7 +33,7 @@ cordl_type! {
             inst fn GetTypeCode() -> crate::System::TypeCode;
             inst fn ToBoolean(provider: __il::Gc<crate::System::IFormatProvider>) -> bool;
             inst fn ToByte(provider: __il::Gc<crate::System::IFormatProvider>) -> u8;
-            inst fn ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> char;
+            inst fn ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> __il::Il2CppChar;
             inst fn ToDateTime(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::DateTime;
             inst fn ToDecimal(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::Decimal;
             inst fn ToDouble(provider: __il::Gc<crate::System::IFormatProvider>) -> f64;
@@ -49,8 +49,8 @@ cordl_type! {
             inst fn ToUInt16(provider: __il::Gc<crate::System::IFormatProvider>) -> u16;
             inst fn ToUInt32(provider: __il::Gc<crate::System::IFormatProvider>) -> u32;
             inst fn ToUInt64(provider: __il::Gc<crate::System::IFormatProvider>) -> u64;
+            inst fn _ctor_Il2CppChar1(value: __il::Il2CppChar) = ".ctor";
             inst fn _ctor__cordl_bool0(value: bool) = ".ctor";
-            inst fn _ctor__cordl_char1(value: char) = ".ctor";
             inst fn _ctor_f32_10(value: f32) = ".ctor";
             inst fn _ctor_f64_11(value: f64) = ".ctor";
             inst fn _ctor_i16_4(value: i16) = ".ctor";
@@ -65,8 +65,8 @@ cordl_type! {
             inst fn get_type() -> crate::System::TypeCode;
             inst fn get_valuePtr() -> __il::Gc<__il::Il2CppObject>;
             static fn op_Equality(left: crate::UnityEngine::InputSystem::Utilities::PrimitiveValue, right: crate::UnityEngine::InputSystem::Utilities::PrimitiveValue) -> bool;
+            static fn op_Implicit_Il2CppChar1(value: __il::Il2CppChar) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue = "op_Implicit";
             static fn op_Implicit__cordl_bool0(value: bool) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue = "op_Implicit";
-            static fn op_Implicit__cordl_char1(value: char) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue = "op_Implicit";
             static fn op_Implicit_f32_10(value: f32) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue = "op_Implicit";
             static fn op_Implicit_f64_11(value: f64) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue = "op_Implicit";
             static fn op_Implicit_i16_4(value: i16) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue = "op_Implicit";

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+MultiplayerBlocks+Colocation+AlignCameraToAnchor")]
 cordl_type! {
     #[il2cpp("Meta.XR.MultiplayerBlocks.Colocation", "AlignCameraToAnchor", feature = "Meta+XR+MultiplayerBlocks+Colocation+AlignCameraToAnchor")]
-    class AlignCameraToAnchor: crate::UnityEngine::MonoBehaviour {
+    class AlignCameraToAnchor: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _CameraAlignmentAnchor_k__BackingField: __il::Gc<crate::GlobalNamespace::OVRSpatialAnchor>,
         }

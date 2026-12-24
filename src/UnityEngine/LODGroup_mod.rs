@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+LODGroup")]
 cordl_type! {
     #[il2cpp("UnityEngine", "LODGroup", feature = "UnityEngine+LODGroup")]
-    class LODGroup: crate::UnityEngine::Component {
+    class LODGroup: crate::UnityEngine::Component, marker = UnityObject {
         methods {
             inst fn GetLODs() -> __il::Gc<__il::Il2CppArray<crate::UnityEngine::LOD>>;
             static fn GetLODs_Injected(_unity_self: crate::System::IntPtr) -> __il::Gc<__il::Il2CppArray<crate::UnityEngine::LOD>>;

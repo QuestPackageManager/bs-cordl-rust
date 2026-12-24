@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VRControllersRecorder")]
 cordl_type! {
     #[il2cpp("", "VRControllersRecorder", feature = "VRControllersRecorder")]
-    class VRControllersRecorder: crate::UnityEngine::MonoBehaviour {
+    class VRControllersRecorder: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _dontMoveHead: bool,
             pub _changeToNonVRCamera: bool,
@@ -34,7 +34,7 @@ cordl_type! {
             pub _hasStarted: bool,
         }
         consts {
-            kHeaderChar: char = 'v';
+            kHeaderChar: __il::Il2CppChar = __il::Il2CppChar('v' as u16);
             kRecorderVersion: u32 = 1u32;
             kSavedDataRecorderVersion: u32 = 0u32;
             kSavedDataWithOffsetRecorderVersion: u32 = 1u32;

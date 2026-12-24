@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MenuLightsPresetSO")]
 cordl_type! {
     #[il2cpp("", "MenuLightsPresetSO", feature = "MenuLightsPresetSO")]
-    class MenuLightsPresetSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class MenuLightsPresetSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _lightIdColorPairs: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::LightIdColorPair>>>,
         }

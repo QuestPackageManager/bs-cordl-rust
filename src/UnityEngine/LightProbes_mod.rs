@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+LightProbes")]
 cordl_type! {
     #[il2cpp("UnityEngine", "LightProbes", feature = "UnityEngine+LightProbes")]
-    class LightProbes: crate::UnityEngine::Object {
+    class LightProbes: crate::UnityEngine::Object, marker = UnityObject {
         types {
             #[cfg(feature = "UnityEngine+LightProbes+Hash128IntPair")]
             pub Hash128IntPair = crate::UnityEngine::LightProbes_Hash128IntPair;

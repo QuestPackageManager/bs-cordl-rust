@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+IStyle")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "IStyle", feature = "UnityEngine+UIElements+IStyle")]
-    interface IStyle {
+    interface IStyle, contract = IStyle_Methods {
         methods {
             virtual(0) fn get_alignContent() -> crate::UnityEngine::UIElements::StyleEnum_1<crate::UnityEngine::UIElements::Align>;
             virtual(2) fn get_alignItems() -> crate::UnityEngine::UIElements::StyleEnum_1<crate::UnityEngine::UIElements::Align>;

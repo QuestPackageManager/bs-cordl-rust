@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+GraphQLException")]
 cordl_type! {
     #[il2cpp("OculusStudios.GraphQL.Client", "GraphQLException", feature = "OculusStudios+GraphQL+Client+GraphQLException")]
-    class GraphQLException: crate::System::Exception {
+    class GraphQLException: crate::System::Exception, contract = GraphQLException_Methods {
         methods {
             ctor fn New_0();
             ctor fn New_Il2CppString1(message: __il::Gc<__il::Il2CppString>);

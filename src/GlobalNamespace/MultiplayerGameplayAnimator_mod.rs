@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerGameplayAnimator")]
 cordl_type! {
     #[il2cpp("", "MultiplayerGameplayAnimator", feature = "MultiplayerGameplayAnimator")]
-    class MultiplayerGameplayAnimator: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerGameplayAnimator: crate::UnityEngine::MonoBehaviour, contract = MultiplayerGameplayAnimator_Methods, marker = UnityObject {
         fields {
             pub _activeLightsColor: __il::Gc<crate::GlobalNamespace::ColorSO>,
             pub _leadingLightsColor: __il::Gc<crate::GlobalNamespace::ColorSO>,
@@ -16,7 +16,7 @@ cordl_type! {
             pub connectedPlayer: __il::Gc<crate::GlobalNamespace::IBeatSaberConnectedPlayer>,
         }
         methods {
-            virtual(6) fn AnimateNewLeaderSelected(isLeading: bool);
+            abstract(6) fn AnimateNewLeaderSelected(isLeading: bool);
             inst fn HandleNewLeaderWasSelected(userId: __il::Gc<__il::Il2CppString>);
             virtual(7) fn HandleStateChanged(state: crate::GlobalNamespace::MultiplayerController_State);
             ctor fn New();

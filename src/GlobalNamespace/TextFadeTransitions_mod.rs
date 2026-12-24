@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TextFadeTransitions")]
 cordl_type! {
     #[il2cpp("", "TextFadeTransitions", feature = "TextFadeTransitions")]
-    class TextFadeTransitions: crate::UnityEngine::MonoBehaviour {
+    class TextFadeTransitions: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _textLabel: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _canvasGroup: __il::Gc<crate::UnityEngine::CanvasGroup>,

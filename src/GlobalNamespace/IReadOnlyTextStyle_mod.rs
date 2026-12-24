@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IReadOnlyTextStyle")]
 cordl_type! {
     #[il2cpp("", "IReadOnlyTextStyle", feature = "IReadOnlyTextStyle")]
-    interface IReadOnlyTextStyle {
+    interface IReadOnlyTextStyle, contract = IReadOnlyTextStyle_Methods {
         methods {
             virtual(2) fn get_autoSizing() -> bool;
             virtual(5) fn get_charWidthMaxAdj() -> f32;

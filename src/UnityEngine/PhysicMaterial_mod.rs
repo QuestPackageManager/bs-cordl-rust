@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+PhysicMaterial")]
 cordl_type! {
     #[il2cpp("UnityEngine", "PhysicMaterial", feature = "UnityEngine+PhysicMaterial")]
-    class PhysicMaterial: crate::UnityEngine::Object {
+    class PhysicMaterial: crate::UnityEngine::Object, marker = UnityObject {
         fields {
             pub _bounciness_k__BackingField: f32,
             pub _dynamicFriction_k__BackingField: f32,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRTrackedKeyboardHands")]
 cordl_type! {
     #[il2cpp("", "OVRTrackedKeyboardHands", feature = "OVRTrackedKeyboardHands")]
-    class OVRTrackedKeyboardHands: crate::UnityEngine::MonoBehaviour {
+    class OVRTrackedKeyboardHands: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub LeftHandPresence: __il::Gc<crate::UnityEngine::GameObject>,
             pub RightHandPresence: __il::Gc<crate::UnityEngine::GameObject>,

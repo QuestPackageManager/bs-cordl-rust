@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SelectModifiersViewController")]
 cordl_type! {
     #[il2cpp("", "SelectModifiersViewController", feature = "SelectModifiersViewController")]
-    class SelectModifiersViewController: crate::HMUI::ViewController {
+    class SelectModifiersViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _gameplayModifiersPanelController: __il::Gc<crate::GlobalNamespace::GameplayModifiersPanelController>,
         }

@@ -95,7 +95,7 @@ cordl_type! {
             inst fn ClearGlobalBindings();
             inst fn ClearRenderPasses();
             inst fn CompileNativeRenderGraph(graphHash: i32) -> __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::NativeRenderPassCompiler::NativePassCompiler>;
-            inst fn CompilePassImmediatly(pass: __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::RenderGraphPass>) -> __il::ByRefMut<crate::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledPassInfo>;
+            inst fn CompilePassImmediatly(pass: __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::RenderGraphPass>) -> crate::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledPassInfo as __il::ByRefMut<crate::UnityEngine::Rendering::RenderGraphModule::RenderGraph_CompiledPassInfo>;
             inst fn CompileRenderGraph(graphHash: i32);
             inst fn ComputeGraphHash() -> i32;
             inst fn CountReferences();
@@ -589,7 +589,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+RenderGraphModule+RenderGraph+ICompiledGraph")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule", "RenderGraph/ICompiledGraph", feature = "UnityEngine+Rendering+RenderGraphModule+RenderGraph+ICompiledGraph")]
-    interface RenderGraph_ICompiledGraph {
+    interface RenderGraph_ICompiledGraph, contract = RenderGraph_ICompiledGraph_Methods {
         methods {
             virtual(0) fn Clear();
         }

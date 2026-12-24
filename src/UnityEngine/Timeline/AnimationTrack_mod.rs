@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+AnimationTrack")]
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "AnimationTrack", feature = "UnityEngine+Timeline+AnimationTrack")]
-    class AnimationTrack: crate::UnityEngine::Timeline::TrackAsset {
+    class AnimationTrack: crate::UnityEngine::Timeline::TrackAsset, marker = UnityObject {
         implements {
             crate::UnityEngine::Timeline::ILayerable,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SimpleDialogPromptViewController")]
 cordl_type! {
     #[il2cpp("", "SimpleDialogPromptViewController", feature = "SimpleDialogPromptViewController")]
-    class SimpleDialogPromptViewController: crate::HMUI::ViewController {
+    class SimpleDialogPromptViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _titleText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _messageText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ResourceManagement+ResourceLocations+IResourceLocation")]
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.ResourceLocations", "IResourceLocation", feature = "UnityEngine+ResourceManagement+ResourceLocations+IResourceLocation")]
-    interface IResourceLocation {
+    interface IResourceLocation, contract = IResourceLocation_Methods {
         methods {
             virtual(3) fn Hash(resultType: __il::Gc<crate::System::Type>) -> i32;
             virtual(6) fn get_Data() -> __il::Gc<__il::Il2CppObject>;

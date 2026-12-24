@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+Dropdown")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Dropdown", feature = "UnityEngine+UI+Dropdown")]
-    class Dropdown: crate::UnityEngine::UI::Selectable {
+    class Dropdown: crate::UnityEngine::UI::Selectable, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::ICancelHandler,
             crate::UnityEngine::EventSystems::IEventSystemHandler,
@@ -105,7 +105,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UI+Dropdown+DropdownItem")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Dropdown/DropdownItem", feature = "UnityEngine+UI+Dropdown+DropdownItem")]
-    class Dropdown_DropdownItem: crate::UnityEngine::MonoBehaviour {
+    class Dropdown_DropdownItem: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::ICancelHandler,
             crate::UnityEngine::EventSystems::IEventSystemHandler,

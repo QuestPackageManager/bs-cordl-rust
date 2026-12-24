@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+AssetBundle")]
 cordl_type! {
     #[il2cpp("UnityEngine", "AssetBundle", feature = "UnityEngine+AssetBundle")]
-    class AssetBundle: crate::UnityEngine::Object {
+    class AssetBundle: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             inst fn GetAllAssetNames() -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>;
             static fn GetAllAssetNames_Injected(_unity_self: crate::System::IntPtr) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>;

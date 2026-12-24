@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+AndInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "AndInstruction", feature = "System+Linq+Expressions+Interpreter+AndInstruction")]
-    class AndInstruction: crate::System::Linq::Expressions::Interpreter::Instruction {
+    class AndInstruction: crate::System::Linq::Expressions::Interpreter::Instruction, contract = AndInstruction_Methods {
         types {
             #[cfg(feature = "System+Linq+Expressions+Interpreter+AndInstruction+AndBoolean")]
             pub AndBoolean = crate::System::Linq::Expressions::Interpreter::AndInstruction_AndBoolean;

@@ -12,10 +12,10 @@ cordl_type! {
         methods {
             static fn AppendNonNegativeInt32(sb: __il::Gc<crate::System::Text::StringBuilder>, n: i32, digits: i32);
             static fn Format(value: crate::System::TimeSpan, format: __il::Gc<__il::Il2CppString>, formatProvider: __il::Gc<crate::System::IFormatProvider>) -> __il::Gc<__il::Il2CppString>;
-            static fn FormatCustomized(value: crate::System::TimeSpan, format: crate::System::ReadOnlySpan_1<char>, dtfi: __il::Gc<crate::System::Globalization::DateTimeFormatInfo>, result: __il::Gc<crate::System::Text::StringBuilder>) -> __il::Gc<crate::System::Text::StringBuilder>;
-            static fn FormatStandard(value: crate::System::TimeSpan, isInvariant: bool, format: crate::System::ReadOnlySpan_1<char>, pattern: crate::System::Globalization::TimeSpanFormat_Pattern) -> __il::Gc<crate::System::Text::StringBuilder>;
-            static fn FormatToBuilder(value: crate::System::TimeSpan, format: crate::System::ReadOnlySpan_1<char>, formatProvider: __il::Gc<crate::System::IFormatProvider>) -> __il::Gc<crate::System::Text::StringBuilder>;
-            static fn TryFormat(value: crate::System::TimeSpan, destination: crate::System::Span_1<char>, charsWritten: __il::ByRefMut<i32>, format: crate::System::ReadOnlySpan_1<char>, formatProvider: __il::Gc<crate::System::IFormatProvider>) -> bool;
+            static fn FormatCustomized(value: crate::System::TimeSpan, format: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, dtfi: __il::Gc<crate::System::Globalization::DateTimeFormatInfo>, result: __il::Gc<crate::System::Text::StringBuilder>) -> __il::Gc<crate::System::Text::StringBuilder>;
+            static fn FormatStandard(value: crate::System::TimeSpan, isInvariant: bool, format: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, pattern: crate::System::Globalization::TimeSpanFormat_Pattern) -> __il::Gc<crate::System::Text::StringBuilder>;
+            static fn FormatToBuilder(value: crate::System::TimeSpan, format: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, formatProvider: __il::Gc<crate::System::IFormatProvider>) -> __il::Gc<crate::System::Text::StringBuilder>;
+            static fn TryFormat(value: crate::System::TimeSpan, destination: crate::System::Span_1<__il::Il2CppChar>, charsWritten: __il::ByRefMut<i32>, format: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, formatProvider: __il::Gc<crate::System::IFormatProvider>) -> bool;
         }
     }
 }
@@ -33,7 +33,7 @@ cordl_type! {
             pub _literals: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>,
         }
         methods {
-            inst fn Init(format: crate::System::ReadOnlySpan_1<char>, useInvariantFieldLengths: bool);
+            inst fn Init(format: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, useInvariantFieldLengths: bool);
             static fn InitInvariant(isNegative: bool) -> crate::System::Globalization::TimeSpanFormat_FormatLiterals;
             inst fn get_DayHourSep() -> __il::Gc<__il::Il2CppString>;
             inst fn get_End() -> __il::Gc<__il::Il2CppString>;

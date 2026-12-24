@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HydraulicCarJumpEffect")]
 cordl_type! {
     #[il2cpp("", "HydraulicCarJumpEffect", feature = "HydraulicCarJumpEffect")]
-    class HydraulicCarJumpEffect: crate::UnityEngine::MonoBehaviour {
+    class HydraulicCarJumpEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _event: crate::GlobalNamespace::BasicBeatmapEventType,
             pub _eventValues: __il::Gc<__il::Il2CppArray<i32>>,

@@ -46,7 +46,7 @@ cordl_type! {
             virtual(13) fn WriteEndElement_Il2CppString_Il2CppString0(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>) = "WriteEndElement";
             virtual(44) fn WriteEndListText();
             virtual(12) fn WriteEndStartElement(isEmpty: bool);
-            virtual(25) fn WriteEscapedText_Il2CppArray_i32_i32_2(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) = "WriteEscapedText";
+            virtual(25) fn WriteEscapedText_Il2CppArray_i32_i32_2(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) = "WriteEscapedText";
             virtual(26) fn WriteEscapedText_Il2CppArray_i32_i32_3(chars: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) = "WriteEscapedText";
             virtual(23) fn WriteEscapedText_Il2CppString0(value: __il::Gc<__il::Il2CppString>) = "WriteEscapedText";
             virtual(24) fn WriteEscapedText_XmlDictionaryString1(value: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteEscapedText";
@@ -70,7 +70,7 @@ cordl_type! {
             inst fn WriteTextNode(nodeType: crate::System::Xml::XmlBinaryNodeType);
             inst fn WriteTextNodeWithInt64(nodeType: crate::System::Xml::XmlBinaryNodeType, value: i64);
             inst fn WriteTextNodeWithLength(nodeType: crate::System::Xml::XmlBinaryNodeType, length: i32);
-            virtual(29) fn WriteText_Il2CppArray_i32_i32_2(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) = "WriteText";
+            virtual(29) fn WriteText_Il2CppArray_i32_i32_2(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) = "WriteText";
             virtual(30) fn WriteText_Il2CppArray_i32_i32_3(chars: __il::Gc<__il::Il2CppArray<u8>>, charOffset: i32, charCount: i32) = "WriteText";
             virtual(27) fn WriteText_Il2CppString1(value: __il::Gc<__il::Il2CppString>) = "WriteText";
             virtual(28) fn WriteText_XmlDictionaryString0(value: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteText";

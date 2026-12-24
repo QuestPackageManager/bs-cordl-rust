@@ -35,7 +35,7 @@ cordl_type! {
             inst fn ProcessChanges(stats: __il::ByRefMut<crate::UnityEngine::UIElements::UIR::ChainBuilderStats>);
             inst fn Reset();
             inst fn _ctor() = ".ctor";
-            inst fn get_dirtyTracker() -> __il::ByRefMut<crate::UnityEngine::UIElements::UIR::DepthOrderedDirtyTracking>;
+            inst fn get_dirtyTracker() -> crate::UnityEngine::UIElements::UIR::DepthOrderedDirtyTracking as __il::ByRefMut<crate::UnityEngine::UIElements::UIR::DepthOrderedDirtyTracking>;
             inst fn get_firstCommand() -> __il::Gc<crate::UnityEngine::UIElements::UIR::RenderChainCommand>;
             inst fn get_isRootRenderTree() -> bool;
             inst fn get_renderTreeManager() -> __il::Gc<crate::UnityEngine::UIElements::UIR::RenderTreeManager>;

@@ -10,7 +10,7 @@ cordl_type! {
             static fn CreateCharactersAllowedInHeaderNames() -> __il::Gc<__il::Il2CppArray<bool>>;
             static fn CreateCharactersAllowedInQuotedStrings() -> __il::Gc<__il::Il2CppArray<bool>>;
             static fn CreateCharactersAllowedInTokens() -> __il::Gc<__il::Il2CppArray<bool>>;
-            static fn IsAllowedWhiteSpace(c: char) -> bool;
+            static fn IsAllowedWhiteSpace(c: __il::Il2CppChar) -> bool;
         }
     }
 }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerConnectedPlayerBombNoteController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerConnectedPlayerBombNoteController", feature = "MultiplayerConnectedPlayerBombNoteController")]
-    class MultiplayerConnectedPlayerBombNoteController: crate::GlobalNamespace::MultiplayerConnectedPlayerNoteController {
+    class MultiplayerConnectedPlayerBombNoteController: crate::GlobalNamespace::MultiplayerConnectedPlayerNoteController, marker = UnityObject {
         types {
             #[cfg(feature = "MultiplayerConnectedPlayerBombNoteController+Pool")]
             pub Pool = crate::GlobalNamespace::MultiplayerConnectedPlayerBombNoteController_Pool;

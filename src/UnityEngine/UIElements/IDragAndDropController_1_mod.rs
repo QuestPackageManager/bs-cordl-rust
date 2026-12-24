@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+IDragAndDropController_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "IDragAndDropController`1", feature = "UnityEngine+UIElements+IDragAndDropController_1")]
-    interface IDragAndDropController_1<TArgs> {
+    interface IDragAndDropController_1<TArgs>, contract = IDragAndDropController_1_Methods {
         methods {
             virtual(0) fn CanStartDrag(itemIds: __il::Gc<crate::System::Collections::Generic::IEnumerable_1<i32>>) -> bool;
             virtual(4) fn DragCleanup();

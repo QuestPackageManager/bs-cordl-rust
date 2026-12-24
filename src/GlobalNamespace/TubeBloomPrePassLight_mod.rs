@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TubeBloomPrePassLight")]
 cordl_type! {
     #[il2cpp("", "TubeBloomPrePassLight", feature = "TubeBloomPrePassLight")]
-    class TubeBloomPrePassLight: crate::GlobalNamespace::BloomPrePassLight {
+    class TubeBloomPrePassLight: crate::GlobalNamespace::BloomPrePassLight, marker = UnityObject {
         fields {
             pub _mainEffectPostProcessEnabled: __il::Gc<crate::GlobalNamespace::BoolSO>,
             pub _width: f32,

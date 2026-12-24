@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+PanelRaycaster")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "PanelRaycaster", feature = "UnityEngine+UIElements+PanelRaycaster")]
-    class PanelRaycaster: crate::UnityEngine::EventSystems::BaseRaycaster {
+    class PanelRaycaster: crate::UnityEngine::EventSystems::BaseRaycaster, marker = UnityObject {
         implements {
             crate::UnityEngine::UIElements::IRuntimePanelComponent,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IBeatmapLevelLoader")]
 cordl_type! {
     #[il2cpp("", "IBeatmapLevelLoader", feature = "IBeatmapLevelLoader")]
-    interface IBeatmapLevelLoader {
+    interface IBeatmapLevelLoader, contract = IBeatmapLevelLoader_Methods {
         implements {
             crate::System::IDisposable,
         }

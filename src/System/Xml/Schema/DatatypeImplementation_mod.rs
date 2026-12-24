@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Schema+DatatypeImplementation")]
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "DatatypeImplementation", feature = "System+Xml+Schema+DatatypeImplementation")]
-    class DatatypeImplementation: crate::System::Xml::Schema::XmlSchemaDatatype {
+    class DatatypeImplementation: crate::System::Xml::Schema::XmlSchemaDatatype, contract = DatatypeImplementation_Methods {
         fields {
             pub variety: crate::System::Xml::Schema::XmlSchemaDatatypeVariety,
             pub restriction: __il::Gc<crate::System::Xml::Schema::RestrictionFacets>,
@@ -50,12 +50,12 @@ cordl_type! {
             virtual(18) fn get_FacetsChecker() -> __il::Gc<crate::System::Xml::Schema::FacetsChecker>;
             virtual(10) fn get_HasLexicalFacets() -> bool;
             virtual(11) fn get_HasValueFacets() -> bool;
-            virtual(26) fn get_ListValueType() -> __il::Gc<crate::System::Type>;
+            abstract(26) fn get_ListValueType() -> __il::Gc<crate::System::Type>;
             virtual(13) fn get_Restriction() -> __il::Gc<crate::System::Xml::Schema::RestrictionFacets>;
             virtual(5) fn get_TokenizedType() -> crate::System::Xml::XmlTokenizedType;
             virtual(8) fn get_TypeCode() -> crate::System::Xml::Schema::XmlTypeCode;
             static fn get_UntypedAtomicType() -> __il::Gc<crate::System::Xml::Schema::XmlSchemaSimpleType>;
-            virtual(27) fn get_ValidRestrictionFlags() -> crate::System::Xml::Schema::RestrictionFlags;
+            abstract(27) fn get_ValidRestrictionFlags() -> crate::System::Xml::Schema::RestrictionFlags;
             virtual(12) fn get_ValueConverter() -> __il::Gc<crate::System::Xml::Schema::XmlValueConverter>;
             virtual(4) fn get_ValueType() -> __il::Gc<crate::System::Type>;
             virtual(7) fn get_Variety() -> crate::System::Xml::Schema::XmlSchemaDatatypeVariety;

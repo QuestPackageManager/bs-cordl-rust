@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ComboUIController")]
 cordl_type! {
     #[il2cpp("", "ComboUIController", feature = "ComboUIController")]
-    class ComboUIController: crate::UnityEngine::MonoBehaviour {
+    class ComboUIController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _comboText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _animator: __il::Gc<crate::UnityEngine::Animator>,

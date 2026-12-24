@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+TlsSigner")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "TlsSigner", feature = "Org+BouncyCastle+Crypto+Tls+TlsSigner")]
-    interface TlsSigner {
+    interface TlsSigner, contract = TlsSigner_Methods {
         methods {
             virtual(5) fn CreateSigner_AsymmetricKeyParameter0(privateKey: __il::Gc<crate::Org::BouncyCastle::Crypto::AsymmetricKeyParameter>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::ISigner> = "CreateSigner";
             virtual(6) fn CreateSigner_SignatureAndHashAlgorithm_AsymmetricKeyParameter1(algorithm: __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::SignatureAndHashAlgorithm>, privateKey: __il::Gc<crate::Org::BouncyCastle::Crypto::AsymmetricKeyParameter>) -> __il::Gc<crate::Org::BouncyCastle::Crypto::ISigner> = "CreateSigner";

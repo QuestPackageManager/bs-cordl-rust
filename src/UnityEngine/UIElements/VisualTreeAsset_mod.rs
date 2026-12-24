@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+VisualTreeAsset")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "VisualTreeAsset", feature = "UnityEngine+UIElements+VisualTreeAsset")]
-    class VisualTreeAsset: crate::UnityEngine::ScriptableObject {
+    class VisualTreeAsset: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub m_ImportedWithErrors: bool,
             pub m_HasEditorElements: bool,

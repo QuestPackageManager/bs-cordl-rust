@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+Utility+VFXRaycastBinder")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXRaycastBinder", feature = "UnityEngine+VFX+Utility+VFXRaycastBinder")]
-    class VFXRaycastBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase {
+    class VFXRaycastBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase, marker = UnityObject {
         fields {
             pub m_TargetPosition: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,
             pub m_TargetNormal: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,

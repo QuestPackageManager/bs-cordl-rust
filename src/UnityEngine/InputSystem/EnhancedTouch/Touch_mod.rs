@@ -38,7 +38,7 @@ cordl_type! {
             inst fn get_delta() -> crate::UnityEngine::Vector2;
             inst fn get_displayIndex() -> i32;
             inst fn get_ended() -> bool;
-            inst fn get_extraData() -> __il::ByRefMut<crate::UnityEngine::InputSystem::EnhancedTouch::Touch_ExtraDataPerTouchState>;
+            inst fn get_extraData() -> crate::UnityEngine::InputSystem::EnhancedTouch::Touch_ExtraDataPerTouchState as __il::ByRefMut<crate::UnityEngine::InputSystem::EnhancedTouch::Touch_ExtraDataPerTouchState>;
             inst fn get_finger() -> __il::Gc<crate::UnityEngine::InputSystem::EnhancedTouch::Finger>;
             static fn get_fingers() -> crate::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<__il::Gc<crate::UnityEngine::InputSystem::EnhancedTouch::Finger>>;
             inst fn get_history() -> crate::UnityEngine::InputSystem::EnhancedTouch::TouchHistory;
@@ -54,7 +54,7 @@ cordl_type! {
             static fn get_screens() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::UnityEngine::InputSystem::Touchscreen>>>;
             inst fn get_startScreenPosition() -> crate::UnityEngine::Vector2;
             inst fn get_startTime() -> f64;
-            inst fn get_state() -> __il::ByRefMut<crate::UnityEngine::InputSystem::LowLevel::TouchState>;
+            inst fn get_state() -> crate::UnityEngine::InputSystem::LowLevel::TouchState as __il::ByRefMut<crate::UnityEngine::InputSystem::LowLevel::TouchState>;
             inst fn get_tapCount() -> i32;
             inst fn get_time() -> f64;
             inst fn get_touchId() -> i32;

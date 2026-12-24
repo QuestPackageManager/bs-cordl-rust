@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VideoProjectionEffect")]
 cordl_type! {
     #[il2cpp("", "VideoProjectionEffect", feature = "VideoProjectionEffect")]
-    class VideoProjectionEffect: crate::UnityEngine::MonoBehaviour {
+    class VideoProjectionEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _videoProjectionDataModel: __il::Gc<crate::GlobalNamespace::VideoProjectionDataModelSO>,
             pub _videoPlayer: __il::Gc<crate::GlobalNamespace::SongTimeSyncedVideoPlayer>,
@@ -73,7 +73,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_VideoProjectionEffect+VideoProjectionBehavior")]
 cordl_type! {
     #[il2cpp("", "VideoProjectionEffect/VideoProjectionBehavior", feature = "VideoProjectionEffect+VideoProjectionBehavior")]
-    class VideoProjectionEffect_VideoProjectionBehavior: __il::Il2CppObject {
+    class VideoProjectionEffect_VideoProjectionBehavior: __il::Il2CppObject, contract = VideoProjectionEffect_VideoProjectionBehavior_Methods {
         fields {
             pub _coverLoaded: bool,
             pub _eventValue: i32,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ILogger")]
 cordl_type! {
     #[il2cpp("UnityEngine", "ILogger", feature = "UnityEngine+ILogger")]
-    interface ILogger {
+    interface ILogger, contract = ILogger_Methods {
         implements {
             crate::UnityEngine::ILogHandler,
         }

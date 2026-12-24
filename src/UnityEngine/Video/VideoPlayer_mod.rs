@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Video+VideoPlayer")]
 cordl_type! {
     #[il2cpp("UnityEngine.Video", "VideoPlayer", feature = "UnityEngine+Video+VideoPlayer")]
-    class VideoPlayer: crate::UnityEngine::Behaviour {
+    class VideoPlayer: crate::UnityEngine::Behaviour, marker = UnityObject {
         fields {
             pub prepareCompleted: __il::Gc<crate::UnityEngine::Video::VideoPlayer_EventHandler>,
             pub loopPointReached: __il::Gc<crate::UnityEngine::Video::VideoPlayer_EventHandler>,

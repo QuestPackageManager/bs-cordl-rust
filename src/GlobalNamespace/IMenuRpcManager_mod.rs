@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IMenuRpcManager")]
 cordl_type! {
     #[il2cpp("", "IMenuRpcManager", feature = "IMenuRpcManager")]
-    interface IMenuRpcManager {
+    interface IMenuRpcManager, contract = IMenuRpcManager_Methods {
         implements {
             crate::System::IDisposable,
         }

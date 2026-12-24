@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+AudioReverbZone")]
 cordl_type! {
     #[il2cpp("UnityEngine", "AudioReverbZone", feature = "UnityEngine+AudioReverbZone")]
-    class AudioReverbZone: crate::UnityEngine::Behaviour {
+    class AudioReverbZone: crate::UnityEngine::Behaviour, marker = UnityObject {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";

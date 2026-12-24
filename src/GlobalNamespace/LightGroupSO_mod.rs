@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightGroupSO")]
 cordl_type! {
     #[il2cpp("", "LightGroupSO", feature = "LightGroupSO")]
-    class LightGroupSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class LightGroupSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         implements {
             crate::GlobalNamespace::ILightGroup,
         }

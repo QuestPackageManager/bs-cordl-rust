@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LeaderboardTableCell")]
 cordl_type! {
     #[il2cpp("", "LeaderboardTableCell", feature = "LeaderboardTableCell")]
-    class LeaderboardTableCell: crate::HMUI::TableCell {
+    class LeaderboardTableCell: crate::HMUI::TableCell, marker = UnityObject {
         fields {
             pub _rankText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _playerNameText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

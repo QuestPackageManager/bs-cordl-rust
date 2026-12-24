@@ -10,7 +10,7 @@ cordl_type! {
         }
         methods {
             virtual(4) fn Fallback(bytesUnknown: __il::Gc<__il::Il2CppArray<u8>>, index: i32) -> bool;
-            virtual(5) fn GetNextChar() -> char;
+            virtual(5) fn GetNextChar() -> __il::Il2CppChar;
             virtual(9) fn InternalFallback(bytes: __il::Gc<__il::Il2CppArray<u8>>, pBytes: __il::Gc<__il::Il2CppObject>) -> i32;
             ctor fn New(fallback: __il::Gc<crate::System::Text::DecoderReplacementFallback>);
             virtual(7) fn Reset();

@@ -19,7 +19,7 @@ cordl_type! {
             pub hadDoubleBracket: bool,
             pub inAttributeValue: bool,
             pub bufBytesUsed: i32,
-            pub bufChars: __il::Gc<__il::Il2CppArray<char>>,
+            pub bufChars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub encoder: __il::Gc<crate::System::Text::Encoder>,
             pub writer: __il::Gc<crate::System::IO::TextWriter>,
             pub trackTextContent: bool,
@@ -41,7 +41,7 @@ cordl_type! {
             static fn AmpEntity(pDst: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppObject>;
             static fn CarriageReturnEntity(pDst: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppObject>;
             inst fn ChangeTextContentMark(value: bool);
-            static fn CharEntity(pDst: __il::Gc<__il::Il2CppObject>, ch: char) -> __il::Gc<__il::Il2CppObject>;
+            static fn CharEntity(pDst: __il::Gc<__il::Il2CppObject>, ch: __il::Il2CppChar) -> __il::Gc<__il::Il2CppObject>;
             virtual(28) fn Close();
             inst fn EncodeChar(pSrc: __il::ByRefMut<__il::Gc<__il::Il2CppObject>>, pSrcEnd: __il::Gc<__il::Il2CppObject>, pDst: __il::ByRefMut<__il::Gc<__il::Il2CppObject>>);
             inst fn EncodeChars(startOffset: i32, endOffset: i32, writeAllToStream: bool);
@@ -68,8 +68,8 @@ cordl_type! {
             inst fn WriteAttributeTextBlock(pSrc: __il::Gc<__il::Il2CppObject>, pSrcEnd: __il::Gc<__il::Il2CppObject>);
             virtual(14) fn WriteCData(text: __il::Gc<__il::Il2CppString>);
             inst fn WriteCDataSection(text: __il::Gc<__il::Il2CppString>);
-            virtual(18) fn WriteCharEntity(ch: char);
-            virtual(22) fn WriteChars(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32);
+            virtual(18) fn WriteCharEntity(ch: __il::Il2CppChar);
+            virtual(22) fn WriteChars(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32);
             virtual(15) fn WriteComment(text: __il::Gc<__il::Il2CppString>);
             inst fn WriteCommentOrPi(text: __il::Gc<__il::Il2CppString>, stopChar: i32);
             virtual(8) fn WriteDocType(name: __il::Gc<__il::Il2CppString>, pubid: __il::Gc<__il::Il2CppString>, sysid: __il::Gc<__il::Il2CppString>, subset: __il::Gc<__il::Il2CppString>);
@@ -83,13 +83,13 @@ cordl_type! {
             inst fn WriteNewLine(pDst: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppObject>;
             virtual(16) fn WriteProcessingInstruction(name: __il::Gc<__il::Il2CppString>, text: __il::Gc<__il::Il2CppString>);
             inst fn WriteRawWithCharChecking(pSrcBegin: __il::Gc<__il::Il2CppObject>, pSrcEnd: __il::Gc<__il::Il2CppObject>);
-            virtual(23) fn WriteRaw_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) = "WriteRaw";
+            virtual(23) fn WriteRaw_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) = "WriteRaw";
             virtual(24) fn WriteRaw_Il2CppString1(data: __il::Gc<__il::Il2CppString>) = "WriteRaw";
             virtual(12) fn WriteStartAttribute(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>);
             virtual(9) fn WriteStartElement(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>);
             virtual(56) fn WriteStartNamespaceDeclaration(prefix: __il::Gc<__il::Il2CppString>);
             virtual(20) fn WriteString(text: __il::Gc<__il::Il2CppString>);
-            virtual(21) fn WriteSurrogateCharEntity(lowChar: char, highChar: char);
+            virtual(21) fn WriteSurrogateCharEntity(lowChar: __il::Il2CppChar, highChar: __il::Il2CppChar);
             virtual(19) fn WriteWhitespace(ws: __il::Gc<__il::Il2CppString>);
             virtual(48) fn WriteXmlDeclaration_Il2CppString1(xmldecl: __il::Gc<__il::Il2CppString>) = "WriteXmlDeclaration";
             virtual(47) fn WriteXmlDeclaration_XmlStandalone0(standalone: crate::System::Xml::XmlStandalone) = "WriteXmlDeclaration";

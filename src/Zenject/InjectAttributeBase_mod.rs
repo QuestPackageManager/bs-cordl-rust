@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+InjectAttributeBase")]
 cordl_type! {
     #[il2cpp("Zenject", "InjectAttributeBase", feature = "Zenject+InjectAttributeBase")]
-    class InjectAttributeBase: crate::Zenject::Internal::PreserveAttribute {
+    class InjectAttributeBase: crate::Zenject::Internal::PreserveAttribute, contract = InjectAttributeBase_Methods {
         fields {
             pub _Optional_k__BackingField: bool,
             pub _Id_k__BackingField: __il::Gc<__il::Il2CppObject>,

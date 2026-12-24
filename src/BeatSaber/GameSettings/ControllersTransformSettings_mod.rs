@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+GameSettings+ControllersTransformSettings")]
 cordl_type! {
     #[il2cpp("BeatSaber.GameSettings", "ControllersTransformSettings", feature = "BeatSaber+GameSettings+ControllersTransformSettings")]
-    class ControllersTransformSettings: crate::UnityEngine::MonoBehaviour {
+    class ControllersTransformSettings: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _isLeft: bool,
             pub _posXSlider: __il::Gc<crate::HMUI::RangeValuesTextSlider>,

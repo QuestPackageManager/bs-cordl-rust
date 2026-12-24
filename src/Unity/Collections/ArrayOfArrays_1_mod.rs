@@ -30,7 +30,7 @@ cordl_type! {
             inst fn get_BlockSizeInBytes() -> i32;
             inst fn get_BlockSizeInElements() -> i32;
             inst fn get_Capacity() -> i32;
-            inst fn get_Item(elementIndex: i32) -> __il::ByRefMut<T>;
+            inst fn get_Item(elementIndex: i32) -> T as __il::ByRefMut<T>;
             inst fn get_Length() -> i32;
         }
     }

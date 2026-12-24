@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ParticleSystemLightWithIds")]
 cordl_type! {
     #[il2cpp("", "ParticleSystemLightWithIds", feature = "ParticleSystemLightWithIds")]
-    class ParticleSystemLightWithIds: crate::GlobalNamespace::RuntimeLightWithIds {
+    class ParticleSystemLightWithIds: crate::GlobalNamespace::RuntimeLightWithIds, marker = UnityObject {
         fields {
             pub _particleSystem: __il::Gc<crate::UnityEngine::ParticleSystem>,
             pub _setOnlyOnce: bool,

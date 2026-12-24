@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MenuLightsManager")]
 cordl_type! {
     #[il2cpp("", "MenuLightsManager", feature = "MenuLightsManager")]
-    class MenuLightsManager: crate::UnityEngine::MonoBehaviour {
+    class MenuLightsManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _defaultPreset: __il::Gc<crate::GlobalNamespace::MenuLightsPresetSO>,
             pub _lightManager: __il::Gc<crate::GlobalNamespace::LightWithIdManager>,

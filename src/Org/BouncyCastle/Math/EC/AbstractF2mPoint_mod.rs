@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Math+EC+AbstractF2mPoint")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Math.EC", "AbstractF2mPoint", feature = "Org+BouncyCastle+Math+EC+AbstractF2mPoint")]
-    class AbstractF2mPoint: crate::Org::BouncyCastle::Math::EC::ECPointBase {
+    class AbstractF2mPoint: crate::Org::BouncyCastle::Math::EC::ECPointBase, contract = AbstractF2mPoint_Methods {
         methods {
             ctor fn New_Il2CppArray__cordl_bool1(curve: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECCurve>, x: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>, y: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>, zs: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>>>, withCompression: bool);
             ctor fn New__cordl_bool0(curve: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECCurve>, x: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>, y: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>, withCompression: bool);

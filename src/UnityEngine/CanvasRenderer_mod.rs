@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+CanvasRenderer")]
 cordl_type! {
     #[il2cpp("UnityEngine", "CanvasRenderer", feature = "UnityEngine+CanvasRenderer")]
-    class CanvasRenderer: crate::UnityEngine::Component {
+    class CanvasRenderer: crate::UnityEngine::Component, marker = UnityObject {
         fields {
             pub _isMask_k__BackingField: bool,
         }

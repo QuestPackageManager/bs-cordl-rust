@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DirectionalLight")]
 cordl_type! {
     #[il2cpp("", "DirectionalLight", feature = "DirectionalLight")]
-    class DirectionalLight: crate::UnityEngine::MonoBehaviour {
+    class DirectionalLight: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub color: crate::UnityEngine::Color,
             pub intensity: f32,

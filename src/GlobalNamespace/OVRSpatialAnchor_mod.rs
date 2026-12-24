@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSpatialAnchor")]
 cordl_type! {
     #[il2cpp("", "OVRSpatialAnchor", feature = "OVRSpatialAnchor")]
-    class OVRSpatialAnchor: crate::UnityEngine::MonoBehaviour {
+    class OVRSpatialAnchor: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _startCalled: bool,
             pub _requestId: u64,

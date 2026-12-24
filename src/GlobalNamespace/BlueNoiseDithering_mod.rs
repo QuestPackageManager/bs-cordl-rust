@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BlueNoiseDithering")]
 cordl_type! {
     #[il2cpp("", "BlueNoiseDithering", feature = "BlueNoiseDithering")]
-    class BlueNoiseDithering: crate::GlobalNamespace::PersistentScriptableObject {
+    class BlueNoiseDithering: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _noiseTexture: __il::Gc<crate::UnityEngine::Texture2D>,
         }

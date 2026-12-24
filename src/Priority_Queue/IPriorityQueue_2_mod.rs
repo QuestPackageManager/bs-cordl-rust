@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Priority_Queue+IPriorityQueue_2")]
 cordl_type! {
     #[il2cpp("Priority_Queue", "IPriorityQueue`2", feature = "Priority_Queue+IPriorityQueue_2")]
-    interface IPriorityQueue_2<TItem, TPriority> {
+    interface IPriorityQueue_2<TItem, TPriority>, contract = IPriorityQueue_2_Methods {
         implements {
             crate::System::Collections::Generic::IEnumerable_1<TItem>,
             crate::System::Collections::IEnumerable,

@@ -20,14 +20,14 @@ cordl_type! {
             pub failureMessageID: __il::Gc<__il::Il2CppString>,
             pub failureMessageFormatArgument: __il::Gc<__il::Il2CppObject>,
             pub failureArgumentName: __il::Gc<__il::Il2CppString>,
-            pub originalDateTimeString: crate::System::ReadOnlySpan_1<char>,
-            pub failedFormatSpecifier: crate::System::ReadOnlySpan_1<char>,
+            pub originalDateTimeString: crate::System::ReadOnlySpan_1<__il::Il2CppChar>,
+            pub failedFormatSpecifier: crate::System::ReadOnlySpan_1<__il::Il2CppChar>,
         }
         methods {
-            inst fn Init(originalDateTimeString: crate::System::ReadOnlySpan_1<char>);
+            inst fn Init(originalDateTimeString: crate::System::ReadOnlySpan_1<__il::Il2CppChar>);
             inst fn SetBadDateTimeFailure();
             inst fn SetBadFormatSpecifierFailure_0() = "SetBadFormatSpecifierFailure";
-            inst fn SetBadFormatSpecifierFailure_ReadOnlySpan_1_1(failedFormatSpecifier: crate::System::ReadOnlySpan_1<char>) = "SetBadFormatSpecifierFailure";
+            inst fn SetBadFormatSpecifierFailure_ReadOnlySpan_1_1(failedFormatSpecifier: crate::System::ReadOnlySpan_1<__il::Il2CppChar>) = "SetBadFormatSpecifierFailure";
             inst fn SetDate(year: i32, month: i32, day: i32);
             inst fn SetFailure_Il2CppObject1(failure: crate::System::ParseFailureKind, failureMessageID: __il::Gc<__il::Il2CppString>, failureMessageFormatArgument: __il::Gc<__il::Il2CppObject>) = "SetFailure";
             inst fn SetFailure_Il2CppObject_Il2CppString2(failure: crate::System::ParseFailureKind, failureMessageID: __il::Gc<__il::Il2CppString>, failureMessageFormatArgument: __il::Gc<__il::Il2CppObject>, failureArgumentName: __il::Gc<__il::Il2CppString>) = "SetFailure";

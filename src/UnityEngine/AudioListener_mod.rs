@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+AudioListener")]
 cordl_type! {
     #[il2cpp("UnityEngine", "AudioListener", feature = "UnityEngine+AudioListener")]
-    class AudioListener: crate::UnityEngine::AudioBehaviour {
+    class AudioListener: crate::UnityEngine::AudioBehaviour, marker = UnityObject {
         methods {
             static fn GetOutputDataHelper(samples: __il::Gc<__il::Il2CppArray<f32>>, channel: i32);
             static fn GetOutputDataHelper_Injected(samples: __il::ByRefMut<crate::UnityEngine::Bindings::BlittableArrayWrapper>, channel: i32);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+ProbeVolumeBakingSet")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeVolumeBakingSet", feature = "UnityEngine+Rendering+ProbeVolumeBakingSet")]
-    class ProbeVolumeBakingSet: crate::UnityEngine::ScriptableObject {
+    class ProbeVolumeBakingSet: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+KeyedFactoryBase_2")]
 cordl_type! {
     #[il2cpp("Zenject", "KeyedFactoryBase`2", feature = "Zenject+KeyedFactoryBase_2")]
-    class KeyedFactoryBase_2<TBase, TKey>: __il::Il2CppObject {
+    class KeyedFactoryBase_2<TBase, TKey>: __il::Il2CppObject, contract = KeyedFactoryBase_2_Methods {
         implements {
             crate::Zenject::IValidatable,
         }
@@ -27,7 +27,7 @@ cordl_type! {
             inst fn _ctor() = ".ctor";
             inst fn get_Container() -> __il::Gc<crate::Zenject::DiContainer>;
             inst fn get_Keys() -> __il::Gc<crate::System::Collections::Generic::ICollection_1<TKey>>;
-            virtual(5) fn get_ProvidedTypes() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::System::Type>>>;
+            abstract(5) fn get_ProvidedTypes() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::System::Type>>>;
             inst fn get_TypeMap() -> __il::Gc<crate::System::Collections::Generic::Dictionary_2<TKey, __il::Gc<crate::System::Type>>>;
         }
     }

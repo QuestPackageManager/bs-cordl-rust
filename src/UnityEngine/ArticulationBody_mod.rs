@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ArticulationBody")]
 cordl_type! {
     #[il2cpp("UnityEngine", "ArticulationBody", feature = "UnityEngine+ArticulationBody")]
-    class ArticulationBody: crate::UnityEngine::Behaviour {
+    class ArticulationBody: crate::UnityEngine::Behaviour, marker = UnityObject {
         methods {
             inst fn AddForceAtPosition_ForceMode0(force: crate::UnityEngine::Vector3, position: crate::UnityEngine::Vector3, mode: crate::UnityEngine::ForceMode) = "AddForceAtPosition";
             static fn AddForceAtPosition_Injected(_unity_self: crate::System::IntPtr, force: __il::ByRef<crate::UnityEngine::Vector3>, position: __il::ByRef<crate::UnityEngine::Vector3>, mode: crate::UnityEngine::ForceMode);

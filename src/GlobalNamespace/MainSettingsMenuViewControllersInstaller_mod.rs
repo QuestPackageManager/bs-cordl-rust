@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MainSettingsMenuViewControllersInstaller")]
 cordl_type! {
     #[il2cpp("", "MainSettingsMenuViewControllersInstaller", feature = "MainSettingsMenuViewControllersInstaller")]
-    class MainSettingsMenuViewControllersInstaller: crate::Zenject::MonoInstaller {
+    class MainSettingsMenuViewControllersInstaller: crate::Zenject::MonoInstaller, marker = UnityObject {
         fields {
             pub _defaultSettingsMenuViewController: __il::Gc<crate::GlobalNamespace::MainSettingsMenuViewController>,
             pub _oculusPCSettingsMenuViewController: __il::Gc<crate::GlobalNamespace::MainSettingsMenuViewController>,

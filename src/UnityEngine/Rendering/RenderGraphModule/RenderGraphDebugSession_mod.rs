@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+RenderGraphModule+RenderGraphDebugSession")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule", "RenderGraphDebugSession", feature = "UnityEngine+Rendering+RenderGraphModule+RenderGraphDebugSession")]
-    class RenderGraphDebugSession: __il::Il2CppObject {
+    class RenderGraphDebugSession: __il::Il2CppObject, contract = RenderGraphDebugSession_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -34,7 +34,7 @@ cordl_type! {
             static fn get_currentDebugSession() -> __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession>;
             inst fn get_debugDataContainer() -> __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::RenderGraphDebugSession_DebugDataContainer>;
             static fn get_hasActiveDebugSession() -> bool;
-            virtual(5) fn get_isActive() -> bool;
+            abstract(5) fn get_isActive() -> bool;
             static fn remove_onDebugDataUpdated(value: __il::Gc<crate::System::Action_2<__il::Gc<__il::Il2CppString>, crate::UnityEngine::EntityId>>);
             static fn remove_onRegisteredGraphsChanged(value: __il::Gc<crate::System::Action>);
         }

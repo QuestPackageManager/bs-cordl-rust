@@ -8,7 +8,7 @@ cordl_type! {
             pub m_TextProcessingArray: __il::Gc<__il::Il2CppArray<crate::UnityEngine::TextCore::Text::TextProcessingElement>>,
             pub m_InternalTextProcessingArraySize: i32,
             pub m_VertexBufferAutoSizeReduction: bool,
-            pub m_HtmlTag: __il::Gc<__il::Il2CppArray<char>>,
+            pub m_HtmlTag: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub m_HighlightState: crate::UnityEngine::TextCore::Text::HighlightState,
             pub m_IsIgnoringAlignment: bool,
             pub m_IsTextTruncated: bool,

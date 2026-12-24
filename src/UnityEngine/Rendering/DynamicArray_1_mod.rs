@@ -43,7 +43,7 @@ cordl_type! {
             inst fn _ctor_DynamicArray_1_3(deepCopy: __il::Gc<crate::UnityEngine::Rendering::DynamicArray_1<T>>) = ".ctor";
             inst fn _ctor_i32_1(_cordl_size: i32) = ".ctor";
             inst fn _ctor_i32__cordl_bool2(capacity: i32, resize: bool) = ".ctor";
-            inst fn get_Item(index: i32) -> __il::ByRefMut<T>;
+            inst fn get_Item(index: i32) -> T as __il::ByRefMut<T>;
             inst fn get_capacity() -> i32;
             inst fn get_size() -> i32;
             static fn op_Implicit_DynamicArray_1_0(array: __il::Gc<crate::UnityEngine::Rendering::DynamicArray_1<T>>) -> __il::Gc<__il::Il2CppArray<T>> = "op_Implicit";
@@ -65,7 +65,7 @@ cordl_type! {
             inst fn MoveNext() -> bool;
             inst fn Reset();
             inst fn _ctor(setOwner: __il::Gc<crate::UnityEngine::Rendering::DynamicArray_1<T>>) = ".ctor";
-            inst fn get_Current() -> __il::ByRefMut<T>;
+            inst fn get_Current() -> T as __il::ByRefMut<T>;
         }
     }
 }
@@ -99,7 +99,7 @@ cordl_type! {
             inst fn MoveNext() -> bool;
             inst fn Reset();
             inst fn _ctor(setOwner: __il::Gc<crate::UnityEngine::Rendering::DynamicArray_1<T>>, first: i32, numItems: i32) = ".ctor";
-            inst fn get_Current() -> __il::ByRefMut<T>;
+            inst fn get_Current() -> T as __il::ByRefMut<T>;
         }
     }
 }

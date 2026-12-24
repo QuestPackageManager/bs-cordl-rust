@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CreateServerViewController")]
 cordl_type! {
     #[il2cpp("", "CreateServerViewController", feature = "CreateServerViewController")]
-    class CreateServerViewController: crate::HMUI::ViewController {
+    class CreateServerViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _createServerButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _cancelCreateServerButton: __il::Gc<crate::UnityEngine::UI::Button>,

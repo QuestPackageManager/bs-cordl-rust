@@ -70,12 +70,12 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Net+TimerThread+Queue")]
 cordl_type! {
     #[il2cpp("System.Net", "TimerThread/Queue", feature = "System+Net+TimerThread+Queue")]
-    class TimerThread_Queue: __il::Il2CppObject {
+    class TimerThread_Queue: __il::Il2CppObject, contract = TimerThread_Queue_Methods {
         fields {
             pub m_DurationMilliseconds: i32,
         }
         methods {
-            virtual(4) fn CreateTimer(callback: __il::Gc<crate::System::Net::TimerThread_Callback>, context: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::System::Net::TimerThread_Timer>;
+            abstract(4) fn CreateTimer(callback: __il::Gc<crate::System::Net::TimerThread_Callback>, context: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::System::Net::TimerThread_Timer>;
             ctor fn New(durationMilliseconds: i32);
             inst fn _ctor(durationMilliseconds: i32) = ".ctor";
             inst fn get_Duration() -> i32;
@@ -85,7 +85,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Net+TimerThread+Timer")]
 cordl_type! {
     #[il2cpp("System.Net", "TimerThread/Timer", feature = "System+Net+TimerThread+Timer")]
-    class TimerThread_Timer: __il::Il2CppObject {
+    class TimerThread_Timer: __il::Il2CppObject, contract = TimerThread_Timer_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -94,12 +94,12 @@ cordl_type! {
             pub m_DurationMilliseconds: i32,
         }
         methods {
-            virtual(5) fn Cancel() -> bool;
+            abstract(5) fn Cancel() -> bool;
             inst fn Dispose();
             ctor fn New(durationMilliseconds: i32);
             inst fn _ctor(durationMilliseconds: i32) = ".ctor";
             inst fn get_Expiration() -> i32;
-            virtual(6) fn get_HasExpired() -> bool;
+            abstract(6) fn get_HasExpired() -> bool;
             inst fn get_StartTime() -> i32;
         }
     }

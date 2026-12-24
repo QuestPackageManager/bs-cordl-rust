@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+UnityExtension+SerializableHashSet_1")]
 cordl_type! {
     #[il2cpp("BGLib.UnityExtension", "SerializableHashSet`1", feature = "BGLib+UnityExtension+SerializableHashSet_1")]
-    class SerializableHashSet_1<T>: crate::BGLib::UnityExtension::SerializableHashSetBase {
+    class SerializableHashSet_1<T>: crate::BGLib::UnityExtension::SerializableHashSetBase, contract = SerializableHashSet_1_Methods {
         implements {
             crate::System::Collections::Generic::ICollection_1<T>,
             crate::System::Collections::Generic::IEnumerable_1<T>,

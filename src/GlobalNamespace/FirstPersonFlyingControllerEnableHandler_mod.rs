@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FirstPersonFlyingControllerEnableHandler")]
 cordl_type! {
     #[il2cpp("", "FirstPersonFlyingControllerEnableHandler", feature = "FirstPersonFlyingControllerEnableHandler")]
-    class FirstPersonFlyingControllerEnableHandler: crate::UnityEngine::MonoBehaviour {
+    class FirstPersonFlyingControllerEnableHandler: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _flyingController: __il::Gc<crate::GlobalNamespace::FirstPersonFlyingController>,
             pub _commandLineParserResult: crate::BGLib::DotnetExtension::CommandLine::CommandLineParserResult,

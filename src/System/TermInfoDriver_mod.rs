@@ -24,7 +24,7 @@ cordl_type! {
             pub windowHeight: i32,
             pub bufferHeight: i32,
             pub bufferWidth: i32,
-            pub buffer: __il::Gc<__il::Il2CppArray<char>>,
+            pub buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub readpos: i32,
             pub writepos: i32,
             pub keypadXmit: __il::Gc<__il::Il2CppString>,
@@ -45,7 +45,7 @@ cordl_type! {
             pub rl_startx: i32,
             pub rl_starty: i32,
             pub control_characters: __il::Gc<__il::Il2CppArray<u8>>,
-            pub echobuf: __il::Gc<__il::Il2CppArray<char>>,
+            pub echobuf: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub echon: i32,
         }
         methods {
@@ -64,10 +64,10 @@ cordl_type! {
             inst fn InitKeys();
             inst fn InputPending() -> bool;
             inst fn IsSpecialKey_ConsoleKeyInfo0(key: crate::System::ConsoleKeyInfo) -> bool = "IsSpecialKey";
-            inst fn IsSpecialKey__cordl_char1(c: char) -> bool = "IsSpecialKey";
+            inst fn IsSpecialKey_Il2CppChar1(c: __il::Il2CppChar) -> bool = "IsSpecialKey";
             ctor fn New(term: __il::Gc<__il::Il2CppString>);
-            inst fn QueueEcho(c: char);
-            inst fn Read(dest: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) -> i32;
+            inst fn QueueEcho(c: __il::Il2CppChar);
+            inst fn Read(dest: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) -> i32;
             inst fn ReadKey(intercept: bool) -> crate::System::ConsoleKeyInfo;
             inst fn ReadKeyInternal(fresh: __il::ByRefMut<bool>) -> crate::System::ConsoleKeyInfo;
             inst fn ReadLine() -> __il::Gc<__il::Il2CppString>;
@@ -78,7 +78,7 @@ cordl_type! {
             static fn TryTermInfoDir(dir: __il::Gc<__il::Il2CppString>, term: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             inst fn WriteConsole(str: __il::Gc<__il::Il2CppString>);
             inst fn WriteSpecialKey_ConsoleKeyInfo0(key: crate::System::ConsoleKeyInfo) = "WriteSpecialKey";
-            inst fn WriteSpecialKey__cordl_char1(c: char) = "WriteSpecialKey";
+            inst fn WriteSpecialKey_Il2CppChar1(c: __il::Il2CppChar) = "WriteSpecialKey";
             inst fn _ctor(term: __il::Gc<__il::Il2CppString>) = ".ctor";
             inst fn get_Initialized() -> bool;
             inst fn get_WindowHeight() -> i32;

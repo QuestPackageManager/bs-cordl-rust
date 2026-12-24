@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+SpatialTracking+TrackedPoseDriver")]
 cordl_type! {
     #[il2cpp("UnityEngine.SpatialTracking", "TrackedPoseDriver", feature = "UnityEngine+SpatialTracking+TrackedPoseDriver")]
-    class TrackedPoseDriver: crate::UnityEngine::MonoBehaviour {
+    class TrackedPoseDriver: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_Device: crate::UnityEngine::SpatialTracking::TrackedPoseDriver_DeviceType,
             pub m_PoseSource: crate::UnityEngine::SpatialTracking::TrackedPoseDriver_TrackedPose,

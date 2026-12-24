@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+GraphicsSettings")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "GraphicsSettings", feature = "UnityEngine+Rendering+GraphicsSettings")]
-    class GraphicsSettings: crate::UnityEngine::Object {
+    class GraphicsSettings: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             static fn GetDefaultMaterial(_cordl_type: crate::UnityEngine::Rendering::DefaultMaterialType) -> __il::Gc<crate::UnityEngine::Material>;
             static fn GetDefaultShader(_cordl_type: crate::UnityEngine::Rendering::DefaultShaderType) -> __il::Gc<crate::UnityEngine::Shader>;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ServerCodeView")]
 cordl_type! {
     #[il2cpp("", "ServerCodeView", feature = "ServerCodeView")]
-    class ServerCodeView: crate::UnityEngine::MonoBehaviour {
+    class ServerCodeView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _serverCodeText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _button: __il::Gc<crate::UnityEngine::UI::Button>,

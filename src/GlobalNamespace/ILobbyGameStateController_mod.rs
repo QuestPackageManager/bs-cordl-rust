@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ILobbyGameStateController")]
 cordl_type! {
     #[il2cpp("", "ILobbyGameStateController", feature = "ILobbyGameStateController")]
-    interface ILobbyGameStateController {
+    interface ILobbyGameStateController, contract = ILobbyGameStateController_Methods {
         implements {
             crate::GlobalNamespace::ILobbyGameStateControllerBase,
         }

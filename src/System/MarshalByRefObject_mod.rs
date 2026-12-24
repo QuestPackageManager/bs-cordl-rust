@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+MarshalByRefObject")]
 cordl_type! {
     #[il2cpp("System", "MarshalByRefObject", feature = "System+MarshalByRefObject")]
-    class MarshalByRefObject: __il::Il2CppObject {
+    class MarshalByRefObject: __il::Il2CppObject, contract = MarshalByRefObject_Methods {
         fields {
             pub _identity: __il::Gc<__il::Il2CppObject>,
         }

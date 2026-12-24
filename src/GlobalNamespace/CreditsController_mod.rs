@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CreditsController")]
 cordl_type! {
     #[il2cpp("", "CreditsController", feature = "CreditsController")]
-    class CreditsController: crate::UnityEngine::MonoBehaviour {
+    class CreditsController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioPlayer: __il::Gc<crate::GlobalNamespace::AudioPlayerBase>,
             pub _continueButton: __il::Gc<crate::UnityEngine::UI::Button>,

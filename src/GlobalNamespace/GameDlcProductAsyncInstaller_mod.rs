@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameDlcProductAsyncInstaller")]
 cordl_type! {
     #[il2cpp("", "GameDlcProductAsyncInstaller", feature = "GameDlcProductAsyncInstaller")]
-    class GameDlcProductAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::GlobalNamespace::GameDlcProductSO>> {
+    class GameDlcProductAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::GlobalNamespace::GameDlcProductSO>>, marker = UnityObject {
         fields {
             pub _gameDlcProducts: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::GameDlcProductSO>>>,
         }

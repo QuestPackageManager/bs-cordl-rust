@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteDebrisRigidbodyPhysics")]
 cordl_type! {
     #[il2cpp("", "NoteDebrisRigidbodyPhysics", feature = "NoteDebrisRigidbodyPhysics")]
-    class NoteDebrisRigidbodyPhysics: crate::GlobalNamespace::NoteDebrisPhysics {
+    class NoteDebrisRigidbodyPhysics: crate::GlobalNamespace::NoteDebrisPhysics, marker = UnityObject {
         fields {
             pub _rigidbody: __il::Gc<crate::UnityEngine::Rigidbody>,
             pub _simplePhysics: __il::Gc<crate::GlobalNamespace::NoteDebrisSimplePhysics>,

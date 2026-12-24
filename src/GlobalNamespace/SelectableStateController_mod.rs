@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SelectableStateController")]
 cordl_type! {
     #[il2cpp("", "SelectableStateController", feature = "SelectableStateController")]
-    class SelectableStateController: crate::UnityEngine::MonoBehaviour {
+    class SelectableStateController: crate::UnityEngine::MonoBehaviour, contract = SelectableStateController_Methods, marker = UnityObject {
         fields {
             pub _tweeningManager: __il::Gc<crate::Tweening::TimeTweeningManager>,
             pub stateDidChangeEvent: __il::Gc<crate::System::Action_2<crate::GlobalNamespace::SelectableStateController_ViewState, bool>>,

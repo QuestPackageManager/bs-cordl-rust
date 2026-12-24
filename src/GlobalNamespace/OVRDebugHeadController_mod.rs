@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRDebugHeadController")]
 cordl_type! {
     #[il2cpp("", "OVRDebugHeadController", feature = "OVRDebugHeadController")]
-    class OVRDebugHeadController: crate::UnityEngine::MonoBehaviour {
+    class OVRDebugHeadController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub AllowPitchLook: bool,
             pub AllowYawLook: bool,

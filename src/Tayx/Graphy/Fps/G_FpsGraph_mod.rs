@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tayx+Graphy+Fps+G_FpsGraph")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy.Fps", "G_FpsGraph", feature = "Tayx+Graphy+Fps+G_FpsGraph")]
-    class G_FpsGraph: crate::Tayx::Graphy::Graph::G_Graph {
+    class G_FpsGraph: crate::Tayx::Graphy::Graph::G_Graph, marker = UnityObject {
         fields {
             pub m_imageGraph: __il::Gc<crate::UnityEngine::UI::Image>,
             pub ShaderFull: __il::Gc<crate::UnityEngine::Shader>,

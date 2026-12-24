@@ -40,6 +40,7 @@ cordl_type! {
             ctor fn New_DateTimeOffset10(value: crate::System::DateTimeOffset);
             ctor fn New_Decimal4(value: crate::System::Decimal);
             ctor fn New_Guid13(value: crate::System::Guid);
+            ctor fn New_Il2CppChar5(value: __il::Il2CppChar);
             ctor fn New_Il2CppObject16(value: __il::Gc<__il::Il2CppObject>);
             ctor fn New_Il2CppObject_JTokenType0(value: __il::Gc<__il::Il2CppObject>, _cordl_type: crate::Newtonsoft::Json::Linq::JTokenType);
             ctor fn New_Il2CppString12(value: __il::Gc<__il::Il2CppString>);
@@ -48,7 +49,6 @@ cordl_type! {
             ctor fn New_TimeSpan15(value: crate::System::TimeSpan);
             ctor fn New_Uri14(value: __il::Gc<crate::System::Uri>);
             ctor fn New__cordl_bool11(value: bool);
-            ctor fn New__cordl_char5(value: char);
             ctor fn New_f32_8(value: f32);
             ctor fn New_f64_7(value: f64);
             ctor fn New_i64_3(value: i64);
@@ -58,7 +58,7 @@ cordl_type! {
             inst fn System_IConvertible_GetTypeCode() -> crate::System::TypeCode = "System.IConvertible.GetTypeCode";
             inst fn System_IConvertible_ToBoolean(provider: __il::Gc<crate::System::IFormatProvider>) -> bool = "System.IConvertible.ToBoolean";
             inst fn System_IConvertible_ToByte(provider: __il::Gc<crate::System::IFormatProvider>) -> u8 = "System.IConvertible.ToByte";
-            inst fn System_IConvertible_ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> char = "System.IConvertible.ToChar";
+            inst fn System_IConvertible_ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> __il::Il2CppChar = "System.IConvertible.ToChar";
             inst fn System_IConvertible_ToDateTime(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::DateTime = "System.IConvertible.ToDateTime";
             inst fn System_IConvertible_ToDecimal(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::Decimal = "System.IConvertible.ToDecimal";
             inst fn System_IConvertible_ToDouble(provider: __il::Gc<crate::System::IFormatProvider>) -> f64 = "System.IConvertible.ToDouble";
@@ -82,6 +82,7 @@ cordl_type! {
             inst fn _ctor_DateTimeOffset10(value: crate::System::DateTimeOffset) = ".ctor";
             inst fn _ctor_Decimal4(value: crate::System::Decimal) = ".ctor";
             inst fn _ctor_Guid13(value: crate::System::Guid) = ".ctor";
+            inst fn _ctor_Il2CppChar5(value: __il::Il2CppChar) = ".ctor";
             inst fn _ctor_Il2CppObject16(value: __il::Gc<__il::Il2CppObject>) = ".ctor";
             inst fn _ctor_Il2CppObject_JTokenType0(value: __il::Gc<__il::Il2CppObject>, _cordl_type: crate::Newtonsoft::Json::Linq::JTokenType) = ".ctor";
             inst fn _ctor_Il2CppString12(value: __il::Gc<__il::Il2CppString>) = ".ctor";
@@ -90,7 +91,6 @@ cordl_type! {
             inst fn _ctor_TimeSpan15(value: crate::System::TimeSpan) = ".ctor";
             inst fn _ctor_Uri14(value: __il::Gc<crate::System::Uri>) = ".ctor";
             inst fn _ctor__cordl_bool11(value: bool) = ".ctor";
-            inst fn _ctor__cordl_char5(value: char) = ".ctor";
             inst fn _ctor_f32_8(value: f32) = ".ctor";
             inst fn _ctor_f64_7(value: f64) = ".ctor";
             inst fn _ctor_i64_3(value: i64) = ".ctor";

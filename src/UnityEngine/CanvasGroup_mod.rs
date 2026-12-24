@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+CanvasGroup")]
 cordl_type! {
     #[il2cpp("UnityEngine", "CanvasGroup", feature = "UnityEngine+CanvasGroup")]
-    class CanvasGroup: crate::UnityEngine::Behaviour {
+    class CanvasGroup: crate::UnityEngine::Behaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::ICanvasRaycastFilter,
         }

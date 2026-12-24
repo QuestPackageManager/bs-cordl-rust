@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BaseListViewController")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BaseListViewController", feature = "UnityEngine+UIElements+BaseListViewController")]
-    class BaseListViewController: crate::UnityEngine::UIElements::CollectionViewController {
+    class BaseListViewController: crate::UnityEngine::UIElements::CollectionViewController, contract = BaseListViewController_Methods {
         fields {
             pub itemsSourceSizeChanged: __il::Gc<crate::System::Action>,
             pub itemsAdded: __il::Gc<crate::System::Action_1<__il::Gc<crate::System::Collections::Generic::IEnumerable_1<i32>>>>,

@@ -68,7 +68,7 @@ cordl_type! {
             inst fn _ctor_0() = ".ctor";
             inst fn _ctor_IntPtr_IntPtr_IntPtr1(nativePtr: crate::System::IntPtr, rootPtr: crate::System::IntPtr, versionPtr: crate::System::IntPtr) = ".ctor";
             inst fn get_IsCreated() -> bool;
-            inst fn get_Root() -> __il::ByRefMut<crate::Unity::Hierarchy::HierarchyNode>;
+            inst fn get_Root() -> crate::Unity::Hierarchy::HierarchyNode as __il::ByRefMut<crate::Unity::Hierarchy::HierarchyNode>;
             inst fn get_UpdateNeeded() -> bool;
             static fn get_UpdateNeeded_Injected(_unity_self: crate::System::IntPtr) -> bool;
             inst fn get_Version() -> i32;

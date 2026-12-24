@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FlickeringNeonSign")]
 cordl_type! {
     #[il2cpp("", "FlickeringNeonSign", feature = "FlickeringNeonSign")]
-    class FlickeringNeonSign: crate::UnityEngine::MonoBehaviour {
+    class FlickeringNeonSign: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _flickeringSprite: __il::Gc<crate::UnityEngine::SpriteRenderer>,
             pub _light: __il::Gc<crate::GlobalNamespace::TubeBloomPrePassLight>,

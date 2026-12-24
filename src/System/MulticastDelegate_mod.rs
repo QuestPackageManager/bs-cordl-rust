@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+MulticastDelegate")]
 cordl_type! {
     #[il2cpp("System", "MulticastDelegate", feature = "System+MulticastDelegate")]
-    class MulticastDelegate: crate::System::Delegate {
+    class MulticastDelegate: crate::System::Delegate, contract = MulticastDelegate_Methods {
         fields {
             pub delegates: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Delegate>>>,
         }

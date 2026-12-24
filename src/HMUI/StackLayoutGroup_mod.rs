@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+StackLayoutGroup")]
 cordl_type! {
     #[il2cpp("HMUI", "StackLayoutGroup", feature = "HMUI+StackLayoutGroup")]
-    class StackLayoutGroup: crate::UnityEngine::UI::LayoutGroup {
+    class StackLayoutGroup: crate::UnityEngine::UI::LayoutGroup, marker = UnityObject {
         fields {
             pub m_ChildForceExpandWidth: bool,
             pub m_ChildForceExpandHeight: bool,

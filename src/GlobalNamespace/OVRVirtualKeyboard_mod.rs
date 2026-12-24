@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRVirtualKeyboard")]
 cordl_type! {
     #[il2cpp("", "OVRVirtualKeyboard", feature = "OVRVirtualKeyboard")]
-    class OVRVirtualKeyboard: crate::UnityEngine::MonoBehaviour {
+    class OVRVirtualKeyboard: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub CommitText: __il::Gc<crate::System::Action_1<__il::Gc<__il::Il2CppString>>>,
             pub Backspace: __il::Gc<crate::System::Action>,
@@ -146,29 +146,29 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRVirtualKeyboard+AbstractTextHandler")]
 cordl_type! {
     #[il2cpp("", "OVRVirtualKeyboard/AbstractTextHandler", feature = "OVRVirtualKeyboard+AbstractTextHandler")]
-    class OVRVirtualKeyboard_AbstractTextHandler: crate::UnityEngine::MonoBehaviour {
+    class OVRVirtualKeyboard_AbstractTextHandler: crate::UnityEngine::MonoBehaviour, contract = OVRVirtualKeyboard_AbstractTextHandler_Methods, marker = UnityObject {
         implements {
             crate::GlobalNamespace::OVRVirtualKeyboard_ITextHandler,
         }
         methods {
-            virtual(19) fn AppendText(s: __il::Gc<__il::Il2CppString>);
-            virtual(20) fn ApplyBackspace();
-            virtual(21) fn MoveTextEnd();
+            abstract(19) fn AppendText(s: __il::Gc<__il::Il2CppString>);
+            abstract(20) fn ApplyBackspace();
+            abstract(21) fn MoveTextEnd();
             ctor fn New();
-            virtual(18) fn Submit();
+            abstract(18) fn Submit();
             inst fn _ctor() = ".ctor";
-            virtual(17) fn get_IsFocused() -> bool;
-            virtual(13) fn get_OnTextChanged() -> __il::Gc<crate::System::Action_1<__il::Gc<__il::Il2CppString>>>;
-            virtual(16) fn get_SubmitOnEnter() -> bool;
-            virtual(15) fn get_Text() -> __il::Gc<__il::Il2CppString>;
-            virtual(14) fn set_OnTextChanged(value: __il::Gc<crate::System::Action_1<__il::Gc<__il::Il2CppString>>>);
+            abstract(17) fn get_IsFocused() -> bool;
+            abstract(13) fn get_OnTextChanged() -> __il::Gc<crate::System::Action_1<__il::Gc<__il::Il2CppString>>>;
+            abstract(16) fn get_SubmitOnEnter() -> bool;
+            abstract(15) fn get_Text() -> __il::Gc<__il::Il2CppString>;
+            abstract(14) fn set_OnTextChanged(value: __il::Gc<crate::System::Action_1<__il::Gc<__il::Il2CppString>>>);
         }
     }
 }
 #[cfg(feature = "cordl_class_OVRVirtualKeyboard+BaseInputSource")]
 cordl_type! {
     #[il2cpp("", "OVRVirtualKeyboard/BaseInputSource", feature = "OVRVirtualKeyboard+BaseInputSource")]
-    class OVRVirtualKeyboard_BaseInputSource: __il::Il2CppObject {
+    class OVRVirtualKeyboard_BaseInputSource: __il::Il2CppObject, contract = OVRVirtualKeyboard_BaseInputSource_Methods {
         implements {
             crate::GlobalNamespace::OVRVirtualKeyboard_IInputSource,
             crate::System::IDisposable,
@@ -183,7 +183,7 @@ cordl_type! {
             ctor fn New();
             inst fn OnUpdatedAnchors(obj: __il::Gc<crate::GlobalNamespace::OVRCameraRig>);
             inst fn Update();
-            virtual(6) fn UpdateInput();
+            abstract(6) fn UpdateInput();
             inst fn _ctor() = ".ctor";
         }
     }
@@ -239,7 +239,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRVirtualKeyboard+IInputSource")]
 cordl_type! {
     #[il2cpp("", "OVRVirtualKeyboard/IInputSource", feature = "OVRVirtualKeyboard+IInputSource")]
-    interface OVRVirtualKeyboard_IInputSource {
+    interface OVRVirtualKeyboard_IInputSource, contract = OVRVirtualKeyboard_IInputSource_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -251,7 +251,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRVirtualKeyboard+ITextHandler")]
 cordl_type! {
     #[il2cpp("", "OVRVirtualKeyboard/ITextHandler", feature = "OVRVirtualKeyboard+ITextHandler")]
-    interface OVRVirtualKeyboard_ITextHandler {
+    interface OVRVirtualKeyboard_ITextHandler, contract = OVRVirtualKeyboard_ITextHandler_Methods {
         methods {
             virtual(6) fn AppendText(s: __il::Gc<__il::Il2CppString>);
             virtual(7) fn ApplyBackspace();

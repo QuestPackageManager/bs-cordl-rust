@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TutorialInstaller")]
 cordl_type! {
     #[il2cpp("", "TutorialInstaller", feature = "TutorialInstaller")]
-    class TutorialInstaller: crate::Zenject::MonoInstaller {
+    class TutorialInstaller: crate::Zenject::MonoInstaller, marker = UnityObject {
         fields {
             pub _audioClip: __il::Gc<crate::UnityEngine::AudioClip>,
             pub _songBPM: f32,

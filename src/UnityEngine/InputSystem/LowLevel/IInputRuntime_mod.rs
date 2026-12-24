@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+LowLevel+IInputRuntime")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "IInputRuntime", feature = "UnityEngine+InputSystem+LowLevel+IInputRuntime")]
-    interface IInputRuntime {
+    interface IInputRuntime, contract = IInputRuntime_Methods {
         methods {
             virtual(0) fn AllocateDeviceId() -> i32;
             virtual(3) fn DeviceCommand(deviceId: i32, commandPtr: __il::Gc<__il::Il2CppObject>) -> i64;

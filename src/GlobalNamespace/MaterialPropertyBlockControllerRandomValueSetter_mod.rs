@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MaterialPropertyBlockControllerRandomValueSetter")]
 cordl_type! {
     #[il2cpp("", "MaterialPropertyBlockControllerRandomValueSetter", feature = "MaterialPropertyBlockControllerRandomValueSetter")]
-    class MaterialPropertyBlockControllerRandomValueSetter: crate::UnityEngine::MonoBehaviour {
+    class MaterialPropertyBlockControllerRandomValueSetter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _materialPropertyBlockController: __il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>,
             pub _propertyName: __il::Gc<__il::Il2CppString>,

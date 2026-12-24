@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+InteractableTextMeshPro")]
 cordl_type! {
     #[il2cpp("HMUI", "InteractableTextMeshPro", feature = "HMUI+InteractableTextMeshPro")]
-    class InteractableTextMeshPro: crate::UnityEngine::EventSystems::UIBehaviour {
+    class InteractableTextMeshPro: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         fields {
             pub _interactionAlpha: f32,
             pub _noInteractionAlpha: f32,

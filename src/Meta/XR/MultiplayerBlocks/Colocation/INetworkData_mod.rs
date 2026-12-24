@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+MultiplayerBlocks+Colocation+INetworkData")]
 cordl_type! {
     #[il2cpp("Meta.XR.MultiplayerBlocks.Colocation", "INetworkData", feature = "Meta+XR+MultiplayerBlocks+Colocation+INetworkData")]
-    interface INetworkData {
+    interface INetworkData, contract = INetworkData_Methods {
         methods {
             virtual(5) fn AddAnchor(anchor: crate::Meta::XR::MultiplayerBlocks::Colocation::Anchor);
             virtual(0) fn AddPlayer(player: crate::Meta::XR::MultiplayerBlocks::Colocation::Player);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRScreenFade")]
 cordl_type! {
     #[il2cpp("", "OVRScreenFade", feature = "OVRScreenFade")]
-    class OVRScreenFade: crate::UnityEngine::MonoBehaviour {
+    class OVRScreenFade: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub fadeTime: f32,
             pub fadeColor: crate::UnityEngine::Color,

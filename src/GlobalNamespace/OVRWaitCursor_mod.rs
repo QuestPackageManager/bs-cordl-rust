@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRWaitCursor")]
 cordl_type! {
     #[il2cpp("", "OVRWaitCursor", feature = "OVRWaitCursor")]
-    class OVRWaitCursor: crate::UnityEngine::MonoBehaviour {
+    class OVRWaitCursor: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub rotateSpeeds: crate::UnityEngine::Vector3,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+Gizmo+GizmoRendererManager")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.Gizmo", "GizmoRendererManager", feature = "Meta+XR+ImmersiveDebugger+Gizmo+GizmoRendererManager")]
-    class GizmoRendererManager: crate::UnityEngine::MonoBehaviour {
+    class GizmoRendererManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _classType: __il::Gc<crate::System::Type>,
             pub _memberInfo: __il::Gc<crate::System::Reflection::MemberInfo>,

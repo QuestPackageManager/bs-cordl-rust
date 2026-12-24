@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+LookDev+IDataProvider")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.LookDev", "IDataProvider", feature = "UnityEngine+Rendering+LookDev+IDataProvider")]
-    interface IDataProvider {
+    interface IDataProvider, contract = IDataProvider_Methods {
         methods {
             virtual(7) fn Cleanup(SRI: __il::Gc<crate::UnityEngine::Rendering::LookDev::StageRuntimeInterface>);
             virtual(0) fn FirstInitScene(stage: __il::Gc<crate::UnityEngine::Rendering::LookDev::StageRuntimeInterface>);

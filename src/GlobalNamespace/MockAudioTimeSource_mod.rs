@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MockAudioTimeSource")]
 cordl_type! {
     #[il2cpp("", "MockAudioTimeSource", feature = "MockAudioTimeSource")]
-    class MockAudioTimeSource: crate::UnityEngine::MonoBehaviour {
+    class MockAudioTimeSource: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IAudioTimeSource,
         }

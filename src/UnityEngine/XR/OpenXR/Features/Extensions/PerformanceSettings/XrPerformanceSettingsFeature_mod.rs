@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Extensions.PerformanceSettings", "XrPerformanceSettingsFeature", feature = "UnityEngine+XR+OpenXR+Features+Extensions+PerformanceSettings+XrPerformanceSettingsFeature")]
-    class XrPerformanceSettingsFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature {
+    class XrPerformanceSettingsFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, marker = UnityObject {
         consts {
             extensionString: &'static str = "XR_EXT_performance_settings";
             featureId: &'static str = "com.unity.openxr.feature.extension.performance_settings";

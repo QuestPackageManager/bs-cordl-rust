@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+OpenXRSettings")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR", "OpenXRSettings", feature = "UnityEngine+XR+OpenXR+OpenXRSettings")]
-    class OpenXRSettings: crate::UnityEngine::ScriptableObject {
+    class OpenXRSettings: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
         }

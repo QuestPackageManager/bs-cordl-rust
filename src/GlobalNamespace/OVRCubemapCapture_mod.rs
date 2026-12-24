@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRCubemapCapture")]
 cordl_type! {
     #[il2cpp("", "OVRCubemapCapture", feature = "OVRCubemapCapture")]
-    class OVRCubemapCapture: crate::UnityEngine::MonoBehaviour {
+    class OVRCubemapCapture: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub autoTriggerAfterLaunch: bool,
             pub autoTriggerDelay: f32,

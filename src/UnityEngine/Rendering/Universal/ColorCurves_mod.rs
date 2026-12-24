@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ColorCurves")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ColorCurves", feature = "UnityEngine+Rendering+Universal+ColorCurves")]
-    class ColorCurves: crate::UnityEngine::Rendering::VolumeComponent {
+    class ColorCurves: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ILightTransformGroup")]
 cordl_type! {
     #[il2cpp("", "ILightTransformGroup", feature = "ILightTransformGroup")]
-    interface ILightTransformGroup {
+    interface ILightTransformGroup, contract = ILightTransformGroup_Methods {
         implements {
             crate::GlobalNamespace::ILightGroup,
         }

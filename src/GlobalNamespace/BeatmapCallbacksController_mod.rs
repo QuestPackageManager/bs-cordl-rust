@@ -89,7 +89,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_BeatmapCallbacksController+ICallCallbacksBehavior")]
 cordl_type! {
     #[il2cpp("", "BeatmapCallbacksController/ICallCallbacksBehavior", feature = "BeatmapCallbacksController+ICallCallbacksBehavior")]
-    interface BeatmapCallbacksController_ICallCallbacksBehavior {
+    interface BeatmapCallbacksController_ICallCallbacksBehavior, contract = BeatmapCallbacksController_ICallCallbacksBehavior_Methods {
         methods {
             virtual(0) fn CallCallbacks(callbacksInTime: __il::Gc<crate::GlobalNamespace::CallbacksInTime>, beatmapDataItem: __il::Gc<crate::GlobalNamespace::BeatmapDataItem>);
             virtual(1) fn Replay(callbacksInTimes: __il::Gc<crate::System::Collections::Generic::Dictionary_2<f32, __il::Gc<crate::GlobalNamespace::CallbacksInTime>>>);

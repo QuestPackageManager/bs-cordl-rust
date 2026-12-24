@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+Utility+VFXHierarchyAttributeMapBinder")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXHierarchyAttributeMapBinder", feature = "UnityEngine+VFX+Utility+VFXHierarchyAttributeMapBinder")]
-    class VFXHierarchyAttributeMapBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase {
+    class VFXHierarchyAttributeMapBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase, marker = UnityObject {
         fields {
             pub m_BoneCount: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,
             pub m_PositionMap: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,

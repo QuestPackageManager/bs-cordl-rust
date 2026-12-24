@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Renderer")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Renderer", feature = "UnityEngine+Renderer")]
-    class Renderer: crate::UnityEngine::Component {
+    class Renderer: crate::UnityEngine::Component, marker = UnityObject {
         methods {
             inst fn CopySharedMaterialArray(m: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Material>>>);
             static fn CopySharedMaterialArray_Injected(_unity_self: crate::System::IntPtr, m: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Material>>>);

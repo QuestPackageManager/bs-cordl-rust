@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+AvatarCore+AvatarsAsyncInstaller")]
 cordl_type! {
     #[il2cpp("BeatSaber.AvatarCore", "AvatarsAsyncInstaller", feature = "BeatSaber+AvatarCore+AvatarsAsyncInstaller")]
-    class AvatarsAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::BeatSaber::AvatarCore::AbstractAdapterInstallerSO>> {
+    class AvatarsAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::BeatSaber::AvatarCore::AbstractAdapterInstallerSO>>, marker = UnityObject {
         methods {
             virtual(9) fn InstallBindings();
             virtual(13) fn LoadResourcesBeforeInstall(adaptersInstallers: __il::Gc<crate::System::Collections::Generic::IList_1<__il::Gc<crate::BeatSaber::AvatarCore::AbstractAdapterInstallerSO>>>, registry: __il::Gc<crate::BGLib::AppFlow::Initialization::IInstallerRegistry>);

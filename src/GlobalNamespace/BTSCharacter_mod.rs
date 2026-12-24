@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BTSCharacter")]
 cordl_type! {
     #[il2cpp("", "BTSCharacter", feature = "BTSCharacter")]
-    class BTSCharacter: crate::UnityEngine::MonoBehaviour {
+    class BTSCharacter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _characterName: __il::Gc<__il::Il2CppString>,
             pub _animator: __il::Gc<crate::UnityEngine::Animator>,

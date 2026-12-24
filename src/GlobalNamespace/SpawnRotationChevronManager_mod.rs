@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SpawnRotationChevronManager")]
 cordl_type! {
     #[il2cpp("", "SpawnRotationChevronManager", feature = "SpawnRotationChevronManager")]
-    class SpawnRotationChevronManager: crate::UnityEngine::MonoBehaviour {
+    class SpawnRotationChevronManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _fadeInTime: f32,
             pub _fadeOutTime: f32,

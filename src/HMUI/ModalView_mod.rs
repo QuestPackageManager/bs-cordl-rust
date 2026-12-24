@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+ModalView")]
 cordl_type! {
     #[il2cpp("HMUI", "ModalView", feature = "HMUI+ModalView")]
-    class ModalView: crate::HMUI::ModalViewBase {
+    class ModalView: crate::HMUI::ModalViewBase, marker = UnityObject {
         fields {
             pub _presentPanelAnimations: __il::Gc<crate::HMUI::PanelAnimationSO>,
             pub _dismissPanelAnimation: __il::Gc<crate::HMUI::PanelAnimationSO>,

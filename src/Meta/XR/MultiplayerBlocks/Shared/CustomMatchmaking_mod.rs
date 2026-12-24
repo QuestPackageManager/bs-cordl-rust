@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+MultiplayerBlocks+Shared+CustomMatchmaking")]
 cordl_type! {
     #[il2cpp("Meta.XR.MultiplayerBlocks.Shared", "CustomMatchmaking", feature = "Meta+XR+MultiplayerBlocks+Shared+CustomMatchmaking")]
-    class CustomMatchmaking: crate::UnityEngine::MonoBehaviour {
+    class CustomMatchmaking: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub onRoomCreationFinished: __il::Gc<crate::UnityEngine::Events::UnityEvent_1<crate::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_RoomOperationResult>>,
             pub onRoomJoinFinished: __il::Gc<crate::UnityEngine::Events::UnityEvent_1<crate::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_RoomOperationResult>>,
@@ -53,7 +53,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("Meta.XR.MultiplayerBlocks.Shared", "CustomMatchmaking/ICustomMatchmakingBehaviour", feature = "Meta+XR+MultiplayerBlocks+Shared+CustomMatchmaking+ICustomMatchmakingBehaviour")]
-    interface CustomMatchmaking_ICustomMatchmakingBehaviour {
+    interface CustomMatchmaking_ICustomMatchmakingBehaviour, contract = CustomMatchmaking_ICustomMatchmakingBehaviour_Methods {
         methods {
             virtual(0) fn CreateRoom(options: crate::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_RoomCreationOptions) -> __il::Gc<crate::System::Threading::Tasks::Task_1<crate::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_RoomOperationResult>>;
             virtual(2) fn JoinOpenRoom(lobbyName: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::System::Threading::Tasks::Task_1<crate::Meta::XR::MultiplayerBlocks::Shared::CustomMatchmaking_RoomOperationResult>>;

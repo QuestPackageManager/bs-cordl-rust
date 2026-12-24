@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+TextCore+Text+TextElement")]
 cordl_type! {
     #[il2cpp("UnityEngine.TextCore.Text", "TextElement", feature = "UnityEngine+TextCore+Text+TextElement")]
-    class TextElement: __il::Il2CppObject {
+    class TextElement: __il::Il2CppObject, contract = TextElement_Methods {
         fields {
             pub m_ElementType: crate::UnityEngine::TextCore::Text::TextElementType,
             pub m_Unicode: u32,

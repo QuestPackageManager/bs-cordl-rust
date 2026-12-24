@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlayerDataModel")]
 cordl_type! {
     #[il2cpp("", "PlayerDataModel", feature = "PlayerDataModel")]
-    class PlayerDataModel: crate::UnityEngine::MonoBehaviour {
+    class PlayerDataModel: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IPlayerDataModel,
         }

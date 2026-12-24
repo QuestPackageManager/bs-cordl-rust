@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerOutroAnimationController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerOutroAnimationController", feature = "MultiplayerOutroAnimationController")]
-    class MultiplayerOutroAnimationController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerOutroAnimationController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _outroPlayableDirector: __il::Gc<crate::UnityEngine::Playables::PlayableDirector>,
             pub _playerTimelineTrackNames: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+Interactions+HTCViveControllerProfile")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Interactions", "HTCViveControllerProfile", feature = "UnityEngine+XR+OpenXR+Features+Interactions+HTCViveControllerProfile")]
-    class HTCViveControllerProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature {
+    class HTCViveControllerProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature, marker = UnityObject {
         consts {
             aim: &'static str = "/input/aim/pose";
             featureId: &'static str = "com.unity.openxr.feature.input.htcvive";

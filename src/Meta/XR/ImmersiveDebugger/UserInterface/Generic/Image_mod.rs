@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+Image")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "Image", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+Image")]
-    class Image: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Icon {
+    class Image: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Icon, marker = UnityObject {
         fields {
             pub _watchTexture: __il::Gc<crate::Meta::XR::ImmersiveDebugger::Manager::WatchTexture>,
             pub _defaultHeight: f32,

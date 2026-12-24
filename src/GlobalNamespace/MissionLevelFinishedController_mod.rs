@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionLevelFinishedController")]
 cordl_type! {
     #[il2cpp("", "MissionLevelFinishedController", feature = "MissionLevelFinishedController")]
-    class MissionLevelFinishedController: crate::UnityEngine::MonoBehaviour {
+    class MissionLevelFinishedController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _prepareLevelCompletionResults: __il::Gc<crate::GlobalNamespace::PrepareLevelCompletionResults>,
             pub _missionObjectiveCheckersManager: __il::Gc<crate::GlobalNamespace::MissionObjectiveCheckersManager>,

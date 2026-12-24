@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MirrorRendererSO")]
 cordl_type! {
     #[il2cpp("", "MirrorRendererSO", feature = "MirrorRendererSO")]
-    class MirrorRendererSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class MirrorRendererSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _reflectLayers: crate::UnityEngine::LayerMask,
             pub _stereoTextureWidth: i32,

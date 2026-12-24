@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRControllerHelper")]
 cordl_type! {
     #[il2cpp("", "OVRControllerHelper", feature = "OVRControllerHelper")]
-    class OVRControllerHelper: crate::UnityEngine::MonoBehaviour {
+    class OVRControllerHelper: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::OVRInputModule_InputSource,
         }

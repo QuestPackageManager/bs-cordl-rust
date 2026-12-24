@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+LayoutGroup")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "LayoutGroup", feature = "UnityEngine+UI+LayoutGroup")]
-    class LayoutGroup: crate::UnityEngine::EventSystems::UIBehaviour {
+    class LayoutGroup: crate::UnityEngine::EventSystems::UIBehaviour, contract = LayoutGroup_Methods, marker = UnityObject {
         implements {
             crate::UnityEngine::UI::ILayoutController,
             crate::UnityEngine::UI::ILayoutElement,
@@ -20,7 +20,7 @@ cordl_type! {
         }
         methods {
             virtual(28) fn CalculateLayoutInputHorizontal();
-            virtual(29) fn CalculateLayoutInputVertical();
+            abstract(29) fn CalculateLayoutInputVertical();
             inst fn DelayedSetDirty(rectTransform: __il::Gc<crate::UnityEngine::RectTransform>) -> __il::Gc<crate::System::Collections::IEnumerator>;
             inst fn GetAlignmentOnAxis(axis: i32) -> f32;
             inst fn GetStartOffset(axis: i32, requiredSpaceWithoutPadding: f32) -> f32;
@@ -39,9 +39,9 @@ cordl_type! {
             inst fn SetChildAlongAxis_RectTransform_i32_f32_0(rect: __il::Gc<crate::UnityEngine::RectTransform>, axis: i32, pos: f32) = "SetChildAlongAxis";
             inst fn SetChildAlongAxis_f32_1(rect: __il::Gc<crate::UnityEngine::RectTransform>, axis: i32, pos: f32, _cordl_size: f32) = "SetChildAlongAxis";
             inst fn SetDirty();
-            virtual(37) fn SetLayoutHorizontal();
+            abstract(37) fn SetLayoutHorizontal();
             inst fn SetLayoutInputForAxis(totalMin: f32, totalPreferred: f32, totalFlexible: f32, axis: i32);
-            virtual(38) fn SetLayoutVertical();
+            abstract(38) fn SetLayoutVertical();
             inst fn SetProperty<T>(currentValue: __il::ByRefMut<T>, newValue: T);
             inst fn _ctor() = ".ctor";
             inst fn get_childAlignment() -> crate::UnityEngine::TextAnchor;

@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("TMPro", "TMPro_ExtensionMethods", feature = "TMPro+TMPro_ExtensionMethods")]
     class TMPro_ExtensionMethods: __il::Il2CppObject {
         methods {
-            static fn ArrayToString(chars: __il::Gc<__il::Il2CppArray<char>>) -> __il::Gc<__il::Il2CppString>;
+            static fn ArrayToString(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> __il::Gc<__il::Il2CppString>;
             static fn CompareRGB_Color32_Color32_0(a: crate::UnityEngine::Color32, b: crate::UnityEngine::Color32) -> bool = "CompareRGB";
             static fn CompareRGB_Color_Color1(a: crate::UnityEngine::Color, b: crate::UnityEngine::Color) -> bool = "CompareRGB";
             static fn Compare_Color32_Color32_0(a: crate::UnityEngine::Color32, b: crate::UnityEngine::Color32) -> bool = "Compare";

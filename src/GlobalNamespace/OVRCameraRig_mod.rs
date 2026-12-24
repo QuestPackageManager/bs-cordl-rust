@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRCameraRig")]
 cordl_type! {
     #[il2cpp("", "OVRCameraRig", feature = "OVRCameraRig")]
-    class OVRCameraRig: crate::UnityEngine::MonoBehaviour {
+    class OVRCameraRig: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _trackingSpace_k__BackingField: __il::Gc<crate::UnityEngine::Transform>,
             pub _leftEyeAnchor_k__BackingField: __il::Gc<crate::UnityEngine::Transform>,

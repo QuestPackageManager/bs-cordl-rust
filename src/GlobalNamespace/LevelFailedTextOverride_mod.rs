@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelFailedTextOverride")]
 cordl_type! {
     #[il2cpp("", "LevelFailedTextOverride", feature = "LevelFailedTextOverride")]
-    class LevelFailedTextOverride: crate::UnityEngine::MonoBehaviour {
+    class LevelFailedTextOverride: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _perLanguageOverrides: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::LevelFailedTextOverride_LanguageOverride>>>,
             pub _beatmapLevelPacks: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::AddressableAssets::AssetReferenceT_1<__il::Gc<crate::GlobalNamespace::BeatmapLevelPackSO>>>>>,

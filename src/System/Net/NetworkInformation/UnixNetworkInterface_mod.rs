@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Net+NetworkInformation+UnixNetworkInterface")]
 cordl_type! {
     #[il2cpp("System.Net.NetworkInformation", "UnixNetworkInterface", feature = "System+Net+NetworkInformation+UnixNetworkInterface")]
-    class UnixNetworkInterface: crate::System::Net::NetworkInformation::NetworkInterface {
+    class UnixNetworkInterface: crate::System::Net::NetworkInformation::NetworkInterface, contract = UnixNetworkInterface_Methods {
         fields {
             pub ipproperties: __il::Gc<crate::System::Net::NetworkInformation::IPInterfaceProperties>,
             pub name: __il::Gc<__il::Il2CppString>,

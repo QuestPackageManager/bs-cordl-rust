@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RotateToTargetEffect")]
 cordl_type! {
     #[il2cpp("", "RotateToTargetEffect", feature = "RotateToTargetEffect")]
-    class RotateToTargetEffect: crate::GlobalNamespace::FloatFxGroupEffectTarget {
+    class RotateToTargetEffect: crate::GlobalNamespace::FloatFxGroupEffectTarget, marker = UnityObject {
         fields {
             pub _transform: __il::Gc<crate::UnityEngine::Transform>,
             pub _targetLocalEulerAngles: crate::UnityEngine::Vector3,

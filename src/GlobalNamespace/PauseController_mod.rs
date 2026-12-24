@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PauseController")]
 cordl_type! {
     #[il2cpp("", "PauseController", feature = "PauseController")]
-    class PauseController: crate::UnityEngine::MonoBehaviour {
+    class PauseController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _pauseMenuManager: __il::Gc<crate::GlobalNamespace::PauseMenuManager>,
             pub _gamePause: __il::Gc<crate::GlobalNamespace::IGamePause>,

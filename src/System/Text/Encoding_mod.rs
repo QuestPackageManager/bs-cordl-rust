@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Text+Encoding")]
 cordl_type! {
     #[il2cpp("System.Text", "Encoding", feature = "System+Text+Encoding")]
-    class Encoding: __il::Il2CppObject {
+    class Encoding: __il::Il2CppObject, contract = Encoding_Methods {
         implements {
             crate::System::ICloneable,
         }
@@ -29,29 +29,29 @@ cordl_type! {
             static fn CreateDefaultEncoding() -> __il::Gc<crate::System::Text::Encoding>;
             inst fn DeserializeEncoding(info: __il::Gc<crate::System::Runtime::Serialization::SerializationInfo>, context: crate::System::Runtime::Serialization::StreamingContext);
             virtual(0) fn Equals(value: __il::Gc<__il::Il2CppObject>) -> bool;
-            virtual(38) fn GetBestFitBytesToUnicodeData() -> __il::Gc<__il::Il2CppArray<char>>;
-            virtual(37) fn GetBestFitUnicodeToBytesData() -> __il::Gc<__il::Il2CppArray<char>>;
-            virtual(12) fn GetByteCount_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) -> i32 = "GetByteCount";
+            virtual(38) fn GetBestFitBytesToUnicodeData() -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
+            virtual(37) fn GetBestFitUnicodeToBytesData() -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
+            abstract(12) fn GetByteCount_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) -> i32 = "GetByteCount";
             virtual(13) fn GetByteCount_Il2CppObject_i32_2(chars: __il::Gc<__il::Il2CppObject>, count: i32) -> i32 = "GetByteCount";
             virtual(14) fn GetByteCount_Il2CppObject_i32_EncoderNLS3(chars: __il::Gc<__il::Il2CppObject>, count: i32, encoder: __il::Gc<crate::System::Text::EncoderNLS>) -> i32 = "GetByteCount";
             virtual(11) fn GetByteCount_Il2CppString0(s: __il::Gc<__il::Il2CppString>) -> i32 = "GetByteCount";
-            virtual(39) fn GetByteCount_ReadOnlySpan_1_4(chars: crate::System::ReadOnlySpan_1<char>) -> i32 = "GetByteCount";
-            virtual(15) fn GetBytes_Il2CppArray0(chars: __il::Gc<__il::Il2CppArray<char>>) -> __il::Gc<__il::Il2CppArray<u8>> = "GetBytes";
-            virtual(16) fn GetBytes_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) -> __il::Gc<__il::Il2CppArray<u8>> = "GetBytes";
-            virtual(17) fn GetBytes_Il2CppArray_i32_i32_Il2CppArray_i32_2(chars: __il::Gc<__il::Il2CppArray<char>>, charIndex: i32, charCount: i32, bytes: __il::Gc<__il::Il2CppArray<u8>>, byteIndex: i32) -> i32 = "GetBytes";
+            virtual(39) fn GetByteCount_ReadOnlySpan_1_4(chars: crate::System::ReadOnlySpan_1<__il::Il2CppChar>) -> i32 = "GetByteCount";
+            virtual(15) fn GetBytes_Il2CppArray0(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> __il::Gc<__il::Il2CppArray<u8>> = "GetBytes";
+            virtual(16) fn GetBytes_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) -> __il::Gc<__il::Il2CppArray<u8>> = "GetBytes";
+            abstract(17) fn GetBytes_Il2CppArray_i32_i32_Il2CppArray_i32_2(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, charIndex: i32, charCount: i32, bytes: __il::Gc<__il::Il2CppArray<u8>>, byteIndex: i32) -> i32 = "GetBytes";
             virtual(21) fn GetBytes_Il2CppObject_i32_Il2CppObject_i32_6(chars: __il::Gc<__il::Il2CppObject>, charCount: i32, bytes: __il::Gc<__il::Il2CppObject>, byteCount: i32) -> i32 = "GetBytes";
             virtual(20) fn GetBytes_Il2CppObject_i32_Il2CppObject_i32_EncoderNLS5(chars: __il::Gc<__il::Il2CppObject>, charCount: i32, bytes: __il::Gc<__il::Il2CppObject>, byteCount: i32, encoder: __il::Gc<crate::System::Text::EncoderNLS>) -> i32 = "GetBytes";
             virtual(18) fn GetBytes_Il2CppString3(s: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppArray<u8>> = "GetBytes";
             virtual(19) fn GetBytes_Il2CppString_i32_i32_Il2CppArray_i32_4(s: __il::Gc<__il::Il2CppString>, charIndex: i32, charCount: i32, bytes: __il::Gc<__il::Il2CppArray<u8>>, byteIndex: i32) -> i32 = "GetBytes";
-            virtual(40) fn GetBytes_ReadOnlySpan_1_Span_1_7(chars: crate::System::ReadOnlySpan_1<char>, bytes: crate::System::Span_1<u8>) -> i32 = "GetBytes";
-            virtual(22) fn GetCharCount_Il2CppArray_i32_0(bytes: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32) -> i32 = "GetCharCount";
+            virtual(40) fn GetBytes_ReadOnlySpan_1_Span_1_7(chars: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, bytes: crate::System::Span_1<u8>) -> i32 = "GetBytes";
+            abstract(22) fn GetCharCount_Il2CppArray_i32_0(bytes: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32) -> i32 = "GetCharCount";
             virtual(23) fn GetCharCount_Il2CppObject1(bytes: __il::Gc<__il::Il2CppObject>, count: i32) -> i32 = "GetCharCount";
             virtual(24) fn GetCharCount_Il2CppObject_DecoderNLS2(bytes: __il::Gc<__il::Il2CppObject>, count: i32, decoder: __il::Gc<crate::System::Text::DecoderNLS>) -> i32 = "GetCharCount";
-            virtual(25) fn GetChars_Il2CppArray_i32_i32_0(bytes: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32) -> __il::Gc<__il::Il2CppArray<char>> = "GetChars";
-            virtual(26) fn GetChars_Il2CppArray_i32_i32_Il2CppArray_i32_1(bytes: __il::Gc<__il::Il2CppArray<u8>>, byteIndex: i32, byteCount: i32, chars: __il::Gc<__il::Il2CppArray<char>>, charIndex: i32) -> i32 = "GetChars";
+            virtual(25) fn GetChars_Il2CppArray_i32_i32_0(bytes: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32) -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>> = "GetChars";
+            abstract(26) fn GetChars_Il2CppArray_i32_i32_Il2CppArray_i32_1(bytes: __il::Gc<__il::Il2CppArray<u8>>, byteIndex: i32, byteCount: i32, chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, charIndex: i32) -> i32 = "GetChars";
             virtual(27) fn GetChars_Il2CppObject_i32_Il2CppObject_i32_2(bytes: __il::Gc<__il::Il2CppObject>, byteCount: i32, chars: __il::Gc<__il::Il2CppObject>, charCount: i32) -> i32 = "GetChars";
             virtual(28) fn GetChars_Il2CppObject_i32_Il2CppObject_i32_DecoderNLS3(bytes: __il::Gc<__il::Il2CppObject>, byteCount: i32, chars: __il::Gc<__il::Il2CppObject>, charCount: i32, decoder: __il::Gc<crate::System::Text::DecoderNLS>) -> i32 = "GetChars";
-            virtual(29) fn GetChars_ReadOnlySpan_1_Span_1_4(bytes: crate::System::ReadOnlySpan_1<u8>, chars: crate::System::Span_1<char>) -> i32 = "GetChars";
+            virtual(29) fn GetChars_ReadOnlySpan_1_Span_1_4(bytes: crate::System::ReadOnlySpan_1<u8>, chars: crate::System::Span_1<__il::Il2CppChar>) -> i32 = "GetChars";
             inst fn GetDataItem();
             virtual(31) fn GetDecoder() -> __il::Gc<crate::System::Text::Decoder>;
             virtual(32) fn GetEncoder() -> __il::Gc<crate::System::Text::Encoder>;
@@ -59,8 +59,8 @@ cordl_type! {
             static fn GetEncoding_i32_0(codepage: i32) -> __il::Gc<crate::System::Text::Encoding> = "GetEncoding";
             static fn GetEncoding_i32_EncoderFallback_DecoderFallback1(codepage: i32, encoderFallback: __il::Gc<crate::System::Text::EncoderFallback>, decoderFallback: __il::Gc<crate::System::Text::DecoderFallback>) -> __il::Gc<crate::System::Text::Encoding> = "GetEncoding";
             virtual(2) fn GetHashCode() -> i32;
-            virtual(33) fn GetMaxByteCount(charCount: i32) -> i32;
-            virtual(34) fn GetMaxCharCount(byteCount: i32) -> i32;
+            abstract(33) fn GetMaxByteCount(charCount: i32) -> i32;
+            abstract(34) fn GetMaxCharCount(byteCount: i32) -> i32;
             virtual(6) fn GetPreamble() -> __il::Gc<__il::Il2CppArray<u8>>;
             virtual(35) fn GetString_Il2CppArray2(bytes: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppString> = "GetString";
             virtual(36) fn GetString_Il2CppArray_i32_i32_3(bytes: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32) -> __il::Gc<__il::Il2CppString> = "GetString";
@@ -119,8 +119,8 @@ cordl_type! {
             virtual(5) fn GetCharCount_Il2CppArray_i32_0(bytes: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32) -> i32 = "GetCharCount";
             virtual(6) fn GetCharCount_Il2CppArray_i32__cordl_bool1(bytes: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32, flush: bool) -> i32 = "GetCharCount";
             virtual(7) fn GetCharCount_Il2CppObject__cordl_bool2(bytes: __il::Gc<__il::Il2CppObject>, count: i32, flush: bool) -> i32 = "GetCharCount";
-            virtual(8) fn GetChars_Il2CppArray_i32_Il2CppArray_i32_0(bytes: __il::Gc<__il::Il2CppArray<u8>>, byteIndex: i32, byteCount: i32, chars: __il::Gc<__il::Il2CppArray<char>>, charIndex: i32) -> i32 = "GetChars";
-            virtual(9) fn GetChars_Il2CppArray_i32_Il2CppArray_i32__cordl_bool1(bytes: __il::Gc<__il::Il2CppArray<u8>>, byteIndex: i32, byteCount: i32, chars: __il::Gc<__il::Il2CppArray<char>>, charIndex: i32, flush: bool) -> i32 = "GetChars";
+            virtual(8) fn GetChars_Il2CppArray_i32_Il2CppArray_i32_0(bytes: __il::Gc<__il::Il2CppArray<u8>>, byteIndex: i32, byteCount: i32, chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, charIndex: i32) -> i32 = "GetChars";
+            virtual(9) fn GetChars_Il2CppArray_i32_Il2CppArray_i32__cordl_bool1(bytes: __il::Gc<__il::Il2CppArray<u8>>, byteIndex: i32, byteCount: i32, chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, charIndex: i32, flush: bool) -> i32 = "GetChars";
             virtual(10) fn GetChars_Il2CppObject_Il2CppObject_i32__cordl_bool2(bytes: __il::Gc<__il::Il2CppObject>, byteCount: i32, chars: __il::Gc<__il::Il2CppObject>, charCount: i32, flush: bool) -> i32 = "GetChars";
             inst fn GetRealObject(context: crate::System::Runtime::Serialization::StreamingContext) -> __il::Gc<__il::Il2CppObject>;
             ctor fn New_Encoding0(encoding: __il::Gc<crate::System::Text::Encoding>);
@@ -142,12 +142,12 @@ cordl_type! {
         fields {
             pub m_encoding: __il::Gc<crate::System::Text::Encoding>,
             pub m_hasInitializedEncoding: bool,
-            pub charLeftOver: u16,
+            pub charLeftOver: __il::Il2CppChar,
         }
         methods {
-            virtual(5) fn GetByteCount_Il2CppArray_i32__cordl_bool0(chars: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32, flush: bool) -> i32 = "GetByteCount";
+            virtual(5) fn GetByteCount_Il2CppArray_i32__cordl_bool0(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32, flush: bool) -> i32 = "GetByteCount";
             virtual(6) fn GetByteCount_Il2CppObject__cordl_bool1(chars: __il::Gc<__il::Il2CppObject>, count: i32, flush: bool) -> i32 = "GetByteCount";
-            virtual(7) fn GetBytes_Il2CppArray_i32_Il2CppArray_i32__cordl_bool0(chars: __il::Gc<__il::Il2CppArray<char>>, charIndex: i32, charCount: i32, bytes: __il::Gc<__il::Il2CppArray<u8>>, byteIndex: i32, flush: bool) -> i32 = "GetBytes";
+            virtual(7) fn GetBytes_Il2CppArray_i32_Il2CppArray_i32__cordl_bool0(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, charIndex: i32, charCount: i32, bytes: __il::Gc<__il::Il2CppArray<u8>>, byteIndex: i32, flush: bool) -> i32 = "GetBytes";
             virtual(8) fn GetBytes_Il2CppObject_Il2CppObject_i32__cordl_bool1(chars: __il::Gc<__il::Il2CppObject>, charCount: i32, bytes: __il::Gc<__il::Il2CppObject>, byteCount: i32, flush: bool) -> i32 = "GetBytes";
             inst fn GetRealObject(context: crate::System::Runtime::Serialization::StreamingContext) -> __il::Gc<__il::Il2CppObject>;
             ctor fn New_Encoding0(encoding: __il::Gc<crate::System::Text::Encoding>);
@@ -179,7 +179,7 @@ cordl_type! {
             inst fn AddByte_u8_1(b1: u8) -> bool = "AddByte";
             inst fn AddByte_u8_2(b1: u8, b2: u8) -> bool = "AddByte";
             inst fn AddByte_u8_i32_3(b1: u8, b2: u8, moreBytesExpected: i32) -> bool = "AddByte";
-            inst fn GetNextChar() -> char;
+            inst fn GetNextChar() -> __il::Il2CppChar;
             inst fn MovePrevious(bThrow: bool);
             ctor fn New(inEncoding: __il::Gc<crate::System::Text::Encoding>, inEncoder: __il::Gc<crate::System::Text::EncoderNLS>, inByteStart: __il::Gc<__il::Il2CppObject>, inByteCount: i32, inCharStart: __il::Gc<__il::Il2CppObject>, inCharCount: i32);
             inst fn _ctor(inEncoding: __il::Gc<crate::System::Text::Encoding>, inEncoder: __il::Gc<crate::System::Text::EncoderNLS>, inByteStart: __il::Gc<__il::Il2CppObject>, inByteCount: i32, inCharStart: __il::Gc<__il::Il2CppObject>, inCharCount: i32) = ".ctor";
@@ -206,8 +206,8 @@ cordl_type! {
             pub fallbackBuffer: __il::Gc<crate::System::Text::DecoderFallbackBuffer>,
         }
         methods {
-            inst fn AddChar__cordl_char1(ch: char) -> bool = "AddChar";
-            inst fn AddChar_i32_0(ch: char, numBytes: i32) -> bool = "AddChar";
+            inst fn AddChar_Il2CppChar1(ch: __il::Il2CppChar) -> bool = "AddChar";
+            inst fn AddChar_i32_0(ch: __il::Il2CppChar, numBytes: i32) -> bool = "AddChar";
             inst fn AdjustBytes(count: i32);
             inst fn Fallback_Il2CppArray1(byteBuffer: __il::Gc<__il::Il2CppArray<u8>>) -> bool = "Fallback";
             inst fn Fallback_u8_0(fallbackByte: u8) -> bool = "Fallback";

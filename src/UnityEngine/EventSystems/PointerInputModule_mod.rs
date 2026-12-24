@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+PointerInputModule")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "PointerInputModule", feature = "UnityEngine+EventSystems+PointerInputModule")]
-    class PointerInputModule: crate::UnityEngine::EventSystems::BaseInputModule {
+    class PointerInputModule: crate::UnityEngine::EventSystems::BaseInputModule, contract = PointerInputModule_Methods, marker = UnityObject {
         fields {
             pub m_PointerData: __il::Gc<crate::System::Collections::Generic::Dictionary_2<i32, __il::Gc<crate::UnityEngine::EventSystems::PointerEventData>>>,
             pub m_MouseState: __il::Gc<crate::UnityEngine::EventSystems::PointerInputModule_MouseState>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ShowTextOnGameEventController")]
 cordl_type! {
     #[il2cpp("", "ShowTextOnGameEventController", feature = "ShowTextOnGameEventController")]
-    class ShowTextOnGameEventController: crate::UnityEngine::MonoBehaviour {
+    class ShowTextOnGameEventController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _textFadeTransitions: __il::Gc<crate::GlobalNamespace::TextFadeTransitions>,
             pub _eventTextBindings: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::ShowTextOnGameEventController_EventTextBinding>>>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BTSCharacterSpawnAnimationController")]
 cordl_type! {
     #[il2cpp("", "BTSCharacterSpawnAnimationController", feature = "BTSCharacterSpawnAnimationController")]
-    class BTSCharacterSpawnAnimationController: crate::UnityEngine::MonoBehaviour {
+    class BTSCharacterSpawnAnimationController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _spawnCharacterPlayableDirector: __il::Gc<crate::UnityEngine::Playables::PlayableDirector>,
             pub _jumpReceiver: __il::Gc<crate::GlobalNamespace::JumpReceiver>,

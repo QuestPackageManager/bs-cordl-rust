@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+RenderPipeline")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "RenderPipeline", feature = "UnityEngine+Rendering+RenderPipeline")]
-    class RenderPipeline: __il::Il2CppObject {
+    class RenderPipeline: __il::Il2CppObject, contract = RenderPipeline_Methods {
         fields {
             pub _disposed_k__BackingField: bool,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoAlphaColorSO")]
 cordl_type! {
     #[il2cpp("", "NoAlphaColorSO", feature = "NoAlphaColorSO")]
-    class NoAlphaColorSO: crate::GlobalNamespace::ColorSO {
+    class NoAlphaColorSO: crate::GlobalNamespace::ColorSO, marker = UnityObject {
         fields {
             pub _color: crate::UnityEngine::Color,
         }

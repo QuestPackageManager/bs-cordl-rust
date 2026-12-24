@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+AnimatorOverrideController")]
 cordl_type! {
     #[il2cpp("UnityEngine", "AnimatorOverrideController", feature = "UnityEngine+AnimatorOverrideController")]
-    class AnimatorOverrideController: crate::UnityEngine::RuntimeAnimatorController {
+    class AnimatorOverrideController: crate::UnityEngine::RuntimeAnimatorController, marker = UnityObject {
         fields {
             pub OnOverrideControllerDirty: __il::Gc<crate::UnityEngine::AnimatorOverrideController_OnOverrideControllerDirtyCallback>,
         }

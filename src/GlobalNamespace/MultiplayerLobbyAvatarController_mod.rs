@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLobbyAvatarController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLobbyAvatarController", feature = "MultiplayerLobbyAvatarController")]
-    class MultiplayerLobbyAvatarController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLobbyAvatarController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _spawnEffect: __il::Gc<crate::UnityEngine::Playables::PlayableDirector>,
             pub _despawnVFXController: __il::Gc<crate::GlobalNamespace::VFXController>,

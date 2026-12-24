@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TabBarViewController")]
 cordl_type! {
     #[il2cpp("", "TabBarViewController", feature = "TabBarViewController")]
-    class TabBarViewController: crate::HMUI::ViewController {
+    class TabBarViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _segmentedControll: __il::Gc<crate::HMUI::TextSegmentedControl>,
             pub _contentSizeFilter: __il::Gc<crate::UnityEngine::UI::ContentSizeFitter>,

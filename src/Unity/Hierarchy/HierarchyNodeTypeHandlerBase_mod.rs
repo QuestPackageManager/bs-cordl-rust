@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Unity+Hierarchy+HierarchyNodeTypeHandlerBase")]
 cordl_type! {
     #[il2cpp("Unity.Hierarchy", "HierarchyNodeTypeHandlerBase", feature = "Unity+Hierarchy+HierarchyNodeTypeHandlerBase")]
-    class HierarchyNodeTypeHandlerBase: __il::Il2CppObject {
+    class HierarchyNodeTypeHandlerBase: __il::Il2CppObject, contract = HierarchyNodeTypeHandlerBase_Methods {
         fields {
             pub m_Ptr: crate::System::IntPtr,
             pub m_Hierarchy: __il::Gc<crate::Unity::Hierarchy::Hierarchy>,

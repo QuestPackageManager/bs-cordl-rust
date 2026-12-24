@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GlobalShaderColorLightWithIds")]
 cordl_type! {
     #[il2cpp("", "GlobalShaderColorLightWithIds", feature = "GlobalShaderColorLightWithIds")]
-    class GlobalShaderColorLightWithIds: crate::GlobalNamespace::LightWithIds {
+    class GlobalShaderColorLightWithIds: crate::GlobalNamespace::LightWithIds, marker = UnityObject {
         fields {
             pub _lightIntensityData: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::GlobalShaderColorLightWithIds_LightIntensitiesWithId>>>,
             pub _overrideSaturation: bool,

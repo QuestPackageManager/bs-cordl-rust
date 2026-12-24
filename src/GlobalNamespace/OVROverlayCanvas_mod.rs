@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVROverlayCanvas")]
 cordl_type! {
     #[il2cpp("", "OVROverlayCanvas", feature = "OVROverlayCanvas")]
-    class OVROverlayCanvas: crate::GlobalNamespace::OVRRayTransformer {
+    class OVROverlayCanvas: crate::GlobalNamespace::OVRRayTransformer, marker = UnityObject {
         fields {
             pub _rectTransform: __il::Gc<crate::UnityEngine::RectTransform>,
             pub _canvas: __il::Gc<crate::UnityEngine::Canvas>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaberXRFeature")]
 cordl_type! {
     #[il2cpp("", "BeatSaberXRFeature", feature = "BeatSaberXRFeature")]
-    class BeatSaberXRFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, fields_at = 0x6c {
+    class BeatSaberXRFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, fields_at = 0x6c, marker = UnityObject {
         fields {
             pub _currentSessionState_k__BackingField: crate::GlobalNamespace::BeatSaberXRFeature_SessionState,
             pub sessionStateChangedEvent: __il::Gc<crate::System::Action_2<crate::GlobalNamespace::BeatSaberXRFeature_SessionState, crate::GlobalNamespace::BeatSaberXRFeature_SessionState>>,

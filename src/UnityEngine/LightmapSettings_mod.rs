@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+LightmapSettings")]
 cordl_type! {
     #[il2cpp("UnityEngine", "LightmapSettings", feature = "UnityEngine+LightmapSettings")]
-    class LightmapSettings: crate::UnityEngine::Object {
+    class LightmapSettings: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             ctor fn New();
             static fn Reset();

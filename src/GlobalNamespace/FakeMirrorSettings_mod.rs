@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FakeMirrorSettings")]
 cordl_type! {
     #[il2cpp("", "FakeMirrorSettings", feature = "FakeMirrorSettings")]
-    class FakeMirrorSettings: crate::UnityEngine::MonoBehaviour {
+    class FakeMirrorSettings: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _fakeMirrorTransparency: f32,
             pub _useVertexDistortion: bool,

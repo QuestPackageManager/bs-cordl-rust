@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GradientImageViewStateTransition")]
 cordl_type! {
     #[il2cpp("", "GradientImageViewStateTransition", feature = "GradientImageViewStateTransition")]
-    class GradientImageViewStateTransition: crate::GlobalNamespace::BaseStateTransition_1<__il::Gc<crate::HMUI::ImageView>> {
+    class GradientImageViewStateTransition: crate::GlobalNamespace::BaseStateTransition_1<__il::Gc<crate::HMUI::ImageView>>, marker = UnityObject {
         fields {
             pub _transition: __il::Gc<crate::GlobalNamespace::GradientTransitionSO>,
             pub _colorTweenA: __il::Gc<crate::Tweening::ColorTween>,

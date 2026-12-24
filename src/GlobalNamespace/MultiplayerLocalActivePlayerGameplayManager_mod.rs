@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLocalActivePlayerGameplayManager")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLocalActivePlayerGameplayManager", feature = "MultiplayerLocalActivePlayerGameplayManager")]
-    class MultiplayerLocalActivePlayerGameplayManager: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLocalActivePlayerGameplayManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _gameSongController: __il::Gc<crate::GlobalNamespace::GameSongController>,
             pub _multiplayerSessionManager: __il::Gc<crate::GlobalNamespace::IBeatSaberMultiplayerSessionManager>,

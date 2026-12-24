@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Interactions", "HPReverbG2ControllerProfile", feature = "UnityEngine+XR+OpenXR+Features+Interactions+HPReverbG2ControllerProfile")]
-    class HPReverbG2ControllerProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature {
+    class HPReverbG2ControllerProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature, marker = UnityObject {
         consts {
             aim: &'static str = "/input/aim/pose";
             buttonA: &'static str = "/input/a/click";

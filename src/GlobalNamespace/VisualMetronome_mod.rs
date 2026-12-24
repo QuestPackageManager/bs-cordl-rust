@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VisualMetronome")]
 cordl_type! {
     #[il2cpp("", "VisualMetronome", feature = "VisualMetronome")]
-    class VisualMetronome: crate::UnityEngine::MonoBehaviour {
+    class VisualMetronome: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioSource: __il::Gc<crate::UnityEngine::AudioSource>,
             pub _leftPadding: f32,

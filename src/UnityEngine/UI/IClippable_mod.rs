@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+IClippable")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "IClippable", feature = "UnityEngine+UI+IClippable")]
-    interface IClippable {
+    interface IClippable, contract = IClippable_Methods {
         methods {
             virtual(3) fn Cull(clipRect: crate::UnityEngine::Rect, validRect: bool);
             virtual(1) fn RecalculateClipping();

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+GraphQL+ClientInterface+IFragmentModel")]
 cordl_type! {
     #[il2cpp("OculusStudios.GraphQL.ClientInterface", "IFragmentModel", feature = "OculusStudios+GraphQL+ClientInterface+IFragmentModel")]
-    interface IFragmentModel {
+    interface IFragmentModel, contract = IFragmentModel_Methods {
         implements {
             crate::System::ICloneable,
         }

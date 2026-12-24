@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerConditionalActiveByLayout")]
 cordl_type! {
     #[il2cpp("", "MultiplayerConditionalActiveByLayout", feature = "MultiplayerConditionalActiveByLayout")]
-    class MultiplayerConditionalActiveByLayout: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerConditionalActiveByLayout: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _condition: crate::GlobalNamespace::MultiplayerConditionalActiveByLayout_Condition,
             pub _layout: crate::GlobalNamespace::MultiplayerPlayerLayout,

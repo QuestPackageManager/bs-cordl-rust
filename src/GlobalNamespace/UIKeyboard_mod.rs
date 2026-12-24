@@ -2,10 +2,10 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UIKeyboard")]
 cordl_type! {
     #[il2cpp("", "UIKeyboard", feature = "UIKeyboard")]
-    class UIKeyboard: crate::UnityEngine::MonoBehaviour {
+    class UIKeyboard: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _keyButtonPrefab: __il::Gc<crate::GlobalNamespace::TextMeshProButton>,
-            pub textKeyWasPressedEvent: __il::Gc<crate::System::Action_1<char>>,
+            pub textKeyWasPressedEvent: __il::Gc<crate::System::Action_1<__il::Il2CppChar>>,
             pub deleteButtonWasPressedEvent: __il::Gc<crate::System::Action>,
             pub okButtonWasPressedEvent: __il::Gc<crate::System::Action>,
             pub cancelButtonWasPressedEvent: __il::Gc<crate::System::Action>,
@@ -25,11 +25,11 @@ cordl_type! {
             inst fn add_cancelButtonWasPressedEvent(value: __il::Gc<crate::System::Action>);
             inst fn add_deleteButtonWasPressedEvent(value: __il::Gc<crate::System::Action>);
             inst fn add_okButtonWasPressedEvent(value: __il::Gc<crate::System::Action>);
-            inst fn add_textKeyWasPressedEvent(value: __il::Gc<crate::System::Action_1<char>>);
+            inst fn add_textKeyWasPressedEvent(value: __il::Gc<crate::System::Action_1<__il::Il2CppChar>>);
             inst fn remove_cancelButtonWasPressedEvent(value: __il::Gc<crate::System::Action>);
             inst fn remove_deleteButtonWasPressedEvent(value: __il::Gc<crate::System::Action>);
             inst fn remove_okButtonWasPressedEvent(value: __il::Gc<crate::System::Action>);
-            inst fn remove_textKeyWasPressedEvent(value: __il::Gc<crate::System::Action_1<char>>);
+            inst fn remove_textKeyWasPressedEvent(value: __il::Gc<crate::System::Action_1<__il::Il2CppChar>>);
             inst fn set_enableOkButtonInteractivity(value: bool);
             inst fn set_hideCancelButton(value: bool);
         }

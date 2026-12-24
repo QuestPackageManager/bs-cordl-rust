@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+InputField")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "InputField", feature = "UnityEngine+UI+InputField")]
-    class InputField: crate::UnityEngine::UI::Selectable {
+    class InputField: crate::UnityEngine::UI::Selectable, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IBeginDragHandler,
             crate::UnityEngine::EventSystems::IDragHandler,
@@ -20,7 +20,7 @@ cordl_type! {
             pub m_Placeholder: __il::Gc<crate::UnityEngine::UI::Graphic>,
             pub m_ContentType: crate::UnityEngine::UI::InputField_ContentType,
             pub m_InputType: crate::UnityEngine::UI::InputField_InputType,
-            pub m_AsteriskChar: u16,
+            pub m_AsteriskChar: __il::Il2CppChar,
             pub m_KeyboardType: crate::UnityEngine::TouchScreenKeyboardType,
             pub m_LineType: crate::UnityEngine::UI::InputField_LineType,
             pub m_HideMobileInput: bool,
@@ -94,8 +94,8 @@ cordl_type! {
         methods {
             inst fn ActivateInputField();
             inst fn ActivateInputFieldInternal();
+            virtual(67) fn Append_Il2CppChar1(input: __il::Il2CppChar) = "Append";
             virtual(66) fn Append_Il2CppString0(input: __il::Gc<__il::Il2CppString>) = "Append";
-            virtual(67) fn Append__cordl_char1(input: char) = "Append";
             inst fn AssignPositioningIfNeeded();
             virtual(4) fn Awake();
             inst fn Backspace();
@@ -125,9 +125,9 @@ cordl_type! {
             virtual(70) fn GraphicUpdateComplete();
             inst fn InPlaceEditing() -> bool;
             inst fn InPlaceEditingChanged() -> bool;
-            inst fn Insert(c: char);
+            inst fn Insert(c: __il::Il2CppChar);
             inst fn IsSelectionVisible() -> bool;
-            inst fn IsValidChar(c: char) -> bool;
+            inst fn IsValidChar(c: __il::Il2CppChar) -> bool;
             inst fn KeyPressed(evt: __il::Gc<crate::UnityEngine::Event>) -> crate::UnityEngine::UI::InputField_EditState;
             virtual(61) fn LateUpdate();
             virtual(69) fn LayoutComplete();
@@ -182,9 +182,9 @@ cordl_type! {
             inst fn UpdateKeyboardCaret();
             inst fn UpdateLabel();
             inst fn UpdateTouchKeyboardFromEditChanges();
-            inst fn Validate(text: __il::Gc<__il::Il2CppString>, pos: i32, ch: char) -> char;
+            inst fn Validate(text: __il::Gc<__il::Il2CppString>, pos: i32, ch: __il::Il2CppChar) -> __il::Il2CppChar;
             inst fn _ctor() = ".ctor";
-            inst fn get_asteriskChar() -> char;
+            inst fn get_asteriskChar() -> __il::Il2CppChar;
             inst fn get_cachedInputTextGenerator() -> __il::Gc<crate::UnityEngine::TextGenerator>;
             inst fn get_caretBlinkRate() -> f32;
             inst fn get_caretColor() -> crate::UnityEngine::Color;
@@ -229,7 +229,7 @@ cordl_type! {
             inst fn get_textComponent() -> __il::Gc<crate::UnityEngine::UI::Text>;
             inst fn get_touchScreenKeyboard() -> __il::Gc<crate::UnityEngine::TouchScreenKeyboard>;
             inst fn get_wasCanceled() -> bool;
-            inst fn set_asteriskChar(value: char);
+            inst fn set_asteriskChar(value: __il::Il2CppChar);
             inst fn set_caretBlinkRate(value: f32);
             inst fn set_caretColor(value: crate::UnityEngine::Color);
             inst fn set_caretPosition(value: i32);
@@ -340,9 +340,9 @@ cordl_type! {
     #[il2cpp("UnityEngine.UI", "InputField/OnValidateInput", feature = "UnityEngine+UI+InputField+OnValidateInput")]
     class InputField_OnValidateInput: crate::System::MulticastDelegate {
         methods {
-            virtual(14) fn BeginInvoke(text: __il::Gc<__il::Il2CppString>, charIndex: i32, addedChar: char, callback: __il::Gc<crate::System::AsyncCallback>, object: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::System::IAsyncResult>;
-            virtual(15) fn EndInvoke(result: __il::Gc<crate::System::IAsyncResult>) -> char;
-            virtual(13) fn Invoke(text: __il::Gc<__il::Il2CppString>, charIndex: i32, addedChar: char) -> char;
+            virtual(14) fn BeginInvoke(text: __il::Gc<__il::Il2CppString>, charIndex: i32, addedChar: __il::Il2CppChar, callback: __il::Gc<crate::System::AsyncCallback>, object: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::System::IAsyncResult>;
+            virtual(15) fn EndInvoke(result: __il::Gc<crate::System::IAsyncResult>) -> __il::Il2CppChar;
+            virtual(13) fn Invoke(text: __il::Gc<__il::Il2CppString>, charIndex: i32, addedChar: __il::Il2CppChar) -> __il::Il2CppChar;
             ctor fn New(object: __il::Gc<__il::Il2CppObject>, method: crate::System::IntPtr);
             inst fn _ctor(object: __il::Gc<__il::Il2CppObject>, method: crate::System::IntPtr) = ".ctor";
         }

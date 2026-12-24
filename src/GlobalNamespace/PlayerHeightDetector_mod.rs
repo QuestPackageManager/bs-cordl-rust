@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlayerHeightDetector")]
 cordl_type! {
     #[il2cpp("", "PlayerHeightDetector", feature = "PlayerHeightDetector")]
-    class PlayerHeightDetector: crate::UnityEngine::MonoBehaviour {
+    class PlayerHeightDetector: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _playerTransforms: __il::Gc<crate::GlobalNamespace::PlayerTransforms>,
             pub _beatmapCallbacksController: __il::Gc<crate::GlobalNamespace::BeatmapCallbacksController>,

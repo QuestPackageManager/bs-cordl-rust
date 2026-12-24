@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MockPlatformAdditionalContentModelInitialDataSO")]
 cordl_type! {
     #[il2cpp("", "MockPlatformAdditionalContentModelInitialDataSO", feature = "MockPlatformAdditionalContentModelInitialDataSO")]
-    class MockPlatformAdditionalContentModelInitialDataSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class MockPlatformAdditionalContentModelInitialDataSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _useCustomEntitlement: bool,
             pub _levelsEntitlements: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::MockPlatformEntitlement>>>,

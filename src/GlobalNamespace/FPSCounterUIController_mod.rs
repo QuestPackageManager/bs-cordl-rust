@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FPSCounterUIController")]
 cordl_type! {
     #[il2cpp("", "FPSCounterUIController", feature = "FPSCounterUIController")]
-    class FPSCounterUIController: crate::UnityEngine::MonoBehaviour {
+    class FPSCounterUIController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _uiUpdateTimeInterval: f32,
             pub _currentFPSText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

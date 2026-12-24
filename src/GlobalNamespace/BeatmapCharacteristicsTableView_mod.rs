@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapCharacteristicsTableView")]
 cordl_type! {
     #[il2cpp("", "BeatmapCharacteristicsTableView", feature = "BeatmapCharacteristicsTableView")]
-    class BeatmapCharacteristicsTableView: crate::UnityEngine::MonoBehaviour {
+    class BeatmapCharacteristicsTableView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::HMUI::TableView_IDataSource,
         }

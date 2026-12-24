@@ -10,7 +10,7 @@ cordl_type! {
         }
         methods {
             inst fn CopyTo(dstBuffer: __il::Gc<__il::Il2CppObject>, startDstIndex: i32, copyCount: i32);
-            inst fn GetUnchecked(index: __il::ByRef<i32>) -> __il::ByRefMut<T>;
+            inst fn GetUnchecked(index: __il::ByRef<i32>) -> T as __il::ByRefMut<T>;
             inst fn TryAdd(value: __il::ByRef<T>) -> bool;
             inst fn TryCopyFrom(srcPtr: __il::Gc<__il::Il2CppObject>, count: i32) -> bool;
             inst fn TryCopyTo(other: crate::UnityEngine::Rendering::ListBuffer_1<T>) -> bool;
@@ -18,7 +18,7 @@ cordl_type! {
             inst fn get_BufferPtr() -> __il::Gc<__il::Il2CppObject>;
             inst fn get_Capacity() -> i32;
             inst fn get_Count() -> i32;
-            inst fn get_Item(index: __il::ByRef<i32>) -> __il::ByRefMut<T>;
+            inst fn get_Item(index: __il::ByRef<i32>) -> T as __il::ByRefMut<T>;
         }
     }
 }

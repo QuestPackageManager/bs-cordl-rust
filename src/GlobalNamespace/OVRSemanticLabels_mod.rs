@@ -20,8 +20,8 @@ cordl_type! {
         methods {
             virtual(0) fn Equals_Il2CppObject1(obj: __il::Gc<__il::Il2CppObject>) -> bool = "Equals";
             inst fn Equals_OVRSemanticLabels0(other: crate::GlobalNamespace::OVRSemanticLabels) -> bool = "Equals";
-            static fn FromApiLabel(singleLabel: crate::System::ReadOnlySpan_1<char>) -> crate::GlobalNamespace::OVRSemanticLabels_Classification;
-            static fn FromApiString(apiLabels: crate::System::ReadOnlySpan_1<char>, classifications: __il::Gc<crate::System::Collections::Generic::ICollection_1<crate::GlobalNamespace::OVRSemanticLabels_Classification>>);
+            static fn FromApiLabel(singleLabel: crate::System::ReadOnlySpan_1<__il::Il2CppChar>) -> crate::GlobalNamespace::OVRSemanticLabels_Classification;
+            static fn FromApiString(apiLabels: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, classifications: __il::Gc<crate::System::Collections::Generic::ICollection_1<crate::GlobalNamespace::OVRSemanticLabels_Classification>>);
             inst fn GetClassifications(classifications: __il::Gc<crate::System::Collections::Generic::ICollection_1<crate::GlobalNamespace::OVRSemanticLabels_Classification>>);
             virtual(2) fn GetHashCode() -> i32;
             inst fn IOVRAnchorComponent_OVRSemanticLabels__FromAnchor(anchor: crate::GlobalNamespace::OVRAnchor) -> crate::GlobalNamespace::OVRSemanticLabels = "IOVRAnchorComponent<OVRSemanticLabels>.FromAnchor";
@@ -31,8 +31,8 @@ cordl_type! {
             static fn ToApiLabel(classification: crate::GlobalNamespace::OVRSemanticLabels_Classification) -> __il::Gc<__il::Il2CppString>;
             static fn ToApiString(classifications: __il::Gc<crate::System::Collections::Generic::IReadOnlyList_1<crate::GlobalNamespace::OVRSemanticLabels_Classification>>) -> __il::Gc<__il::Il2CppString>;
             virtual(3) fn ToString() -> __il::Gc<__il::Il2CppString>;
-            static fn _FromApiString_g__AddLabel_30_0(label: crate::System::ReadOnlySpan_1<char>, labels: __il::Gc<crate::System::Collections::Generic::ICollection_1<crate::GlobalNamespace::OVRSemanticLabels_Classification>>) = "<FromApiString>g__AddLabel|30_0";
-            static fn _FromApiString_g__IndexOf_30_1(s: crate::System::ReadOnlySpan_1<char>, c: char, start: i32) -> i32 = "<FromApiString>g__IndexOf|30_1";
+            static fn _FromApiString_g__AddLabel_30_0(label: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, labels: __il::Gc<crate::System::Collections::Generic::ICollection_1<crate::GlobalNamespace::OVRSemanticLabels_Classification>>) = "<FromApiString>g__AddLabel|30_0";
+            static fn _FromApiString_g__IndexOf_30_1(s: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, c: __il::Il2CppChar, start: i32) -> i32 = "<FromApiString>g__IndexOf|30_1";
             inst fn _ctor(anchor: crate::GlobalNamespace::OVRAnchor) = ".ctor";
             inst fn get_Handle() -> u64;
             inst fn get_IsEnabled() -> bool;

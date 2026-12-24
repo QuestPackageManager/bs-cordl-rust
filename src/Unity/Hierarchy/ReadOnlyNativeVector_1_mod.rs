@@ -10,7 +10,7 @@ cordl_type! {
         methods {
             inst fn _ctor(ptr: crate::System::IntPtr, _cordl_size: i32) = ".ctor";
             inst fn get_Count() -> i32;
-            inst fn get_Item(index: i32) -> __il::ByRefMut<T>;
+            inst fn get_Item(index: i32) -> T as __il::ByRefMut<T>;
         }
     }
 }

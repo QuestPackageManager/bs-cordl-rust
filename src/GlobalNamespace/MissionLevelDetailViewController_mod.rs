@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionLevelDetailViewController")]
 cordl_type! {
     #[il2cpp("", "MissionLevelDetailViewController", feature = "MissionLevelDetailViewController")]
-    class MissionLevelDetailViewController: crate::HMUI::ViewController {
+    class MissionLevelDetailViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _gameplayModifiersModel: __il::Gc<crate::GlobalNamespace::GameplayModifiersModelSO>,
             pub _playButton: __il::Gc<crate::UnityEngine::UI::Button>,

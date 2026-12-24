@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LineLight")]
 cordl_type! {
     #[il2cpp("", "LineLight", feature = "LineLight")]
-    class LineLight: crate::UnityEngine::MonoBehaviour {
+    class LineLight: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _p0: crate::UnityEngine::Vector3,
             pub _p1: crate::UnityEngine::Vector3,

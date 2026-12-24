@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+Poly2Tri+TriangulationContext")]
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder.Poly2Tri", "TriangulationContext", feature = "UnityEngine+ProBuilder+Poly2Tri+TriangulationContext")]
-    class TriangulationContext: __il::Il2CppObject {
+    class TriangulationContext: __il::Il2CppObject, contract = TriangulationContext_Methods {
         fields {
             pub _DebugContext_k__BackingField: __il::Gc<crate::UnityEngine::ProBuilder::Poly2Tri::TriangulationDebugContext>,
             pub Triangles: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle>>>,
@@ -16,11 +16,11 @@ cordl_type! {
             virtual(7) fn Clear();
             inst fn Done();
             ctor fn New();
-            virtual(6) fn NewConstraint(a: __il::Gc<crate::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint>, b: __il::Gc<crate::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint>) -> __il::Gc<crate::UnityEngine::ProBuilder::Poly2Tri::TriangulationConstraint>;
+            abstract(6) fn NewConstraint(a: __il::Gc<crate::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint>, b: __il::Gc<crate::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint>) -> __il::Gc<crate::UnityEngine::ProBuilder::Poly2Tri::TriangulationConstraint>;
             virtual(5) fn PrepareTriangulation(t: __il::Gc<crate::UnityEngine::ProBuilder::Poly2Tri::Triangulatable>);
             inst fn Update(message: __il::Gc<__il::Il2CppString>);
             inst fn _ctor() = ".ctor";
-            virtual(4) fn get_Algorithm() -> crate::UnityEngine::ProBuilder::Poly2Tri::TriangulationAlgorithm;
+            abstract(4) fn get_Algorithm() -> crate::UnityEngine::ProBuilder::Poly2Tri::TriangulationAlgorithm;
             inst fn get_DTDebugContext() -> __il::Gc<crate::UnityEngine::ProBuilder::Poly2Tri::DTSweepDebugContext>;
             inst fn get_DebugContext() -> __il::Gc<crate::UnityEngine::ProBuilder::Poly2Tri::TriangulationDebugContext>;
             virtual(8) fn get_IsDebugEnabled() -> bool;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+UI+DebugUIHandlerEnumHistory")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UI", "DebugUIHandlerEnumHistory", feature = "UnityEngine+Rendering+UI+DebugUIHandlerEnumHistory")]
-    class DebugUIHandlerEnumHistory: crate::UnityEngine::Rendering::UI::DebugUIHandlerEnumField {
+    class DebugUIHandlerEnumHistory: crate::UnityEngine::Rendering::UI::DebugUIHandlerEnumField, marker = UnityObject {
         fields {
             pub historyValues: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::UI::Text>>>,
         }

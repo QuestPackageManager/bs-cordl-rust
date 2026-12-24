@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tayx+Graphy+Audio+G_AudioGraph")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy.Audio", "G_AudioGraph", feature = "Tayx+Graphy+Audio+G_AudioGraph")]
-    class G_AudioGraph: crate::Tayx::Graphy::Graph::G_Graph {
+    class G_AudioGraph: crate::Tayx::Graphy::Graph::G_Graph, marker = UnityObject {
         fields {
             pub m_imageGraph: __il::Gc<crate::UnityEngine::UI::Image>,
             pub m_imageGraphHighestValues: __il::Gc<crate::UnityEngine::UI::Image>,

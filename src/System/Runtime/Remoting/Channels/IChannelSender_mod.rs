@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+Remoting+Channels+IChannelSender")]
 cordl_type! {
     #[il2cpp("System.Runtime.Remoting.Channels", "IChannelSender", feature = "System+Runtime+Remoting+Channels+IChannelSender")]
-    interface IChannelSender {
+    interface IChannelSender, contract = IChannelSender_Methods {
         implements {
             crate::System::Runtime::Remoting::Channels::IChannel,
         }

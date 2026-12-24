@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StretchableCube")]
 cordl_type! {
     #[il2cpp("", "StretchableCube", feature = "StretchableCube")]
-    class StretchableCube: crate::UnityEngine::MonoBehaviour {
+    class StretchableCube: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _uvs: __il::Gc<__il::Il2CppArray<crate::UnityEngine::Vector2>>,
             pub _mesh: __il::Gc<crate::UnityEngine::Mesh>,

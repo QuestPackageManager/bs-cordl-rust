@@ -13,7 +13,7 @@ cordl_type! {
             Length: i32 = 4i32;
         }
         methods {
-            inst fn get_Item(index: i32) -> __il::ByRefMut<T>;
+            inst fn get_Item(index: i32) -> T as __il::ByRefMut<T>;
         }
     }
 }

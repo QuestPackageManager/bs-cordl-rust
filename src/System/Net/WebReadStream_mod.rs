@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Net+WebReadStream")]
 cordl_type! {
     #[il2cpp("System.Net", "WebReadStream", feature = "System+Net+WebReadStream")]
-    class WebReadStream: crate::System::IO::Stream {
+    class WebReadStream: crate::System::IO::Stream, contract = WebReadStream_Methods {
         fields {
             pub _Operation_k__BackingField: __il::Gc<crate::System::Net::WebOperation>,
             pub _InnerStream_k__BackingField: __il::Gc<crate::System::IO::Stream>,
@@ -16,7 +16,7 @@ cordl_type! {
             virtual(23) fn Flush();
             inst fn GetException(e: __il::Gc<crate::System::Exception>) -> __il::Gc<crate::System::Exception>;
             ctor fn New(operation: __il::Gc<crate::System::Net::WebOperation>, innerStream: __il::Gc<crate::System::IO::Stream>);
-            virtual(42) fn ProcessReadAsync(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, _cordl_size: i32, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<i32>>;
+            abstract(42) fn ProcessReadAsync(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, _cordl_size: i32, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<i32>>;
             virtual(35) fn Read(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, _cordl_size: i32) -> i32;
             inst fn ReadAsync(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, _cordl_size: i32, cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<i32>>;
             virtual(33) fn Seek(offset: i64, origin: crate::System::IO::SeekOrigin) -> i64;

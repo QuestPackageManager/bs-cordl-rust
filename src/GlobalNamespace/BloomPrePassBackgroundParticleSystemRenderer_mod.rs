@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomPrePassBackgroundParticleSystemRenderer")]
 cordl_type! {
     #[il2cpp("", "BloomPrePassBackgroundParticleSystemRenderer", feature = "BloomPrePassBackgroundParticleSystemRenderer")]
-    class BloomPrePassBackgroundParticleSystemRenderer: crate::GlobalNamespace::BloomPrePassBackgroundNonLightRendererCore {
+    class BloomPrePassBackgroundParticleSystemRenderer: crate::GlobalNamespace::BloomPrePassBackgroundNonLightRendererCore, marker = UnityObject {
         fields {
             pub _particleSystem: __il::Gc<crate::UnityEngine::ParticleSystem>,
             pub _renderer: __il::Gc<crate::UnityEngine::Renderer>,

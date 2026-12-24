@@ -219,7 +219,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugUI+EnumField_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DebugUI/EnumField`1", feature = "UnityEngine+Rendering+DebugUI+EnumField_1")]
-    class DebugUI_EnumField_1<T>: crate::UnityEngine::Rendering::DebugUI_Field_1<T> {
+    class DebugUI_EnumField_1<T>: crate::UnityEngine::Rendering::DebugUI_Field_1<T>, contract = DebugUI_EnumField_1_Methods {
         fields {
             pub enumNames: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::GUIContent>>>,
             pub m_EnumValues: __il::Gc<__il::Il2CppArray<i32>>,
@@ -236,7 +236,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugUI+Field_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DebugUI/Field`1", feature = "UnityEngine+Rendering+DebugUI+Field_1")]
-    class DebugUI_Field_1<T>: crate::UnityEngine::Rendering::DebugUI_Widget {
+    class DebugUI_Field_1<T>: crate::UnityEngine::Rendering::DebugUI_Widget, contract = DebugUI_Field_1_Methods {
         implements {
             crate::UnityEngine::Rendering::DebugUI_IValueField,
         }
@@ -391,7 +391,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugUI+IContainer")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DebugUI/IContainer", feature = "UnityEngine+Rendering+DebugUI+IContainer")]
-    interface DebugUI_IContainer {
+    interface DebugUI_IContainer, contract = DebugUI_IContainer_Methods {
         methods {
             virtual(0) fn get_children() -> __il::Gc<crate::UnityEngine::Rendering::ObservableList_1<__il::Gc<crate::UnityEngine::Rendering::DebugUI_Widget>>>;
             virtual(1) fn get_displayName() -> __il::Gc<__il::Il2CppString>;
@@ -403,7 +403,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugUI+IValueField")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DebugUI/IValueField", feature = "UnityEngine+Rendering+DebugUI+IValueField")]
-    interface DebugUI_IValueField {
+    interface DebugUI_IValueField, contract = DebugUI_IValueField_Methods {
         methods {
             virtual(0) fn GetValue() -> __il::Gc<__il::Il2CppObject>;
             virtual(1) fn SetValue(value: __il::Gc<__il::Il2CppObject>);
@@ -748,7 +748,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugUI+Widget")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DebugUI/Widget", feature = "UnityEngine+Rendering+DebugUI+Widget")]
-    class DebugUI_Widget: __il::Il2CppObject {
+    class DebugUI_Widget: __il::Il2CppObject, contract = DebugUI_Widget_Methods {
         fields {
             pub _order_k__BackingField: i32,
             pub m_Panel: __il::Gc<crate::UnityEngine::Rendering::DebugUI_Panel>,

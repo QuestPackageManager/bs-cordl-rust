@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_WindowResolutionSettingsController")]
 cordl_type! {
     #[il2cpp("", "WindowResolutionSettingsController", feature = "WindowResolutionSettingsController")]
-    class WindowResolutionSettingsController: crate::GlobalNamespace::ListSettingsController {
+    class WindowResolutionSettingsController: crate::GlobalNamespace::ListSettingsController, marker = UnityObject {
         fields {
             pub _settingsManager: __il::Gc<crate::GlobalNamespace::SettingsManager>,
             pub _windowResolutions: __il::Gc<crate::System::Collections::Generic::List_1<crate::Unity::Mathematics::int2>>,

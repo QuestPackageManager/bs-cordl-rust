@@ -113,7 +113,7 @@ cordl_type! {
             inst fn System_Collections_Generic_IEnumerable_T__GetEnumerator() -> __il::Gc<crate::System::Collections::Generic::IEnumerator_1<T>> = "System.Collections.Generic.IEnumerable<T>.GetEnumerator";
             inst fn System_Collections_IEnumerable_GetEnumerator() -> __il::Gc<crate::System::Collections::IEnumerator> = "System.Collections.IEnumerable.GetEnumerator";
             inst fn ToArray() -> __il::Gc<__il::Il2CppArray<T>>;
-            inst fn UnsafeElementAt(index: i32) -> __il::ByRefMut<T>;
+            inst fn UnsafeElementAt(index: i32) -> T as __il::ByRefMut<T>;
             inst fn _ctor(buffer: __il::Gc<__il::Il2CppObject>, length: i32) = ".ctor";
             inst fn get_Item(index: i32) -> T;
             inst fn get_Length() -> i32;

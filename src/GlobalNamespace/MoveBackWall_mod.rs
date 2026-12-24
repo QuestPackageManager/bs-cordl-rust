@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MoveBackWall")]
 cordl_type! {
     #[il2cpp("", "MoveBackWall", feature = "MoveBackWall")]
-    class MoveBackWall: crate::UnityEngine::MonoBehaviour {
+    class MoveBackWall: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _fadeInRegion: f32,
             pub _meshRenderer: __il::Gc<crate::UnityEngine::MeshRenderer>,

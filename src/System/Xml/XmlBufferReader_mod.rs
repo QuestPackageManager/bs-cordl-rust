@@ -14,7 +14,7 @@ cordl_type! {
             pub session: __il::Gc<crate::System::Xml::XmlBinaryReaderSession>,
             pub guid: __il::Gc<__il::Il2CppArray<u8>>,
             pub offset: i32,
-            pub chars: __il::Gc<__il::Il2CppArray<char>>,
+            pub chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub windowOffset: i32,
             pub windowOffsetMax: i32,
             pub listValue: __il::Gc<crate::System::Xml::ValueHandle>,
@@ -41,15 +41,15 @@ cordl_type! {
             inst fn GetByteHard() -> u8;
             inst fn GetByte_0() -> u8 = "GetByte";
             inst fn GetByte_i32_1(offset: i32) -> u8 = "GetByte";
-            inst fn GetCharBuffer(count: i32) -> __il::Gc<__il::Il2CppArray<char>>;
+            inst fn GetCharBuffer(count: i32) -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             inst fn GetCharEntity(offset: i32, length: i32) -> i32;
-            inst fn GetChars_i32_1(offset: i32, length: i32, chars: __il::Gc<__il::Il2CppArray<char>>, charOffset: i32) -> i32 = "GetChars";
-            inst fn GetChars_i32_i32_Il2CppArray0(offset: i32, length: i32, chars: __il::Gc<__il::Il2CppArray<char>>) -> i32 = "GetChars";
+            inst fn GetChars_i32_1(offset: i32, length: i32, chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, charOffset: i32) -> i32 = "GetChars";
+            inst fn GetChars_i32_i32_Il2CppArray0(offset: i32, length: i32, chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> i32 = "GetChars";
             inst fn GetDecimal(offset: i32) -> crate::System::Decimal;
             inst fn GetDecimalCharEntity(offset: i32, length: i32) -> i32;
             inst fn GetDictionaryString(key: i32) -> __il::Gc<crate::System::Xml::XmlDictionaryString>;
             inst fn GetDouble(offset: i32) -> f64;
-            inst fn GetEscapedChars(offset: i32, length: i32, chars: __il::Gc<__il::Il2CppArray<char>>) -> i32;
+            inst fn GetEscapedChars(offset: i32, length: i32, chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> i32;
             inst fn GetEscapedString_XmlNameTable1(offset: i32, length: i32, nameTable: __il::Gc<crate::System::Xml::XmlNameTable>) -> __il::Gc<__il::Il2CppString> = "GetEscapedString";
             inst fn GetEscapedString_i32_i32_0(offset: i32, length: i32) -> __il::Gc<__il::Il2CppString> = "GetEscapedString";
             inst fn GetGreaterThanCharEntity(offset: i32, length: i32) -> i32;

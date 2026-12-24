@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameServerPlayerTableCell")]
 cordl_type! {
     #[il2cpp("", "GameServerPlayerTableCell", feature = "GameServerPlayerTableCell")]
-    class GameServerPlayerTableCell: crate::GlobalNamespace::TableCellWithSeparator {
+    class GameServerPlayerTableCell: crate::GlobalNamespace::TableCellWithSeparator, marker = UnityObject {
         fields {
             pub _playerNameText: __il::Gc<crate::HMUI::CurvedTextMeshPro>,
             pub _localPlayerBackgroundImage: __il::Gc<crate::UnityEngine::UI::Image>,

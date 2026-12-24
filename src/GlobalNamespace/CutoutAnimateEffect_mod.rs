@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CutoutAnimateEffect")]
 cordl_type! {
     #[il2cpp("", "CutoutAnimateEffect", feature = "CutoutAnimateEffect")]
-    class CutoutAnimateEffect: crate::UnityEngine::MonoBehaviour {
+    class CutoutAnimateEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _cuttoutEffects: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::CutoutEffect>>>,
             pub _transitionCurve: __il::Gc<crate::UnityEngine::AnimationCurve>,

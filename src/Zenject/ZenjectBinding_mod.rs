@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+ZenjectBinding")]
 cordl_type! {
     #[il2cpp("Zenject", "ZenjectBinding", feature = "Zenject+ZenjectBinding")]
-    class ZenjectBinding: crate::UnityEngine::MonoBehaviour {
+    class ZenjectBinding: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _components: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Component>>>,
             pub _identifier: __il::Gc<__il::Il2CppString>,

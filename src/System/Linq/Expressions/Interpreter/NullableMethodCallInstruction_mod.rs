@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+NullableMethodCallInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "NullableMethodCallInstruction", feature = "System+Linq+Expressions+Interpreter+NullableMethodCallInstruction")]
-    class NullableMethodCallInstruction: crate::System::Linq::Expressions::Interpreter::Instruction {
+    class NullableMethodCallInstruction: crate::System::Linq::Expressions::Interpreter::Instruction, contract = NullableMethodCallInstruction_Methods {
         types {
             #[cfg(feature = "System+Linq+Expressions+Interpreter+NullableMethodCallInstruction+EqualsClass")]
             pub EqualsClass = crate::System::Linq::Expressions::Interpreter::NullableMethodCallInstruction_EqualsClass;

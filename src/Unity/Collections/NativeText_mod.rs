@@ -55,7 +55,7 @@ cordl_type! {
             inst fn CompareTo_NativeText_ReadOnly1(other: crate::Unity::Collections::NativeText_ReadOnly) -> i32 = "CompareTo";
             inst fn Dispose_0() = "Dispose";
             inst fn Dispose_JobHandle1(inputDeps: crate::Unity::Jobs::JobHandle) -> crate::Unity::Jobs::JobHandle = "Dispose";
-            inst fn ElementAt(index: i32) -> __il::ByRefMut<u8>;
+            inst fn ElementAt(index: i32) -> u8 as __il::ByRefMut<u8>;
             inst fn Equals_FixedString128Bytes5(other: crate::Unity::Collections::FixedString128Bytes) -> bool = "Equals";
             inst fn Equals_FixedString32Bytes3(other: crate::Unity::Collections::FixedString32Bytes) -> bool = "Equals";
             inst fn Equals_FixedString4096Bytes7(other: crate::Unity::Collections::FixedString4096Bytes) -> bool = "Equals";
@@ -172,7 +172,7 @@ cordl_type! {
             inst fn CompareTo_Il2CppString0(other: __il::Gc<__il::Il2CppString>) -> i32 = "CompareTo";
             inst fn CompareTo_NativeText2(other: crate::Unity::Collections::NativeText) -> i32 = "CompareTo";
             inst fn CompareTo_NativeText_ReadOnly1(other: crate::Unity::Collections::NativeText_ReadOnly) -> i32 = "CompareTo";
-            inst fn ElementAt(index: i32) -> __il::ByRefMut<u8>;
+            inst fn ElementAt(index: i32) -> u8 as __il::ByRefMut<u8>;
             inst fn Equals_FixedString128Bytes5(other: crate::Unity::Collections::FixedString128Bytes) -> bool = "Equals";
             inst fn Equals_FixedString32Bytes3(other: crate::Unity::Collections::FixedString32Bytes) -> bool = "Equals";
             inst fn Equals_FixedString4096Bytes7(other: crate::Unity::Collections::FixedString4096Bytes) -> bool = "Equals";

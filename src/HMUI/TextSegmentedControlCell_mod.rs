@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+TextSegmentedControlCell")]
 cordl_type! {
     #[il2cpp("HMUI", "TextSegmentedControlCell", feature = "HMUI+TextSegmentedControlCell")]
-    class TextSegmentedControlCell: crate::HMUI::SegmentedControlCell {
+    class TextSegmentedControlCell: crate::HMUI::SegmentedControlCell, marker = UnityObject {
         fields {
             pub _text: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _backgroundGameObject: __il::Gc<crate::UnityEngine::GameObject>,

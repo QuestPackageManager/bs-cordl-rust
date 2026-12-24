@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FloatTextureProcessor3DParameterEffectTarget")]
 cordl_type! {
     #[il2cpp("", "FloatTextureProcessor3DParameterEffectTarget", feature = "FloatTextureProcessor3DParameterEffectTarget")]
-    class FloatTextureProcessor3DParameterEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget {
+    class FloatTextureProcessor3DParameterEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget, marker = UnityObject {
         fields {
             pub _textureProcessor3D: __il::Gc<crate::GlobalNamespace::TextureProcessor3D>,
             pub _parameter: crate::GlobalNamespace::FloatTextureProcessor3DParameterEffectTarget_TextureProcessor3DParameter,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSimpleJSON+JSONNode")]
 cordl_type! {
     #[il2cpp("OVRSimpleJSON", "JSONNode", feature = "OVRSimpleJSON+JSONNode")]
-    class JSONNode: __il::Il2CppObject {
+    class JSONNode: __il::Il2CppObject, contract = JSONNode_Methods {
         types {
             #[cfg(feature = "OVRSimpleJSON+JSONNode+Enumerator")]
             pub Enumerator = crate::OVRSimpleJSON::JSONNode_Enumerator;
@@ -21,7 +21,7 @@ cordl_type! {
             virtual(0) fn Equals(obj: __il::Gc<__il::Il2CppObject>) -> bool;
             static fn Escape(aText: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             static fn GetContainer(aType: crate::OVRSimpleJSON::JSONContainerType) -> __il::Gc<crate::OVRSimpleJSON::JSONNode>;
-            virtual(32) fn GetEnumerator() -> crate::OVRSimpleJSON::JSONNode_Enumerator;
+            abstract(32) fn GetEnumerator() -> crate::OVRSimpleJSON::JSONNode_Enumerator;
             virtual(2) fn GetHashCode() -> i32;
             virtual(29) fn GetValueOrDefault(aKey: __il::Gc<__il::Il2CppString>, aDefault: __il::Gc<crate::OVRSimpleJSON::JSONNode>) -> __il::Gc<crate::OVRSimpleJSON::JSONNode>;
             virtual(28) fn HasKey(aKey: __il::Gc<__il::Il2CppString>) -> bool;
@@ -55,7 +55,7 @@ cordl_type! {
             inst fn WriteQuaternion(aRot: crate::UnityEngine::Quaternion) -> __il::Gc<crate::OVRSimpleJSON::JSONNode>;
             inst fn WriteRect(aRect: crate::UnityEngine::Rect) -> __il::Gc<crate::OVRSimpleJSON::JSONNode>;
             inst fn WriteRectOffset(aRect: __il::Gc<crate::UnityEngine::RectOffset>) -> __il::Gc<crate::OVRSimpleJSON::JSONNode>;
-            virtual(31) fn WriteToStringBuilder(aSB: __il::Gc<crate::System::Text::StringBuilder>, aIndent: i32, aIndentInc: i32, aMode: crate::OVRSimpleJSON::JSONTextMode);
+            abstract(31) fn WriteToStringBuilder(aSB: __il::Gc<crate::System::Text::StringBuilder>, aIndent: i32, aIndentInc: i32, aMode: crate::OVRSimpleJSON::JSONTextMode);
             inst fn WriteVector2(aVec: crate::UnityEngine::Vector2, aXName: __il::Gc<__il::Il2CppString>, aYName: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::OVRSimpleJSON::JSONNode>;
             inst fn WriteVector3(aVec: crate::UnityEngine::Vector3, aXName: __il::Gc<__il::Il2CppString>, aYName: __il::Gc<__il::Il2CppString>, aZName: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::OVRSimpleJSON::JSONNode>;
             inst fn WriteVector4(aVec: crate::UnityEngine::Vector4) -> __il::Gc<crate::OVRSimpleJSON::JSONNode>;
@@ -83,7 +83,7 @@ cordl_type! {
             virtual(5) fn get_Item_i32_0(aIndex: i32) -> __il::Gc<crate::OVRSimpleJSON::JSONNode> = "get_Item";
             inst fn get_Keys() -> crate::OVRSimpleJSON::JSONNode_KeyEnumerator;
             inst fn get_Linq() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<crate::System::Collections::Generic::KeyValuePair_2<__il::Gc<__il::Il2CppString>, __il::Gc<crate::OVRSimpleJSON::JSONNode>>>>;
-            virtual(4) fn get_Tag() -> crate::OVRSimpleJSON::JSONNodeType;
+            abstract(4) fn get_Tag() -> crate::OVRSimpleJSON::JSONNodeType;
             virtual(9) fn get_Value() -> __il::Gc<__il::Il2CppString>;
             inst fn get_Values() -> crate::OVRSimpleJSON::JSONNode_ValueEnumerator;
             static fn op_Equality(a: __il::Gc<crate::OVRSimpleJSON::JSONNode>, b: __il::Gc<__il::Il2CppObject>) -> bool;

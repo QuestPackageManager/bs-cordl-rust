@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+ICustomStyle")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ICustomStyle", feature = "UnityEngine+UIElements+ICustomStyle")]
-    interface ICustomStyle {
+    interface ICustomStyle, contract = ICustomStyle_Methods {
         methods {
             virtual(0) fn TryGetValue_CustomStyleProperty_1_ByRefMut0(property: crate::UnityEngine::UIElements::CustomStyleProperty_1<f32>, value: __il::ByRefMut<f32>) -> bool = "TryGetValue";
             virtual(1) fn TryGetValue_CustomStyleProperty_1_ByRefMut1(property: crate::UnityEngine::UIElements::CustomStyleProperty_1<i32>, value: __il::ByRefMut<i32>) -> bool = "TryGetValue";

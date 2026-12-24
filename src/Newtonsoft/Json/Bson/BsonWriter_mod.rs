@@ -35,12 +35,12 @@ cordl_type! {
             virtual(99) fn WriteValue_Decimal14(value: crate::System::Decimal) = "WriteValue";
             virtual(102) fn WriteValue_Guid18(value: crate::System::Guid) = "WriteValue";
             virtual(121) fn WriteValue_Il2CppArray17(value: __il::Gc<__il::Il2CppArray<u8>>) = "WriteValue";
+            virtual(96) fn WriteValue_Il2CppChar11(value: __il::Il2CppChar) = "WriteValue";
             virtual(123) fn WriteValue_Il2CppObject0(value: __il::Gc<__il::Il2CppObject>) = "WriteValue";
             virtual(86) fn WriteValue_Il2CppString1(value: __il::Gc<__il::Il2CppString>) = "WriteValue";
             virtual(103) fn WriteValue_TimeSpan19(value: crate::System::TimeSpan) = "WriteValue";
             virtual(122) fn WriteValue_Uri20(value: __il::Gc<crate::System::Uri>) = "WriteValue";
             virtual(93) fn WriteValue__cordl_bool8(value: bool) = "WriteValue";
-            virtual(96) fn WriteValue__cordl_char11(value: char) = "WriteValue";
             virtual(91) fn WriteValue_f32_6(value: f32) = "WriteValue";
             virtual(92) fn WriteValue_f64_7(value: f64) = "WriteValue";
             virtual(94) fn WriteValue_i16_9(value: i16) = "WriteValue";

@@ -125,7 +125,7 @@ cordl_type! {
             pub _hasArgs: bool,
         }
         methods {
-            inst fn And(sep: char) -> __il::Gc<crate::Unity::Burst::BurstCompiler_CommandBuilder>;
+            inst fn And(sep: __il::Il2CppChar) -> __il::Gc<crate::Unity::Burst::BurstCompiler_CommandBuilder>;
             inst fn Begin(cmd: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::Unity::Burst::BurstCompiler_CommandBuilder>;
             ctor fn New();
             inst fn SendToCompiler() -> __il::Gc<__il::Il2CppString>;

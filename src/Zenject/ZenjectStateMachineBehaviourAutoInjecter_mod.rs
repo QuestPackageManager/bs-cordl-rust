@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+ZenjectStateMachineBehaviourAutoInjecter")]
 cordl_type! {
     #[il2cpp("Zenject", "ZenjectStateMachineBehaviourAutoInjecter", feature = "Zenject+ZenjectStateMachineBehaviourAutoInjecter")]
-    class ZenjectStateMachineBehaviourAutoInjecter: crate::UnityEngine::MonoBehaviour {
+    class ZenjectStateMachineBehaviourAutoInjecter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _container: __il::Gc<crate::Zenject::DiContainer>,
             pub _animator: __il::Gc<crate::UnityEngine::Animator>,

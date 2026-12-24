@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ResourceManagement+Util+ComponentSingleton_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.Util", "ComponentSingleton`1", feature = "UnityEngine+ResourceManagement+Util+ComponentSingleton_1")]
-    class ComponentSingleton_1<T>: crate::UnityEngine::MonoBehaviour {
+    class ComponentSingleton_1<T>: crate::UnityEngine::MonoBehaviour, contract = ComponentSingleton_1_Methods, marker = UnityObject {
         methods {
             inst fn Awake();
             static fn CreateNewSingleton() -> T;

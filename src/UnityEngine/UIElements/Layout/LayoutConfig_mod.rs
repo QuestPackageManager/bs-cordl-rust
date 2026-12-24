@@ -12,7 +12,7 @@ cordl_type! {
             inst fn get_Baseline() -> __il::Gc<crate::UnityEngine::UIElements::Layout::LayoutBaselineFunction>;
             inst fn get_Handle() -> crate::UnityEngine::UIElements::Layout::LayoutHandle;
             inst fn get_Measure() -> __il::Gc<crate::UnityEngine::UIElements::Layout::LayoutMeasureFunction>;
-            inst fn get_PointScaleFactor() -> __il::ByRefMut<f32>;
+            inst fn get_PointScaleFactor() -> f32 as __il::ByRefMut<f32>;
             static fn get_Undefined() -> crate::UnityEngine::UIElements::Layout::LayoutConfig;
             inst fn set_Measure(value: __il::Gc<crate::UnityEngine::UIElements::Layout::LayoutMeasureFunction>);
         }

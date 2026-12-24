@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerModeSelectionViewController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerModeSelectionViewController", feature = "MultiplayerModeSelectionViewController")]
-    class MultiplayerModeSelectionViewController: crate::HMUI::ViewController {
+    class MultiplayerModeSelectionViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _quickPlayButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _gameBrowserButton: __il::Gc<crate::UnityEngine::UI::Button>,

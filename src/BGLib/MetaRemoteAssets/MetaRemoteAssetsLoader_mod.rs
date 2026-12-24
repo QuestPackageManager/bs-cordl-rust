@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+MetaRemoteAssets+MetaRemoteAssetsLoader")]
 cordl_type! {
     #[il2cpp("BGLib.MetaRemoteAssets", "MetaRemoteAssetsLoader", feature = "BGLib+MetaRemoteAssets+MetaRemoteAssetsLoader")]
-    class MetaRemoteAssetsLoader: crate::BGLib::AppFlow::Initialization::AsyncLoader {
+    class MetaRemoteAssetsLoader: crate::BGLib::AppFlow::Initialization::AsyncLoader, marker = UnityObject {
         fields {
             pub _networkConfig: __il::Gc<crate::GlobalNamespace::NetworkConfigSO>,
             pub _metaApiUserAgentProvider: __il::Gc<crate::OculusStudios::MetaNetworking::Utils::IMetaApiUserAgentProvider>,

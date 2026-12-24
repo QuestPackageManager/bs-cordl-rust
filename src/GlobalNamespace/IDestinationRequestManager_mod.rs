@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IDestinationRequestManager")]
 cordl_type! {
     #[il2cpp("", "IDestinationRequestManager", feature = "IDestinationRequestManager")]
-    interface IDestinationRequestManager {
+    interface IDestinationRequestManager, contract = IDestinationRequestManager_Methods {
         methods {
             virtual(4) fn Clear();
             virtual(0) fn add_didSendMenuDestinationRequestEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::MenuDestination>>>);

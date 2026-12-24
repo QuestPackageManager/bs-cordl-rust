@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+RightShiftInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "RightShiftInstruction", feature = "System+Linq+Expressions+Interpreter+RightShiftInstruction")]
-    class RightShiftInstruction: crate::System::Linq::Expressions::Interpreter::Instruction {
+    class RightShiftInstruction: crate::System::Linq::Expressions::Interpreter::Instruction, contract = RightShiftInstruction_Methods {
         types {
             #[cfg(feature = "System+Linq+Expressions+Interpreter+RightShiftInstruction+RightShiftByte")]
             pub RightShiftByte = crate::System::Linq::Expressions::Interpreter::RightShiftInstruction_RightShiftByte;

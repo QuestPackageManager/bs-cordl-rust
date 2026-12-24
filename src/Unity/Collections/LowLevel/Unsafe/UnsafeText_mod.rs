@@ -23,7 +23,7 @@ cordl_type! {
             inst fn Clear();
             inst fn Dispose_0() = "Dispose";
             inst fn Dispose_JobHandle1(inputDeps: crate::Unity::Jobs::JobHandle) -> crate::Unity::Jobs::JobHandle = "Dispose";
-            inst fn ElementAt(index: i32) -> __il::ByRefMut<u8>;
+            inst fn ElementAt(index: i32) -> u8 as __il::ByRefMut<u8>;
             static fn Free(data: __il::Gc<__il::Il2CppObject>);
             inst fn GetUnsafePtr() -> __il::Gc<__il::Il2CppObject>;
             inst fn ThrowCopyError(error: crate::Unity::Collections::CopyError, source: __il::Gc<__il::Il2CppString>);

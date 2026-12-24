@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameplayModifiersModelSO")]
 cordl_type! {
     #[il2cpp("", "GameplayModifiersModelSO", feature = "GameplayModifiersModelSO")]
-    class GameplayModifiersModelSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class GameplayModifiersModelSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _batteryEnergy: __il::Gc<crate::GlobalNamespace::GameplayModifierParamsSO>,
             pub _instaFail: __il::Gc<crate::GlobalNamespace::GameplayModifierParamsSO>,

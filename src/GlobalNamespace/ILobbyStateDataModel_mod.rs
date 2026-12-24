@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ILobbyStateDataModel")]
 cordl_type! {
     #[il2cpp("", "ILobbyStateDataModel", feature = "ILobbyStateDataModel")]
-    interface ILobbyStateDataModel {
+    interface ILobbyStateDataModel, contract = ILobbyStateDataModel_Methods {
         methods {
             virtual(9) fn Activate();
             virtual(10) fn Deactivate();

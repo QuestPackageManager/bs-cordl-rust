@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+UniversalAdditionalLightData")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "UniversalAdditionalLightData", feature = "UnityEngine+Rendering+Universal+UniversalAdditionalLightData")]
-    class UniversalAdditionalLightData: crate::UnityEngine::MonoBehaviour {
+    class UniversalAdditionalLightData: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
             crate::UnityEngine::Rendering::IAdditionalData,

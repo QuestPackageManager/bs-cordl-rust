@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ScreenCaptureAfterDelay")]
 cordl_type! {
     #[il2cpp("", "ScreenCaptureAfterDelay", feature = "ScreenCaptureAfterDelay")]
-    class ScreenCaptureAfterDelay: crate::UnityEngine::MonoBehaviour {
+    class ScreenCaptureAfterDelay: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _mainEffectController: __il::Gc<crate::GlobalNamespace::MainEffectController>,
             pub _screenCaptureCache: __il::Gc<crate::GlobalNamespace::ScreenCaptureCache>,

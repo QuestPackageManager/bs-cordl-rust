@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Canvas")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Canvas", feature = "UnityEngine+Canvas")]
-    class Canvas: crate::UnityEngine::Behaviour {
+    class Canvas: crate::UnityEngine::Behaviour, marker = UnityObject {
         types {
             #[cfg(feature = "UnityEngine+Canvas+WillRenderCanvases")]
             pub WillRenderCanvases = crate::UnityEngine::Canvas_WillRenderCanvases;

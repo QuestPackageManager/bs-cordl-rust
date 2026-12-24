@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerResultsViewController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerResultsViewController", feature = "MultiplayerResultsViewController")]
-    class MultiplayerResultsViewController: crate::HMUI::ViewController {
+    class MultiplayerResultsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _levelClearedGO: __il::Gc<crate::UnityEngine::GameObject>,
             pub _levelFailedGO: __il::Gc<crate::UnityEngine::GameObject>,

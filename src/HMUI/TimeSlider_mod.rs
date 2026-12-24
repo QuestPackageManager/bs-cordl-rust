@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+TimeSlider")]
 cordl_type! {
     #[il2cpp("HMUI", "TimeSlider", feature = "HMUI+TimeSlider")]
-    class TimeSlider: crate::HMUI::RangeValuesTextSlider {
+    class TimeSlider: crate::HMUI::RangeValuesTextSlider, marker = UnityObject {
         fields {
             pub _timeType: crate::HMUI::TimeSlider_TimeType,
             pub _valuesValid: bool,

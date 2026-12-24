@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OnWillRenderObjectTrigger")]
 cordl_type! {
     #[il2cpp("", "OnWillRenderObjectTrigger", feature = "OnWillRenderObjectTrigger")]
-    class OnWillRenderObjectTrigger: crate::UnityEngine::MonoBehaviour {
+    class OnWillRenderObjectTrigger: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _overrideShader: __il::Gc<crate::UnityEngine::Shader>,
             pub _renderQueue: i32,

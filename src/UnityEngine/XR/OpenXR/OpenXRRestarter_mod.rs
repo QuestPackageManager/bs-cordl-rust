@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+OpenXRRestarter")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR", "OpenXRRestarter", feature = "UnityEngine+XR+OpenXR+OpenXRRestarter")]
-    class OpenXRRestarter: crate::UnityEngine::MonoBehaviour {
+    class OpenXRRestarter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub onAfterRestart: __il::Gc<crate::System::Action>,
             pub onAfterShutdown: __il::Gc<crate::System::Action>,

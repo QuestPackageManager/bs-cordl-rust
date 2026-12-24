@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MainEffectRendererFeature")]
 cordl_type! {
     #[il2cpp("", "MainEffectRendererFeature", feature = "MainEffectRendererFeature")]
-    class MainEffectRendererFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature {
+    class MainEffectRendererFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, marker = UnityObject {
         fields {
             pub _loadingIndicatorShader: __il::Gc<crate::UnityEngine::Shader>,
             pub _loadingIndicatorTexture: __il::Gc<crate::UnityEngine::Texture2D>,

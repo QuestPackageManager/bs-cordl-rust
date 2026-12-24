@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SinglePositionTween")]
 cordl_type! {
     #[il2cpp("", "SinglePositionTween", feature = "SinglePositionTween")]
-    class SinglePositionTween: crate::UnityEngine::Playables::PlayableAsset {
+    class SinglePositionTween: crate::UnityEngine::Playables::PlayableAsset, marker = UnityObject {
         implements {
             crate::UnityEngine::Timeline::ITimelineClipAsset,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLocalActiveClient")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLocalActiveClient", feature = "MultiplayerLocalActiveClient")]
-    class MultiplayerLocalActiveClient: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLocalActiveClient: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _playerTransforms: __il::Gc<crate::GlobalNamespace::PlayerTransforms>,
             pub _audioTimeSyncController: __il::Gc<crate::GlobalNamespace::AudioTimeSyncController>,

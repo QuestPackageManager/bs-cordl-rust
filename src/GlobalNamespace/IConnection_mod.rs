@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IConnection")]
 cordl_type! {
     #[il2cpp("", "IConnection", feature = "IConnection")]
-    interface IConnection {
+    interface IConnection, contract = IConnection_Methods {
         methods {
             virtual(5) fn Disconnect();
             virtual(4) fn Send(writer: __il::Gc<crate::LiteNetLib::Utils::NetDataWriter>, deliveryMethod: crate::BGNet::Core::DeliveryMethod);

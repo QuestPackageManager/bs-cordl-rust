@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapEventDataProcessor_1")]
 cordl_type! {
     #[il2cpp("", "BeatmapEventDataProcessor`1", feature = "BeatmapEventDataProcessor_1")]
-    class BeatmapEventDataProcessor_1<T>: __il::Il2CppObject {
+    class BeatmapEventDataProcessor_1<T>: __il::Il2CppObject, contract = BeatmapEventDataProcessor_1_Methods {
         implements {
             crate::GlobalNamespace::ISortedListItemProcessor_1<__il::Gc<crate::GlobalNamespace::BeatmapDataItem>>,
         }

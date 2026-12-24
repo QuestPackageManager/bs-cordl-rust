@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SongPreviewPlayer")]
 cordl_type! {
     #[il2cpp("", "SongPreviewPlayer", feature = "SongPreviewPlayer")]
-    class SongPreviewPlayer: crate::GlobalNamespace::AudioPlayerBase {
+    class SongPreviewPlayer: crate::GlobalNamespace::AudioPlayerBase, marker = UnityObject {
         fields {
             pub _channelsCount: i32,
             pub _audioSourcePrefab: __il::Gc<crate::UnityEngine::AudioSource>,

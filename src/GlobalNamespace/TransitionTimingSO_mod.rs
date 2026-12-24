@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TransitionTimingSO")]
 cordl_type! {
     #[il2cpp("", "TransitionTimingSO", feature = "TransitionTimingSO")]
-    class TransitionTimingSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class TransitionTimingSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _easeType: crate::GlobalNamespace::EaseType,
             pub _easeDuration: f32,

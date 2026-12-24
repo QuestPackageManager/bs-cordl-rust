@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+LightAnchor")]
 cordl_type! {
     #[il2cpp("UnityEngine", "LightAnchor", feature = "UnityEngine+LightAnchor")]
-    class LightAnchor: crate::UnityEngine::MonoBehaviour {
+    class LightAnchor: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_Distance: f32,
             pub m_FrameSpace: crate::UnityEngine::LightAnchor_UpDirection,

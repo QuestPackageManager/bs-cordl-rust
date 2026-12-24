@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+VolumeComponent")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "VolumeComponent", feature = "UnityEngine+Rendering+VolumeComponent")]
-    class VolumeComponent: crate::UnityEngine::ScriptableObject {
+    class VolumeComponent: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub active: bool,
             pub _displayName_k__BackingField: __il::Gc<__il::Il2CppString>,

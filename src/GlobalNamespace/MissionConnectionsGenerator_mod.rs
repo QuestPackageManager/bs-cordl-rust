@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionConnectionsGenerator")]
 cordl_type! {
     #[il2cpp("", "MissionConnectionsGenerator", feature = "MissionConnectionsGenerator")]
-    class MissionConnectionsGenerator: crate::UnityEngine::MonoBehaviour {
+    class MissionConnectionsGenerator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _missionNodesManager: __il::Gc<crate::GlobalNamespace::MissionNodesManager>,
             pub _nodeConnectionPref: __il::Gc<crate::GlobalNamespace::MissionNodeConnection>,

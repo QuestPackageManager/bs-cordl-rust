@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SaberTrail")]
 cordl_type! {
     #[il2cpp("", "SaberTrail", feature = "SaberTrail")]
-    class SaberTrail: crate::UnityEngine::MonoBehaviour {
+    class SaberTrail: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _timeHelper: __il::Gc<crate::GlobalNamespace::TimeHelper>,
             pub _container: __il::Gc<crate::Zenject::DiContainer>,

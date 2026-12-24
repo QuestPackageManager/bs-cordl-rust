@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ConnectedPlayerManager_3")]
 cordl_type! {
     #[il2cpp("", "ConnectedPlayerManager`3", feature = "ConnectedPlayerManager_3")]
-    class ConnectedPlayerManager_3<TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>: crate::GlobalNamespace::ConnectedPlayerManager {
+    class ConnectedPlayerManager_3<TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>: crate::GlobalNamespace::ConnectedPlayerManager, contract = ConnectedPlayerManager_3_Methods {
         implements {
             crate::GlobalNamespace::INetworkPacketProcessedHandler_1<TConnectedPlayer>,
             crate::System::IDisposable,
@@ -60,7 +60,7 @@ cordl_type! {
             inst fn HandleDisconnected(disconnectedReason: crate::GlobalNamespace::DisconnectedReason);
             virtual(6) fn HandleGameSpecificConnected();
             virtual(7) fn HandleGameSpecificPlayerAdded(player: TConnectedPlayerImpl);
-            virtual(8) fn HandleGameSpecificPlayerIdentityUpdate(identityData: TGameSpecificIdentityData, iPlayer: TConnectedPlayer);
+            abstract(8) fn HandleGameSpecificPlayerIdentityUpdate(identityData: TGameSpecificIdentityData, iPlayer: TConnectedPlayer);
             inst fn HandleInitialized();
             inst fn HandleKickPlayerPacket(packet: __il::Gc<crate::GlobalNamespace::KickPlayerPacket>, iPlayer: TConnectedPlayer);
             inst fn HandleNetworkReceive(connection: __il::Gc<crate::GlobalNamespace::IConnection>, reader: __il::Gc<crate::LiteNetLib::Utils::NetDataReader>, deliveryMethod: crate::BGNet::Core::DeliveryMethod);

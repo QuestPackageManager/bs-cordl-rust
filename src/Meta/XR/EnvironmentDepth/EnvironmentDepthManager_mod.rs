@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+EnvironmentDepth+EnvironmentDepthManager")]
 cordl_type! {
     #[il2cpp("Meta.XR.EnvironmentDepth", "EnvironmentDepthManager", feature = "Meta+XR+EnvironmentDepth+EnvironmentDepthManager")]
-    class EnvironmentDepthManager: crate::UnityEngine::MonoBehaviour {
+    class EnvironmentDepthManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _occlusionShadersMode: crate::Meta::XR::EnvironmentDepth::OcclusionShadersMode,
             pub _removeHands: bool,

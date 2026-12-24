@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+UI+DebugUIHandlerObjectList")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UI", "DebugUIHandlerObjectList", feature = "UnityEngine+Rendering+UI+DebugUIHandlerObjectList")]
-    class DebugUIHandlerObjectList: crate::UnityEngine::Rendering::UI::DebugUIHandlerField_1<__il::Gc<crate::UnityEngine::Rendering::DebugUI_ObjectListField>> {
+    class DebugUIHandlerObjectList: crate::UnityEngine::Rendering::UI::DebugUIHandlerField_1<__il::Gc<crate::UnityEngine::Rendering::DebugUI_ObjectListField>>, marker = UnityObject {
         fields {
             pub m_Index: i32,
         }

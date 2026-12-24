@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+HorizontalLayoutGroup")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "HorizontalLayoutGroup", feature = "UnityEngine+UI+HorizontalLayoutGroup")]
-    class HorizontalLayoutGroup: crate::UnityEngine::UI::HorizontalOrVerticalLayoutGroup {
+    class HorizontalLayoutGroup: crate::UnityEngine::UI::HorizontalOrVerticalLayoutGroup, marker = UnityObject {
         methods {
             virtual(28) fn CalculateLayoutInputHorizontal();
             virtual(29) fn CalculateLayoutInputVertical();

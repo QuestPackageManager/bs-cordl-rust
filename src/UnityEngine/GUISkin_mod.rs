@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+GUISkin")]
 cordl_type! {
     #[il2cpp("UnityEngine", "GUISkin", feature = "UnityEngine+GUISkin")]
-    class GUISkin: crate::UnityEngine::ScriptableObject {
+    class GUISkin: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub m_Font: __il::Gc<crate::UnityEngine::Font>,
             pub m_box: __il::Gc<crate::UnityEngine::GUIStyle>,

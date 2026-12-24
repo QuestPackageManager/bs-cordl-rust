@@ -8,7 +8,7 @@ cordl_type! {
             pub encoding: __il::Gc<crate::System::Text::Encoding>,
             pub decoder: __il::Gc<crate::System::Text::Decoder>,
             pub byteBuffer: __il::Gc<__il::Il2CppArray<u8>>,
-            pub charBuffer: __il::Gc<__il::Il2CppArray<char>>,
+            pub charBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub cancelOperation: bool,
             pub eofEvent: __il::Gc<crate::System::Threading::ManualResetEvent>,
             pub syncObject: __il::Gc<__il::Il2CppObject>,

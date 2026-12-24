@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Attribute")]
 cordl_type! {
     #[il2cpp("System", "Attribute", feature = "System+Attribute")]
-    class Attribute: __il::Il2CppObject {
+    class Attribute: __il::Il2CppObject, contract = Attribute_Methods {
         methods {
             static fn AreFieldValuesEqual(thisValue: __il::Gc<__il::Il2CppObject>, thatValue: __il::Gc<__il::Il2CppObject>) -> bool;
             virtual(0) fn Equals(obj: __il::Gc<__il::Il2CppObject>) -> bool;

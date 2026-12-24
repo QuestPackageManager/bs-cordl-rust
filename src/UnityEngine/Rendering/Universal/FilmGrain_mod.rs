@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+FilmGrain")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "FilmGrain", feature = "UnityEngine+Rendering+Universal+FilmGrain")]
-    class FilmGrain: crate::UnityEngine::Rendering::VolumeComponent {
+    class FilmGrain: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

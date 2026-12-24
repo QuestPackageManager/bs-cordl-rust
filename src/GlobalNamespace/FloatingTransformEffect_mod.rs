@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FloatingTransformEffect")]
 cordl_type! {
     #[il2cpp("", "FloatingTransformEffect", feature = "FloatingTransformEffect")]
-    class FloatingTransformEffect: crate::UnityEngine::MonoBehaviour {
+    class FloatingTransformEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::Zenject::ITickable,
         }

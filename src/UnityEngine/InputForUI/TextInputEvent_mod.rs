@@ -7,7 +7,7 @@ cordl_type! {
             crate::UnityEngine::InputForUI::IEventProperties,
         }
         fields {
-            pub character: u16,
+            pub character: __il::Il2CppChar,
             pub _timestamp_k__BackingField: crate::Unity::IntegerTime::DiscreteTime,
             pub _eventSource_k__BackingField: crate::UnityEngine::InputForUI::EventSource,
             pub _playerId_k__BackingField: u32,

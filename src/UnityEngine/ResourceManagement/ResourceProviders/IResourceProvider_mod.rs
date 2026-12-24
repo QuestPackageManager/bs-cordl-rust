@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ResourceManagement+ResourceProviders+IResourceProvider")]
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.ResourceProviders", "IResourceProvider", feature = "UnityEngine+ResourceManagement+ResourceProviders+IResourceProvider")]
-    interface IResourceProvider {
+    interface IResourceProvider, contract = IResourceProvider_Methods {
         methods {
             virtual(2) fn CanProvide(_cordl_type: __il::Gc<crate::System::Type>, location: __il::Gc<crate::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation>) -> bool;
             virtual(1) fn GetDefaultType(location: __il::Gc<crate::UnityEngine::ResourceManagement::ResourceLocations::IResourceLocation>) -> __il::Gc<crate::System::Type>;

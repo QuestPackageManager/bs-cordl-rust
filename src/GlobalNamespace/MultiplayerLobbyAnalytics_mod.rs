@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLobbyAnalytics")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLobbyAnalytics", feature = "MultiplayerLobbyAnalytics")]
-    class MultiplayerLobbyAnalytics: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLobbyAnalytics: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _gameServerLobbyFlowCoordinator: __il::Gc<crate::GlobalNamespace::GameServerLobbyFlowCoordinatorBase>,
             pub _analyticsModel: __il::Gc<crate::GlobalNamespace::IAnalyticsModel>,

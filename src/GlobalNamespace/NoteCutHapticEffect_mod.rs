@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteCutHapticEffect")]
 cordl_type! {
     #[il2cpp("", "NoteCutHapticEffect", feature = "NoteCutHapticEffect")]
-    class NoteCutHapticEffect: crate::UnityEngine::MonoBehaviour {
+    class NoteCutHapticEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _normalPreset: __il::Gc<crate::BeatSaber::Haptics::HapticPresetSO>,
             pub _chainHeadPreset: __il::Gc<crate::BeatSaber::Haptics::HapticPresetSO>,

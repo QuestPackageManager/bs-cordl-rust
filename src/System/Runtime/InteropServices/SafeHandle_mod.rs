@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+InteropServices+SafeHandle")]
 cordl_type! {
     #[il2cpp("System.Runtime.InteropServices", "SafeHandle", feature = "System+Runtime+InteropServices+SafeHandle")]
-    class SafeHandle: crate::System::Runtime::ConstrainedExecution::CriticalFinalizerObject {
+    class SafeHandle: crate::System::Runtime::ConstrainedExecution::CriticalFinalizerObject, contract = SafeHandle_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -28,12 +28,12 @@ cordl_type! {
             inst fn InternalDispose();
             inst fn InternalFinalize();
             ctor fn New(invalidHandleValue: crate::System::IntPtr, ownsHandle: bool);
-            virtual(7) fn ReleaseHandle() -> bool;
+            abstract(7) fn ReleaseHandle() -> bool;
             inst fn SetHandle(handle: crate::System::IntPtr);
             inst fn SetHandleAsInvalid();
             inst fn _ctor(invalidHandleValue: crate::System::IntPtr, ownsHandle: bool) = ".ctor";
             inst fn get_IsClosed() -> bool;
-            virtual(5) fn get_IsInvalid() -> bool;
+            abstract(5) fn get_IsInvalid() -> bool;
         }
     }
 }

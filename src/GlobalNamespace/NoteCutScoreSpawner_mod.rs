@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteCutScoreSpawner")]
 cordl_type! {
     #[il2cpp("", "NoteCutScoreSpawner", feature = "NoteCutScoreSpawner")]
-    class NoteCutScoreSpawner: crate::UnityEngine::MonoBehaviour {
+    class NoteCutScoreSpawner: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _flyingScoreSpawner: __il::Gc<crate::GlobalNamespace::FlyingScoreSpawner>,
             pub _scoreController: __il::Gc<crate::GlobalNamespace::IScoreController>,

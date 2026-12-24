@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerConnectedPlayerObstacleController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerConnectedPlayerObstacleController", feature = "MultiplayerConnectedPlayerObstacleController")]
-    class MultiplayerConnectedPlayerObstacleController: crate::GlobalNamespace::ObstacleController {
+    class MultiplayerConnectedPlayerObstacleController: crate::GlobalNamespace::ObstacleController, marker = UnityObject {
         fields {
             pub _multiplayerConnectedPlayerObstacleClippingController: __il::Gc<crate::GlobalNamespace::MultiplayerConnectedPlayerObstacleClippingController>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+GroupTrack")]
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "GroupTrack", feature = "UnityEngine+Timeline+GroupTrack")]
-    class GroupTrack: crate::UnityEngine::Timeline::TrackAsset {
+    class GroupTrack: crate::UnityEngine::Timeline::TrackAsset, marker = UnityObject {
         methods {
             virtual(33) fn CanCompileClips() -> bool;
             ctor fn New();

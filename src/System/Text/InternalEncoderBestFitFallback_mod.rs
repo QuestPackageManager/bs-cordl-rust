@@ -5,7 +5,7 @@ cordl_type! {
     class InternalEncoderBestFitFallback: crate::System::Text::EncoderFallback {
         fields {
             pub _encoding: __il::Gc<crate::System::Text::Encoding>,
-            pub _arrayBestFit: __il::Gc<__il::Il2CppArray<char>>,
+            pub _arrayBestFit: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
         }
         methods {
             virtual(4) fn CreateFallbackBuffer() -> __il::Gc<crate::System::Text::EncoderFallbackBuffer>;

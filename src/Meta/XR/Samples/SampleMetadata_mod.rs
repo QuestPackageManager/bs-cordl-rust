@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+Samples+SampleMetadata")]
 cordl_type! {
     #[il2cpp("Meta.XR.Samples", "SampleMetadata", feature = "Meta+XR+Samples+SampleMetadata")]
-    class SampleMetadata: crate::UnityEngine::MonoBehaviour {
+    class SampleMetadata: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _timestampOpen: f32,
         }

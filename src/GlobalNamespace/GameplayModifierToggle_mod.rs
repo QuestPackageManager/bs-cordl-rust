@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameplayModifierToggle")]
 cordl_type! {
     #[il2cpp("", "GameplayModifierToggle", feature = "GameplayModifierToggle")]
-    class GameplayModifierToggle: crate::UnityEngine::MonoBehaviour {
+    class GameplayModifierToggle: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _gameplayModifier: __il::Gc<crate::GlobalNamespace::GameplayModifierParamsSO>,
             pub _nameText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

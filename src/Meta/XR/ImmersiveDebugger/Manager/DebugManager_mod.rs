@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+Manager+DebugManager")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.Manager", "DebugManager", feature = "Meta+XR+ImmersiveDebugger+Manager+DebugManager")]
-    class DebugManager: crate::UnityEngine::MonoBehaviour {
+    class DebugManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub OnFocusLostAction: __il::Gc<crate::System::Action>,
             pub OnDisableAction: __il::Gc<crate::System::Action>,

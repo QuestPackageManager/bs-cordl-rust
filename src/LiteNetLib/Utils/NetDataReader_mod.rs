@@ -19,7 +19,7 @@ cordl_type! {
             inst fn GetBytesWithLength() -> __il::Gc<__il::Il2CppArray<u8>>;
             inst fn GetBytes_Il2CppArray_i32_1(destination: __il::Gc<__il::Il2CppArray<u8>>, count: i32) = "GetBytes";
             inst fn GetBytes_i32_0(destination: __il::Gc<__il::Il2CppArray<u8>>, start: i32, count: i32) = "GetBytes";
-            inst fn GetChar() -> char;
+            inst fn GetChar() -> __il::Il2CppChar;
             inst fn GetDouble() -> f64;
             inst fn GetDoubleArray() -> __il::Gc<__il::Il2CppArray<f64>>;
             inst fn GetFloat() -> f32;
@@ -51,7 +51,7 @@ cordl_type! {
             ctor fn New_Il2CppArray_i32_i32_3(source: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, maxSize: i32);
             inst fn PeekBool() -> bool;
             inst fn PeekByte() -> u8;
-            inst fn PeekChar() -> char;
+            inst fn PeekChar() -> __il::Il2CppChar;
             inst fn PeekDouble() -> f64;
             inst fn PeekFloat() -> f32;
             inst fn PeekInt() -> i32;
@@ -71,7 +71,7 @@ cordl_type! {
             inst fn TryGetBool(result: __il::ByRefMut<bool>) -> bool;
             inst fn TryGetByte(result: __il::ByRefMut<u8>) -> bool;
             inst fn TryGetBytesWithLength(result: __il::ByRefMut<__il::Gc<__il::Il2CppArray<u8>>>) -> bool;
-            inst fn TryGetChar(result: __il::ByRefMut<char>) -> bool;
+            inst fn TryGetChar(result: __il::ByRefMut<__il::Il2CppChar>) -> bool;
             inst fn TryGetDouble(result: __il::ByRefMut<f64>) -> bool;
             inst fn TryGetFloat(result: __il::ByRefMut<f32>) -> bool;
             inst fn TryGetInt(result: __il::ByRefMut<i32>) -> bool;

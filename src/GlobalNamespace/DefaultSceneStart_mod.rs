@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DefaultSceneStart")]
 cordl_type! {
     #[il2cpp("", "DefaultSceneStart", feature = "DefaultSceneStart")]
-    class DefaultSceneStart: crate::UnityEngine::MonoBehaviour {
+    class DefaultSceneStart: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _flowCoordinator: __il::Gc<crate::HMUI::FlowCoordinator>,
             pub _gameScenesManager: __il::Gc<crate::GlobalNamespace::GameScenesManager>,

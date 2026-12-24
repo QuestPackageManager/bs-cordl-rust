@@ -807,7 +807,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+InlineStyleAccessPropertyBag+IStyleProperty")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/IStyleProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+IStyleProperty")]
-    interface InlineStyleAccessPropertyBag_IStyleProperty {
+    interface InlineStyleAccessPropertyBag_IStyleProperty, contract = InlineStyleAccessPropertyBag_IStyleProperty_Methods {
         implements {
             crate::Unity::Properties::IProperty,
             crate::Unity::Properties::IPropertyAccept_1<__il::Gc<crate::UnityEngine::UIElements::InlineStyleAccess>>,
@@ -823,7 +823,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleBackgroundPositionProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleBackgroundPositionProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleBackgroundPositionProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleBackgroundPosition> {
+    class InlineStyleAccessPropertyBag_InlineStyleBackgroundPositionProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleBackgroundPosition>, contract = InlineStyleAccessPropertyBag_InlineStyleBackgroundPositionProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -835,7 +835,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleBackgroundProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleBackgroundProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleBackgroundProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleBackground> {
+    class InlineStyleAccessPropertyBag_InlineStyleBackgroundProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleBackground>, contract = InlineStyleAccessPropertyBag_InlineStyleBackgroundProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -847,7 +847,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleBackgroundRepeatProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleBackgroundRepeatProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleBackgroundRepeatProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleBackgroundRepeat> {
+    class InlineStyleAccessPropertyBag_InlineStyleBackgroundRepeatProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleBackgroundRepeat>, contract = InlineStyleAccessPropertyBag_InlineStyleBackgroundRepeatProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -859,7 +859,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleBackgroundSizeProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleBackgroundSizeProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleBackgroundSizeProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleBackgroundSize> {
+    class InlineStyleAccessPropertyBag_InlineStyleBackgroundSizeProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleBackgroundSize>, contract = InlineStyleAccessPropertyBag_InlineStyleBackgroundSizeProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -871,7 +871,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleColorProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleColorProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleColorProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleColor> {
+    class InlineStyleAccessPropertyBag_InlineStyleColorProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleColor>, contract = InlineStyleAccessPropertyBag_InlineStyleColorProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -883,7 +883,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleCursorProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleCursorProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleCursorProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleCursor> {
+    class InlineStyleAccessPropertyBag_InlineStyleCursorProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleCursor>, contract = InlineStyleAccessPropertyBag_InlineStyleCursorProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -895,7 +895,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleEnumProperty`1", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleEnumProperty_1")]
-    class InlineStyleAccessPropertyBag_InlineStyleEnumProperty_1<TValue>: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleEnum_1<TValue>> {
+    class InlineStyleAccessPropertyBag_InlineStyleEnumProperty_1<TValue>: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleEnum_1<TValue>>, contract = InlineStyleAccessPropertyBag_InlineStyleEnumProperty_1_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -907,7 +907,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleFloatProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleFloatProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleFloatProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleFloat> {
+    class InlineStyleAccessPropertyBag_InlineStyleFloatProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleFloat>, contract = InlineStyleAccessPropertyBag_InlineStyleFloatProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -919,7 +919,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleFontDefinitionProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleFontDefinitionProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleFontDefinitionProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleFontDefinition> {
+    class InlineStyleAccessPropertyBag_InlineStyleFontDefinitionProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleFontDefinition>, contract = InlineStyleAccessPropertyBag_InlineStyleFontDefinitionProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -931,7 +931,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleFontProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleFontProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleFontProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleFont> {
+    class InlineStyleAccessPropertyBag_InlineStyleFontProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleFont>, contract = InlineStyleAccessPropertyBag_InlineStyleFontProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -943,7 +943,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleIntProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleIntProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleIntProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleInt> {
+    class InlineStyleAccessPropertyBag_InlineStyleIntProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleInt>, contract = InlineStyleAccessPropertyBag_InlineStyleIntProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -955,7 +955,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleLengthProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleLengthProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleLengthProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleLength> {
+    class InlineStyleAccessPropertyBag_InlineStyleLengthProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleLength>, contract = InlineStyleAccessPropertyBag_InlineStyleLengthProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -967,7 +967,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleListProperty`1", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleListProperty_1")]
-    class InlineStyleAccessPropertyBag_InlineStyleListProperty_1<T>: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleList_1<T>> {
+    class InlineStyleAccessPropertyBag_InlineStyleListProperty_1<T>: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleList_1<T>>, contract = InlineStyleAccessPropertyBag_InlineStyleListProperty_1_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -979,7 +979,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleMaterialDefinitionProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleMaterialDefinitionProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleMaterialDefinitionProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleMaterialDefinition> {
+    class InlineStyleAccessPropertyBag_InlineStyleMaterialDefinitionProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleMaterialDefinition>, contract = InlineStyleAccessPropertyBag_InlineStyleMaterialDefinitionProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -991,7 +991,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleProperty`1", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleProperty_1")]
-    class InlineStyleAccessPropertyBag_InlineStyleProperty_1<TStyleValue>: crate::Unity::Properties::Property_2<__il::Gc<crate::UnityEngine::UIElements::InlineStyleAccess>, TStyleValue> {
+    class InlineStyleAccessPropertyBag_InlineStyleProperty_1<TStyleValue>: crate::Unity::Properties::Property_2<__il::Gc<crate::UnityEngine::UIElements::InlineStyleAccess>, TStyleValue>, contract = InlineStyleAccessPropertyBag_InlineStyleProperty_1_Methods {
         implements {
             crate::Unity::Properties::IProperty,
             crate::Unity::Properties::IPropertyAccept_1<__il::Gc<crate::UnityEngine::UIElements::InlineStyleAccess>>,
@@ -1001,7 +1001,7 @@ cordl_type! {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
-            virtual(19) fn get_ussName() -> __il::Gc<__il::Il2CppString>;
+            abstract(19) fn get_ussName() -> __il::Gc<__il::Il2CppString>;
         }
     }
 }
@@ -1010,7 +1010,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleRatioProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleRatioProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleRatioProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleRatio> {
+    class InlineStyleAccessPropertyBag_InlineStyleRatioProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleRatio>, contract = InlineStyleAccessPropertyBag_InlineStyleRatioProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1022,7 +1022,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleRotateProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleRotateProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleRotateProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleRotate> {
+    class InlineStyleAccessPropertyBag_InlineStyleRotateProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleRotate>, contract = InlineStyleAccessPropertyBag_InlineStyleRotateProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1034,7 +1034,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleScaleProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleScaleProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleScaleProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleScale> {
+    class InlineStyleAccessPropertyBag_InlineStyleScaleProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleScale>, contract = InlineStyleAccessPropertyBag_InlineStyleScaleProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1046,7 +1046,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleTextAutoSizeProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleTextAutoSizeProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleTextAutoSizeProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleTextAutoSize> {
+    class InlineStyleAccessPropertyBag_InlineStyleTextAutoSizeProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleTextAutoSize>, contract = InlineStyleAccessPropertyBag_InlineStyleTextAutoSizeProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1058,7 +1058,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleTextShadowProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleTextShadowProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleTextShadowProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleTextShadow> {
+    class InlineStyleAccessPropertyBag_InlineStyleTextShadowProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleTextShadow>, contract = InlineStyleAccessPropertyBag_InlineStyleTextShadowProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1070,7 +1070,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleTransformOriginProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleTransformOriginProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleTransformOriginProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleTransformOrigin> {
+    class InlineStyleAccessPropertyBag_InlineStyleTransformOriginProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleTransformOrigin>, contract = InlineStyleAccessPropertyBag_InlineStyleTransformOriginProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
@@ -1082,7 +1082,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "InlineStyleAccessPropertyBag/InlineStyleTranslateProperty", feature = "UnityEngine+UIElements+InlineStyleAccessPropertyBag+InlineStyleTranslateProperty")]
-    class InlineStyleAccessPropertyBag_InlineStyleTranslateProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleTranslate> {
+    class InlineStyleAccessPropertyBag_InlineStyleTranslateProperty: crate::UnityEngine::UIElements::InlineStyleAccessPropertyBag_InlineStyleProperty_1<crate::UnityEngine::UIElements::StyleTranslate>, contract = InlineStyleAccessPropertyBag_InlineStyleTranslateProperty_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";

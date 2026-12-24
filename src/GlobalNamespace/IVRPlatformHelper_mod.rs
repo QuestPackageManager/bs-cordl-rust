@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IVRPlatformHelper")]
 cordl_type! {
     #[il2cpp("", "IVRPlatformHelper", feature = "IVRPlatformHelper")]
-    interface IVRPlatformHelper {
+    interface IVRPlatformHelper, contract = IVRPlatformHelper_Methods {
         methods {
             virtual(6) fn GetAnyJoystickMaxAxis() -> crate::UnityEngine::Vector2;
             virtual(10) fn GetMenuButton() -> bool;

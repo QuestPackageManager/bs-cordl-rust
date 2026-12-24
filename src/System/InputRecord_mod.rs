@@ -9,7 +9,7 @@ cordl_type! {
             pub RepeatCount: i16,
             pub VirtualKeyCode: i16,
             pub VirtualScanCode: i16,
-            pub Character: u16,
+            pub Character: __il::Il2CppChar,
             pub ControlKeyState: i32,
             pub pad1: i32,
             pub pad2: bool,

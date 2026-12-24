@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerResultsPyramidViewAvatar")]
 cordl_type! {
     #[il2cpp("", "MultiplayerResultsPyramidViewAvatar", feature = "MultiplayerResultsPyramidViewAvatar")]
-    class MultiplayerResultsPyramidViewAvatar: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerResultsPyramidViewAvatar: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _badgeDirector: __il::Gc<crate::UnityEngine::Playables::PlayableDirector>,
             pub _ghostFirstTrackName: __il::Gc<__il::Il2CppString>,

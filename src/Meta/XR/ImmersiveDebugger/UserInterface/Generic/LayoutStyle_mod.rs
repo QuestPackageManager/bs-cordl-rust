@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+LayoutStyle")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "LayoutStyle", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+LayoutStyle")]
-    class LayoutStyle: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Style, fields_at = 0x1c {
+    class LayoutStyle: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Style, fields_at = 0x1c, marker = UnityObject {
         fields {
             pub flexDirection: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle_Direction,
             pub layout: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::LayoutStyle_Layout,

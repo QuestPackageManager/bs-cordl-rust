@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IEnvironmentColorProvider")]
 cordl_type! {
     #[il2cpp("", "IEnvironmentColorProvider", feature = "IEnvironmentColorProvider")]
-    interface IEnvironmentColorProvider {
+    interface IEnvironmentColorProvider, contract = IEnvironmentColorProvider_Methods {
         methods {
             virtual(4) fn add_didChangeColorEvent(value: __il::Gc<crate::System::Action>);
             virtual(0) fn get_environmentColor0() -> crate::UnityEngine::Color;

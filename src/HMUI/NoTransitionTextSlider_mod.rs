@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+NoTransitionTextSlider")]
 cordl_type! {
     #[il2cpp("HMUI", "NoTransitionTextSlider", feature = "HMUI+NoTransitionTextSlider")]
-    class NoTransitionTextSlider: crate::HMUI::TextSlider {
+    class NoTransitionTextSlider: crate::HMUI::TextSlider, marker = UnityObject {
         fields {
             pub selectionStateDidChangeEvent: __il::Gc<crate::System::Action_1<crate::HMUI::NoTransitionTextSlider_SelectionState>>,
             pub _selectionState: crate::HMUI::NoTransitionTextSlider_SelectionState,

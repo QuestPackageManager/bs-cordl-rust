@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Serialization+XmlMapping")]
 cordl_type! {
     #[il2cpp("System.Xml.Serialization", "XmlMapping", feature = "System+Xml+Serialization+XmlMapping")]
-    class XmlMapping: __il::Il2CppObject {
+    class XmlMapping: __il::Il2CppObject, contract = XmlMapping_Methods {
         fields {
             pub map: __il::Gc<crate::System::Xml::Serialization::ObjectMap>,
             pub relatedMaps: __il::Gc<crate::System::Collections::ArrayList>,

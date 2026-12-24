@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LiteNetLib+INetEventListener")]
 cordl_type! {
     #[il2cpp("LiteNetLib", "INetEventListener", feature = "LiteNetLib+INetEventListener")]
-    interface INetEventListener {
+    interface INetEventListener, contract = INetEventListener_Methods {
         methods {
             virtual(6) fn OnConnectionRequest(request: __il::Gc<crate::LiteNetLib::ConnectionRequest>);
             virtual(2) fn OnNetworkError(endPoint: __il::Gc<crate::System::Net::IPEndPoint>, socketError: crate::System::Net::Sockets::SocketError);

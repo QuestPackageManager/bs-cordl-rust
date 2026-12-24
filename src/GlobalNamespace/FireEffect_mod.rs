@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FireEffect")]
 cordl_type! {
     #[il2cpp("", "FireEffect", feature = "FireEffect")]
-    class FireEffect: crate::UnityEngine::MonoBehaviour {
+    class FireEffect: crate::UnityEngine::MonoBehaviour, contract = FireEffect_Methods, marker = UnityObject {
         fields {
             pub _groupId: i32,
             pub _elementId: i32,
@@ -22,7 +22,7 @@ cordl_type! {
             pub _lightColorBeatmapEventCallbackWrapper: __il::Gc<crate::GlobalNamespace::BeatmapDataCallbackWrapper>,
         }
         methods {
-            virtual(6) fn HandleColorChangeBeatmapEvent(e: __il::Gc<crate::GlobalNamespace::LightColorBeatmapEventData>);
+            abstract(6) fn HandleColorChangeBeatmapEvent(e: __il::Gc<crate::GlobalNamespace::LightColorBeatmapEventData>);
             ctor fn New();
             inst fn NotifyAlphaWasChanged(currentAlpha: f32);
             virtual(5) fn OnDestroy();

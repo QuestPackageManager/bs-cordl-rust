@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+RawImage")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "RawImage", feature = "UnityEngine+UI+RawImage")]
-    class RawImage: crate::UnityEngine::UI::MaskableGraphic {
+    class RawImage: crate::UnityEngine::UI::MaskableGraphic, marker = UnityObject {
         fields {
             pub m_Texture: __il::Gc<crate::UnityEngine::Texture>,
             pub m_UVRect: crate::UnityEngine::Rect,

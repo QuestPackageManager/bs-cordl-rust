@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ShaderVariantCollection")]
 cordl_type! {
     #[il2cpp("UnityEngine", "ShaderVariantCollection", feature = "UnityEngine+ShaderVariantCollection")]
-    class ShaderVariantCollection: crate::UnityEngine::Object {
+    class ShaderVariantCollection: crate::UnityEngine::Object, marker = UnityObject {
         types {
             #[cfg(feature = "UnityEngine+ShaderVariantCollection+ShaderVariant")]
             pub ShaderVariant = crate::UnityEngine::ShaderVariantCollection_ShaderVariant;

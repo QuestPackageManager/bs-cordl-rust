@@ -19,8 +19,8 @@ cordl_type! {
             inst fn Decode(extension: __il::Gc<__il::Il2CppArray<u8>>) -> crate::System::Security::Cryptography::AsnDecodeStatus;
             inst fn Encode() -> __il::Gc<__il::Il2CppArray<u8>>;
             static fn FromHex(hex: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppArray<u8>>;
-            static fn FromHexChar(c: char) -> u8;
-            static fn FromHexChars(c1: char, c2: char) -> u8;
+            static fn FromHexChar(c: __il::Il2CppChar) -> u8;
+            static fn FromHexChars(c1: __il::Il2CppChar, c2: __il::Il2CppChar) -> u8;
             ctor fn New_0();
             ctor fn New_AsnEncodedData__cordl_bool1(encodedSubjectKeyIdentifier: __il::Gc<crate::System::Security::Cryptography::AsnEncodedData>, critical: bool);
             ctor fn New_Il2CppArray__cordl_bool2(subjectKeyIdentifier: __il::Gc<__il::Il2CppArray<u8>>, critical: bool);

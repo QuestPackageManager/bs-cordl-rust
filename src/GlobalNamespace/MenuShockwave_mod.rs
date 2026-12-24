@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MenuShockwave")]
 cordl_type! {
     #[il2cpp("", "MenuShockwave", feature = "MenuShockwave")]
-    class MenuShockwave: crate::UnityEngine::MonoBehaviour {
+    class MenuShockwave: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _shockwavePS: __il::Gc<crate::UnityEngine::ParticleSystem>,
             pub _vrPointer: __il::Gc<crate::VRUIControls::VRPointer>,

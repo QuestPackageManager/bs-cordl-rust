@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+GraphQLModel")]
 cordl_type! {
     #[il2cpp("OculusStudios.GraphQL.Client", "GraphQLModel", feature = "OculusStudios+GraphQL+Client+GraphQLModel")]
-    class GraphQLModel: __il::Il2CppObject {
+    class GraphQLModel: __il::Il2CppObject, contract = GraphQLModel_Methods {
         implements {
             crate::OculusStudios::GraphQL::ClientInterface::IGraphQLModel,
         }

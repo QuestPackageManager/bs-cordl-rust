@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+NumericConvertInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "NumericConvertInstruction", feature = "System+Linq+Expressions+Interpreter+NumericConvertInstruction")]
-    class NumericConvertInstruction: crate::System::Linq::Expressions::Interpreter::Instruction {
+    class NumericConvertInstruction: crate::System::Linq::Expressions::Interpreter::Instruction, contract = NumericConvertInstruction_Methods {
         fields {
             pub _from: crate::System::TypeCode,
             pub _to: crate::System::TypeCode,
@@ -17,7 +17,7 @@ cordl_type! {
             pub Unchecked = crate::System::Linq::Expressions::Interpreter::NumericConvertInstruction_Unchecked;
         }
         methods {
-            virtual(11) fn Convert(obj: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppObject>;
+            abstract(11) fn Convert(obj: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppObject>;
             ctor fn New(from: crate::System::TypeCode, to: crate::System::TypeCode, isLiftedToNull: bool);
             inst fn Run(frame: __il::Gc<crate::System::Linq::Expressions::Interpreter::InterpretedFrame>) -> i32;
             virtual(3) fn ToString() -> __il::Gc<__il::Il2CppString>;

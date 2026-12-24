@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+IBitArray")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "IBitArray", feature = "UnityEngine+Rendering+IBitArray")]
-    interface IBitArray {
+    interface IBitArray, contract = IBitArray_Methods {
         methods {
             virtual(6) fn BitAnd(other: __il::Gc<crate::UnityEngine::Rendering::IBitArray>) -> __il::Gc<crate::UnityEngine::Rendering::IBitArray>;
             virtual(8) fn BitNot() -> __il::Gc<crate::UnityEngine::Rendering::IBitArray>;

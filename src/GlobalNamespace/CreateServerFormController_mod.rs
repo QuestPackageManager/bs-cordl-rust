@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CreateServerFormController")]
 cordl_type! {
     #[il2cpp("", "CreateServerFormController", feature = "CreateServerFormController")]
-    class CreateServerFormController: crate::UnityEngine::MonoBehaviour {
+    class CreateServerFormController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _maxPlayersList: __il::Gc<crate::GlobalNamespace::FormattedFloatListSettingsController>,
             pub _netDiscoverable: bool,

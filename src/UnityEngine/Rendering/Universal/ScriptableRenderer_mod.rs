@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ScriptableRenderer")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ScriptableRenderer", feature = "UnityEngine+Rendering+Universal+ScriptableRenderer")]
-    class ScriptableRenderer: __il::Il2CppObject {
+    class ScriptableRenderer: __il::Il2CppObject, contract = ScriptableRenderer_Methods {
         implements {
             crate::System::IDisposable,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DropdownDialogPromptViewController")]
 cordl_type! {
     #[il2cpp("", "DropdownDialogPromptViewController", feature = "DropdownDialogPromptViewController")]
-    class DropdownDialogPromptViewController: crate::HMUI::ViewController {
+    class DropdownDialogPromptViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _titleText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _messageText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Mono+Net+Security+MobileAuthenticatedStream")]
 cordl_type! {
     #[il2cpp("Mono.Net.Security", "MobileAuthenticatedStream", feature = "Mono+Net+Security+MobileAuthenticatedStream")]
-    class MobileAuthenticatedStream: crate::System::Net::Security::AuthenticatedStream {
+    class MobileAuthenticatedStream: crate::System::Net::Security::AuthenticatedStream, contract = MobileAuthenticatedStream_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -35,7 +35,7 @@ cordl_type! {
             inst fn AuthenticateAsClientAsync(targetHost: __il::Gc<__il::Il2CppString>, clientCertificates: __il::Gc<crate::System::Security::Cryptography::X509Certificates::X509CertificateCollection>, enabledSslProtocols: crate::System::Security::Authentication::SslProtocols, checkCertificateRevocation: bool) -> __il::Gc<crate::System::Threading::Tasks::Task>;
             inst fn AuthenticateAsServer(serverCertificate: __il::Gc<crate::System::Security::Cryptography::X509Certificates::X509Certificate>, clientCertificateRequired: bool, enabledSslProtocols: crate::System::Security::Authentication::SslProtocols, checkCertificateRevocation: bool);
             inst fn CheckThrow(authSuccessCheck: bool, shutdownCheck: bool);
-            virtual(45) fn CreateContext(options: __il::Gc<crate::Mono::Net::Security::MonoSslAuthenticationOptions>) -> __il::Gc<crate::Mono::Net::Security::MobileTlsContext>;
+            abstract(45) fn CreateContext(options: __il::Gc<crate::Mono::Net::Security::MonoSslAuthenticationOptions>) -> __il::Gc<crate::Mono::Net::Security::MobileTlsContext>;
             virtual(22) fn Dispose(disposing: bool);
             virtual(23) fn Flush();
             static fn GetIOException(e: __il::Gc<crate::System::Exception>, message: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::System::Exception>;

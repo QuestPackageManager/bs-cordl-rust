@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGNet+Core+ITaskUtility")]
 cordl_type! {
     #[il2cpp("BGNet.Core", "ITaskUtility", feature = "BGNet+Core+ITaskUtility")]
-    interface ITaskUtility {
+    interface ITaskUtility, contract = ITaskUtility_Methods {
         methods {
             virtual(7) fn CancellationTokenWithDelay(timeSpan: crate::System::TimeSpan) -> crate::System::Threading::CancellationToken;
             virtual(3) fn ContinueWith<T1, T2>(task: __il::Gc<crate::System::Threading::Tasks::Task_1<T1>>, continuation: __il::Gc<crate::System::Func_2<__il::Gc<crate::System::Threading::Tasks::Task_1<T1>>, __il::Gc<crate::System::Threading::Tasks::Task_1<T2>>>>) -> __il::Gc<crate::System::Threading::Tasks::Task_1<T2>>;

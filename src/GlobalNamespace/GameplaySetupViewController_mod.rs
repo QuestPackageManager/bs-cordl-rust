@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameplaySetupViewController")]
 cordl_type! {
     #[il2cpp("", "GameplaySetupViewController", feature = "GameplaySetupViewController")]
-    class GameplaySetupViewController: crate::HMUI::ViewController {
+    class GameplaySetupViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _selectionSegmentedControl: __il::Gc<crate::HMUI::TextSegmentedControl>,
             pub _playerSettingsPanelController: __il::Gc<crate::GlobalNamespace::PlayerSettingsPanelController>,

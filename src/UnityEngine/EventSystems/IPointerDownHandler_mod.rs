@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+IPointerDownHandler")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "IPointerDownHandler", feature = "UnityEngine+EventSystems+IPointerDownHandler")]
-    interface IPointerDownHandler {
+    interface IPointerDownHandler, contract = IPointerDownHandler_Methods {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
         }

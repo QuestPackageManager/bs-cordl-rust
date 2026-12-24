@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LoadingControl")]
 cordl_type! {
     #[il2cpp("", "LoadingControl", feature = "LoadingControl")]
-    class LoadingControl: crate::UnityEngine::MonoBehaviour {
+    class LoadingControl: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _loadingContainer: __il::Gc<crate::UnityEngine::GameObject>,
             pub _loadingText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

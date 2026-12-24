@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+PhysicsMaterial")]
 cordl_type! {
     #[il2cpp("UnityEngine", "PhysicsMaterial", feature = "UnityEngine+PhysicsMaterial")]
-    class PhysicsMaterial: crate::UnityEngine::Object {
+    class PhysicsMaterial: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             static fn Internal_CreateDynamicsMaterial(mat: __il::Gc<crate::UnityEngine::PhysicsMaterial>, name: __il::Gc<__il::Il2CppString>);
             static fn Internal_CreateDynamicsMaterial_Injected(mat: __il::Gc<crate::UnityEngine::PhysicsMaterial>, name: __il::ByRefMut<crate::UnityEngine::Bindings::ManagedSpanWrapper>);

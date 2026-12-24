@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AbTestExperimentDefinitionSO")]
 cordl_type! {
     #[il2cpp("", "AbTestExperimentDefinitionSO", feature = "AbTestExperimentDefinitionSO")]
-    class AbTestExperimentDefinitionSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class AbTestExperimentDefinitionSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _experimentName: __il::Gc<__il::Il2CppString>,
             pub _test1GroupSize: f32,

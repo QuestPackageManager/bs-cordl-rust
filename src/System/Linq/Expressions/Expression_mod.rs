@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Expression")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions", "Expression", feature = "System+Linq+Expressions+Expression")]
-    class Expression: __il::Il2CppObject {
+    class Expression: __il::Il2CppObject, contract = Expression_Methods {
         types {
             #[cfg(feature = "System+Linq+Expressions+Expression+BinaryExpressionProxy")]
             pub BinaryExpressionProxy = crate::System::Linq::Expressions::Expression_BinaryExpressionProxy;

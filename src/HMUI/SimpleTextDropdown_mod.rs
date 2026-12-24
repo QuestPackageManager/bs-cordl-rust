@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+SimpleTextDropdown")]
 cordl_type! {
     #[il2cpp("HMUI", "SimpleTextDropdown", feature = "HMUI+SimpleTextDropdown")]
-    class SimpleTextDropdown: crate::HMUI::DropdownWithTableView {
+    class SimpleTextDropdown: crate::HMUI::DropdownWithTableView, marker = UnityObject {
         implements {
             crate::HMUI::TableView_IDataSource,
         }

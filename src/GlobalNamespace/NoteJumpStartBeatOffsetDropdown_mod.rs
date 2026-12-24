@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteJumpStartBeatOffsetDropdown")]
 cordl_type! {
     #[il2cpp("", "NoteJumpStartBeatOffsetDropdown", feature = "NoteJumpStartBeatOffsetDropdown")]
-    class NoteJumpStartBeatOffsetDropdown: crate::GlobalNamespace::ValueDropdownController_1<f32> {
+    class NoteJumpStartBeatOffsetDropdown: crate::GlobalNamespace::ValueDropdownController_1<f32>, marker = UnityObject {
         consts {
             kJumpStartCloseLocalizationKey: &'static str = "PLAYER_SETTINGS_JUMP_START_CLOSE";
             kJumpStartCloserLocalizationKey: &'static str = "PLAYER_SETTINGS_JUMP_START_CLOSER";

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRMetricsToolSDK")]
 cordl_type! {
     #[il2cpp("", "OVRMetricsToolSDK", feature = "OVRMetricsToolSDK")]
-    class OVRMetricsToolSDK: crate::UnityEngine::MonoBehaviour {
+    class OVRMetricsToolSDK: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         types {
             #[cfg(feature = "OVRMetricsToolSDK+MetricsSnapshot")]
             pub MetricsSnapshot = crate::GlobalNamespace::OVRMetricsToolSDK_MetricsSnapshot;

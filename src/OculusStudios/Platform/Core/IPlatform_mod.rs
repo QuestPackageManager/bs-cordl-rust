@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+Platform+Core+IPlatform")]
 cordl_type! {
     #[il2cpp("OculusStudios.Platform.Core", "IPlatform", feature = "OculusStudios+Platform+Core+IPlatform")]
-    interface IPlatform {
+    interface IPlatform, contract = IPlatform_Methods {
         implements {
             crate::System::IDisposable,
         }

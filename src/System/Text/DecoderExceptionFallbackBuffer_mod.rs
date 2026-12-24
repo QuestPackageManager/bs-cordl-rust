@@ -5,7 +5,7 @@ cordl_type! {
     class DecoderExceptionFallbackBuffer: crate::System::Text::DecoderFallbackBuffer {
         methods {
             virtual(4) fn Fallback(bytesUnknown: __il::Gc<__il::Il2CppArray<u8>>, index: i32) -> bool;
-            virtual(5) fn GetNextChar() -> char;
+            virtual(5) fn GetNextChar() -> __il::Il2CppChar;
             ctor fn New();
             inst fn Throw(bytesUnknown: __il::Gc<__il::Il2CppArray<u8>>, index: i32);
             inst fn _ctor() = ".ctor";

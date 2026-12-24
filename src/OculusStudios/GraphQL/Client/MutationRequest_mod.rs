@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+MutationRequest")]
 cordl_type! {
     #[il2cpp("OculusStudios.GraphQL.Client", "MutationRequest", feature = "OculusStudios+GraphQL+Client+MutationRequest")]
-    class MutationRequest: crate::OculusStudios::GraphQL::ClientInterface::Request {
+    class MutationRequest: crate::OculusStudios::GraphQL::ClientInterface::Request, contract = MutationRequest_Methods {
         implements {
             crate::OculusStudios::GraphQL::ClientInterface::IMutationRequest,
         }

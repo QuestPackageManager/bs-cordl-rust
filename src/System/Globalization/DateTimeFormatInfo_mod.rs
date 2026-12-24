@@ -101,7 +101,7 @@ cordl_type! {
             inst fn GetAbbreviatedDayName(dayofweek: crate::System::DayOfWeek) -> __il::Gc<__il::Il2CppString>;
             inst fn GetAbbreviatedEraName(era: i32) -> __il::Gc<__il::Il2CppString>;
             inst fn GetAbbreviatedMonthName(month: i32) -> __il::Gc<__il::Il2CppString>;
-            inst fn GetAllDateTimePatterns(format: char) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>;
+            inst fn GetAllDateTimePatterns(format: __il::Il2CppChar) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>;
             static fn GetCombinedPatterns(patterns1: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>, patterns2: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>, connectString: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>;
             inst fn GetDayName(dayofweek: crate::System::DayOfWeek) -> __il::Gc<__il::Il2CppString>;
             inst fn GetEraName(era: i32) -> __il::Gc<__il::Il2CppString>;
@@ -113,10 +113,10 @@ cordl_type! {
             static fn GetTaiwanCalendarDTFI() -> __il::Gc<crate::System::Globalization::DateTimeFormatInfo>;
             inst fn InitializeFormatFlags() -> crate::System::Globalization::DateTimeFormatFlags;
             inst fn InitializeOverridableProperties(cultureData: __il::Gc<crate::System::Globalization::CultureData>, calendarId: i32);
-            inst fn InsertAtCurrentHashNode(hashTable: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Globalization::DateTimeFormatInfo_TokenHashValue>>>, str: __il::Gc<__il::Il2CppString>, ch: char, tokenType: crate::System::TokenType, tokenValue: i32, pos: i32, hashcode: i32, hashProbe: i32);
+            inst fn InsertAtCurrentHashNode(hashTable: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Globalization::DateTimeFormatInfo_TokenHashValue>>>, str: __il::Gc<__il::Il2CppString>, ch: __il::Il2CppChar, tokenType: crate::System::TokenType, tokenValue: i32, pos: i32, hashcode: i32, hashProbe: i32);
             inst fn InsertHash(hashTable: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Globalization::DateTimeFormatInfo_TokenHashValue>>>, str: __il::Gc<__il::Il2CppString>, tokenType: crate::System::TokenType, tokenValue: i32);
-            inst fn IsAllowedJapaneseTokenFollowedByNonSpaceLetter(tokenString: __il::Gc<__il::Il2CppString>, nextCh: char) -> bool;
-            static fn IsHebrewChar(ch: char) -> bool;
+            inst fn IsAllowedJapaneseTokenFollowedByNonSpaceLetter(tokenString: __il::Gc<__il::Il2CppString>, nextCh: __il::Il2CppChar) -> bool;
+            static fn IsHebrewChar(ch: __il::Il2CppChar) -> bool;
             static fn IsJapaneseCalendar(calendar: __il::Gc<crate::System::Globalization::Calendar>) -> bool;
             ctor fn New_0();
             ctor fn New_CultureData_Calendar1(cultureData: __il::Gc<crate::System::Globalization::CultureData>, cal: __il::Gc<crate::System::Globalization::Calendar>);

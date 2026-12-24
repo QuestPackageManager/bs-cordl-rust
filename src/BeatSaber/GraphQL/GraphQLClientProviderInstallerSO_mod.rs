@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+GraphQL+GraphQLClientProviderInstallerSO")]
 cordl_type! {
     #[il2cpp("BeatSaber.GraphQL", "GraphQLClientProviderInstallerSO", feature = "BeatSaber+GraphQL+GraphQLClientProviderInstallerSO")]
-    class GraphQLClientProviderInstallerSO: crate::Zenject::ScriptableObjectInstaller {
+    class GraphQLClientProviderInstallerSO: crate::Zenject::ScriptableObjectInstaller, marker = UnityObject {
         fields {
             pub _autoInitialize: bool,
             pub _endpoint: __il::Gc<__il::Il2CppString>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FadeInOutController")]
 cordl_type! {
     #[il2cpp("", "FadeInOutController", feature = "FadeInOutController")]
-    class FadeInOutController: crate::UnityEngine::MonoBehaviour {
+    class FadeInOutController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _easeValue: __il::Gc<crate::GlobalNamespace::FloatSO>,
             pub _fadeInCurve: __il::Gc<crate::UnityEngine::AnimationCurve>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DeactivateVRControllersOnFocusCapture")]
 cordl_type! {
     #[il2cpp("", "DeactivateVRControllersOnFocusCapture", feature = "DeactivateVRControllersOnFocusCapture")]
-    class DeactivateVRControllersOnFocusCapture: crate::UnityEngine::MonoBehaviour {
+    class DeactivateVRControllersOnFocusCapture: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IVerboseLogger,
         }

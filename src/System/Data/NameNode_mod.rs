@@ -18,11 +18,11 @@ cordl_type! {
             virtual(12) fn HasRemoteAggregate() -> bool;
             virtual(9) fn IsConstant() -> bool;
             virtual(10) fn IsTableConstant() -> bool;
-            ctor fn New_Il2CppArray_i32_i32_0(table: __il::Gc<crate::System::Data::DataTable>, text: __il::Gc<__il::Il2CppArray<char>>, start: i32, pos: i32);
+            ctor fn New_Il2CppArray_i32_i32_0(table: __il::Gc<crate::System::Data::DataTable>, text: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, start: i32, pos: i32);
             ctor fn New_Il2CppString1(table: __il::Gc<crate::System::Data::DataTable>, name: __il::Gc<__il::Il2CppString>);
             virtual(13) fn Optimize() -> __il::Gc<crate::System::Data::ExpressionNode>;
-            static fn ParseName(text: __il::Gc<__il::Il2CppArray<char>>, start: i32, pos: i32) -> __il::Gc<__il::Il2CppString>;
-            inst fn _ctor_Il2CppArray_i32_i32_0(table: __il::Gc<crate::System::Data::DataTable>, text: __il::Gc<__il::Il2CppArray<char>>, start: i32, pos: i32) = ".ctor";
+            static fn ParseName(text: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, start: i32, pos: i32) -> __il::Gc<__il::Il2CppString>;
+            inst fn _ctor_Il2CppArray_i32_i32_0(table: __il::Gc<crate::System::Data::DataTable>, text: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, start: i32, pos: i32) = ".ctor";
             inst fn _ctor_Il2CppString1(table: __il::Gc<crate::System::Data::DataTable>, name: __il::Gc<__il::Il2CppString>) = ".ctor";
             virtual(4) fn get_IsSqlColumn() -> bool;
         }

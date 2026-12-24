@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ArrayPositionTween")]
 cordl_type! {
     #[il2cpp("", "ArrayPositionTween", feature = "ArrayPositionTween")]
-    class ArrayPositionTween: crate::UnityEngine::Playables::PlayableAsset {
+    class ArrayPositionTween: crate::UnityEngine::Playables::PlayableAsset, marker = UnityObject {
         implements {
             crate::UnityEngine::Timeline::ITimelineClipAsset,
         }

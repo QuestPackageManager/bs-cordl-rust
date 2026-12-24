@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Diagnostics+TraceListener")]
 cordl_type! {
     #[il2cpp("System.Diagnostics", "TraceListener", feature = "System+Diagnostics+TraceListener")]
-    class TraceListener: crate::System::MarshalByRefObject {
+    class TraceListener: crate::System::MarshalByRefObject, contract = TraceListener_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -21,11 +21,11 @@ cordl_type! {
             inst fn IsEnabled(opts: crate::System::Diagnostics::TraceOptions) -> bool;
             ctor fn New(name: __il::Gc<__il::Il2CppString>);
             virtual(14) fn TraceEvent(eventCache: __il::Gc<crate::System::Diagnostics::TraceEventCache>, source: __il::Gc<__il::Il2CppString>, eventType: crate::System::Diagnostics::TraceEventType, id: i32, message: __il::Gc<__il::Il2CppString>);
-            virtual(11) fn Write(message: __il::Gc<__il::Il2CppString>);
+            abstract(11) fn Write(message: __il::Gc<__il::Il2CppString>);
             inst fn WriteFooter(eventCache: __il::Gc<crate::System::Diagnostics::TraceEventCache>);
             inst fn WriteHeader(source: __il::Gc<__il::Il2CppString>, eventType: crate::System::Diagnostics::TraceEventType, id: i32);
             virtual(12) fn WriteIndent();
-            virtual(13) fn WriteLine(message: __il::Gc<__il::Il2CppString>);
+            abstract(13) fn WriteLine(message: __il::Gc<__il::Il2CppString>);
             inst fn _ctor(name: __il::Gc<__il::Il2CppString>) = ".ctor";
             inst fn get_Filter() -> __il::Gc<crate::System::Diagnostics::TraceFilter>;
             virtual(8) fn get_IsThreadSafe() -> bool;

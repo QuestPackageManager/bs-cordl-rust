@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Threading+WaitHandle")]
 cordl_type! {
     #[il2cpp("System.Threading", "WaitHandle", feature = "System+Threading+WaitHandle")]
-    class WaitHandle: crate::System::MarshalByRefObject {
+    class WaitHandle: crate::System::MarshalByRefObject, contract = WaitHandle_Methods {
         implements {
             crate::System::IDisposable,
         }

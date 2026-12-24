@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Asn1+Pkcs+PkcsObjectIdentifiers")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Asn1.Pkcs", "PkcsObjectIdentifiers", feature = "Org+BouncyCastle+Asn1+Pkcs+PkcsObjectIdentifiers")]
-    class PkcsObjectIdentifiers: __il::Il2CppObject {
+    class PkcsObjectIdentifiers: __il::Il2CppObject, contract = PkcsObjectIdentifiers_Methods {
         consts {
             BagTypes: &'static str = "1.2.840.113549.1.12.10.1";
             CertTypes: &'static str = "1.2.840.113549.1.9.22";

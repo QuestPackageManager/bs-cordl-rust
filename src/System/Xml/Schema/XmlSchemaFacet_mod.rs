@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Schema+XmlSchemaFacet")]
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "XmlSchemaFacet", feature = "System+Xml+Schema+XmlSchemaFacet")]
-    class XmlSchemaFacet: crate::System::Xml::Schema::XmlSchemaAnnotated {
+    class XmlSchemaFacet: crate::System::Xml::Schema::XmlSchemaAnnotated, contract = XmlSchemaFacet_Methods {
         fields {
             pub value: __il::Gc<__il::Il2CppString>,
             pub isFixed: bool,

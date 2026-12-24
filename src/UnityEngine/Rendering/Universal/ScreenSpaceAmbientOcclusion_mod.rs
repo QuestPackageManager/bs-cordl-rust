@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ScreenSpaceAmbientOcclusion")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ScreenSpaceAmbientOcclusion", feature = "UnityEngine+Rendering+Universal+ScreenSpaceAmbientOcclusion")]
-    class ScreenSpaceAmbientOcclusion: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature {
+    class ScreenSpaceAmbientOcclusion: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, marker = UnityObject {
         fields {
             pub m_Settings: __il::Gc<crate::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionSettings>,
             pub m_Material: __il::Gc<crate::UnityEngine::Material>,
@@ -29,7 +29,7 @@ cordl_type! {
             ctor fn New();
             inst fn TryPrepareResources() -> bool;
             inst fn _ctor() = ".ctor";
-            inst fn get_settings() -> __il::ByRefMut<__il::Gc<crate::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionSettings>>;
+            inst fn get_settings() -> __il::Gc<crate::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionSettings> as __il::ByRefMut<__il::Gc<crate::UnityEngine::Rendering::Universal::ScreenSpaceAmbientOcclusionSettings>>;
         }
     }
 }

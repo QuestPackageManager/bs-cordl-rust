@@ -5,9 +5,9 @@ cordl_type! {
     class IBitMaskUtil: __il::Il2CppObject {
         methods {
             static fn FromBytes<T>(bytes: __il::Gc<__il::Il2CppArray<u8>>, offset: i32) -> T;
-            static fn GetBase64Char(digit: u64) -> char;
-            static fn GetBase64Digit(c: char) -> u32;
-            static fn GetHexDigit(c: char) -> u32;
+            static fn GetBase64Char(digit: u64) -> __il::Il2CppChar;
+            static fn GetBase64Digit(c: __il::Il2CppChar) -> u32;
+            static fn GetHexDigit(c: __il::Il2CppChar) -> u32;
             static fn NumberOfSetBits<T>(bitMask: T) -> i32;
             static fn ToBytes<T>(bitMask: T) -> __il::Gc<__il::Il2CppArray<u8>>;
             static fn ToShortString<T>(bitMask: T) -> __il::Gc<__il::Il2CppString>;

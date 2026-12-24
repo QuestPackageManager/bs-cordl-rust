@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionSelectionNavigationController")]
 cordl_type! {
     #[il2cpp("", "MissionSelectionNavigationController", feature = "MissionSelectionNavigationController")]
-    class MissionSelectionNavigationController: crate::HMUI::NavigationController {
+    class MissionSelectionNavigationController: crate::HMUI::NavigationController, marker = UnityObject {
         fields {
             pub _missionSelectionMapViewController: __il::Gc<crate::GlobalNamespace::MissionSelectionMapViewController>,
             pub _missionLevelDetailViewController: __il::Gc<crate::GlobalNamespace::MissionLevelDetailViewController>,

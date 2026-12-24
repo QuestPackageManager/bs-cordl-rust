@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ObstacleSaberSparkleEffectManager")]
 cordl_type! {
     #[il2cpp("", "ObstacleSaberSparkleEffectManager", feature = "ObstacleSaberSparkleEffectManager")]
-    class ObstacleSaberSparkleEffectManager: crate::UnityEngine::MonoBehaviour {
+    class ObstacleSaberSparkleEffectManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _obstacleSaberSparkleEffectPrefab: __il::Gc<crate::GlobalNamespace::ObstacleSaberSparkleEffect>,
             pub _rumblePreset: __il::Gc<crate::BeatSaber::Haptics::HapticPresetSO>,

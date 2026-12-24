@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+Focusable")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "Focusable", feature = "UnityEngine+UIElements+Focusable")]
-    class Focusable: crate::UnityEngine::UIElements::CallbackEventHandler {
+    class Focusable: crate::UnityEngine::UIElements::CallbackEventHandler, contract = Focusable_Methods {
         fields {
             pub m_Focusable: bool,
             pub m_TabIndex: i32,
@@ -21,7 +21,7 @@ cordl_type! {
             virtual(18) fn get_canGrabFocus() -> bool;
             inst fn get_delegatesFocus() -> bool;
             inst fn get_excludeFromFocusRing() -> bool;
-            virtual(15) fn get_focusController() -> __il::Gc<crate::UnityEngine::UIElements::FocusController>;
+            abstract(15) fn get_focusController() -> __il::Gc<crate::UnityEngine::UIElements::FocusController>;
             virtual(16) fn get_focusable() -> bool;
             inst fn get_isEligibleToReceiveFocusFromDisabledChild() -> bool;
             inst fn get_tabIndex() -> i32;

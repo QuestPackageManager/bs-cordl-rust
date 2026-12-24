@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionHelpViewController")]
 cordl_type! {
     #[il2cpp("", "MissionHelpViewController", feature = "MissionHelpViewController")]
-    class MissionHelpViewController: crate::HMUI::ViewController {
+    class MissionHelpViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _okButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _missionHelpGameObjectPairs: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::MissionHelpViewController_MissionHelpGameObjectPair>>>,

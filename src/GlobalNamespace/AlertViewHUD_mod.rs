@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AlertViewHUD")]
 cordl_type! {
     #[il2cpp("", "AlertViewHUD", feature = "AlertViewHUD")]
-    class AlertViewHUD: crate::UnityEngine::MonoBehaviour {
+    class AlertViewHUD: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _hideAfterSec: i32,
             pub _centerInCamera: bool,

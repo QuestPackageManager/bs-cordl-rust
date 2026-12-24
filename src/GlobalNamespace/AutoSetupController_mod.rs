@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AutoSetupController")]
 cordl_type! {
     #[il2cpp("", "AutoSetupController", feature = "AutoSetupController")]
-    class AutoSetupController: crate::UnityEngine::MonoBehaviour {
+    class AutoSetupController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _closeButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _selectBasedOnSuggestionsToggle: __il::Gc<crate::UnityEngine::UI::Toggle>,

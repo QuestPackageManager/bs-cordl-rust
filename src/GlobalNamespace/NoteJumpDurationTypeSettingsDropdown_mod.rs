@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteJumpDurationTypeSettingsDropdown")]
 cordl_type! {
     #[il2cpp("", "NoteJumpDurationTypeSettingsDropdown", feature = "NoteJumpDurationTypeSettingsDropdown")]
-    class NoteJumpDurationTypeSettingsDropdown: crate::GlobalNamespace::ValueDropdownController_1<crate::GlobalNamespace::NoteJumpDurationTypeSettings> {
+    class NoteJumpDurationTypeSettingsDropdown: crate::GlobalNamespace::ValueDropdownController_1<crate::GlobalNamespace::NoteJumpDurationTypeSettings>, marker = UnityObject {
         consts {
             kNoteJumpDurationTypeDynamicLocalizationKey: &'static str = "PLAYER_SETTINGS_NOTE_JUMP_DURATION_TYPE_DYNAMIC";
             kNoteJumpDurationTypeStaticLocalizationKey: &'static str = "PLAYER_SETTINGS_NOTE_JUMP_DURATION_TYPE_STATIC";

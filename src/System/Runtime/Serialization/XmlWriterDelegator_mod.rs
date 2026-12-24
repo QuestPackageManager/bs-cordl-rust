@@ -33,8 +33,8 @@ cordl_type! {
             inst fn WriteBooleanArray(value: __il::Gc<__il::Il2CppArray<bool>>, itemName: __il::Gc<crate::System::Xml::XmlDictionaryString>, itemNamespace: __il::Gc<crate::System::Xml::XmlDictionaryString>);
             inst fn WriteBoolean_XmlDictionaryString_XmlDictionaryString1(value: bool, name: __il::Gc<crate::System::Xml::XmlDictionaryString>, ns: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteBoolean";
             virtual(5) fn WriteBoolean__cordl_bool0(value: bool) = "WriteBoolean";
-            inst fn WriteChar_XmlDictionaryString_XmlDictionaryString1(value: char, name: __il::Gc<crate::System::Xml::XmlDictionaryString>, ns: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteChar";
-            virtual(19) fn WriteChar__cordl_char0(value: char) = "WriteChar";
+            virtual(19) fn WriteChar_Il2CppChar0(value: __il::Il2CppChar) = "WriteChar";
+            inst fn WriteChar_XmlDictionaryString_XmlDictionaryString1(value: __il::Il2CppChar, name: __il::Gc<crate::System::Xml::XmlDictionaryString>, ns: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteChar";
             inst fn WriteDateTimeArray(value: __il::Gc<__il::Il2CppArray<crate::System::DateTime>>, itemName: __il::Gc<crate::System::Xml::XmlDictionaryString>, itemNamespace: __il::Gc<crate::System::Xml::XmlDictionaryString>);
             virtual(6) fn WriteDateTime_DateTime0(value: crate::System::DateTime) = "WriteDateTime";
             inst fn WriteDateTime_XmlDictionaryString_XmlDictionaryString1(value: crate::System::DateTime, name: __il::Gc<crate::System::Xml::XmlDictionaryString>, ns: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteDateTime";
@@ -62,7 +62,7 @@ cordl_type! {
             virtual(20) fn WriteQName(value: __il::Gc<crate::System::Xml::XmlQualifiedName>);
             inst fn WriteQualifiedName_Il2CppString_Il2CppString0(localName: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>) = "WriteQualifiedName";
             inst fn WriteQualifiedName_XmlDictionaryString_XmlDictionaryString1(localName: __il::Gc<crate::System::Xml::XmlDictionaryString>, ns: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteQualifiedName";
-            inst fn WriteRaw_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) = "WriteRaw";
+            inst fn WriteRaw_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) = "WriteRaw";
             inst fn WriteRaw_Il2CppString1(data: __il::Gc<__il::Il2CppString>) = "WriteRaw";
             inst fn WriteShort_XmlDictionaryString_XmlDictionaryString1(value: i16, name: __il::Gc<crate::System::Xml::XmlDictionaryString>, ns: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteShort";
             virtual(13) fn WriteShort_i16_0(value: i16) = "WriteShort";

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PointLight")]
 cordl_type! {
     #[il2cpp("", "PointLight", feature = "PointLight")]
-    class PointLight: crate::UnityEngine::MonoBehaviour {
+    class PointLight: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub color: crate::UnityEngine::Color,
             pub intensity: f32,

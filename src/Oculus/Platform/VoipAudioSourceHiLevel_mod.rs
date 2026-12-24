@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Oculus+Platform+VoipAudioSourceHiLevel")]
 cordl_type! {
     #[il2cpp("Oculus.Platform", "VoipAudioSourceHiLevel", feature = "Oculus+Platform+VoipAudioSourceHiLevel")]
-    class VoipAudioSourceHiLevel: crate::UnityEngine::MonoBehaviour {
+    class VoipAudioSourceHiLevel: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub initialPlaybackDelayMS: i32,
             pub audioSource: __il::Gc<crate::UnityEngine::AudioSource>,
@@ -30,7 +30,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Oculus+Platform+VoipAudioSourceHiLevel+FilterReadDelegate")]
 cordl_type! {
     #[il2cpp("Oculus.Platform", "VoipAudioSourceHiLevel/FilterReadDelegate", feature = "Oculus+Platform+VoipAudioSourceHiLevel+FilterReadDelegate")]
-    class VoipAudioSourceHiLevel_FilterReadDelegate: crate::UnityEngine::MonoBehaviour {
+    class VoipAudioSourceHiLevel_FilterReadDelegate: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub parent: __il::Gc<crate::Oculus::Platform::VoipAudioSourceHiLevel>,
             pub scratchBuffer: __il::Gc<__il::Il2CppArray<f32>>,

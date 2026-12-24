@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+Icon")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "Icon", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+Icon")]
-    class Icon: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller {
+    class Icon: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller, marker = UnityObject {
         fields {
             pub _image: __il::Gc<crate::UnityEngine::UI::RawImage>,
         }

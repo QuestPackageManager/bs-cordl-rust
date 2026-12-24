@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NamedColorListController")]
 cordl_type! {
     #[il2cpp("", "NamedColorListController", feature = "NamedColorListController")]
-    class NamedColorListController: crate::GlobalNamespace::ListColorController {
+    class NamedColorListController: crate::GlobalNamespace::ListColorController, marker = UnityObject {
         implements {
             crate::HMUI::IValueChanger_1<i32>,
         }

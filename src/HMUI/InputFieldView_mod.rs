@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+InputFieldView")]
 cordl_type! {
     #[il2cpp("HMUI", "InputFieldView", feature = "HMUI+InputFieldView")]
-    class InputFieldView: crate::UnityEngine::UI::Selectable {
+    class InputFieldView: crate::UnityEngine::UI::Selectable, marker = UnityObject {
         fields {
             pub _textView: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _textViewCanvasGroup: __il::Gc<crate::UnityEngine::CanvasGroup>,
@@ -40,7 +40,7 @@ cordl_type! {
             inst fn DeactivateKeyboard(keyboard: __il::Gc<crate::HMUI::UIKeyboard>);
             virtual(26) fn DoStateTransition(state: crate::UnityEngine::UI::Selectable_SelectionState, instant: bool);
             inst fn KeyboardDeletePressed();
-            inst fn KeyboardKeyPressed(letter: char);
+            inst fn KeyboardKeyPressed(letter: __il::Il2CppChar);
             ctor fn New();
             virtual(8) fn OnDestroy();
             inst fn SetText(value: __il::Gc<__il::Il2CppString>);

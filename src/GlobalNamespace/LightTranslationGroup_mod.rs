@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightTranslationGroup")]
 cordl_type! {
     #[il2cpp("", "LightTranslationGroup", feature = "LightTranslationGroup")]
-    class LightTranslationGroup: crate::GlobalNamespace::LightTransformGroup_3<__il::Gc<crate::GlobalNamespace::LightGroupTranslationXTransform>, __il::Gc<crate::GlobalNamespace::LightGroupTranslationYTransform>, __il::Gc<crate::GlobalNamespace::LightGroupTranslationZTransform>> {
+    class LightTranslationGroup: crate::GlobalNamespace::LightTransformGroup_3<__il::Gc<crate::GlobalNamespace::LightGroupTranslationXTransform>, __il::Gc<crate::GlobalNamespace::LightGroupTranslationYTransform>, __il::Gc<crate::GlobalNamespace::LightGroupTranslationZTransform>>, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IEditTimeValidated,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ObjectsMovementRecorder")]
 cordl_type! {
     #[il2cpp("", "ObjectsMovementRecorder", feature = "ObjectsMovementRecorder")]
-    class ObjectsMovementRecorder: crate::UnityEngine::MonoBehaviour {
+    class ObjectsMovementRecorder: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _poseObjects: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::PoseObject>>>,
             pub _livPoseObjectId: __il::Gc<crate::GlobalNamespace::PoseObjectIdSO>,

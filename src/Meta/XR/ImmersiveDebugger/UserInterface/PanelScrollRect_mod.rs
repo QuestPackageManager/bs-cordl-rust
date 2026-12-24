@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+PanelScrollRect")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface", "PanelScrollRect", feature = "Meta+XR+ImmersiveDebugger+UserInterface+PanelScrollRect")]
-    class PanelScrollRect: crate::UnityEngine::UI::ScrollRect {
+    class PanelScrollRect: crate::UnityEngine::UI::ScrollRect, marker = UnityObject {
         methods {
             ctor fn New();
             virtual(44) fn OnBeginDrag(eventData: __il::Gc<crate::UnityEngine::EventSystems::PointerEventData>);

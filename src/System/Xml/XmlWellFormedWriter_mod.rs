@@ -78,8 +78,8 @@ cordl_type! {
             virtual(25) fn WriteBase64(buffer: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32);
             virtual(26) fn WriteBinHex(buffer: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32);
             virtual(14) fn WriteCData(text: __il::Gc<__il::Il2CppString>);
-            virtual(18) fn WriteCharEntity(ch: char);
-            virtual(22) fn WriteChars(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32);
+            virtual(18) fn WriteCharEntity(ch: __il::Il2CppChar);
+            virtual(22) fn WriteChars(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32);
             virtual(15) fn WriteComment(text: __il::Gc<__il::Il2CppString>);
             virtual(8) fn WriteDocType(name: __il::Gc<__il::Il2CppString>, pubid: __il::Gc<__il::Il2CppString>, sysid: __il::Gc<__il::Il2CppString>, subset: __il::Gc<__il::Il2CppString>);
             virtual(13) fn WriteEndAttribute();
@@ -89,7 +89,7 @@ cordl_type! {
             virtual(11) fn WriteFullEndElement();
             virtual(16) fn WriteProcessingInstruction(name: __il::Gc<__il::Il2CppString>, text: __il::Gc<__il::Il2CppString>);
             virtual(33) fn WriteQualifiedName(localName: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>);
-            virtual(23) fn WriteRaw_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) = "WriteRaw";
+            virtual(23) fn WriteRaw_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) = "WriteRaw";
             virtual(24) fn WriteRaw_Il2CppString1(data: __il::Gc<__il::Il2CppString>) = "WriteRaw";
             virtual(12) fn WriteStartAttribute(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>, namespaceName: __il::Gc<__il::Il2CppString>);
             inst fn WriteStartDocumentImpl(standalone: crate::System::Xml::XmlStandalone);
@@ -97,7 +97,7 @@ cordl_type! {
             virtual(6) fn WriteStartDocument__cordl_bool1(standalone: bool) = "WriteStartDocument";
             virtual(9) fn WriteStartElement(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>, ns: __il::Gc<__il::Il2CppString>);
             virtual(20) fn WriteString(text: __il::Gc<__il::Il2CppString>);
-            virtual(21) fn WriteSurrogateCharEntity(lowChar: char, highChar: char);
+            virtual(21) fn WriteSurrogateCharEntity(lowChar: __il::Il2CppChar, highChar: __il::Il2CppChar);
             virtual(37) fn WriteValue_DateTime1(value: crate::System::DateTime) = "WriteValue";
             virtual(40) fn WriteValue_Decimal4(value: crate::System::Decimal) = "WriteValue";
             virtual(34) fn WriteValue_Il2CppObject8(value: __il::Gc<__il::Il2CppObject>) = "WriteValue";
@@ -161,13 +161,13 @@ cordl_type! {
             inst fn Replay(writer: __il::Gc<crate::System::Xml::XmlWriter>);
             inst fn StartComplexValue();
             inst fn Trim();
-            inst fn WriteCharEntity(ch: char);
-            inst fn WriteChars(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32);
+            inst fn WriteCharEntity(ch: __il::Il2CppChar);
+            inst fn WriteChars(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32);
             inst fn WriteEntityRef(name: __il::Gc<__il::Il2CppString>);
-            inst fn WriteRaw_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) = "WriteRaw";
+            inst fn WriteRaw_Il2CppArray_i32_i32_0(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) = "WriteRaw";
             inst fn WriteRaw_Il2CppString1(data: __il::Gc<__il::Il2CppString>) = "WriteRaw";
             inst fn WriteString(text: __il::Gc<__il::Il2CppString>);
-            inst fn WriteSurrogateCharEntity(lowChar: char, highChar: char);
+            inst fn WriteSurrogateCharEntity(lowChar: __il::Il2CppChar, highChar: __il::Il2CppChar);
             inst fn WriteValue(value: __il::Gc<__il::Il2CppString>);
             inst fn WriteWhitespace(ws: __il::Gc<__il::Il2CppString>);
             inst fn _ctor() = ".ctor";
@@ -180,13 +180,13 @@ cordl_type! {
     #[il2cpp("System.Xml", "XmlWellFormedWriter/AttributeValueCache/BufferChunk", feature = "System+Xml+XmlWellFormedWriter+AttributeValueCache+BufferChunk")]
     class XmlWellFormedWriter_AttributeValueCache_BufferChunk: __il::Il2CppObject {
         fields {
-            pub buffer: __il::Gc<__il::Il2CppArray<char>>,
+            pub buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub index: i32,
             pub count: i32,
         }
         methods {
-            ctor fn New(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32);
-            inst fn _ctor(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) = ".ctor";
+            ctor fn New(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32);
+            inst fn _ctor(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) = ".ctor";
         }
     }
 }

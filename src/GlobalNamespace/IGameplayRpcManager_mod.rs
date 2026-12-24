@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IGameplayRpcManager")]
 cordl_type! {
     #[il2cpp("", "IGameplayRpcManager", feature = "IGameplayRpcManager")]
-    interface IGameplayRpcManager {
+    interface IGameplayRpcManager, contract = IGameplayRpcManager_Methods {
         implements {
             crate::System::IDisposable,
         }

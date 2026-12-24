@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+IRasterCommandBuffer")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "IRasterCommandBuffer", feature = "UnityEngine+Rendering+IRasterCommandBuffer")]
-    interface IRasterCommandBuffer {
+    interface IRasterCommandBuffer, contract = IRasterCommandBuffer_Methods {
         implements {
             crate::UnityEngine::Rendering::IBaseCommandBuffer,
         }

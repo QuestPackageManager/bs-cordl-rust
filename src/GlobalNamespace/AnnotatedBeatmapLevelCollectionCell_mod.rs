@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AnnotatedBeatmapLevelCollectionCell")]
 cordl_type! {
     #[il2cpp("", "AnnotatedBeatmapLevelCollectionCell", feature = "AnnotatedBeatmapLevelCollectionCell")]
-    class AnnotatedBeatmapLevelCollectionCell: crate::HMUI::SelectableCell {
+    class AnnotatedBeatmapLevelCollectionCell: crate::HMUI::SelectableCell, marker = UnityObject {
         fields {
             pub _infoText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _coverImage: __il::Gc<crate::HMUI::ImageView>,

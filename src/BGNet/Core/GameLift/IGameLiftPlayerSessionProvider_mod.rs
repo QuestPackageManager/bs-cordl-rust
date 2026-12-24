@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGNet+Core+GameLift+IGameLiftPlayerSessionProvider")]
 cordl_type! {
     #[il2cpp("BGNet.Core.GameLift", "IGameLiftPlayerSessionProvider", feature = "BGNet+Core+GameLift+IGameLiftPlayerSessionProvider")]
-    interface IGameLiftPlayerSessionProvider {
+    interface IGameLiftPlayerSessionProvider, contract = IGameLiftPlayerSessionProvider_Methods {
         implements {
             crate::GlobalNamespace::IPollable,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TMPro+TMP_Dropdown")]
 cordl_type! {
     #[il2cpp("TMPro", "TMP_Dropdown", feature = "TMPro+TMP_Dropdown")]
-    class TMP_Dropdown: crate::UnityEngine::UI::Selectable {
+    class TMP_Dropdown: crate::UnityEngine::UI::Selectable, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::ICancelHandler,
             crate::UnityEngine::EventSystems::IEventSystemHandler,
@@ -113,7 +113,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_TMPro+TMP_Dropdown+DropdownItem")]
 cordl_type! {
     #[il2cpp("TMPro", "TMP_Dropdown/DropdownItem", feature = "TMPro+TMP_Dropdown+DropdownItem")]
-    class TMP_Dropdown_DropdownItem: crate::UnityEngine::MonoBehaviour {
+    class TMP_Dropdown_DropdownItem: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::ICancelHandler,
             crate::UnityEngine::EventSystems::IEventSystemHandler,

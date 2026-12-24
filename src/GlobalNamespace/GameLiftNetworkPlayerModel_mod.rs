@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameLiftNetworkPlayerModel")]
 cordl_type! {
     #[il2cpp("", "GameLiftNetworkPlayerModel", feature = "GameLiftNetworkPlayerModel")]
-    class GameLiftNetworkPlayerModel: crate::GlobalNamespace::NetworkPlayerModel_1<__il::Gc<crate::GlobalNamespace::GameLiftConnectionManager>> {
+    class GameLiftNetworkPlayerModel: crate::GlobalNamespace::NetworkPlayerModel_1<__il::Gc<crate::GlobalNamespace::GameLiftConnectionManager>>, marker = UnityObject {
         fields {
             pub _gameLiftPlayerSessionProvider: __il::Gc<crate::BGNet::Core::GameLift::IGameLiftPlayerSessionProvider>,
             pub _cachedConnectToServerParams: __il::Gc<crate::GlobalNamespace::GameLiftConnectionManager_ConnectToServerParams>,

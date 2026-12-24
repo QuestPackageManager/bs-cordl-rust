@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+StyleSheet")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "StyleSheet", feature = "UnityEngine+UIElements+StyleSheet")]
-    class StyleSheet: crate::UnityEngine::ScriptableObject {
+    class StyleSheet: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub m_RequiresRebuild: bool,
             pub m_ImportedWithErrors: bool,

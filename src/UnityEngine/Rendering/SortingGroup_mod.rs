@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+SortingGroup")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "SortingGroup", feature = "UnityEngine+Rendering+SortingGroup")]
-    class SortingGroup: crate::UnityEngine::Behaviour {
+    class SortingGroup: crate::UnityEngine::Behaviour, marker = UnityObject {
         methods {
             static fn GetSortingGroupByIndex(index: i32) -> __il::Gc<crate::UnityEngine::Rendering::SortingGroup>;
             static fn GetSortingGroupByIndex_Injected(index: i32) -> crate::System::IntPtr;

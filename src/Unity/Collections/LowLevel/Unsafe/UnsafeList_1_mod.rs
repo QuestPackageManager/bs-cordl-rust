@@ -59,7 +59,7 @@ cordl_type! {
             inst fn Dispose_1() = "Dispose";
             inst fn Dispose_ByRefMut0<U>(allocator: __il::ByRefMut<U>) = "Dispose";
             inst fn Dispose_JobHandle2(inputDeps: crate::Unity::Jobs::JobHandle) -> crate::Unity::Jobs::JobHandle = "Dispose";
-            inst fn ElementAt(index: i32) -> __il::ByRefMut<T>;
+            inst fn ElementAt(index: i32) -> T as __il::ByRefMut<T>;
             inst fn GetEnumerator() -> crate::Unity::Collections::LowLevel::Unsafe::UnsafeList_1_Enumerator<T>;
             inst fn InsertRange(index: i32, count: i32);
             inst fn InsertRangeWithBeginEnd(begin: i32, end: i32);

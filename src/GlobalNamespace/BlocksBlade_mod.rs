@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BlocksBlade")]
 cordl_type! {
     #[il2cpp("", "BlocksBlade", feature = "BlocksBlade")]
-    class BlocksBlade: crate::UnityEngine::MonoBehaviour {
+    class BlocksBlade: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _elementMesh: __il::Gc<crate::UnityEngine::Mesh>,
             pub _material: __il::Gc<crate::UnityEngine::Material>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+Utility+VFXSpaceableBinder")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXSpaceableBinder", feature = "UnityEngine+VFX+Utility+VFXSpaceableBinder")]
-    class VFXSpaceableBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase {
+    class VFXSpaceableBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase, contract = VFXSpaceableBinder_Methods, marker = UnityObject {
         fields {
             pub Space: crate::UnityEngine::VFX::Utility::VFXSpaceableBinder_BinderSpace,
         }

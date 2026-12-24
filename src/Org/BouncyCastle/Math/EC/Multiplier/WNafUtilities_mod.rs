@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Math+EC+Multiplier+WNafUtilities")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Math.EC.Multiplier", "WNafUtilities", feature = "Org+BouncyCastle+Math+EC+Multiplier+WNafUtilities")]
-    class WNafUtilities: __il::Il2CppObject {
+    class WNafUtilities: __il::Il2CppObject, contract = WNafUtilities_Methods {
         types {
             #[cfg(feature = "Org+BouncyCastle+Math+EC+Multiplier+WNafUtilities+ConfigureBasepointCallback")]
             pub ConfigureBasepointCallback = crate::Org::BouncyCastle::Math::EC::Multiplier::WNafUtilities_ConfigureBasepointCallback;

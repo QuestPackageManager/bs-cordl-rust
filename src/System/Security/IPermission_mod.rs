@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+IPermission")]
 cordl_type! {
     #[il2cpp("System.Security", "IPermission", feature = "System+Security+IPermission")]
-    interface IPermission {
+    interface IPermission, contract = IPermission_Methods {
         implements {
             crate::System::Security::ISecurityEncodable,
         }

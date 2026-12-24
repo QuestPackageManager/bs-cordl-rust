@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SmoothCameraController")]
 cordl_type! {
     #[il2cpp("", "SmoothCameraController", feature = "SmoothCameraController")]
-    class SmoothCameraController: crate::UnityEngine::MonoBehaviour {
+    class SmoothCameraController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _smoothCamera: __il::Gc<crate::GlobalNamespace::SmoothCamera>,
             pub _settingsManager: __il::Gc<crate::GlobalNamespace::SettingsManager>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionNodeSelectionManager")]
 cordl_type! {
     #[il2cpp("", "MissionNodeSelectionManager", feature = "MissionNodeSelectionManager")]
-    class MissionNodeSelectionManager: crate::UnityEngine::MonoBehaviour {
+    class MissionNodeSelectionManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _missionNodesManager: __il::Gc<crate::GlobalNamespace::MissionNodesManager>,
             pub didSelectMissionNodeEvent: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::MissionNodeVisualController>>>,

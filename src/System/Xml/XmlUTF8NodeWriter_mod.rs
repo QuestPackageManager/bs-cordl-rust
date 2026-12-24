@@ -9,10 +9,10 @@ cordl_type! {
             pub isEscapedElementChar: __il::Gc<__il::Il2CppArray<bool>>,
             pub inAttribute: bool,
             pub encoding: __il::Gc<crate::System::Text::Encoding>,
-            pub chars: __il::Gc<__il::Il2CppArray<char>>,
+            pub chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
         }
         methods {
-            inst fn GetCharBuffer(charCount: i32) -> __il::Gc<__il::Il2CppArray<char>>;
+            inst fn GetCharBuffer(charCount: i32) -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             inst fn GetCharEntityBuffer() -> __il::Gc<__il::Il2CppArray<u8>>;
             inst fn InternalWriteBase64Text(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32);
             ctor fn New_0();
@@ -37,7 +37,7 @@ cordl_type! {
             virtual(13) fn WriteEndElement_Il2CppString_Il2CppString0(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>) = "WriteEndElement";
             virtual(44) fn WriteEndListText();
             virtual(12) fn WriteEndStartElement(isEmpty: bool);
-            virtual(25) fn WriteEscapedText_Il2CppArray_i32_i32_2(s: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) = "WriteEscapedText";
+            virtual(25) fn WriteEscapedText_Il2CppArray_i32_i32_2(s: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) = "WriteEscapedText";
             virtual(26) fn WriteEscapedText_Il2CppArray_i32_i32_3(chars: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) = "WriteEscapedText";
             virtual(23) fn WriteEscapedText_Il2CppString1(s: __il::Gc<__il::Il2CppString>) = "WriteEscapedText";
             virtual(24) fn WriteEscapedText_XmlDictionaryString0(s: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteEscapedText";
@@ -65,7 +65,7 @@ cordl_type! {
             virtual(42) fn WriteStartListText();
             inst fn WriteStartXmlnsAttribute();
             virtual(30) fn WriteText_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) = "WriteText";
-            virtual(29) fn WriteText_Il2CppArray_i32_i32_2(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) = "WriteText";
+            virtual(29) fn WriteText_Il2CppArray_i32_i32_2(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) = "WriteText";
             virtual(27) fn WriteText_Il2CppString3(value: __il::Gc<__il::Il2CppString>) = "WriteText";
             virtual(28) fn WriteText_XmlDictionaryString4(value: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteText";
             inst fn WriteText_i32_0(ch: i32) = "WriteText";

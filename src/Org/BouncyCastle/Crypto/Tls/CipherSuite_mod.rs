@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+CipherSuite")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "CipherSuite", feature = "Org+BouncyCastle+Crypto+Tls+CipherSuite")]
-    class CipherSuite: __il::Il2CppObject {
+    class CipherSuite: __il::Il2CppObject, contract = CipherSuite_Methods {
         consts {
             DRAFT_TLS_DHE_PSK_WITH_CHACHA20_POLY1305_SHA256: i32 = 52397i32;
             DRAFT_TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256: i32 = 52394i32;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+TextCore+Text+FontAsset")]
 cordl_type! {
     #[il2cpp("UnityEngine.TextCore.Text", "FontAsset", feature = "UnityEngine+TextCore+Text+FontAsset")]
-    class FontAsset: crate::UnityEngine::TextCore::Text::TextAsset {
+    class FontAsset: crate::UnityEngine::TextCore::Text::TextAsset, marker = UnityObject {
         fields {
             pub m_SourceFontFileGUID: __il::Gc<__il::Il2CppString>,
             pub m_fontAssetCreationEditorSettings: crate::UnityEngine::TextCore::Text::FontAssetCreationEditorSettings,
@@ -103,11 +103,11 @@ cordl_type! {
             inst fn GetGlyphVariantIndex(unicode: u32, variantSelectorUnicode: u32) -> u32;
             inst fn GetWeightFallbacks() -> crate::System::ValueTuple_2<__il::Gc<__il::Il2CppArray<crate::System::IntPtr>>, __il::Gc<__il::Il2CppArray<crate::System::IntPtr>>>;
             inst fn HasCharacterWithStyle_Internal(character: u32, fontStyle: crate::UnityEngine::TextCore::Text::FontStyles, fontWeight: crate::UnityEngine::TextCore::Text::TextFontWeight, searchFallbacks: bool, tryAddCharacter: bool) -> bool;
+            inst fn HasCharacter_Il2CppChar__cordl_bool__cordl_bool1(character: __il::Il2CppChar, searchFallbacks: bool, tryAddCharacter: bool) -> bool = "HasCharacter";
             inst fn HasCharacter_Internal(character: u32, fontStyle: crate::UnityEngine::TextCore::Text::FontStyles, fontWeight: crate::UnityEngine::TextCore::Text::TextFontWeight, searchFallbacks: bool, tryAddCharacter: bool) -> bool;
-            inst fn HasCharacter__cordl_char__cordl_bool__cordl_bool1(character: char, searchFallbacks: bool, tryAddCharacter: bool) -> bool = "HasCharacter";
             inst fn HasCharacter_i32_0(character: i32) -> bool = "HasCharacter";
             inst fn HasCharacter_u32__cordl_bool__cordl_bool2(character: u32, searchFallbacks: bool, tryAddCharacter: bool) -> bool = "HasCharacter";
-            inst fn HasCharacters_ByRefMut0(text: __il::Gc<__il::Il2CppString>, missingCharacters: __il::ByRefMut<__il::Gc<crate::System::Collections::Generic::List_1<char>>>) -> bool = "HasCharacters";
+            inst fn HasCharacters_ByRefMut0(text: __il::Gc<__il::Il2CppString>, missingCharacters: __il::ByRefMut<__il::Gc<crate::System::Collections::Generic::List_1<__il::Il2CppChar>>>) -> bool = "HasCharacters";
             inst fn HasCharacters_ByRefMut__cordl_bool__cordl_bool1(text: __il::Gc<__il::Il2CppString>, missingCharacters: __il::ByRefMut<__il::Gc<__il::Il2CppArray<u32>>>, searchFallbacks: bool, tryAddCharacter: bool) -> bool = "HasCharacters";
             inst fn HasCharacters_Il2CppString2(text: __il::Gc<__il::Il2CppString>) -> bool = "HasCharacters";
             inst fn HasRecursion(fontAsset: __il::Gc<crate::UnityEngine::TextCore::Text::FontAsset>) -> bool;

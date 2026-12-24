@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+Scrollbar")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Scrollbar", feature = "UnityEngine+UI+Scrollbar")]
-    class Scrollbar: crate::UnityEngine::UI::Selectable {
+    class Scrollbar: crate::UnityEngine::UI::Selectable, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IBeginDragHandler,
             crate::UnityEngine::EventSystems::IDragHandler,

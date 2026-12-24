@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Audio+AudioContainerElement")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "AudioContainerElement", feature = "UnityEngine+Audio+AudioContainerElement")]
-    class AudioContainerElement: crate::UnityEngine::Object {
+    class AudioContainerElement: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             static fn Internal_Create(_cordl_self: __il::Gc<crate::UnityEngine::Audio::AudioContainerElement>);
             ctor fn New();

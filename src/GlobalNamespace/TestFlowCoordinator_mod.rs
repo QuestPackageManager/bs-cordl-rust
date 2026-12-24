@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TestFlowCoordinator")]
 cordl_type! {
     #[il2cpp("", "TestFlowCoordinator", feature = "TestFlowCoordinator")]
-    class TestFlowCoordinator: crate::HMUI::FlowCoordinator {
+    class TestFlowCoordinator: crate::HMUI::FlowCoordinator, marker = UnityObject {
         fields {
             pub _viewController: __il::Gc<crate::HMUI::ViewController>,
             pub _leftViewController: __il::Gc<crate::HMUI::ViewController>,

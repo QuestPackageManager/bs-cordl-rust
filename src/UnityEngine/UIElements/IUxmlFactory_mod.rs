@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+IUxmlFactory")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "IUxmlFactory", feature = "UnityEngine+UIElements+IUxmlFactory")]
-    interface IUxmlFactory {
+    interface IUxmlFactory, contract = IUxmlFactory_Methods {
         implements {
             crate::UnityEngine::UIElements::IBaseUxmlFactory,
         }

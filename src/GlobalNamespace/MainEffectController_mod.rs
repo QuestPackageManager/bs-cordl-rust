@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MainEffectController")]
 cordl_type! {
     #[il2cpp("", "MainEffectController", feature = "MainEffectController")]
-    class MainEffectController: crate::UnityEngine::MonoBehaviour {
+    class MainEffectController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _mainEffectContainer: __il::Gc<crate::GlobalNamespace::MainEffectContainerSO>,
             pub _fadeValue: __il::Gc<crate::GlobalNamespace::FloatSO>,

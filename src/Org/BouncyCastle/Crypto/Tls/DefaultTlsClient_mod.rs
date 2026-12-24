@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+DefaultTlsClient")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "DefaultTlsClient", feature = "Org+BouncyCastle+Crypto+Tls+DefaultTlsClient")]
-    class DefaultTlsClient: crate::Org::BouncyCastle::Crypto::Tls::AbstractTlsClient {
+    class DefaultTlsClient: crate::Org::BouncyCastle::Crypto::Tls::AbstractTlsClient, contract = DefaultTlsClient_Methods {
         fields {
             pub mDHVerifier: __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsDHVerifier>,
         }

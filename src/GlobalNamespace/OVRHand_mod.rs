@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRHand")]
 cordl_type! {
     #[il2cpp("", "OVRHand", feature = "OVRHand")]
-    class OVRHand: crate::UnityEngine::MonoBehaviour {
+    class OVRHand: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::OVRMeshRenderer_IOVRMeshRendererDataProvider,
             crate::GlobalNamespace::OVRMesh_IOVRMeshDataProvider,

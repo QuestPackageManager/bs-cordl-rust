@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Oculus+Platform+BuildingBlocks+EntitlementCheck")]
 cordl_type! {
     #[il2cpp("Oculus.Platform.BuildingBlocks", "EntitlementCheck", feature = "Oculus+Platform+BuildingBlocks+EntitlementCheck")]
-    class EntitlementCheck: crate::UnityEngine::MonoBehaviour {
+    class EntitlementCheck: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub quitAppOnNotEntitled: bool,
             pub UserFailedEntitlementCheck: __il::Gc<crate::System::Action>,

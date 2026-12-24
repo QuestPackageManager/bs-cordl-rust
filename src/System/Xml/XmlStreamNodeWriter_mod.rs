@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+XmlStreamNodeWriter")]
 cordl_type! {
     #[il2cpp("System.Xml", "XmlStreamNodeWriter", feature = "System+Xml+XmlStreamNodeWriter")]
-    class XmlStreamNodeWriter: crate::System::Xml::XmlNodeWriter {
+    class XmlStreamNodeWriter: crate::System::Xml::XmlNodeWriter, contract = XmlStreamNodeWriter_Methods {
         fields {
             pub stream: __il::Gc<crate::System::IO::Stream>,
             pub buffer: __il::Gc<__il::Il2CppArray<u8>>,
@@ -25,10 +25,10 @@ cordl_type! {
             inst fn UnsafeWriteBytes(bytes: __il::Gc<__il::Il2CppObject>, byteCount: i32);
             inst fn UnsafeWriteUTF8Chars(chars: __il::Gc<__il::Il2CppObject>, charCount: i32);
             inst fn UnsafeWriteUnicodeChars(chars: __il::Gc<__il::Il2CppObject>, charCount: i32);
-            inst fn WriteByte__cordl_char1(ch: char) = "WriteByte";
+            inst fn WriteByte_Il2CppChar1(ch: __il::Il2CppChar) = "WriteByte";
             inst fn WriteByte_u8_0(b: u8) = "WriteByte";
             inst fn WriteBytes_Il2CppArray_i32_i32_2(byteBuffer: __il::Gc<__il::Il2CppArray<u8>>, byteOffset: i32, byteCount: i32) = "WriteBytes";
-            inst fn WriteBytes__cordl_char__cordl_char1(ch1: char, ch2: char) = "WriteBytes";
+            inst fn WriteBytes_Il2CppChar_Il2CppChar1(ch1: __il::Il2CppChar, ch2: __il::Il2CppChar) = "WriteBytes";
             inst fn WriteBytes_u8_u8_0(b1: u8, b2: u8) = "WriteBytes";
             inst fn WriteUTF8Char(ch: i32);
             inst fn WriteUTF8Chars_Il2CppArray_i32_i32_0(chars: __il::Gc<__il::Il2CppArray<u8>>, charOffset: i32, charCount: i32) = "WriteUTF8Chars";

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DevicelessVRHelper")]
 cordl_type! {
     #[il2cpp("", "DevicelessVRHelper", feature = "DevicelessVRHelper")]
-    class DevicelessVRHelper: crate::UnityEngine::MonoBehaviour {
+    class DevicelessVRHelper: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IVRPlatformHelper,
             crate::GlobalNamespace::IVerboseLogger,

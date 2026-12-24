@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Modes+Gcm+GcmUtilities")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Modes.Gcm", "GcmUtilities", feature = "Org+BouncyCastle+Crypto+Modes+Gcm+GcmUtilities")]
-    class GcmUtilities: __il::Il2CppObject {
+    class GcmUtilities: __il::Il2CppObject, contract = GcmUtilities_Methods {
         consts {
             E1: u32 = 3774873600u32;
             E1L: u64 = 16212958658533785600u64;

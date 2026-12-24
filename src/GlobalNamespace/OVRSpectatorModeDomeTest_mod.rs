@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSpectatorModeDomeTest")]
 cordl_type! {
     #[il2cpp("", "OVRSpectatorModeDomeTest", feature = "OVRSpectatorModeDomeTest")]
-    class OVRSpectatorModeDomeTest: crate::UnityEngine::MonoBehaviour {
+    class OVRSpectatorModeDomeTest: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub inited: bool,
             pub defaultExternalCamera: __il::Gc<crate::UnityEngine::Camera>,

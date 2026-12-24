@@ -47,22 +47,22 @@ cordl_type! {
 #[cfg(feature = "cordl_class_PerformanceReport+Metrics")]
 cordl_type! {
     #[il2cpp("", "PerformanceReport/Metrics", feature = "PerformanceReport+Metrics")]
-    class PerformanceReport_Metrics: __il::Il2CppObject {
+    class PerformanceReport_Metrics: __il::Il2CppObject, contract = PerformanceReport_Metrics_Methods {
         fields {
             pub Name: __il::Gc<__il::Il2CppString>,
         }
         methods {
-            virtual(4) fn GetValue(index: i32) -> __il::Gc<__il::Il2CppString>;
+            abstract(4) fn GetValue(index: i32) -> __il::Gc<__il::Il2CppString>;
             ctor fn New();
             inst fn _ctor() = ".ctor";
-            virtual(5) fn get_Count() -> i32;
+            abstract(5) fn get_Count() -> i32;
         }
     }
 }
 #[cfg(feature = "cordl_class_PerformanceReport+Metrics_1")]
 cordl_type! {
     #[il2cpp("", "PerformanceReport/Metrics`1", feature = "PerformanceReport+Metrics_1")]
-    class PerformanceReport_Metrics_1<T>: crate::GlobalNamespace::PerformanceReport_Metrics {
+    class PerformanceReport_Metrics_1<T>: crate::GlobalNamespace::PerformanceReport_Metrics, contract = PerformanceReport_Metrics_1_Methods {
         fields {
             pub Values: __il::Gc<__il::Il2CppArray<T>>,
         }

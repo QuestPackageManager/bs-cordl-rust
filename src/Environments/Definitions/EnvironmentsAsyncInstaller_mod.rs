@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Environments+Definitions+EnvironmentsAsyncInstaller")]
 cordl_type! {
     #[il2cpp("Environments.Definitions", "EnvironmentsAsyncInstaller", feature = "Environments+Definitions+EnvironmentsAsyncInstaller")]
-    class EnvironmentsAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::GlobalNamespace::EnvironmentInfoSO>> {
+    class EnvironmentsAsyncInstaller: crate::BGLib::AppFlow::Initialization::AddressablesAsyncInstaller_1<__il::Gc<crate::GlobalNamespace::EnvironmentInfoSO>>, marker = UnityObject {
         fields {
             pub _environmentInfos: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::EnvironmentInfoSO>>>,
         }

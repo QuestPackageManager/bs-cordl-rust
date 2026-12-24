@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlatformLeaderboardsModel")]
 cordl_type! {
     #[il2cpp("", "PlatformLeaderboardsModel", feature = "PlatformLeaderboardsModel")]
-    class PlatformLeaderboardsModel: crate::UnityEngine::MonoBehaviour {
+    class PlatformLeaderboardsModel: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _gameplayModifiersModel: __il::Gc<crate::GlobalNamespace::GameplayModifiersModelSO>,
             pub _leaderboardScoreUploader: __il::Gc<crate::GlobalNamespace::LeaderboardScoreUploader>,

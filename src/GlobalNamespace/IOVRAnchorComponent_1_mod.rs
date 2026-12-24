@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IOVRAnchorComponent_1")]
 cordl_type! {
     #[il2cpp("", "IOVRAnchorComponent`1", feature = "IOVRAnchorComponent_1")]
-    interface IOVRAnchorComponent_1<T> {
+    interface IOVRAnchorComponent_1<T>, contract = IOVRAnchorComponent_1_Methods {
         methods {
             virtual(5) fn FromAnchor(anchor: crate::GlobalNamespace::OVRAnchor) -> T;
             virtual(2) fn SetEnabledAsync(enable: bool, timeout: f64) -> crate::GlobalNamespace::OVRTask_1<bool>;

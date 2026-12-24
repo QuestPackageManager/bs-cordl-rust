@@ -13,7 +13,7 @@ cordl_type! {
             Type: i32 = 1413830740i32;
         }
         methods {
-            static fn Create__cordl_char0(deviceId: i32, character: char, _cordl_time: f64) -> crate::UnityEngine::InputSystem::LowLevel::TextEvent = "Create";
+            static fn Create_Il2CppChar0(deviceId: i32, character: __il::Il2CppChar, _cordl_time: f64) -> crate::UnityEngine::InputSystem::LowLevel::TextEvent = "Create";
             static fn Create_i32_1(deviceId: i32, character: i32, _cordl_time: f64) -> crate::UnityEngine::InputSystem::LowLevel::TextEvent = "Create";
             static fn From(eventPtr: crate::UnityEngine::InputSystem::LowLevel::InputEventPtr) -> __il::Gc<__il::Il2CppObject>;
             inst fn get_typeStatic() -> crate::UnityEngine::InputSystem::Utilities::FourCC;

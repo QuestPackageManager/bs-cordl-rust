@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionLevelAnalytics")]
 cordl_type! {
     #[il2cpp("", "MissionLevelAnalytics", feature = "MissionLevelAnalytics")]
-    class MissionLevelAnalytics: crate::UnityEngine::MonoBehaviour {
+    class MissionLevelAnalytics: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _missionLevelScenesTransitionSetupData: __il::Gc<crate::GlobalNamespace::MissionLevelScenesTransitionSetupData>,
             pub _analyticsModel: __il::Gc<crate::GlobalNamespace::IAnalyticsModel>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+IEndDragHandler")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "IEndDragHandler", feature = "UnityEngine+EventSystems+IEndDragHandler")]
-    interface IEndDragHandler {
+    interface IEndDragHandler, contract = IEndDragHandler_Methods {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
         }

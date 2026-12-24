@@ -19,7 +19,7 @@ cordl_type! {
             inst fn _ctor__cordl_bool2(v: bool) = ".ctor";
             inst fn _ctor__cordl_bool__cordl_bool__cordl_bool__cordl_bool__cordl_bool__cordl_bool1(m00: bool, m01: bool, m02: bool, m10: bool, m11: bool, m12: bool) = ".ctor";
             inst fn _ctor_bool2_bool2_bool2_0(c0: crate::Unity::Mathematics::bool2, c1: crate::Unity::Mathematics::bool2, c2: crate::Unity::Mathematics::bool2) = ".ctor";
-            inst fn get_Item(index: i32) -> __il::ByRefMut<crate::Unity::Mathematics::bool2>;
+            inst fn get_Item(index: i32) -> crate::Unity::Mathematics::bool2 as __il::ByRefMut<crate::Unity::Mathematics::bool2>;
             static fn op_BitwiseAnd__cordl_bool_bool2x3_2(lhs: bool, rhs: crate::Unity::Mathematics::bool2x3) -> crate::Unity::Mathematics::bool2x3 = "op_BitwiseAnd";
             static fn op_BitwiseAnd_bool2x3__cordl_bool1(lhs: crate::Unity::Mathematics::bool2x3, rhs: bool) -> crate::Unity::Mathematics::bool2x3 = "op_BitwiseAnd";
             static fn op_BitwiseAnd_bool2x3_bool2x3_0(lhs: crate::Unity::Mathematics::bool2x3, rhs: crate::Unity::Mathematics::bool2x3) -> crate::Unity::Mathematics::bool2x3 = "op_BitwiseAnd";

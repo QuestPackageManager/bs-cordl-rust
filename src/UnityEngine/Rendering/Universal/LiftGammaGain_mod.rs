@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+LiftGammaGain")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "LiftGammaGain", feature = "UnityEngine+Rendering+Universal+LiftGammaGain")]
-    class LiftGammaGain: crate::UnityEngine::Rendering::VolumeComponent {
+    class LiftGammaGain: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

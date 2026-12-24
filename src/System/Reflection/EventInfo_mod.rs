@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Reflection+EventInfo")]
 cordl_type! {
     #[il2cpp("System.Reflection", "EventInfo", feature = "System+Reflection+EventInfo")]
-    class EventInfo: crate::System::Reflection::MemberInfo {
+    class EventInfo: crate::System::Reflection::MemberInfo, contract = EventInfo_Methods {
         fields {
             pub cached_add_event: __il::Gc<crate::System::Reflection::EventInfo_AddEventAdapter>,
         }
@@ -13,12 +13,12 @@ cordl_type! {
         methods {
             virtual(0) fn Equals(obj: __il::Gc<__il::Il2CppObject>) -> bool;
             inst fn GetAddMethod_0() -> __il::Gc<crate::System::Reflection::MethodInfo> = "GetAddMethod";
-            virtual(18) fn GetAddMethod__cordl_bool1(nonPublic: bool) -> __il::Gc<crate::System::Reflection::MethodInfo> = "GetAddMethod";
+            abstract(18) fn GetAddMethod__cordl_bool1(nonPublic: bool) -> __il::Gc<crate::System::Reflection::MethodInfo> = "GetAddMethod";
             static fn GetEventFromHandle(handle: crate::Mono::RuntimeEventHandle, reflectedType: crate::System::RuntimeTypeHandle) -> __il::Gc<crate::System::Reflection::EventInfo>;
             virtual(2) fn GetHashCode() -> i32;
-            virtual(20) fn GetRaiseMethod(nonPublic: bool) -> __il::Gc<crate::System::Reflection::MethodInfo>;
+            abstract(20) fn GetRaiseMethod(nonPublic: bool) -> __il::Gc<crate::System::Reflection::MethodInfo>;
             inst fn GetRemoveMethod_0() -> __il::Gc<crate::System::Reflection::MethodInfo> = "GetRemoveMethod";
-            virtual(19) fn GetRemoveMethod__cordl_bool1(nonPublic: bool) -> __il::Gc<crate::System::Reflection::MethodInfo> = "GetRemoveMethod";
+            abstract(19) fn GetRemoveMethod__cordl_bool1(nonPublic: bool) -> __il::Gc<crate::System::Reflection::MethodInfo> = "GetRemoveMethod";
             ctor fn New();
             inst fn _ctor() = ".ctor";
             virtual(21) fn get_EventHandlerType() -> __il::Gc<crate::System::Type>;

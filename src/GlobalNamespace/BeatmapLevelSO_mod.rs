@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapLevelSO")]
 cordl_type! {
     #[il2cpp("", "BeatmapLevelSO", feature = "BeatmapLevelSO")]
-    class BeatmapLevelSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class BeatmapLevelSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IAssetSongPreviewAudioClipProvider,
         }

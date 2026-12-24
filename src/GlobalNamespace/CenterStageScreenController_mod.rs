@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CenterStageScreenController")]
 cordl_type! {
     #[il2cpp("", "CenterStageScreenController", feature = "CenterStageScreenController")]
-    class CenterStageScreenController: crate::UnityEngine::MonoBehaviour {
+    class CenterStageScreenController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _defaultMenuLightsPreset: __il::Gc<crate::GlobalNamespace::MenuLightsPresetSO>,
             pub _lobbyLightsPreset: __il::Gc<crate::GlobalNamespace::MenuLightsPresetSO>,

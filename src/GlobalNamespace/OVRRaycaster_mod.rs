@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRRaycaster")]
 cordl_type! {
     #[il2cpp("", "OVRRaycaster", feature = "OVRRaycaster")]
-    class OVRRaycaster: crate::UnityEngine::UI::GraphicRaycaster {
+    class OVRRaycaster: crate::UnityEngine::UI::GraphicRaycaster, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerEnterHandler,

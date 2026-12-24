@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Mirror")]
 cordl_type! {
     #[il2cpp("", "Mirror", feature = "Mirror")]
-    class Mirror: crate::UnityEngine::MonoBehaviour {
+    class Mirror: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _mirrorRenderer: __il::Gc<crate::GlobalNamespace::MirrorRendererSO>,
             pub _renderer: __il::Gc<crate::UnityEngine::MeshRenderer>,

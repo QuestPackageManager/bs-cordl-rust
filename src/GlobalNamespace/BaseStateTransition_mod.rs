@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BaseStateTransition")]
 cordl_type! {
     #[il2cpp("", "BaseStateTransition", feature = "BaseStateTransition")]
-    class BaseStateTransition: crate::UnityEngine::MonoBehaviour {
+    class BaseStateTransition: crate::UnityEngine::MonoBehaviour, contract = BaseStateTransition_Methods, marker = UnityObject {
         fields {
             pub _selectableStateController: __il::Gc<crate::GlobalNamespace::SelectableStateController>,
             pub _viewState: crate::GlobalNamespace::SelectableStateController_ViewState,
@@ -28,7 +28,7 @@ cordl_type! {
             virtual(11) fn TransitionToSelectedAndHighlightedState(transitionTiming: __il::Gc<crate::GlobalNamespace::TransitionTimingSO>);
             virtual(10) fn TransitionToSelectedState(transitionTiming: __il::Gc<crate::GlobalNamespace::TransitionTimingSO>);
             inst fn _ctor() = ".ctor";
-            virtual(4) fn get_transition() -> __il::Gc<crate::GlobalNamespace::BaseTransitionSO>;
+            abstract(4) fn get_transition() -> __il::Gc<crate::GlobalNamespace::BaseTransitionSO>;
             inst fn get_tweeningManager() -> __il::Gc<crate::Tweening::TimeTweeningManager>;
         }
     }

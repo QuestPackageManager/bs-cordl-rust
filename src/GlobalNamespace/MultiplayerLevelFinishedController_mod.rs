@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLevelFinishedController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLevelFinishedController", feature = "MultiplayerLevelFinishedController")]
-    class MultiplayerLevelFinishedController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLevelFinishedController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _levelEndActionsPublisher: __il::Gc<crate::GlobalNamespace::IMultiplayerLevelEndActionsPublisher>,
             pub _rpcManager: __il::Gc<crate::GlobalNamespace::IGameplayRpcManager>,

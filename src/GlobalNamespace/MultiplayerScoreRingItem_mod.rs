@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerScoreRingItem")]
 cordl_type! {
     #[il2cpp("", "MultiplayerScoreRingItem", feature = "MultiplayerScoreRingItem")]
-    class MultiplayerScoreRingItem: crate::GlobalNamespace::MultiplayerScoreItem {
+    class MultiplayerScoreRingItem: crate::GlobalNamespace::MultiplayerScoreItem, marker = UnityObject {
         types {
             #[cfg(feature = "MultiplayerScoreRingItem+Pool")]
             pub Pool = crate::GlobalNamespace::MultiplayerScoreRingItem_Pool;

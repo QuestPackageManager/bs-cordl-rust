@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+Utility+VFXTriggerEventBinder")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXTriggerEventBinder", feature = "UnityEngine+VFX+Utility+VFXTriggerEventBinder")]
-    class VFXTriggerEventBinder: crate::UnityEngine::VFX::Utility::VFXEventBinderBase {
+    class VFXTriggerEventBinder: crate::UnityEngine::VFX::Utility::VFXEventBinderBase, marker = UnityObject {
         fields {
             pub colliders: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::UnityEngine::Collider>>>,
             pub activation: crate::UnityEngine::VFX::Utility::VFXTriggerEventBinder_Activation,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FloatTextureProcessor3DMaterialSwitchEffectTarget")]
 cordl_type! {
     #[il2cpp("", "FloatTextureProcessor3DMaterialSwitchEffectTarget", feature = "FloatTextureProcessor3DMaterialSwitchEffectTarget")]
-    class FloatTextureProcessor3DMaterialSwitchEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget {
+    class FloatTextureProcessor3DMaterialSwitchEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget, marker = UnityObject {
         fields {
             pub _materialArray: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Material>>>,
             pub _valueBounds: crate::UnityEngine::Vector2,

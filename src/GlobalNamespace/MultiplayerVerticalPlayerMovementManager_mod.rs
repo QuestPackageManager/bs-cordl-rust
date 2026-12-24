@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerVerticalPlayerMovementManager")]
 cordl_type! {
     #[il2cpp("", "MultiplayerVerticalPlayerMovementManager", feature = "MultiplayerVerticalPlayerMovementManager")]
-    class MultiplayerVerticalPlayerMovementManager: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerVerticalPlayerMovementManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _movementRange: f32,
             pub _duelMovementRange: f32,

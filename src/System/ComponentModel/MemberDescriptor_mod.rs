@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+ComponentModel+MemberDescriptor")]
 cordl_type! {
     #[il2cpp("System.ComponentModel", "MemberDescriptor", feature = "System+ComponentModel+MemberDescriptor")]
-    class MemberDescriptor: __il::Il2CppObject {
+    class MemberDescriptor: __il::Il2CppObject, contract = MemberDescriptor_Methods {
         fields {
             pub name: __il::Gc<__il::Il2CppString>,
             pub displayName: __il::Gc<__il::Il2CppString>,

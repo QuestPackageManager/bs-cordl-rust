@@ -8,7 +8,7 @@ cordl_type! {
             pub _bytes: crate::System::Span_1<u8>,
         }
         methods {
-            inst fn ConvertAndTerminateString(value: crate::System::ReadOnlySpan_1<char>) -> crate::System::Span_1<u8>;
+            inst fn ConvertAndTerminateString(value: crate::System::ReadOnlySpan_1<__il::Il2CppChar>) -> crate::System::Span_1<u8>;
             inst fn Dispose();
             inst fn _ctor(initialBuffer: crate::System::Span_1<u8>) = ".ctor";
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+AbstractTlsContext")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "AbstractTlsContext", feature = "Org+BouncyCastle+Crypto+Tls+AbstractTlsContext")]
-    class AbstractTlsContext: __il::Il2CppObject {
+    class AbstractTlsContext: __il::Il2CppObject, contract = AbstractTlsContext_Methods {
         implements {
             crate::Org::BouncyCastle::Crypto::Tls::TlsContext,
         }
@@ -24,7 +24,7 @@ cordl_type! {
             virtual(21) fn SetServerVersion(serverVersion: __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::ProtocolVersion>);
             inst fn _ctor(secureRandom: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>, securityParameters: __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::SecurityParameters>) = ".ctor";
             virtual(18) fn get_ClientVersion() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::ProtocolVersion>;
-            virtual(17) fn get_IsServer() -> bool;
+            abstract(17) fn get_IsServer() -> bool;
             virtual(14) fn get_NonceRandomGenerator() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Prng::IRandomGenerator>;
             virtual(22) fn get_ResumableSession() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsSession>;
             virtual(15) fn get_SecureRandom() -> __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>;

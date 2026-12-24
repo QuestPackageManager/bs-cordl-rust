@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+TextCore+Text+TextSettings")]
 cordl_type! {
     #[il2cpp("UnityEngine.TextCore.Text", "TextSettings", feature = "UnityEngine+TextCore+Text+TextSettings")]
-    class TextSettings: crate::UnityEngine::ScriptableObject {
+    class TextSettings: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub m_Version: __il::Gc<__il::Il2CppString>,
             pub m_DefaultFontAsset: __il::Gc<crate::UnityEngine::TextCore::Text::FontAsset>,

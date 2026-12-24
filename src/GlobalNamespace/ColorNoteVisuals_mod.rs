@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ColorNoteVisuals")]
 cordl_type! {
     #[il2cpp("", "ColorNoteVisuals", feature = "ColorNoteVisuals")]
-    class ColorNoteVisuals: crate::UnityEngine::MonoBehaviour {
+    class ColorNoteVisuals: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::INoteControllerDidInitEvent,
             crate::GlobalNamespace::INoteControllerNoteDidPassJumpThreeQuartersEvent,

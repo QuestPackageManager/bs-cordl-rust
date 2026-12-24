@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+SegmentedControl")]
 cordl_type! {
     #[il2cpp("HMUI", "SegmentedControl", feature = "HMUI+SegmentedControl")]
-    class SegmentedControl: crate::UnityEngine::MonoBehaviour {
+    class SegmentedControl: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _separatorPrefab: __il::Gc<crate::UnityEngine::Transform>,
             pub _container: __il::Gc<crate::Zenject::DiContainer>,
@@ -45,7 +45,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_HMUI+SegmentedControl+IDataSource")]
 cordl_type! {
     #[il2cpp("HMUI", "SegmentedControl/IDataSource", feature = "HMUI+SegmentedControl+IDataSource")]
-    interface SegmentedControl_IDataSource {
+    interface SegmentedControl_IDataSource, contract = SegmentedControl_IDataSource_Methods {
         methods {
             virtual(1) fn CellForCellNumber(cellNumber: i32) -> __il::Gc<crate::HMUI::SegmentedControlCell>;
             virtual(0) fn NumberOfCells() -> i32;

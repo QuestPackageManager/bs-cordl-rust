@@ -355,7 +355,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRInput+OVRControllerBase")]
 cordl_type! {
     #[il2cpp("", "OVRInput/OVRControllerBase", feature = "OVRInput+OVRControllerBase")]
-    class OVRInput_OVRControllerBase: __il::Il2CppObject {
+    class OVRInput_OVRControllerBase: __il::Il2CppObject, contract = OVRInput_OVRControllerBase_Methods {
         fields {
             pub controllerType: crate::GlobalNamespace::OVRInput_Controller,
             pub buttonMap: __il::Gc<crate::GlobalNamespace::OVRInput_OVRControllerBase_VirtualButtonMap>,
@@ -381,11 +381,11 @@ cordl_type! {
             pub VirtualTouchMap = crate::GlobalNamespace::OVRInput_OVRControllerBase_VirtualTouchMap;
         }
         methods {
-            virtual(14) fn ConfigureAxis1DMap();
-            virtual(15) fn ConfigureAxis2DMap();
-            virtual(11) fn ConfigureButtonMap();
-            virtual(13) fn ConfigureNearTouchMap();
-            virtual(12) fn ConfigureTouchMap();
+            abstract(14) fn ConfigureAxis1DMap();
+            abstract(15) fn ConfigureAxis2DMap();
+            abstract(11) fn ConfigureButtonMap();
+            abstract(13) fn ConfigureNearTouchMap();
+            abstract(12) fn ConfigureTouchMap();
             virtual(10) fn GetBatteryPercentRemaining() -> u8;
             virtual(9) fn GetControllerSampleRateHz() -> f32;
             inst fn GetOpenVRControllerState(controllerType: crate::GlobalNamespace::OVRInput_Controller) -> crate::GlobalNamespace::OVRPlugin_ControllerState6;

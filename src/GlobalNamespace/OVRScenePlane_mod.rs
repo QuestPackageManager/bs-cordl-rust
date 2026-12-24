@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRScenePlane")]
 cordl_type! {
     #[il2cpp("", "OVRScenePlane", feature = "OVRScenePlane")]
-    class OVRScenePlane: crate::UnityEngine::MonoBehaviour {
+    class OVRScenePlane: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IOVRSceneComponent,
         }

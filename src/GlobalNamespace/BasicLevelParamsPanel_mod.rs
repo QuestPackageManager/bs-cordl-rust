@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BasicLevelParamsPanel")]
 cordl_type! {
     #[il2cpp("", "BasicLevelParamsPanel", feature = "BasicLevelParamsPanel")]
-    class BasicLevelParamsPanel: crate::UnityEngine::MonoBehaviour {
+    class BasicLevelParamsPanel: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _durationText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _bpmText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

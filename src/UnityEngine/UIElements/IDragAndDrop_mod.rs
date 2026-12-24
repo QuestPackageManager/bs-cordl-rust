@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+IDragAndDrop")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "IDragAndDrop", feature = "UnityEngine+UIElements+IDragAndDrop")]
-    interface IDragAndDrop {
+    interface IDragAndDrop, contract = IDragAndDrop_Methods {
         methods {
             virtual(2) fn AcceptDrag();
             virtual(3) fn DragCleanup();

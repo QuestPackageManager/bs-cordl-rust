@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+Shadow")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Shadow", feature = "UnityEngine+UI+Shadow")]
-    class Shadow: crate::UnityEngine::UI::BaseMeshEffect {
+    class Shadow: crate::UnityEngine::UI::BaseMeshEffect, marker = UnityObject {
         fields {
             pub m_EffectColor: crate::UnityEngine::Color,
             pub m_EffectDistance: crate::UnityEngine::Vector2,

@@ -13,7 +13,7 @@ cordl_type! {
             pub _ctrlKey_k__BackingField: __il::Gc<crate::UnityEngine::InputSystem::Controls::ButtonControl>,
             pub _altKey_k__BackingField: __il::Gc<crate::UnityEngine::InputSystem::Controls::ButtonControl>,
             pub _imeSelected_k__BackingField: __il::Gc<crate::UnityEngine::InputSystem::Controls::ButtonControl>,
-            pub m_TextInputListeners: crate::UnityEngine::InputSystem::Utilities::InlinedArray_1<__il::Gc<crate::System::Action_1<char>>>,
+            pub m_TextInputListeners: crate::UnityEngine::InputSystem::Utilities::InlinedArray_1<__il::Gc<crate::System::Action_1<__il::Il2CppChar>>>,
             pub m_KeyboardLayoutName: __il::Gc<__il::Il2CppString>,
             pub m_Keys: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::InputSystem::Controls::KeyControl>>>,
             pub m_ImeCompositionListeners: crate::UnityEngine::InputSystem::Utilities::InlinedArray_1<__il::Gc<crate::System::Action_1<crate::UnityEngine::InputSystem::LowLevel::IMECompositionString>>>,
@@ -29,14 +29,14 @@ cordl_type! {
             ctor fn New();
             inst fn OnIMECompositionChanged(compositionString: crate::UnityEngine::InputSystem::LowLevel::IMECompositionString);
             virtual(19) fn OnRemoved();
-            inst fn OnTextInput(character: char);
+            inst fn OnTextInput(character: __il::Il2CppChar);
             virtual(14) fn RefreshConfiguration();
             inst fn SetIMECursorPosition(position: crate::UnityEngine::Vector2);
             inst fn SetIMEEnabled(enabled: bool);
             inst fn UnityEngine_InputSystem_LowLevel_IEventPreProcessor_PreProcessEvent(currentEventPtr: crate::UnityEngine::InputSystem::LowLevel::InputEventPtr) -> bool = "UnityEngine.InputSystem.LowLevel.IEventPreProcessor.PreProcessEvent";
             inst fn _ctor() = ".ctor";
             inst fn add_onIMECompositionChange(value: __il::Gc<crate::System::Action_1<crate::UnityEngine::InputSystem::LowLevel::IMECompositionString>>);
-            inst fn add_onTextInput(value: __il::Gc<crate::System::Action_1<char>>);
+            inst fn add_onTextInput(value: __il::Gc<crate::System::Action_1<__il::Il2CppChar>>);
             inst fn get_Item(key: crate::UnityEngine::InputSystem::Key) -> __il::Gc<crate::UnityEngine::InputSystem::Controls::KeyControl>;
             inst fn get_aKey() -> __il::Gc<crate::UnityEngine::InputSystem::Controls::KeyControl>;
             inst fn get_allKeys() -> crate::UnityEngine::InputSystem::Utilities::ReadOnlyArray_1<__il::Gc<crate::UnityEngine::InputSystem::Controls::KeyControl>>;
@@ -179,7 +179,7 @@ cordl_type! {
             inst fn get_yKey() -> __il::Gc<crate::UnityEngine::InputSystem::Controls::KeyControl>;
             inst fn get_zKey() -> __il::Gc<crate::UnityEngine::InputSystem::Controls::KeyControl>;
             inst fn remove_onIMECompositionChange(value: __il::Gc<crate::System::Action_1<crate::UnityEngine::InputSystem::LowLevel::IMECompositionString>>);
-            inst fn remove_onTextInput(value: __il::Gc<crate::System::Action_1<char>>);
+            inst fn remove_onTextInput(value: __il::Gc<crate::System::Action_1<__il::Il2CppChar>>);
             inst fn set_altKey(value: __il::Gc<crate::UnityEngine::InputSystem::Controls::ButtonControl>);
             inst fn set_anyKey(value: __il::Gc<crate::UnityEngine::InputSystem::Controls::AnyKeyControl>);
             inst fn set_ctrlKey(value: __il::Gc<crate::UnityEngine::InputSystem::Controls::ButtonControl>);

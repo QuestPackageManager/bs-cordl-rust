@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Mono+Security+Cryptography+SymmetricTransform")]
 cordl_type! {
     #[il2cpp("Mono.Security.Cryptography", "SymmetricTransform", feature = "Mono+Security+Cryptography+SymmetricTransform")]
-    class SymmetricTransform: __il::Il2CppObject {
+    class SymmetricTransform: __il::Il2CppObject, contract = SymmetricTransform_Methods {
         implements {
             crate::System::IDisposable,
             crate::System::Security::Cryptography::ICryptoTransform,
@@ -27,7 +27,7 @@ cordl_type! {
             virtual(19) fn CTS(input: __il::Gc<__il::Il2CppArray<u8>>, output: __il::Gc<__il::Il2CppArray<u8>>);
             inst fn CheckInput(inputBuffer: __il::Gc<__il::Il2CppArray<u8>>, inputOffset: i32, inputCount: i32);
             virtual(10) fn Dispose(disposing: bool);
-            virtual(15) fn ECB(input: __il::Gc<__il::Il2CppArray<u8>>, output: __il::Gc<__il::Il2CppArray<u8>>);
+            abstract(15) fn ECB(input: __il::Gc<__il::Il2CppArray<u8>>, output: __il::Gc<__il::Il2CppArray<u8>>);
             virtual(22) fn FinalDecrypt(inputBuffer: __il::Gc<__il::Il2CppArray<u8>>, inputOffset: i32, inputCount: i32) -> __il::Gc<__il::Il2CppArray<u8>>;
             virtual(21) fn FinalEncrypt(inputBuffer: __il::Gc<__il::Il2CppArray<u8>>, inputOffset: i32, inputCount: i32) -> __il::Gc<__il::Il2CppArray<u8>>;
             virtual(1) fn Finalize();

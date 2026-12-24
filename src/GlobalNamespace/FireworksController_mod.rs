@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FireworksController")]
 cordl_type! {
     #[il2cpp("", "FireworksController", feature = "FireworksController")]
-    class FireworksController: crate::UnityEngine::MonoBehaviour {
+    class FireworksController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _spawnSize: crate::UnityEngine::Vector3,
             pub _minSpawnInterval: f32,

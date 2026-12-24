@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+ActivationTrack")]
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "ActivationTrack", feature = "UnityEngine+Timeline+ActivationTrack")]
-    class ActivationTrack: crate::UnityEngine::Timeline::TrackAsset {
+    class ActivationTrack: crate::UnityEngine::Timeline::TrackAsset, marker = UnityObject {
         fields {
             pub m_PostPlaybackState: crate::UnityEngine::Timeline::ActivationTrack_PostPlaybackState,
             pub m_ActivationMixer: __il::Gc<crate::UnityEngine::Timeline::ActivationMixerPlayable>,

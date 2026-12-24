@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSceneSampleController")]
 cordl_type! {
     #[il2cpp("", "OVRSceneSampleController", feature = "OVRSceneSampleController")]
-    class OVRSceneSampleController: crate::UnityEngine::MonoBehaviour {
+    class OVRSceneSampleController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub quitKey: crate::UnityEngine::KeyCode,
             pub fadeInTexture: __il::Gc<crate::UnityEngine::Texture>,

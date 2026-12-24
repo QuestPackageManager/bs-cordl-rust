@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteDebrisSpawner")]
 cordl_type! {
     #[il2cpp("", "NoteDebrisSpawner", feature = "NoteDebrisSpawner")]
-    class NoteDebrisSpawner: crate::UnityEngine::MonoBehaviour {
+    class NoteDebrisSpawner: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::INoteDebrisDidFinishEvent,
         }

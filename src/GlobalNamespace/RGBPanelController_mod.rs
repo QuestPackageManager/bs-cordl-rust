@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RGBPanelController")]
 cordl_type! {
     #[il2cpp("", "RGBPanelController", feature = "RGBPanelController")]
-    class RGBPanelController: crate::UnityEngine::MonoBehaviour {
+    class RGBPanelController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _redSlider: __il::Gc<crate::HMUI::ColorGradientSlider>,
             pub _greenSlider: __il::Gc<crate::HMUI::ColorGradientSlider>,

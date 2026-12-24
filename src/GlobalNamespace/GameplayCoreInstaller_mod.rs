@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameplayCoreInstaller")]
 cordl_type! {
     #[il2cpp("", "GameplayCoreInstaller", feature = "GameplayCoreInstaller")]
-    class GameplayCoreInstaller: crate::Zenject::MonoInstaller {
+    class GameplayCoreInstaller: crate::Zenject::MonoInstaller, marker = UnityObject {
         fields {
             pub _beatLineManagerPrefab: __il::Gc<crate::GlobalNamespace::BeatLineManager>,
             pub _songTimeTweeningManager: __il::Gc<crate::Tweening::SongTimeTweeningManager>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+IPanelRenderer")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "IPanelRenderer", feature = "UnityEngine+UIElements+IPanelRenderer")]
-    interface IPanelRenderer {
+    interface IPanelRenderer, contract = IPanelRenderer_Methods {
         methods {
             virtual(6) fn Render();
             virtual(5) fn Reset();

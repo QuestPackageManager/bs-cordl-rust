@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BaseNoteVisuals")]
 cordl_type! {
     #[il2cpp("", "BaseNoteVisuals", feature = "BaseNoteVisuals")]
-    class BaseNoteVisuals: crate::UnityEngine::MonoBehaviour {
+    class BaseNoteVisuals: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::INoteControllerDidInitEvent,
             crate::GlobalNamespace::INoteControllerNoteDidStartDissolvingEvent,

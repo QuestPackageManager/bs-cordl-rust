@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerMockSettings")]
 cordl_type! {
     #[il2cpp("", "MultiplayerMockSettings", feature = "MultiplayerMockSettings")]
-    class MultiplayerMockSettings: crate::UnityEngine::ScriptableObject {
+    class MultiplayerMockSettings: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub _localPlayer: __il::Gc<crate::GlobalNamespace::MockPlayerSettings>,
             pub _otherPlayers: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::MockPlayerSettings>>>,

@@ -2,14 +2,14 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Newtonsoft+Json+JsonReader")]
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "JsonReader", feature = "Newtonsoft+Json+JsonReader")]
-    class JsonReader: __il::Il2CppObject {
+    class JsonReader: __il::Il2CppObject, contract = JsonReader_Methods {
         implements {
             crate::System::IDisposable,
         }
         fields {
             pub _tokenType: crate::Newtonsoft::Json::JsonToken,
             pub _value: __il::Gc<__il::Il2CppObject>,
-            pub _quoteChar: u16,
+            pub _quoteChar: __il::Il2CppChar,
             pub _currentState: crate::Newtonsoft::Json::JsonReader_State,
             pub _currentPosition: crate::Newtonsoft::Json::JsonPosition,
             pub _culture: __il::Gc<crate::System::Globalization::CultureInfo>,
@@ -41,7 +41,7 @@ cordl_type! {
             inst fn Peek() -> crate::Newtonsoft::Json::JsonContainerType;
             inst fn Pop() -> crate::Newtonsoft::Json::JsonContainerType;
             inst fn Push(value: crate::Newtonsoft::Json::JsonContainerType);
-            virtual(21) fn Read() -> bool;
+            abstract(21) fn Read() -> bool;
             inst fn ReadAndAssert();
             inst fn ReadAndMoveToContent() -> bool;
             inst fn ReadAndMoveToContentAsync(cancellationToken: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<bool>>;
@@ -98,7 +98,7 @@ cordl_type! {
             inst fn get_FloatParseHandling() -> crate::Newtonsoft::Json::FloatParseHandling;
             inst fn get_MaxDepth() -> crate::System::Nullable_1<i32>;
             virtual(20) fn get_Path() -> __il::Gc<__il::Il2CppString>;
-            virtual(14) fn get_QuoteChar() -> char;
+            virtual(14) fn get_QuoteChar() -> __il::Il2CppChar;
             inst fn get_SupportMultipleContent() -> bool;
             virtual(16) fn get_TokenType() -> crate::Newtonsoft::Json::JsonToken;
             virtual(17) fn get_Value() -> __il::Gc<__il::Il2CppObject>;
@@ -110,7 +110,7 @@ cordl_type! {
             inst fn set_DateTimeZoneHandling(value: crate::Newtonsoft::Json::DateTimeZoneHandling);
             inst fn set_FloatParseHandling(value: crate::Newtonsoft::Json::FloatParseHandling);
             inst fn set_MaxDepth(value: crate::System::Nullable_1<i32>);
-            virtual(15) fn set_QuoteChar(value: char);
+            virtual(15) fn set_QuoteChar(value: __il::Il2CppChar);
             inst fn set_SupportMultipleContent(value: bool);
         }
     }

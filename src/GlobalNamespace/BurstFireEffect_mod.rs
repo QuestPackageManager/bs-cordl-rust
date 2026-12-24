@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BurstFireEffect")]
 cordl_type! {
     #[il2cpp("", "BurstFireEffect", feature = "BurstFireEffect")]
-    class BurstFireEffect: crate::GlobalNamespace::FireEffect {
+    class BurstFireEffect: crate::GlobalNamespace::FireEffect, marker = UnityObject {
         fields {
             pub _fadeOutDuration: f32,
             pub _flipbookFadeOutCurve: __il::Gc<crate::UnityEngine::AnimationCurve>,

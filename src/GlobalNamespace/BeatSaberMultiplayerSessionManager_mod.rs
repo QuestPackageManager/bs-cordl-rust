@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaberMultiplayerSessionManager")]
 cordl_type! {
     #[il2cpp("", "BeatSaberMultiplayerSessionManager", feature = "BeatSaberMultiplayerSessionManager")]
-    class BeatSaberMultiplayerSessionManager: crate::GlobalNamespace::MultiplayerSessionManager_5<crate::GlobalNamespace::NetworkMessageType, __il::Gc<crate::GlobalNamespace::BeatSaberConnectedPlayerManager>, __il::Gc<crate::GlobalNamespace::IBeatSaberConnectedPlayer>, __il::Gc<crate::GlobalNamespace::BeatSaberConnectedPlayer>, crate::GlobalNamespace::BeatSaberPlayerIdentityPacketData> {
+    class BeatSaberMultiplayerSessionManager: crate::GlobalNamespace::MultiplayerSessionManager_5<crate::GlobalNamespace::NetworkMessageType, __il::Gc<crate::GlobalNamespace::BeatSaberConnectedPlayerManager>, __il::Gc<crate::GlobalNamespace::IBeatSaberConnectedPlayer>, __il::Gc<crate::GlobalNamespace::BeatSaberConnectedPlayer>, crate::GlobalNamespace::BeatSaberPlayerIdentityPacketData>, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IBeatSaberMultiplayerSessionManager,
             crate::GlobalNamespace::IMultiplayerSessionManager_1<__il::Gc<crate::GlobalNamespace::IBeatSaberConnectedPlayer>>,

@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("System.Security.Cryptography.X509Certificates", "X509Certificate2ImplUnix", feature = "System+Security+Cryptography+X509Certificates+X509Certificate2ImplUnix")]
-    class X509Certificate2ImplUnix: crate::System::Security::Cryptography::X509Certificates::X509Certificate2Impl {
+    class X509Certificate2ImplUnix: crate::System::Security::Cryptography::X509Certificates::X509Certificate2Impl, contract = X509Certificate2ImplUnix_Methods {
         fields {
             pub readCertData: bool,
             pub certData: crate::Internal::Cryptography::Pal::CertificateData,
@@ -13,7 +13,7 @@ cordl_type! {
             inst fn AppendPrivateKeyInfo(sb: __il::Gc<crate::System::Text::StringBuilder>);
             inst fn EnsureCertData();
             inst fn GetNameInfo(nameType: crate::System::Security::Cryptography::X509Certificates::X509NameType, forIssuer: bool) -> __il::Gc<__il::Il2CppString>;
-            virtual(33) fn GetRawCertData() -> __il::Gc<__il::Il2CppArray<u8>>;
+            abstract(33) fn GetRawCertData() -> __il::Gc<__il::Il2CppArray<u8>>;
             ctor fn New();
             inst fn _ctor() = ".ctor";
             inst fn get_Extensions() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::System::Security::Cryptography::X509Certificates::X509Extension>>>;

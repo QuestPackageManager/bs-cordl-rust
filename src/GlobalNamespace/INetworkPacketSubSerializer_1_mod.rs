@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_INetworkPacketSubSerializer_1")]
 cordl_type! {
     #[il2cpp("", "INetworkPacketSubSerializer`1", feature = "INetworkPacketSubSerializer_1")]
-    interface INetworkPacketSubSerializer_1<TData> {
+    interface INetworkPacketSubSerializer_1<TData>, contract = INetworkPacketSubSerializer_1_Methods {
         implements {
             crate::GlobalNamespace::INetworkPacketProcessor_1<TData>,
         }

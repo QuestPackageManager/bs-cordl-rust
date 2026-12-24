@@ -40,8 +40,8 @@ cordl_type! {
             inst fn ReadByte() -> u8;
             inst fn ReadBytes_Il2CppArray_i32_i32_1(byteA: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, _cordl_size: i32) = "ReadBytes";
             inst fn ReadBytes_i32_0(length: i32) -> __il::Gc<__il::Il2CppArray<u8>> = "ReadBytes";
-            inst fn ReadChar() -> char;
-            inst fn ReadChars(length: i32) -> __il::Gc<__il::Il2CppArray<char>>;
+            inst fn ReadChar() -> __il::Il2CppChar;
+            inst fn ReadChars(length: i32) -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             inst fn ReadCrossAppDomainMap();
             inst fn ReadDateTime() -> crate::System::DateTime;
             inst fn ReadDecimal() -> crate::System::Decimal;

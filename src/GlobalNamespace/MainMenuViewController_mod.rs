@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MainMenuViewController")]
 cordl_type! {
     #[il2cpp("", "MainMenuViewController", feature = "MainMenuViewController")]
-    class MainMenuViewController: crate::HMUI::ViewController {
+    class MainMenuViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _soloButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _partyButton: __il::Gc<crate::UnityEngine::UI::Button>,

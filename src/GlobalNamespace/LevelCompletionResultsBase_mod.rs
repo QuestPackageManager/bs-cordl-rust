@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelCompletionResultsBase")]
 cordl_type! {
     #[il2cpp("", "LevelCompletionResultsBase", feature = "LevelCompletionResultsBase")]
-    class LevelCompletionResultsBase: __il::Il2CppObject {
+    class LevelCompletionResultsBase: __il::Il2CppObject, contract = LevelCompletionResultsBase_Methods {
         fields {
             pub levelEndStateType: crate::GlobalNamespace::LevelCompletionResultsBase_LevelEndStateType,
             pub levelEndAction: crate::GlobalNamespace::LevelCompletionResultsBase_LevelEndAction,

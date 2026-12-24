@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+VFXRuntimeResources")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX", "VFXRuntimeResources", feature = "UnityEngine+VFX+VFXRuntimeResources")]
-    class VFXRuntimeResources: crate::UnityEngine::ScriptableObject {
+    class VFXRuntimeResources: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub m_SDFRayMapCS: __il::Gc<crate::UnityEngine::ComputeShader>,
             pub m_SDFNormalsCS: __il::Gc<crate::UnityEngine::ComputeShader>,

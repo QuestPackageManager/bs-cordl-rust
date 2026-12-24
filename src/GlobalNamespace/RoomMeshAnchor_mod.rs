@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RoomMeshAnchor")]
 cordl_type! {
     #[il2cpp("", "RoomMeshAnchor", feature = "RoomMeshAnchor")]
-    class RoomMeshAnchor: crate::UnityEngine::MonoBehaviour {
+    class RoomMeshAnchor: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _IsCompleted_k__BackingField: bool,
             pub _anchor: crate::GlobalNamespace::OVRAnchor,

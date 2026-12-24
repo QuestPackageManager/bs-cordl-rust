@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NetworkConfigSO")]
 cordl_type! {
     #[il2cpp("", "NetworkConfigSO", feature = "NetworkConfigSO")]
-    class NetworkConfigSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class NetworkConfigSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         implements {
             crate::GlobalNamespace::INetworkConfig,
         }

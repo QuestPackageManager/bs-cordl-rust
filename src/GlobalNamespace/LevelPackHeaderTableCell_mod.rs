@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelPackHeaderTableCell")]
 cordl_type! {
     #[il2cpp("", "LevelPackHeaderTableCell", feature = "LevelPackHeaderTableCell")]
-    class LevelPackHeaderTableCell: crate::HMUI::TableCell {
+    class LevelPackHeaderTableCell: crate::HMUI::TableCell, marker = UnityObject {
         fields {
             pub _nameText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _backgroundImage: __il::Gc<crate::UnityEngine::UI::Image>,

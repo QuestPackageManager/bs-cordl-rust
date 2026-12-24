@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerCenterResizeController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerCenterResizeController", feature = "MultiplayerCenterResizeController")]
-    class MultiplayerCenterResizeController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerCenterResizeController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _platformWidth: f32,
             pub _layoutProvider: __il::Gc<crate::GlobalNamespace::MultiplayerLayoutProvider>,

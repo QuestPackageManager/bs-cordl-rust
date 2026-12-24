@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+MetaQuestSupport+MetaQuestFeature")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.MetaQuestSupport", "MetaQuestFeature", feature = "UnityEngine+XR+OpenXR+Features+MetaQuestSupport+MetaQuestFeature")]
-    class MetaQuestFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature {
+    class MetaQuestFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, marker = UnityObject {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
         }

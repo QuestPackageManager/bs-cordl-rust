@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FillIndicator")]
 cordl_type! {
     #[il2cpp("", "FillIndicator", feature = "FillIndicator")]
-    class FillIndicator: crate::UnityEngine::MonoBehaviour {
+    class FillIndicator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _bgImage: __il::Gc<crate::UnityEngine::UI::Image>,
             pub _image: __il::Gc<crate::UnityEngine::UI::Image>,

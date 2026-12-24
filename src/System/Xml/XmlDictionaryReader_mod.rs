@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+XmlDictionaryReader")]
 cordl_type! {
     #[il2cpp("System.Xml", "XmlDictionaryReader", feature = "System+Xml+XmlDictionaryReader")]
-    class XmlDictionaryReader: crate::System::Xml::XmlReader {
+    class XmlDictionaryReader: crate::System::Xml::XmlReader, contract = XmlDictionaryReader_Methods {
         types {
             #[cfg(feature = "System+Xml+XmlDictionaryReader+XmlWrappedReader")]
             pub XmlWrappedReader = crate::System::Xml::XmlDictionaryReader_XmlWrappedReader;
@@ -50,7 +50,7 @@ cordl_type! {
             virtual(86) fn ReadContentAsBase64_0() -> __il::Gc<__il::Il2CppArray<u8>> = "ReadContentAsBase64";
             inst fn ReadContentAsBase64_i32_i32_1(maxByteArrayContentLength: i32, maxInitialCount: i32) -> __il::Gc<__il::Il2CppArray<u8>> = "ReadContentAsBase64";
             inst fn ReadContentAsBytes(base64: bool, maxByteArrayContentLength: i32) -> __il::Gc<__il::Il2CppArray<u8>>;
-            virtual(87) fn ReadContentAsChars(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) -> i32;
+            virtual(87) fn ReadContentAsChars(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) -> i32;
             virtual(26) fn ReadContentAsDecimal() -> crate::System::Decimal;
             virtual(25) fn ReadContentAsFloat() -> f32;
             virtual(89) fn ReadContentAsGuid() -> crate::System::Guid;

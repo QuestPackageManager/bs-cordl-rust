@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Video+VideoClip")]
 cordl_type! {
     #[il2cpp("UnityEngine.Video", "VideoClip", feature = "UnityEngine+Video+VideoClip")]
-    class VideoClip: crate::UnityEngine::Object {
+    class VideoClip: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             inst fn GetAudioChannelCount(audioTrackIdx: u16) -> u16;
             static fn GetAudioChannelCount_Injected(_unity_self: crate::System::IntPtr, audioTrackIdx: u16) -> u16;

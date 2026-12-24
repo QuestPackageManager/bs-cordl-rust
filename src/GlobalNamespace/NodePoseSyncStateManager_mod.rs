@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NodePoseSyncStateManager")]
 cordl_type! {
     #[il2cpp("", "NodePoseSyncStateManager", feature = "NodePoseSyncStateManager")]
-    class NodePoseSyncStateManager: crate::GlobalNamespace::MultiplayerSyncStateManager_5<crate::GlobalNamespace::NodePoseSyncState, crate::GlobalNamespace::NodePoseSyncState_NodePose, crate::GlobalNamespace::PoseSerializable, __il::Gc<crate::GlobalNamespace::NodePoseSyncStateNetSerializable>, __il::Gc<crate::GlobalNamespace::NodePoseSyncStateDeltaNetSerializable>> {
+    class NodePoseSyncStateManager: crate::GlobalNamespace::MultiplayerSyncStateManager_5<crate::GlobalNamespace::NodePoseSyncState, crate::GlobalNamespace::NodePoseSyncState_NodePose, crate::GlobalNamespace::PoseSerializable, __il::Gc<crate::GlobalNamespace::NodePoseSyncStateNetSerializable>, __il::Gc<crate::GlobalNamespace::NodePoseSyncStateDeltaNetSerializable>>, marker = UnityObject {
         implements {
             crate::GlobalNamespace::INodePoseSyncStateManager,
             crate::GlobalNamespace::INodePoseSyncStateManager_5<crate::GlobalNamespace::NodePoseSyncState, crate::GlobalNamespace::NodePoseSyncState_NodePose, crate::GlobalNamespace::PoseSerializable, __il::Gc<crate::GlobalNamespace::NodePoseSyncStateNetSerializable>, __il::Gc<crate::GlobalNamespace::NodePoseSyncStateDeltaNetSerializable>>,

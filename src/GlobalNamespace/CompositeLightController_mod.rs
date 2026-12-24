@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CompositeLightController")]
 cordl_type! {
     #[il2cpp("", "CompositeLightController", feature = "CompositeLightController")]
-    class CompositeLightController: crate::UnityEngine::MonoBehaviour {
+    class CompositeLightController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _sets: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::CompositeLightControllerSet>>>,
             pub _layout: __il::Gc<crate::GlobalNamespace::CompositeLayoutBase>,

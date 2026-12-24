@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+BeatAvatarAdapter+BeatAvatarAdapterInstallerSO")]
 cordl_type! {
     #[il2cpp("BeatSaber.BeatAvatarAdapter", "BeatAvatarAdapterInstallerSO", feature = "BeatSaber+BeatAvatarAdapter+BeatAvatarAdapterInstallerSO")]
-    class BeatAvatarAdapterInstallerSO: crate::BeatSaber::AvatarCore::AbstractAdapterInstallerSO {
+    class BeatAvatarAdapterInstallerSO: crate::BeatSaber::AvatarCore::AbstractAdapterInstallerSO, marker = UnityObject {
         fields {
             pub _avatarPartsModel: __il::Gc<crate::BeatSaber::BeatAvatarSDK::AvatarPartsModelSO>,
             pub _skinColorSet: __il::Gc<crate::BeatSaber::BeatAvatarSDK::SkinColorSetSO>,

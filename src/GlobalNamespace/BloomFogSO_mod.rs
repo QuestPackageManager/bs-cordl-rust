@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomFogSO")]
 cordl_type! {
     #[il2cpp("", "BloomFogSO", feature = "BloomFogSO")]
-    class BloomFogSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class BloomFogSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _bloomFogEnabled: bool,
             pub _legacyAutoExposureEnabled: bool,

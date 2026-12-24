@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+SignalEmitter")]
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "SignalEmitter", feature = "UnityEngine+Timeline+SignalEmitter")]
-    class SignalEmitter: crate::UnityEngine::Timeline::Marker {
+    class SignalEmitter: crate::UnityEngine::Timeline::Marker, marker = UnityObject {
         implements {
             crate::UnityEngine::Playables::INotification,
             crate::UnityEngine::Timeline::INotificationOptionProvider,

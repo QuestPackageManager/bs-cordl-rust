@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionMapAnimationController")]
 cordl_type! {
     #[il2cpp("", "MissionMapAnimationController", feature = "MissionMapAnimationController")]
-    class MissionMapAnimationController: crate::UnityEngine::MonoBehaviour {
+    class MissionMapAnimationController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _missionNodesManager: __il::Gc<crate::GlobalNamespace::MissionNodesManager>,
             pub _mapScrollView: __il::Gc<crate::HMUI::ScrollView>,

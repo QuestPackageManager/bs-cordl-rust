@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MirroredSliderController")]
 cordl_type! {
     #[il2cpp("", "MirroredSliderController", feature = "MirroredSliderController")]
-    class MirroredSliderController: crate::GlobalNamespace::SliderControllerBase {
+    class MirroredSliderController: crate::GlobalNamespace::SliderControllerBase, marker = UnityObject {
         implements {
             crate::GlobalNamespace::ISliderDidStartDissolvingEvent,
         }

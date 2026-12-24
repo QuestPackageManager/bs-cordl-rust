@@ -22,7 +22,7 @@ cordl_type! {
             static fn Deserialize(reader: __il::Gc<crate::LiteNetLib::Utils::NetDataReader>) -> crate::GlobalNamespace::AuthenticationToken;
             static fn FromHex(str: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppArray<u8>>;
             static fn FromUtf8(str: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppArray<u8>>;
-            static fn GetHexVal(c: char) -> u8;
+            static fn GetHexVal(c: __il::Il2CppChar) -> u8;
             inst fn Serialize(writer: __il::Gc<crate::LiteNetLib::Utils::NetDataWriter>);
             static fn ToHex(bytes: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppString>;
             static fn ToUtf8(bytes: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppString>;

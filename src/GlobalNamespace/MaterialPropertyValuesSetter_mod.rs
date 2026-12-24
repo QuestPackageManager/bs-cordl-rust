@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MaterialPropertyValuesSetter")]
 cordl_type! {
     #[il2cpp("", "MaterialPropertyValuesSetter", feature = "MaterialPropertyValuesSetter")]
-    class MaterialPropertyValuesSetter: crate::UnityEngine::MonoBehaviour {
+    class MaterialPropertyValuesSetter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _materialPropertyBlockController: __il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>,
             pub _floats: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::MaterialPropertyValuesSetter_PropertyNameFloatValuePair>>>,

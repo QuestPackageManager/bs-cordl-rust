@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Asn1+Asn1OctetString")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Asn1", "Asn1OctetString", feature = "Org+BouncyCastle+Asn1+Asn1OctetString")]
-    class Asn1OctetString: crate::Org::BouncyCastle::Asn1::Asn1Object {
+    class Asn1OctetString: crate::Org::BouncyCastle::Asn1::Asn1Object, contract = Asn1OctetString_Methods {
         implements {
             crate::Org::BouncyCastle::Asn1::Asn1OctetStringParser,
             crate::Org::BouncyCastle::Asn1::IAsn1Convertible,

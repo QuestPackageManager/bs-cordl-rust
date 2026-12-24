@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerController", feature = "MultiplayerController")]
-    class MultiplayerController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _loadingEnvironment: __il::Gc<crate::UnityEngine::GameObject>,
             pub _multiplayerLevelSceneSetupData: __il::Gc<crate::GlobalNamespace::MultiplayerLevelScenesTransitionSetupData>,

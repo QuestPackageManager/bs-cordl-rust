@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelParamsPanel")]
 cordl_type! {
     #[il2cpp("", "LevelParamsPanel", feature = "LevelParamsPanel")]
-    class LevelParamsPanel: crate::UnityEngine::MonoBehaviour {
+    class LevelParamsPanel: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _notesPerSecondText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _notesCountText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

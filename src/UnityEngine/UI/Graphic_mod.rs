@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+Graphic")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Graphic", feature = "UnityEngine+UI+Graphic")]
-    class Graphic: crate::UnityEngine::EventSystems::UIBehaviour {
+    class Graphic: crate::UnityEngine::EventSystems::UIBehaviour, contract = Graphic_Methods, marker = UnityObject {
         implements {
             crate::UnityEngine::UI::ICanvasElement,
         }

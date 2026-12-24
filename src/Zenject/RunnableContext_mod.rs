@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+RunnableContext")]
 cordl_type! {
     #[il2cpp("Zenject", "RunnableContext", feature = "Zenject+RunnableContext")]
-    class RunnableContext: crate::Zenject::Context {
+    class RunnableContext: crate::Zenject::Context, contract = RunnableContext_Methods, marker = UnityObject {
         fields {
             pub _autoRun: bool,
             pub _Initialized_k__BackingField: bool,
@@ -13,7 +13,7 @@ cordl_type! {
             ctor fn New();
             static fn NoDomainReloadInit();
             virtual(8) fn Run();
-            virtual(9) fn RunInternal();
+            abstract(9) fn RunInternal();
             static fn __zenCreateInjectTypeInfo() -> __il::Gc<crate::Zenject::InjectTypeInfo>;
             inst fn _ctor() = ".ctor";
             inst fn get_Initialized() -> bool;

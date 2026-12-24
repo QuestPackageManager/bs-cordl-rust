@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+SignalAsset")]
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "SignalAsset", feature = "UnityEngine+Timeline+SignalAsset")]
-    class SignalAsset: crate::UnityEngine::ScriptableObject {
+    class SignalAsset: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         methods {
             ctor fn New();
             inst fn OnEnable();

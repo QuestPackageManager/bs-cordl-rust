@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SpawnLaserAnimation")]
 cordl_type! {
     #[il2cpp("", "SpawnLaserAnimation", feature = "SpawnLaserAnimation")]
-    class SpawnLaserAnimation: crate::UnityEngine::MonoBehaviour {
+    class SpawnLaserAnimation: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _centerThresholdTransform: __il::Gc<crate::UnityEngine::Transform>,
             pub _horizontalLasersTransform: __il::Gc<crate::UnityEngine::Transform>,

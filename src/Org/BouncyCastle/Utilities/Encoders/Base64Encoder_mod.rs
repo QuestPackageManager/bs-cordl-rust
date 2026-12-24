@@ -19,8 +19,8 @@ cordl_type! {
             inst fn InitialiseDecodingTable();
             ctor fn New();
             inst fn _ctor() = ".ctor";
-            inst fn decodeLastBlock(outStream: __il::Gc<crate::System::IO::Stream>, c1: char, c2: char, c3: char, c4: char) -> i32;
-            inst fn ignore(c: char) -> bool;
+            inst fn decodeLastBlock(outStream: __il::Gc<crate::System::IO::Stream>, c1: __il::Il2CppChar, c2: __il::Il2CppChar, c3: __il::Il2CppChar, c4: __il::Il2CppChar) -> i32;
+            inst fn ignore(c: __il::Il2CppChar) -> bool;
             inst fn nextI_Il2CppArray0(data: __il::Gc<__il::Il2CppArray<u8>>, i: i32, finish: i32) -> i32 = "nextI";
             inst fn nextI_Il2CppString1(data: __il::Gc<__il::Il2CppString>, i: i32, finish: i32) -> i32 = "nextI";
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+TlsDHUtilities")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "TlsDHUtilities", feature = "Org+BouncyCastle+Crypto+Tls+TlsDHUtilities")]
-    class TlsDHUtilities: __il::Il2CppObject {
+    class TlsDHUtilities: __il::Il2CppObject, contract = TlsDHUtilities_Methods {
         methods {
             static fn AddNegotiatedDheGroupsClientExtension(extensions: __il::Gc<crate::System::Collections::IDictionary>, dheGroups: __il::Gc<__il::Il2CppArray<u8>>);
             static fn AddNegotiatedDheGroupsServerExtension(extensions: __il::Gc<crate::System::Collections::IDictionary>, dheGroup: u8);

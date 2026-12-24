@@ -28,11 +28,11 @@ cordl_type! {
             ctor fn New_Stream_Encoding__cordl_bool3(output: __il::Gc<crate::System::IO::Stream>, encoding: __il::Gc<crate::System::Text::Encoding>, leaveOpen: bool);
             inst fn Write7BitEncodedInt(value: i32);
             virtual(13) fn Write_Il2CppArray3(buffer: __il::Gc<__il::Il2CppArray<u8>>) = "Write";
-            virtual(16) fn Write_Il2CppArray6(chars: __il::Gc<__il::Il2CppArray<char>>) = "Write";
+            virtual(16) fn Write_Il2CppArray6(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) = "Write";
             virtual(14) fn Write_Il2CppArray_i32_i32_4(buffer: __il::Gc<__il::Il2CppArray<u8>>, index: i32, count: i32) = "Write";
+            virtual(15) fn Write_Il2CppChar5(ch: __il::Il2CppChar) = "Write";
             virtual(25) fn Write_Il2CppString15(value: __il::Gc<__il::Il2CppString>) = "Write";
             virtual(10) fn Write__cordl_bool0(value: bool) = "Write";
-            virtual(15) fn Write__cordl_char5(ch: char) = "Write";
             virtual(24) fn Write_f32_14(value: f32) = "Write";
             virtual(17) fn Write_f64_7(value: f64) = "Write";
             virtual(18) fn Write_i16_8(value: i16) = "Write";

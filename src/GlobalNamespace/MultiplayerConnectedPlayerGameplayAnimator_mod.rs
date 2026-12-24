@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerConnectedPlayerGameplayAnimator")]
 cordl_type! {
     #[il2cpp("", "MultiplayerConnectedPlayerGameplayAnimator", feature = "MultiplayerConnectedPlayerGameplayAnimator")]
-    class MultiplayerConnectedPlayerGameplayAnimator: crate::GlobalNamespace::MultiplayerGameplayAnimator {
+    class MultiplayerConnectedPlayerGameplayAnimator: crate::GlobalNamespace::MultiplayerGameplayAnimator, marker = UnityObject {
         fields {
             pub _bigAvatarAnimator: __il::Gc<crate::GlobalNamespace::MultiplayerBigAvatarAnimator>,
             pub _avatarScaleAnimator: __il::Gc<crate::GlobalNamespace::ScaleAnimator>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SelectAvatarSystemViewController")]
 cordl_type! {
     #[il2cpp("", "SelectAvatarSystemViewController", feature = "SelectAvatarSystemViewController")]
-    class SelectAvatarSystemViewController: crate::HMUI::ViewController {
+    class SelectAvatarSystemViewController: crate::HMUI::ViewController, marker = UnityObject {
         implements {
             crate::HMUI::TableView_IDataSource,
         }

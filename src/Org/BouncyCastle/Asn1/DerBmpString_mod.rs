@@ -13,10 +13,10 @@ cordl_type! {
             static fn GetInstance_Il2CppObject0(obj: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::Org::BouncyCastle::Asn1::DerBmpString> = "GetInstance";
             virtual(10) fn GetString() -> __il::Gc<__il::Il2CppString>;
             ctor fn New_Il2CppArray0(str: __il::Gc<__il::Il2CppArray<u8>>);
-            ctor fn New_Il2CppArray1(str: __il::Gc<__il::Il2CppArray<char>>);
+            ctor fn New_Il2CppArray1(str: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>);
             ctor fn New_Il2CppString2(str: __il::Gc<__il::Il2CppString>);
             inst fn _ctor_Il2CppArray0(str: __il::Gc<__il::Il2CppArray<u8>>) = ".ctor";
-            inst fn _ctor_Il2CppArray1(str: __il::Gc<__il::Il2CppArray<char>>) = ".ctor";
+            inst fn _ctor_Il2CppArray1(str: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) = ".ctor";
             inst fn _ctor_Il2CppString2(str: __il::Gc<__il::Il2CppString>) = ".ctor";
         }
     }

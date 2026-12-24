@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomPrePassBackgroundNonLightInstancedGroupRenderer")]
 cordl_type! {
     #[il2cpp("", "BloomPrePassBackgroundNonLightInstancedGroupRenderer", feature = "BloomPrePassBackgroundNonLightInstancedGroupRenderer")]
-    class BloomPrePassBackgroundNonLightInstancedGroupRenderer: crate::GlobalNamespace::BloomPrePassNonLightPass {
+    class BloomPrePassBackgroundNonLightInstancedGroupRenderer: crate::GlobalNamespace::BloomPrePassNonLightPass, marker = UnityObject {
         fields {
             pub _timeHelper: __il::Gc<crate::GlobalNamespace::TimeHelper>,
             pub _renderers: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::BloomPrePassBackgroundNonLightRenderer>>>,

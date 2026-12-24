@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+IShaderVariantSettings")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "IShaderVariantSettings", feature = "UnityEngine+Rendering+IShaderVariantSettings")]
-    interface IShaderVariantSettings {
+    interface IShaderVariantSettings, contract = IShaderVariantSettings_Methods {
         methods {
             virtual(2) fn get_exportShaderVariants() -> bool;
             virtual(0) fn get_shaderVariantLogLevel() -> crate::UnityEngine::Rendering::ShaderVariantLogLevel;

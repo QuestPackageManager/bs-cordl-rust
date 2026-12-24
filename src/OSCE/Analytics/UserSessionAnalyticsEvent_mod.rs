@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OSCE+Analytics+UserSessionAnalyticsEvent")]
 cordl_type! {
     #[il2cpp("OSCE.Analytics", "UserSessionAnalyticsEvent", feature = "OSCE+Analytics+UserSessionAnalyticsEvent")]
-    class UserSessionAnalyticsEvent: crate::OSCE::Analytics::BaseAnalyticsEvent {
+    class UserSessionAnalyticsEvent: crate::OSCE::Analytics::BaseAnalyticsEvent, contract = UserSessionAnalyticsEvent_Methods {
         fields {
             pub user_id: __il::Gc<__il::Il2CppString>,
             pub session_id: __il::Gc<__il::Il2CppString>,

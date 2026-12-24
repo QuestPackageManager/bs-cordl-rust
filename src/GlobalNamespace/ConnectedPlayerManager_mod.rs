@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ConnectedPlayerManager")]
 cordl_type! {
     #[il2cpp("", "ConnectedPlayerManager", feature = "ConnectedPlayerManager")]
-    class ConnectedPlayerManager: __il::Il2CppObject {
+    class ConnectedPlayerManager: __il::Il2CppObject, contract = ConnectedPlayerManager_Methods {
         consts {
             invalidSortIndex: i32 = -1i32;
             kAllConnectionsId: u8 = 127u8;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRControllerDrivenHandPosesSample")]
 cordl_type! {
     #[il2cpp("", "OVRControllerDrivenHandPosesSample", feature = "OVRControllerDrivenHandPosesSample")]
-    class OVRControllerDrivenHandPosesSample: crate::UnityEngine::MonoBehaviour {
+    class OVRControllerDrivenHandPosesSample: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub buttonOff: __il::Gc<crate::UnityEngine::UI::Button>,
             pub buttonConforming: __il::Gc<crate::UnityEngine::UI::Button>,

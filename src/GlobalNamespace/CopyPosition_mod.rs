@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CopyPosition")]
 cordl_type! {
     #[il2cpp("", "CopyPosition", feature = "CopyPosition")]
-    class CopyPosition: crate::UnityEngine::MonoBehaviour {
+    class CopyPosition: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub source: __il::Gc<crate::UnityEngine::Transform>,
         }
@@ -21,7 +21,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_CopyPosition+CopyPositionUpdater")]
 cordl_type! {
     #[il2cpp("", "CopyPosition/CopyPositionUpdater", feature = "CopyPosition+CopyPositionUpdater")]
-    class CopyPosition_CopyPositionUpdater: crate::UnityEngine::MonoBehaviour {
+    class CopyPosition_CopyPositionUpdater: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _copyPositions: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::CopyPosition>>>,
         }

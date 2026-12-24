@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiClickButtonController")]
 cordl_type! {
     #[il2cpp("", "MultiClickButtonController", feature = "MultiClickButtonController")]
-    class MultiClickButtonController: crate::UnityEngine::MonoBehaviour {
+    class MultiClickButtonController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _button: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _numberOfClicksRequired: i32,

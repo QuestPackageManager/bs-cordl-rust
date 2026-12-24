@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusLevelProductPacksSO")]
 cordl_type! {
     #[il2cpp("", "OculusLevelProductPacksSO", feature = "OculusLevelProductPacksSO")]
-    class OculusLevelProductPacksSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class OculusLevelProductPacksSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         implements {
             crate::GlobalNamespace::ILevelPackProductDataContainer_2<__il::Gc<crate::GlobalNamespace::OculusLevelProductCollectionModel_LevelPackProductData>, __il::Gc<crate::GlobalNamespace::OculusLevelProductCollectionModel_LevelProductData>>,
         }

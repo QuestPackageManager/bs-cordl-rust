@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+UxmlAttributeDescription")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "UxmlAttributeDescription", feature = "UnityEngine+UIElements+UxmlAttributeDescription")]
-    class UxmlAttributeDescription: __il::Il2CppObject {
+    class UxmlAttributeDescription: __il::Il2CppObject, contract = UxmlAttributeDescription_Methods {
         fields {
             pub _name_k__BackingField: __il::Gc<__il::Il2CppString>,
             pub m_ObsoleteNames: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>,

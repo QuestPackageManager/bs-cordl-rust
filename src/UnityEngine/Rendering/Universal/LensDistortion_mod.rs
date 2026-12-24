@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+LensDistortion")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "LensDistortion", feature = "UnityEngine+Rendering+Universal+LensDistortion")]
-    class LensDistortion: crate::UnityEngine::Rendering::VolumeComponent {
+    class LensDistortion: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+IOAsyncResult")]
 cordl_type! {
     #[il2cpp("System", "IOAsyncResult", feature = "System+IOAsyncResult")]
-    class IOAsyncResult: __il::Il2CppObject {
+    class IOAsyncResult: __il::Il2CppObject, contract = IOAsyncResult_Methods {
         implements {
             crate::System::IAsyncResult,
         }
@@ -14,7 +14,7 @@ cordl_type! {
             pub completed: bool,
         }
         methods {
-            virtual(8) fn CompleteDisposed();
+            abstract(8) fn CompleteDisposed();
             inst fn Init(async_callback: __il::Gc<crate::System::AsyncCallback>, async_state: __il::Gc<__il::Il2CppObject>);
             ctor fn New_0();
             ctor fn New_AsyncCallback_Il2CppObject1(async_callback: __il::Gc<crate::System::AsyncCallback>, async_state: __il::Gc<__il::Il2CppObject>);

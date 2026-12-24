@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+ComponentModel+IBindingList")]
 cordl_type! {
     #[il2cpp("System.ComponentModel", "IBindingList", feature = "System+ComponentModel+IBindingList")]
-    interface IBindingList {
+    interface IBindingList, contract = IBindingList_Methods {
         implements {
             crate::System::Collections::ICollection,
             crate::System::Collections::IEnumerable,

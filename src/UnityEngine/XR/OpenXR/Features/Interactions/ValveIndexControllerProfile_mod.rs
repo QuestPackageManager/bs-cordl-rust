@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Interactions", "ValveIndexControllerProfile", feature = "UnityEngine+XR+OpenXR+Features+Interactions+ValveIndexControllerProfile")]
-    class ValveIndexControllerProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature {
+    class ValveIndexControllerProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature, marker = UnityObject {
         consts {
             aim: &'static str = "/input/aim/pose";
             buttonA: &'static str = "/input/a/click";

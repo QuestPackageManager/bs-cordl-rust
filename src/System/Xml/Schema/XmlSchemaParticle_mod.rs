@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Schema+XmlSchemaParticle")]
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "XmlSchemaParticle", feature = "System+Xml+Schema+XmlSchemaParticle")]
-    class XmlSchemaParticle: crate::System::Xml::Schema::XmlSchemaAnnotated {
+    class XmlSchemaParticle: crate::System::Xml::Schema::XmlSchemaAnnotated, contract = XmlSchemaParticle_Methods {
         fields {
             pub minOccurs: crate::System::Decimal,
             pub maxOccurs: crate::System::Decimal,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+SceneDecoratorContext")]
 cordl_type! {
     #[il2cpp("Zenject", "SceneDecoratorContext", feature = "Zenject+SceneDecoratorContext")]
-    class SceneDecoratorContext: crate::Zenject::Context {
+    class SceneDecoratorContext: crate::Zenject::Context, marker = UnityObject {
         fields {
             pub _lateInstallers: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::Zenject::MonoInstaller>>>,
             pub _lateInstallerPrefabs: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::Zenject::MonoInstaller>>>,

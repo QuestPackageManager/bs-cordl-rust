@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+TlsEccUtilities")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "TlsEccUtilities", feature = "Org+BouncyCastle+Crypto+Tls+TlsEccUtilities")]
-    class TlsEccUtilities: __il::Il2CppObject {
+    class TlsEccUtilities: __il::Il2CppObject, contract = TlsEccUtilities_Methods {
         methods {
             static fn AddSupportedEllipticCurvesExtension(extensions: __il::Gc<crate::System::Collections::IDictionary>, namedCurves: __il::Gc<__il::Il2CppArray<i32>>);
             static fn AddSupportedPointFormatsExtension(extensions: __il::Gc<crate::System::Collections::IDictionary>, ecPointFormats: __il::Gc<__il::Il2CppArray<u8>>);

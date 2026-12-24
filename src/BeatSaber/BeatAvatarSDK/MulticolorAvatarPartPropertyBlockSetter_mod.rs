@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+BeatAvatarSDK+MulticolorAvatarPartPropertyBlockSetter")]
 cordl_type! {
     #[il2cpp("BeatSaber.BeatAvatarSDK", "MulticolorAvatarPartPropertyBlockSetter", feature = "BeatSaber+BeatAvatarSDK+MulticolorAvatarPartPropertyBlockSetter")]
-    class MulticolorAvatarPartPropertyBlockSetter: crate::UnityEngine::MonoBehaviour {
+    class MulticolorAvatarPartPropertyBlockSetter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _colorDataList: __il::Gc<__il::Il2CppArray<__il::Gc<crate::BeatSaber::BeatAvatarSDK::MulticolorAvatarPartPropertyBlockSetter_ColorData>>>,
             pub _renderer: __il::Gc<crate::UnityEngine::Renderer>,

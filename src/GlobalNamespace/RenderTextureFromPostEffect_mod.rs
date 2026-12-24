@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RenderTextureFromPostEffect")]
 cordl_type! {
     #[il2cpp("", "RenderTextureFromPostEffect", feature = "RenderTextureFromPostEffect")]
-    class RenderTextureFromPostEffect: crate::UnityEngine::MonoBehaviour {
+    class RenderTextureFromPostEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _targetTexture: __il::Gc<crate::UnityEngine::RenderTexture>,
             pub _camera: __il::Gc<crate::UnityEngine::Camera>,

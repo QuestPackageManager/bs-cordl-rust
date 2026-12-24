@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ScreenDisplacementEffectRendererFeature")]
 cordl_type! {
     #[il2cpp("", "ScreenDisplacementEffectRendererFeature", feature = "ScreenDisplacementEffectRendererFeature")]
-    class ScreenDisplacementEffectRendererFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, fields_at = 0x1c {
+    class ScreenDisplacementEffectRendererFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, fields_at = 0x1c, marker = UnityObject {
         fields {
             pub effectLayerMask: crate::UnityEngine::LayerMask,
             pub _grabPass: __il::Gc<crate::GlobalNamespace::ScreenDisplacementEffectGrabPass>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+DefaultTlsServer")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "DefaultTlsServer", feature = "Org+BouncyCastle+Crypto+Tls+DefaultTlsServer")]
-    class DefaultTlsServer: crate::Org::BouncyCastle::Crypto::Tls::AbstractTlsServer {
+    class DefaultTlsServer: crate::Org::BouncyCastle::Crypto::Tls::AbstractTlsServer, contract = DefaultTlsServer_Methods {
         methods {
             virtual(74) fn CreateDHKeyExchange(keyExchange: i32) -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsKeyExchange>;
             virtual(75) fn CreateDheKeyExchange(keyExchange: i32) -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsKeyExchange>;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLocalActiveCenterRingLightsController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLocalActiveCenterRingLightsController", feature = "MultiplayerLocalActiveCenterRingLightsController")]
-    class MultiplayerLocalActiveCenterRingLightsController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLocalActiveCenterRingLightsController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _verticalLinePositions: __il::Gc<__il::Il2CppArray<f32>>,
             pub _horizontalLines: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::Transform>>>,

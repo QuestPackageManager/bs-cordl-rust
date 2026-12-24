@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SaberModelController")]
 cordl_type! {
     #[il2cpp("", "SaberModelController", feature = "SaberModelController")]
-    class SaberModelController: crate::UnityEngine::MonoBehaviour {
+    class SaberModelController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _saberTrail: __il::Gc<crate::GlobalNamespace::SaberTrail>,
             pub _setSaberGlowColors: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::SetSaberGlowColor>>>,

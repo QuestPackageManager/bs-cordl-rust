@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TimelinePauseMarker")]
 cordl_type! {
     #[il2cpp("", "TimelinePauseMarker", feature = "TimelinePauseMarker")]
-    class TimelinePauseMarker: crate::UnityEngine::Timeline::Marker {
+    class TimelinePauseMarker: crate::UnityEngine::Timeline::Marker, marker = UnityObject {
         implements {
             crate::UnityEngine::Playables::INotification,
         }

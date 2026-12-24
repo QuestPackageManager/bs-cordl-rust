@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+IVolumeDebugSettings2")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "IVolumeDebugSettings2", feature = "UnityEngine+Rendering+IVolumeDebugSettings2")]
-    interface IVolumeDebugSettings2 {
+    interface IVolumeDebugSettings2, contract = IVolumeDebugSettings2_Methods {
         implements {
             crate::UnityEngine::Rendering::IVolumeDebugSettings,
         }

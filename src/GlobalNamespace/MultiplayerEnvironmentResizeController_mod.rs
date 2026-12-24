@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerEnvironmentResizeController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerEnvironmentResizeController", feature = "MultiplayerEnvironmentResizeController")]
-    class MultiplayerEnvironmentResizeController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerEnvironmentResizeController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _platformEnd: __il::Gc<crate::UnityEngine::Transform>,
             pub _resizeData: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::MultiplayerEnvironmentResizeController_ResizeData>>>,

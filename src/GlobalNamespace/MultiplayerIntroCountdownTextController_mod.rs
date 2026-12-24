@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerIntroCountdownTextController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerIntroCountdownTextController", feature = "MultiplayerIntroCountdownTextController")]
-    class MultiplayerIntroCountdownTextController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerIntroCountdownTextController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _texts: __il::Gc<__il::Il2CppArray<__il::Gc<crate::TMPro::TextMeshPro>>>,
         }

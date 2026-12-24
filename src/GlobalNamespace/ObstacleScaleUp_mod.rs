@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ObstacleScaleUp")]
 cordl_type! {
     #[il2cpp("", "ObstacleScaleUp", feature = "ObstacleScaleUp")]
-    class ObstacleScaleUp: crate::UnityEngine::MonoBehaviour {
+    class ObstacleScaleUp: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _fullScalePart: f32,
             pub _targetTransform: __il::Gc<crate::UnityEngine::Transform>,

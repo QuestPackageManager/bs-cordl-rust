@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputControl_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputControl`1", feature = "UnityEngine+InputSystem+InputControl_1")]
-    class InputControl_1<TValue>: crate::UnityEngine::InputSystem::InputControl {
+    class InputControl_1<TValue>: crate::UnityEngine::InputSystem::InputControl, contract = InputControl_1_Methods {
         fields {
             pub m_ProcessorStack: crate::UnityEngine::InputSystem::Utilities::InlinedArray_1<__il::Gc<crate::UnityEngine::InputSystem::InputProcessor_1<TValue>>>,
             pub m_CachedValue: TValue,
@@ -19,7 +19,7 @@ cordl_type! {
             inst fn ProcessValue_TValue0(value: TValue) -> TValue = "ProcessValue";
             inst fn ReadDefaultValue() -> TValue;
             inst fn ReadUnprocessedValue() -> TValue;
-            virtual(17) fn ReadUnprocessedValueFromState(statePtr: __il::Gc<__il::Il2CppObject>) -> TValue;
+            abstract(17) fn ReadUnprocessedValueFromState(statePtr: __il::Gc<__il::Il2CppObject>) -> TValue;
             inst fn ReadUnprocessedValueFromStateWithCaching(statePtr: __il::Gc<__il::Il2CppObject>) -> TValue;
             inst fn ReadValue() -> TValue;
             virtual(7) fn ReadValueFromBufferAsObject(buffer: __il::Gc<__il::Il2CppObject>, bufferSize: i32) -> __il::Gc<__il::Il2CppObject>;
@@ -34,8 +34,8 @@ cordl_type! {
             virtual(18) fn WriteValueIntoState(value: TValue, statePtr: __il::Gc<__il::Il2CppObject>);
             inst fn _ctor() = ".ctor";
             inst fn get_processors() -> __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::InputSystem::InputProcessor_1<TValue>>>>;
-            inst fn get_unprocessedValue() -> __il::ByRefMut<TValue>;
-            inst fn get_value() -> __il::ByRefMut<TValue>;
+            inst fn get_unprocessedValue() -> TValue as __il::ByRefMut<TValue>;
+            inst fn get_value() -> TValue as __il::ByRefMut<TValue>;
             virtual(5) fn get_valueSizeInBytes() -> i32;
             virtual(4) fn get_valueType() -> __il::Gc<crate::System::Type>;
         }

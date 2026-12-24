@@ -52,7 +52,7 @@ cordl_type! {
         __cordl_parent__pending: __il::Gc<crate::System::Collections::Generic::Queue_1<__il::Gc<__il::Il2CppString>>>,
         __cordl_parent__entry: crate::GlobalNamespace::Interop_Sys_DirectoryEntry,
         __cordl_parent__current: TResult,
-        __cordl_parent__pathBuffer: __il::Gc<__il::Il2CppArray<char>>,
+        __cordl_parent__pathBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
         __cordl_parent__entryBuffer: __il::Gc<__il::Il2CppArray<u8>>,
     } {
         fields {

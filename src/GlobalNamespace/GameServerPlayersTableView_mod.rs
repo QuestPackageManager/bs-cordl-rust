@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameServerPlayersTableView")]
 cordl_type! {
     #[il2cpp("", "GameServerPlayersTableView", feature = "GameServerPlayersTableView")]
-    class GameServerPlayersTableView: crate::UnityEngine::MonoBehaviour {
+    class GameServerPlayersTableView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::HMUI::TableView_IDataSource,
         }

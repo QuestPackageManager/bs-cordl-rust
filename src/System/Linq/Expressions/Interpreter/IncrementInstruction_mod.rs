@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+IncrementInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "IncrementInstruction", feature = "System+Linq+Expressions+Interpreter+IncrementInstruction")]
-    class IncrementInstruction: crate::System::Linq::Expressions::Interpreter::Instruction {
+    class IncrementInstruction: crate::System::Linq::Expressions::Interpreter::Instruction, contract = IncrementInstruction_Methods {
         types {
             #[cfg(feature = "System+Linq+Expressions+Interpreter+IncrementInstruction+IncrementDouble")]
             pub IncrementDouble = crate::System::Linq::Expressions::Interpreter::IncrementInstruction_IncrementDouble;

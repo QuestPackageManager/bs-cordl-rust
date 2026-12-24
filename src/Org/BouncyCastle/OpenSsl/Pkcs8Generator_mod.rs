@@ -7,7 +7,7 @@ cordl_type! {
             crate::Org::BouncyCastle::Utilities::IO::Pem::PemObjectGenerator,
         }
         fields {
-            pub password: __il::Gc<__il::Il2CppArray<char>>,
+            pub password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub algorithm: __il::Gc<__il::Il2CppString>,
             pub iterationCount: i32,
             pub privKey: __il::Gc<crate::Org::BouncyCastle::Crypto::AsymmetricKeyParameter>,
@@ -20,7 +20,7 @@ cordl_type! {
             inst fn _ctor_AsymmetricKeyParameter0(privKey: __il::Gc<crate::Org::BouncyCastle::Crypto::AsymmetricKeyParameter>) = ".ctor";
             inst fn _ctor_Il2CppString1(privKey: __il::Gc<crate::Org::BouncyCastle::Crypto::AsymmetricKeyParameter>, algorithm: __il::Gc<__il::Il2CppString>) = ".ctor";
             inst fn set_IterationCount(value: i32);
-            inst fn set_Password(value: __il::Gc<__il::Il2CppArray<char>>);
+            inst fn set_Password(value: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>);
             inst fn set_SecureRandom(value: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>);
         }
     }

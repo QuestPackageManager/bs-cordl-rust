@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SliderMeshConstructorCrossedStrips")]
 cordl_type! {
     #[il2cpp("", "SliderMeshConstructorCrossedStrips", feature = "SliderMeshConstructorCrossedStrips")]
-    class SliderMeshConstructorCrossedStrips: crate::GlobalNamespace::SliderMeshConstructor {
+    class SliderMeshConstructorCrossedStrips: crate::GlobalNamespace::SliderMeshConstructor, marker = UnityObject {
         fields {
             pub _triangleMap: __il::Gc<__il::Il2CppArray<i32>>,
         }

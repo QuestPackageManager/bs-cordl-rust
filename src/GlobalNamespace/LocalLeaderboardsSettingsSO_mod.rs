@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LocalLeaderboardsSettingsSO")]
 cordl_type! {
     #[il2cpp("", "LocalLeaderboardsSettingsSO", feature = "LocalLeaderboardsSettingsSO")]
-    class LocalLeaderboardsSettingsSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class LocalLeaderboardsSettingsSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _maxNumberOfScoresInLeaderboard: i32,
         }

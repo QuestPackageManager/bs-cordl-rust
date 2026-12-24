@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("BeatSaber.BeatAvatarAdapter.AvatarEditor", "EditAvatarColorViewController", feature = "BeatSaber+BeatAvatarAdapter+AvatarEditor+EditAvatarColorViewController")]
-    class EditAvatarColorViewController: crate::HMUI::ViewController {
+    class EditAvatarColorViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _hsvPanelController: __il::Gc<crate::GlobalNamespace::HSVPanelController>,
             pub _previousColorPanelController: __il::Gc<crate::GlobalNamespace::PreviousColorPanelController>,

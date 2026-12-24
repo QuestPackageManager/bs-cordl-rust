@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Math+Primes")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Math", "Primes", feature = "Org+BouncyCastle+Math+Primes")]
-    class Primes: __il::Il2CppObject {
+    class Primes: __il::Il2CppObject, contract = Primes_Methods {
         types {
             #[cfg(feature = "Org+BouncyCastle+Math+Primes+MROutput")]
             pub MROutput = crate::Org::BouncyCastle::Math::Primes_MROutput;

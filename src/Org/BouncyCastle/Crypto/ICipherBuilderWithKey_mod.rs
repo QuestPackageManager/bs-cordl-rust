@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+ICipherBuilderWithKey")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto", "ICipherBuilderWithKey", feature = "Org+BouncyCastle+Crypto+ICipherBuilderWithKey")]
-    interface ICipherBuilderWithKey {
+    interface ICipherBuilderWithKey, contract = ICipherBuilderWithKey_Methods {
         implements {
             crate::Org::BouncyCastle::Crypto::ICipherBuilder,
         }

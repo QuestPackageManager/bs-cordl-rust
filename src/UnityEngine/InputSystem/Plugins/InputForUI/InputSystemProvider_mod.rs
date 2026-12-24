@@ -47,7 +47,7 @@ cordl_type! {
             inst fn GetActiveDeviceFromDirection(direction: crate::UnityEngine::InputForUI::NavigationEvent_Direction) -> __il::Gc<crate::UnityEngine::InputSystem::InputDevice>;
             inst fn GetEventSource_InputAction_CallbackContext0(ctx: crate::UnityEngine::InputSystem::InputAction_CallbackContext) -> crate::UnityEngine::InputForUI::EventSource = "GetEventSource";
             inst fn GetEventSource_InputDevice1(device: __il::Gc<crate::UnityEngine::InputSystem::InputDevice>) -> crate::UnityEngine::InputForUI::EventSource = "GetEventSource";
-            inst fn GetPointerStateForSource(eventSource: crate::UnityEngine::InputForUI::EventSource) -> __il::ByRefMut<crate::UnityEngine::InputForUI::PointerState>;
+            inst fn GetPointerStateForSource(eventSource: crate::UnityEngine::InputForUI::EventSource) -> crate::UnityEngine::InputForUI::PointerState as __il::ByRefMut<crate::UnityEngine::InputForUI::PointerState>;
             inst fn Initialize();
             ctor fn New();
             inst fn OnActionsChange();

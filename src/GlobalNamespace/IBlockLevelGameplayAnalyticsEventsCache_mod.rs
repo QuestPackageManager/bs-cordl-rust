@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IBlockLevelGameplayAnalyticsEventsCache")]
 cordl_type! {
     #[il2cpp("", "IBlockLevelGameplayAnalyticsEventsCache", feature = "IBlockLevelGameplayAnalyticsEventsCache")]
-    interface IBlockLevelGameplayAnalyticsEventsCache {
+    interface IBlockLevelGameplayAnalyticsEventsCache, contract = IBlockLevelGameplayAnalyticsEventsCache_Methods {
         methods {
             virtual(1) fn AddBadCut(beat: f32, failReason: crate::GlobalNamespace::NoteCutInfo_FailReason, colorType: crate::GlobalNamespace::ColorType, gameplayType: crate::GlobalNamespace::NoteData_GameplayType, lineIndex: crate::System::Nullable_1<i32>, lineLayer: crate::System::Nullable_1<crate::GlobalNamespace::NoteLineLayer>);
             virtual(2) fn AddBlockMiss(beat: f32, colorType: crate::GlobalNamespace::ColorType, gameplayType: crate::GlobalNamespace::NoteData_GameplayType, lineIndex: crate::System::Nullable_1<i32>, lineLayer: crate::System::Nullable_1<crate::GlobalNamespace::NoteLineLayer>);

@@ -57,7 +57,7 @@ cordl_type! {
             static fn QueueEvent_ByRefMut1<TEvent>(inputEvent: __il::ByRefMut<TEvent>) = "QueueEvent";
             static fn QueueEvent_InputEventPtr0(eventPtr: crate::UnityEngine::InputSystem::LowLevel::InputEventPtr) = "QueueEvent";
             static fn QueueStateEvent<TState>(device: __il::Gc<crate::UnityEngine::InputSystem::InputDevice>, state: TState, _cordl_time: f64);
-            static fn QueueTextEvent(device: __il::Gc<crate::UnityEngine::InputSystem::InputDevice>, character: char, _cordl_time: f64);
+            static fn QueueTextEvent(device: __il::Gc<crate::UnityEngine::InputSystem::InputDevice>, character: __il::Il2CppChar, _cordl_time: f64);
             static fn RegisterBindingComposite_Il2CppString1<T>(name: __il::Gc<__il::Il2CppString>) = "RegisterBindingComposite";
             static fn RegisterBindingComposite_Type_Il2CppString0(_cordl_type: __il::Gc<crate::System::Type>, name: __il::Gc<__il::Il2CppString>) = "RegisterBindingComposite";
             static fn RegisterInteraction_Il2CppString1<T>(name: __il::Gc<__il::Il2CppString>) = "RegisterInteraction";

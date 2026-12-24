@@ -376,7 +376,7 @@ cordl_type! {
             virtual(18) fn get_canGrabFocus() -> bool;
             inst fn get_childCount() -> i32;
             inst fn get_classList() -> __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<__il::Il2CppString>>>;
-            inst fn get_computedStyle() -> __il::ByRefMut<crate::UnityEngine::UIElements::ComputedStyle>;
+            inst fn get_computedStyle() -> crate::UnityEngine::UIElements::ComputedStyle as __il::ByRefMut<crate::UnityEngine::UIElements::ComputedStyle>;
             inst fn get_containedPointerIds() -> i32;
             virtual(138) fn get_contentContainer() -> __il::Gc<crate::UnityEngine::UIElements::VisualElement>;
             inst fn get_contentRect() -> crate::UnityEngine::Rect;
@@ -421,7 +421,7 @@ cordl_type! {
             inst fn get_isWorldTransformInverseOrDependenciesDirty() -> bool;
             inst fn get_languageDirection() -> crate::UnityEngine::UIElements::LanguageDirection;
             inst fn get_layout() -> crate::UnityEngine::Rect;
-            inst fn get_layoutNode() -> __il::ByRefMut<crate::UnityEngine::UIElements::Layout::LayoutNode>;
+            inst fn get_layoutNode() -> crate::UnityEngine::UIElements::Layout::LayoutNode as __il::ByRefMut<crate::UnityEngine::UIElements::Layout::LayoutNode>;
             inst fn get_layoutPosition() -> crate::UnityEngine::Vector2;
             inst fn get_layoutSize() -> crate::UnityEngine::Vector2;
             inst fn get_localBound() -> crate::UnityEngine::Rect;
@@ -464,8 +464,8 @@ cordl_type! {
             inst fn get_worldBoundingBox() -> crate::UnityEngine::Rect;
             inst fn get_worldClip() -> crate::UnityEngine::Rect;
             inst fn get_worldTransform() -> crate::UnityEngine::Matrix4x4;
-            inst fn get_worldTransformInverse() -> __il::ByRefMut<crate::UnityEngine::Matrix4x4>;
-            inst fn get_worldTransformRef() -> __il::ByRefMut<crate::UnityEngine::Matrix4x4>;
+            inst fn get_worldTransformInverse() -> crate::UnityEngine::Matrix4x4 as __il::ByRefMut<crate::UnityEngine::Matrix4x4>;
+            inst fn get_worldTransformRef() -> crate::UnityEngine::Matrix4x4 as __il::ByRefMut<crate::UnityEngine::Matrix4x4>;
             inst fn set_areAncestorsAndSelfDisplayed(value: bool);
             inst fn set_boundingBoxDirtiedSinceLastLayoutPass(value: bool);
             inst fn set_containedPointerIds(value: i32);
@@ -512,7 +512,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+VisualElement+BaseVisualElementScheduledItem")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "VisualElement/BaseVisualElementScheduledItem", feature = "UnityEngine+UIElements+VisualElement+BaseVisualElementScheduledItem")]
-    class VisualElement_BaseVisualElementScheduledItem: crate::UnityEngine::UIElements::ScheduledItem {
+    class VisualElement_BaseVisualElementScheduledItem: crate::UnityEngine::UIElements::ScheduledItem, contract = VisualElement_BaseVisualElementScheduledItem_Methods {
         implements {
             crate::UnityEngine::UIElements::IVisualElementScheduledItem,
         }
@@ -709,7 +709,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+VisualElement+VisualElementScheduledItem_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "VisualElement/VisualElementScheduledItem`1", feature = "UnityEngine+UIElements+VisualElement+VisualElementScheduledItem_1")]
-    class VisualElement_VisualElementScheduledItem_1<ActionType>: crate::UnityEngine::UIElements::VisualElement_BaseVisualElementScheduledItem {
+    class VisualElement_VisualElementScheduledItem_1<ActionType>: crate::UnityEngine::UIElements::VisualElement_BaseVisualElementScheduledItem, contract = VisualElement_VisualElementScheduledItem_1_Methods {
         fields {
             pub updateEvent: ActionType,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VertexDisplacementFloatFxGroupEffectTarget")]
 cordl_type! {
     #[il2cpp("", "VertexDisplacementFloatFxGroupEffectTarget", feature = "VertexDisplacementFloatFxGroupEffectTarget")]
-    class VertexDisplacementFloatFxGroupEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget {
+    class VertexDisplacementFloatFxGroupEffectTarget: crate::GlobalNamespace::FloatFxGroupEffectTarget, marker = UnityObject {
         fields {
             pub _displacementRanges: crate::UnityEngine::Vector3,
             pub _xAnimationCurve: __il::Gc<crate::UnityEngine::AnimationCurve>,

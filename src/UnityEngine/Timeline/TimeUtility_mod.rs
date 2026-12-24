@@ -17,7 +17,7 @@ cordl_type! {
             static fn ParseTimeSeconds(timeCode: __il::Gc<__il::Il2CppString>, frameRate: f64, defaultValue: f64) -> f64;
             static fn PreviousFrame(_cordl_time: f64, frameRate: f64) -> i32;
             static fn PreviousFrameTime(_cordl_time: f64, frameRate: f64) -> f64;
-            static fn RemoveChar(str: __il::Gc<__il::Il2CppString>, charToRemoveFunc: __il::Gc<crate::System::Func_2<char, bool>>) -> __il::Gc<__il::Il2CppString>;
+            static fn RemoveChar(str: __il::Gc<__il::Il2CppString>, charToRemoveFunc: __il::Gc<crate::System::Func_2<__il::Il2CppChar, bool>>) -> __il::Gc<__il::Il2CppString>;
             static fn RoundToFrame(_cordl_time: f64, frameRate: f64) -> f64;
             static fn TimeAsFrames(timeValue: f64, frameRate: f64, format: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             static fn TimeAsTimeCode(timeValue: f64, frameRate: f64, format: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;

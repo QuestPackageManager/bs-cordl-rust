@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+IconAndTextSegmentedControl")]
 cordl_type! {
     #[il2cpp("HMUI", "IconAndTextSegmentedControl", feature = "HMUI+IconAndTextSegmentedControl")]
-    class IconAndTextSegmentedControl: crate::HMUI::SegmentedControl {
+    class IconAndTextSegmentedControl: crate::HMUI::SegmentedControl, marker = UnityObject {
         implements {
             crate::HMUI::SegmentedControl_IDataSource,
         }

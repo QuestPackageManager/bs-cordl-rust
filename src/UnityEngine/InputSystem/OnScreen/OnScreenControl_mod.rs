@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+OnScreen+OnScreenControl")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.OnScreen", "OnScreenControl", feature = "UnityEngine+InputSystem+OnScreen+OnScreenControl")]
-    class OnScreenControl: crate::UnityEngine::MonoBehaviour {
+    class OnScreenControl: crate::UnityEngine::MonoBehaviour, contract = OnScreenControl_Methods, marker = UnityObject {
         fields {
             pub m_Control: __il::Gc<crate::UnityEngine::InputSystem::InputControl>,
             pub m_NextControlOnDevice: __il::Gc<crate::UnityEngine::InputSystem::OnScreen::OnScreenControl>,
@@ -24,9 +24,9 @@ cordl_type! {
             static fn get_HasAnyActive() -> bool;
             inst fn get_control() -> __il::Gc<crate::UnityEngine::InputSystem::InputControl>;
             inst fn get_controlPath() -> __il::Gc<__il::Il2CppString>;
-            virtual(4) fn get_controlPathInternal() -> __il::Gc<__il::Il2CppString>;
+            abstract(4) fn get_controlPathInternal() -> __il::Gc<__il::Il2CppString>;
             inst fn set_controlPath(value: __il::Gc<__il::Il2CppString>);
-            virtual(5) fn set_controlPathInternal(value: __il::Gc<__il::Il2CppString>);
+            abstract(5) fn set_controlPathInternal(value: __il::Gc<__il::Il2CppString>);
         }
     }
 }

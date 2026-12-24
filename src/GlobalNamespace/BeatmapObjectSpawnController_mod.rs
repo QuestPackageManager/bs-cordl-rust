@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapObjectSpawnController")]
 cordl_type! {
     #[il2cpp("", "BeatmapObjectSpawnController", feature = "BeatmapObjectSpawnController")]
-    class BeatmapObjectSpawnController: crate::UnityEngine::MonoBehaviour {
+    class BeatmapObjectSpawnController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _beatmapObjectSpawnMovementData: __il::Gc<crate::GlobalNamespace::BeatmapObjectSpawnMovementData>,
             pub _beatmapCallbacksController: __il::Gc<crate::GlobalNamespace::BeatmapCallbacksController>,

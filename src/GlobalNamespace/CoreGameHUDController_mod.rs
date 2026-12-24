@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CoreGameHUDController")]
 cordl_type! {
     #[il2cpp("", "CoreGameHUDController", feature = "CoreGameHUDController")]
-    class CoreGameHUDController: crate::UnityEngine::MonoBehaviour {
+    class CoreGameHUDController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _songProgressPanelGO: __il::Gc<crate::UnityEngine::GameObject>,
             pub _relativeScoreGO: __il::Gc<crate::UnityEngine::GameObject>,

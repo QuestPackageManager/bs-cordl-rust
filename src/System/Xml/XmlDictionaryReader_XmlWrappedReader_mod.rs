@@ -41,7 +41,7 @@ cordl_type! {
             virtual(68) fn ReadEndElement();
             virtual(71) fn ReadInnerXml() -> __il::Gc<__il::Il2CppString>;
             virtual(64) fn ReadString() -> __il::Gc<__il::Il2CppString>;
-            virtual(63) fn ReadValueChunk(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) -> i32;
+            virtual(63) fn ReadValueChunk(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) -> i32;
             virtual(58) fn ResolveEntity();
             inst fn _ctor(reader: __il::Gc<crate::System::Xml::XmlReader>, nsMgr: __il::Gc<crate::System::Xml::XmlNamespaceManager>) = ".ctor";
             virtual(39) fn get_AttributeCount() -> i32;
@@ -60,7 +60,7 @@ cordl_type! {
             virtual(9) fn get_NamespaceURI() -> __il::Gc<__il::Il2CppString>;
             virtual(6) fn get_NodeType() -> crate::System::Xml::XmlNodeType;
             virtual(10) fn get_Prefix() -> __il::Gc<__il::Il2CppString>;
-            virtual(16) fn get_QuoteChar() -> char;
+            virtual(16) fn get_QuoteChar() -> __il::Il2CppChar;
             virtual(53) fn get_ReadState() -> crate::System::Xml::ReadState;
             virtual(11) fn get_Value() -> __il::Gc<__il::Il2CppString>;
             virtual(20) fn get_ValueType() -> __il::Gc<crate::System::Type>;

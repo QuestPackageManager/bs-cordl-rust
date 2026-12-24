@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Animator")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Animator", feature = "UnityEngine+Animator")]
-    class Animator: crate::UnityEngine::Behaviour {
+    class Animator: crate::UnityEngine::Behaviour, marker = UnityObject {
         methods {
             inst fn ApplyBuiltinRootMotion();
             static fn ApplyBuiltinRootMotion_Injected(_unity_self: crate::System::IntPtr);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightmapLightsWithIds")]
 cordl_type! {
     #[il2cpp("", "LightmapLightsWithIds", feature = "LightmapLightsWithIds")]
-    class LightmapLightsWithIds: crate::GlobalNamespace::LightWithIds, fields_at = 0x34 {
+    class LightmapLightsWithIds: crate::GlobalNamespace::LightWithIds, fields_at = 0x34, marker = UnityObject {
         fields {
             pub _maxTotalIntensity: f32,
             pub _lightIntensityData: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::LightmapLightsWithIds_LightIntensitiesWithId>>>,

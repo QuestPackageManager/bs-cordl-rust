@@ -16,9 +16,9 @@ cordl_type! {
             inst fn Backtrack();
             inst fn Backwardnext();
             inst fn Bump() -> i32;
-            inst fn CharAt(j: i32) -> char;
+            inst fn CharAt(j: i32) -> __il::Il2CppChar;
             virtual(5) fn FindFirstChar() -> bool;
-            inst fn Forwardcharnext() -> char;
+            inst fn Forwardcharnext() -> __il::Il2CppChar;
             inst fn Forwardchars() -> i32;
             virtual(4) fn Go();
             inst fn Goto(newpos: i32);

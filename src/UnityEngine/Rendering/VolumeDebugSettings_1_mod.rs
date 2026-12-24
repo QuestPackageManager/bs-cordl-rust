@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+VolumeDebugSettings_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "VolumeDebugSettings`1", feature = "UnityEngine+Rendering+VolumeDebugSettings_1")]
-    class VolumeDebugSettings_1<T>: __il::Il2CppObject {
+    class VolumeDebugSettings_1<T>: __il::Il2CppObject, contract = VolumeDebugSettings_1_Methods {
         implements {
             crate::UnityEngine::Rendering::IVolumeDebugSettings,
         }
@@ -37,9 +37,9 @@ cordl_type! {
             static fn get_componentTypes() -> __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::System::Type>>>;
             inst fn get_selectedCamera() -> __il::Gc<crate::UnityEngine::Camera>;
             inst fn get_selectedCameraIndex() -> i32;
-            virtual(20) fn get_selectedCameraLayerMask() -> crate::UnityEngine::LayerMask;
-            virtual(21) fn get_selectedCameraPosition() -> crate::UnityEngine::Vector3;
-            virtual(19) fn get_selectedCameraVolumeStack() -> __il::Gc<crate::UnityEngine::Rendering::VolumeStack>;
+            abstract(20) fn get_selectedCameraLayerMask() -> crate::UnityEngine::LayerMask;
+            abstract(21) fn get_selectedCameraPosition() -> crate::UnityEngine::Vector3;
+            abstract(19) fn get_selectedCameraVolumeStack() -> __il::Gc<crate::UnityEngine::Rendering::VolumeStack>;
             inst fn get_selectedComponent() -> i32;
             inst fn get_selectedComponentType() -> __il::Gc<crate::System::Type>;
             virtual(22) fn get_targetRenderPipeline() -> __il::Gc<crate::System::Type>;

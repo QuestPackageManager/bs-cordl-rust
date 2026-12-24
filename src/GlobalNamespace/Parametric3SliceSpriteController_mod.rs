@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Parametric3SliceSpriteController")]
 cordl_type! {
     #[il2cpp("", "Parametric3SliceSpriteController", feature = "Parametric3SliceSpriteController")]
-    class Parametric3SliceSpriteController: crate::UnityEngine::MonoBehaviour {
+    class Parametric3SliceSpriteController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _widthMultiplier: f32,
             pub width: f32,

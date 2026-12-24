@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DisallowSmallMeshCulling")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DisallowSmallMeshCulling", feature = "UnityEngine+Rendering+DisallowSmallMeshCulling")]
-    class DisallowSmallMeshCulling: crate::UnityEngine::MonoBehaviour {
+    class DisallowSmallMeshCulling: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_AppliedRecursively: bool,
             pub m_applyToChildrenRecursively: bool,

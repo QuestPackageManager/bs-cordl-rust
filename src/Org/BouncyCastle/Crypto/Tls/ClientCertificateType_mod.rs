@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+ClientCertificateType")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "ClientCertificateType", feature = "Org+BouncyCastle+Crypto+Tls+ClientCertificateType")]
-    class ClientCertificateType: __il::Il2CppObject {
+    class ClientCertificateType: __il::Il2CppObject, contract = ClientCertificateType_Methods {
         consts {
             dss_ephemeral_dh_RESERVED: u8 = 6u8;
             dss_fixed_dh: u8 = 4u8;

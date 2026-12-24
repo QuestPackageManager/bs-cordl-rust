@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+Utility+VFXAudioSpectrumBinder")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXAudioSpectrumBinder", feature = "UnityEngine+VFX+Utility+VFXAudioSpectrumBinder")]
-    class VFXAudioSpectrumBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase {
+    class VFXAudioSpectrumBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase, marker = UnityObject {
         fields {
             pub m_CountProperty: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,
             pub m_TextureProperty: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,

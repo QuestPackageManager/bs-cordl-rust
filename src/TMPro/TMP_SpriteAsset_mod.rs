@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TMPro+TMP_SpriteAsset")]
 cordl_type! {
     #[il2cpp("TMPro", "TMP_SpriteAsset", feature = "TMPro+TMP_SpriteAsset")]
-    class TMP_SpriteAsset: crate::TMPro::TMP_Asset {
+    class TMP_SpriteAsset: crate::TMPro::TMP_Asset, marker = UnityObject {
         fields {
             pub m_NameLookup: __il::Gc<crate::System::Collections::Generic::Dictionary_2<i32, i32>>,
             pub m_GlyphIndexLookup: __il::Gc<crate::System::Collections::Generic::Dictionary_2<u32, i32>>,

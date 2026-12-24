@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+Mask")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Mask", feature = "UnityEngine+UI+Mask")]
-    class Mask: crate::UnityEngine::EventSystems::UIBehaviour {
+    class Mask: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::ICanvasRaycastFilter,
             crate::UnityEngine::UI::IMaterialModifier,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+ScrollRect")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "ScrollRect", feature = "UnityEngine+UI+ScrollRect")]
-    class ScrollRect: crate::UnityEngine::EventSystems::UIBehaviour {
+    class ScrollRect: crate::UnityEngine::EventSystems::UIBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IBeginDragHandler,
             crate::UnityEngine::EventSystems::IDragHandler,

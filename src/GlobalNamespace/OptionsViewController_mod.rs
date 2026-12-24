@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OptionsViewController")]
 cordl_type! {
     #[il2cpp("", "OptionsViewController", feature = "OptionsViewController")]
-    class OptionsViewController: crate::HMUI::ViewController {
+    class OptionsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _editAvatarButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _playerOptionsButton: __il::Gc<crate::UnityEngine::UI::Button>,

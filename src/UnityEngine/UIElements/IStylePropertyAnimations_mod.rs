@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+IStylePropertyAnimations")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "IStylePropertyAnimations", feature = "UnityEngine+UIElements+IStylePropertyAnimations")]
-    interface IStylePropertyAnimations {
+    interface IStylePropertyAnimations, contract = IStylePropertyAnimations_Methods {
         methods {
             virtual(22) fn CancelAllAnimations();
             virtual(21) fn CancelAnimation(id: crate::UnityEngine::UIElements::StyleSheets::StylePropertyId);

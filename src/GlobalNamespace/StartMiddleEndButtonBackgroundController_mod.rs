@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StartMiddleEndButtonBackgroundController")]
 cordl_type! {
     #[il2cpp("", "StartMiddleEndButtonBackgroundController", feature = "StartMiddleEndButtonBackgroundController")]
-    class StartMiddleEndButtonBackgroundController: crate::UnityEngine::MonoBehaviour {
+    class StartMiddleEndButtonBackgroundController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _startSprite: __il::Gc<crate::UnityEngine::Sprite>,
             pub _middleSprite: __il::Gc<crate::UnityEngine::Sprite>,

@@ -29,7 +29,7 @@ cordl_type! {
             inst fn _ctor_int4x3_6(v: crate::Unity::Mathematics::int4x3) = ".ctor";
             inst fn _ctor_u32_7(v: u32) = ".ctor";
             inst fn _ctor_uint4x3_8(v: crate::Unity::Mathematics::uint4x3) = ".ctor";
-            inst fn get_Item(index: i32) -> __il::ByRefMut<crate::Unity::Mathematics::float4>;
+            inst fn get_Item(index: i32) -> crate::Unity::Mathematics::float4 as __il::ByRefMut<crate::Unity::Mathematics::float4>;
             static fn op_Addition_f32_float4x3_2(lhs: f32, rhs: crate::Unity::Mathematics::float4x3) -> crate::Unity::Mathematics::float4x3 = "op_Addition";
             static fn op_Addition_float4x3_f32_1(lhs: crate::Unity::Mathematics::float4x3, rhs: f32) -> crate::Unity::Mathematics::float4x3 = "op_Addition";
             static fn op_Addition_float4x3_float4x3_0(lhs: crate::Unity::Mathematics::float4x3, rhs: crate::Unity::Mathematics::float4x3) -> crate::Unity::Mathematics::float4x3 = "op_Addition";

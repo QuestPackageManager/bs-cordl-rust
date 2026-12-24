@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BloomPrePassGraphicsSettingsPresetsSO")]
 cordl_type! {
     #[il2cpp("", "BloomPrePassGraphicsSettingsPresetsSO", feature = "BloomPrePassGraphicsSettingsPresetsSO")]
-    class BloomPrePassGraphicsSettingsPresetsSO: crate::GlobalNamespace::NamedPresetsSO {
+    class BloomPrePassGraphicsSettingsPresetsSO: crate::GlobalNamespace::NamedPresetsSO, marker = UnityObject {
         fields {
             pub _presets: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::BloomPrePassGraphicsSettingsPresetsSO_Preset>>>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Net+Http+IMonoHttpClientHandler")]
 cordl_type! {
     #[il2cpp("System.Net.Http", "IMonoHttpClientHandler", feature = "System+Net+Http+IMonoHttpClientHandler")]
-    interface IMonoHttpClientHandler {
+    interface IMonoHttpClientHandler, contract = IMonoHttpClientHandler_Methods {
         implements {
             crate::System::IDisposable,
         }

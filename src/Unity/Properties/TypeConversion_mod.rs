@@ -40,7 +40,7 @@ cordl_type! {
             static fn DoConvert_ByRefMut10<TDestination>(source: __il::ByRefMut<u16>) -> TDestination = "DoConvert";
             static fn DoConvert_ByRefMut11<TDestination>(source: __il::ByRefMut<u32>) -> TDestination = "DoConvert";
             static fn DoConvert_ByRefMut12<TDestination>(source: __il::ByRefMut<u64>) -> TDestination = "DoConvert";
-            static fn DoConvert_ByRefMut2<TDestination>(source: __il::ByRefMut<char>) -> TDestination = "DoConvert";
+            static fn DoConvert_ByRefMut2<TDestination>(source: __il::ByRefMut<__il::Il2CppChar>) -> TDestination = "DoConvert";
             static fn DoConvert_ByRefMut3<TDestination>(source: __il::ByRefMut<f64>) -> TDestination = "DoConvert";
             static fn DoConvert_ByRefMut4<TDestination>(source: __il::ByRefMut<i16>) -> TDestination = "DoConvert";
             static fn DoConvert_ByRefMut5<TDestination>(source: __il::ByRefMut<i32>) -> TDestination = "DoConvert";

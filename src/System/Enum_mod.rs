@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Enum")]
 cordl_type! {
     #[il2cpp("System", "Enum", feature = "System+Enum")]
-    class Enum: crate::System::ValueType {
+    class Enum: crate::System::ValueType, contract = Enum_Methods {
         implements {
             crate::System::IComparable,
             crate::System::IConvertible,
@@ -48,7 +48,7 @@ cordl_type! {
             static fn Parse__cordl_bool1(enumType: __il::Gc<crate::System::Type>, value: __il::Gc<__il::Il2CppString>, ignoreCase: bool) -> __il::Gc<__il::Il2CppObject> = "Parse";
             inst fn System_IConvertible_ToBoolean(provider: __il::Gc<crate::System::IFormatProvider>) -> bool = "System.IConvertible.ToBoolean";
             inst fn System_IConvertible_ToByte(provider: __il::Gc<crate::System::IFormatProvider>) -> u8 = "System.IConvertible.ToByte";
-            inst fn System_IConvertible_ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> char = "System.IConvertible.ToChar";
+            inst fn System_IConvertible_ToChar(provider: __il::Gc<crate::System::IFormatProvider>) -> __il::Il2CppChar = "System.IConvertible.ToChar";
             inst fn System_IConvertible_ToDateTime(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::DateTime = "System.IConvertible.ToDateTime";
             inst fn System_IConvertible_ToDecimal(provider: __il::Gc<crate::System::IFormatProvider>) -> crate::System::Decimal = "System.IConvertible.ToDecimal";
             inst fn System_IConvertible_ToDouble(provider: __il::Gc<crate::System::IFormatProvider>) -> f64 = "System.IConvertible.ToDouble";
@@ -61,9 +61,9 @@ cordl_type! {
             inst fn System_IConvertible_ToUInt16(provider: __il::Gc<crate::System::IFormatProvider>) -> u16 = "System.IConvertible.ToUInt16";
             inst fn System_IConvertible_ToUInt32(provider: __il::Gc<crate::System::IFormatProvider>) -> u32 = "System.IConvertible.ToUInt32";
             inst fn System_IConvertible_ToUInt64(provider: __il::Gc<crate::System::IFormatProvider>) -> u64 = "System.IConvertible.ToUInt64";
+            static fn ToObject_Il2CppChar9(enumType: __il::Gc<crate::System::Type>, value: __il::Il2CppChar) -> __il::Gc<__il::Il2CppObject> = "ToObject";
             static fn ToObject_Il2CppObject0(enumType: __il::Gc<crate::System::Type>, value: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppObject> = "ToObject";
             static fn ToObject__cordl_bool10(enumType: __il::Gc<crate::System::Type>, value: bool) -> __il::Gc<__il::Il2CppObject> = "ToObject";
-            static fn ToObject__cordl_char9(enumType: __il::Gc<crate::System::Type>, value: char) -> __il::Gc<__il::Il2CppObject> = "ToObject";
             static fn ToObject_i16_2(enumType: __il::Gc<crate::System::Type>, value: i16) -> __il::Gc<__il::Il2CppObject> = "ToObject";
             static fn ToObject_i32_3(enumType: __il::Gc<crate::System::Type>, value: i32) -> __il::Gc<__il::Il2CppObject> = "ToObject";
             static fn ToObject_i64_7(enumType: __il::Gc<crate::System::Type>, value: i64) -> __il::Gc<__il::Il2CppObject> = "ToObject";

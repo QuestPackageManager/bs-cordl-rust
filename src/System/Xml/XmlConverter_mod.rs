@@ -6,8 +6,8 @@ cordl_type! {
         methods {
             static fn IsNegativeZero_f32_0(value: f32) -> bool = "IsNegativeZero";
             static fn IsNegativeZero_f64_1(value: f64) -> bool = "IsNegativeZero";
+            static fn IsWhitespace_Il2CppChar1(ch: __il::Il2CppChar) -> bool = "IsWhitespace";
             static fn IsWhitespace_Il2CppString0(s: __il::Gc<__il::Il2CppString>) -> bool = "IsWhitespace";
-            static fn IsWhitespace__cordl_char1(ch: char) -> bool = "IsWhitespace";
             static fn StripWhitespace(s: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             static fn ToAsciiChars(s: __il::Gc<__il::Il2CppString>, buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32) -> i32;
             static fn ToBoolean_Il2CppArray_i32_i32_1(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) -> bool = "ToBoolean";
@@ -20,7 +20,7 @@ cordl_type! {
             static fn ToCharsR_i64_1(value: i64, chars: __il::Gc<__il::Il2CppArray<u8>>, offset: i32) -> i32 = "ToCharsR";
             static fn ToChars_DateTime_Il2CppArray8(value: crate::System::DateTime, chars: __il::Gc<__il::Il2CppArray<u8>>, offset: i32) -> i32 = "ToChars";
             static fn ToChars_Decimal_Il2CppArray6(value: crate::System::Decimal, buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32) -> i32 = "ToChars";
-            static fn ToChars_Il2CppArray_i32_Il2CppArray_i32_0(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32, chars: __il::Gc<__il::Il2CppArray<char>>, charOffset: i32) -> i32 = "ToChars";
+            static fn ToChars_Il2CppArray_i32_Il2CppArray_i32_0(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32, chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, charOffset: i32) -> i32 = "ToChars";
             static fn ToChars__cordl_bool_Il2CppArray1(value: bool, buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32) -> i32 = "ToChars";
             static fn ToChars_f32_Il2CppArray5(value: f32, buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32) -> i32 = "ToChars";
             static fn ToChars_f64_Il2CppArray4(value: f64, buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32) -> i32 = "ToChars";

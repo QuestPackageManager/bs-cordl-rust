@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ResultObjectiveListItem")]
 cordl_type! {
     #[il2cpp("", "ResultObjectiveListItem", feature = "ResultObjectiveListItem")]
-    class ResultObjectiveListItem: crate::UnityEngine::MonoBehaviour {
+    class ResultObjectiveListItem: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _icon: __il::Gc<crate::UnityEngine::UI::Image>,
             pub _iconGlow: __il::Gc<crate::UnityEngine::UI::Image>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StaticOverridableSpriteColor")]
 cordl_type! {
     #[il2cpp("", "StaticOverridableSpriteColor", feature = "StaticOverridableSpriteColor")]
-    class StaticOverridableSpriteColor: crate::UnityEngine::MonoBehaviour {
+    class StaticOverridableSpriteColor: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _spriteRenderer: __il::Gc<crate::UnityEngine::SpriteRenderer>,
             pub _intensity: f32,

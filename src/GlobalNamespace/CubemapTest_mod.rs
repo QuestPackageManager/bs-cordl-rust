@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CubemapTest")]
 cordl_type! {
     #[il2cpp("", "CubemapTest", feature = "CubemapTest")]
-    class CubemapTest: crate::UnityEngine::MonoBehaviour {
+    class CubemapTest: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _camera: __il::Gc<crate::UnityEngine::Camera>,
             pub _cubemapMaterial: __il::Gc<crate::UnityEngine::Material>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Net+WebResponse")]
 cordl_type! {
     #[il2cpp("System.Net", "WebResponse", feature = "System+Net+WebResponse")]
-    class WebResponse: crate::System::MarshalByRefObject {
+    class WebResponse: crate::System::MarshalByRefObject, contract = WebResponse_Methods {
         implements {
             crate::System::IDisposable,
             crate::System::Runtime::Serialization::ISerializable,

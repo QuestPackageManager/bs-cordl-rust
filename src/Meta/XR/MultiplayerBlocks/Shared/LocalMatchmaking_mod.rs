@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+MultiplayerBlocks+Shared+LocalMatchmaking")]
 cordl_type! {
     #[il2cpp("Meta.XR.MultiplayerBlocks.Shared", "LocalMatchmaking", feature = "Meta+XR+MultiplayerBlocks+Shared+LocalMatchmaking")]
-    class LocalMatchmaking: crate::UnityEngine::MonoBehaviour {
+    class LocalMatchmaking: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub automaticHostOrJoin: bool,
             pub timeDiscoveringInSec: i32,

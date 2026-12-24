@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VRUIControls+VRPointer")]
 cordl_type! {
     #[il2cpp("VRUIControls", "VRPointer", feature = "VRUIControls+VRPointer")]
-    class VRPointer: crate::UnityEngine::MonoBehaviour {
+    class VRPointer: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _leftVRController: __il::Gc<crate::GlobalNamespace::VRController>,
             pub _rightVRController: __il::Gc<crate::GlobalNamespace::VRController>,

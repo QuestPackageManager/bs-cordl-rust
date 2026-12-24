@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Interactions", "KHRSimpleControllerProfile", feature = "UnityEngine+XR+OpenXR+Features+Interactions+KHRSimpleControllerProfile")]
-    class KHRSimpleControllerProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature {
+    class KHRSimpleControllerProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature, marker = UnityObject {
         consts {
             aim: &'static str = "/input/aim/pose";
             featureId: &'static str = "com.unity.openxr.feature.input.khrsimpleprofile";

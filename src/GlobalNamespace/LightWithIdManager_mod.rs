@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightWithIdManager")]
 cordl_type! {
     #[il2cpp("", "LightWithIdManager", feature = "LightWithIdManager")]
-    class LightWithIdManager: crate::UnityEngine::MonoBehaviour {
+    class LightWithIdManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub didChangeSomeColorsThisFrameEvent: __il::Gc<crate::System::Action>,
             pub _lightGroups: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::LightGroup>>>,

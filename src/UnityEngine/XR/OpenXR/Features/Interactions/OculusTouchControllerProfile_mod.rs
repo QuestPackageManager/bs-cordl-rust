@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Interactions", "OculusTouchControllerProfile", feature = "UnityEngine+XR+OpenXR+Features+Interactions+OculusTouchControllerProfile")]
-    class OculusTouchControllerProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature {
+    class OculusTouchControllerProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature, marker = UnityObject {
         consts {
             aim: &'static str = "/input/aim/pose";
             buttonA: &'static str = "/input/a/click";

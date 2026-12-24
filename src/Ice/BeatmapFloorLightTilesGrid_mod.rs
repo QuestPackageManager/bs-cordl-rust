@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Ice+BeatmapFloorLightTilesGrid")]
 cordl_type! {
     #[il2cpp("Ice", "BeatmapFloorLightTilesGrid", feature = "Ice+BeatmapFloorLightTilesGrid")]
-    class BeatmapFloorLightTilesGrid: crate::UnityEngine::MonoBehaviour {
+    class BeatmapFloorLightTilesGrid: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _numberOfRows: i32,
             pub _tileWidth: f32,

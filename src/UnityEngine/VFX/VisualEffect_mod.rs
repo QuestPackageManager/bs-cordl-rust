@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+VisualEffect")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX", "VisualEffect", feature = "UnityEngine+VFX+VisualEffect")]
-    class VisualEffect: crate::UnityEngine::Behaviour {
+    class VisualEffect: crate::UnityEngine::Behaviour, marker = UnityObject {
         fields {
             pub m_cachedEventAttribute: __il::Gc<crate::UnityEngine::VFX::VFXEventAttribute>,
             pub outputEventReceived: __il::Gc<crate::System::Action_1<crate::UnityEngine::VFX::VFXOutputEventArgs>>,

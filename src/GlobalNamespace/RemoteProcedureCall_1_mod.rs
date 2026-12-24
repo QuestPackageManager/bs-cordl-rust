@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RemoteProcedureCall_1")]
 cordl_type! {
     #[il2cpp("", "RemoteProcedureCall`1", feature = "RemoteProcedureCall_1")]
-    class RemoteProcedureCall_1<T0>: crate::GlobalNamespace::RemoteProcedureCall {
+    class RemoteProcedureCall_1<T0>: crate::GlobalNamespace::RemoteProcedureCall, contract = RemoteProcedureCall_1_Methods {
         fields {
             pub _value0: __il::Gc<crate::GlobalNamespace::RemoteProcedureCall_TypeWrapper_1<T0>>,
         }

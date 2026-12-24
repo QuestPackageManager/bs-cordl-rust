@@ -20,7 +20,7 @@ cordl_type! {
             pub m_OverrideProcessors: __il::Gc<__il::Il2CppString>,
         }
         consts {
-            Separator: char = ';';
+            Separator: __il::Il2CppChar = __il::Il2CppChar(';' as u16);
             kSeparatorString: &'static str = ";";
         }
         types {

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FirstPersonFlyingController")]
 cordl_type! {
     #[il2cpp("", "FirstPersonFlyingController", feature = "FirstPersonFlyingController")]
-    class FirstPersonFlyingController: crate::UnityEngine::MonoBehaviour {
+    class FirstPersonFlyingController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _moveSensitivity: f32,
             pub _transform: __il::Gc<crate::UnityEngine::Transform>,

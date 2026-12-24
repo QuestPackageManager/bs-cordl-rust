@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Oculus+Platform+CallbackRunner")]
 cordl_type! {
     #[il2cpp("Oculus.Platform", "CallbackRunner", feature = "Oculus+Platform+CallbackRunner")]
-    class CallbackRunner: crate::UnityEngine::MonoBehaviour {
+    class CallbackRunner: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub IsPersistantBetweenSceneLoads: bool,
         }

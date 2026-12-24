@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSceneVolumeMeshFilter")]
 cordl_type! {
     #[il2cpp("", "OVRSceneVolumeMeshFilter", feature = "OVRSceneVolumeMeshFilter")]
-    class OVRSceneVolumeMeshFilter: crate::UnityEngine::MonoBehaviour {
+    class OVRSceneVolumeMeshFilter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _IsCompleted_k__BackingField: bool,
             pub _mesh: __il::Gc<crate::UnityEngine::Mesh>,

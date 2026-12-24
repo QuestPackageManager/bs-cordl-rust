@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Texture3D")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Texture3D", feature = "UnityEngine+Texture3D")]
-    class Texture3D: crate::UnityEngine::Texture {
+    class Texture3D: crate::UnityEngine::Texture, marker = UnityObject {
         methods {
             inst fn ApplyImpl(updateMipmaps: bool, makeNoLongerReadable: bool);
             static fn ApplyImpl_Injected(_unity_self: crate::System::IntPtr, updateMipmaps: bool, makeNoLongerReadable: bool);

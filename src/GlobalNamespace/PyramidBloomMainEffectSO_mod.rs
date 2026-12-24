@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PyramidBloomMainEffectSO")]
 cordl_type! {
     #[il2cpp("", "PyramidBloomMainEffectSO", feature = "PyramidBloomMainEffectSO")]
-    class PyramidBloomMainEffectSO: crate::GlobalNamespace::MainEffectSO {
+    class PyramidBloomMainEffectSO: crate::GlobalNamespace::MainEffectSO, marker = UnityObject {
         fields {
             pub _bloomRenderer: __il::Gc<crate::GlobalNamespace::PyramidBloomRendererSO>,
             pub _bloomFog: __il::Gc<crate::GlobalNamespace::BloomFogSO>,

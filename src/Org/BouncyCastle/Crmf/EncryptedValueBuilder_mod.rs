@@ -9,7 +9,7 @@ cordl_type! {
             pub padder: __il::Gc<crate::Org::BouncyCastle::Crmf::IEncryptedValuePadder>,
         }
         methods {
-            inst fn Build_Il2CppArray0(revocationPassphrase: __il::Gc<__il::Il2CppArray<char>>) -> __il::Gc<crate::Org::BouncyCastle::Asn1::Crmf::EncryptedValue> = "Build";
+            inst fn Build_Il2CppArray0(revocationPassphrase: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> __il::Gc<crate::Org::BouncyCastle::Asn1::Crmf::EncryptedValue> = "Build";
             inst fn Build_PrivateKeyInfo2(privateKeyInfo: __il::Gc<crate::Org::BouncyCastle::Asn1::Pkcs::PrivateKeyInfo>) -> __il::Gc<crate::Org::BouncyCastle::Asn1::Crmf::EncryptedValue> = "Build";
             inst fn Build_X509Certificate1(holder: __il::Gc<crate::Org::BouncyCastle::X509::X509Certificate>) -> __il::Gc<crate::Org::BouncyCastle::Asn1::Crmf::EncryptedValue> = "Build";
             inst fn EncryptData(data: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<crate::Org::BouncyCastle::Asn1::Crmf::EncryptedValue>;

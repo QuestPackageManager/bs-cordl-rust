@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IMockBeatmapDataProvider")]
 cordl_type! {
     #[il2cpp("", "IMockBeatmapDataProvider", feature = "IMockBeatmapDataProvider")]
-    interface IMockBeatmapDataProvider {
+    interface IMockBeatmapDataProvider, contract = IMockBeatmapDataProvider_Methods {
         implements {
             crate::System::IDisposable,
         }

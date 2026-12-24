@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SaberManager")]
 cordl_type! {
     #[il2cpp("", "SaberManager", feature = "SaberManager")]
-    class SaberManager: crate::UnityEngine::MonoBehaviour {
+    class SaberManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _leftSaber: __il::Gc<crate::GlobalNamespace::Saber>,
             pub _rightSaber: __il::Gc<crate::GlobalNamespace::Saber>,

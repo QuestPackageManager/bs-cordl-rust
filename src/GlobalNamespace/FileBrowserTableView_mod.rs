@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FileBrowserTableView")]
 cordl_type! {
     #[il2cpp("", "FileBrowserTableView", feature = "FileBrowserTableView")]
-    class FileBrowserTableView: crate::UnityEngine::MonoBehaviour {
+    class FileBrowserTableView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::HMUI::TableView_IDataSource,
         }

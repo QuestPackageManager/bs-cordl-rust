@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VFXController")]
 cordl_type! {
     #[il2cpp("", "VFXController", feature = "VFXController")]
-    class VFXController: crate::UnityEngine::MonoBehaviour {
+    class VFXController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _particleSystems: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::ParticleSystem>>>,
             pub _animation: __il::Gc<crate::UnityEngine::Animation>,

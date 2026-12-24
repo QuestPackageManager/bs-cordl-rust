@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+MultiplayerBlocks+Colocation+INetworkMessenger")]
 cordl_type! {
     #[il2cpp("Meta.XR.MultiplayerBlocks.Colocation", "INetworkMessenger", feature = "Meta+XR+MultiplayerBlocks+Colocation+INetworkMessenger")]
-    interface INetworkMessenger {
+    interface INetworkMessenger, contract = INetworkMessenger_Methods {
         methods {
             virtual(6) fn RegisterLocalPlayer(localPlayerId: u64);
             virtual(5) fn SendAnchorShareCompleted(targetPlayerId: u64, shareAndLocalizeParams: crate::Meta::XR::MultiplayerBlocks::Colocation::ShareAndLocalizeParams);

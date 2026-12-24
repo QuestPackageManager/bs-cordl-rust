@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IntervalTree+IIntervalTree_2")]
 cordl_type! {
     #[il2cpp("IntervalTree", "IIntervalTree`2", feature = "IntervalTree+IIntervalTree_2")]
-    interface IIntervalTree_2<TKey, TValue> {
+    interface IIntervalTree_2<TKey, TValue>, contract = IIntervalTree_2_Methods {
         implements {
             crate::System::Collections::Generic::IEnumerable_1<crate::IntervalTree::RangeValuePair_2<TKey, TValue>>,
             crate::System::Collections::IEnumerable,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AudioClipQueue")]
 cordl_type! {
     #[il2cpp("", "AudioClipQueue", feature = "AudioClipQueue")]
-    class AudioClipQueue: crate::UnityEngine::MonoBehaviour {
+    class AudioClipQueue: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioSource: __il::Gc<crate::UnityEngine::AudioSource>,
             pub _queue: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::AudioClipQueue_AudioClipWithDelay>>>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ForwardRendererData")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ForwardRendererData", feature = "UnityEngine+Rendering+Universal+ForwardRendererData")]
-    class ForwardRendererData: crate::UnityEngine::Rendering::Universal::ScriptableRendererData {
+    class ForwardRendererData: crate::UnityEngine::Rendering::Universal::ScriptableRendererData, marker = UnityObject {
         fields {
             pub shaders: __il::Gc<crate::UnityEngine::Rendering::Universal::ForwardRendererData_ShaderResources>,
             pub postProcessData: __il::Gc<crate::UnityEngine::Rendering::Universal::PostProcessData>,

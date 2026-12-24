@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameEnergyUIPanel")]
 cordl_type! {
     #[il2cpp("", "GameEnergyUIPanel", feature = "GameEnergyUIPanel")]
-    class GameEnergyUIPanel: crate::UnityEngine::MonoBehaviour {
+    class GameEnergyUIPanel: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _energyBar: __il::Gc<crate::UnityEngine::UI::Image>,
             pub _playableDirector: __il::Gc<crate::UnityEngine::Playables::PlayableDirector>,

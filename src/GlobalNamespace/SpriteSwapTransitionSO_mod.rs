@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SpriteSwapTransitionSO")]
 cordl_type! {
     #[il2cpp("", "SpriteSwapTransitionSO", feature = "SpriteSwapTransitionSO")]
-    class SpriteSwapTransitionSO: crate::GlobalNamespace::BaseTransitionSO {
+    class SpriteSwapTransitionSO: crate::GlobalNamespace::BaseTransitionSO, marker = UnityObject {
         fields {
             pub _normalSprite: __il::Gc<crate::UnityEngine::Sprite>,
             pub _highlightedSprite: __il::Gc<crate::UnityEngine::Sprite>,

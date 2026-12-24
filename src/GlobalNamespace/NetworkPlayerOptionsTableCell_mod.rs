@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NetworkPlayerOptionsTableCell")]
 cordl_type! {
     #[il2cpp("", "NetworkPlayerOptionsTableCell", feature = "NetworkPlayerOptionsTableCell")]
-    class NetworkPlayerOptionsTableCell: crate::HMUI::TableCell {
+    class NetworkPlayerOptionsTableCell: crate::HMUI::TableCell, marker = UnityObject {
         fields {
             pub _buttons: __il::Gc<__il::Il2CppArray<__il::Gc<crate::UnityEngine::UI::Button>>>,
             pub _buttonTexts: __il::Gc<__il::Il2CppArray<__il::Gc<crate::TMPro::TextMeshProUGUI>>>,

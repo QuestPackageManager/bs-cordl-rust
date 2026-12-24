@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Unity+Properties+ContainerPropertyBag_1")]
 cordl_type! {
     #[il2cpp("Unity.Properties", "ContainerPropertyBag`1", feature = "Unity+Properties+ContainerPropertyBag_1")]
-    class ContainerPropertyBag_1<TContainer>: crate::Unity::Properties::PropertyBag_1<TContainer> {
+    class ContainerPropertyBag_1<TContainer>: crate::Unity::Properties::PropertyBag_1<TContainer>, contract = ContainerPropertyBag_1_Methods {
         implements {
             crate::Unity::Properties::INamedProperties_1<TContainer>,
         }

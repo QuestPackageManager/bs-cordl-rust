@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+BuildingBlocks+BuildingBlock")]
 cordl_type! {
     #[il2cpp("Meta.XR.BuildingBlocks", "BuildingBlock", feature = "Meta+XR+BuildingBlocks+BuildingBlock")]
-    class BuildingBlock: crate::UnityEngine::MonoBehaviour {
+    class BuildingBlock: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub blockId: __il::Gc<__il::Il2CppString>,
             pub instanceId: __il::Gc<__il::Il2CppString>,

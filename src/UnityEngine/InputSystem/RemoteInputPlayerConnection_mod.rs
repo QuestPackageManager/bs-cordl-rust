@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+RemoteInputPlayerConnection")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "RemoteInputPlayerConnection", feature = "UnityEngine+InputSystem+RemoteInputPlayerConnection")]
-    class RemoteInputPlayerConnection: crate::UnityEngine::ScriptableObject {
+    class RemoteInputPlayerConnection: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         implements {
             crate::System::IObservable_1<crate::UnityEngine::InputSystem::InputRemoting_Message>,
             crate::System::IObserver_1<crate::UnityEngine::InputSystem::InputRemoting_Message>,

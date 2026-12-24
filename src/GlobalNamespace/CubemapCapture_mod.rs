@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CubemapCapture")]
 cordl_type! {
     #[il2cpp("", "CubemapCapture", feature = "CubemapCapture")]
-    class CubemapCapture: crate::UnityEngine::MonoBehaviour {
+    class CubemapCapture: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _camera: __il::Gc<crate::UnityEngine::Camera>,
             pub _triggerKey: crate::UnityEngine::InputSystem::Key,

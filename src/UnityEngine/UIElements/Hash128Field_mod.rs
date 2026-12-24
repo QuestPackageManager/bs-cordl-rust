@@ -32,7 +32,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "Hash128Field/Hash128Input", feature = "UnityEngine+UIElements+Hash128Field+Hash128Input")]
     class Hash128Field_Hash128Input: crate::UnityEngine::UIElements::TextInputBaseField_1_TextInputBase<crate::UnityEngine::Hash128> {
         methods {
-            virtual(142) fn AcceptCharacter(c: char) -> bool;
+            virtual(142) fn AcceptCharacter(c: __il::Il2CppChar) -> bool;
             ctor fn New();
             static fn Parse(str: __il::Gc<__il::Il2CppString>) -> crate::UnityEngine::Hash128;
             virtual(141) fn StringToValue(str: __il::Gc<__il::Il2CppString>) -> crate::UnityEngine::Hash128;

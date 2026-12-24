@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Unity+Properties+ISetPropertyBag_2")]
 cordl_type! {
     #[il2cpp("Unity.Properties", "ISetPropertyBag`2", feature = "Unity+Properties+ISetPropertyBag_2")]
-    interface ISetPropertyBag_2<TSet, TElement> {
+    interface ISetPropertyBag_2<TSet, TElement>, contract = ISetPropertyBag_2_Methods {
         implements {
             crate::Unity::Properties::ICollectionPropertyBagAccept_1<TSet>,
             crate::Unity::Properties::ICollectionPropertyBag_2<TSet, TElement>,

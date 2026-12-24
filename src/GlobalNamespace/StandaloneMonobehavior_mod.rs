@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StandaloneMonobehavior")]
 cordl_type! {
     #[il2cpp("", "StandaloneMonobehavior", feature = "StandaloneMonobehavior")]
-    class StandaloneMonobehavior: crate::UnityEngine::MonoBehaviour {
+    class StandaloneMonobehavior: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IStandaloneMonobehavior,
         }

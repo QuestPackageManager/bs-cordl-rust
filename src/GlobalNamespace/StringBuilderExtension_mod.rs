@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("", "StringBuilderExtension", feature = "StringBuilderExtension")]
     class StringBuilderExtension: __il::Il2CppObject {
         consts {
-            kCharZero: char = '0';
+            kCharZero: __il::Il2CppChar = __il::Il2CppChar('0' as u16);
         }
         methods {
             static fn AppendNumber_i32_0(sb: __il::Gc<crate::System::Text::StringBuilder>, number: i32) = "AppendNumber";

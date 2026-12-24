@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SetAnimationPlayAutomatically")]
 cordl_type! {
     #[il2cpp("", "SetAnimationPlayAutomatically", feature = "SetAnimationPlayAutomatically")]
-    class SetAnimationPlayAutomatically: crate::UnityEngine::MonoBehaviour {
+    class SetAnimationPlayAutomatically: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _animationToPlay: __il::Gc<crate::UnityEngine::Animation>,
             pub _determinismConfig: __il::Gc<crate::GlobalNamespace::DeterminismConfig>,

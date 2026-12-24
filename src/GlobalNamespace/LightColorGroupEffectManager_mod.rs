@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightColorGroupEffectManager")]
 cordl_type! {
     #[il2cpp("", "LightColorGroupEffectManager", feature = "LightColorGroupEffectManager")]
-    class LightColorGroupEffectManager: crate::UnityEngine::MonoBehaviour {
+    class LightColorGroupEffectManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _lightGroups: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::LightGroup>>>,
             pub _beatmapCallbacksController: __il::Gc<crate::GlobalNamespace::BeatmapCallbacksController>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+ICameraHistoryReadAccess")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ICameraHistoryReadAccess", feature = "UnityEngine+Rendering+ICameraHistoryReadAccess")]
-    interface ICameraHistoryReadAccess {
+    interface ICameraHistoryReadAccess, contract = ICameraHistoryReadAccess_Methods {
         types {
             #[cfg(feature = "UnityEngine+Rendering+ICameraHistoryReadAccess+HistoryRequestDelegate")]
             pub HistoryRequestDelegate = crate::UnityEngine::Rendering::ICameraHistoryReadAccess_HistoryRequestDelegate;

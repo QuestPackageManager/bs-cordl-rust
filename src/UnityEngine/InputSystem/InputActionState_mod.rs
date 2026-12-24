@@ -69,7 +69,7 @@ cordl_type! {
             inst fn EnableControls_i32_i32_i32_2(mapIndex: i32, controlStartIndex: i32, numControls: i32) = "EnableControls";
             inst fn EnableSingleAction(action: __il::Gc<crate::UnityEngine::InputSystem::InputAction>);
             inst fn EvaluateCompositePartMagnitude(bindingIndex: i32, partNumber: i32) -> f32;
-            inst fn FetchActionState(action: __il::Gc<crate::UnityEngine::InputSystem::InputAction>) -> __il::ByRefMut<crate::UnityEngine::InputSystem::InputActionState_TriggerState>;
+            inst fn FetchActionState(action: __il::Gc<crate::UnityEngine::InputSystem::InputAction>) -> crate::UnityEngine::InputSystem::InputActionState_TriggerState as __il::ByRefMut<crate::UnityEngine::InputSystem::InputActionState_TriggerState>;
             inst fn FetchMapIndices(map: __il::Gc<crate::UnityEngine::InputSystem::InputActionMap>) -> crate::UnityEngine::InputSystem::InputActionState_ActionMapIndices;
             virtual(1) fn Finalize();
             static fn FindAllEnabledActions(result: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::UnityEngine::InputSystem::InputAction>>>) -> i32;
@@ -81,10 +81,10 @@ cordl_type! {
             inst fn GetActionOrNoneString(trigger: __il::ByRefMut<crate::UnityEngine::InputSystem::InputActionState_TriggerState>) -> __il::Gc<__il::Il2CppObject>;
             inst fn GetActionOrNull_ByRefMut1(trigger: __il::ByRefMut<crate::UnityEngine::InputSystem::InputActionState_TriggerState>) -> __il::Gc<crate::UnityEngine::InputSystem::InputAction> = "GetActionOrNull";
             inst fn GetActionOrNull_i32_0(bindingIndex: i32) -> __il::Gc<crate::UnityEngine::InputSystem::InputAction> = "GetActionOrNull";
-            inst fn GetBinding(bindingIndex: i32) -> __il::ByRefMut<crate::UnityEngine::InputSystem::InputBinding>;
+            inst fn GetBinding(bindingIndex: i32) -> crate::UnityEngine::InputSystem::InputBinding as __il::ByRefMut<crate::UnityEngine::InputSystem::InputBinding>;
             inst fn GetBindingIndexInMap(bindingIndex: i32) -> i32;
             inst fn GetBindingIndexInState(mapIndex: i32, bindingIndexInMap: i32) -> i32;
-            inst fn GetBindingState(bindingIndex: i32) -> __il::ByRefMut<crate::UnityEngine::InputSystem::InputActionState_BindingState>;
+            inst fn GetBindingState(bindingIndex: i32) -> crate::UnityEngine::InputSystem::InputActionState_BindingState as __il::ByRefMut<crate::UnityEngine::InputSystem::InputActionState_BindingState>;
             static fn GetComplexityFromMonitorIndex(mapControlAndBindingIndex: i64) -> i32;
             inst fn GetCompositePartPressTime(bindingIndex: i32, partNumber: i32) -> f64;
             inst fn GetControl(trigger: __il::ByRefMut<crate::UnityEngine::InputSystem::InputActionState_TriggerState>) -> __il::Gc<crate::UnityEngine::InputSystem::InputControl>;

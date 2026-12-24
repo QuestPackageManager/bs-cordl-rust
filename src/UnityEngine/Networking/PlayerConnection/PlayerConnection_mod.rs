@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Networking+PlayerConnection+PlayerConnection")]
 cordl_type! {
     #[il2cpp("UnityEngine.Networking.PlayerConnection", "PlayerConnection", feature = "UnityEngine+Networking+PlayerConnection+PlayerConnection")]
-    class PlayerConnection: crate::UnityEngine::ScriptableObject {
+    class PlayerConnection: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         implements {
             crate::UnityEngine::Networking::PlayerConnection::IEditorPlayerConnection,
         }

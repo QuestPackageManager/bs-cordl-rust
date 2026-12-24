@@ -8,7 +8,7 @@ cordl_type! {
         }
         methods {
             inst fn _ctor(value: __il::ByRefMut<T>) = ".ctor";
-            inst fn get_Value() -> __il::ByRefMut<T>;
+            inst fn get_Value() -> T as __il::ByRefMut<T>;
         }
     }
 }

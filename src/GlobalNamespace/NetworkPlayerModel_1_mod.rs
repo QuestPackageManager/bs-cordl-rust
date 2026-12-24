@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NetworkPlayerModel_1")]
 cordl_type! {
     #[il2cpp("", "NetworkPlayerModel`1", feature = "NetworkPlayerModel_1")]
-    class NetworkPlayerModel_1<T>: crate::GlobalNamespace::BaseNetworkPlayerModel {
+    class NetworkPlayerModel_1<T>: crate::GlobalNamespace::BaseNetworkPlayerModel, contract = NetworkPlayerModel_1_Methods, marker = UnityObject {
         implements {
             crate::GlobalNamespace::INetworkPlayerModel,
         }
@@ -47,12 +47,12 @@ cordl_type! {
             virtual(53) fn ConnectionFailed(reason: crate::GlobalNamespace::ConnectionFailedReason);
             virtual(62) fn CreatePartyConnection<T2>(config: __il::Gc<crate::GlobalNamespace::INetworkPlayerModelPartyConfig_1<T2>>) -> bool;
             virtual(61) fn Disconnected(disconnectedReason: crate::GlobalNamespace::DisconnectedReason);
-            virtual(67) fn GetConnectToServerParams(selectionMask: crate::GlobalNamespace::BeatmapLevelSelectionMask, configuration: crate::GlobalNamespace::GameplayServerConfiguration, secret: __il::Gc<__il::Il2CppString>, code: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::GlobalNamespace::IConnectionInitParams_1<T>>;
+            abstract(67) fn GetConnectToServerParams(selectionMask: crate::GlobalNamespace::BeatmapLevelSelectionMask, configuration: crate::GlobalNamespace::GameplayServerConfiguration, secret: __il::Gc<__il::Il2CppString>, code: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::GlobalNamespace::IConnectionInitParams_1<T>>;
             virtual(52) fn GetOtherPlayers() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::GlobalNamespace::INetworkPlayer>>>;
             virtual(51) fn GetPartyPlayers() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::GlobalNamespace::INetworkPlayer>>>;
             inst fn GetPlayer(userId: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::GlobalNamespace::NetworkPlayerModel_1_NetworkPlayer<T>>;
             inst fn GetServer(code: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::GlobalNamespace::NetworkPlayerModel_1_NetworkServer<T>>;
-            virtual(68) fn GetStartClientParams(selectionMask: crate::GlobalNamespace::BeatmapLevelSelectionMask, configuration: crate::GlobalNamespace::GameplayServerConfiguration) -> __il::Gc<crate::GlobalNamespace::IConnectionInitParams_1<T>>;
+            abstract(68) fn GetStartClientParams(selectionMask: crate::GlobalNamespace::BeatmapLevelSelectionMask, configuration: crate::GlobalNamespace::GameplayServerConfiguration) -> __il::Gc<crate::GlobalNamespace::IConnectionInitParams_1<T>>;
             inst fn HandleInviteRequested(player: __il::Gc<crate::GlobalNamespace::INetworkPlayer>);
             inst fn HandleJoinRequested(player: __il::Gc<crate::GlobalNamespace::INetworkPlayer>);
             inst fn HandlePartyChanged(playerModel: __il::Gc<crate::GlobalNamespace::INetworkPlayerModel>);
@@ -64,7 +64,7 @@ cordl_type! {
             virtual(58) fn PlayerOrderChanged(connectedPlayer: __il::Gc<crate::GlobalNamespace::IBeatSaberConnectedPlayer>);
             virtual(56) fn PlayerStateChanged(connectedPlayer: __il::Gc<crate::GlobalNamespace::IBeatSaberConnectedPlayer>);
             inst fn Refresh();
-            virtual(69) fn RefreshPublicServers(localSelectionMask: crate::GlobalNamespace::BeatmapLevelSelectionMask, localConfiguration: crate::GlobalNamespace::GameplayServerConfiguration, onSuccess: __il::Gc<crate::System::Action_1<__il::Gc<crate::System::Collections::Generic::IReadOnlyList_1<crate::GlobalNamespace::PublicServerInfo>>>>, onFailure: __il::Gc<crate::System::Action_1<crate::GlobalNamespace::ConnectionFailedReason>>);
+            abstract(69) fn RefreshPublicServers(localSelectionMask: crate::GlobalNamespace::BeatmapLevelSelectionMask, localConfiguration: crate::GlobalNamespace::GameplayServerConfiguration, onSuccess: __il::Gc<crate::System::Action_1<__il::Gc<crate::System::Collections::Generic::IReadOnlyList_1<crate::GlobalNamespace::PublicServerInfo>>>>, onFailure: __il::Gc<crate::System::Action_1<crate::GlobalNamespace::ConnectionFailedReason>>);
             inst fn ResetMasterServerReachability();
             virtual(8) fn Start();
             virtual(9) fn Update();
@@ -75,14 +75,14 @@ cordl_type! {
             inst fn add_partyRefreshingEvent(value: __il::Gc<crate::System::Action>);
             virtual(44) fn add_partySizeChangedEvent(value: __il::Gc<crate::System::Action_1<i32>>);
             inst fn get_authenticationTokenProviderTask() -> __il::Gc<crate::System::Threading::Tasks::Task_1<__il::Gc<crate::GlobalNamespace::IAuthenticationTokenProvider>>>;
-            virtual(65) fn get_code() -> __il::Gc<__il::Il2CppString>;
+            abstract(65) fn get_code() -> __il::Gc<__il::Il2CppString>;
             inst fn get_connectionManager() -> T;
             virtual(39) fn get_currentPartySize() -> i32;
             virtual(38) fn get_hasNetworkingFailed() -> bool;
             virtual(50) fn get_localPlayerIsPartyOwner() -> bool;
-            virtual(66) fn get_partyOwnerId() -> __il::Gc<__il::Il2CppString>;
+            abstract(66) fn get_partyOwnerId() -> __il::Gc<__il::Il2CppString>;
             inst fn get_publicServers() -> __il::Gc<crate::System::Collections::Generic::IEnumerable_1<__il::Gc<crate::GlobalNamespace::INetworkPlayer>>>;
-            virtual(64) fn get_secret() -> __il::Gc<__il::Il2CppString>;
+            abstract(64) fn get_secret() -> __il::Gc<__il::Il2CppString>;
             virtual(49) fn remove_inviteRequestedEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::INetworkPlayer>>>);
             virtual(47) fn remove_joinRequestedEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::INetworkPlayer>>>);
             virtual(43) fn remove_partyChangedEvent(value: __il::Gc<crate::System::Action_1<__il::Gc<crate::GlobalNamespace::INetworkPlayerModel>>>);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlayerDataAsyncLoader")]
 cordl_type! {
     #[il2cpp("", "PlayerDataAsyncLoader", feature = "PlayerDataAsyncLoader")]
-    class PlayerDataAsyncLoader: crate::BGLib::AppFlow::Initialization::AsyncInstaller {
+    class PlayerDataAsyncLoader: crate::BGLib::AppFlow::Initialization::AsyncInstaller, marker = UnityObject {
         fields {
             pub _playerDataContent: __il::Gc<__il::Il2CppString>,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+SwitchView")]
 cordl_type! {
     #[il2cpp("HMUI", "SwitchView", feature = "HMUI+SwitchView")]
-    class SwitchView: crate::UnityEngine::MonoBehaviour {
+    class SwitchView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _animationType: crate::HMUI::SwitchView_AnimationType,
             pub _normalAnimationClip: __il::Gc<crate::UnityEngine::AnimationClip>,

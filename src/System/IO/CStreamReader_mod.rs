@@ -12,7 +12,7 @@ cordl_type! {
             virtual(14) fn ReadLine() -> __il::Gc<__il::Il2CppString>;
             virtual(13) fn ReadToEnd() -> __il::Gc<__il::Il2CppString>;
             virtual(10) fn Read_0() -> i32 = "Read";
-            virtual(11) fn Read_Il2CppArray_i32_i32_1(dest: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) -> i32 = "Read";
+            virtual(11) fn Read_Il2CppArray_i32_i32_1(dest: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) -> i32 = "Read";
             inst fn _ctor(stream: __il::Gc<crate::System::IO::Stream>, encoding: __il::Gc<crate::System::Text::Encoding>) = ".ctor";
         }
     }

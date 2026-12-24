@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+Utility+VFXTransformBinder")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXTransformBinder", feature = "UnityEngine+VFX+Utility+VFXTransformBinder")]
-    class VFXTransformBinder: crate::UnityEngine::VFX::Utility::VFXSpaceableBinder {
+    class VFXTransformBinder: crate::UnityEngine::VFX::Utility::VFXSpaceableBinder, marker = UnityObject {
         fields {
             pub m_Property: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,
             pub Target: __il::Gc<crate::UnityEngine::Transform>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ColorHueSlider")]
 cordl_type! {
     #[il2cpp("", "ColorHueSlider", feature = "ColorHueSlider")]
-    class ColorHueSlider: crate::HMUI::CircleSlider, fields_at = 0x12c {
+    class ColorHueSlider: crate::HMUI::CircleSlider, fields_at = 0x12c, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerUpHandler,

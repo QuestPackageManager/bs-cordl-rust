@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.RuntimeDebugger", "RuntimeDebuggerOpenXRFeature", feature = "UnityEngine+XR+OpenXR+Features+RuntimeDebugger+RuntimeDebuggerOpenXRFeature")]
-    class RuntimeDebuggerOpenXRFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, fields_at = 0x6c {
+    class RuntimeDebuggerOpenXRFeature: crate::UnityEngine::XR::OpenXR::Features::OpenXRFeature, fields_at = 0x6c, marker = UnityObject {
         fields {
             pub cacheSize: u32,
             pub perThreadCacheSize: u32,

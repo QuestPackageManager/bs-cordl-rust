@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+TlsClient")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "TlsClient", feature = "Org+BouncyCastle+Crypto+Tls+TlsClient")]
-    interface TlsClient {
+    interface TlsClient, contract = TlsClient_Methods {
         implements {
             crate::Org::BouncyCastle::Crypto::Tls::TlsPeer,
         }

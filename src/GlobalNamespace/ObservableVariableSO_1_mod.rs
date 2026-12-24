@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ObservableVariableSO_1")]
 cordl_type! {
     #[il2cpp("", "ObservableVariableSO`1", feature = "ObservableVariableSO_1")]
-    class ObservableVariableSO_1<T>: crate::GlobalNamespace::PersistentScriptableObject {
+    class ObservableVariableSO_1<T>: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IObservableChange,
             crate::GlobalNamespace::IValue_1<T>,

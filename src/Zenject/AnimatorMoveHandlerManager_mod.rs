@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+AnimatorMoveHandlerManager")]
 cordl_type! {
     #[il2cpp("Zenject", "AnimatorMoveHandlerManager", feature = "Zenject+AnimatorMoveHandlerManager")]
-    class AnimatorMoveHandlerManager: crate::UnityEngine::MonoBehaviour {
+    class AnimatorMoveHandlerManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _handlers: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::Zenject::IAnimatorMoveHandler>>>,
         }

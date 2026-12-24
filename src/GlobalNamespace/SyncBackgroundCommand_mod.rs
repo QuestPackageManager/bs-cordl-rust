@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SyncBackgroundCommand")]
 cordl_type! {
     #[il2cpp("", "SyncBackgroundCommand", feature = "SyncBackgroundCommand")]
-    class SyncBackgroundCommand: __il::Il2CppObject {
+    class SyncBackgroundCommand: __il::Il2CppObject, contract = SyncBackgroundCommand_Methods {
         implements {
             crate::GlobalNamespace::IBackgroundCommand,
         }
@@ -11,7 +11,7 @@ cordl_type! {
         }
         methods {
             inst fn Execute() -> __il::Gc<crate::System::Threading::Tasks::Task>;
-            virtual(5) fn ExecuteInternal();
+            abstract(5) fn ExecuteInternal();
             ctor fn New();
             inst fn _ctor() = ".ctor";
             inst fn get_resultTask() -> __il::Gc<crate::System::Threading::Tasks::Task>;

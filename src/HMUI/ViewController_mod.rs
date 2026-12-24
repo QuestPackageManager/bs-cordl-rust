@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+ViewController")]
 cordl_type! {
     #[il2cpp("HMUI", "ViewController", feature = "HMUI+ViewController")]
-    class ViewController: crate::HMUI::ViewControllerBase {
+    class ViewController: crate::HMUI::ViewControllerBase, marker = UnityObject {
         fields {
             pub _buttonBinder_k__BackingField: __il::Gc<crate::HMUI::ButtonBinder>,
             pub _containerViewController: __il::Gc<crate::HMUI::ContainerViewController>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+DecalProjector")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "DecalProjector", feature = "UnityEngine+Rendering+Universal+DecalProjector")]
-    class DecalProjector: crate::UnityEngine::MonoBehaviour {
+    class DecalProjector: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ResourceManagement+AsyncOperations+AsyncOperationBase_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.AsyncOperations", "AsyncOperationBase`1", feature = "UnityEngine+ResourceManagement+AsyncOperations+AsyncOperationBase_1")]
-    class AsyncOperationBase_1<TObject>: __il::Il2CppObject {
+    class AsyncOperationBase_1<TObject>: __il::Il2CppObject, contract = AsyncOperationBase_1_Methods {
         implements {
             crate::UnityEngine::ResourceManagement::AsyncOperations::IAsyncOperation,
         }
@@ -32,7 +32,7 @@ cordl_type! {
             inst fn Complete_Il2CppString__cordl_bool1(result: TObject, success: bool, errorMsg: __il::Gc<__il::Il2CppString>, releaseDependenciesOnFailure: bool) = "Complete";
             inst fn DecrementReferenceCount();
             virtual(29) fn Destroy();
-            virtual(28) fn Execute();
+            abstract(28) fn Execute();
             virtual(32) fn GetDependencies(dependencies: __il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle>>);
             virtual(35) fn GetDownloadStatus(visited: __il::Gc<crate::System::Collections::Generic::HashSet_1<__il::Gc<__il::Il2CppObject>>>) -> crate::UnityEngine::ResourceManagement::AsyncOperations::DownloadStatus;
             inst fn IncrementReferenceCount();

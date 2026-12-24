@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FlyingTextEffect")]
 cordl_type! {
     #[il2cpp("", "FlyingTextEffect", feature = "FlyingTextEffect")]
-    class FlyingTextEffect: crate::GlobalNamespace::FlyingObjectEffect {
+    class FlyingTextEffect: crate::GlobalNamespace::FlyingObjectEffect, marker = UnityObject {
         fields {
             pub _text: __il::Gc<crate::TMPro::TextMeshPro>,
             pub _fadeAnimationCurve: __il::Gc<crate::UnityEngine::AnimationCurve>,

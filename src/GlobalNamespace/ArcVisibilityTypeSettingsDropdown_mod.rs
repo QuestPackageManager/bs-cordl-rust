@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ArcVisibilityTypeSettingsDropdown")]
 cordl_type! {
     #[il2cpp("", "ArcVisibilityTypeSettingsDropdown", feature = "ArcVisibilityTypeSettingsDropdown")]
-    class ArcVisibilityTypeSettingsDropdown: crate::GlobalNamespace::ValueDropdownController_1<crate::GlobalNamespace::ArcVisibilityType> {
+    class ArcVisibilityTypeSettingsDropdown: crate::GlobalNamespace::ValueDropdownController_1<crate::GlobalNamespace::ArcVisibilityType>, marker = UnityObject {
         consts {
             kArcVisibilityHighLocalizationKey: &'static str = "PLAYER_SETTINGS_ARC_VISIBILITY_HIGH";
             kArcVisibilityLowLocalizationKey: &'static str = "PLAYER_SETTINGS_ARC_VISIBILITY_LOW";

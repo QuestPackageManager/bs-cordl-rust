@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SongTimeFixedUpdateController")]
 cordl_type! {
     #[il2cpp("", "SongTimeFixedUpdateController", feature = "SongTimeFixedUpdateController")]
-    class SongTimeFixedUpdateController: crate::UnityEngine::MonoBehaviour {
+    class SongTimeFixedUpdateController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioTimeSource: __il::Gc<crate::GlobalNamespace::IAudioTimeSource>,
             pub songControllerFixedTimeDidUpdateEvent: __il::Gc<crate::System::Action_1<f32>>,

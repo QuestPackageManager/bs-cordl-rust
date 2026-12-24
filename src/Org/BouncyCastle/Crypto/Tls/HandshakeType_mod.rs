@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+HandshakeType")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "HandshakeType", feature = "Org+BouncyCastle+Crypto+Tls+HandshakeType")]
-    class HandshakeType: __il::Il2CppObject {
+    class HandshakeType: __il::Il2CppObject, contract = HandshakeType_Methods {
         consts {
             certificate: u8 = 11u8;
             certificate_request: u8 = 13u8;

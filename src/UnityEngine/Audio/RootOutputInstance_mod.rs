@@ -31,7 +31,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Audio+RootOutputInstance+IControl_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "RootOutputInstance/IControl`1", feature = "UnityEngine+Audio+RootOutputInstance+IControl_1")]
-    interface RootOutputInstance_IControl_1<TRealtime> {
+    interface RootOutputInstance_IControl_1<TRealtime>, contract = RootOutputInstance_IControl_1_Methods {
         implements {
             crate::UnityEngine::Audio::ProcessorInstance_IControl_1<TRealtime>,
         }
@@ -43,12 +43,12 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Audio+RootOutputInstance+IProcessor")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "RootOutputInstance/IProcessor", feature = "UnityEngine+Audio+RootOutputInstance+IProcessor")]
-    interface RootOutputInstance_IProcessor {}
+    interface RootOutputInstance_IProcessor, contract = RootOutputInstance_IProcessor_Methods {}
 }
 #[cfg(feature = "cordl_class_UnityEngine+Audio+RootOutputInstance+IRealtime")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "RootOutputInstance/IRealtime", feature = "UnityEngine+Audio+RootOutputInstance+IRealtime")]
-    interface RootOutputInstance_IRealtime {
+    interface RootOutputInstance_IRealtime, contract = RootOutputInstance_IRealtime_Methods {
         implements {
             crate::UnityEngine::Audio::ProcessorInstance_IRealtime,
         }

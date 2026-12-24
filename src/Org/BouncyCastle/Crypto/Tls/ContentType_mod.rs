@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+ContentType")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "ContentType", feature = "Org+BouncyCastle+Crypto+Tls+ContentType")]
-    class ContentType: __il::Il2CppObject {
+    class ContentType: __il::Il2CppObject, contract = ContentType_Methods {
         consts {
             alert: u8 = 21u8;
             application_data: u8 = 23u8;

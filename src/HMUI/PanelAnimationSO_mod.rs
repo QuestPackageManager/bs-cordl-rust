@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+PanelAnimationSO")]
 cordl_type! {
     #[il2cpp("HMUI", "PanelAnimationSO", feature = "HMUI+PanelAnimationSO")]
-    class PanelAnimationSO: crate::UnityEngine::ScriptableObject {
+    class PanelAnimationSO: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub _duration: f32,
             pub _scaleXAnimationCurve: __il::Gc<crate::UnityEngine::AnimationCurve>,

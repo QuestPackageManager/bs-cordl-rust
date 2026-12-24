@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+PointerManipulator")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "PointerManipulator", feature = "UnityEngine+UIElements+PointerManipulator")]
-    class PointerManipulator: crate::UnityEngine::UIElements::MouseManipulator {
+    class PointerManipulator: crate::UnityEngine::UIElements::MouseManipulator, contract = PointerManipulator_Methods {
         fields {
             pub m_CurrentPointerId: i32,
         }

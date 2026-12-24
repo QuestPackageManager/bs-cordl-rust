@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerDuelConnectedPlayerGameplayAnimator")]
 cordl_type! {
     #[il2cpp("", "MultiplayerDuelConnectedPlayerGameplayAnimator", feature = "MultiplayerDuelConnectedPlayerGameplayAnimator")]
-    class MultiplayerDuelConnectedPlayerGameplayAnimator: crate::GlobalNamespace::MultiplayerGameplayAnimator {
+    class MultiplayerDuelConnectedPlayerGameplayAnimator: crate::GlobalNamespace::MultiplayerGameplayAnimator, marker = UnityObject {
         fields {
             pub _avatarScaleAnimator: __il::Gc<crate::GlobalNamespace::ScaleAnimator>,
             pub _failController: __il::Gc<crate::GlobalNamespace::MultiplayerConnectedPlayerLevelFailController>,

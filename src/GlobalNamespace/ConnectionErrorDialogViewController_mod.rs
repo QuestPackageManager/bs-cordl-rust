@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ConnectionErrorDialogViewController")]
 cordl_type! {
     #[il2cpp("", "ConnectionErrorDialogViewController", feature = "ConnectionErrorDialogViewController")]
-    class ConnectionErrorDialogViewController: crate::GlobalNamespace::SimpleDialogPromptViewController {
+    class ConnectionErrorDialogViewController: crate::GlobalNamespace::SimpleDialogPromptViewController, marker = UnityObject {
         consts {
             kTitleClientDisconnectedLocalizationKey: &'static str = "TITLE_CLIENT_DISCONNECTED";
         }

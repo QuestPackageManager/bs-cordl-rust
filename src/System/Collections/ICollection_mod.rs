@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Collections+ICollection")]
 cordl_type! {
     #[il2cpp("System.Collections", "ICollection", feature = "System+Collections+ICollection")]
-    interface ICollection {
+    interface ICollection, contract = ICollection_Methods {
         implements {
             crate::System::Collections::IEnumerable,
         }

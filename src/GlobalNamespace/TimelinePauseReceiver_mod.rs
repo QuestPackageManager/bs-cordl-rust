@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TimelinePauseReceiver")]
 cordl_type! {
     #[il2cpp("", "TimelinePauseReceiver", feature = "TimelinePauseReceiver")]
-    class TimelinePauseReceiver: crate::UnityEngine::MonoBehaviour {
+    class TimelinePauseReceiver: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::Playables::INotificationReceiver,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+RuntimeElement")]
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "RuntimeElement", feature = "UnityEngine+Timeline+RuntimeElement")]
-    class RuntimeElement: __il::Il2CppObject {
+    class RuntimeElement: __il::Il2CppObject, contract = RuntimeElement_Methods {
         implements {
             crate::UnityEngine::Timeline::IInterval,
         }
@@ -10,14 +10,14 @@ cordl_type! {
             pub _intervalBit_k__BackingField: i32,
         }
         methods {
-            virtual(10) fn DisableAt(localTime: f64, rootDuration: f64, frameData: crate::UnityEngine::Playables::FrameData);
-            virtual(9) fn EvaluateAt(localTime: f64, frameData: crate::UnityEngine::Playables::FrameData);
+            abstract(10) fn DisableAt(localTime: f64, rootDuration: f64, frameData: crate::UnityEngine::Playables::FrameData);
+            abstract(9) fn EvaluateAt(localTime: f64, frameData: crate::UnityEngine::Playables::FrameData);
             ctor fn New();
             inst fn _ctor() = ".ctor";
             inst fn get_intervalBit() -> i32;
-            virtual(7) fn get_intervalEnd() -> i64;
-            virtual(6) fn get_intervalStart() -> i64;
-            virtual(8) fn set_enable(value: bool);
+            abstract(7) fn get_intervalEnd() -> i64;
+            abstract(6) fn get_intervalStart() -> i64;
+            abstract(8) fn set_enable(value: bool);
             inst fn set_intervalBit(value: i32);
         }
     }

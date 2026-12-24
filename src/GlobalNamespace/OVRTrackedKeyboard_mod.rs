@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRTrackedKeyboard")]
 cordl_type! {
     #[il2cpp("", "OVRTrackedKeyboard", feature = "OVRTrackedKeyboard")]
-    class OVRTrackedKeyboard: crate::UnityEngine::MonoBehaviour {
+    class OVRTrackedKeyboard: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _CurrentKeyboardAngleFromUp_k__BackingField: f32,
             pub _TrackingState_k__BackingField: crate::GlobalNamespace::OVRTrackedKeyboard_TrackedKeyboardState,

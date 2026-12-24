@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapDataItem")]
 cordl_type! {
     #[il2cpp("", "BeatmapDataItem", feature = "BeatmapDataItem")]
-    class BeatmapDataItem: __il::Il2CppObject {
+    class BeatmapDataItem: __il::Il2CppObject, contract = BeatmapDataItem_Methods {
         implements {
             crate::System::IComparable_1<__il::Gc<crate::GlobalNamespace::BeatmapDataItem>>,
         }
@@ -21,7 +21,7 @@ cordl_type! {
         methods {
             inst fn CompareTo(b: __il::Gc<crate::GlobalNamespace::BeatmapDataItem>) -> i32;
             virtual(7) fn CompareToWithSameTimeAndExecutionOrder(other: __il::Gc<crate::GlobalNamespace::BeatmapDataItem>) -> i32;
-            virtual(6) fn GetCopy() -> __il::Gc<crate::GlobalNamespace::BeatmapDataItem>;
+            abstract(6) fn GetCopy() -> __il::Gc<crate::GlobalNamespace::BeatmapDataItem>;
             static fn GetTypeId(_cordl_type: __il::Gc<crate::System::Type>) -> i32;
             ctor fn New(_cordl_time: f32, executionOrder: i32, subtypeIdentifier: i32, _cordl_type: crate::GlobalNamespace::BeatmapDataItem_BeatmapDataItemType);
             inst fn _ctor(_cordl_time: f32, executionOrder: i32, subtypeIdentifier: i32, _cordl_type: crate::GlobalNamespace::BeatmapDataItem_BeatmapDataItemType) = ".ctor";

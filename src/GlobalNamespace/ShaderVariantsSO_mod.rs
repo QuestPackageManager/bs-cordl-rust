@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ShaderVariantsSO")]
 cordl_type! {
     #[il2cpp("", "ShaderVariantsSO", feature = "ShaderVariantsSO")]
-    class ShaderVariantsSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class ShaderVariantsSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _shaderVariants: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::ShaderVariantsSO_ShaderVariant>>>,
         }

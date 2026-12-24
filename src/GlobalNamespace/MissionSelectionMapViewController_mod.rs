@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionSelectionMapViewController")]
 cordl_type! {
     #[il2cpp("", "MissionSelectionMapViewController", feature = "MissionSelectionMapViewController")]
-    class MissionSelectionMapViewController: crate::HMUI::ViewController {
+    class MissionSelectionMapViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _mapScrollView: __il::Gc<crate::HMUI::ScrollView>,
             pub _missionNodeSelectionManager: __il::Gc<crate::GlobalNamespace::MissionNodeSelectionManager>,

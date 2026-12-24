@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AnnotatedBeatmapLevelCollectionsViewController")]
 cordl_type! {
     #[il2cpp("", "AnnotatedBeatmapLevelCollectionsViewController", feature = "AnnotatedBeatmapLevelCollectionsViewController")]
-    class AnnotatedBeatmapLevelCollectionsViewController: crate::HMUI::ViewController {
+    class AnnotatedBeatmapLevelCollectionsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _annotatedBeatmapLevelCollectionsGridView: __il::Gc<crate::GlobalNamespace::AnnotatedBeatmapLevelCollectionsGridView>,
             pub _loadingControl: __il::Gc<crate::GlobalNamespace::LoadingControl>,

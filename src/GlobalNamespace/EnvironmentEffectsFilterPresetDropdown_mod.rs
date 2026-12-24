@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnvironmentEffectsFilterPresetDropdown")]
 cordl_type! {
     #[il2cpp("", "EnvironmentEffectsFilterPresetDropdown", feature = "EnvironmentEffectsFilterPresetDropdown")]
-    class EnvironmentEffectsFilterPresetDropdown: crate::GlobalNamespace::ValueDropdownController_1<crate::GlobalNamespace::EnvironmentEffectsFilterPreset> {
+    class EnvironmentEffectsFilterPresetDropdown: crate::GlobalNamespace::ValueDropdownController_1<crate::GlobalNamespace::EnvironmentEffectsFilterPreset>, marker = UnityObject {
         consts {
             kAllEnvironmentEffectsLocalizationKey: &'static str = "PLAYER_SETTINGS_ALL_ENVIRONMENT_EFFECTS";
             kNoEnvironmentEffectsLocalizationKey: &'static str = "PLAYER_SETTINGS_NO_ENVIRONMENT_EFFECTS";

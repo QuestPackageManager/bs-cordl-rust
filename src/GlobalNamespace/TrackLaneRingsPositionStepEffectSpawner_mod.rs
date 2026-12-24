@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TrackLaneRingsPositionStepEffectSpawner")]
 cordl_type! {
     #[il2cpp("", "TrackLaneRingsPositionStepEffectSpawner", feature = "TrackLaneRingsPositionStepEffectSpawner")]
-    class TrackLaneRingsPositionStepEffectSpawner: crate::UnityEngine::MonoBehaviour {
+    class TrackLaneRingsPositionStepEffectSpawner: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _trackLaneRingsManager: __il::Gc<crate::GlobalNamespace::TrackLaneRingsManager>,
             pub _beatmapEventType: crate::GlobalNamespace::BasicBeatmapEventType,

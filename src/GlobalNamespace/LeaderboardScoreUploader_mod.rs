@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LeaderboardScoreUploader")]
 cordl_type! {
     #[il2cpp("", "LeaderboardScoreUploader", feature = "LeaderboardScoreUploader")]
-    class LeaderboardScoreUploader: crate::UnityEngine::MonoBehaviour {
+    class LeaderboardScoreUploader: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub allScoresDidUploadEvent: __il::Gc<crate::System::Action>,
             pub _scoresToUpload: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::LeaderboardScoreUploader_ScoreData>>>,

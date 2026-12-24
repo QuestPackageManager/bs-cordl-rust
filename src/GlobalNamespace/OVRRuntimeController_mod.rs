@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRRuntimeController")]
 cordl_type! {
     #[il2cpp("", "OVRRuntimeController", feature = "OVRRuntimeController")]
-    class OVRRuntimeController: crate::UnityEngine::MonoBehaviour {
+    class OVRRuntimeController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_controller: crate::GlobalNamespace::OVRInput_Controller,
             pub m_controllerModelShader: __il::Gc<crate::UnityEngine::Shader>,

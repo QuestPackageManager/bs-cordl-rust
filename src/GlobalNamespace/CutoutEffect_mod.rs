@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CutoutEffect")]
 cordl_type! {
     #[il2cpp("", "CutoutEffect", feature = "CutoutEffect")]
-    class CutoutEffect: crate::UnityEngine::MonoBehaviour {
+    class CutoutEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _materialPropertyBlockController: __il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>,
             pub _useRandomCutoutOffset: __il::Gc<crate::GlobalNamespace::BoolSO>,

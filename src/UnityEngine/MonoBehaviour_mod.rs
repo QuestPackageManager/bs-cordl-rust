@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+MonoBehaviour")]
 cordl_type! {
     #[il2cpp("UnityEngine", "MonoBehaviour", feature = "UnityEngine+MonoBehaviour")]
-    class MonoBehaviour: crate::UnityEngine::Behaviour {
+    class MonoBehaviour: crate::UnityEngine::Behaviour, marker = UnityObject {
         fields {
             pub m_CancellationTokenSource: __il::Gc<crate::System::Threading::CancellationTokenSource>,
         }

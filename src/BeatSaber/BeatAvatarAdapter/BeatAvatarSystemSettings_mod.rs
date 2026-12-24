@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+BeatAvatarAdapter+BeatAvatarSystemSettings")]
 cordl_type! {
     #[il2cpp("BeatSaber.BeatAvatarAdapter", "BeatAvatarSystemSettings", feature = "BeatSaber+BeatAvatarAdapter+BeatAvatarSystemSettings")]
-    class BeatAvatarSystemSettings: crate::GlobalNamespace::PersistentScriptableObject {
+    class BeatAvatarSystemSettings: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _avatarGameplayPrefab: __il::Gc<crate::UnityEngine::AddressableAssets::AssetReferenceGameObject>,
             pub _avatarResultsPrefab: __il::Gc<crate::UnityEngine::AddressableAssets::AssetReferenceGameObject>,

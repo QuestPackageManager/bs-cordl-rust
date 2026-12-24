@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DeactivateAnimatorOnInputFocusCapture")]
 cordl_type! {
     #[il2cpp("", "DeactivateAnimatorOnInputFocusCapture", feature = "DeactivateAnimatorOnInputFocusCapture")]
-    class DeactivateAnimatorOnInputFocusCapture: crate::UnityEngine::MonoBehaviour {
+    class DeactivateAnimatorOnInputFocusCapture: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _animator: __il::Gc<crate::UnityEngine::Animator>,
             pub _systemState: __il::Gc<crate::GlobalNamespace::IXRSystemState>,

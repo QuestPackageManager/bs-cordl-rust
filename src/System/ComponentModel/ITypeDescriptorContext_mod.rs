@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+ComponentModel+ITypeDescriptorContext")]
 cordl_type! {
     #[il2cpp("System.ComponentModel", "ITypeDescriptorContext", feature = "System+ComponentModel+ITypeDescriptorContext")]
-    interface ITypeDescriptorContext {
+    interface ITypeDescriptorContext, contract = ITypeDescriptorContext_Methods {
         implements {
             crate::System::IServiceProvider,
         }

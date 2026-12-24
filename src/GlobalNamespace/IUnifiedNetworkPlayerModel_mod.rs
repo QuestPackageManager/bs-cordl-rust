@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IUnifiedNetworkPlayerModel")]
 cordl_type! {
     #[il2cpp("", "IUnifiedNetworkPlayerModel", feature = "IUnifiedNetworkPlayerModel")]
-    interface IUnifiedNetworkPlayerModel {
+    interface IUnifiedNetworkPlayerModel, contract = IUnifiedNetworkPlayerModel_Methods {
         implements {
             crate::GlobalNamespace::INetworkPlayerModel,
         }

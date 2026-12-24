@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MoveAndRotateWithMainCamera")]
 cordl_type! {
     #[il2cpp("", "MoveAndRotateWithMainCamera", feature = "MoveAndRotateWithMainCamera")]
-    class MoveAndRotateWithMainCamera: crate::UnityEngine::MonoBehaviour {
+    class MoveAndRotateWithMainCamera: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _mainCamera: __il::Gc<crate::GlobalNamespace::MainCamera>,
             pub _rotationOffset: crate::UnityEngine::Quaternion,

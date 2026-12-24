@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlayerVRControllersManager")]
 cordl_type! {
     #[il2cpp("", "PlayerVRControllersManager", feature = "PlayerVRControllersManager")]
-    class PlayerVRControllersManager: crate::UnityEngine::MonoBehaviour {
+    class PlayerVRControllersManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _leftHandVRController: __il::Gc<crate::GlobalNamespace::VRController>,
             pub _rightHandVRController: __il::Gc<crate::GlobalNamespace::VRController>,

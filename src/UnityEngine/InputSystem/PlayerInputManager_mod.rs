@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+PlayerInputManager")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "PlayerInputManager", feature = "UnityEngine+InputSystem+PlayerInputManager")]
-    class PlayerInputManager: crate::UnityEngine::MonoBehaviour {
+    class PlayerInputManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_NotificationBehavior: crate::UnityEngine::InputSystem::PlayerNotifications,
             pub m_MaxPlayerCount: i32,

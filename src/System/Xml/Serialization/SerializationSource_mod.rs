@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Serialization+SerializationSource")]
 cordl_type! {
     #[il2cpp("System.Xml.Serialization", "SerializationSource", feature = "System+Xml+Serialization+SerializationSource")]
-    class SerializationSource: __il::Il2CppObject {
+    class SerializationSource: __il::Il2CppObject, contract = SerializationSource_Methods {
         fields {
             pub includedTypes: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Type>>>,
             pub namspace: __il::Gc<__il::Il2CppString>,

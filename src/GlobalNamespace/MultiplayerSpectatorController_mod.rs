@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerSpectatorController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerSpectatorController", feature = "MultiplayerSpectatorController")]
-    class MultiplayerSpectatorController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerSpectatorController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _spotManager: __il::Gc<crate::GlobalNamespace::MultiplayerSpectatingSpotManager>,
             pub _songController: __il::Gc<crate::GlobalNamespace::MultiplayerLocalInactivePlayerSongSyncController>,

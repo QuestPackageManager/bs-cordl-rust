@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+BeatAvatarSDK+AvatarPartSO_1")]
 cordl_type! {
     #[il2cpp("BeatSaber.BeatAvatarSDK", "AvatarPartSO`1", feature = "BeatSaber+BeatAvatarSDK+AvatarPartSO_1")]
-    class AvatarPartSO_1<T>: crate::GlobalNamespace::PersistentScriptableObject {
+    class AvatarPartSO_1<T>: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         implements {
             crate::BeatSaber::BeatAvatarSDK::IAvatarPart,
         }

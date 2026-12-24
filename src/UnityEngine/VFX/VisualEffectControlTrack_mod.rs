@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+VisualEffectControlTrack")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX", "VisualEffectControlTrack", feature = "UnityEngine+VFX+VisualEffectControlTrack")]
-    class VisualEffectControlTrack: crate::UnityEngine::Timeline::TrackAsset {
+    class VisualEffectControlTrack: crate::UnityEngine::Timeline::TrackAsset, marker = UnityObject {
         fields {
             pub m_VFXVersion: i32,
             pub reinit: crate::UnityEngine::VFX::VisualEffectControlTrack_ReinitMode,

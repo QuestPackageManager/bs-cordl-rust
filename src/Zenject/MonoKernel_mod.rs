@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+MonoKernel")]
 cordl_type! {
     #[il2cpp("Zenject", "MonoKernel", feature = "Zenject+MonoKernel")]
-    class MonoKernel: crate::UnityEngine::MonoBehaviour {
+    class MonoKernel: crate::UnityEngine::MonoBehaviour, contract = MonoKernel_Methods, marker = UnityObject {
         fields {
             pub _tickableManager: __il::Gc<crate::Zenject::TickableManager>,
             pub _initializableManager: __il::Gc<crate::Zenject::InitializableManager>,

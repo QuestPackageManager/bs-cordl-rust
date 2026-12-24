@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameServersFilterViewController")]
 cordl_type! {
     #[il2cpp("", "GameServersFilterViewController", feature = "GameServersFilterViewController")]
-    class GameServersFilterViewController: crate::HMUI::ViewController {
+    class GameServersFilterViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _filterByDifficultyToggle: __il::Gc<crate::UnityEngine::UI::Toggle>,
             pub _filterByDifficultyButton: __il::Gc<crate::UnityEngine::UI::Button>,

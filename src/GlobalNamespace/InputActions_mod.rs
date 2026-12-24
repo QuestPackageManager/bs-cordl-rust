@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_InputActions")]
 cordl_type! {
     #[il2cpp("", "InputActions", feature = "InputActions")]
-    class InputActions: crate::UnityEngine::MonoBehaviour {
+    class InputActions: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _keyboardManager: __il::Gc<crate::GlobalNamespace::UIKeyboardManager>,
             pub _autoplayKeyEnabled: bool,

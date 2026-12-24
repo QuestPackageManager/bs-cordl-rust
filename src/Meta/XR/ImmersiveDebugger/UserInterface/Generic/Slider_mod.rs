@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+Slider")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "Slider", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+Slider")]
-    class Slider: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Button {
+    class Slider: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Button, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IDragHandler,
             crate::UnityEngine::EventSystems::IEventSystemHandler,

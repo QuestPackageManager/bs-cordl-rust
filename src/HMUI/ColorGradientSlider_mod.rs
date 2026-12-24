@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+ColorGradientSlider")]
 cordl_type! {
     #[il2cpp("HMUI", "ColorGradientSlider", feature = "HMUI+ColorGradientSlider")]
-    class ColorGradientSlider: crate::HMUI::TextSlider {
+    class ColorGradientSlider: crate::HMUI::TextSlider, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerUpHandler,

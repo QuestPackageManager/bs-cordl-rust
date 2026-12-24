@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StandardLevelDetailViewController")]
 cordl_type! {
     #[il2cpp("", "StandardLevelDetailViewController", feature = "StandardLevelDetailViewController")]
-    class StandardLevelDetailViewController: crate::HMUI::ViewController {
+    class StandardLevelDetailViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _standardLevelDetailView: __il::Gc<crate::GlobalNamespace::StandardLevelDetailView>,
             pub _standardLevelBuyView: __il::Gc<crate::GlobalNamespace::StandardLevelBuyView>,

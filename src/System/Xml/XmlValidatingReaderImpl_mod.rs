@@ -81,7 +81,7 @@ cordl_type! {
             inst fn get_Namespaces() -> bool;
             virtual(6) fn get_NodeType() -> crate::System::Xml::XmlNodeType;
             virtual(10) fn get_Prefix() -> __il::Gc<__il::Il2CppString>;
-            virtual(16) fn get_QuoteChar() -> char;
+            virtual(16) fn get_QuoteChar() -> __il::Il2CppChar;
             virtual(53) fn get_ReadState() -> crate::System::Xml::ReadState;
             inst fn get_Schemas() -> __il::Gc<crate::System::Xml::Schema::XmlSchemaCollection>;
             virtual(5) fn get_Settings() -> __il::Gc<crate::System::Xml::XmlReaderSettings>;

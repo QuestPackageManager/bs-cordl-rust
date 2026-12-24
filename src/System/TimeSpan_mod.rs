@@ -37,7 +37,7 @@ cordl_type! {
             virtual(3) fn ToString_0() -> __il::Gc<__il::Il2CppString> = "ToString";
             inst fn ToString_Il2CppString1(format: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString> = "ToString";
             inst fn ToString_Il2CppString_IFormatProvider2(format: __il::Gc<__il::Il2CppString>, formatProvider: __il::Gc<crate::System::IFormatProvider>) -> __il::Gc<__il::Il2CppString> = "ToString";
-            inst fn TryFormat(destination: crate::System::Span_1<char>, charsWritten: __il::ByRefMut<i32>, format: crate::System::ReadOnlySpan_1<char>, formatProvider: __il::Gc<crate::System::IFormatProvider>) -> bool;
+            inst fn TryFormat(destination: crate::System::Span_1<__il::Il2CppChar>, charsWritten: __il::ByRefMut<i32>, format: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, formatProvider: __il::Gc<crate::System::IFormatProvider>) -> bool;
             static fn TryParseExact(input: __il::Gc<__il::Il2CppString>, format: __il::Gc<__il::Il2CppString>, formatProvider: __il::Gc<crate::System::IFormatProvider>, result: __il::ByRefMut<crate::System::TimeSpan>) -> bool;
             inst fn _ctor_i32_i32_i32_1(hours: i32, minutes: i32, seconds: i32) = ".ctor";
             inst fn _ctor_i32_i32_i32_i32_i32_2(days: i32, hours: i32, minutes: i32, seconds: i32, milliseconds: i32) = ".ctor";

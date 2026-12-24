@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ColorSchemeView")]
 cordl_type! {
     #[il2cpp("", "ColorSchemeView", feature = "ColorSchemeView")]
-    class ColorSchemeView: crate::UnityEngine::MonoBehaviour {
+    class ColorSchemeView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _saberAColorImage: __il::Gc<crate::UnityEngine::UI::Image>,
             pub _saberBColorImage: __il::Gc<crate::UnityEngine::UI::Image>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SliderMovement")]
 cordl_type! {
     #[il2cpp("", "SliderMovement", feature = "SliderMovement")]
-    class SliderMovement: crate::UnityEngine::MonoBehaviour {
+    class SliderMovement: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioTimeSyncController: __il::Gc<crate::GlobalNamespace::IAudioTimeSource>,
             pub _variableMovementDataProvider: __il::Gc<crate::GlobalNamespace::IVariableMovementDataProvider>,

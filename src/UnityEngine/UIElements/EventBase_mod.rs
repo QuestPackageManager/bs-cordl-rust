@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+EventBase")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "EventBase", feature = "UnityEngine+UIElements+EventBase")]
-    class EventBase: __il::Il2CppObject {
+    class EventBase: __il::Il2CppObject, contract = EventBase_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -26,10 +26,10 @@ cordl_type! {
             pub LifeCycleStatus = crate::UnityEngine::UIElements::EventBase_LifeCycleStatus;
         }
         methods {
-            virtual(14) fn Acquire();
+            abstract(14) fn Acquire();
             inst fn AssignTimeStamp(_cordl_time: i64);
             virtual(10) fn Dispatch(panel: __il::Gc<crate::UnityEngine::UIElements::BaseVisualElementPanel>);
-            virtual(15) fn Dispose();
+            abstract(15) fn Dispose();
             virtual(13) fn Init();
             inst fn LocalInit();
             inst fn MarkReceivedByDispatcher();

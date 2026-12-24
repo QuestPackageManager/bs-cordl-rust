@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UI+Slider")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Slider", feature = "UnityEngine+UI+Slider")]
-    class Slider: crate::UnityEngine::UI::Selectable {
+    class Slider: crate::UnityEngine::UI::Selectable, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IDragHandler,
             crate::UnityEngine::EventSystems::IEventSystemHandler,

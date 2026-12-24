@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_StandardGameplayInstaller")]
 cordl_type! {
     #[il2cpp("", "StandardGameplayInstaller", feature = "StandardGameplayInstaller")]
-    class StandardGameplayInstaller: crate::Zenject::MonoInstaller {
+    class StandardGameplayInstaller: crate::Zenject::MonoInstaller, marker = UnityObject {
         fields {
             pub _standardSceneSetupData: __il::Gc<crate::GlobalNamespace::StandardGameplaySceneSetupData>,
             pub _gameplayAdditionalInformation: __il::Gc<crate::GlobalNamespace::GameplayAdditionalInformationSetupData>,

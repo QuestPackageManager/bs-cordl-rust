@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ConstantForce")]
 cordl_type! {
     #[il2cpp("UnityEngine", "ConstantForce", feature = "UnityEngine+ConstantForce")]
-    class ConstantForce: crate::UnityEngine::Behaviour {
+    class ConstantForce: crate::UnityEngine::Behaviour, marker = UnityObject {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";

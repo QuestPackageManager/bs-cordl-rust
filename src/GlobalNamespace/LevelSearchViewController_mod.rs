@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelSearchViewController")]
 cordl_type! {
     #[il2cpp("", "LevelSearchViewController", feature = "LevelSearchViewController")]
-    class LevelSearchViewController: crate::HMUI::ViewController {
+    class LevelSearchViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _searchButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _clearFiltersButton: __il::Gc<crate::UnityEngine::UI::Button>,

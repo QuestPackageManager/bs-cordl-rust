@@ -120,7 +120,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_LocalServerConnectionManager+LocalServerConnectionManagerParamsBase")]
 cordl_type! {
     #[il2cpp("", "LocalServerConnectionManager/LocalServerConnectionManagerParamsBase", feature = "LocalServerConnectionManager+LocalServerConnectionManagerParamsBase")]
-    class LocalServerConnectionManager_LocalServerConnectionManagerParamsBase: __il::Il2CppObject {
+    class LocalServerConnectionManager_LocalServerConnectionManagerParamsBase: __il::Il2CppObject, contract = LocalServerConnectionManager_LocalServerConnectionManagerParamsBase_Methods {
         implements {
             crate::GlobalNamespace::IConnectionInitParams_1<__il::Gc<crate::GlobalNamespace::LocalServerConnectionManager>>,
         }

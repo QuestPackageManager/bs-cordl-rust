@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVROverlay")]
 cordl_type! {
     #[il2cpp("", "OVROverlay", feature = "OVROverlay")]
-    class OVROverlay: crate::UnityEngine::MonoBehaviour {
+    class OVROverlay: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub currentOverlayType: crate::GlobalNamespace::OVROverlay_OverlayType,
             pub isDynamic: bool,

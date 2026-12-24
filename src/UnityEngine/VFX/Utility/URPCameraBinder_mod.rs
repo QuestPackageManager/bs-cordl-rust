@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+Utility+URPCameraBinder")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "URPCameraBinder", feature = "UnityEngine+VFX+Utility+URPCameraBinder")]
-    class URPCameraBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase {
+    class URPCameraBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase, marker = UnityObject {
         fields {
             pub AdditionalData: __il::Gc<crate::UnityEngine::Rendering::Universal::UniversalAdditionalCameraData>,
             pub m_Camera: __il::Gc<crate::UnityEngine::Camera>,

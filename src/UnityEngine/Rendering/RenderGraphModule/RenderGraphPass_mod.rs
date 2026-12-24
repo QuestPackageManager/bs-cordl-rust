@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+RenderGraphModule+RenderGraphPass")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule", "RenderGraphPass", feature = "UnityEngine+Rendering+RenderGraphModule+RenderGraphPass")]
-    class RenderGraphPass: __il::Il2CppObject {
+    class RenderGraphPass: __il::Il2CppObject, contract = RenderGraphPass_Methods {
         fields {
             pub _name_k__BackingField: __il::Gc<__il::Il2CppString>,
             pub _index_k__BackingField: i32,
@@ -53,17 +53,17 @@ cordl_type! {
             inst fn ComputeTextureHash(generator: __il::ByRefMut<crate::UnityEngine::Rendering::HashFNV1A32>, handle: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::ResourceHandle>, resources: __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::RenderGraphResourceRegistry>);
             inst fn EnableAsyncCompute(value: bool);
             inst fn EnableFoveatedRasterization(value: bool);
-            virtual(4) fn Execute(renderGraphContext: __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::InternalRenderGraphContext>);
+            abstract(4) fn Execute(renderGraphContext: __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::InternalRenderGraphContext>);
             inst fn GenerateDebugData(value: bool);
-            virtual(7) fn GetRenderFuncHash() -> i32;
+            abstract(7) fn GetRenderFuncHash() -> i32;
             inst fn HasRenderAttachments() -> bool;
-            virtual(6) fn HasRenderFunc() -> bool;
+            abstract(6) fn HasRenderFunc() -> bool;
             inst fn IsAttachment(res: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::TextureHandle>) -> bool;
             inst fn IsRead(res: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::ResourceHandle>) -> bool;
             inst fn IsTransient(res: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::ResourceHandle>) -> bool;
             inst fn IsWritten(res: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::ResourceHandle>) -> bool;
             ctor fn New();
-            virtual(5) fn Release(pool: __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::RenderGraphObjectPool>);
+            abstract(5) fn Release(pool: __il::Gc<crate::UnityEngine::Rendering::RenderGraphModule::RenderGraphObjectPool>);
             inst fn SetColorBuffer(resource: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::TextureHandle>, index: i32);
             inst fn SetColorBufferRaw(resource: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::TextureHandle>, index: i32, accessFlags: crate::UnityEngine::Rendering::RenderGraphModule::AccessFlags, mipLevel: i32, depthSlice: i32);
             inst fn SetDepthBuffer(resource: __il::ByRef<crate::UnityEngine::Rendering::RenderGraphModule::TextureHandle>, flags: crate::UnityEngine::Rendering::RenderGraphModule::DepthAccess);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+IVisualElementScheduledItem")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "IVisualElementScheduledItem", feature = "UnityEngine+UIElements+IVisualElementScheduledItem")]
-    interface IVisualElementScheduledItem {
+    interface IVisualElementScheduledItem, contract = IVisualElementScheduledItem_Methods {
         methods {
             virtual(5) fn Every(intervalMs: i64) -> __il::Gc<crate::UnityEngine::UIElements::IVisualElementScheduledItem>;
             virtual(3) fn ExecuteLater(delayMs: i64);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IPosesSerializer")]
 cordl_type! {
     #[il2cpp("", "IPosesSerializer", feature = "IPosesSerializer")]
-    interface IPosesSerializer {
+    interface IPosesSerializer, contract = IPosesSerializer_Methods {
         methods {
             virtual(2) fn LoadRecording(path: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::GlobalNamespace::PosesRecordingData>;
             virtual(4) fn RecordingCanBeCreated(path: __il::Gc<__il::Il2CppString>) -> bool;

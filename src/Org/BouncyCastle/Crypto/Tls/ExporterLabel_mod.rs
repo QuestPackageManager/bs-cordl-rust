@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+ExporterLabel")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "ExporterLabel", feature = "Org+BouncyCastle+Crypto+Tls+ExporterLabel")]
-    class ExporterLabel: __il::Il2CppObject {
+    class ExporterLabel: __il::Il2CppObject, contract = ExporterLabel_Methods {
         consts {
             client_EAP_encryption: &'static str = "client EAP encryption";
             client_finished: &'static str = "client finished";

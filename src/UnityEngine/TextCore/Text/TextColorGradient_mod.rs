@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+TextCore+Text+TextColorGradient")]
 cordl_type! {
     #[il2cpp("UnityEngine.TextCore.Text", "TextColorGradient", feature = "UnityEngine+TextCore+Text+TextColorGradient")]
-    class TextColorGradient: crate::UnityEngine::ScriptableObject {
+    class TextColorGradient: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub colorMode: crate::UnityEngine::TextCore::Text::ColorGradientMode,
             pub topLeft: crate::UnityEngine::Color,

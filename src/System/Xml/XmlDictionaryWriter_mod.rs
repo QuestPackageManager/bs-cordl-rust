@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+XmlDictionaryWriter")]
 cordl_type! {
     #[il2cpp("System.Xml", "XmlDictionaryWriter", feature = "System+Xml+XmlDictionaryWriter")]
-    class XmlDictionaryWriter: crate::System::Xml::XmlWriter {
+    class XmlDictionaryWriter: crate::System::Xml::XmlWriter, contract = XmlDictionaryWriter_Methods {
         types {
             #[cfg(feature = "System+Xml+XmlDictionaryWriter+XmlWrappedWriter")]
             pub XmlWrappedWriter = crate::System::Xml::XmlDictionaryWriter_XmlWrappedWriter;

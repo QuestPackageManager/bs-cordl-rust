@@ -21,9 +21,9 @@ cordl_type! {
             static fn IsIgnorableForLigature(cp: u32) -> bool;
             static fn IsLowSurrogate(c: u32) -> bool;
             ctor fn New();
-            static fn ToLowerASCIIFast__cordl_char0(c: char) -> char = "ToLowerASCIIFast";
+            static fn ToLowerASCIIFast_Il2CppChar0(c: __il::Il2CppChar) -> __il::Il2CppChar = "ToLowerASCIIFast";
             static fn ToLowerASCIIFast_u32_1(c: u32) -> u32 = "ToLowerASCIIFast";
-            static fn ToUpperASCIIFast__cordl_char0(c: char) -> char = "ToUpperASCIIFast";
+            static fn ToUpperASCIIFast_Il2CppChar0(c: __il::Il2CppChar) -> __il::Il2CppChar = "ToUpperASCIIFast";
             static fn ToUpperASCIIFast_u32_1(c: u32) -> u32 = "ToUpperASCIIFast";
             inst fn _ctor() = ".ctor";
             static fn get_instance() -> __il::Gc<crate::TMPro::TMP_TextParsingUtilities>;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightmapLightWithIdsGroupEntry")]
 cordl_type! {
     #[il2cpp("", "LightmapLightWithIdsGroupEntry", feature = "LightmapLightWithIdsGroupEntry")]
-    class LightmapLightWithIdsGroupEntry: crate::UnityEngine::MonoBehaviour {
+    class LightmapLightWithIdsGroupEntry: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _lightmapLightWithIds: __il::Gc<crate::GlobalNamespace::LightmapLightWithIds>,
             pub _groupLightData: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::GlobalNamespace::LightmapLightWithIdsGroupEntry_GroupLightData>>>,

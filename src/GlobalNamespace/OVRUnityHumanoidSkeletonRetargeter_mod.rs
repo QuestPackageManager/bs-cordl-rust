@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRUnityHumanoidSkeletonRetargeter")]
 cordl_type! {
     #[il2cpp("", "OVRUnityHumanoidSkeletonRetargeter", feature = "OVRUnityHumanoidSkeletonRetargeter")]
-    class OVRUnityHumanoidSkeletonRetargeter: crate::GlobalNamespace::OVRSkeleton {
+    class OVRUnityHumanoidSkeletonRetargeter: crate::GlobalNamespace::OVRSkeleton, marker = UnityObject {
         fields {
             pub _sourceSkeletonData: __il::Gc<crate::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_OVRSkeletonMetadata>,
             pub _sourceSkeletonTPoseData: __il::Gc<crate::GlobalNamespace::OVRUnityHumanoidSkeletonRetargeter_OVRSkeletonMetadata>,

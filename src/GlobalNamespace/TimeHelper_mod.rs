@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TimeHelper")]
 cordl_type! {
     #[il2cpp("", "TimeHelper", feature = "TimeHelper")]
-    class TimeHelper: crate::UnityEngine::MonoBehaviour {
+    class TimeHelper: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _DeltaTime_k__BackingField: f32,
             pub _FixedDeltaTime_k__BackingField: f32,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+Utility+VFXInputTouchBinder")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXInputTouchBinder", feature = "UnityEngine+VFX+Utility+VFXInputTouchBinder")]
-    class VFXInputTouchBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase {
+    class VFXInputTouchBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase, marker = UnityObject {
         fields {
             pub m_TouchEnabledProperty: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,
             pub m_Parameter: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,

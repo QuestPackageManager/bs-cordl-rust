@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+CurvedTextMeshPro")]
 cordl_type! {
     #[il2cpp("HMUI", "CurvedTextMeshPro", feature = "HMUI+CurvedTextMeshPro")]
-    class CurvedTextMeshPro: crate::TMPro::TextMeshProUGUI {
+    class CurvedTextMeshPro: crate::TMPro::TextMeshProUGUI, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IComponentRefresher,
         }

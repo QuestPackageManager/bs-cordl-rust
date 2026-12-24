@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CustomLevelsSettingsAsyncInstaller")]
 cordl_type! {
     #[il2cpp("", "CustomLevelsSettingsAsyncInstaller", feature = "CustomLevelsSettingsAsyncInstaller")]
-    class CustomLevelsSettingsAsyncInstaller: crate::BGLib::AppFlow::Initialization::AsyncInstaller {
+    class CustomLevelsSettingsAsyncInstaller: crate::BGLib::AppFlow::Initialization::AsyncInstaller, marker = UnityObject {
         fields {
             pub _customLevelsEnabled: bool,
         }

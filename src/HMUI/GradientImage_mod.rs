@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+GradientImage")]
 cordl_type! {
     #[il2cpp("HMUI", "GradientImage", feature = "HMUI+GradientImage")]
-    class GradientImage: crate::UnityEngine::UI::Image {
+    class GradientImage: crate::UnityEngine::UI::Image, marker = UnityObject {
         fields {
             pub _color0: crate::UnityEngine::Color,
             pub _color1: crate::UnityEngine::Color,

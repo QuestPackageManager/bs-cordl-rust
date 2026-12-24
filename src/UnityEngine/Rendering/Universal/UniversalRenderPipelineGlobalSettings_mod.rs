@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "UniversalRenderPipelineGlobalSettings", feature = "UnityEngine+Rendering+Universal+UniversalRenderPipelineGlobalSettings")]
-    class UniversalRenderPipelineGlobalSettings: crate::UnityEngine::Rendering::RenderPipelineGlobalSettings_2<__il::Gc<crate::UnityEngine::Rendering::Universal::UniversalRenderPipelineGlobalSettings>, __il::Gc<crate::UnityEngine::Rendering::Universal::UniversalRenderPipeline>> {
+    class UniversalRenderPipelineGlobalSettings: crate::UnityEngine::Rendering::RenderPipelineGlobalSettings_2<__il::Gc<crate::UnityEngine::Rendering::Universal::UniversalRenderPipelineGlobalSettings>, __il::Gc<crate::UnityEngine::Rendering::Universal::UniversalRenderPipeline>>, marker = UnityObject {
         fields {
             pub m_ShaderStrippingSetting: __il::Gc<crate::UnityEngine::Rendering::ShaderStrippingSetting>,
             pub m_URPShaderStrippingSetting: __il::Gc<crate::UnityEngine::Rendering::Universal::URPShaderStrippingSetting>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+UnityExtension+SerializableHashSetBase")]
 cordl_type! {
     #[il2cpp("BGLib.UnityExtension", "SerializableHashSetBase", feature = "BGLib+UnityExtension+SerializableHashSetBase")]
-    class SerializableHashSetBase: __il::Il2CppObject {
+    class SerializableHashSetBase: __il::Il2CppObject, contract = SerializableHashSetBase_Methods {
         types {
             #[cfg(feature = "BGLib+UnityExtension+SerializableHashSetBase+HashSet_1")]
             pub HashSet_1<TValue> = crate::BGLib::UnityExtension::SerializableHashSetBase_HashSet_1<TValue>;
@@ -32,7 +32,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_BGLib+UnityExtension+SerializableHashSetBase+Storage")]
 cordl_type! {
     #[il2cpp("BGLib.UnityExtension", "SerializableHashSetBase/Storage", feature = "BGLib+UnityExtension+SerializableHashSetBase+Storage")]
-    class SerializableHashSetBase_Storage: __il::Il2CppObject {
+    class SerializableHashSetBase_Storage: __il::Il2CppObject, contract = SerializableHashSetBase_Storage_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";

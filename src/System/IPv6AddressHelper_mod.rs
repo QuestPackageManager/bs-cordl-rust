@@ -9,7 +9,7 @@ cordl_type! {
             static fn IsLoopback(numbers: crate::System::ReadOnlySpan_1<u16>) -> bool;
             static fn IsValid(name: __il::Gc<__il::Il2CppObject>, start: i32, end: __il::ByRefMut<i32>) -> bool;
             static fn IsValidStrict(name: __il::Gc<__il::Il2CppObject>, start: i32, end: __il::ByRefMut<i32>) -> bool;
-            static fn Parse(address: crate::System::ReadOnlySpan_1<char>, numbers: __il::Gc<__il::Il2CppObject>, start: i32, scopeId: __il::ByRefMut<__il::Gc<__il::Il2CppString>>);
+            static fn Parse(address: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, numbers: __il::Gc<__il::Il2CppObject>, start: i32, scopeId: __il::ByRefMut<__il::Gc<__il::Il2CppString>>);
             static fn ParseCanonicalName(str: __il::Gc<__il::Il2CppString>, start: i32, isLoopback: __il::ByRefMut<bool>, scopeId: __il::ByRefMut<__il::Gc<__il::Il2CppString>>) -> __il::Gc<__il::Il2CppString>;
             static fn ShouldHaveIpv4Embedded(numbers: crate::System::ReadOnlySpan_1<u16>) -> bool;
         }

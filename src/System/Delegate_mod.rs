@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Delegate")]
 cordl_type! {
     #[il2cpp("System", "Delegate", feature = "System+Delegate")]
-    class Delegate: __il::Il2CppObject {
+    class Delegate: __il::Il2CppObject, contract = Delegate_Methods {
         implements {
             crate::System::ICloneable,
             crate::System::Runtime::Serialization::ISerializable,

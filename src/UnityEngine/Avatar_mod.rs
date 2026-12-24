@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Avatar")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Avatar", feature = "UnityEngine+Avatar")]
-    class Avatar: crate::UnityEngine::Object {
+    class Avatar: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             inst fn GetAxisLength(humanId: i32) -> f32;
             inst fn GetLimitSign(humanId: i32) -> crate::UnityEngine::Vector3;

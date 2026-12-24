@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Signal")]
 cordl_type! {
     #[il2cpp("", "Signal", feature = "Signal")]
-    class Signal: crate::UnityEngine::ScriptableObject {
+    class Signal: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub _event: __il::Gc<crate::System::Action>,
         }

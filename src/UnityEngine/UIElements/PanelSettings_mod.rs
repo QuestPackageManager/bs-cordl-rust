@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+PanelSettings")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "PanelSettings", feature = "UnityEngine+UIElements+PanelSettings")]
-    class PanelSettings: crate::UnityEngine::ScriptableObject {
+    class PanelSettings: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub themeUss: __il::Gc<crate::UnityEngine::UIElements::ThemeStyleSheet>,
             pub m_DisableNoThemeWarning: bool,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerScoreRingManager")]
 cordl_type! {
     #[il2cpp("", "MultiplayerScoreRingManager", feature = "MultiplayerScoreRingManager")]
-    class MultiplayerScoreRingManager: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerScoreRingManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _delayBetweenScoreUpdates: f32,
             pub _centerDistanceOffset: f32,

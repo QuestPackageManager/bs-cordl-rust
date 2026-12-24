@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+Diagnostics+DiagnosticTraceBase")]
 cordl_type! {
     #[il2cpp("System.Runtime.Diagnostics", "DiagnosticTraceBase", feature = "System+Runtime+Diagnostics+DiagnosticTraceBase")]
-    class DiagnosticTraceBase: __il::Il2CppObject {
+    class DiagnosticTraceBase: __il::Il2CppObject, contract = DiagnosticTraceBase_Methods {
         fields {
             pub thisLock: __il::Gc<__il::Il2CppObject>,
             pub tracingEnabled: bool,
@@ -20,12 +20,12 @@ cordl_type! {
             static fn CreateSourceString(source: __il::Gc<__il::Il2CppObject>) -> __il::Gc<__il::Il2CppString>;
             inst fn ExitOrUnloadEventHandler(sender: __il::Gc<__il::Il2CppObject>, e: __il::Gc<crate::System::EventArgs>);
             inst fn FixLevel(level: crate::System::Diagnostics::SourceLevels) -> crate::System::Diagnostics::SourceLevels;
-            virtual(8) fn IsEnabled() -> bool;
+            abstract(8) fn IsEnabled() -> bool;
             inst fn LogTraceFailure(traceString: __il::Gc<__il::Il2CppString>, exception: __il::Gc<crate::System::Exception>);
             ctor fn New(traceSourceName: __il::Gc<__il::Il2CppString>);
             virtual(4) fn OnSetLevel(level: crate::System::Diagnostics::SourceLevels);
-            virtual(7) fn OnShutdownTracing();
-            virtual(6) fn OnUnhandledException(exception: __il::Gc<crate::System::Exception>);
+            abstract(7) fn OnShutdownTracing();
+            abstract(6) fn OnUnhandledException(exception: __il::Gc<crate::System::Exception>);
             inst fn SetLevel(level: crate::System::Diagnostics::SourceLevels);
             inst fn SetTraceSource(traceSource: __il::Gc<crate::System::Diagnostics::TraceSource>);
             inst fn ShouldTraceToTraceSource(level: crate::System::Runtime::TraceEventLevel) -> bool;
@@ -33,7 +33,7 @@ cordl_type! {
             inst fn ShouldTrace_TraceEventType1(_cordl_type: crate::System::Diagnostics::TraceEventType) -> bool = "ShouldTrace";
             inst fn ShutdownTracing();
             static fn StackTraceString(exception: __il::Gc<crate::System::Exception>) -> __il::Gc<__il::Il2CppString>;
-            virtual(9) fn TraceEventLogEvent(_cordl_type: crate::System::Diagnostics::TraceEventType, traceRecord: __il::Gc<crate::System::Runtime::Diagnostics::TraceRecord>);
+            abstract(9) fn TraceEventLogEvent(_cordl_type: crate::System::Diagnostics::TraceEventType, traceRecord: __il::Gc<crate::System::Runtime::Diagnostics::TraceRecord>);
             inst fn UnhandledExceptionHandler(sender: __il::Gc<__il::Il2CppObject>, args: __il::Gc<crate::System::UnhandledExceptionEventArgs>);
             static fn UnsafeRemoveDefaultTraceListener(traceSource: __il::Gc<crate::System::Diagnostics::TraceSource>);
             static fn XmlEncode(text: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;

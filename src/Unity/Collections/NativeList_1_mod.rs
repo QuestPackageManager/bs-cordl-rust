@@ -46,7 +46,7 @@ cordl_type! {
             inst fn Dispose_0() = "Dispose";
             inst fn Dispose_ByRefMut1<U>(allocator: __il::ByRefMut<U>) = "Dispose";
             inst fn Dispose_JobHandle2(inputDeps: crate::Unity::Jobs::JobHandle) -> crate::Unity::Jobs::JobHandle = "Dispose";
-            inst fn ElementAt(index: i32) -> __il::ByRefMut<T>;
+            inst fn ElementAt(index: i32) -> T as __il::ByRefMut<T>;
             inst fn GetEnumerator() -> crate::Unity::Collections::NativeArray_1_Enumerator<T>;
             inst fn GetUnsafeList() -> __il::Gc<__il::Il2CppObject>;
             inst fn Initialize<U>(initialCapacity: i32, allocator: __il::ByRefMut<U>);

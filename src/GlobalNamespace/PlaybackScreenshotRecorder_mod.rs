@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlaybackScreenshotRecorder")]
 cordl_type! {
     #[il2cpp("", "PlaybackScreenshotRecorder", feature = "PlaybackScreenshotRecorder")]
-    class PlaybackScreenshotRecorder: crate::UnityEngine::MonoBehaviour {
+    class PlaybackScreenshotRecorder: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _directory: __il::Gc<__il::Il2CppString>,
             pub _playbackRenderer: __il::Gc<crate::GlobalNamespace::PlaybackRenderer>,

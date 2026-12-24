@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("Newtonsoft.Json.Utilities", "EnumUtils", feature = "Newtonsoft+Json+Utilities+EnumUtils")]
     class EnumUtils: __il::Il2CppObject {
         consts {
-            EnumSeparatorChar: char = ',';
+            EnumSeparatorChar: __il::Il2CppChar = __il::Il2CppChar(',' as u16);
             EnumSeparatorString: &'static str = ", ";
         }
         methods {

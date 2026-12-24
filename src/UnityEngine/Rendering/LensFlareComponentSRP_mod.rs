@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+LensFlareComponentSRP")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "LensFlareComponentSRP", feature = "UnityEngine+Rendering+LensFlareComponentSRP")]
-    class LensFlareComponentSRP: crate::UnityEngine::MonoBehaviour {
+    class LensFlareComponentSRP: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_LensFlareData: __il::Gc<crate::UnityEngine::Rendering::LensFlareDataSRP>,
             pub version: crate::UnityEngine::Rendering::LensFlareComponentSRP_Version,

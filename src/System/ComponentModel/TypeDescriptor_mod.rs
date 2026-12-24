@@ -99,7 +99,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+ComponentModel+TypeDescriptor+IUnimplemented")]
 cordl_type! {
     #[il2cpp("System.ComponentModel", "TypeDescriptor/IUnimplemented", feature = "System+ComponentModel+TypeDescriptor+IUnimplemented")]
-    interface TypeDescriptor_IUnimplemented {}
+    interface TypeDescriptor_IUnimplemented, contract = TypeDescriptor_IUnimplemented_Methods {}
 }
 #[cfg(feature = "cordl_class_System+ComponentModel+TypeDescriptor+MemberDescriptorComparer")]
 cordl_type! {

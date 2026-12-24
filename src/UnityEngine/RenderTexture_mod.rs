@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+RenderTexture")]
 cordl_type! {
     #[il2cpp("UnityEngine", "RenderTexture", feature = "UnityEngine+RenderTexture")]
-    class RenderTexture: crate::UnityEngine::Texture {
+    class RenderTexture: crate::UnityEngine::Texture, marker = UnityObject {
         methods {
             inst fn ApplyDynamicScale();
             static fn ApplyDynamicScale_Injected(_unity_self: crate::System::IntPtr);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+BasicPlayableBehaviour")]
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "BasicPlayableBehaviour", feature = "UnityEngine+Timeline+BasicPlayableBehaviour")]
-    class BasicPlayableBehaviour: crate::UnityEngine::ScriptableObject {
+    class BasicPlayableBehaviour: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         implements {
             crate::UnityEngine::Playables::IPlayableAsset,
             crate::UnityEngine::Playables::IPlayableBehaviour,

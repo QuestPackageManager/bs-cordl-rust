@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CustomLevelLoader")]
 cordl_type! {
     #[il2cpp("", "CustomLevelLoader", feature = "CustomLevelLoader")]
-    class CustomLevelLoader: crate::UnityEngine::MonoBehaviour {
+    class CustomLevelLoader: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::ICustomLevelLoader,
         }

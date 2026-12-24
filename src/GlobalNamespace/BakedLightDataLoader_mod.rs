@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BakedLightDataLoader")]
 cordl_type! {
     #[il2cpp("", "BakedLightDataLoader", feature = "BakedLightDataLoader")]
-    class BakedLightDataLoader: crate::UnityEngine::MonoBehaviour {
+    class BakedLightDataLoader: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _lightmapData: __il::Gc<crate::GlobalNamespace::LightmapDataSO>,
             pub _blackTexture: __il::Gc<crate::UnityEngine::Texture2D>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PageControlElement")]
 cordl_type! {
     #[il2cpp("", "PageControlElement", feature = "PageControlElement")]
-    class PageControlElement: crate::UnityEngine::MonoBehaviour {
+    class PageControlElement: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _rectTransform: __il::Gc<crate::UnityEngine::RectTransform>,
             pub _imageView: __il::Gc<crate::HMUI::ImageView>,

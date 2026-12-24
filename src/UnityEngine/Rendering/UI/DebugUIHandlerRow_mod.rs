@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+UI+DebugUIHandlerRow")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UI", "DebugUIHandlerRow", feature = "UnityEngine+Rendering+UI+DebugUIHandlerRow")]
-    class DebugUIHandlerRow: crate::UnityEngine::Rendering::UI::DebugUIHandlerFoldout {
+    class DebugUIHandlerRow: crate::UnityEngine::Rendering::UI::DebugUIHandlerFoldout, marker = UnityObject {
         fields {
             pub m_Timer: f32,
         }

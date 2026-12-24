@@ -56,7 +56,7 @@ cordl_type! {
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsWorldRenderer/DrawerGroup/BaseDrawer", feature = "UnityEngine+LowLevelPhysics2D+PhysicsWorldRenderer+DrawerGroup+BaseDrawer")]
-    class PhysicsWorldRenderer_DrawerGroup_BaseDrawer: __il::Il2CppObject {
+    class PhysicsWorldRenderer_DrawerGroup_BaseDrawer: __il::Il2CppObject, contract = PhysicsWorldRenderer_DrawerGroup_BaseDrawer_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -76,7 +76,7 @@ cordl_type! {
         }
         methods {
             inst fn Dispose();
-            virtual(5) fn Draw(rendererCommandBuffer: __il::Gc<crate::UnityEngine::Rendering::CommandBuffer>, drawResults: __il::ByRefMut<crate::UnityEngine::LowLevelPhysics2D::PhysicsWorld_DrawResults>, thickness: f32, fillAlpha: f32, transformPlane: crate::UnityEngine::LowLevelPhysics2D::PhysicsWorld_TransformPlane, drawCapacity: i32);
+            abstract(5) fn Draw(rendererCommandBuffer: __il::Gc<crate::UnityEngine::Rendering::CommandBuffer>, drawResults: __il::ByRefMut<crate::UnityEngine::LowLevelPhysics2D::PhysicsWorld_DrawResults>, thickness: f32, fillAlpha: f32, transformPlane: crate::UnityEngine::LowLevelPhysics2D::PhysicsWorld_TransformPlane, drawCapacity: i32);
             inst fn GetMesh() -> __il::Gc<crate::UnityEngine::Mesh>;
             ctor fn New();
             inst fn _ctor() = ".ctor";

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+SignalReceiver")]
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "SignalReceiver", feature = "UnityEngine+Timeline+SignalReceiver")]
-    class SignalReceiver: crate::UnityEngine::MonoBehaviour {
+    class SignalReceiver: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::Playables::INotificationReceiver,
         }

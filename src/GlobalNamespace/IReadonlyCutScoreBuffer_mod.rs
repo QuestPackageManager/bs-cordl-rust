@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IReadonlyCutScoreBuffer")]
 cordl_type! {
     #[il2cpp("", "IReadonlyCutScoreBuffer", feature = "IReadonlyCutScoreBuffer")]
-    interface IReadonlyCutScoreBuffer {
+    interface IReadonlyCutScoreBuffer, contract = IReadonlyCutScoreBuffer_Methods {
         methods {
             virtual(10) fn RegisterDidChangeReceiver(receiver: __il::Gc<crate::GlobalNamespace::ICutScoreBufferDidChangeReceiver>);
             virtual(11) fn RegisterDidFinishReceiver(receiver: __il::Gc<crate::GlobalNamespace::ICutScoreBufferDidFinishReceiver>);

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+Utility+VFXTerrainBinder")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXTerrainBinder", feature = "UnityEngine+VFX+Utility+VFXTerrainBinder")]
-    class VFXTerrainBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase {
+    class VFXTerrainBinder: crate::UnityEngine::VFX::Utility::VFXBinderBase, marker = UnityObject {
         fields {
             pub m_Property: __il::Gc<crate::UnityEngine::VFX::Utility::ExposedProperty>,
             pub Terrain: __il::Gc<crate::UnityEngine::Terrain>,

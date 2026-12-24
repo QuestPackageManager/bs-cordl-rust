@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerScoreItem")]
 cordl_type! {
     #[il2cpp("", "MultiplayerScoreItem", feature = "MultiplayerScoreItem")]
-    class MultiplayerScoreItem: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerScoreItem: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _scoreText: __il::Gc<crate::TMPro::TextMeshProUGUI>,
             pub _nameText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

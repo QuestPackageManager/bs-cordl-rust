@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PrivacyPolicyDisplayViewController")]
 cordl_type! {
     #[il2cpp("", "PrivacyPolicyDisplayViewController", feature = "PrivacyPolicyDisplayViewController")]
-    class PrivacyPolicyDisplayViewController: crate::HMUI::ViewController {
+    class PrivacyPolicyDisplayViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _privacyPolicyView: __il::Gc<crate::GlobalNamespace::PrivacyPolicyView>,
         }

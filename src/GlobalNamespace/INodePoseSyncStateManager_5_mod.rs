@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_INodePoseSyncStateManager_5")]
 cordl_type! {
     #[il2cpp("", "INodePoseSyncStateManager`5", feature = "INodePoseSyncStateManager_5")]
-    interface INodePoseSyncStateManager_5<TStateTable, TType, TState, TSerializable, TDeltaSerializable> {
+    interface INodePoseSyncStateManager_5<TStateTable, TType, TState, TSerializable, TDeltaSerializable>, contract = INodePoseSyncStateManager_5_Methods {
         methods {
             virtual(5) fn ClearBufferedStates();
             virtual(4) fn GetSyncState(i: i32) -> __il::Gc<crate::GlobalNamespace::MultiplayerSyncState_3<TStateTable, TType, TState>>;

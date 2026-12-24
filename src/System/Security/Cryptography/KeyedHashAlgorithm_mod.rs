@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Security+Cryptography+KeyedHashAlgorithm")]
 cordl_type! {
     #[il2cpp("System.Security.Cryptography", "KeyedHashAlgorithm", feature = "System+Security+Cryptography+KeyedHashAlgorithm")]
-    class KeyedHashAlgorithm: crate::System::Security::Cryptography::HashAlgorithm {
+    class KeyedHashAlgorithm: crate::System::Security::Cryptography::HashAlgorithm, contract = KeyedHashAlgorithm_Methods {
         fields {
             pub KeyValue: __il::Gc<__il::Il2CppArray<u8>>,
         }

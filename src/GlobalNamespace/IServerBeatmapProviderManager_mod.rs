@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IServerBeatmapProviderManager")]
 cordl_type! {
     #[il2cpp("", "IServerBeatmapProviderManager", feature = "IServerBeatmapProviderManager")]
-    interface IServerBeatmapProviderManager {
+    interface IServerBeatmapProviderManager, contract = IServerBeatmapProviderManager_Methods {
         implements {
             crate::System::IDisposable,
         }

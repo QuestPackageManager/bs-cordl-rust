@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+Style")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "Style", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+Style")]
-    class Style: crate::UnityEngine::ScriptableObject {
+    class Style: crate::UnityEngine::ScriptableObject, contract = Style_Methods, marker = UnityObject {
         fields {
             pub _instantiated: bool,
         }

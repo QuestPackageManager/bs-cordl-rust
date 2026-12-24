@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+RenderGraphModule+IBaseRenderGraphBuilder")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule", "IBaseRenderGraphBuilder", feature = "UnityEngine+Rendering+RenderGraphModule+IBaseRenderGraphBuilder")]
-    interface IBaseRenderGraphBuilder {
+    interface IBaseRenderGraphBuilder, contract = IBaseRenderGraphBuilder_Methods {
         implements {
             crate::System::IDisposable,
         }

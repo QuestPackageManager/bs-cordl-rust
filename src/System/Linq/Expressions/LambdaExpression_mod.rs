@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+LambdaExpression")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions", "LambdaExpression", feature = "System+Linq+Expressions+LambdaExpression")]
-    class LambdaExpression: crate::System::Linq::Expressions::Expression {
+    class LambdaExpression: crate::System::Linq::Expressions::Expression, contract = LambdaExpression_Methods {
         implements {
             crate::System::Linq::Expressions::IParameterProvider,
         }
@@ -20,12 +20,12 @@ cordl_type! {
             virtual(14) fn get_NameCore() -> __il::Gc<__il::Il2CppString>;
             inst fn get_NodeType() -> crate::System::Linq::Expressions::ExpressionType;
             virtual(17) fn get_ParameterCount() -> i32;
-            virtual(13) fn get_PublicType() -> __il::Gc<crate::System::Type>;
+            abstract(13) fn get_PublicType() -> __il::Gc<crate::System::Type>;
             inst fn get_ReturnType() -> __il::Gc<crate::System::Type>;
             inst fn get_TailCall() -> bool;
             virtual(15) fn get_TailCallCore() -> bool;
             inst fn get_Type() -> __il::Gc<crate::System::Type>;
-            virtual(12) fn get_TypeCore() -> __il::Gc<crate::System::Type>;
+            abstract(12) fn get_TypeCore() -> __il::Gc<crate::System::Type>;
         }
     }
 }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Ocsp+OcspRespStatus")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Ocsp", "OcspRespStatus", feature = "Org+BouncyCastle+Ocsp+OcspRespStatus")]
-    class OcspRespStatus: __il::Il2CppObject {
+    class OcspRespStatus: __il::Il2CppObject, contract = OcspRespStatus_Methods {
         consts {
             InternalError: i32 = 2i32;
             MalformedRequest: i32 = 1i32;

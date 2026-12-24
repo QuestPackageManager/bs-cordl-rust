@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BadNoteCutEffectSpawner")]
 cordl_type! {
     #[il2cpp("", "BadNoteCutEffectSpawner", feature = "BadNoteCutEffectSpawner")]
-    class BadNoteCutEffectSpawner: crate::UnityEngine::MonoBehaviour {
+    class BadNoteCutEffectSpawner: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _failFlyingSpriteSpawner: __il::Gc<crate::GlobalNamespace::FlyingSpriteSpawner>,
             pub _beatmapObjectManager: __il::Gc<crate::GlobalNamespace::BeatmapObjectManager>,

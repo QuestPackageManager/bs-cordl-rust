@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ClothRandomFluctuation")]
 cordl_type! {
     #[il2cpp("", "ClothRandomFluctuation", feature = "ClothRandomFluctuation")]
-    class ClothRandomFluctuation: crate::UnityEngine::MonoBehaviour {
+    class ClothRandomFluctuation: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _cloth: __il::Gc<crate::UnityEngine::Cloth>,
             pub _useLocalExternalFluctuations: bool,

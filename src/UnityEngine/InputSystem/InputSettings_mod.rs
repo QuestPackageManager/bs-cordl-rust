@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputSettings")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputSettings", feature = "UnityEngine+InputSystem+InputSettings")]
-    class InputSettings: crate::UnityEngine::ScriptableObject {
+    class InputSettings: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub m_SupportedDevices: __il::Gc<__il::Il2CppArray<__il::Gc<__il::Il2CppString>>>,
             pub m_UpdateMode: crate::UnityEngine::InputSystem::InputSettings_UpdateMode,

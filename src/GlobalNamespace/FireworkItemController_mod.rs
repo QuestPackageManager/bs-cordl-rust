@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_FireworkItemController")]
 cordl_type! {
     #[il2cpp("", "FireworkItemController", feature = "FireworkItemController")]
-    class FireworkItemController: crate::UnityEngine::MonoBehaviour {
+    class FireworkItemController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _particleSystems: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::FireworkItemController_FireworkItemParticleSystem>>>,
             pub _lights: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::TubeBloomPrePassLight>>>,

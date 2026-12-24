@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DisappearingArrowControllerBase_1")]
 cordl_type! {
     #[il2cpp("", "DisappearingArrowControllerBase`1", feature = "DisappearingArrowControllerBase_1")]
-    class DisappearingArrowControllerBase_1<T>: crate::UnityEngine::MonoBehaviour {
+    class DisappearingArrowControllerBase_1<T>: crate::UnityEngine::MonoBehaviour, contract = DisappearingArrowControllerBase_1_Methods, marker = UnityObject {
         fields {
             pub _transparentObjectMaterialPropertyBlocks: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>>>,
             pub _cubeMeshRenderer: __il::Gc<crate::UnityEngine::MeshRenderer>,
@@ -26,7 +26,7 @@ cordl_type! {
             inst fn OnDestroy();
             inst fn SetArrowTransparency(arrowTransparency: f32);
             inst fn _ctor() = ".ctor";
-            virtual(4) fn get_gameNoteController() -> T;
+            abstract(4) fn get_gameNoteController() -> T;
         }
     }
 }

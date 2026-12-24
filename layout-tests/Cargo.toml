@@ -99,6 +99,8 @@ bs_cordl = { path = "..", features = [
     "cordl_class_UnityEngine+UIElements+VisualElement",
     "cordl_class_UnityEngine+Vector3",
 ] }
+# With the features `bs_cordl` picks.
+libil2cpp = { git = "https://github.com/QuestPackageManager/quest-hook-rs.git", default-features = false }
 
 # Not a member of any workspace above, so `cargo test` works from here.
 [workspace]

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LevelCollectionViewController")]
 cordl_type! {
     #[il2cpp("", "LevelCollectionViewController", feature = "LevelCollectionViewController")]
-    class LevelCollectionViewController: crate::HMUI::ViewController {
+    class LevelCollectionViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _levelCollectionTableView: __il::Gc<crate::GlobalNamespace::LevelCollectionTableView>,
             pub _noDataInfoContainer: __il::Gc<crate::UnityEngine::RectTransform>,

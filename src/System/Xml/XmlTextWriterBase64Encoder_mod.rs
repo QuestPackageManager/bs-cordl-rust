@@ -8,7 +8,7 @@ cordl_type! {
         }
         methods {
             ctor fn New(xmlTextEncoder: __il::Gc<crate::System::Xml::XmlTextEncoder>);
-            virtual(4) fn WriteChars(chars: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32);
+            virtual(4) fn WriteChars(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32);
             inst fn _ctor(xmlTextEncoder: __il::Gc<crate::System::Xml::XmlTextEncoder>) = ".ctor";
         }
     }

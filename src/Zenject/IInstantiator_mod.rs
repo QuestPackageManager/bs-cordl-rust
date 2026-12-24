@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+IInstantiator")]
 cordl_type! {
     #[il2cpp("Zenject", "IInstantiator", feature = "Zenject+IInstantiator")]
-    interface IInstantiator {
+    interface IInstantiator, contract = IInstantiator_Methods {
         methods {
             virtual(36) fn CreateEmptyGameObject(name: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::UnityEngine::GameObject>;
             virtual(8) fn InstantiateComponentOnNewGameObject_0<T>() -> T = "InstantiateComponentOnNewGameObject";

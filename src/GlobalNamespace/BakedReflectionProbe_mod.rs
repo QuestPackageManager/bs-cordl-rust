@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BakedReflectionProbe")]
 cordl_type! {
     #[il2cpp("", "BakedReflectionProbe", feature = "BakedReflectionProbe")]
-    class BakedReflectionProbe: crate::UnityEngine::MonoBehaviour {
+    class BakedReflectionProbe: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _resolutionBeforeDownsample: i32,
             pub _downsampleByHalfCount: i32,

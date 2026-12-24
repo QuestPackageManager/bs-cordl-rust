@@ -88,8 +88,8 @@ cordl_type! {
             inst fn CheckReadSize(_cordl_size: i32);
             inst fn Count() -> i32;
             inst fn EndForEachIndex();
-            inst fn Peek<T>() -> __il::ByRefMut<T>;
-            inst fn Read<T>() -> __il::ByRefMut<T>;
+            inst fn Peek<T>() -> T as __il::ByRefMut<T>;
+            inst fn Read<T>() -> T as __il::ByRefMut<T>;
             inst fn ReadUnsafePtr(_cordl_size: i32) -> __il::Gc<__il::Il2CppObject>;
             inst fn _ctor(stream: __il::ByRefMut<crate::Unity::Collections::NativeStream>) = ".ctor";
             inst fn get_ForEachCount() -> i32;
@@ -105,7 +105,7 @@ cordl_type! {
             pub m_Writer: crate::Unity::Collections::LowLevel::Unsafe::UnsafeStream_Writer,
         }
         methods {
-            inst fn Allocate_0<T>() -> __il::ByRefMut<T> = "Allocate";
+            inst fn Allocate_0<T>() -> T as __il::ByRefMut<T> = "Allocate";
             inst fn Allocate_i32_1(_cordl_size: i32) -> __il::Gc<__il::Il2CppObject> = "Allocate";
             inst fn BeginForEachIndex(foreachIndex: i32);
             inst fn CheckAllocateSize(_cordl_size: i32);

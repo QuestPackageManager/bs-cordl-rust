@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Console")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface", "Console", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Console")]
-    class Console: crate::Meta::XR::ImmersiveDebugger::UserInterface::DebugPanel {
+    class Console: crate::Meta::XR::ImmersiveDebugger::UserInterface::DebugPanel, marker = UnityObject {
         fields {
             pub _Dirty_k__BackingField: bool,
             pub _scrollView: __il::Gc<crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ScrollView>,

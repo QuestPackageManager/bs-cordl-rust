@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+VerticalScrollIndicator")]
 cordl_type! {
     #[il2cpp("HMUI", "VerticalScrollIndicator", feature = "HMUI+VerticalScrollIndicator")]
-    class VerticalScrollIndicator: crate::UnityEngine::MonoBehaviour {
+    class VerticalScrollIndicator: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _handle: __il::Gc<crate::UnityEngine::RectTransform>,
             pub _padding: f32,

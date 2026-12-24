@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+Generic+Flex")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "Flex", feature = "Meta+XR+ImmersiveDebugger+UserInterface+Generic+Flex")]
-    class Flex: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller, fields_at = 0x6c {
+    class Flex: crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::Controller, fields_at = 0x6c, marker = UnityObject {
         fields {
             pub _sizeDelta: crate::UnityEngine::Vector2,
             pub _ScrollViewport_k__BackingField: __il::Gc<crate::Meta::XR::ImmersiveDebugger::UserInterface::Generic::ScrollViewport>,

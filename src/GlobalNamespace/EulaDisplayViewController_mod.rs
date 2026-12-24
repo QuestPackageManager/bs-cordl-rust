@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EulaDisplayViewController")]
 cordl_type! {
     #[il2cpp("", "EulaDisplayViewController", feature = "EulaDisplayViewController")]
-    class EulaDisplayViewController: crate::HMUI::ViewController {
+    class EulaDisplayViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _textPageScrollView: __il::Gc<crate::HMUI::TextPageScrollView>,
             pub _localizedTextAsset: __il::Gc<crate::GlobalNamespace::LocalizedTextAsset>,

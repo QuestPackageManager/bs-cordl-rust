@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+CircleSlider")]
 cordl_type! {
     #[il2cpp("HMUI", "CircleSlider", feature = "HMUI+CircleSlider")]
-    class CircleSlider: crate::UnityEngine::UI::Selectable {
+    class CircleSlider: crate::UnityEngine::UI::Selectable, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IBeginDragHandler,
             crate::UnityEngine::EventSystems::IDragHandler,

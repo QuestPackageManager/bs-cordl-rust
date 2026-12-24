@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+UI+DebugUIHandlerWidget")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UI", "DebugUIHandlerWidget", feature = "UnityEngine+Rendering+UI+DebugUIHandlerWidget")]
-    class DebugUIHandlerWidget: crate::UnityEngine::MonoBehaviour {
+    class DebugUIHandlerWidget: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub colorDefault: crate::UnityEngine::Color,
             pub colorSelected: crate::UnityEngine::Color,

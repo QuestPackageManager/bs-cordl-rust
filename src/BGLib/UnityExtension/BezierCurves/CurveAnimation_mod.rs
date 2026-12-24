@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+UnityExtension+BezierCurves+CurveAnimation")]
 cordl_type! {
     #[il2cpp("BGLib.UnityExtension.BezierCurves", "CurveAnimation", feature = "BGLib+UnityExtension+BezierCurves+CurveAnimation")]
-    class CurveAnimation: crate::UnityEngine::MonoBehaviour {
+    class CurveAnimation: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _bezierCurve: __il::Gc<crate::BGLib::UnityExtension::BezierCurves::BaseBezierCurve>,
             pub _duration: f32,

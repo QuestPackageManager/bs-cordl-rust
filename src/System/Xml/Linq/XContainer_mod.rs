@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Linq+XContainer")]
 cordl_type! {
     #[il2cpp("System.Xml.Linq", "XContainer", feature = "System+Xml+Linq+XContainer")]
-    class XContainer: crate::System::Xml::Linq::XNode {
+    class XContainer: crate::System::Xml::Linq::XNode, contract = XContainer_Methods {
         fields {
             pub content: __il::Gc<__il::Il2CppObject>,
         }

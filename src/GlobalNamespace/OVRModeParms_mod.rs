@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRModeParms")]
 cordl_type! {
     #[il2cpp("", "OVRModeParms", feature = "OVRModeParms")]
-    class OVRModeParms: crate::UnityEngine::MonoBehaviour {
+    class OVRModeParms: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub resetButton: crate::GlobalNamespace::OVRInput_RawButton,
         }

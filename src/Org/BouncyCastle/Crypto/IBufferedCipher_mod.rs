@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+IBufferedCipher")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto", "IBufferedCipher", feature = "Org+BouncyCastle+Crypto+IBufferedCipher")]
-    interface IBufferedCipher {
+    interface IBufferedCipher, contract = IBufferedCipher_Methods {
         methods {
             virtual(11) fn DoFinal_0() -> __il::Gc<__il::Il2CppArray<u8>> = "DoFinal";
             virtual(12) fn DoFinal_Il2CppArray1(input: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<__il::Il2CppArray<u8>> = "DoFinal";

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+IPlayerEditorConnectionNative")]
 cordl_type! {
     #[il2cpp("UnityEngine", "IPlayerEditorConnectionNative", feature = "UnityEngine+IPlayerEditorConnectionNative")]
-    interface IPlayerEditorConnectionNative {
+    interface IPlayerEditorConnectionNative, contract = IPlayerEditorConnectionNative_Methods {
         methods {
             virtual(1) fn DisconnectAll();
             virtual(0) fn Initialize();

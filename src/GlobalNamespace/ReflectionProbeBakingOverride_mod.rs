@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ReflectionProbeBakingOverride")]
 cordl_type! {
     #[il2cpp("", "ReflectionProbeBakingOverride", feature = "ReflectionProbeBakingOverride")]
-    class ReflectionProbeBakingOverride: crate::UnityEngine::MonoBehaviour {
+    class ReflectionProbeBakingOverride: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _stateHandling: crate::GlobalNamespace::ReflectionProbeBakingOverride_ActiveStateHandling,
             pub _setPosition: bool,

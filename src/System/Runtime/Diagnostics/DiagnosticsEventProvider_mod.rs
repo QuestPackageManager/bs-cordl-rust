@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+Diagnostics+DiagnosticsEventProvider")]
 cordl_type! {
     #[il2cpp("System.Runtime.Diagnostics", "DiagnosticsEventProvider", feature = "System+Runtime+Diagnostics+DiagnosticsEventProvider")]
-    class DiagnosticsEventProvider: __il::Il2CppObject {
+    class DiagnosticsEventProvider: __il::Il2CppObject, contract = DiagnosticsEventProvider_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -31,7 +31,7 @@ cordl_type! {
             inst fn IsEnabled_u8_i64_1(level: u8, keywords: i64) -> bool = "IsEnabled";
             inst fn IsEventEnabled(eventDescriptor: __il::ByRefMut<crate::System::Runtime::Diagnostics::EventDescriptor>) -> bool;
             ctor fn New(providerGuid: crate::System::Guid);
-            virtual(6) fn OnControllerCommand();
+            abstract(6) fn OnControllerCommand();
             static fn SetActivityId(id: __il::ByRefMut<crate::System::Guid>);
             static fn SetLastError(error: i32);
             inst fn WriteEvent_Il2CppString0(eventDescriptor: __il::ByRefMut<crate::System::Runtime::Diagnostics::EventDescriptor>, eventTraceActivity: __il::Gc<crate::System::Runtime::Diagnostics::EventTraceActivity>, data: __il::Gc<__il::Il2CppString>) -> bool = "WriteEvent";

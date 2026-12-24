@@ -9,8 +9,8 @@ cordl_type! {
             pub _Text_k__BackingField: __il::Gc<__il::Il2CppString>,
         }
         methods {
-            inst fn GetLeftSubstring() -> crate::System::ReadOnlySpan_1<char>;
-            inst fn GetRightSubstring() -> crate::System::ReadOnlySpan_1<char>;
+            inst fn GetLeftSubstring() -> crate::System::ReadOnlySpan_1<__il::Il2CppChar>;
+            inst fn GetRightSubstring() -> crate::System::ReadOnlySpan_1<__il::Il2CppChar>;
             ctor fn New_1();
             ctor fn New_Il2CppString_i32_i32_0(text: __il::Gc<__il::Il2CppString>, index: i32, length: i32);
             virtual(3) fn ToString() -> __il::Gc<__il::Il2CppString>;

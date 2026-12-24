@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Newtonsoft+Json+Serialization+JsonContract")]
 cordl_type! {
     #[il2cpp("Newtonsoft.Json.Serialization", "JsonContract", feature = "Newtonsoft+Json+Serialization+JsonContract")]
-    class JsonContract: __il::Il2CppObject {
+    class JsonContract: __il::Il2CppObject, contract = JsonContract_Methods {
         fields {
             pub IsNullable: bool,
             pub IsConvertable: bool,

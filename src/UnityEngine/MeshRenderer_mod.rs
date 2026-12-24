@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+MeshRenderer")]
 cordl_type! {
     #[il2cpp("UnityEngine", "MeshRenderer", feature = "UnityEngine+MeshRenderer")]
-    class MeshRenderer: crate::UnityEngine::Renderer {
+    class MeshRenderer: crate::UnityEngine::Renderer, marker = UnityObject {
         methods {
             inst fn DontStripMeshRenderer();
             inst fn GetShaderUserValue() -> u32;

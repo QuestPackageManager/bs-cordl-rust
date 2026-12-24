@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightWithIdMonoBehaviour")]
 cordl_type! {
     #[il2cpp("", "LightWithIdMonoBehaviour", feature = "LightWithIdMonoBehaviour")]
-    class LightWithIdMonoBehaviour: crate::UnityEngine::MonoBehaviour {
+    class LightWithIdMonoBehaviour: crate::UnityEngine::MonoBehaviour, contract = LightWithIdMonoBehaviour_Methods, marker = UnityObject {
         implements {
             crate::GlobalNamespace::ILightWithId,
         }
@@ -14,7 +14,7 @@ cordl_type! {
             pub _isRegistered: bool,
         }
         methods {
-            virtual(11) fn ColorWasSet(color: crate::UnityEngine::Color);
+            abstract(11) fn ColorWasSet(color: crate::UnityEngine::Color);
             ctor fn New();
             virtual(14) fn OnDisable();
             virtual(12) fn OnEnable();

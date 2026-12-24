@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Texture2D")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Texture2D", feature = "UnityEngine+Texture2D")]
-    class Texture2D: crate::UnityEngine::Texture {
+    class Texture2D: crate::UnityEngine::Texture, marker = UnityObject {
         consts {
             streamingMipmapsPriorityMax: i32 = 127i32;
             streamingMipmapsPriorityMin: i32 = -128i32;

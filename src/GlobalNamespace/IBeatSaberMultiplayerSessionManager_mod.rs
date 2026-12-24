@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IBeatSaberMultiplayerSessionManager")]
 cordl_type! {
     #[il2cpp("", "IBeatSaberMultiplayerSessionManager", feature = "IBeatSaberMultiplayerSessionManager")]
-    interface IBeatSaberMultiplayerSessionManager {
+    interface IBeatSaberMultiplayerSessionManager, contract = IBeatSaberMultiplayerSessionManager_Methods {
         implements {
             crate::GlobalNamespace::IMultiplayerSessionManager_1<__il::Gc<crate::GlobalNamespace::IBeatSaberConnectedPlayer>>,
             crate::GlobalNamespace::IMultiplayerSessionManager_4<__il::Gc<crate::GlobalNamespace::BeatSaberConnectedPlayerManager>, __il::Gc<crate::GlobalNamespace::IBeatSaberConnectedPlayer>, __il::Gc<crate::GlobalNamespace::BeatSaberConnectedPlayer>, crate::GlobalNamespace::BeatSaberPlayerIdentityPacketData>,

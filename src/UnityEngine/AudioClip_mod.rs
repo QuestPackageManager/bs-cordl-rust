@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+AudioClip")]
 cordl_type! {
     #[il2cpp("UnityEngine", "AudioClip", feature = "UnityEngine+AudioClip")]
-    class AudioClip: crate::UnityEngine::Audio::AudioResource {
+    class AudioClip: crate::UnityEngine::Audio::AudioResource, marker = UnityObject {
         implements {
             crate::UnityEngine::Audio::GeneratorInstance_ICapabilities,
             crate::UnityEngine::Audio::IAudioGenerator,

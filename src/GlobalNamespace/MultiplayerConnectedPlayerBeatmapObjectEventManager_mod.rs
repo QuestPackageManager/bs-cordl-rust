@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerConnectedPlayerBeatmapObjectEventManager")]
 cordl_type! {
     #[il2cpp("", "MultiplayerConnectedPlayerBeatmapObjectEventManager", feature = "MultiplayerConnectedPlayerBeatmapObjectEventManager")]
-    class MultiplayerConnectedPlayerBeatmapObjectEventManager: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerConnectedPlayerBeatmapObjectEventManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IConnectedPlayerBeatmapObjectEventManager,
         }

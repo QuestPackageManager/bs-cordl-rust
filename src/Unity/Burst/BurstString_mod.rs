@@ -62,9 +62,9 @@ cordl_type! {
             static fn FormatNumber(dest: __il::Gc<__il::Il2CppObject>, destIndex: __il::ByRefMut<i32>, destLength: i32, number: __il::ByRefMut<crate::Unity::Burst::BurstString_NumberBuffer>, nMaxDigits: i32, options: crate::Unity::Burst::BurstString_FormatOptions);
             static fn FormatPositional(pOutBuffer: __il::Gc<__il::Il2CppObject>, bufferSize: u32, mantissa: u64, exponent: i32, mantissaHighBitIdx: u32, hasUnequalMargins: bool, precision: i32) -> i32;
             static fn FormatScientific(pOutBuffer: __il::Gc<__il::Il2CppObject>, bufferSize: u32, mantissa: u64, exponent: i32, mantissaHighBitIdx: u32, hasUnequalMargins: bool, precision: i32) -> i32;
+            static fn Format_Il2CppChar4(dest: __il::Gc<__il::Il2CppObject>, destIndex: __il::ByRefMut<i32>, destLength: i32, value: __il::Il2CppChar, formatOptionsRaw: i32) = "Format";
             static fn Format_Il2CppObject_i32_0(dest: __il::Gc<__il::Il2CppObject>, destIndex: __il::ByRefMut<i32>, destLength: i32, src: __il::Gc<__il::Il2CppObject>, srcLength: i32, formatOptionsRaw: i32) = "Format";
             static fn Format__cordl_bool3(dest: __il::Gc<__il::Il2CppObject>, destIndex: __il::ByRefMut<i32>, destLength: i32, value: bool, formatOptionsRaw: i32) = "Format";
-            static fn Format__cordl_char4(dest: __il::Gc<__il::Il2CppObject>, destIndex: __il::ByRefMut<i32>, destLength: i32, value: char, formatOptionsRaw: i32) = "Format";
             static fn Format_f32_1(dest: __il::Gc<__il::Il2CppObject>, destIndex: __il::ByRefMut<i32>, destLength: i32, value: f32, formatOptionsRaw: i32) = "Format";
             static fn Format_f64_2(dest: __il::Gc<__il::Il2CppObject>, destIndex: __il::ByRefMut<i32>, destLength: i32, value: f64, formatOptionsRaw: i32) = "Format";
             static fn Format_i16_10(dest: __il::Gc<__il::Il2CppObject>, destIndex: __il::ByRefMut<i32>, destLength: i32, value: i16, formatOptionsRaw: i32) = "Format";

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RichPresenceManager")]
 cordl_type! {
     #[il2cpp("", "RichPresenceManager", feature = "RichPresenceManager")]
-    class RichPresenceManager: crate::UnityEngine::MonoBehaviour {
+    class RichPresenceManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _standardLevelScenesTransitionSetupData: __il::Gc<crate::GlobalNamespace::StandardLevelScenesTransitionSetupData>,
             pub _tutorialScenesTransitionSetupData: __il::Gc<crate::GlobalNamespace::TutorialScenesTransitionSetupData>,

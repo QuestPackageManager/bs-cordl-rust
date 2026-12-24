@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityXRSystemState")]
 cordl_type! {
     #[il2cpp("", "UnityXRSystemState", feature = "UnityXRSystemState")]
-    class UnityXRSystemState: crate::UnityEngine::MonoBehaviour {
+    class UnityXRSystemState: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::IXRSystemState,
         }

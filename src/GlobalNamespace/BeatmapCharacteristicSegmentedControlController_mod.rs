@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapCharacteristicSegmentedControlController")]
 cordl_type! {
     #[il2cpp("", "BeatmapCharacteristicSegmentedControlController", feature = "BeatmapCharacteristicSegmentedControlController")]
-    class BeatmapCharacteristicSegmentedControlController: crate::UnityEngine::MonoBehaviour {
+    class BeatmapCharacteristicSegmentedControlController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _segmentedControl: __il::Gc<crate::HMUI::IconSegmentedControl>,
             pub _beatmapCharacteristicCollection: __il::Gc<crate::GlobalNamespace::BeatmapCharacteristicCollection>,

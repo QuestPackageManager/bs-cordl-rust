@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+IMoveHandler")]
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "IMoveHandler", feature = "UnityEngine+EventSystems+IMoveHandler")]
-    interface IMoveHandler {
+    interface IMoveHandler, contract = IMoveHandler_Methods {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
         }

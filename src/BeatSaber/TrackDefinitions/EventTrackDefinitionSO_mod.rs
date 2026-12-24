@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+TrackDefinitions+EventTrackDefinitionSO")]
 cordl_type! {
     #[il2cpp("BeatSaber.TrackDefinitions", "EventTrackDefinitionSO", feature = "BeatSaber+TrackDefinitions+EventTrackDefinitionSO")]
-    class EventTrackDefinitionSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class EventTrackDefinitionSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _dataTransformationType: crate::BeatSaber::TrackDefinitions::EventTrackDefinitionSO_DataTransformationType,
             pub _markerType: crate::BeatSaber::TrackDefinitions::EventTrackDefinitionSO_MarkerType,

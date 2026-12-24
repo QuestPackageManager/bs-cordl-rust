@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+ComponentModel+ICustomTypeDescriptor")]
 cordl_type! {
     #[il2cpp("System.ComponentModel", "ICustomTypeDescriptor", feature = "System+ComponentModel+ICustomTypeDescriptor")]
-    interface ICustomTypeDescriptor {
+    interface ICustomTypeDescriptor, contract = ICustomTypeDescriptor_Methods {
         methods {
             virtual(0) fn GetAttributes() -> __il::Gc<crate::System::ComponentModel::AttributeCollection>;
             virtual(1) fn GetClassName() -> __il::Gc<__il::Il2CppString>;

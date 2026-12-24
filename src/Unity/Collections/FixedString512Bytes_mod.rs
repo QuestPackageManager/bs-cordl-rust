@@ -33,7 +33,7 @@ cordl_type! {
         }
         methods {
             inst fn Add(value: __il::ByRef<u8>);
-            inst fn AsFixedList() -> __il::ByRefMut<crate::Unity::Collections::FixedList512Bytes_1<u8>>;
+            inst fn AsFixedList() -> crate::Unity::Collections::FixedList512Bytes_1<u8> as __il::ByRefMut<crate::Unity::Collections::FixedList512Bytes_1<u8>>;
             inst fn CheckCapacityInRange(capacity: i32);
             static fn CheckCopyError(error: crate::Unity::Collections::CopyError, source: __il::Gc<__il::Il2CppString>);
             static fn CheckFormatError(error: crate::Unity::Collections::FormatError);
@@ -46,7 +46,7 @@ cordl_type! {
             inst fn CompareTo_FixedString512Bytes4(other: crate::Unity::Collections::FixedString512Bytes) -> i32 = "CompareTo";
             inst fn CompareTo_FixedString64Bytes2(other: crate::Unity::Collections::FixedString64Bytes) -> i32 = "CompareTo";
             inst fn CompareTo_Il2CppString0(other: __il::Gc<__il::Il2CppString>) -> i32 = "CompareTo";
-            inst fn ElementAt(index: i32) -> __il::ByRefMut<u8>;
+            inst fn ElementAt(index: i32) -> u8 as __il::ByRefMut<u8>;
             inst fn Equals_FixedString128Bytes3(other: crate::Unity::Collections::FixedString128Bytes) -> bool = "Equals";
             inst fn Equals_FixedString32Bytes1(other: crate::Unity::Collections::FixedString32Bytes) -> bool = "Equals";
             inst fn Equals_FixedString4096Bytes5(other: crate::Unity::Collections::FixedString4096Bytes) -> bool = "Equals";

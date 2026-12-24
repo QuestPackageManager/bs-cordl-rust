@@ -17,11 +17,11 @@ cordl_type! {
         }
         methods {
             inst fn InitiateXsdDateTime(parser: crate::System::Xml::Schema::XsdDateTime_Parser);
-            inst fn IntToCharArray(text: __il::Gc<__il::Il2CppArray<char>>, start: i32, value: i32, digits: i32);
+            inst fn IntToCharArray(text: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, start: i32, value: i32, digits: i32);
             inst fn PrintDate(sb: __il::Gc<crate::System::Text::StringBuilder>);
             inst fn PrintTime(sb: __il::Gc<crate::System::Text::StringBuilder>);
             inst fn PrintZone(sb: __il::Gc<crate::System::Text::StringBuilder>);
-            inst fn ShortToCharArray(text: __il::Gc<__il::Il2CppArray<char>>, start: i32, value: i32);
+            inst fn ShortToCharArray(text: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, start: i32, value: i32);
             virtual(3) fn ToString() -> __il::Gc<__il::Il2CppString>;
             static fn TryParse(text: __il::Gc<__il::Il2CppString>, kinds: crate::System::Xml::Schema::XsdDateTimeFlags, result: __il::ByRefMut<crate::System::Xml::Schema::XsdDateTime>) -> bool;
             inst fn _ctor_DateTimeOffset3(dateTimeOffset: crate::System::DateTimeOffset) = ".ctor";
@@ -83,7 +83,7 @@ cordl_type! {
             inst fn Parse(text: __il::Gc<__il::Il2CppString>, kinds: crate::System::Xml::Schema::XsdDateTimeFlags) -> bool;
             inst fn Parse2Dig(start: i32, num: __il::ByRefMut<i32>) -> bool;
             inst fn Parse4Dig(start: i32, num: __il::ByRefMut<i32>) -> bool;
-            inst fn ParseChar(start: i32, ch: char) -> bool;
+            inst fn ParseChar(start: i32, ch: __il::Il2CppChar) -> bool;
             inst fn ParseDate(start: i32) -> bool;
             inst fn ParseTime(start: __il::ByRefMut<i32>) -> bool;
             inst fn ParseTimeAndWhitespace(start: i32) -> bool;

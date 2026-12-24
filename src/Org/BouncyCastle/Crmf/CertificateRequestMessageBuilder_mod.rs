@@ -10,7 +10,7 @@ cordl_type! {
             pub _controls: __il::Gc<crate::System::Collections::IList>,
             pub _popSigner: __il::Gc<crate::Org::BouncyCastle::Crypto::ISignatureFactory>,
             pub _pkMacBuilder: __il::Gc<crate::Org::BouncyCastle::Crmf::PKMacBuilder>,
-            pub _password: __il::Gc<__il::Il2CppArray<char>>,
+            pub _password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub _sender: __il::Gc<crate::Org::BouncyCastle::Asn1::X509::GeneralName>,
             pub _popoType: i32,
             pub _popoPrivKey: __il::Gc<crate::Org::BouncyCastle::Asn1::Crmf::PopoPrivKey>,
@@ -23,7 +23,7 @@ cordl_type! {
             inst fn AddExtension_Il2CppArray1(oid: __il::Gc<crate::Org::BouncyCastle::Asn1::DerObjectIdentifier>, critical: bool, value: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<crate::Org::BouncyCastle::Crmf::CertificateRequestMessageBuilder> = "AddExtension";
             inst fn Build() -> __il::Gc<crate::Org::BouncyCastle::Crmf::CertificateRequestMessage>;
             ctor fn New(certReqId: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>);
-            inst fn SetAuthInfoPKMAC(pkmacFactory: __il::Gc<crate::Org::BouncyCastle::Crmf::PKMacBuilder>, password: __il::Gc<__il::Il2CppArray<char>>) -> __il::Gc<crate::Org::BouncyCastle::Crmf::CertificateRequestMessageBuilder>;
+            inst fn SetAuthInfoPKMAC(pkmacFactory: __il::Gc<crate::Org::BouncyCastle::Crmf::PKMacBuilder>, password: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>) -> __il::Gc<crate::Org::BouncyCastle::Crmf::CertificateRequestMessageBuilder>;
             inst fn SetAuthInfoSender_GeneralName1(sender: __il::Gc<crate::Org::BouncyCastle::Asn1::X509::GeneralName>) -> __il::Gc<crate::Org::BouncyCastle::Crmf::CertificateRequestMessageBuilder> = "SetAuthInfoSender";
             inst fn SetAuthInfoSender_X509Name0(sender: __il::Gc<crate::Org::BouncyCastle::Asn1::X509::X509Name>) -> __il::Gc<crate::Org::BouncyCastle::Crmf::CertificateRequestMessageBuilder> = "SetAuthInfoSender";
             inst fn SetIssuer(issuer: __il::Gc<crate::Org::BouncyCastle::Asn1::X509::X509Name>) -> __il::Gc<crate::Org::BouncyCastle::Crmf::CertificateRequestMessageBuilder>;

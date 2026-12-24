@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OnTilePostProcessFeature")]
 cordl_type! {
     #[il2cpp("", "OnTilePostProcessFeature", feature = "OnTilePostProcessFeature")]
-    class OnTilePostProcessFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature {
+    class OnTilePostProcessFeature: crate::UnityEngine::Rendering::Universal::ScriptableRendererFeature, marker = UnityObject {
         fields {
             pub m_PostProcessData: __il::Gc<crate::UnityEngine::Rendering::Universal::PostProcessData>,
             pub m_UberPostShader: __il::Gc<crate::UnityEngine::Shader>,

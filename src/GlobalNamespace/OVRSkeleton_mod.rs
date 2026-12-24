@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSkeleton")]
 cordl_type! {
     #[il2cpp("", "OVRSkeleton", feature = "OVRSkeleton")]
-    class OVRSkeleton: crate::UnityEngine::MonoBehaviour {
+    class OVRSkeleton: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _skeletonType: crate::GlobalNamespace::OVRSkeleton_SkeletonType,
             pub _dataProvider: __il::Gc<crate::GlobalNamespace::OVRSkeleton_IOVRSkeletonDataProvider>,
@@ -175,7 +175,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_OVRSkeleton+IOVRSkeletonDataProvider")]
 cordl_type! {
     #[il2cpp("", "OVRSkeleton/IOVRSkeletonDataProvider", feature = "OVRSkeleton+IOVRSkeletonDataProvider")]
-    interface OVRSkeleton_IOVRSkeletonDataProvider {
+    interface OVRSkeleton_IOVRSkeletonDataProvider, contract = OVRSkeleton_IOVRSkeletonDataProvider_Methods {
         methods {
             virtual(1) fn GetSkeletonPoseData() -> crate::GlobalNamespace::OVRSkeleton_SkeletonPoseData;
             virtual(0) fn GetSkeletonType() -> crate::GlobalNamespace::OVRSkeleton_SkeletonType;

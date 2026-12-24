@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Runtime+Remoting+Proxies+RealProxy")]
 cordl_type! {
     #[il2cpp("System.Runtime.Remoting.Proxies", "RealProxy", feature = "System+Runtime+Remoting+Proxies+RealProxy")]
-    class RealProxy: __il::Il2CppObject {
+    class RealProxy: __il::Il2CppObject, contract = RealProxy_Methods {
         fields {
             pub class_to_proxy: __il::Gc<crate::System::Type>,
             pub _targetContext: __il::Gc<crate::System::Runtime::Remoting::Contexts::Context>,
@@ -21,7 +21,7 @@ cordl_type! {
             virtual(7) fn GetTransparentProxy() -> __il::Gc<__il::Il2CppObject>;
             static fn InternalGetProxyType(transparentProxy: __il::Gc<__il::Il2CppObject>) -> __il::Gc<crate::System::Type>;
             virtual(6) fn InternalGetTransparentProxy(className: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppObject>;
-            virtual(5) fn Invoke(msg: __il::Gc<crate::System::Runtime::Remoting::Messaging::IMessage>) -> __il::Gc<crate::System::Runtime::Remoting::Messaging::IMessage>;
+            abstract(5) fn Invoke(msg: __il::Gc<crate::System::Runtime::Remoting::Messaging::IMessage>) -> __il::Gc<crate::System::Runtime::Remoting::Messaging::IMessage>;
             ctor fn New_0();
             ctor fn New_Type1(classToProxy: __il::Gc<crate::System::Type>);
             ctor fn New_Type_ClientIdentity2(classToProxy: __il::Gc<crate::System::Type>, identity: __il::Gc<crate::System::Runtime::Remoting::ClientIdentity>);

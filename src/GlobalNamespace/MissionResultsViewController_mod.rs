@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionResultsViewController")]
 cordl_type! {
     #[il2cpp("", "MissionResultsViewController", feature = "MissionResultsViewController")]
-    class MissionResultsViewController: crate::HMUI::ViewController {
+    class MissionResultsViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _failedBannerGo: __il::Gc<crate::UnityEngine::GameObject>,
             pub _clearedBannerGo: __il::Gc<crate::UnityEngine::GameObject>,

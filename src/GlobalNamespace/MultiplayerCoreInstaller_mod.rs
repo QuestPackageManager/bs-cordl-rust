@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerCoreInstaller")]
 cordl_type! {
     #[il2cpp("", "MultiplayerCoreInstaller", feature = "MultiplayerCoreInstaller")]
-    class MultiplayerCoreInstaller: crate::Zenject::MonoInstaller {
+    class MultiplayerCoreInstaller: crate::Zenject::MonoInstaller, marker = UnityObject {
         fields {
             pub _scoreSyncStateManagerPrefab: __il::Gc<crate::GlobalNamespace::ScoreSyncStateManager>,
             pub _multiplayerBadgesModel: __il::Gc<crate::GlobalNamespace::MultiplayerBadgesModelSO>,

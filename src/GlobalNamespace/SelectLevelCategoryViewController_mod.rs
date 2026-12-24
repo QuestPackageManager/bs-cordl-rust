@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SelectLevelCategoryViewController")]
 cordl_type! {
     #[il2cpp("", "SelectLevelCategoryViewController", feature = "SelectLevelCategoryViewController")]
-    class SelectLevelCategoryViewController: crate::HMUI::ViewController {
+    class SelectLevelCategoryViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _allLevelCategoryInfos: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::SelectLevelCategoryViewController_LevelCategoryInfo>>>,
             pub _levelFilterCategoryIconSegmentedControl: __il::Gc<crate::HMUI::IconSegmentedControl>,

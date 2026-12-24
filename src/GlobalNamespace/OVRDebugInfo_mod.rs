@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRDebugInfo")]
 cordl_type! {
     #[il2cpp("", "OVRDebugInfo", feature = "OVRDebugInfo")]
-    class OVRDebugInfo: crate::UnityEngine::MonoBehaviour {
+    class OVRDebugInfo: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub debugUIManager: __il::Gc<crate::UnityEngine::GameObject>,
             pub debugUIObject: __il::Gc<crate::UnityEngine::GameObject>,

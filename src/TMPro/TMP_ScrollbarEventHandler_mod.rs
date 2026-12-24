@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TMPro+TMP_ScrollbarEventHandler")]
 cordl_type! {
     #[il2cpp("TMPro", "TMP_ScrollbarEventHandler", feature = "TMPro+TMP_ScrollbarEventHandler")]
-    class TMP_ScrollbarEventHandler: crate::UnityEngine::MonoBehaviour {
+    class TMP_ScrollbarEventHandler: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IDeselectHandler,
             crate::UnityEngine::EventSystems::IEventSystemHandler,

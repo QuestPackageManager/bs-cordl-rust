@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+UIR+IMeshGenerator")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.UIR", "IMeshGenerator", feature = "UnityEngine+UIElements+UIR+IMeshGenerator")]
-    interface IMeshGenerator {
+    interface IMeshGenerator, contract = IMeshGenerator_Methods {
         methods {
             virtual(5) fn DrawBorder(borderParams: crate::UnityEngine::UIElements::UIR::MeshGenerator_BorderParams);
             virtual(4) fn DrawRectangle(rectParams: crate::UnityEngine::UIElements::UIR::MeshGenerator_RectangleParams);

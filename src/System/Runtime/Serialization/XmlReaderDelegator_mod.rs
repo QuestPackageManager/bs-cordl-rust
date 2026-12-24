@@ -42,7 +42,7 @@ cordl_type! {
             virtual(7) fn ReadContentAsBase64_0() -> __il::Gc<__il::Il2CppArray<u8>> = "ReadContentAsBase64";
             inst fn ReadContentAsBase64_Il2CppString1(str: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppArray<u8>> = "ReadContentAsBase64";
             inst fn ReadContentAsBoolean() -> bool;
-            virtual(5) fn ReadContentAsChar() -> char;
+            virtual(5) fn ReadContentAsChar() -> __il::Il2CppChar;
             virtual(9) fn ReadContentAsDateTime() -> crate::System::DateTime;
             inst fn ReadContentAsDecimal() -> crate::System::Decimal;
             inst fn ReadContentAsDouble() -> f64;
@@ -63,7 +63,7 @@ cordl_type! {
             inst fn ReadElementContentAsAnyType(valueType: __il::Gc<crate::System::Type>) -> __il::Gc<__il::Il2CppObject>;
             virtual(6) fn ReadElementContentAsBase64() -> __il::Gc<__il::Il2CppArray<u8>>;
             inst fn ReadElementContentAsBoolean() -> bool;
-            virtual(4) fn ReadElementContentAsChar() -> char;
+            virtual(4) fn ReadElementContentAsChar() -> __il::Il2CppChar;
             virtual(8) fn ReadElementContentAsDateTime() -> crate::System::DateTime;
             inst fn ReadElementContentAsDecimal() -> crate::System::Decimal;
             inst fn ReadElementContentAsDouble() -> f64;
@@ -87,7 +87,7 @@ cordl_type! {
             inst fn ThrowConversionException(value: __il::Gc<__il::Il2CppString>, _cordl_type: __il::Gc<__il::Il2CppString>);
             inst fn ThrowNotAtElement();
             inst fn ToByte(value: i32) -> u8;
-            inst fn ToChar(value: i32) -> char;
+            inst fn ToChar(value: i32) -> __il::Il2CppChar;
             inst fn ToSByte(value: i32) -> i8;
             inst fn ToShort(value: i32) -> i16;
             inst fn ToUInt16(value: i32) -> u16;

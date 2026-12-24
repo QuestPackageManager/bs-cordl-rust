@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PackLevelListHeaderTableCell")]
 cordl_type! {
     #[il2cpp("", "PackLevelListHeaderTableCell", feature = "PackLevelListHeaderTableCell")]
-    class PackLevelListHeaderTableCell: crate::HMUI::TableCell {
+    class PackLevelListHeaderTableCell: crate::HMUI::TableCell, marker = UnityObject {
         fields {
             pub _selectedHighlightElementsColor: crate::UnityEngine::Color,
             pub _text: __il::Gc<crate::TMPro::TextMeshProUGUI>,

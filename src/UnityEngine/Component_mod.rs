@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Component")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Component", feature = "UnityEngine+Component")]
-    class Component: crate::UnityEngine::Object {
+    class Component: crate::UnityEngine::Object, marker = UnityObject {
         methods {
             inst fn BroadcastMessage(methodName: __il::Gc<__il::Il2CppString>, parameter: __il::Gc<__il::Il2CppObject>, options: crate::UnityEngine::SendMessageOptions);
             static fn BroadcastMessage_Injected(_unity_self: crate::System::IntPtr, methodName: __il::ByRefMut<crate::UnityEngine::Bindings::ManagedSpanWrapper>, parameter: __il::Gc<__il::Il2CppObject>, options: crate::UnityEngine::SendMessageOptions);

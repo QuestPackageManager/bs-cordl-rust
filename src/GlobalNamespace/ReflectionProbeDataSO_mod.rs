@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ReflectionProbeDataSO")]
 cordl_type! {
     #[il2cpp("", "ReflectionProbeDataSO", feature = "ReflectionProbeDataSO")]
-    class ReflectionProbeDataSO: crate::UnityEngine::ScriptableObject {
+    class ReflectionProbeDataSO: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub _reflectionProbeCubemap1: __il::Gc<crate::UnityEngine::Cubemap>,
             pub _reflectionProbeCubemap2: __il::Gc<crate::UnityEngine::Cubemap>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HelpMenuViewController")]
 cordl_type! {
     #[il2cpp("", "HelpMenuViewController", feature = "HelpMenuViewController")]
-    class HelpMenuViewController: crate::HMUI::ViewController {
+    class HelpMenuViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _helpMenuSegmentedControl: __il::Gc<crate::HMUI::TextSegmentedControl>,
             pub _howToPlayViewController: __il::Gc<crate::GlobalNamespace::HowToPlayViewController>,

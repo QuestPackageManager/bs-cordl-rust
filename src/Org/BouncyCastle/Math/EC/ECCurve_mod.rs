@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Math+EC+ECCurve")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Math.EC", "ECCurve", feature = "Org+BouncyCastle+Math+EC+ECCurve")]
-    class ECCurve: __il::Il2CppObject {
+    class ECCurve: __il::Il2CppObject, contract = ECCurve_Methods {
         fields {
             pub m_field: __il::Gc<crate::Org::BouncyCastle::Math::Field::IFiniteField>,
             pub m_a: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>,
@@ -33,32 +33,32 @@ cordl_type! {
             virtual(32) fn CheckPoint(point: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>);
             virtual(33) fn CheckPoints_Il2CppArray0(points: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>>>) = "CheckPoints";
             virtual(34) fn CheckPoints_i32_i32_1(points: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>>>, off: i32, len: i32) = "CheckPoints";
-            virtual(14) fn CloneCurve() -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECCurve>;
+            abstract(14) fn CloneCurve() -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECCurve>;
             virtual(9) fn Configure() -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECCurve_Config>;
             virtual(31) fn CreateCacheSafeLookupTable(points: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>>>, off: i32, len: i32) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECLookupTable>;
             virtual(17) fn CreateDefaultMultiplier() -> __il::Gc<crate::Org::BouncyCastle::Math::EC::Multiplier::ECMultiplier>;
             virtual(12) fn CreatePoint_BigInteger_BigInteger0(x: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>, y: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint> = "CreatePoint";
             virtual(13) fn CreatePoint__cordl_bool1(x: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>, y: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>, withCompression: bool) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint> = "CreatePoint";
-            virtual(16) fn CreateRawPoint_Il2CppArray__cordl_bool1(x: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>, y: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>, zs: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>>>, withCompression: bool) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint> = "CreateRawPoint";
-            virtual(15) fn CreateRawPoint__cordl_bool0(x: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>, y: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>, withCompression: bool) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint> = "CreateRawPoint";
+            abstract(16) fn CreateRawPoint_Il2CppArray__cordl_bool1(x: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>, y: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>, zs: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>>>, withCompression: bool) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint> = "CreateRawPoint";
+            abstract(15) fn CreateRawPoint__cordl_bool0(x: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>, y: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>, withCompression: bool) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint> = "CreateRawPoint";
             virtual(39) fn DecodePoint(encoded: __il::Gc<__il::Il2CppArray<u8>>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>;
-            virtual(36) fn DecompressPoint(yTilde: i32, X1: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>;
+            abstract(36) fn DecompressPoint(yTilde: i32, X1: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>;
             virtual(35) fn Equals_ECCurve0(other: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECCurve>) -> bool = "Equals";
             virtual(0) fn Equals_Il2CppObject1(obj: __il::Gc<__il::Il2CppObject>) -> bool = "Equals";
-            virtual(5) fn FromBigInteger(x: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>;
+            abstract(5) fn FromBigInteger(x: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>;
             static fn GetAllCoordinateSystems() -> __il::Gc<__il::Il2CppArray<i32>>;
             virtual(37) fn GetEndomorphism() -> __il::Gc<crate::Org::BouncyCastle::Math::EC::Endo::ECEndomorphism>;
             virtual(2) fn GetHashCode() -> i32;
             virtual(38) fn GetMultiplier() -> __il::Gc<crate::Org::BouncyCastle::Math::EC::Multiplier::ECMultiplier>;
             virtual(19) fn GetPreCompInfo(point: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>, name: __il::Gc<__il::Il2CppString>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo>;
             virtual(21) fn ImportPoint(p: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>;
-            virtual(6) fn IsValidFieldElement(x: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>) -> bool;
+            abstract(6) fn IsValidFieldElement(x: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>) -> bool;
             ctor fn New(field: __il::Gc<crate::Org::BouncyCastle::Math::Field::IFiniteField>);
             virtual(22) fn NormalizeAll_Il2CppArray0(points: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>>>) = "NormalizeAll";
             virtual(23) fn NormalizeAll_i32_i32_ECFieldElement1(points: __il::Gc<__il::Il2CppArray<__il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>>>, off: i32, len: i32, iso: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>) = "NormalizeAll";
             virtual(20) fn Precompute(point: __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>, name: __il::Gc<__il::Il2CppString>, callback: __il::Gc<crate::Org::BouncyCastle::Math::EC::Multiplier::IPreCompCallback>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::Multiplier::PreCompInfo>;
-            virtual(7) fn RandomFieldElement(r: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>;
-            virtual(8) fn RandomFieldElementMult(r: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>;
+            abstract(7) fn RandomFieldElement(r: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>;
+            abstract(8) fn RandomFieldElementMult(r: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECFieldElement>;
             virtual(18) fn SupportsCoordinateSystem(coord: i32) -> bool;
             virtual(10) fn ValidatePoint_BigInteger_BigInteger0(x: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>, y: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint> = "ValidatePoint";
             virtual(11) fn ValidatePoint__cordl_bool1(x: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>, y: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>, withCompression: bool) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint> = "ValidatePoint";
@@ -68,8 +68,8 @@ cordl_type! {
             virtual(29) fn get_Cofactor() -> __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>;
             virtual(30) fn get_CoordinateSystem() -> i32;
             virtual(25) fn get_Field() -> __il::Gc<crate::Org::BouncyCastle::Math::Field::IFiniteField>;
-            virtual(4) fn get_FieldSize() -> i32;
-            virtual(24) fn get_Infinity() -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>;
+            abstract(4) fn get_FieldSize() -> i32;
+            abstract(24) fn get_Infinity() -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>;
             virtual(28) fn get_Order() -> __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>;
         }
     }

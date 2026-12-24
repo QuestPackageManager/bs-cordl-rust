@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteJumpStartScaleUp")]
 cordl_type! {
     #[il2cpp("", "NoteJumpStartScaleUp", feature = "NoteJumpStartScaleUp")]
-    class NoteJumpStartScaleUp: crate::UnityEngine::MonoBehaviour {
+    class NoteJumpStartScaleUp: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::GlobalNamespace::INoteControllerDidInitEvent,
         }

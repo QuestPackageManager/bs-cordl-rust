@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatLine")]
 cordl_type! {
     #[il2cpp("", "BeatLine", feature = "BeatLine")]
-    class BeatLine: crate::GlobalNamespace::LightWithIdMonoBehaviour {
+    class BeatLine: crate::GlobalNamespace::LightWithIdMonoBehaviour, marker = UnityObject {
         fields {
             pub _tubeBloomPrePassLight: __il::Gc<crate::GlobalNamespace::TubeBloomPrePassLight>,
             pub _arriveFadeCurve: __il::Gc<crate::UnityEngine::AnimationCurve>,

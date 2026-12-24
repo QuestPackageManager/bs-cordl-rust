@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+ScriptableRenderPass")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ScriptableRenderPass", feature = "UnityEngine+Rendering+Universal+ScriptableRenderPass")]
-    class ScriptableRenderPass: __il::Il2CppObject {
+    class ScriptableRenderPass: __il::Il2CppObject, contract = ScriptableRenderPass_Methods {
         implements {
             crate::UnityEngine::Rendering::RenderGraphModule::IRenderGraphRecorder,
         }

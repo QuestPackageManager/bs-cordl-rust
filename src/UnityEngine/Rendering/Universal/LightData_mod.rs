@@ -8,18 +8,18 @@ cordl_type! {
         }
         methods {
             inst fn _ctor(frameData: __il::Gc<crate::UnityEngine::Rendering::ContextContainer>) = ".ctor";
-            inst fn get_additionalLightsCount() -> __il::ByRefMut<i32>;
-            inst fn get_mainLightIndex() -> __il::ByRefMut<i32>;
-            inst fn get_maxPerObjectAdditionalLightsCount() -> __il::ByRefMut<i32>;
-            inst fn get_reflectionProbeAtlas() -> __il::ByRefMut<bool>;
-            inst fn get_reflectionProbeBlending() -> __il::ByRefMut<bool>;
-            inst fn get_reflectionProbeBoxProjection() -> __il::ByRefMut<bool>;
-            inst fn get_shadeAdditionalLightsPerVertex() -> __il::ByRefMut<bool>;
-            inst fn get_supportsAdditionalLights() -> __il::ByRefMut<bool>;
-            inst fn get_supportsLightLayers() -> __il::ByRefMut<bool>;
-            inst fn get_supportsMixedLighting() -> __il::ByRefMut<bool>;
+            inst fn get_additionalLightsCount() -> i32 as __il::ByRefMut<i32>;
+            inst fn get_mainLightIndex() -> i32 as __il::ByRefMut<i32>;
+            inst fn get_maxPerObjectAdditionalLightsCount() -> i32 as __il::ByRefMut<i32>;
+            inst fn get_reflectionProbeAtlas() -> bool as __il::ByRefMut<bool>;
+            inst fn get_reflectionProbeBlending() -> bool as __il::ByRefMut<bool>;
+            inst fn get_reflectionProbeBoxProjection() -> bool as __il::ByRefMut<bool>;
+            inst fn get_shadeAdditionalLightsPerVertex() -> bool as __il::ByRefMut<bool>;
+            inst fn get_supportsAdditionalLights() -> bool as __il::ByRefMut<bool>;
+            inst fn get_supportsLightLayers() -> bool as __il::ByRefMut<bool>;
+            inst fn get_supportsMixedLighting() -> bool as __il::ByRefMut<bool>;
             inst fn get_universalLightData() -> __il::Gc<crate::UnityEngine::Rendering::Universal::UniversalLightData>;
-            inst fn get_visibleLights() -> __il::ByRefMut<crate::Unity::Collections::NativeArray_1<crate::UnityEngine::Rendering::VisibleLight>>;
+            inst fn get_visibleLights() -> crate::Unity::Collections::NativeArray_1<crate::UnityEngine::Rendering::VisibleLight> as __il::ByRefMut<crate::Unity::Collections::NativeArray_1<crate::UnityEngine::Rendering::VisibleLight>>;
         }
     }
 }

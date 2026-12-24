@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RecPlayBehaviour")]
 cordl_type! {
     #[il2cpp("", "RecPlayBehaviour", feature = "RecPlayBehaviour")]
-    class RecPlayBehaviour: crate::UnityEngine::MonoBehaviour {
+    class RecPlayBehaviour: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _beatmapCallbacksController: __il::Gc<crate::GlobalNamespace::BeatmapCallbacksController>,
             pub _playerTransforms: __il::Gc<crate::GlobalNamespace::PlayerTransforms>,

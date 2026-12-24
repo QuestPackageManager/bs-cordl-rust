@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+AvatarCore+BeatAvatarSelectionView")]
 cordl_type! {
     #[il2cpp("BeatSaber.AvatarCore", "BeatAvatarSelectionView", feature = "BeatSaber+AvatarCore+BeatAvatarSelectionView")]
-    class BeatAvatarSelectionView: crate::BeatSaber::AvatarCore::AvatarSelectionView {
+    class BeatAvatarSelectionView: crate::BeatSaber::AvatarCore::AvatarSelectionView, marker = UnityObject {
         fields {
             pub _avatarContainer: __il::Gc<crate::UnityEngine::GameObject>,
             pub _beatAvatarVisualController: __il::Gc<crate::BeatSaber::BeatAvatarSDK::BeatAvatarVisualController>,

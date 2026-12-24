@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IAnalyticsModel")]
 cordl_type! {
     #[il2cpp("", "IAnalyticsModel", feature = "IAnalyticsModel")]
-    interface IAnalyticsModel {
+    interface IAnalyticsModel, contract = IAnalyticsModel_Methods {
         methods {
             virtual(5) fn LogClick(clickType: __il::Gc<__il::Il2CppString>, clickData: __il::Gc<crate::System::Collections::Generic::Dictionary_2<__il::Gc<__il::Il2CppString>, __il::Gc<__il::Il2CppString>>>);
             virtual(3) fn LogEditAvatarEvent(eventType: __il::Gc<__il::Il2CppString>, eventData: __il::Gc<crate::System::Collections::Generic::Dictionary_2<__il::Gc<__il::Il2CppString>, __il::Gc<__il::Il2CppString>>>);

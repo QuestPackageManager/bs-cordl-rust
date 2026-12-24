@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+Interactions+HandInteractionProfile")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Interactions", "HandInteractionProfile", feature = "UnityEngine+XR+OpenXR+Features+Interactions+HandInteractionProfile")]
-    class HandInteractionProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature {
+    class HandInteractionProfile: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature, marker = UnityObject {
         consts {
             aim: &'static str = "/input/aim/pose";
             extensionString: &'static str = "XR_EXT_hand_interaction";

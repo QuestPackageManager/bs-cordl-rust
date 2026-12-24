@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+TextMesh")]
 cordl_type! {
     #[il2cpp("UnityEngine", "TextMesh", feature = "UnityEngine+TextMesh")]
-    class TextMesh: crate::UnityEngine::Component {
+    class TextMesh: crate::UnityEngine::Component, marker = UnityObject {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Bcpg+OpenPgp+PgpEncryptedData")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Bcpg.OpenPgp", "PgpEncryptedData", feature = "Org+BouncyCastle+Bcpg+OpenPgp+PgpEncryptedData")]
-    class PgpEncryptedData: __il::Il2CppObject {
+    class PgpEncryptedData: __il::Il2CppObject, contract = PgpEncryptedData_Methods {
         fields {
             pub encData: __il::Gc<crate::Org::BouncyCastle::Bcpg::InputStreamPacket>,
             pub encStream: __il::Gc<crate::System::IO::Stream>,

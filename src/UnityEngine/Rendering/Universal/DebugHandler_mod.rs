@@ -58,8 +58,8 @@ cordl_type! {
             inst fn _ctor() = ".ctor";
             inst fn get_AreAnySettingsActive() -> bool;
             inst fn get_DebugDisplaySettings() -> __il::Gc<crate::UnityEngine::Rendering::Universal::UniversalRenderPipelineDebugDisplaySettings>;
-            inst fn get_DebugScreenColorHandle() -> __il::ByRefMut<__il::Gc<crate::UnityEngine::Rendering::RTHandle>>;
-            inst fn get_DebugScreenDepthHandle() -> __il::ByRefMut<__il::Gc<crate::UnityEngine::Rendering::RTHandle>>;
+            inst fn get_DebugScreenColorHandle() -> __il::Gc<crate::UnityEngine::Rendering::RTHandle> as __il::ByRefMut<__il::Gc<crate::UnityEngine::Rendering::RTHandle>>;
+            inst fn get_DebugScreenDepthHandle() -> __il::Gc<crate::UnityEngine::Rendering::RTHandle> as __il::ByRefMut<__il::Gc<crate::UnityEngine::Rendering::RTHandle>>;
             inst fn get_IsActiveModeUnsupportedForDeferred() -> bool;
             inst fn get_IsDepthPrimingCompatible() -> bool;
             inst fn get_IsLightingActive() -> bool;

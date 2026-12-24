@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Pkcs+Pkcs12Entry")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Pkcs", "Pkcs12Entry", feature = "Org+BouncyCastle+Pkcs+Pkcs12Entry")]
-    class Pkcs12Entry: __il::Il2CppObject {
+    class Pkcs12Entry: __il::Il2CppObject, contract = Pkcs12Entry_Methods {
         fields {
             pub attributes: __il::Gc<crate::System::Collections::IDictionary>,
         }

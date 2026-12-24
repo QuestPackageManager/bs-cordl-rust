@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultipliedAndAddedColorSO")]
 cordl_type! {
     #[il2cpp("", "MultipliedAndAddedColorSO", feature = "MultipliedAndAddedColorSO")]
-    class MultipliedAndAddedColorSO: crate::GlobalNamespace::ColorSO {
+    class MultipliedAndAddedColorSO: crate::GlobalNamespace::ColorSO, marker = UnityObject {
         fields {
             pub _baseColor: __il::Gc<crate::GlobalNamespace::SimpleColorSO>,
             pub _multiplierColor: crate::UnityEngine::Color,

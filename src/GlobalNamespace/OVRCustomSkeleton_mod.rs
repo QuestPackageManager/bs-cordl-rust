@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRCustomSkeleton")]
 cordl_type! {
     #[il2cpp("", "OVRCustomSkeleton", feature = "OVRCustomSkeleton")]
-    class OVRCustomSkeleton: crate::GlobalNamespace::OVRSkeleton {
+    class OVRCustomSkeleton: crate::GlobalNamespace::OVRSkeleton, marker = UnityObject {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
         }

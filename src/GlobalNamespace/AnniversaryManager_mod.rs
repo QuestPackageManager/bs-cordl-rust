@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AnniversaryManager")]
 cordl_type! {
     #[il2cpp("", "AnniversaryManager", feature = "AnniversaryManager")]
-    class AnniversaryManager: crate::UnityEngine::MonoBehaviour {
+    class AnniversaryManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _fireworksController: __il::Gc<crate::GlobalNamespace::FireworksController>,
             pub _mainMenuViewController: __il::Gc<crate::GlobalNamespace::MainMenuViewController>,

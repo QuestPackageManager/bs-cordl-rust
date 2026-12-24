@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Bcpg+ECPublicBcpgKey")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Bcpg", "ECPublicBcpgKey", feature = "Org+BouncyCastle+Bcpg+ECPublicBcpgKey")]
-    class ECPublicBcpgKey: crate::Org::BouncyCastle::Bcpg::BcpgObject {
+    class ECPublicBcpgKey: crate::Org::BouncyCastle::Bcpg::BcpgObject, contract = ECPublicBcpgKey_Methods {
         implements {
             crate::Org::BouncyCastle::Bcpg::IBcpgKey,
         }

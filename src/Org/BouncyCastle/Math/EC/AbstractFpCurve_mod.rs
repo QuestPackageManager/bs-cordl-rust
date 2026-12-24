@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Math+EC+AbstractFpCurve")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Math.EC", "AbstractFpCurve", feature = "Org+BouncyCastle+Math+EC+AbstractFpCurve")]
-    class AbstractFpCurve: crate::Org::BouncyCastle::Math::EC::ECCurve {
+    class AbstractFpCurve: crate::Org::BouncyCastle::Math::EC::ECCurve, contract = AbstractFpCurve_Methods {
         methods {
             virtual(36) fn DecompressPoint(yTilde: i32, X1: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>) -> __il::Gc<crate::Org::BouncyCastle::Math::EC::ECPoint>;
             static fn ImplRandomFieldElement(r: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>, p: __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>) -> __il::Gc<crate::Org::BouncyCastle::Math::BigInteger>;

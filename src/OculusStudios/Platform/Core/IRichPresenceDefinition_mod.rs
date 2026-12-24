@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+Platform+Core+IRichPresenceDefinition")]
 cordl_type! {
     #[il2cpp("OculusStudios.Platform.Core", "IRichPresenceDefinition", feature = "OculusStudios+Platform+Core+IRichPresenceDefinition")]
-    interface IRichPresenceDefinition {
+    interface IRichPresenceDefinition, contract = IRichPresenceDefinition_Methods {
         methods {
             virtual(4) fn CreateRuntime() -> crate::OculusStudios::Platform::Core::RichPresenceRuntimeInstance;
             virtual(1) fn get_activity() -> __il::Gc<__il::Il2CppString>;

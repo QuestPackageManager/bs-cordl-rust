@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Motion")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Motion", feature = "UnityEngine+Motion")]
-    class Motion: crate::UnityEngine::Object {
+    class Motion: crate::UnityEngine::Object, marker = UnityObject {
         fields {
             pub _isAnimatorMotion_k__BackingField: bool,
         }

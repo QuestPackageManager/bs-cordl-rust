@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SceneStartSyncController")]
 cordl_type! {
     #[il2cpp("", "SceneStartSyncController", feature = "SceneStartSyncController")]
-    class SceneStartSyncController: crate::UnityEngine::MonoBehaviour {
+    class SceneStartSyncController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _multiplayerSessionManager: __il::Gc<crate::GlobalNamespace::IBeatSaberMultiplayerSessionManager>,
             pub _gameplayRpcManager: __il::Gc<crate::GlobalNamespace::IGameplayRpcManager>,

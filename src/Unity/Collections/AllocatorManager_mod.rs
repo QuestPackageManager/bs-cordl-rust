@@ -56,7 +56,7 @@ cordl_type! {
             static fn CheckFailedToFree(error: i32);
             static fn CheckValid(handle: crate::Unity::Collections::AllocatorManager_AllocatorHandle);
             static fn ConvertToAllocatorHandle(a: crate::Unity::Collections::Allocator) -> crate::Unity::Collections::AllocatorManager_AllocatorHandle;
-            static fn CreateAllocator<T>(backingAllocator: crate::Unity::Collections::AllocatorManager_AllocatorHandle, isGlobal: bool, globalIndex: i32) -> __il::ByRefMut<T>;
+            static fn CreateAllocator<T>(backingAllocator: crate::Unity::Collections::AllocatorManager_AllocatorHandle, isGlobal: bool, globalIndex: i32) -> T as __il::ByRefMut<T>;
             static fn DestroyAllocator<T>(t: __il::ByRefMut<T>, backingAllocator: crate::Unity::Collections::AllocatorManager_AllocatorHandle);
             static fn FreeBlock<T>(t: __il::ByRefMut<T>, block: __il::ByRefMut<crate::Unity::Collections::AllocatorManager_Block>);
             static fn Free_AllocatorManager_AllocatorHandle3(handle: crate::Unity::Collections::AllocatorManager_AllocatorHandle, pointer: __il::Gc<__il::Il2CppObject>) = "Free";
@@ -120,7 +120,7 @@ cordl_type! {
             inst fn get_IsAutoDispose() -> bool;
             inst fn get_IsCustomAllocator() -> bool;
             inst fn get_IsInstalled() -> bool;
-            inst fn get_TableEntry() -> __il::ByRefMut<crate::Unity::Collections::AllocatorManager_TableEntry>;
+            inst fn get_TableEntry() -> crate::Unity::Collections::AllocatorManager_TableEntry as __il::ByRefMut<crate::Unity::Collections::AllocatorManager_TableEntry>;
             inst fn get_ToAllocator() -> crate::Unity::Collections::Allocator;
             inst fn get_Value() -> i32;
             static fn op_Equality(lhs: crate::Unity::Collections::AllocatorManager_AllocatorHandle, rhs: crate::Unity::Collections::AllocatorManager_AllocatorHandle) -> bool;
@@ -200,7 +200,7 @@ cordl_type! {
             pub f7: crate::Unity::Collections::AllocatorManager_Array4096_1<T>,
         }
         methods {
-            inst fn ElementAt(index: i32) -> __il::ByRefMut<T>;
+            inst fn ElementAt(index: i32) -> T as __il::ByRefMut<T>;
             inst fn get_Length() -> i32;
             inst fn set_Length(value: i32);
         }
@@ -273,7 +273,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_Unity+Collections+AllocatorManager+IAllocator")]
 cordl_type! {
     #[il2cpp("Unity.Collections", "AllocatorManager/IAllocator", feature = "Unity+Collections+AllocatorManager+IAllocator")]
-    interface AllocatorManager_IAllocator {
+    interface AllocatorManager_IAllocator, contract = AllocatorManager_IAllocator_Methods {
         implements {
             crate::System::IDisposable,
         }

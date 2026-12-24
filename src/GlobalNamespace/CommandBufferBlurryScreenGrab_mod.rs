@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_CommandBufferBlurryScreenGrab")]
 cordl_type! {
     #[il2cpp("", "CommandBufferBlurryScreenGrab", feature = "CommandBufferBlurryScreenGrab")]
-    class CommandBufferBlurryScreenGrab: crate::GlobalNamespace::CommandBufferGOCore {
+    class CommandBufferBlurryScreenGrab: crate::GlobalNamespace::CommandBufferGOCore, marker = UnityObject {
         fields {
             pub _kawaseBlurRenderer: __il::Gc<crate::GlobalNamespace::KawaseBlurRendererSO>,
             pub _kernelSize: crate::GlobalNamespace::KawaseBlurRendererSO_KernelSize,

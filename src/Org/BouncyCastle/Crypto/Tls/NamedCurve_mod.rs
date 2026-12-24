@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+NamedCurve")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "NamedCurve", feature = "Org+BouncyCastle+Crypto+Tls+NamedCurve")]
-    class NamedCurve: __il::Il2CppObject {
+    class NamedCurve: __il::Il2CppObject, contract = NamedCurve_Methods {
         consts {
             arbitrary_explicit_char2_curves: i32 = 65282i32;
             arbitrary_explicit_prime_curves: i32 = 65281i32;

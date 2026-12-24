@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+UnifiedRayTracing+IRayTracingAccelStruct")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UnifiedRayTracing", "IRayTracingAccelStruct", feature = "UnityEngine+Rendering+UnifiedRayTracing+IRayTracingAccelStruct")]
-    interface IRayTracingAccelStruct {
+    interface IRayTracingAccelStruct, contract = IRayTracingAccelStruct_Methods {
         implements {
             crate::System::IDisposable,
         }

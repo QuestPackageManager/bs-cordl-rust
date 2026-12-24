@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TubeBloomPrePassLightReflectionEffect")]
 cordl_type! {
     #[il2cpp("", "TubeBloomPrePassLightReflectionEffect", feature = "TubeBloomPrePassLightReflectionEffect")]
-    class TubeBloomPrePassLightReflectionEffect: crate::UnityEngine::MonoBehaviour {
+    class TubeBloomPrePassLightReflectionEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _mainTubeBloomPrePassLight: __il::Gc<crate::GlobalNamespace::TubeBloomPrePassLightReflectionEffect_TubeBloomPrePassLightWithHitPoint>,
             pub _tubeBloomPrePassLightBounces: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::TubeBloomPrePassLightReflectionEffect_TubeBloomPrePassLightWithHitPoint>>>,

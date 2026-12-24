@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MissionStagesManager")]
 cordl_type! {
     #[il2cpp("", "MissionStagesManager", feature = "MissionStagesManager")]
-    class MissionStagesManager: crate::UnityEngine::MonoBehaviour {
+    class MissionStagesManager: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _missionStageLockView: __il::Gc<crate::GlobalNamespace::MissionStageLockView>,
             pub _missionStages: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::MissionStage>>>,

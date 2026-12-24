@@ -88,7 +88,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Audio+GeneratorInstance+ICapabilities")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "GeneratorInstance/ICapabilities", feature = "UnityEngine+Audio+GeneratorInstance+ICapabilities")]
-    interface GeneratorInstance_ICapabilities {
+    interface GeneratorInstance_ICapabilities, contract = GeneratorInstance_ICapabilities_Methods {
         methods {
             virtual(0) fn get_isFinite() -> bool;
             virtual(1) fn get_isRealtime() -> bool;
@@ -99,7 +99,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Audio+GeneratorInstance+IControl_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "GeneratorInstance/IControl`1", feature = "UnityEngine+Audio+GeneratorInstance+IControl_1")]
-    interface GeneratorInstance_IControl_1<TRealtime> {
+    interface GeneratorInstance_IControl_1<TRealtime>, contract = GeneratorInstance_IControl_1_Methods {
         implements {
             crate::UnityEngine::Audio::ProcessorInstance_IControl_1<TRealtime>,
         }
@@ -111,12 +111,12 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Audio+GeneratorInstance+IProcessor")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "GeneratorInstance/IProcessor", feature = "UnityEngine+Audio+GeneratorInstance+IProcessor")]
-    interface GeneratorInstance_IProcessor {}
+    interface GeneratorInstance_IProcessor, contract = GeneratorInstance_IProcessor_Methods {}
 }
 #[cfg(feature = "cordl_class_UnityEngine+Audio+GeneratorInstance+IRealtime")]
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "GeneratorInstance/IRealtime", feature = "UnityEngine+Audio+GeneratorInstance+IRealtime")]
-    interface GeneratorInstance_IRealtime {
+    interface GeneratorInstance_IRealtime, contract = GeneratorInstance_IRealtime_Methods {
         implements {
             crate::UnityEngine::Audio::GeneratorInstance_ICapabilities,
             crate::UnityEngine::Audio::ProcessorInstance_IRealtime,

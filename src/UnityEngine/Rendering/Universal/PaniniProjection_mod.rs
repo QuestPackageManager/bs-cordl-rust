@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+PaniniProjection")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "PaniniProjection", feature = "UnityEngine+Rendering+Universal+PaniniProjection")]
-    class PaniniProjection: crate::UnityEngine::Rendering::VolumeComponent {
+    class PaniniProjection: crate::UnityEngine::Rendering::VolumeComponent, marker = UnityObject {
         implements {
             crate::UnityEngine::Rendering::IPostProcessComponent,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_VRCenterAdjust")]
 cordl_type! {
     #[il2cpp("", "VRCenterAdjust", feature = "VRCenterAdjust")]
-    class VRCenterAdjust: crate::UnityEngine::MonoBehaviour {
+    class VRCenterAdjust: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _settingsManager: __il::Gc<crate::GlobalNamespace::SettingsManager>,
             pub _settingsApplicator: __il::Gc<crate::GlobalNamespace::SettingsApplicatorSO>,

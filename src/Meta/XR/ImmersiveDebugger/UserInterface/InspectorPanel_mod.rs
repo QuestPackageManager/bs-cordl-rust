@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+UserInterface+InspectorPanel")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface", "InspectorPanel", feature = "Meta+XR+ImmersiveDebugger+UserInterface+InspectorPanel")]
-    class InspectorPanel: crate::Meta::XR::ImmersiveDebugger::UserInterface::DebugPanel {
+    class InspectorPanel: crate::Meta::XR::ImmersiveDebugger::UserInterface::DebugPanel, marker = UnityObject {
         implements {
             crate::Meta::XR::ImmersiveDebugger::UserInterface::IDebugUIPanel,
         }

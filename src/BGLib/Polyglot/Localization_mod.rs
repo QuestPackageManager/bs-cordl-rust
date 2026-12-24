@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+Polyglot+Localization")]
 cordl_type! {
     #[il2cpp("BGLib.Polyglot", "Localization", feature = "BGLib+Polyglot+Localization")]
-    class Localization: crate::UnityEngine::ScriptableObject {
+    class Localization: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub supportedLanguages: __il::Gc<crate::System::Collections::Generic::List_1<crate::BGLib::Polyglot::LocalizationLanguage>>,
             pub selectedLanguage: crate::BGLib::Polyglot::LocalizationLanguage,

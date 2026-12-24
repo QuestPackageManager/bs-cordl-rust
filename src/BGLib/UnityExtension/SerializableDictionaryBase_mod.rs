@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BGLib+UnityExtension+SerializableDictionaryBase")]
 cordl_type! {
     #[il2cpp("BGLib.UnityExtension", "SerializableDictionaryBase", feature = "BGLib+UnityExtension+SerializableDictionaryBase")]
-    class SerializableDictionaryBase: __il::Il2CppObject {
+    class SerializableDictionaryBase: __il::Il2CppObject, contract = SerializableDictionaryBase_Methods {
         types {
             #[cfg(feature = "BGLib+UnityExtension+SerializableDictionaryBase+Dictionary_2")]
             pub Dictionary_2<TKey, TValue> = crate::BGLib::UnityExtension::SerializableDictionaryBase_Dictionary_2<TKey, TValue>;
@@ -32,7 +32,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_BGLib+UnityExtension+SerializableDictionaryBase+Storage")]
 cordl_type! {
     #[il2cpp("BGLib.UnityExtension", "SerializableDictionaryBase/Storage", feature = "BGLib+UnityExtension+SerializableDictionaryBase+Storage")]
-    class SerializableDictionaryBase_Storage: __il::Il2CppObject {
+    class SerializableDictionaryBase_Storage: __il::Il2CppObject, contract = SerializableDictionaryBase_Storage_Methods {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";

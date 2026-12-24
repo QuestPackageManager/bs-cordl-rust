@@ -61,7 +61,7 @@ cordl_type! {
             inst fn _ctor_quaternion_float3_12(rotation: crate::Unity::Mathematics::quaternion, translation: crate::Unity::Mathematics::float3) = ".ctor";
             inst fn _ctor_u32_7(v: u32) = ".ctor";
             inst fn _ctor_uint4x4_8(v: crate::Unity::Mathematics::uint4x4) = ".ctor";
-            inst fn get_Item(index: i32) -> __il::ByRefMut<crate::Unity::Mathematics::float4>;
+            inst fn get_Item(index: i32) -> crate::Unity::Mathematics::float4 as __il::ByRefMut<crate::Unity::Mathematics::float4>;
             static fn op_Addition_f32_float4x4_2(lhs: f32, rhs: crate::Unity::Mathematics::float4x4) -> crate::Unity::Mathematics::float4x4 = "op_Addition";
             static fn op_Addition_float4x4_f32_1(lhs: crate::Unity::Mathematics::float4x4, rhs: f32) -> crate::Unity::Mathematics::float4x4 = "op_Addition";
             static fn op_Addition_float4x4_float4x4_0(lhs: crate::Unity::Mathematics::float4x4, rhs: crate::Unity::Mathematics::float4x4) -> crate::Unity::Mathematics::float4x4 = "op_Addition";

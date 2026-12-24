@@ -57,8 +57,8 @@ cordl_type! {
             inst fn TryGetByteArrayLength(length: __il::ByRefMut<i32>) -> bool;
             inst fn TryGetDictionaryString(value: __il::ByRefMut<__il::Gc<crate::System::Xml::XmlDictionaryString>>) -> bool;
             inst fn TryReadBase64(buffer: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32, actual: __il::ByRefMut<i32>) -> bool;
-            inst fn TryReadChars(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32, actual: __il::ByRefMut<i32>) -> bool;
-            inst fn TryReadUnicodeChars(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32, actual: __il::ByRefMut<i32>) -> bool;
+            inst fn TryReadChars(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32, actual: __il::ByRefMut<i32>) -> bool;
+            inst fn TryReadUnicodeChars(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32, actual: __il::ByRefMut<i32>) -> bool;
             inst fn _ctor(bufferReader: __il::Gc<crate::System::Xml::XmlBufferReader>) = ".ctor";
             static fn get_Base64Encoding() -> __il::Gc<crate::System::Text::Base64Encoding>;
         }

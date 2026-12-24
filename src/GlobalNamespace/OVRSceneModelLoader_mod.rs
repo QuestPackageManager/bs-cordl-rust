@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRSceneModelLoader")]
 cordl_type! {
     #[il2cpp("", "OVRSceneModelLoader", feature = "OVRSceneModelLoader")]
-    class OVRSceneModelLoader: crate::UnityEngine::MonoBehaviour {
+    class OVRSceneModelLoader: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _SceneManager_k__BackingField: __il::Gc<crate::GlobalNamespace::OVRSceneManager>,
             pub _sceneCaptureRequested: bool,

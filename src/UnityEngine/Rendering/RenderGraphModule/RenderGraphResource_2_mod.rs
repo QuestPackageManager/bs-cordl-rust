@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+RenderGraphModule+RenderGraphResource_2")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule", "RenderGraphResource`2", feature = "UnityEngine+Rendering+RenderGraphModule+RenderGraphResource_2")]
-    class RenderGraphResource_2<DescType, ResType>: crate::UnityEngine::Rendering::RenderGraphModule::IRenderGraphResource {
+    class RenderGraphResource_2<DescType, ResType>: crate::UnityEngine::Rendering::RenderGraphModule::IRenderGraphResource, contract = RenderGraphResource_2_Methods {
         fields {
             pub desc: DescType,
             pub validDesc: bool,

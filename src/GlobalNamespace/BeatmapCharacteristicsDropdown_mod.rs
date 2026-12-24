@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapCharacteristicsDropdown")]
 cordl_type! {
     #[il2cpp("", "BeatmapCharacteristicsDropdown", feature = "BeatmapCharacteristicsDropdown")]
-    class BeatmapCharacteristicsDropdown: crate::UnityEngine::MonoBehaviour {
+    class BeatmapCharacteristicsDropdown: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _simpleTextDropdown: __il::Gc<crate::HMUI::SimpleTextDropdown>,
             pub _beatmapCharacteristicCollection: __il::Gc<crate::GlobalNamespace::BeatmapCharacteristicCollection>,

@@ -82,7 +82,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_BeatmapDataLoaderVersion3+BeatmapDataLoader+BeatmapDataItemConverter")]
 cordl_type! {
     #[il2cpp("BeatmapDataLoaderVersion3", "BeatmapDataLoader/BeatmapDataItemConverter", feature = "BeatmapDataLoaderVersion3+BeatmapDataLoader+BeatmapDataItemConverter")]
-    class BeatmapDataLoader_BeatmapDataItemConverter: __il::Il2CppObject {
+    class BeatmapDataLoader_BeatmapDataItemConverter: __il::Il2CppObject, contract = BeatmapDataLoader_BeatmapDataItemConverter_Methods {
         fields {
             pub _bpmTimeProcessor: __il::Gc<crate::GlobalNamespace::BpmTimeProcessor>,
             pub _rotationTimeProcessor: __il::Gc<crate::GlobalNamespace::RotationTimeProcessor>,

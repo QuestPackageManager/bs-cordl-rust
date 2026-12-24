@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+TlsKeyExchange")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "TlsKeyExchange", feature = "Org+BouncyCastle+Crypto+Tls+TlsKeyExchange")]
-    interface TlsKeyExchange {
+    interface TlsKeyExchange, contract = TlsKeyExchange_Methods {
         methods {
             virtual(12) fn GenerateClientKeyExchange(output: __il::Gc<crate::System::IO::Stream>);
             virtual(14) fn GeneratePremasterSecret() -> __il::Gc<__il::Il2CppArray<u8>>;

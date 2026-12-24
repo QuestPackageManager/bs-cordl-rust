@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MainSettingsMenuViewController")]
 cordl_type! {
     #[il2cpp("", "MainSettingsMenuViewController", feature = "MainSettingsMenuViewController")]
-    class MainSettingsMenuViewController: crate::HMUI::ViewController {
+    class MainSettingsMenuViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub didSelectSettingsSubMenuEvent: __il::Gc<crate::System::Action_2<__il::Gc<crate::GlobalNamespace::SettingsSubMenuInfo>, i32>>,
             pub _settingsSubMenuInfos: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::SettingsSubMenuInfo>>>,

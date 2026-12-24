@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplierValuesRecorder")]
 cordl_type! {
     #[il2cpp("", "MultiplierValuesRecorder", feature = "MultiplierValuesRecorder")]
-    class MultiplierValuesRecorder: crate::UnityEngine::MonoBehaviour {
+    class MultiplierValuesRecorder: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _scoreController: __il::Gc<crate::GlobalNamespace::IScoreController>,
             pub _audioTimeSyncController: __il::Gc<crate::GlobalNamespace::AudioTimeSyncController>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+HoverTextSetter")]
 cordl_type! {
     #[il2cpp("HMUI", "HoverTextSetter", feature = "HMUI+HoverTextSetter")]
-    class HoverTextSetter: crate::UnityEngine::MonoBehaviour {
+    class HoverTextSetter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::EventSystems::IEventSystemHandler,
             crate::UnityEngine::EventSystems::IPointerEnterHandler,

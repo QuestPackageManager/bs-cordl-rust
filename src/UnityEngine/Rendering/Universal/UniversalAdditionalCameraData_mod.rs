@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+UniversalAdditionalCameraData")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "UniversalAdditionalCameraData", feature = "UnityEngine+Rendering+Universal+UniversalAdditionalCameraData")]
-    class UniversalAdditionalCameraData: crate::UnityEngine::MonoBehaviour {
+    class UniversalAdditionalCameraData: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
             crate::UnityEngine::Rendering::IAdditionalData,
@@ -85,7 +85,7 @@ cordl_type! {
             inst fn get_screenSizeOverride() -> crate::UnityEngine::Vector4;
             inst fn get_scriptableRenderer() -> __il::Gc<crate::UnityEngine::Rendering::Universal::ScriptableRenderer>;
             inst fn get_stopNaN() -> bool;
-            inst fn get_taaSettings() -> __il::ByRefMut<crate::UnityEngine::Rendering::Universal::TemporalAA_Settings>;
+            inst fn get_taaSettings() -> crate::UnityEngine::Rendering::Universal::TemporalAA_Settings as __il::ByRefMut<crate::UnityEngine::Rendering::Universal::TemporalAA_Settings>;
             inst fn get_useScreenCoordOverride() -> bool;
             inst fn get_version() -> f32;
             inst fn get_volumeFrameworkUpdateMode() -> crate::UnityEngine::Rendering::Universal::VolumeFrameworkUpdateMode;

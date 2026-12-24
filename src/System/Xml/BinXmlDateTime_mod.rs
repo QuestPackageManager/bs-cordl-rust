@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+BinXmlDateTime")]
 cordl_type! {
     #[il2cpp("System.Xml", "BinXmlDateTime", feature = "System+Xml+BinXmlDateTime")]
-    class BinXmlDateTime: __il::Il2CppObject {
+    class BinXmlDateTime: __il::Il2CppObject, contract = BinXmlDateTime_Methods {
         methods {
             static fn BreakDownXsdDate(val: i64, yr: __il::ByRefMut<i32>, mnth: __il::ByRefMut<i32>, day: __il::ByRefMut<i32>, negTimeZone: __il::ByRefMut<bool>, hr: __il::ByRefMut<i32>, min: __il::ByRefMut<i32>);
             static fn BreakDownXsdDateTime(val: i64, yr: __il::ByRefMut<i32>, mnth: __il::ByRefMut<i32>, day: __il::ByRefMut<i32>, hr: __il::ByRefMut<i32>, min: __il::ByRefMut<i32>, sec: __il::ByRefMut<i32>, ms: __il::ByRefMut<i32>);

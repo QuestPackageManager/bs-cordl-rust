@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HealthWarningViewController")]
 cordl_type! {
     #[il2cpp("", "HealthWarningViewController", feature = "HealthWarningViewController")]
-    class HealthWarningViewController: crate::GlobalNamespace::CompletableViewController {
+    class HealthWarningViewController: crate::GlobalNamespace::CompletableViewController, marker = UnityObject {
         fields {
             pub _continueButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _safeAreaRectChecker: __il::Gc<crate::GlobalNamespace::SafeAreaRectChecker>,

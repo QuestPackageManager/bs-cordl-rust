@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+BuildingBlocks+SpatialAnchorLocalStorageManagerBuildingBlock")]
 cordl_type! {
     #[il2cpp("Meta.XR.BuildingBlocks", "SpatialAnchorLocalStorageManagerBuildingBlock", feature = "Meta+XR+BuildingBlocks+SpatialAnchorLocalStorageManagerBuildingBlock")]
-    class SpatialAnchorLocalStorageManagerBuildingBlock: crate::UnityEngine::MonoBehaviour {
+    class SpatialAnchorLocalStorageManagerBuildingBlock: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _spatialAnchorCore: __il::Gc<crate::Meta::XR::BuildingBlocks::SpatialAnchorCoreBuildingBlock>,
         }

@@ -4,12 +4,12 @@ cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "PreferenceKeys", feature = "UnityEngine+ProBuilder+PreferenceKeys")]
     class PreferenceKeys: __il::Il2CppObject {
         consts {
-            CMD_ALT: char = '\u{2387}';
-            CMD_DELETE: char = '\u{232b}';
-            CMD_OPTION: char = '\u{2325}';
-            CMD_SHIFT: char = '\u{21e7}';
-            CMD_SUPER: char = '\u{2318}';
-            DEGREE_SYMBOL: char = '\u{b0}';
+            CMD_ALT: __il::Il2CppChar = __il::Il2CppChar('\u{2387}' as u16);
+            CMD_DELETE: __il::Il2CppChar = __il::Il2CppChar('\u{232b}' as u16);
+            CMD_OPTION: __il::Il2CppChar = __il::Il2CppChar('\u{2325}' as u16);
+            CMD_SHIFT: __il::Il2CppChar = __il::Il2CppChar('\u{21e7}' as u16);
+            CMD_SUPER: __il::Il2CppChar = __il::Il2CppChar('\u{2318}' as u16);
+            DEGREE_SYMBOL: __il::Il2CppChar = __il::Il2CppChar('\u{b0}' as u16);
             defaultUnwrapParameters: &'static str = "pbDefaultUnwrapParameters";
             k_MaxPointDistanceFromControl: f32 = 20f32;
             menuActions: i32 = 300i32;

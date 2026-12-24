@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_EnterTextViewController")]
 cordl_type! {
     #[il2cpp("", "EnterTextViewController", feature = "EnterTextViewController")]
-    class EnterTextViewController: crate::HMUI::ViewController {
+    class EnterTextViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _textEntryController: __il::Gc<crate::GlobalNamespace::VRTextEntryController>,
             pub _titleText: __il::Gc<crate::TMPro::TextMeshProUGUI>,

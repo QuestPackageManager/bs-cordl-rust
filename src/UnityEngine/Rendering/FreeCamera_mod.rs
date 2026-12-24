@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+FreeCamera")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "FreeCamera", feature = "UnityEngine+Rendering+FreeCamera")]
-    class FreeCamera: crate::UnityEngine::MonoBehaviour {
+    class FreeCamera: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_LookSpeedController: f32,
             pub m_LookSpeedMouse: f32,

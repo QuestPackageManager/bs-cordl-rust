@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IAsyncComputeManager")]
 cordl_type! {
     #[il2cpp("", "IAsyncComputeManager", feature = "IAsyncComputeManager")]
-    interface IAsyncComputeManager {
+    interface IAsyncComputeManager, contract = IAsyncComputeManager_Methods {
         implements {
             crate::System::IDisposable,
         }

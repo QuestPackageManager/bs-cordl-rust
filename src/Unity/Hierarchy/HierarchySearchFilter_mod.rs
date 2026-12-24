@@ -13,7 +13,7 @@ cordl_type! {
             static fn QuoteStringIfNeeded(s: __il::Gc<__il::Il2CppString>) -> __il::Gc<__il::Il2CppString>;
             virtual(3) fn ToString_1() -> __il::Gc<__il::Il2CppString> = "ToString";
             static fn ToString_HierarchySearchFilterOperator0(op: crate::Unity::Hierarchy::HierarchySearchFilterOperator) -> __il::Gc<__il::Il2CppString> = "ToString";
-            static fn get_Invalid() -> __il::ByRefMut<crate::Unity::Hierarchy::HierarchySearchFilter>;
+            static fn get_Invalid() -> crate::Unity::Hierarchy::HierarchySearchFilter as __il::ByRefMut<crate::Unity::Hierarchy::HierarchySearchFilter>;
             inst fn get_IsValid() -> bool;
             inst fn get_Name() -> __il::Gc<__il::Il2CppString>;
             inst fn get_NumValue() -> f32;

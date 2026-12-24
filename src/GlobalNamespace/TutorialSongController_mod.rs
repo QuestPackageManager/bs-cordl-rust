@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_TutorialSongController")]
 cordl_type! {
     #[il2cpp("", "TutorialSongController", feature = "TutorialSongController")]
-    class TutorialSongController: crate::GlobalNamespace::SongController {
+    class TutorialSongController: crate::GlobalNamespace::SongController, marker = UnityObject {
         fields {
             pub _audioTimeSyncController: __il::Gc<crate::GlobalNamespace::AudioTimeSyncController>,
             pub _startWaitTimeInBeats: i32,
@@ -194,7 +194,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_TutorialSongController+TutorialJumpingNoteSpawnData")]
 cordl_type! {
     #[il2cpp("", "TutorialSongController/TutorialJumpingNoteSpawnData", feature = "TutorialSongController+TutorialJumpingNoteSpawnData")]
-    class TutorialSongController_TutorialJumpingNoteSpawnData: crate::GlobalNamespace::TutorialSongController_TutorialObjectSpawnData, fields_at = 0x24 {
+    class TutorialSongController_TutorialJumpingNoteSpawnData: crate::GlobalNamespace::TutorialSongController_TutorialObjectSpawnData, fields_at = 0x24, contract = TutorialSongController_TutorialJumpingNoteSpawnData_Methods {
         fields {
             pub noteLineLayer: crate::GlobalNamespace::NoteLineLayer,
         }
@@ -207,7 +207,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_TutorialSongController+TutorialObjectSpawnData")]
 cordl_type! {
     #[il2cpp("", "TutorialSongController/TutorialObjectSpawnData", feature = "TutorialSongController+TutorialObjectSpawnData")]
-    class TutorialSongController_TutorialObjectSpawnData: __il::Il2CppObject {
+    class TutorialSongController_TutorialObjectSpawnData: __il::Il2CppObject, contract = TutorialSongController_TutorialObjectSpawnData_Methods {
         fields {
             pub signal: __il::Gc<crate::GlobalNamespace::Signal>,
             pub beatOffset: i32,

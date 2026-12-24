@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MusicPackPromoBanner")]
 cordl_type! {
     #[il2cpp("", "MusicPackPromoBanner", feature = "MusicPackPromoBanner")]
-    class MusicPackPromoBanner: crate::UnityEngine::MonoBehaviour {
+    class MusicPackPromoBanner: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _promoBannerGo: __il::Gc<crate::UnityEngine::GameObject>,
             pub _loadingIndicator: __il::Gc<crate::UnityEngine::GameObject>,

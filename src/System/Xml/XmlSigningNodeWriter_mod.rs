@@ -27,7 +27,7 @@ cordl_type! {
             virtual(13) fn WriteEndElement(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>);
             virtual(44) fn WriteEndListText();
             virtual(12) fn WriteEndStartElement(isEmpty: bool);
-            virtual(25) fn WriteEscapedText_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) = "WriteEscapedText";
+            virtual(25) fn WriteEscapedText_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) = "WriteEscapedText";
             virtual(26) fn WriteEscapedText_Il2CppArray_i32_i32_3(chars: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) = "WriteEscapedText";
             virtual(23) fn WriteEscapedText_Il2CppString0(value: __il::Gc<__il::Il2CppString>) = "WriteEscapedText";
             virtual(24) fn WriteEscapedText_XmlDictionaryString2(value: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteEscapedText";
@@ -42,7 +42,7 @@ cordl_type! {
             virtual(9) fn WriteStartElement_Il2CppString0(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<__il::Il2CppString>) = "WriteStartElement";
             virtual(11) fn WriteStartElement_XmlDictionaryString1(prefix: __il::Gc<__il::Il2CppString>, localName: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteStartElement";
             virtual(42) fn WriteStartListText();
-            virtual(29) fn WriteText_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<char>>, offset: i32, count: i32) = "WriteText";
+            virtual(29) fn WriteText_Il2CppArray_i32_i32_1(chars: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, offset: i32, count: i32) = "WriteText";
             virtual(30) fn WriteText_Il2CppArray_i32_i32_2(chars: __il::Gc<__il::Il2CppArray<u8>>, offset: i32, count: i32) = "WriteText";
             virtual(27) fn WriteText_Il2CppString0(value: __il::Gc<__il::Il2CppString>) = "WriteText";
             virtual(28) fn WriteText_XmlDictionaryString3(value: __il::Gc<crate::System::Xml::XmlDictionaryString>) = "WriteText";

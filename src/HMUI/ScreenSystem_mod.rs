@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+ScreenSystem")]
 cordl_type! {
     #[il2cpp("HMUI", "ScreenSystem", feature = "HMUI+ScreenSystem")]
-    class ScreenSystem: crate::UnityEngine::MonoBehaviour {
+    class ScreenSystem: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _mainScreen: __il::Gc<crate::HMUI::Screen>,
             pub _leftScreen: __il::Gc<crate::HMUI::Screen>,

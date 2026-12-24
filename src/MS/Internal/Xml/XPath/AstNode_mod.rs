@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MS+Internal+Xml+XPath+AstNode")]
 cordl_type! {
     #[il2cpp("MS.Internal.Xml.XPath", "AstNode", feature = "MS+Internal+Xml+XPath+AstNode")]
-    class AstNode: __il::Il2CppObject {
+    class AstNode: __il::Il2CppObject, contract = AstNode_Methods {
         types {
             #[cfg(feature = "MS+Internal+Xml+XPath+AstNode+AstType")]
             pub AstType = crate::MS::Internal::Xml::XPath::AstNode_AstType;
@@ -10,8 +10,8 @@ cordl_type! {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";
-            virtual(5) fn get_ReturnType() -> crate::System::Xml::XPath::XPathResultType;
-            virtual(4) fn get_Type() -> crate::MS::Internal::Xml::XPath::AstNode_AstType;
+            abstract(5) fn get_ReturnType() -> crate::System::Xml::XPath::XPathResultType;
+            abstract(4) fn get_Type() -> crate::MS::Internal::Xml::XPath::AstNode_AstType;
         }
     }
 }

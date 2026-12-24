@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Crypto+Tls+TlsProtocol")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Tls", "TlsProtocol", feature = "Org+BouncyCastle+Crypto+Tls+TlsProtocol")]
-    class TlsProtocol: __il::Il2CppObject {
+    class TlsProtocol: __il::Il2CppObject, contract = TlsProtocol_Methods {
         implements {
             crate::Org::BouncyCastle::Crypto::Tls::TlsCloseable,
         }
@@ -88,7 +88,7 @@ cordl_type! {
             virtual(11) fn HandleClose(user_canceled: bool);
             virtual(12) fn HandleException(alertDescription: u8, message: __il::Gc<__il::Il2CppString>, cause: __il::Gc<crate::System::Exception>);
             virtual(13) fn HandleFailure();
-            virtual(14) fn HandleHandshakeMessage(_cordl_type: u8, buf: __il::Gc<crate::System::IO::MemoryStream>);
+            abstract(14) fn HandleHandshakeMessage(_cordl_type: u8, buf: __il::Gc<crate::System::IO::MemoryStream>);
             virtual(37) fn InvalidateSession();
             ctor fn New_SecureRandom2(secureRandom: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>);
             ctor fn New_Stream_SecureRandom0(stream: __il::Gc<crate::System::IO::Stream>, secureRandom: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>);
@@ -127,10 +127,10 @@ cordl_type! {
             inst fn _ctor_SecureRandom2(secureRandom: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>) = ".ctor";
             inst fn _ctor_Stream_SecureRandom0(stream: __il::Gc<crate::System::IO::Stream>, secureRandom: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>) = ".ctor";
             inst fn _ctor_Stream_Stream_SecureRandom1(input: __il::Gc<crate::System::IO::Stream>, output: __il::Gc<crate::System::IO::Stream>, secureRandom: __il::Gc<crate::Org::BouncyCastle::Security::SecureRandom>) = ".ctor";
-            virtual(5) fn get_Context() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsContext>;
-            virtual(6) fn get_ContextAdmin() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::AbstractTlsContext>;
+            abstract(5) fn get_Context() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsContext>;
+            abstract(6) fn get_ContextAdmin() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::AbstractTlsContext>;
             virtual(48) fn get_IsClosed() -> bool;
-            virtual(7) fn get_Peer() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsPeer>;
+            abstract(7) fn get_Peer() -> __il::Gc<crate::Org::BouncyCastle::Crypto::Tls::TlsPeer>;
             virtual(28) fn get_Stream() -> __il::Gc<crate::System::IO::Stream>;
         }
     }

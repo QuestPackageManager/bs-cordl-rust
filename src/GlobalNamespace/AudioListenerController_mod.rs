@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AudioListenerController")]
 cordl_type! {
     #[il2cpp("", "AudioListenerController", feature = "AudioListenerController")]
-    class AudioListenerController: crate::UnityEngine::MonoBehaviour {
+    class AudioListenerController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _startAudioListenerPauseState: bool,
         }

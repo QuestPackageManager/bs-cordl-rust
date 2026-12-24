@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RandomValueToShader")]
 cordl_type! {
     #[il2cpp("", "RandomValueToShader", feature = "RandomValueToShader")]
-    class RandomValueToShader: crate::GlobalNamespace::PersistentScriptableObject {
+    class RandomValueToShader: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _random: __il::Gc<crate::GlobalNamespace::IRandom>,
             pub _lastFrameNum: i32,

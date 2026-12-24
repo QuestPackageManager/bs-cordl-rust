@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatmapObjectSpawnCenter")]
 cordl_type! {
     #[il2cpp("", "BeatmapObjectSpawnCenter", feature = "BeatmapObjectSpawnCenter")]
-    class BeatmapObjectSpawnCenter: crate::UnityEngine::MonoBehaviour {
+    class BeatmapObjectSpawnCenter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _distances: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::BeatmapObjectSpawnCenter_PlayerCountToDistance>>>,
             pub _defaultDistnace: f32,

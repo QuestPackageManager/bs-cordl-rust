@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HeadInObstacleHapticEffect")]
 cordl_type! {
     #[il2cpp("", "HeadInObstacleHapticEffect", feature = "HeadInObstacleHapticEffect")]
-    class HeadInObstacleHapticEffect: crate::UnityEngine::MonoBehaviour {
+    class HeadInObstacleHapticEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _headHapticPreset: __il::Gc<crate::BeatSaber::Haptics::HapticPresetSO>,
             pub _minimalHapticDuration: f32,

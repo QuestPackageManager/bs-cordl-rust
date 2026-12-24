@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+IBaseCommandBuffer")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "IBaseCommandBuffer", feature = "UnityEngine+Rendering+IBaseCommandBuffer")]
-    interface IBaseCommandBuffer {
+    interface IBaseCommandBuffer, contract = IBaseCommandBuffer_Methods {
         methods {
             virtual(31) fn BeginSample_CustomSampler1(sampler: __il::Gc<crate::UnityEngine::Profiling::CustomSampler>) = "BeginSample";
             virtual(29) fn BeginSample_Il2CppString0(name: __il::Gc<__il::Il2CppString>) = "BeginSample";

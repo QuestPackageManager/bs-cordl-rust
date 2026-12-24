@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+CommandEventBase_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "CommandEventBase`1", feature = "UnityEngine+UIElements+CommandEventBase_1")]
-    class CommandEventBase_1<T>: crate::UnityEngine::UIElements::EventBase_1<T> {
+    class CommandEventBase_1<T>: crate::UnityEngine::UIElements::EventBase_1<T>, contract = CommandEventBase_1_Methods {
         fields {
             pub m_CommandName: __il::Gc<__il::Il2CppString>,
         }

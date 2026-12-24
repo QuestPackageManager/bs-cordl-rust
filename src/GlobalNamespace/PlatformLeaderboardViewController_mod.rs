@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_PlatformLeaderboardViewController")]
 cordl_type! {
     #[il2cpp("", "PlatformLeaderboardViewController", feature = "PlatformLeaderboardViewController")]
-    class PlatformLeaderboardViewController: crate::GlobalNamespace::LeaderboardViewController {
+    class PlatformLeaderboardViewController: crate::GlobalNamespace::LeaderboardViewController, marker = UnityObject {
         fields {
             pub _leaderboardTableView: __il::Gc<crate::GlobalNamespace::LeaderboardTableView>,
             pub _scopeSegmentedControl: __il::Gc<crate::HMUI::IconSegmentedControl>,

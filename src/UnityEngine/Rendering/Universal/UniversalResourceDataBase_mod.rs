@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+UniversalResourceDataBase")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "UniversalResourceDataBase", feature = "UnityEngine+Rendering+Universal+UniversalResourceDataBase")]
-    class UniversalResourceDataBase: crate::UnityEngine::Rendering::ContextItem {
+    class UniversalResourceDataBase: crate::UnityEngine::Rendering::ContextItem, contract = UniversalResourceDataBase_Methods {
         fields {
             pub _isAccessible_k__BackingField: bool,
         }

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ObstacleSaberSparkleEffect")]
 cordl_type! {
     #[il2cpp("", "ObstacleSaberSparkleEffect", feature = "ObstacleSaberSparkleEffect")]
-    class ObstacleSaberSparkleEffect: crate::UnityEngine::MonoBehaviour {
+    class ObstacleSaberSparkleEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _sparkleParticleSystem: __il::Gc<crate::UnityEngine::ParticleSystem>,
             pub _burnParticleSystem: __il::Gc<crate::UnityEngine::ParticleSystem>,

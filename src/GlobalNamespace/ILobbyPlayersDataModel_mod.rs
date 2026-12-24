@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ILobbyPlayersDataModel")]
 cordl_type! {
     #[il2cpp("", "ILobbyPlayersDataModel", feature = "ILobbyPlayersDataModel")]
-    interface ILobbyPlayersDataModel {
+    interface ILobbyPlayersDataModel, contract = ILobbyPlayersDataModel_Methods {
         implements {
             crate::System::Collections::Generic::IEnumerable_1<crate::System::Collections::Generic::KeyValuePair_2<__il::Gc<__il::Il2CppString>, __il::Gc<crate::GlobalNamespace::ILobbyPlayerData>>>,
             crate::System::Collections::Generic::IReadOnlyCollection_1<crate::System::Collections::Generic::KeyValuePair_2<__il::Gc<__il::Il2CppString>, __il::Gc<crate::GlobalNamespace::ILobbyPlayerData>>>,

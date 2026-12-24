@@ -28,13 +28,13 @@ cordl_type! {
             static fn SetLength_SafeHandle1(safeHandle: __il::Gc<crate::System::Runtime::InteropServices::SafeHandle>, length: i64, error: __il::ByRefMut<crate::System::IO::MonoIOError>) -> bool = "SetLength";
             static fn Write_IntPtr0(handle: crate::System::IntPtr, src: __il::Gc<__il::Il2CppArray<u8>>, src_offset: i32, count: i32, error: __il::ByRefMut<crate::System::IO::MonoIOError>) -> i32 = "Write";
             static fn Write_SafeHandle1(safeHandle: __il::Gc<crate::System::Runtime::InteropServices::SafeHandle>, src: __il::Gc<__il::Il2CppArray<u8>>, src_offset: i32, count: i32, error: __il::ByRefMut<crate::System::IO::MonoIOError>) -> i32 = "Write";
-            static fn get_AltDirectorySeparatorChar() -> char;
+            static fn get_AltDirectorySeparatorChar() -> __il::Il2CppChar;
             static fn get_ConsoleError() -> crate::System::IntPtr;
             static fn get_ConsoleInput() -> crate::System::IntPtr;
             static fn get_ConsoleOutput() -> crate::System::IntPtr;
-            static fn get_DirectorySeparatorChar() -> char;
-            static fn get_PathSeparator() -> char;
-            static fn get_VolumeSeparatorChar() -> char;
+            static fn get_DirectorySeparatorChar() -> __il::Il2CppChar;
+            static fn get_PathSeparator() -> __il::Il2CppChar;
+            static fn get_VolumeSeparatorChar() -> __il::Il2CppChar;
         }
     }
 }

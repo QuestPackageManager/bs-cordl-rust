@@ -85,7 +85,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+CoreUnsafeUtils+IKeyGetter_2")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "CoreUnsafeUtils/IKeyGetter`2", feature = "UnityEngine+Rendering+CoreUnsafeUtils+IKeyGetter_2")]
-    interface CoreUnsafeUtils_IKeyGetter_2<TValue, TKey> {
+    interface CoreUnsafeUtils_IKeyGetter_2<TValue, TKey>, contract = CoreUnsafeUtils_IKeyGetter_2_Methods {
         methods {
             virtual(0) fn Get(v: __il::ByRefMut<TValue>) -> TKey;
         }

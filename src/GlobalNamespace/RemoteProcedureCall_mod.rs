@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RemoteProcedureCall")]
 cordl_type! {
     #[il2cpp("", "RemoteProcedureCall", feature = "RemoteProcedureCall")]
-    class RemoteProcedureCall: __il::Il2CppObject {
+    class RemoteProcedureCall: __il::Il2CppObject, contract = RemoteProcedureCall_Methods {
         implements {
             crate::GlobalNamespace::IPoolablePacket,
             crate::GlobalNamespace::IRemoteProcedureCall,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AutomaticSFXVolumeParamsSO")]
 cordl_type! {
     #[il2cpp("", "AutomaticSFXVolumeParamsSO", feature = "AutomaticSFXVolumeParamsSO")]
-    class AutomaticSFXVolumeParamsSO: crate::UnityEngine::ScriptableObject {
+    class AutomaticSFXVolumeParamsSO: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub _musicVolumeMultiplier: f32,
             pub _threshold: f32,

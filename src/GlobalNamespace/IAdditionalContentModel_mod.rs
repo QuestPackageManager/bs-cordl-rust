@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IAdditionalContentModel")]
 cordl_type! {
     #[il2cpp("", "IAdditionalContentModel", feature = "IAdditionalContentModel")]
-    interface IAdditionalContentModel {
+    interface IAdditionalContentModel, contract = IAdditionalContentModel_Methods {
         methods {
             virtual(3) fn IsPackBetterBuyThanLevelAsync(levelPackId: __il::Gc<__il::Il2CppString>, token: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<crate::GlobalNamespace::IsPackBetterBuyThanLevelResult>>;
             virtual(5) fn OpenGameDlcProductStoreAsync(gameDlcId: __il::Gc<__il::Il2CppString>, token: crate::System::Threading::CancellationToken) -> __il::Gc<crate::System::Threading::Tasks::Task_1<crate::GlobalNamespace::OpenProductStoreResult>>;

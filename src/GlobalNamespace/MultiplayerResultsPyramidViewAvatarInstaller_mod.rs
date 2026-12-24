@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerResultsPyramidViewAvatarInstaller")]
 cordl_type! {
     #[il2cpp("", "MultiplayerResultsPyramidViewAvatarInstaller", feature = "MultiplayerResultsPyramidViewAvatarInstaller")]
-    class MultiplayerResultsPyramidViewAvatarInstaller: crate::Zenject::MonoInstaller {
+    class MultiplayerResultsPyramidViewAvatarInstaller: crate::Zenject::MonoInstaller, marker = UnityObject {
         fields {
             pub _connectedPlayer: __il::Gc<crate::GlobalNamespace::IBeatSaberConnectedPlayer>,
         }

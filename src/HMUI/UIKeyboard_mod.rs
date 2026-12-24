@@ -2,13 +2,13 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+UIKeyboard")]
 cordl_type! {
     #[il2cpp("HMUI", "UIKeyboard", feature = "HMUI+UIKeyboard")]
-    class UIKeyboard: crate::UnityEngine::MonoBehaviour {
+    class UIKeyboard: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _okButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _startsCapsLockState: crate::HMUI::CapsLockState,
             pub _allowAtRuntime: bool,
             pub okButtonWasPressedEvent: __il::Gc<crate::System::Action>,
-            pub keyWasPressedEvent: __il::Gc<crate::System::Action_1<char>>,
+            pub keyWasPressedEvent: __il::Gc<crate::System::Action_1<__il::Il2CppChar>>,
             pub deleteButtonWasPressedEvent: __il::Gc<crate::System::Action>,
             pub capsLockStateChangedEvent: __il::Gc<crate::System::Action_1<crate::HMUI::CapsLockState>>,
             pub _buttonBinder: __il::Gc<crate::HMUI::ButtonBinder>,
@@ -35,13 +35,13 @@ cordl_type! {
             inst fn _ctor() = ".ctor";
             inst fn add_capsLockStateChangedEvent(value: __il::Gc<crate::System::Action_1<crate::HMUI::CapsLockState>>);
             inst fn add_deleteButtonWasPressedEvent(value: __il::Gc<crate::System::Action>);
-            inst fn add_keyWasPressedEvent(value: __il::Gc<crate::System::Action_1<char>>);
+            inst fn add_keyWasPressedEvent(value: __il::Gc<crate::System::Action_1<__il::Il2CppChar>>);
             inst fn add_okButtonWasPressedEvent(value: __il::Gc<crate::System::Action>);
             inst fn get_capsLockState() -> crate::HMUI::CapsLockState;
             inst fn get_shouldCapitalize() -> bool;
             inst fn remove_capsLockStateChangedEvent(value: __il::Gc<crate::System::Action_1<crate::HMUI::CapsLockState>>);
             inst fn remove_deleteButtonWasPressedEvent(value: __il::Gc<crate::System::Action>);
-            inst fn remove_keyWasPressedEvent(value: __il::Gc<crate::System::Action_1<char>>);
+            inst fn remove_keyWasPressedEvent(value: __il::Gc<crate::System::Action_1<__il::Il2CppChar>>);
             inst fn remove_okButtonWasPressedEvent(value: __il::Gc<crate::System::Action>);
         }
     }

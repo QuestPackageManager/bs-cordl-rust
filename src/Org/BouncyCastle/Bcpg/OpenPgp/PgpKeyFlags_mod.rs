@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Bcpg+OpenPgp+PgpKeyFlags")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Bcpg.OpenPgp", "PgpKeyFlags", feature = "Org+BouncyCastle+Bcpg+OpenPgp+PgpKeyFlags")]
-    class PgpKeyFlags: __il::Il2CppObject {
+    class PgpKeyFlags: __il::Il2CppObject, contract = PgpKeyFlags_Methods {
         consts {
             CanCertify: i32 = 1i32;
             CanEncryptCommunications: i32 = 4i32;

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_JoiningLobbyViewController")]
 cordl_type! {
     #[il2cpp("", "JoiningLobbyViewController", feature = "JoiningLobbyViewController")]
-    class JoiningLobbyViewController: crate::HMUI::ViewController {
+    class JoiningLobbyViewController: crate::HMUI::ViewController, marker = UnityObject {
         fields {
             pub _cancelJoiningButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _loadingControl: __il::Gc<crate::GlobalNamespace::LoadingControl>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Collections+ReadOnlyCollectionBase")]
 cordl_type! {
     #[il2cpp("System.Collections", "ReadOnlyCollectionBase", feature = "System+Collections+ReadOnlyCollectionBase")]
-    class ReadOnlyCollectionBase: __il::Il2CppObject {
+    class ReadOnlyCollectionBase: __il::Il2CppObject, contract = ReadOnlyCollectionBase_Methods {
         implements {
             crate::System::Collections::ICollection,
             crate::System::Collections::IEnumerable,

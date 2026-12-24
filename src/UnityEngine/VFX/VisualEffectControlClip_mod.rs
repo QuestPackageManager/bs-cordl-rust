@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+VisualEffectControlClip")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX", "VisualEffectControlClip", feature = "UnityEngine+VFX+VisualEffectControlClip")]
-    class VisualEffectControlClip: crate::UnityEngine::Playables::PlayableAsset {
+    class VisualEffectControlClip: crate::UnityEngine::Playables::PlayableAsset, marker = UnityObject {
         implements {
             crate::UnityEngine::Timeline::ITimelineClipAsset,
         }

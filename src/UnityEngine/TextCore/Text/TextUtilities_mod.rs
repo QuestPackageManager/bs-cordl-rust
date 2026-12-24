@@ -6,7 +6,7 @@ cordl_type! {
         methods {
             static fn GetHashCodeCaseInSensitive(s: __il::Gc<__il::Il2CppString>) -> i32;
             static fn GetTextFontWeightIndex(fontWeight: crate::UnityEngine::TextCore::Text::TextFontWeight) -> i32;
-            static fn ToUpperFast(c: char) -> char;
+            static fn ToUpperFast(c: __il::Il2CppChar) -> __il::Il2CppChar;
         }
     }
 }

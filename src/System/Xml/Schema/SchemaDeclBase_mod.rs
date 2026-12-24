@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+Schema+SchemaDeclBase")]
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "SchemaDeclBase", feature = "System+Xml+Schema+SchemaDeclBase")]
-    class SchemaDeclBase: __il::Il2CppObject {
+    class SchemaDeclBase: __il::Il2CppObject, contract = SchemaDeclBase_Methods {
         fields {
             pub name: __il::Gc<crate::System::Xml::XmlQualifiedName>,
             pub prefix: __il::Gc<__il::Il2CppString>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BeatSaber+AvatarCore+AvatarEditorFlowCoordinator")]
 cordl_type! {
     #[il2cpp("BeatSaber.AvatarCore", "AvatarEditorFlowCoordinator", feature = "BeatSaber+AvatarCore+AvatarEditorFlowCoordinator")]
-    class AvatarEditorFlowCoordinator: crate::HMUI::FlowCoordinator {
+    class AvatarEditorFlowCoordinator: crate::HMUI::FlowCoordinator, contract = AvatarEditorFlowCoordinator_Methods, marker = UnityObject {
         fields {
             pub didFinishEvent: __il::Gc<crate::System::Action_3<__il::Gc<crate::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator>, __il::Gc<crate::BeatSaber::AvatarCore::IAvatarSystemMetadata>, crate::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator_FinishAction>>,
             pub didSetupEvent: __il::Gc<crate::System::Action_1<crate::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator_EditMode>>,
@@ -20,7 +20,7 @@ cordl_type! {
             inst fn Finish(finishAction: crate::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator_FinishAction);
             inst fn HandleBeatAvatarEditorRandomizeAllButtonWasPressed();
             ctor fn New();
-            virtual(12) fn OneTimeInitialize();
+            abstract(12) fn OneTimeInitialize();
             inst fn SetAvatarSystem(avatarSystem: __il::Gc<crate::BeatSaber::AvatarCore::IAvatarSystemMetadata>);
             virtual(11) fn Setup(editMode: crate::BeatSaber::AvatarCore::AvatarEditorFlowCoordinator_EditMode);
             inst fn _ctor() = ".ctor";

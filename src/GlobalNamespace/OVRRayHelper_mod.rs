@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRRayHelper")]
 cordl_type! {
     #[il2cpp("", "OVRRayHelper", feature = "OVRRayHelper")]
-    class OVRRayHelper: crate::UnityEngine::MonoBehaviour {
+    class OVRRayHelper: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub Renderer: __il::Gc<crate::UnityEngine::MeshRenderer>,
             pub NormalMaterial: __il::Gc<crate::UnityEngine::Material>,

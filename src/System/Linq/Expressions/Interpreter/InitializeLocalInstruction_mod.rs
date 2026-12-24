@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Linq+Expressions+Interpreter+InitializeLocalInstruction")]
 cordl_type! {
     #[il2cpp("System.Linq.Expressions.Interpreter", "InitializeLocalInstruction", feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction")]
-    class InitializeLocalInstruction: crate::System::Linq::Expressions::Interpreter::LocalAccessInstruction {
+    class InitializeLocalInstruction: crate::System::Linq::Expressions::Interpreter::LocalAccessInstruction, contract = InitializeLocalInstruction_Methods {
         types {
             #[cfg(feature = "System+Linq+Expressions+Interpreter+InitializeLocalInstruction+ImmutableBox")]
             pub ImmutableBox = crate::System::Linq::Expressions::Interpreter::InitializeLocalInstruction_ImmutableBox;

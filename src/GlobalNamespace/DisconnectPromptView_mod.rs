@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_DisconnectPromptView")]
 cordl_type! {
     #[il2cpp("", "DisconnectPromptView", feature = "DisconnectPromptView")]
-    class DisconnectPromptView: crate::UnityEngine::MonoBehaviour {
+    class DisconnectPromptView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _presentPanelAnimation: __il::Gc<crate::HMUI::PanelAnimationSO>,
             pub _dismissPanelAnimation: __il::Gc<crate::HMUI::PanelAnimationSO>,

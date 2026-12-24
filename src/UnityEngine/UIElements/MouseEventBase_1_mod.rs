@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+MouseEventBase_1")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "MouseEventBase`1", feature = "UnityEngine+UIElements+MouseEventBase_1")]
-    class MouseEventBase_1<T>: crate::UnityEngine::UIElements::EventBase_1<T>, fields_at = 0x64 {
+    class MouseEventBase_1<T>: crate::UnityEngine::UIElements::EventBase_1<T>, fields_at = 0x64, contract = MouseEventBase_1_Methods {
         implements {
             crate::UnityEngine::UIElements::IMouseEvent,
             crate::UnityEngine::UIElements::IMouseEventInternal,

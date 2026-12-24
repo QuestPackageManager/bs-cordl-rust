@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ContinuousFireEffect")]
 cordl_type! {
     #[il2cpp("", "ContinuousFireEffect", feature = "ContinuousFireEffect")]
-    class ContinuousFireEffect: crate::GlobalNamespace::FireEffect {
+    class ContinuousFireEffect: crate::GlobalNamespace::FireEffect, marker = UnityObject {
         fields {
             pub _fadeInDuration: f32,
             pub _fadeOutDuration: f32,

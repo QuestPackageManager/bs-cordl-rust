@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+ConfigurableJoint")]
 cordl_type! {
     #[il2cpp("UnityEngine", "ConfigurableJoint", feature = "UnityEngine+ConfigurableJoint")]
-    class ConfigurableJoint: crate::UnityEngine::Joint {
+    class ConfigurableJoint: crate::UnityEngine::Joint, marker = UnityObject {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";

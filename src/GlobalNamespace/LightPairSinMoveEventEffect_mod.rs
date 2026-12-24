@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_LightPairSinMoveEventEffect")]
 cordl_type! {
     #[il2cpp("", "LightPairSinMoveEventEffect", feature = "LightPairSinMoveEventEffect")]
-    class LightPairSinMoveEventEffect: crate::UnityEngine::MonoBehaviour {
+    class LightPairSinMoveEventEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _eventL: crate::GlobalNamespace::BasicBeatmapEventType,
             pub _eventR: crate::GlobalNamespace::BasicBeatmapEventType,

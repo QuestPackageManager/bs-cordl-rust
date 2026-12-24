@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+UI+DebugUIHandlerPersistentCanvas")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UI", "DebugUIHandlerPersistentCanvas", feature = "UnityEngine+Rendering+UI+DebugUIHandlerPersistentCanvas")]
-    class DebugUIHandlerPersistentCanvas: crate::UnityEngine::MonoBehaviour {
+    class DebugUIHandlerPersistentCanvas: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub panel: __il::Gc<crate::UnityEngine::RectTransform>,
             pub valuePrefab: __il::Gc<crate::UnityEngine::RectTransform>,

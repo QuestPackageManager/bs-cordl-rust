@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+MeshCollider")]
 cordl_type! {
     #[il2cpp("UnityEngine", "MeshCollider", feature = "UnityEngine+MeshCollider")]
-    class MeshCollider: crate::UnityEngine::Collider {
+    class MeshCollider: crate::UnityEngine::Collider, marker = UnityObject {
         methods {
             ctor fn New();
             inst fn _ctor() = ".ctor";

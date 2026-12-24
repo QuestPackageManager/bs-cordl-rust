@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Math+EC+Endo+EndoUtilities")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Math.EC.Endo", "EndoUtilities", feature = "Org+BouncyCastle+Math+EC+Endo+EndoUtilities")]
-    class EndoUtilities: __il::Il2CppObject {
+    class EndoUtilities: __il::Il2CppObject, contract = EndoUtilities_Methods {
         types {
             #[cfg(feature = "Org+BouncyCastle+Math+EC+Endo+EndoUtilities+MapPointCallback")]
             pub MapPointCallback = crate::Org::BouncyCastle::Math::EC::Endo::EndoUtilities_MapPointCallback;

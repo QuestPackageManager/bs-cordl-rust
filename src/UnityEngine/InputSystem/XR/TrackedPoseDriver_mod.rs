@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+XR+TrackedPoseDriver")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.XR", "TrackedPoseDriver", feature = "UnityEngine+InputSystem+XR+TrackedPoseDriver")]
-    class TrackedPoseDriver: crate::UnityEngine::MonoBehaviour {
+    class TrackedPoseDriver: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         implements {
             crate::UnityEngine::ISerializationCallbackReceiver,
         }

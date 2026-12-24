@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MultiplayerLocalActivePlayerInGameMenuViewController")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLocalActivePlayerInGameMenuViewController", feature = "MultiplayerLocalActivePlayerInGameMenuViewController")]
-    class MultiplayerLocalActivePlayerInGameMenuViewController: crate::UnityEngine::MonoBehaviour {
+    class MultiplayerLocalActivePlayerInGameMenuViewController: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _disconnectButton: __il::Gc<crate::UnityEngine::UI::Button>,
             pub _disconnectButtonLocalizedText: __il::Gc<crate::BGLib::Polyglot::LocalizedTextMeshProUGUI>,

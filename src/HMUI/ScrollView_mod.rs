@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_HMUI+ScrollView")]
 cordl_type! {
     #[il2cpp("HMUI", "ScrollView", feature = "HMUI+ScrollView")]
-    class ScrollView: crate::UnityEngine::MonoBehaviour {
+    class ScrollView: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _viewport: __il::Gc<crate::UnityEngine::RectTransform>,
             pub _contentRectTransform: __il::Gc<crate::UnityEngine::RectTransform>,

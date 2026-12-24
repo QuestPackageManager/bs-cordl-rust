@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IConnectionManager")]
 cordl_type! {
     #[il2cpp("", "IConnectionManager", feature = "IConnectionManager")]
-    interface IConnectionManager {
+    interface IConnectionManager, contract = IConnectionManager_Methods {
         implements {
             crate::GlobalNamespace::IPollable,
             crate::System::IAsyncDisposable,

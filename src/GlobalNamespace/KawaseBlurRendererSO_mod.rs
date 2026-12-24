@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_KawaseBlurRendererSO")]
 cordl_type! {
     #[il2cpp("", "KawaseBlurRendererSO", feature = "KawaseBlurRendererSO")]
-    class KawaseBlurRendererSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class KawaseBlurRendererSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _kawaseBlurShader: __il::Gc<crate::UnityEngine::Shader>,
             pub _additiveShader: __il::Gc<crate::UnityEngine::Shader>,

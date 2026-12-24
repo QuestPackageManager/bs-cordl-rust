@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tayx+Graphy+Ram+G_RamMonitor")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy.Ram", "G_RamMonitor", feature = "Tayx+Graphy+Ram+G_RamMonitor")]
-    class G_RamMonitor: crate::UnityEngine::MonoBehaviour {
+    class G_RamMonitor: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _AllocatedRam_k__BackingField: f32,
             pub _ReservedRam_k__BackingField: f32,

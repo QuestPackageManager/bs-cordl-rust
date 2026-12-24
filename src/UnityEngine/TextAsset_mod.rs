@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+TextAsset")]
 cordl_type! {
     #[il2cpp("UnityEngine", "TextAsset", feature = "UnityEngine+TextAsset")]
-    class TextAsset: crate::UnityEngine::Object {
+    class TextAsset: crate::UnityEngine::Object, marker = UnityObject {
         types {
             #[cfg(feature = "UnityEngine+TextAsset+CreateOptions")]
             pub CreateOptions = crate::UnityEngine::TextAsset_CreateOptions;

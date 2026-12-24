@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+IDataArrays")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "IDataArrays", feature = "UnityEngine+Rendering+IDataArrays")]
-    interface IDataArrays {
+    interface IDataArrays, contract = IDataArrays_Methods {
         methods {
             virtual(1) fn Dispose();
             virtual(2) fn Grow(newCapacity: i32);

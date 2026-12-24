@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+Hierarchy+Item")]
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.Hierarchy", "Item", feature = "Meta+XR+ImmersiveDebugger+Hierarchy+Item")]
-    class Item: __il::Il2CppObject {
+    class Item: __il::Il2CppObject, contract = Item_Methods {
         fields {
             pub _parent: __il::Gc<crate::Meta::XR::ImmersiveDebugger::Hierarchy::Item>,
             pub _depth: i32,
@@ -26,10 +26,10 @@ cordl_type! {
             inst fn get_Dirty() -> bool;
             inst fn get_Handle() -> crate::Meta::XR::ImmersiveDebugger::Utils::InstanceHandle;
             inst fn get_Id() -> i32;
-            virtual(8) fn get_Label() -> __il::Gc<__il::Il2CppString>;
-            virtual(7) fn get_Owner() -> __il::Gc<__il::Il2CppObject>;
+            abstract(8) fn get_Label() -> __il::Gc<__il::Il2CppString>;
+            abstract(7) fn get_Owner() -> __il::Gc<__il::Il2CppObject>;
             inst fn get_Parent() -> __il::Gc<crate::Meta::XR::ImmersiveDebugger::Hierarchy::Item>;
-            virtual(10) fn get_Valid() -> bool;
+            abstract(10) fn get_Valid() -> bool;
             inst fn set_Dirty(value: bool);
         }
     }

@@ -18,12 +18,12 @@ cordl_type! {
     #[il2cpp("", "AlphabetScrollInfo/Data", feature = "AlphabetScrollInfo+Data")]
     class AlphabetScrollInfo_Data: __il::Il2CppObject {
         fields {
-            pub character: u16,
+            pub character: __il::Il2CppChar,
             pub cellIdx: i32,
         }
         methods {
-            ctor fn New(character: char, cellIdx: i32);
-            inst fn _ctor(character: char, cellIdx: i32) = ".ctor";
+            ctor fn New(character: __il::Il2CppChar, cellIdx: i32);
+            inst fn _ctor(character: __il::Il2CppChar, cellIdx: i32) = ".ctor";
         }
     }
 }

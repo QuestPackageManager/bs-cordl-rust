@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MaterialPropertyBlockColorSetter")]
 cordl_type! {
     #[il2cpp("", "MaterialPropertyBlockColorSetter", feature = "MaterialPropertyBlockColorSetter")]
-    class MaterialPropertyBlockColorSetter: crate::UnityEngine::MonoBehaviour {
+    class MaterialPropertyBlockColorSetter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _useTestColor: bool,
             pub _testColor: crate::UnityEngine::Color,

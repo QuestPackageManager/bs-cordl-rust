@@ -21,7 +21,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+InputForUI+EventSanitizer+IEventSanitizer")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "EventSanitizer/IEventSanitizer", feature = "UnityEngine+InputForUI+EventSanitizer+IEventSanitizer")]
-    interface EventSanitizer_IEventSanitizer {
+    interface EventSanitizer_IEventSanitizer, contract = EventSanitizer_IEventSanitizer_Methods {
         methods {
             virtual(2) fn AfterProviderUpdate();
             virtual(1) fn BeforeProviderUpdate();

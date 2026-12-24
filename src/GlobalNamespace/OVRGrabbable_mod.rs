@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRGrabbable")]
 cordl_type! {
     #[il2cpp("", "OVRGrabbable", feature = "OVRGrabbable")]
-    class OVRGrabbable: crate::UnityEngine::MonoBehaviour {
+    class OVRGrabbable: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub m_allowOffhandGrab: bool,
             pub m_snapPosition: bool,

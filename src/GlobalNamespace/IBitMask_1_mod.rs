@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IBitMask_1")]
 cordl_type! {
     #[il2cpp("", "IBitMask`1", feature = "IBitMask_1")]
-    interface IBitMask_1<T> {
+    interface IBitMask_1<T>, contract = IBitMask_1_Methods {
         implements {
             crate::System::IEquatable_1<T>,
         }

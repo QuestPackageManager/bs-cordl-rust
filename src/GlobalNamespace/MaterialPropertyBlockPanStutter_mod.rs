@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_MaterialPropertyBlockPanStutter")]
 cordl_type! {
     #[il2cpp("", "MaterialPropertyBlockPanStutter", feature = "MaterialPropertyBlockPanStutter")]
-    class MaterialPropertyBlockPanStutter: crate::UnityEngine::MonoBehaviour {
+    class MaterialPropertyBlockPanStutter: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _materialPropertyBlockController: __il::Gc<crate::GlobalNamespace::MaterialPropertyBlockController>,
             pub _globalSpeedMultiplier: f32,

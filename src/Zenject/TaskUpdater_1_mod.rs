@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Zenject+TaskUpdater_1")]
 cordl_type! {
     #[il2cpp("Zenject", "TaskUpdater`1", feature = "Zenject+TaskUpdater_1")]
-    class TaskUpdater_1<TTask>: __il::Il2CppObject {
+    class TaskUpdater_1<TTask>: __il::Il2CppObject, contract = TaskUpdater_1_Methods {
         fields {
             pub _tasks: __il::Gc<crate::System::Collections::Generic::LinkedList_1<__il::Gc<crate::Zenject::TaskUpdater_1_TaskInfo<TTask>>>>,
             pub _queuedTasks: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::Zenject::TaskUpdater_1_TaskInfo<TTask>>>>,
@@ -21,7 +21,7 @@ cordl_type! {
             inst fn OnFrameStart();
             inst fn RemoveTask(task: TTask);
             inst fn UpdateAll();
-            virtual(4) fn UpdateItem(task: TTask);
+            abstract(4) fn UpdateItem(task: TTask);
             inst fn UpdateRange(minPriority: i32, maxPriority: i32);
             static fn __zenCreateInjectTypeInfo() -> __il::Gc<crate::Zenject::InjectTypeInfo>;
             inst fn _ctor() = ".ctor";

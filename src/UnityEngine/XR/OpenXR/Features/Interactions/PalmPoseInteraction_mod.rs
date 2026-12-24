@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+Interactions+PalmPoseInteraction")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Interactions", "PalmPoseInteraction", feature = "UnityEngine+XR+OpenXR+Features+Interactions+PalmPoseInteraction")]
-    class PalmPoseInteraction: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature {
+    class PalmPoseInteraction: crate::UnityEngine::XR::OpenXR::Features::OpenXRInteractionFeature, marker = UnityObject {
         consts {
             extensionString: &'static str = "XR_EXT_palm_pose";
             featureId: &'static str = "com.unity.openxr.feature.input.palmpose";

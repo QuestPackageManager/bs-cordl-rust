@@ -32,7 +32,7 @@ cordl_type! {
             pub m_MaxLength: i32,
             pub m_PlaceholderText: __il::Gc<__il::Il2CppString>,
             pub _UnityEngine_UIElements_ITextEdition_isDelayed_k__BackingField: bool,
-            pub _UnityEngine_UIElements_ITextEdition_AcceptCharacter_k__BackingField: __il::Gc<crate::System::Func_2<char, bool>>,
+            pub _UnityEngine_UIElements_ITextEdition_AcceptCharacter_k__BackingField: __il::Gc<crate::System::Func_2<__il::Il2CppChar, bool>>,
             pub _UnityEngine_UIElements_ITextEdition_UpdateScrollOffset_k__BackingField: __il::Gc<crate::System::Action_1<bool>>,
             pub _UnityEngine_UIElements_ITextEdition_UpdateValueFromText_k__BackingField: __il::Gc<crate::System::Action>,
             pub _UnityEngine_UIElements_ITextEdition_UpdateTextFromValue_k__BackingField: __il::Gc<crate::System::Action>,
@@ -41,7 +41,7 @@ cordl_type! {
             pub _UnityEngine_UIElements_ITextEdition_GetDefaultValueType_k__BackingField: __il::Gc<crate::System::Func_1<__il::Gc<__il::Il2CppString>>>,
             pub m_RenderedText: __il::Gc<__il::Il2CppString>,
             pub m_OriginalText: __il::Gc<__il::Il2CppString>,
-            pub m_MaskChar: u16,
+            pub m_MaskChar: __il::Il2CppChar,
             pub m_IsPassword: bool,
             pub m_HidePlaceholderTextOnFocus: bool,
             pub m_AutoCorrection: bool,
@@ -101,7 +101,7 @@ cordl_type! {
             inst fn UnityEngine_UIElements_ITextEdition_RestoreValueAndText() = "UnityEngine.UIElements.ITextEdition.RestoreValueAndText";
             inst fn UnityEngine_UIElements_ITextEdition_SaveValueAndText() = "UnityEngine.UIElements.ITextEdition.SaveValueAndText";
             inst fn UnityEngine_UIElements_ITextEdition_UpdateText(value: __il::Gc<__il::Il2CppString>) = "UnityEngine.UIElements.ITextEdition.UpdateText";
-            inst fn UnityEngine_UIElements_ITextEdition_get_AcceptCharacter() -> __il::Gc<crate::System::Func_2<char, bool>> = "UnityEngine.UIElements.ITextEdition.get_AcceptCharacter";
+            inst fn UnityEngine_UIElements_ITextEdition_get_AcceptCharacter() -> __il::Gc<crate::System::Func_2<__il::Il2CppChar, bool>> = "UnityEngine.UIElements.ITextEdition.get_AcceptCharacter";
             inst fn UnityEngine_UIElements_ITextEdition_get_GetDefaultValueType() -> __il::Gc<crate::System::Func_1<__il::Gc<__il::Il2CppString>>> = "UnityEngine.UIElements.ITextEdition.get_GetDefaultValueType";
             inst fn UnityEngine_UIElements_ITextEdition_get_MoveFocusToCompositeRoot() -> __il::Gc<crate::System::Action> = "UnityEngine.UIElements.ITextEdition.get_MoveFocusToCompositeRoot";
             inst fn UnityEngine_UIElements_ITextEdition_get_UpdateScrollOffset() -> __il::Gc<crate::System::Action_1<bool>> = "UnityEngine.UIElements.ITextEdition.get_UpdateScrollOffset";
@@ -115,12 +115,12 @@ cordl_type! {
             inst fn UnityEngine_UIElements_ITextEdition_get_isPassword() -> bool = "UnityEngine.UIElements.ITextEdition.get_isPassword";
             inst fn UnityEngine_UIElements_ITextEdition_get_isReadOnly() -> bool = "UnityEngine.UIElements.ITextEdition.get_isReadOnly";
             inst fn UnityEngine_UIElements_ITextEdition_get_keyboardType() -> crate::UnityEngine::TouchScreenKeyboardType = "UnityEngine.UIElements.ITextEdition.get_keyboardType";
-            inst fn UnityEngine_UIElements_ITextEdition_get_maskChar() -> char = "UnityEngine.UIElements.ITextEdition.get_maskChar";
+            inst fn UnityEngine_UIElements_ITextEdition_get_maskChar() -> __il::Il2CppChar = "UnityEngine.UIElements.ITextEdition.get_maskChar";
             inst fn UnityEngine_UIElements_ITextEdition_get_maxLength() -> i32 = "UnityEngine.UIElements.ITextEdition.get_maxLength";
             inst fn UnityEngine_UIElements_ITextEdition_get_multiline() -> bool = "UnityEngine.UIElements.ITextEdition.get_multiline";
             inst fn UnityEngine_UIElements_ITextEdition_get_placeholder() -> __il::Gc<__il::Il2CppString> = "UnityEngine.UIElements.ITextEdition.get_placeholder";
             inst fn UnityEngine_UIElements_ITextEdition_get_touchScreenKeyboard() -> __il::Gc<crate::UnityEngine::TouchScreenKeyboard> = "UnityEngine.UIElements.ITextEdition.get_touchScreenKeyboard";
-            inst fn UnityEngine_UIElements_ITextEdition_set_AcceptCharacter(value: __il::Gc<crate::System::Func_2<char, bool>>) = "UnityEngine.UIElements.ITextEdition.set_AcceptCharacter";
+            inst fn UnityEngine_UIElements_ITextEdition_set_AcceptCharacter(value: __il::Gc<crate::System::Func_2<__il::Il2CppChar, bool>>) = "UnityEngine.UIElements.ITextEdition.set_AcceptCharacter";
             inst fn UnityEngine_UIElements_ITextEdition_set_GetDefaultValueType(value: __il::Gc<crate::System::Func_1<__il::Gc<__il::Il2CppString>>>) = "UnityEngine.UIElements.ITextEdition.set_GetDefaultValueType";
             inst fn UnityEngine_UIElements_ITextEdition_set_MoveFocusToCompositeRoot(value: __il::Gc<crate::System::Action>) = "UnityEngine.UIElements.ITextEdition.set_MoveFocusToCompositeRoot";
             inst fn UnityEngine_UIElements_ITextEdition_set_UpdateScrollOffset(value: __il::Gc<crate::System::Action_1<bool>>) = "UnityEngine.UIElements.ITextEdition.set_UpdateScrollOffset";
@@ -134,7 +134,7 @@ cordl_type! {
             inst fn UnityEngine_UIElements_ITextEdition_set_isPassword(value: bool) = "UnityEngine.UIElements.ITextEdition.set_isPassword";
             inst fn UnityEngine_UIElements_ITextEdition_set_isReadOnly(value: bool) = "UnityEngine.UIElements.ITextEdition.set_isReadOnly";
             inst fn UnityEngine_UIElements_ITextEdition_set_keyboardType(value: crate::UnityEngine::TouchScreenKeyboardType) = "UnityEngine.UIElements.ITextEdition.set_keyboardType";
-            inst fn UnityEngine_UIElements_ITextEdition_set_maskChar(value: char) = "UnityEngine.UIElements.ITextEdition.set_maskChar";
+            inst fn UnityEngine_UIElements_ITextEdition_set_maskChar(value: __il::Il2CppChar) = "UnityEngine.UIElements.ITextEdition.set_maskChar";
             inst fn UnityEngine_UIElements_ITextEdition_set_maxLength(value: i32) = "UnityEngine.UIElements.ITextEdition.set_maxLength";
             inst fn UnityEngine_UIElements_ITextEdition_set_multiline(value: bool) = "UnityEngine.UIElements.ITextEdition.set_multiline";
             inst fn UnityEngine_UIElements_ITextEdition_set_placeholder(value: __il::Gc<__il::Il2CppString>) = "UnityEngine.UIElements.ITextEdition.set_placeholder";
@@ -171,7 +171,7 @@ cordl_type! {
             inst fn get_doubleClickSelectsWord() -> bool;
             inst fn get_editingManipulator() -> __il::Gc<crate::UnityEngine::UIElements::TextEditingManipulator>;
             inst fn get_edition() -> __il::Gc<crate::UnityEngine::UIElements::ITextEdition>;
-            inst fn get_effectiveMaskChar() -> char;
+            inst fn get_effectiveMaskChar() -> __il::Il2CppChar;
             inst fn get_emojiFallbackSupport() -> bool;
             inst fn get_enableRichText() -> bool;
             inst fn get_hasFocus() -> bool;
@@ -182,7 +182,7 @@ cordl_type! {
             inst fn get_isReadOnly() -> bool;
             inst fn get_isSelectable() -> bool;
             inst fn get_keyboardType() -> crate::UnityEngine::TouchScreenKeyboardType;
-            inst fn get_maskChar() -> char;
+            inst fn get_maskChar() -> __il::Il2CppChar;
             inst fn get_maxLength() -> i32;
             inst fn get_needsPlaceholderIfTextIsEmpty() -> bool;
             inst fn get_originalText() -> __il::Gc<__il::Il2CppString>;
@@ -216,7 +216,7 @@ cordl_type! {
             inst fn set_isReadOnly(value: bool);
             inst fn set_isSelectable(value: bool);
             inst fn set_keyboardType(value: crate::UnityEngine::TouchScreenKeyboardType);
-            inst fn set_maskChar(value: char);
+            inst fn set_maskChar(value: __il::Il2CppChar);
             inst fn set_maxLength(value: i32);
             inst fn set_parseEscapeSequences(value: bool);
             inst fn set_selectAllOnFocus(value: bool);

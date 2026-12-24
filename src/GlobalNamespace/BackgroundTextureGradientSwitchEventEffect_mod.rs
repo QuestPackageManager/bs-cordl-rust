@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_BackgroundTextureGradientSwitchEventEffect")]
 cordl_type! {
     #[il2cpp("", "BackgroundTextureGradientSwitchEventEffect", feature = "BackgroundTextureGradientSwitchEventEffect")]
-    class BackgroundTextureGradientSwitchEventEffect: crate::UnityEngine::MonoBehaviour {
+    class BackgroundTextureGradientSwitchEventEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _defaultTextureGradient: __il::Gc<crate::GlobalNamespace::BloomPrePassBackgroundTextureGradient>,
             pub _boostTextureGradient: __il::Gc<crate::GlobalNamespace::BloomPrePassBackgroundTextureGradient>,

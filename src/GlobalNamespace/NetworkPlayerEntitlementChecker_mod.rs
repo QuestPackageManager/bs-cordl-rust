@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NetworkPlayerEntitlementChecker")]
 cordl_type! {
     #[il2cpp("", "NetworkPlayerEntitlementChecker", feature = "NetworkPlayerEntitlementChecker")]
-    class NetworkPlayerEntitlementChecker: crate::UnityEngine::MonoBehaviour {
+    class NetworkPlayerEntitlementChecker: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _rpcManager: __il::Gc<crate::GlobalNamespace::IMenuRpcManager>,
             pub _additionalContentModel: __il::Gc<crate::GlobalNamespace::IAdditionalContentModel>,

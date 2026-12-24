@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RandomizedPitch")]
 cordl_type! {
     #[il2cpp("", "RandomizedPitch", feature = "RandomizedPitch")]
-    class RandomizedPitch: crate::UnityEngine::MonoBehaviour {
+    class RandomizedPitch: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _audioSource: __il::Gc<crate::UnityEngine::AudioSource>,
             pub _minPitchMultiplier: f32,

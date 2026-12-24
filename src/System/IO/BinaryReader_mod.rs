@@ -11,8 +11,8 @@ cordl_type! {
             pub m_buffer: __il::Gc<__il::Il2CppArray<u8>>,
             pub m_decoder: __il::Gc<crate::System::Text::Decoder>,
             pub m_charBytes: __il::Gc<__il::Il2CppArray<u8>>,
-            pub m_singleChar: __il::Gc<__il::Il2CppArray<char>>,
-            pub m_charBuffer: __il::Gc<__il::Il2CppArray<char>>,
+            pub m_singleChar: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
+            pub m_charBuffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>,
             pub m_maxCharsSize: i32,
             pub m_2BytesPerChar: bool,
             pub m_isMemoryStream: bool,
@@ -23,7 +23,7 @@ cordl_type! {
             inst fn Dispose_1() = "Dispose";
             virtual(7) fn Dispose__cordl_bool0(disposing: bool) = "Dispose";
             virtual(26) fn FillBuffer(numBytes: i32);
-            inst fn InternalReadChars(buffer: __il::Gc<__il::Il2CppArray<char>>, index: i32, count: i32) -> i32;
+            inst fn InternalReadChars(buffer: __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>, index: i32, count: i32) -> i32;
             inst fn InternalReadOneChar() -> i32;
             ctor fn New_Encoding1(input: __il::Gc<crate::System::IO::Stream>, encoding: __il::Gc<crate::System::Text::Encoding>);
             ctor fn New_Encoding__cordl_bool2(input: __il::Gc<crate::System::IO::Stream>, encoding: __il::Gc<crate::System::Text::Encoding>, leaveOpen: bool);
@@ -32,8 +32,8 @@ cordl_type! {
             virtual(9) fn ReadBoolean() -> bool;
             virtual(10) fn ReadByte() -> u8;
             virtual(25) fn ReadBytes(count: i32) -> __il::Gc<__il::Il2CppArray<u8>>;
-            virtual(12) fn ReadChar() -> char;
-            virtual(23) fn ReadChars(count: i32) -> __il::Gc<__il::Il2CppArray<char>>;
+            virtual(12) fn ReadChar() -> __il::Il2CppChar;
+            virtual(23) fn ReadChars(count: i32) -> __il::Gc<__il::Il2CppArray<__il::Il2CppChar>>;
             virtual(21) fn ReadDecimal() -> crate::System::Decimal;
             virtual(20) fn ReadDouble() -> f64;
             virtual(13) fn ReadInt16() -> i16;

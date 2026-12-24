@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OculusStudios+GraphQL+Client+IGraphQLClientTransport")]
 cordl_type! {
     #[il2cpp("OculusStudios.GraphQL.Client", "IGraphQLClientTransport", feature = "OculusStudios+GraphQL+Client+IGraphQLClientTransport")]
-    interface IGraphQLClientTransport {
+    interface IGraphQLClientTransport, contract = IGraphQLClientTransport_Methods {
         implements {
             crate::System::IDisposable,
         }

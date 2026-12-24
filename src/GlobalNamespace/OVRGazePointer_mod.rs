@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_OVRGazePointer")]
 cordl_type! {
     #[il2cpp("", "OVRGazePointer", feature = "OVRGazePointer")]
-    class OVRGazePointer: crate::GlobalNamespace::OVRCursor {
+    class OVRGazePointer: crate::GlobalNamespace::OVRCursor, marker = UnityObject {
         fields {
             pub gazeIcon: __il::Gc<crate::UnityEngine::Transform>,
             pub hideByDefault: bool,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_SaberModelContainer")]
 cordl_type! {
     #[il2cpp("", "SaberModelContainer", feature = "SaberModelContainer")]
-    class SaberModelContainer: crate::UnityEngine::MonoBehaviour {
+    class SaberModelContainer: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _saber: __il::Gc<crate::GlobalNamespace::Saber>,
             pub _saberModelControllerPrefab: __il::Gc<crate::GlobalNamespace::SaberModelController>,

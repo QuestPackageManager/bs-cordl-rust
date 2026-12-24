@@ -103,7 +103,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Awaitable+AwaitableAsyncMethodBuilder_1+IStateMachineBox")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Awaitable/AwaitableAsyncMethodBuilder`1/IStateMachineBox", feature = "UnityEngine+Awaitable+AwaitableAsyncMethodBuilder_1+IStateMachineBox")]
-    interface Awaitable_AwaitableAsyncMethodBuilder_1_IStateMachineBox<T> {
+    interface Awaitable_AwaitableAsyncMethodBuilder_1_IStateMachineBox<T>, contract = Awaitable_AwaitableAsyncMethodBuilder_1_IStateMachineBox_Methods {
         implements {
             crate::System::IDisposable,
         }
@@ -112,7 +112,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_UnityEngine+Awaitable+AwaitableAsyncMethodBuilder+IStateMachineBox")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Awaitable/AwaitableAsyncMethodBuilder/IStateMachineBox", feature = "UnityEngine+Awaitable+AwaitableAsyncMethodBuilder+IStateMachineBox")]
-    interface Awaitable_AwaitableAsyncMethodBuilder_IStateMachineBox {
+    interface Awaitable_AwaitableAsyncMethodBuilder_IStateMachineBox, contract = Awaitable_AwaitableAsyncMethodBuilder_IStateMachineBox_Methods {
         implements {
             crate::System::IDisposable,
         }

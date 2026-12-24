@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ParticleSystemEmitEventEffect")]
 cordl_type! {
     #[il2cpp("", "ParticleSystemEmitEventEffect", feature = "ParticleSystemEmitEventEffect")]
-    class ParticleSystemEmitEventEffect: crate::UnityEngine::MonoBehaviour {
+    class ParticleSystemEmitEventEffect: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _beatmapEvent: crate::GlobalNamespace::BasicBeatmapEventType,
             pub _particleSystemParentTransform: __il::Gc<crate::UnityEngine::Transform>,
@@ -68,7 +68,7 @@ cordl_type! {
 #[cfg(feature = "cordl_class_ParticleSystemEmitEventEffect+ParticleSystemEmitBehavior")]
 cordl_type! {
     #[il2cpp("", "ParticleSystemEmitEventEffect/ParticleSystemEmitBehavior", feature = "ParticleSystemEmitEventEffect+ParticleSystemEmitBehavior")]
-    class ParticleSystemEmitEventEffect_ParticleSystemEmitBehavior: __il::Il2CppObject {
+    class ParticleSystemEmitEventEffect_ParticleSystemEmitBehavior: __il::Il2CppObject, contract = ParticleSystemEmitEventEffect_ParticleSystemEmitBehavior_Methods {
         implements {
             crate::System::IDisposable,
         }

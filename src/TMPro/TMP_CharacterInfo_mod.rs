@@ -5,7 +5,7 @@ cordl_type! {
     struct TMP_CharacterInfo {
         fields {
             pub elementType: crate::TMPro::TMP_TextElementType,
-            pub character: u16,
+            pub character: __il::Il2CppChar,
             pub index: i32,
             pub stringLength: i32,
             pub textElement: __il::Gc<crate::TMPro::TMP_TextElement>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Org+BouncyCastle+Asn1+DerGenerator")]
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Asn1", "DerGenerator", feature = "Org+BouncyCastle+Asn1+DerGenerator")]
-    class DerGenerator: crate::Org::BouncyCastle::Asn1::Asn1Generator {
+    class DerGenerator: crate::Org::BouncyCastle::Asn1::Asn1Generator, contract = DerGenerator_Methods {
         fields {
             pub _tagged: bool,
             pub _isExplicit: bool,

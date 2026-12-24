@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_IBeatmapLevelData")]
 cordl_type! {
     #[il2cpp("", "IBeatmapLevelData", feature = "IBeatmapLevelData")]
-    interface IBeatmapLevelData {
+    interface IBeatmapLevelData, contract = IBeatmapLevelData_Methods {
         methods {
             virtual(8) fn ContainsBeatmapData(beatmapKey: __il::ByRef<crate::GlobalNamespace::BeatmapKey>) -> bool;
             virtual(5) fn GetAudioDataString() -> __il::Gc<__il::Il2CppString>;

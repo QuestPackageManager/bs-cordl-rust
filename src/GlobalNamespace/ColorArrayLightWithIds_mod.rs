@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_ColorArrayLightWithIds")]
 cordl_type! {
     #[il2cpp("", "ColorArrayLightWithIds", feature = "ColorArrayLightWithIds")]
-    class ColorArrayLightWithIds: crate::GlobalNamespace::LightWithIds {
+    class ColorArrayLightWithIds: crate::GlobalNamespace::LightWithIds, marker = UnityObject {
         fields {
             pub _colorArrayLightWithIds: __il::Gc<__il::Il2CppArray<__il::Gc<crate::GlobalNamespace::ColorArrayLightWithIds_ColorArrayLightWithId>>>,
             pub _materialController: __il::Gc<crate::GlobalNamespace::MaterialController>,

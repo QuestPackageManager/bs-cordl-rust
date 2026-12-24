@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_GameplayModifierParamsSO")]
 cordl_type! {
     #[il2cpp("", "GameplayModifierParamsSO", feature = "GameplayModifierParamsSO")]
-    class GameplayModifierParamsSO: crate::GlobalNamespace::PersistentScriptableObject {
+    class GameplayModifierParamsSO: crate::GlobalNamespace::PersistentScriptableObject, marker = UnityObject {
         fields {
             pub _modifierNameLocalizationKey: __il::Gc<__il::Il2CppString>,
             pub _descriptionLocalizationKey: __il::Gc<__il::Il2CppString>,

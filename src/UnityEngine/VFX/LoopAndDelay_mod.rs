@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+VFX+LoopAndDelay")]
 cordl_type! {
     #[il2cpp("UnityEngine.VFX", "LoopAndDelay", feature = "UnityEngine+VFX+LoopAndDelay")]
-    class LoopAndDelay: crate::UnityEngine::VFX::VFXSpawnerCallbacks {
+    class LoopAndDelay: crate::UnityEngine::VFX::VFXSpawnerCallbacks, marker = UnityObject {
         fields {
             pub m_LoopMaxCount: i32,
             pub m_LoopCurrentIndex: i32,

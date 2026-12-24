@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_NoteCutCoreEffectsSpawner")]
 cordl_type! {
     #[il2cpp("", "NoteCutCoreEffectsSpawner", feature = "NoteCutCoreEffectsSpawner")]
-    class NoteCutCoreEffectsSpawner: crate::UnityEngine::MonoBehaviour {
+    class NoteCutCoreEffectsSpawner: crate::UnityEngine::MonoBehaviour, marker = UnityObject {
         fields {
             pub _shockWaveYPos: f32,
             pub _noteCutParticlesEffect: __il::Gc<crate::GlobalNamespace::NoteCutParticlesEffect>,

@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_UnityEngine+Collider")]
 cordl_type! {
     #[il2cpp("UnityEngine", "Collider", feature = "UnityEngine+Collider")]
-    class Collider: crate::UnityEngine::Component {
+    class Collider: crate::UnityEngine::Component, marker = UnityObject {
         methods {
             inst fn ClosestPoint(position: crate::UnityEngine::Vector3) -> crate::UnityEngine::Vector3;
             inst fn ClosestPointOnBounds(position: crate::UnityEngine::Vector3) -> crate::UnityEngine::Vector3;

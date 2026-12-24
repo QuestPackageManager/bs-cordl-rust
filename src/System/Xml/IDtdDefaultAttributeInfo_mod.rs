@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_System+Xml+IDtdDefaultAttributeInfo")]
 cordl_type! {
     #[il2cpp("System.Xml", "IDtdDefaultAttributeInfo", feature = "System+Xml+IDtdDefaultAttributeInfo")]
-    interface IDtdDefaultAttributeInfo {
+    interface IDtdDefaultAttributeInfo, contract = IDtdDefaultAttributeInfo_Methods {
         implements {
             crate::System::Xml::IDtdAttributeInfo,
         }

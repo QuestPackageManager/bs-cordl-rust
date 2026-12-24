@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_AYellowpaper+SerializedCollections+IKeyable")]
 cordl_type! {
     #[il2cpp("AYellowpaper.SerializedCollections", "IKeyable", feature = "AYellowpaper+SerializedCollections+IKeyable")]
-    interface IKeyable {
+    interface IKeyable, contract = IKeyable_Methods {
         methods {
             virtual(3) fn AddKey(key: __il::Gc<__il::Il2CppObject>);
             virtual(7) fn GetCount() -> i32;

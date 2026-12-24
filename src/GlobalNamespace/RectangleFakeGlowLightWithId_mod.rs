@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_RectangleFakeGlowLightWithId")]
 cordl_type! {
     #[il2cpp("", "RectangleFakeGlowLightWithId", feature = "RectangleFakeGlowLightWithId")]
-    class RectangleFakeGlowLightWithId: crate::GlobalNamespace::LightWithIdMonoBehaviour, fields_at = 0x3c {
+    class RectangleFakeGlowLightWithId: crate::GlobalNamespace::LightWithIdMonoBehaviour, fields_at = 0x3c, marker = UnityObject {
         fields {
             pub _minAlpha: f32,
             pub _alphaMul: f32,

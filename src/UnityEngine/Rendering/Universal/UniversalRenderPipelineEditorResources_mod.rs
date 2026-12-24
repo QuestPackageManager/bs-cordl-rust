@@ -4,7 +4,7 @@ use crate::__cordl::prelude::*;
 )]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "UniversalRenderPipelineEditorResources", feature = "UnityEngine+Rendering+Universal+UniversalRenderPipelineEditorResources")]
-    class UniversalRenderPipelineEditorResources: crate::UnityEngine::ScriptableObject {
+    class UniversalRenderPipelineEditorResources: crate::UnityEngine::ScriptableObject, marker = UnityObject {
         fields {
             pub shaders: __il::Gc<crate::UnityEngine::Rendering::Universal::UniversalRenderPipelineEditorResources_ShaderResources>,
             pub materials: __il::Gc<crate::UnityEngine::Rendering::Universal::UniversalRenderPipelineEditorResources_MaterialResources>,

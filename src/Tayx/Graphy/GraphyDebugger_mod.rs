@@ -2,7 +2,7 @@ use crate::__cordl::prelude::*;
 #[cfg(feature = "cordl_class_Tayx+Graphy+GraphyDebugger")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy", "GraphyDebugger", feature = "Tayx+Graphy+GraphyDebugger")]
-    class GraphyDebugger: crate::Tayx::Graphy::Utils::G_Singleton_1<__il::Gc<crate::Tayx::Graphy::GraphyDebugger>> {
+    class GraphyDebugger: crate::Tayx::Graphy::Utils::G_Singleton_1<__il::Gc<crate::Tayx::Graphy::GraphyDebugger>>, marker = UnityObject {
         fields {
             pub m_debugPackets: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::Tayx::Graphy::GraphyDebugger_DebugPacket>>>,
             pub m_fpsMonitor: __il::Gc<crate::Tayx::Graphy::Fps::G_FpsMonitor>,
