@@ -43,8 +43,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "MultiplayerLevelLoader/MultiplayerBeatmapLoaderState")]
     enum MultiplayerLevelLoader_MultiplayerBeatmapLoaderState: i32 {
-        LoadingBeatmap = 1i32,
         NotLoading = 0i32,
+        LoadingBeatmap = 1i32,
         WaitingForCountdown = 2i32,
     }
 }

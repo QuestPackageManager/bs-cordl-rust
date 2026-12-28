@@ -74,9 +74,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRNetwork/OVRNetworkTcpClient/ConnectionState")]
     enum OVRNetwork_OVRNetworkTcpClient_ConnectionState: i32 {
+        Disconnected = 0i32,
         Connected = 1i32,
         Connecting = 2i32,
-        Disconnected = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRNetwork+OVRNetworkTcpServer")]

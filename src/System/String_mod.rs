@@ -271,8 +271,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System", "String/TrimType")]
     enum String_TrimType: i32 {
-        Both = 2i32,
         Head = 0i32,
         Tail = 1i32,
+        Both = 2i32,
     }
 }

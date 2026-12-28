@@ -24,10 +24,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "JoystickState/Button")]
     enum JoystickState_Button: i32 {
+        HatSwitchUp = 0i32,
         HatSwitchDown = 1i32,
         HatSwitchLeft = 2i32,
         HatSwitchRight = 3i32,
-        HatSwitchUp = 0i32,
         Trigger = 4i32,
     }
 }

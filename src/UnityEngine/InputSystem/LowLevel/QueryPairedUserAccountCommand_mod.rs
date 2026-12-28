@@ -9,6 +9,12 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<1040, u64>,
         }
+        accessors {
+            safe fn baseCommand, set_baseCommand: crate::UnityEngine::InputSystem::LowLevel::InputDeviceCommand = 0x0;
+            safe fn handle, set_handle: u64 = 0x8;
+            safe fn nameBuffer, set_nameBuffer: crate::UnityEngine::InputSystem::LowLevel::QueryPairedUserAccountCommand__nameBuffer_e__FixedBuffer = 0x10;
+            safe fn idBuffer, set_idBuffer: crate::UnityEngine::InputSystem::LowLevel::QueryPairedUserAccountCommand__idBuffer_e__FixedBuffer = 0x210;
+        }
         consts {
             kMaxIdLength: i32 = 256i32;
             kMaxNameLength: i32 = 256i32;
@@ -40,9 +46,9 @@ cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "QueryPairedUserAccountCommand/Result")]
     enum QueryPairedUserAccountCommand_Result: i64 {
         DevicePairedToUserAccount = 2i64,
-        UserAccountSelectionCanceled = 16i64,
-        UserAccountSelectionComplete = 8i64,
         UserAccountSelectionInProgress = 4i64,
+        UserAccountSelectionComplete = 8i64,
+        UserAccountSelectionCanceled = 16i64,
     }
 }
 #[cfg(

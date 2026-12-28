@@ -139,9 +139,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Net", "TimerThread/TimerNode/TimerState")]
     enum TimerThread_TimerNode_TimerState: i32 {
-        Cancelled = 2i32,
-        Fired = 1i32,
         Ready = 0i32,
+        Fired = 1i32,
+        Cancelled = 2i32,
         Sentinel = 3i32,
     }
 }

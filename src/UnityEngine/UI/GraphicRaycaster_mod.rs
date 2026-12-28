@@ -39,9 +39,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "GraphicRaycaster/BlockingObjects")]
     enum GraphicRaycaster_BlockingObjects: i32 {
-        All = 3i32,
         None = 0i32,
-        ThreeD = 2i32,
         TwoD = 1i32,
+        ThreeD = 2i32,
+        All = 3i32,
     }
 }

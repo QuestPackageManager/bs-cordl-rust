@@ -71,5 +71,9 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
+        accessors {
+            safe fn longValue, set_longValue: i64 = 0x0;
+            safe fn doubleValue, set_doubleValue: f64 = 0x0;
+        }
     }
 }

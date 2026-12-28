@@ -99,9 +99,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Slider/Direction")]
     enum Slider_Direction: i32 {
-        BottomToTop = 2i32,
         LeftToRight = 0i32,
         RightToLeft = 1i32,
+        BottomToTop = 2i32,
         TopToBottom = 3i32,
     }
 }

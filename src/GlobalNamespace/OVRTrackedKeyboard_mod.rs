@@ -115,8 +115,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRTrackedKeyboard/KeyboardPresentation")]
     enum OVRTrackedKeyboard_KeyboardPresentation: i32 {
-        PreferMR = 1i32,
         PreferOpaque = 0i32,
+        PreferMR = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRTrackedKeyboard+TrackedKeyboardSetActiveEvent")]
@@ -135,14 +135,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRTrackedKeyboard/TrackedKeyboardState")]
     enum OVRTrackedKeyboard_TrackedKeyboardState: i32 {
-        Error = 6i32,
-        ErrorExtensionFailed = 7i32,
+        Uninitialized = 0i32,
         NoTrackableKeyboard = 1i32,
         Offline = 2i32,
-        Stale = 4i32,
         StartedNotTracked = 3i32,
-        Uninitialized = 0i32,
+        Stale = 4i32,
         Valid = 5i32,
+        Error = 6i32,
+        ErrorExtensionFailed = 7i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRTrackedKeyboard+TrackedKeyboardVisibilityChangedEvent")]

@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "MouseButton")]
     enum MouseButton: i32 {
         LeftMouse = 0i32,
-        MiddleMouse = 2i32,
         RightMouse = 1i32,
+        MiddleMouse = 2i32,
     }
 }

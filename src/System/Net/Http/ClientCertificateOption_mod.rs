@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Net.Http", "ClientCertificateOption")]
     enum ClientCertificateOption: i32 {
-        Automatic = 1i32,
         Manual = 0i32,
+        Automatic = 1i32,
     }
 }

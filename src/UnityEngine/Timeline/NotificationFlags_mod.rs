@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "NotificationFlags")]
     enum NotificationFlags: i16 {
-        Retroactive = 2i16,
         TriggerInEditMode = 1i16,
+        Retroactive = 2i16,
         TriggerOnce = 4i16,
     }
 }

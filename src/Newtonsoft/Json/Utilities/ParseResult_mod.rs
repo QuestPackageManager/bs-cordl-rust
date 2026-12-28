@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Newtonsoft.Json.Utilities", "ParseResult")]
     enum ParseResult: i32 {
-        Invalid = 3i32,
         None = 0i32,
-        Overflow = 2i32,
         Success = 1i32,
+        Overflow = 2i32,
+        Invalid = 3i32,
     }
 }

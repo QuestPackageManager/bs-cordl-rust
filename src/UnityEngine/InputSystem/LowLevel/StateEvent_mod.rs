@@ -9,6 +9,11 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<25, u8>,
         }
+        accessors {
+            safe fn baseEvent, set_baseEvent: crate::UnityEngine::InputSystem::LowLevel::InputEvent = 0x0;
+            safe fn stateFormat, set_stateFormat: crate::UnityEngine::InputSystem::Utilities::FourCC = 0x14;
+            safe fn stateData, set_stateData: crate::UnityEngine::InputSystem::LowLevel::StateEvent__stateData_e__FixedBuffer = 0x18;
+        }
         consts {
             Type: i32 = 1398030676i32;
             kStateDataSizeToSubtract: i32 = 1i32;

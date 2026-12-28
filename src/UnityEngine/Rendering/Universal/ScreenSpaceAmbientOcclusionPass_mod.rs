@@ -114,14 +114,14 @@ cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ScreenSpaceAmbientOcclusionPass/ShaderPasses")]
     enum ScreenSpaceAmbientOcclusionPass_ShaderPasses: i32 {
         AmbientOcclusion = 0i32,
-        BilateralAfterOpaque = 4i32,
-        BilateralBlurFinal = 3i32,
         BilateralBlurHorizontal = 1i32,
         BilateralBlurVertical = 2i32,
-        GaussianAfterOpaque = 7i32,
+        BilateralBlurFinal = 3i32,
+        BilateralAfterOpaque = 4i32,
         GaussianBlurHorizontal = 5i32,
         GaussianBlurVertical = 6i32,
-        KawaseAfterOpaque = 9i32,
+        GaussianAfterOpaque = 7i32,
         KawaseBlur = 8i32,
+        KawaseAfterOpaque = 9i32,
     }
 }

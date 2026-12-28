@@ -9,6 +9,9 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u32>,
         }
+        accessors {
+            safe fn baseCommand, set_baseCommand: crate::UnityEngine::InputSystem::LowLevel::InputDeviceCommand = 0x0;
+        }
         consts {
             kSize: i32 = 8i32;
         }
@@ -29,8 +32,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.LowLevel", "InitiateUserAccountPairingCommand/Result")]
     enum InitiateUserAccountPairingCommand_Result: i32 {
+        SuccessfullyInitiated = 1i32,
         ErrorAlreadyInProgress = -2i32,
         ErrorNotSupported = -1i32,
-        SuccessfullyInitiated = 1i32,
     }
 }

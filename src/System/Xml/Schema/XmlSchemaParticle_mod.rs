@@ -35,8 +35,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "XmlSchemaParticle/Occurs")]
     enum XmlSchemaParticle_Occurs: i32 {
-        Max = 2i32,
-        Min = 1i32,
         None = 0i32,
+        Min = 1i32,
+        Max = 2i32,
     }
 }

@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.VFX", "VFXCameraBufferTypes")]
     enum VFXCameraBufferTypes: i32 {
-        Color = 2i32,
-        Depth = 1i32,
         None = 0i32,
+        Depth = 1i32,
+        Color = 2i32,
         Normal = 4i32,
     }
 }

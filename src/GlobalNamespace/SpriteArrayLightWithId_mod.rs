@@ -31,8 +31,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "SpriteArrayLightWithId/MultiplyColorByAlphaType")]
     enum SpriteArrayLightWithId_MultiplyColorByAlphaType: i32 {
-        AfterApplyingMinAlpha = 2i32,
-        BeforeApplyingMinAlpha = 1i32,
         None = 0i32,
+        BeforeApplyingMinAlpha = 1i32,
+        AfterApplyingMinAlpha = 2i32,
     }
 }

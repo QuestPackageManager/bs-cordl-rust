@@ -100,8 +100,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "AudioRandomContainer/ChangeEventType")]
     enum AudioRandomContainer_ChangeEventType: i32 {
-        List = 2i32,
-        Pitch = 1i32,
         Volume = 0i32,
+        Pitch = 1i32,
+        List = 2i32,
     }
 }

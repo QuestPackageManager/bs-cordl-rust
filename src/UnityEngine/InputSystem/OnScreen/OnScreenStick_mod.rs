@@ -67,8 +67,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.OnScreen", "OnScreenStick/Behaviour")]
     enum OnScreenStick_Behaviour: i32 {
-        ExactPositionWithDynamicOrigin = 2i32,
-        ExactPositionWithStaticOrigin = 1i32,
         RelativePositionWithStaticOrigin = 0i32,
+        ExactPositionWithStaticOrigin = 1i32,
+        ExactPositionWithDynamicOrigin = 2i32,
     }
 }

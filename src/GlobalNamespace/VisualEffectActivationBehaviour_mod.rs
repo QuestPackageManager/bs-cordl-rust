@@ -25,13 +25,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "VisualEffectActivationBehaviour/AttributeType")]
     enum VisualEffectActivationBehaviour_AttributeType: i32 {
-        Boolean = 17i32,
         Float = 1i32,
         Float2 = 2i32,
         Float3 = 3i32,
         Float4 = 4i32,
         Int32 = 5i32,
         Uint32 = 6i32,
+        Boolean = 17i32,
     }
 }
 #[cfg(feature = "cordl_class_VisualEffectActivationBehaviour+EventState")]

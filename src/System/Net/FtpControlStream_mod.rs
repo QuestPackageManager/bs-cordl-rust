@@ -70,8 +70,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Net", "FtpControlStream/GetPathOption")]
     enum FtpControlStream_GetPathOption: i32 {
+        Normal = 0i32,
         AssumeFilename = 1i32,
         AssumeNoFilename = 2i32,
-        Normal = 0i32,
     }
 }

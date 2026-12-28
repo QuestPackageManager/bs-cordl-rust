@@ -25,8 +25,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "NoteExecutionRating/Rating")]
     enum NoteExecutionRating_Rating: i32 {
-        BadCut = 2i32,
         GoodCut = 0i32,
         Miss = 1i32,
+        BadCut = 2i32,
     }
 }

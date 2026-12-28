@@ -49,8 +49,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "AlertViewHUD/MessageType")]
     enum AlertViewHUD_MessageType: i32 {
-        Error = 2i32,
         Info = 0i32,
         Warning = 1i32,
+        Error = 2i32,
     }
 }

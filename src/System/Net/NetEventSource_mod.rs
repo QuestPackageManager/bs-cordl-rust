@@ -38,5 +38,11 @@ cordl_type! {
 #[cfg(feature = "cordl_class_System+Net+NetEventSource+Keywords")]
 cordl_type! {
     #[il2cpp("System.Net", "NetEventSource/Keywords", feature = "System+Net+NetEventSource+Keywords")]
-    class NetEventSource_Keywords: __il::Il2CppObject {}
+    class NetEventSource_Keywords: __il::Il2CppObject {
+        consts {
+            Debug: i64 = 2i64;
+            Default: i64 = 1i64;
+            EnterExit: i64 = 4i64;
+        }
+    }
 }

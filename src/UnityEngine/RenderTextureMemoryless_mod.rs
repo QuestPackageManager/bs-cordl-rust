@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "RenderTextureMemoryless")]
     enum RenderTextureMemoryless: i32 {
+        None = 0i32,
         Color = 1i32,
         Depth = 2i32,
         MSAA = 4i32,
-        None = 0i32,
     }
 }

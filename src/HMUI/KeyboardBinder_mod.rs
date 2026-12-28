@@ -34,7 +34,7 @@ cordl_type! {
     #[il2cpp("HMUI", "KeyboardBinder/KeyBindingType")]
     enum KeyboardBinder_KeyBindingType: i32 {
         KeyDown = 0i32,
-        KeyPress = 2i32,
         KeyUp = 1i32,
+        KeyPress = 2i32,
     }
 }

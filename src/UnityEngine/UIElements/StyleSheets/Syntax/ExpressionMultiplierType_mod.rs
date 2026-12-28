@@ -3,12 +3,12 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.StyleSheets.Syntax", "ExpressionMultiplierType")]
     enum ExpressionMultiplierType: i32 {
-        GroupAtLeastOne = 6i32,
         None = 0i32,
-        OneOrMore = 2i32,
-        OneOrMoreComma = 5i32,
-        Ranges = 4i32,
         ZeroOrMore = 1i32,
+        OneOrMore = 2i32,
         ZeroOrOne = 3i32,
+        Ranges = 4i32,
+        OneOrMoreComma = 5i32,
+        GroupAtLeastOne = 6i32,
     }
 }

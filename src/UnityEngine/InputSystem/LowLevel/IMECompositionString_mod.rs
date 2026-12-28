@@ -10,6 +10,10 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<132, u32>,
         }
+        accessors {
+            safe fn _cordl_size, set__cordl_size: i32 = 0x0;
+            safe fn buffer, set_buffer: crate::UnityEngine::InputSystem::LowLevel::IMECompositionString__buffer_e__FixedBuffer = 0x4;
+        }
         types {
             #[cfg(feature = "UnityEngine+InputSystem+LowLevel+IMECompositionString+Enumerator")]
             pub Enumerator = crate::UnityEngine::InputSystem::LowLevel::IMECompositionString_Enumerator;

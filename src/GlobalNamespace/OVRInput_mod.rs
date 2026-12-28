@@ -155,100 +155,100 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRInput/Axis1D")]
     enum OVRInput_Axis1D: i32 {
-        Any = -1i32,
         None = 0i32,
-        PrimaryHandTrigger = 4i32,
         PrimaryIndexTrigger = 1i32,
-        PrimaryIndexTriggerCurl = 16i32,
-        PrimaryIndexTriggerForce = 4096i32,
-        PrimaryIndexTriggerSlide = 32i32,
-        PrimaryStylusForce = 128i32,
-        PrimaryThumbRestForce = 64i32,
-        SecondaryHandTrigger = 8i32,
         SecondaryIndexTrigger = 2i32,
+        PrimaryHandTrigger = 4i32,
+        SecondaryHandTrigger = 8i32,
+        PrimaryIndexTriggerCurl = 16i32,
+        PrimaryIndexTriggerSlide = 32i32,
+        PrimaryThumbRestForce = 64i32,
+        PrimaryStylusForce = 128i32,
         SecondaryIndexTriggerCurl = 256i32,
-        SecondaryIndexTriggerForce = 8192i32,
         SecondaryIndexTriggerSlide = 512i32,
-        SecondaryStylusForce = 2048i32,
         SecondaryThumbRestForce = 1024i32,
+        SecondaryStylusForce = 2048i32,
+        PrimaryIndexTriggerForce = 4096i32,
+        SecondaryIndexTriggerForce = 8192i32,
+        Any = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+Axis2D")]
 cordl_type! {
     #[il2cpp("", "OVRInput/Axis2D")]
     enum OVRInput_Axis2D: i32 {
-        Any = -1i32,
         None = 0i32,
         PrimaryThumbstick = 1i32,
-        PrimaryTouchpad = 4i32,
         SecondaryThumbstick = 2i32,
+        PrimaryTouchpad = 4i32,
         SecondaryTouchpad = 8i32,
+        Any = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+Button")]
 cordl_type! {
     #[il2cpp("", "OVRInput/Button")]
     enum OVRInput_Button: i32 {
-        Any = -1i32,
-        Back = 512i32,
-        Down = 536870912i32,
+        None = 0i32,
+        One = 1i32,
+        Two = 2i32,
+        Three = 4i32,
+        Four = 8i32,
+        DpadUp = 16i32,
         DpadDown = 32i32,
         DpadLeft = 64i32,
         DpadRight = 128i32,
-        DpadUp = 16i32,
-        Four = 8i32,
-        Left = 1073741824i32,
-        None = 0i32,
-        One = 1i32,
-        PrimaryHandTrigger = 16384i32,
-        PrimaryIndexTrigger = 8192i32,
+        Start = 256i32,
+        Back = 512i32,
+        PrimaryTouchpad = 1024i32,
+        SecondaryTouchpad = 2048i32,
         PrimaryShoulder = 4096i32,
+        PrimaryIndexTrigger = 8192i32,
+        PrimaryHandTrigger = 16384i32,
         PrimaryThumbstick = 32768i32,
+        PrimaryThumbstickUp = 65536i32,
         PrimaryThumbstickDown = 131072i32,
         PrimaryThumbstickLeft = 262144i32,
         PrimaryThumbstickRight = 524288i32,
-        PrimaryThumbstickUp = 65536i32,
-        PrimaryTouchpad = 1024i32,
-        Right = -2147483648i32,
-        SecondaryHandTrigger = 4194304i32,
-        SecondaryIndexTrigger = 2097152i32,
         SecondaryShoulder = 1048576i32,
+        SecondaryIndexTrigger = 2097152i32,
+        SecondaryHandTrigger = 4194304i32,
         SecondaryThumbstick = 8388608i32,
+        SecondaryThumbstickUp = 16777216i32,
         SecondaryThumbstickDown = 33554432i32,
         SecondaryThumbstickLeft = 67108864i32,
         SecondaryThumbstickRight = 134217728i32,
-        SecondaryThumbstickUp = 16777216i32,
-        SecondaryTouchpad = 2048i32,
-        Start = 256i32,
-        Three = 4i32,
-        Two = 2i32,
         Up = 268435456i32,
+        Down = 536870912i32,
+        Left = 1073741824i32,
+        Right = -2147483648i32,
+        Any = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+Controller")]
 cordl_type! {
     #[il2cpp("", "OVRInput/Controller")]
     enum OVRInput_Controller: i32 {
+        None = 0i32,
+        LTouch = 1i32,
+        RTouch = 2i32,
+        Touch = 3i32,
+        Remote = 4i32,
+        Gamepad = 16i32,
+        LHand = 32i32,
+        RHand = 64i32,
+        Hands = 96i32,
         Active = -2147483648i32,
         All = -1i32,
-        Gamepad = 16i32,
-        Hands = 96i32,
-        LHand = 32i32,
-        LTouch = 1i32,
-        None = 0i32,
-        RHand = 64i32,
-        RTouch = 2i32,
-        Remote = 4i32,
-        Touch = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+ControllerInHandState")]
 cordl_type! {
     #[il2cpp("", "OVRInput/ControllerInHandState")]
     enum OVRInput_ControllerInHandState: i32 {
+        NoHand = 0i32,
         ControllerInHand = 1i32,
         ControllerNotInHand = 2i32,
-        NoHand = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+Hand")]
@@ -264,9 +264,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRInput/Handedness")]
     enum OVRInput_Handedness: i32 {
+        Unsupported = 0i32,
         LeftHanded = 1i32,
         RightHanded = 2i32,
-        Unsupported = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+HapticInfo")]
@@ -301,10 +301,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRInput/HapticsLocation")]
     enum OVRInput_HapticsLocation: i32 {
-        Hand = 1i32,
-        Index = 4i32,
         None = 0i32,
+        Hand = 1i32,
         Thumb = 2i32,
+        Index = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+HapticsPcmVibration")]
@@ -324,8 +324,8 @@ cordl_type! {
     #[il2cpp("", "OVRInput/InputDeviceShowState")]
     enum OVRInput_InputDeviceShowState: i32 {
         Always = 0i32,
-        ControllerInHand = 2i32,
         ControllerInHandOrNoHand = 1i32,
+        ControllerInHand = 2i32,
         ControllerNotInHand = 3i32,
         NoHand = 4i32,
     }
@@ -336,20 +336,20 @@ cordl_type! {
     enum OVRInput_InteractionProfile: i32 {
         None = 0i32,
         Touch = 1i32,
-        TouchPlus = 4i32,
         TouchPro = 2i32,
+        TouchPlus = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+NearTouch")]
 cordl_type! {
     #[il2cpp("", "OVRInput/NearTouch")]
     enum OVRInput_NearTouch: i32 {
-        Any = -1i32,
         None = 0i32,
         PrimaryIndexTrigger = 1i32,
         PrimaryThumbButtons = 2i32,
         SecondaryIndexTrigger = 4i32,
         SecondaryThumbButtons = 8i32,
+        Any = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+OVRControllerBase")]
@@ -685,18 +685,18 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRInput/OpenVRButton")]
     enum OVRInput_OpenVRButton: u64 {
-        Grip = 4u64,
         None = 0u64,
-        Thumbstick = 4294967296u64,
         Two = 2u64,
+        Grip = 4u64,
+        Thumbstick = 4294967296u64,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+OpenVRController")]
 cordl_type! {
     #[il2cpp("", "OVRInput/OpenVRController")]
     enum OVRInput_OpenVRController: u64 {
-        OculusTouch = 1u64,
         Unknown = 0u64,
+        OculusTouch = 1u64,
         ViveController = 2u64,
         WindowsMRController = 3u64,
     }
@@ -718,121 +718,121 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRInput/RawAxis1D")]
     enum OVRInput_RawAxis1D: i32 {
-        Any = -1i32,
-        LHandTrigger = 4i32,
-        LIndexTrigger = 1i32,
-        LIndexTriggerCurl = 16i32,
-        LIndexTriggerForce = 4096i32,
-        LIndexTriggerSlide = 32i32,
-        LStylusForce = 128i32,
-        LThumbRestForce = 64i32,
         None = 0i32,
-        RHandTrigger = 8i32,
+        LIndexTrigger = 1i32,
         RIndexTrigger = 2i32,
+        LHandTrigger = 4i32,
+        RHandTrigger = 8i32,
+        LIndexTriggerCurl = 16i32,
+        LIndexTriggerSlide = 32i32,
+        LThumbRestForce = 64i32,
+        LStylusForce = 128i32,
         RIndexTriggerCurl = 256i32,
-        RIndexTriggerForce = 8192i32,
         RIndexTriggerSlide = 512i32,
-        RStylusForce = 2048i32,
         RThumbRestForce = 1024i32,
+        RStylusForce = 2048i32,
+        LIndexTriggerForce = 4096i32,
+        RIndexTriggerForce = 8192i32,
+        Any = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+RawAxis2D")]
 cordl_type! {
     #[il2cpp("", "OVRInput/RawAxis2D")]
     enum OVRInput_RawAxis2D: i32 {
-        Any = -1i32,
-        LThumbstick = 1i32,
-        LTouchpad = 4i32,
         None = 0i32,
+        LThumbstick = 1i32,
         RThumbstick = 2i32,
+        LTouchpad = 4i32,
         RTouchpad = 8i32,
+        Any = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+RawButton")]
 cordl_type! {
     #[il2cpp("", "OVRInput/RawButton")]
     enum OVRInput_RawButton: i32 {
+        None = 0i32,
         A = 1i32,
-        Any = -1i32,
         B = 2i32,
-        Back = 2097152i32,
-        DpadDown = 131072i32,
-        DpadLeft = 262144i32,
-        DpadRight = 524288i32,
-        DpadUp = 65536i32,
-        LHandTrigger = 536870912i32,
-        LIndexTrigger = 268435456i32,
-        LShoulder = 2048i32,
-        LThumbstick = 1024i32,
+        RThumbstick = 4i32,
+        RShoulder = 8i32,
+        LThumbstickUp = 16i32,
         LThumbstickDown = 32i32,
         LThumbstickLeft = 64i32,
         LThumbstickRight = 128i32,
-        LThumbstickUp = 16i32,
-        LTouchpad = 1073741824i32,
-        None = 0i32,
-        RHandTrigger = 134217728i32,
-        RIndexTrigger = 67108864i32,
-        RShoulder = 8i32,
-        RThumbstick = 4i32,
+        X = 256i32,
+        Y = 512i32,
+        LThumbstick = 1024i32,
+        LShoulder = 2048i32,
+        RThumbstickUp = 4096i32,
         RThumbstickDown = 8192i32,
         RThumbstickLeft = 16384i32,
         RThumbstickRight = 32768i32,
-        RThumbstickUp = 4096i32,
-        RTouchpad = -2147483648i32,
+        DpadUp = 65536i32,
+        DpadDown = 131072i32,
+        DpadLeft = 262144i32,
+        DpadRight = 524288i32,
         Start = 1048576i32,
-        X = 256i32,
-        Y = 512i32,
+        Back = 2097152i32,
+        RIndexTrigger = 67108864i32,
+        RHandTrigger = 134217728i32,
+        LIndexTrigger = 268435456i32,
+        LHandTrigger = 536870912i32,
+        LTouchpad = 1073741824i32,
+        RTouchpad = -2147483648i32,
+        Any = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+RawNearTouch")]
 cordl_type! {
     #[il2cpp("", "OVRInput/RawNearTouch")]
     enum OVRInput_RawNearTouch: i32 {
-        Any = -1i32,
+        None = 0i32,
         LIndexTrigger = 1i32,
         LThumbButtons = 2i32,
-        None = 0i32,
         RIndexTrigger = 4i32,
         RThumbButtons = 8i32,
+        Any = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+RawTouch")]
 cordl_type! {
     #[il2cpp("", "OVRInput/RawTouch")]
     enum OVRInput_RawTouch: i32 {
-        A = 1i32,
-        Any = -1i32,
-        B = 2i32,
-        LIndexTrigger = 4096i32,
-        LThumbRest = 2048i32,
-        LThumbstick = 1024i32,
-        LTouchpad = 1073741824i32,
         None = 0i32,
-        RIndexTrigger = 16i32,
-        RThumbRest = 8i32,
+        A = 1i32,
+        B = 2i32,
         RThumbstick = 4i32,
-        RTouchpad = -2147483648i32,
+        RThumbRest = 8i32,
+        RIndexTrigger = 16i32,
         X = 256i32,
         Y = 512i32,
+        LThumbstick = 1024i32,
+        LThumbRest = 2048i32,
+        LIndexTrigger = 4096i32,
+        LTouchpad = 1073741824i32,
+        RTouchpad = -2147483648i32,
+        Any = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRInput+Touch")]
 cordl_type! {
     #[il2cpp("", "OVRInput/Touch")]
     enum OVRInput_Touch: i32 {
-        Any = -1i32,
-        Four = 8i32,
         None = 0i32,
         One = 1i32,
-        PrimaryIndexTrigger = 8192i32,
-        PrimaryThumbRest = 4096i32,
-        PrimaryThumbstick = 32768i32,
-        PrimaryTouchpad = 1024i32,
-        SecondaryIndexTrigger = 2097152i32,
-        SecondaryThumbRest = 1048576i32,
-        SecondaryThumbstick = 8388608i32,
-        SecondaryTouchpad = 2048i32,
-        Three = 4i32,
         Two = 2i32,
+        Three = 4i32,
+        Four = 8i32,
+        PrimaryTouchpad = 1024i32,
+        SecondaryTouchpad = 2048i32,
+        PrimaryThumbRest = 4096i32,
+        PrimaryIndexTrigger = 8192i32,
+        PrimaryThumbstick = 32768i32,
+        SecondaryThumbRest = 1048576i32,
+        SecondaryIndexTrigger = 2097152i32,
+        SecondaryThumbstick = 8388608i32,
+        Any = -1i32,
     }
 }

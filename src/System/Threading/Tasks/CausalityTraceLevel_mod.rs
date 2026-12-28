@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Threading.Tasks", "CausalityTraceLevel")]
     enum CausalityTraceLevel: i32 {
-        Important = 1i32,
         Required = 0i32,
+        Important = 1i32,
         Verbose = 2i32,
     }
 }

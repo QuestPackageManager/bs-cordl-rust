@@ -79,8 +79,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "CreditsData/TextStyle")]
     enum CreditsData_TextStyle: i32 {
-        Header = 2i32,
         Normal = 0i32,
         Title = 1i32,
+        Header = 2i32,
     }
 }

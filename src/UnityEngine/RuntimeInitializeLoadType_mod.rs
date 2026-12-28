@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "RuntimeInitializeLoadType")]
     enum RuntimeInitializeLoadType: i32 {
-        AfterAssembliesLoaded = 2i32,
         AfterSceneLoad = 0i32,
         BeforeSceneLoad = 1i32,
+        AfterAssembliesLoaded = 2i32,
         BeforeSplashScreen = 3i32,
         SubsystemRegistration = 4i32,
     }

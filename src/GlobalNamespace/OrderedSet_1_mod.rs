@@ -65,8 +65,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OrderedSet`1/ProcessOrder")]
     enum OrderedSet_1_ProcessOrder<T>: i32 {
-        DontCare = 2i32,
-        Fifo = 1i32,
         Lifo = 0i32,
+        Fifo = 1i32,
+        DontCare = 2i32,
     }
 }

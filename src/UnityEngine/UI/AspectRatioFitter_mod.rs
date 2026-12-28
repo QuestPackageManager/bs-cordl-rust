@@ -49,10 +49,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "AspectRatioFitter/AspectMode")]
     enum AspectRatioFitter_AspectMode: i32 {
-        EnvelopeParent = 4i32,
-        FitInParent = 3i32,
-        HeightControlsWidth = 2i32,
         None = 0i32,
         WidthControlsHeight = 1i32,
+        HeightControlsWidth = 2i32,
+        FitInParent = 3i32,
+        EnvelopeParent = 4i32,
     }
 }

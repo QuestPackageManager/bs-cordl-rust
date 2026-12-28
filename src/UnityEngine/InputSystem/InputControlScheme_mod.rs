@@ -165,8 +165,8 @@ cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputControlScheme/MatchResult/Result")]
     enum InputControlScheme_MatchResult_Result: i32 {
         AllSatisfied = 0i32,
-        MissingOptional = 2i32,
         MissingRequired = 1i32,
+        MissingOptional = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputControlScheme+SchemeJson")]

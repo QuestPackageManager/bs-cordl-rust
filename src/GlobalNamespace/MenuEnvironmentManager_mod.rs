@@ -41,8 +41,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "MenuEnvironmentManager/MenuEnvironmentType")]
     enum MenuEnvironmentManager_MenuEnvironmentType: i32 {
+        None = 0i32,
         Default = 1i32,
         Lobby = 2i32,
-        None = 0i32,
     }
 }

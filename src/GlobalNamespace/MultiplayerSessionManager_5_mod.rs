@@ -113,9 +113,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "MultiplayerSessionManager`5/ConnectionState")]
     enum MultiplayerSessionManager_5_ConnectionState<TMessageType, TConnectedPlayerSessionManager, TConnectedPlayer, TConnectedPlayerImpl, TGameSpecificIdentityData>: i32 {
-        Connected = 2i32,
-        Connecting = 1i32,
         Disconnected = 0i32,
+        Connecting = 1i32,
+        Connected = 2i32,
         Disconnecting = 3i32,
     }
 }

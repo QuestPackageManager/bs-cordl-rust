@@ -40,6 +40,7 @@ cordl_type! {
         consts {
             k_HelpUrl: &'static str = "https://docs.unity3d.com/Packages/com.unity.probuilder@latest";
             k_IconPath: &'static str = "Packages/com.unity.probuilder/Editor Default Resources/Icons/EditableMesh/EditableMesh.png";
+            k_MeshFilterHideFlags: i32 = 10i32;
             k_MeshFormatVersion: i32 = 2i32;
             k_MeshFormatVersionAutoUVScaleOffset: i32 = 2i32;
             k_MeshFormatVersionSubmeshMaterialRefactor: i32 = 1i32;
@@ -221,8 +222,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "ProBuilderMesh/CacheValidState")]
     enum ProBuilderMesh_CacheValidState: u8 {
-        SharedTexture = 2u8,
         SharedVertex = 1u8,
+        SharedTexture = 2u8,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+ProBuilderMesh+NonVersionedEditScope")]

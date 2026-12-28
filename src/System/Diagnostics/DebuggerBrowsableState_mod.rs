@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Diagnostics", "DebuggerBrowsableState")]
     enum DebuggerBrowsableState: i32 {
-        Collapsed = 2i32,
         Never = 0i32,
+        Collapsed = 2i32,
         RootHidden = 3i32,
     }
 }

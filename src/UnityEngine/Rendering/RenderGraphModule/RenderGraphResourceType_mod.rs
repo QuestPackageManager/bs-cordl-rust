@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule", "RenderGraphResourceType")]
     enum RenderGraphResourceType: i32 {
-        AccelerationStructure = 2i32,
-        Buffer = 1i32,
-        Count = 3i32,
         Texture = 0i32,
+        Buffer = 1i32,
+        AccelerationStructure = 2i32,
+        Count = 3i32,
     }
 }

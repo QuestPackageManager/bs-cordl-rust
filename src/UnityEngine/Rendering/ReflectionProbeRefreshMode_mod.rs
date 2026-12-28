@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ReflectionProbeRefreshMode")]
     enum ReflectionProbeRefreshMode: i32 {
-        EveryFrame = 1i32,
         OnAwake = 0i32,
+        EveryFrame = 1i32,
         ViaScripting = 2i32,
     }
 }

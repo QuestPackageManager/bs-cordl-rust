@@ -54,39 +54,40 @@ cordl_type! {
             pub _dtfiTokenHash: __il::Gc<__il::Il2CppArray<__il::Gc<crate::System::Globalization::DateTimeFormatInfo_TokenHashValue>>>,
         }
         consts {
-            CJKDaySuff: &'static str = "\\u{65e5}";
-            CJKHourSuff: &'static str = "\\u{6642}";
-            CJKMinuteSuff: &'static str = "\\u{5206}";
-            CJKMonthSuff: &'static str = "\\u{6708}";
-            CJKSecondSuff: &'static str = "\\u{79d2}";
-            CJKYearSuff: &'static str = "\\u{5e74}";
-            ChineseHourSuff: &'static str = "\\u{65f6}";
+            CJKDaySuff: &'static str = "日";
+            CJKHourSuff: &'static str = "時";
+            CJKMinuteSuff: &'static str = "分";
+            CJKMonthSuff: &'static str = "月";
+            CJKSecondSuff: &'static str = "秒";
+            CJKYearSuff: &'static str = "年";
+            ChineseHourSuff: &'static str = "时";
             DEFAULT_ALL_DATETIMES_SIZE: i32 = 132i32;
             EnglishLangName: &'static str = "en";
             GMTName: &'static str = "GMT";
             IgnorableComma: &'static str = ",";
             IgnorablePeriod: &'static str = ".";
-            JapaneseEraStart: &'static str = "\\u{5143}";
+            InvalidDateTimeStyles: i32 = -256i32;
+            JapaneseEraStart: &'static str = "元";
             JapaneseLangName: &'static str = "ja";
-            KoreanDaySuff: &'static str = "\\u{c77c}";
-            KoreanHourSuff: &'static str = "\\u{c2dc}";
+            KoreanDaySuff: &'static str = "일";
+            KoreanHourSuff: &'static str = "시";
             KoreanLangName: &'static str = "ko";
-            KoreanMinuteSuff: &'static str = "\\u{bd84}";
-            KoreanMonthSuff: &'static str = "\\u{c6d4}";
-            KoreanSecondSuff: &'static str = "\\u{cd08}";
-            KoreanYearSuff: &'static str = "\\u{b144}";
+            KoreanMinuteSuff: &'static str = "분";
+            KoreanMonthSuff: &'static str = "월";
+            KoreanSecondSuff: &'static str = "초";
+            KoreanYearSuff: &'static str = "년";
             LocalTimeMark: &'static str = "T";
-            RoundtripDateTimeUnfixed: &'static str = "yyyy\\'-\\'MM\\'-\\'ddTHH\\':\\'mm\\':\\'ss zzz";
-            RoundtripFormat: &'static str = "yyyy\\'-\\'MM\\'-\\'dd\\'T\\'HH\\':\\'mm\\':\\'ss.fffffffK";
+            RoundtripDateTimeUnfixed: &'static str = "yyyy'-'MM'-'ddTHH':'mm':'ss zzz";
+            RoundtripFormat: &'static str = "yyyy'-'MM'-'dd'T'HH':'mm':'ss.fffffffK";
             SECOND_PRIME: i32 = 197i32;
             TOKEN_HASH_SIZE: i32 = 199i32;
             ZuluName: &'static str = "Z";
             dateSeparatorOrTimeZoneOffset: &'static str = "-";
             invariantDateSeparator: &'static str = "/";
             invariantTimeSeparator: &'static str = ":";
-            rfc1123Pattern: &'static str = "ddd, dd MMM yyyy HH\\':\\'mm\\':\\'ss \\'GMT\\'";
-            sortableDateTimePattern: &'static str = "yyyy\\'-\\'MM\\'-\\'dd\\'T\\'HH\\':\\'mm\\':\\'ss";
-            universalSortableDateTimePattern: &'static str = "yyyy\\'-\\'MM\\'-\\'dd HH\\':\\'mm\\':\\'ss\\'Z\\'";
+            rfc1123Pattern: &'static str = "ddd, dd MMM yyyy HH':'mm':'ss 'GMT'";
+            sortableDateTimePattern: &'static str = "yyyy'-'MM'-'dd'T'HH':'mm':'ss";
+            universalSortableDateTimePattern: &'static str = "yyyy'-'MM'-'dd HH':'mm':'ss'Z'";
         }
         types {
             #[cfg(feature = "System+Globalization+DateTimeFormatInfo+TokenHashValue")]

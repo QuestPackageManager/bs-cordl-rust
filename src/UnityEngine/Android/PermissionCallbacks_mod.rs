@@ -33,9 +33,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Android", "PermissionCallbacks/Result")]
     enum PermissionCallbacks_Result: i32 {
-        Denied = 2i32,
-        DeniedDontAskAgain = 3i32,
         Dismissed = 0i32,
         Granted = 1i32,
+        Denied = 2i32,
+        DeniedDontAskAgain = 3i32,
     }
 }

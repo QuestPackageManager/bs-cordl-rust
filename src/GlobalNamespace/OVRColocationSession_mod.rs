@@ -51,14 +51,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRColocationSession/Result")]
     enum OVRColocationSession_Result: i32 {
+        Success = 0i32,
         AlreadyAdvertising = 3001i32,
         AlreadyDiscovering = 3002i32,
-        Failure = -1000i32,
-        InvalidData = -1008i32,
-        NetworkFailed = -3002i32,
         NoDiscoveryMethodAvailable = -3003i32,
+        NetworkFailed = -3002i32,
+        InvalidData = -1008i32,
         OperationFailed = -1006i32,
-        Success = 0i32,
         Unsupported = -1004i32,
+        Failure = -1000i32,
     }
 }

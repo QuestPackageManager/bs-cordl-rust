@@ -64,10 +64,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "GPUSort/Stage")]
     enum GPUSort_Stage: i32 {
-        BigDisperse = 3i32,
-        BigFlip = 2i32,
         LocalBMS = 0i32,
         LocalDisperse = 1i32,
+        BigFlip = 2i32,
+        BigDisperse = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+GPUSort+SupportResources")]

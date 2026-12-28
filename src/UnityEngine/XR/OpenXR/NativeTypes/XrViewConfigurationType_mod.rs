@@ -4,8 +4,8 @@ cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.NativeTypes", "XrViewConfigurationType")]
     enum XrViewConfigurationType: i32 {
         PrimaryMono = 1i32,
-        PrimaryQuadVarjo = 1000037000i32,
         PrimaryStereo = 2i32,
+        PrimaryQuadVarjo = 1000037000i32,
         SecondaryMonoFirstPersonObserver = 1000054000i32,
         SecondaryMonoThirdPersonObserver = 1000145000i32,
     }

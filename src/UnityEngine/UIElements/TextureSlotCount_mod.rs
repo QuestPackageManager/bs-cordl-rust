@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "TextureSlotCount")]
     enum TextureSlotCount: i32 {
-        Eight = 8i32,
-        Four = 4i32,
         One = 1i32,
         Two = 2i32,
+        Four = 4i32,
+        Eight = 8i32,
     }
 }

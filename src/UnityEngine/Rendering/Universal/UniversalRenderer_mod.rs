@@ -240,12 +240,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "UniversalRenderer/DepthCopySchedule")]
     enum UniversalRenderer_DepthCopySchedule: i32 {
+        DuringPrepass = 0i32,
+        AfterPrepass = 1i32,
         AfterGBuffer = 2i32,
         AfterOpaques = 3i32,
-        AfterPrepass = 1i32,
         AfterSkybox = 4i32,
         AfterTransparents = 5i32,
-        DuringPrepass = 0i32,
         None = 6i32,
     }
 }
@@ -253,10 +253,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "UniversalRenderer/OccluderPass")]
     enum UniversalRenderer_OccluderPass: i32 {
+        None = 0i32,
         DepthPrepass = 1i32,
         ForwardOpaque = 2i32,
         GBuffer = 3i32,
-        None = 0i32,
     }
 }
 #[cfg(

@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "RigidbodyInterpolation")]
     enum RigidbodyInterpolation: i32 {
-        Extrapolate = 2i32,
-        Interpolate = 1i32,
         None = 0i32,
+        Interpolate = 1i32,
+        Extrapolate = 2i32,
     }
 }

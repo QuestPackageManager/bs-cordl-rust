@@ -3,15 +3,15 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Net", "FtpMethodFlags")]
     enum FtpMethodFlags: i32 {
-        DoesNotTakeParameter = 16i32,
-        HasHttpCommand = 128i32,
+        None = 0i32,
         IsDownload = 1i32,
         IsUpload = 2i32,
+        TakesParameter = 4i32,
         MayTakeParameter = 8i32,
-        MustChangeWorkingDirectoryToPath = 256i32,
-        None = 0i32,
+        DoesNotTakeParameter = 16i32,
         ParameterIsDirectory = 32i32,
         ShouldParseForResponseUri = 64i32,
-        TakesParameter = 4i32,
+        HasHttpCommand = 128i32,
+        MustChangeWorkingDirectoryToPath = 256i32,
     }
 }

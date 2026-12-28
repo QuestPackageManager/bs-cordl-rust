@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "EnvironmentType")]
     enum EnvironmentType: i32 {
+        Normal = 0i32,
         Circle = 1i32,
         Multiplayer = 2i32,
-        Normal = 0i32,
         Tutorial = 3i32,
     }
 }

@@ -26,7 +26,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.VFX", "VFXTypeAttribute/Usage")]
     enum VFXTypeAttribute_Usage: i32 {
         Default = 1i32,
-        ExcludeFromProperty = 4i32,
         GraphicsBuffer = 2i32,
+        ExcludeFromProperty = 4i32,
     }
 }

@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Oculus.Platform", "AchievementType")]
     enum AchievementType: i32 {
+        Unknown = 0i32,
+        Simple = 1i32,
         Bitfield = 2i32,
         Count = 3i32,
-        Simple = 1i32,
-        Unknown = 0i32,
     }
 }

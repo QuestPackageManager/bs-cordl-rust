@@ -127,9 +127,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "TutorialSongController/SequenceCutInfo/NoteType")]
     enum TutorialSongController_SequenceCutInfo_NoteType: i32 {
-        Arc = 2i32,
-        Chain = 1i32,
         Normal = 0i32,
+        Chain = 1i32,
+        Arc = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_TutorialSongController+TutorialArcSpawnData")]

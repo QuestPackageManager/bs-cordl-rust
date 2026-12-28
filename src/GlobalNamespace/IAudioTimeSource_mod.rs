@@ -22,8 +22,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "IAudioTimeSource/State")]
     enum IAudioTimeSource_State: i32 {
-        Paused = 1i32,
         Playing = 0i32,
+        Paused = 1i32,
         Stopped = 2i32,
     }
 }

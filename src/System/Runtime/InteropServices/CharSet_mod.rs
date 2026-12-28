@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Runtime.InteropServices", "CharSet")]
     enum CharSet: i32 {
-        Ansi = 2i32,
-        Auto = 4i32,
         None = 1i32,
+        Ansi = 2i32,
         Unicode = 3i32,
+        Auto = 4i32,
     }
 }

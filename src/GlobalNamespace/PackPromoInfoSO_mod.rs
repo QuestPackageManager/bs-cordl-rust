@@ -50,7 +50,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "PackPromoInfoSO/LevelPromoInfo/PromoMode")]
     enum PackPromoInfoSO_LevelPromoInfo_PromoMode: i32 {
-        Excluded = 1i32,
         Included = 0i32,
+        Excluded = 1i32,
     }
 }

@@ -3,14 +3,14 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("TMPro", "FontWeight")]
     enum FontWeight: i32 {
-        Black = 900i32,
-        Bold = 700i32,
-        ExtraLight = 200i32,
-        Heavy = 800i32,
-        Light = 300i32,
-        Medium = 500i32,
-        Regular = 400i32,
-        SemiBold = 600i32,
         Thin = 100i32,
+        ExtraLight = 200i32,
+        Light = 300i32,
+        Regular = 400i32,
+        Medium = 500i32,
+        SemiBold = 600i32,
+        Bold = 700i32,
+        Heavy = 800i32,
+        Black = 900i32,
     }
 }

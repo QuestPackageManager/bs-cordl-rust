@@ -107,6 +107,10 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
+        accessors {
+            unsafe fn pPollNextOverlayEvent, set_pPollNextOverlayEvent: __il::Gc<crate::OVR::OpenVR::IVROverlay__PollNextOverlayEvent> = 0x0;
+            unsafe fn pPollNextOverlayEventPacked, set_pPollNextOverlayEventPacked: __il::Gc<crate::OVR::OpenVR::CVROverlay__PollNextOverlayEventPacked> = 0x0;
+        }
     }
 }
 #[cfg(feature = "cordl_class_OVR+OpenVR+CVROverlay+_PollNextOverlayEventPacked")]

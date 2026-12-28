@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "RectSelectMode")]
     enum RectSelectMode: i32 {
-        Complete = 1i32,
         Partial = 0i32,
+        Complete = 1i32,
     }
 }

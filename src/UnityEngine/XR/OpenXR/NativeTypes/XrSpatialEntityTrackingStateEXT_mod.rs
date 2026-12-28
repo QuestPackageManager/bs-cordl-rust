@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.NativeTypes", "XrSpatialEntityTrackingStateEXT")]
     enum XrSpatialEntityTrackingStateEXT: i32 {
-        Paused = 2i32,
         Stopped = 1i32,
+        Paused = 2i32,
         Tracking = 3i32,
     }
 }

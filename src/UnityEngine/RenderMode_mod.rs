@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "RenderMode")]
     enum RenderMode: i32 {
-        ScreenSpaceCamera = 1i32,
         ScreenSpaceOverlay = 0i32,
+        ScreenSpaceCamera = 1i32,
         WorldSpace = 2i32,
     }
 }

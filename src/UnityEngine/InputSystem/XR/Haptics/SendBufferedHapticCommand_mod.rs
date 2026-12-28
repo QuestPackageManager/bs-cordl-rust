@@ -9,6 +9,12 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<1040, u32>,
         }
+        accessors {
+            safe fn baseCommand, set_baseCommand: crate::UnityEngine::InputSystem::LowLevel::InputDeviceCommand = 0x0;
+            safe fn channel, set_channel: i32 = 0x8;
+            safe fn bufferSize, set_bufferSize: i32 = 0xc;
+            safe fn buffer, set_buffer: crate::UnityEngine::InputSystem::XR::Haptics::SendBufferedHapticCommand__buffer_e__FixedBuffer = 0x10;
+        }
         consts {
             kMaxHapticBufferSize: i32 = 1024i32;
             kSize: i32 = 1040i32;

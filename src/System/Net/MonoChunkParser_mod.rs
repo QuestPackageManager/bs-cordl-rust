@@ -59,10 +59,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Net", "MonoChunkParser/State")]
     enum MonoChunkParser_State: i32 {
-        Body = 2i32,
-        BodyFinished = 3i32,
         None = 0i32,
         PartialSize = 1i32,
+        Body = 2i32,
+        BodyFinished = 3i32,
         Trailer = 4i32,
     }
 }

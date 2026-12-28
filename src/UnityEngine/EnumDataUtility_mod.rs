@@ -22,7 +22,7 @@ cordl_type! {
     #[il2cpp("UnityEngine", "EnumDataUtility/CachedType")]
     enum EnumDataUtility_CachedType: i32 {
         ExcludeObsolete = 0i32,
-        IncludeAllObsolete = 2i32,
         IncludeObsoleteExceptErrors = 1i32,
+        IncludeAllObsolete = 2i32,
     }
 }

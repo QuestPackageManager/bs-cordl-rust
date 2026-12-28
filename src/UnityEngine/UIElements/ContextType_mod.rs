@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ContextType")]
     enum ContextType: i32 {
-        Editor = 1i32,
         Player = 0i32,
+        Editor = 1i32,
     }
 }

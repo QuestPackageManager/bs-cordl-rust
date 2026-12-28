@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Security.Authentication.ExtendedProtection", "PolicyEnforcement")]
     enum PolicyEnforcement: i32 {
-        Always = 2i32,
         Never = 0i32,
         WhenSupported = 1i32,
+        Always = 2i32,
     }
 }

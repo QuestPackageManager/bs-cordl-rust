@@ -51,14 +51,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "MainMenuViewController/MenuButton")]
     enum MainMenuViewController_MenuButton: i32 {
+        SoloFreePlay = 0i32,
+        Party = 1i32,
         BeatmapEditor = 2i32,
+        SoloCampaign = 3i32,
         FloorAdjust = 4i32,
-        HowToPlay = 8i32,
+        Quit = 5i32,
         Multiplayer = 6i32,
         Options = 7i32,
-        Party = 1i32,
-        Quit = 5i32,
-        SoloCampaign = 3i32,
-        SoloFreePlay = 0i32,
+        HowToPlay = 8i32,
     }
 }

@@ -19,8 +19,8 @@ cordl_type! {
     #[il2cpp("BGLib.UnityExtension", "SceneShaderWarmup/LogLevel")]
     enum SceneShaderWarmup_LogLevel: i32 {
         Error = 0i32,
-        Info = 2i32,
         Summary = 1i32,
+        Info = 2i32,
         Verbose = 3i32,
     }
 }

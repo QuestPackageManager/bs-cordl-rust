@@ -75,8 +75,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "BeatmapLevelLoader/LevelDownloadingUpdate/DownloadingState")]
     enum BeatmapLevelLoader_LevelDownloadingUpdate_DownloadingState: i32 {
-        Completed = 2i32,
-        Downloading = 1i32,
         PreparingToDownload = 0i32,
+        Downloading = 1i32,
+        Completed = 2i32,
     }
 }

@@ -9,6 +9,10 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<616, u8>,
         }
+        accessors {
+            safe fn primaryTouchData, set_primaryTouchData: crate::UnityEngine::InputSystem::LowLevel::TouchscreenState__primaryTouchData_e__FixedBuffer = 0x0;
+            safe fn touchData, set_touchData: crate::UnityEngine::InputSystem::LowLevel::TouchscreenState__touchData_e__FixedBuffer = 0x38;
+        }
         consts {
             MaxTouches: i32 = 10i32;
             kTouchDataOffset: i32 = 56i32;

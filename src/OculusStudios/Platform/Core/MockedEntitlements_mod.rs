@@ -11,6 +11,9 @@ cordl_type! {
             pub productDefinitions: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::OculusStudios::Platform::Core::IProductDefinition>>>,
             pub productInstances: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<crate::OculusStudios::Platform::Core::Product>>>,
         }
+        consts {
+            VENDOR: crate::OculusStudios::Platform::Core::Vendor = <crate::OculusStudios::Platform::Core::Vendor>::Meta;
+        }
         methods {
             inst fn GetAllProductsAsync() -> __il::Gc<crate::System::Threading::Tasks::Task_1<__il::Gc<crate::System::Collections::Generic::IReadOnlyList_1<__il::Gc<crate::OculusStudios::Platform::Core::Product>>>>>;
             ctor fn New(initParams: __il::Gc<crate::OculusStudios::Platform::Core::PlatformInitParams>);

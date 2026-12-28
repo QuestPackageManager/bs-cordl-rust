@@ -80,6 +80,10 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<12, u32>,
         }
+        accessors {
+            safe fn baseCommand, set_baseCommand: crate::UnityEngine::InputSystem::LowLevel::InputDeviceCommand = 0x0;
+            safe fn deviceId, set_deviceId: u32 = 0x8;
+        }
         consts {
             k_BaseCommandSizeSize: i32 = 8i32;
             k_Size: i32 = 12i32;
@@ -95,10 +99,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Input", "OpenXRInput/InputSourceNameFlags")]
     enum OpenXRInput_InputSourceNameFlags: i32 {
-        All = 7i32,
-        Component = 4i32,
-        InteractionProfile = 2i32,
         UserPath = 1i32,
+        InteractionProfile = 2i32,
+        Component = 4i32,
+        All = 7i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Input+OpenXRInput+SerializedBinding")]
@@ -117,6 +121,11 @@ cordl_type! {
     struct OpenXRInput_SerializedGuid, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
+        }
+        accessors {
+            unsafe fn guid, set_guid: crate::System::Guid = 0x0;
+            safe fn ulong1, set_ulong1: u64 = 0x0;
+            safe fn ulong2, set_ulong2: u64 = 0x8;
         }
     }
 }

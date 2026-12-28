@@ -60,9 +60,9 @@ cordl_type! {
     #[il2cpp("", "OVRGLTFAnimatinonNode/OVRGLTFTransformType")]
     enum OVRGLTFAnimatinonNode_OVRGLTFTransformType: i32 {
         None = 0i32,
+        Translation = 1i32,
         Rotation = 2i32,
         Scale = 3i32,
-        Translation = 1i32,
         Weights = 4i32,
     }
 }
@@ -70,24 +70,24 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRGLTFAnimatinonNode/OVRInterpolationType")]
     enum OVRGLTFAnimatinonNode_OVRInterpolationType: i32 {
-        CUBICSPLINE = 3i32,
-        LINEAR = 1i32,
         None = 0i32,
+        LINEAR = 1i32,
         STEP = 2i32,
+        CUBICSPLINE = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRGLTFAnimatinonNode+ThumbstickDirection")]
 cordl_type! {
     #[il2cpp("", "OVRGLTFAnimatinonNode/ThumbstickDirection")]
     enum OVRGLTFAnimatinonNode_ThumbstickDirection: i32 {
-        East = 3i32,
         None = 0i32,
         North = 1i32,
         NorthEast = 2i32,
-        NorthWest = 8i32,
-        South = 5i32,
+        East = 3i32,
         SouthEast = 4i32,
+        South = 5i32,
         SouthWest = 6i32,
         West = 7i32,
+        NorthWest = 8i32,
     }
 }

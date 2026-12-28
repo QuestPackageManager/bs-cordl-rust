@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputActionType")]
     enum InputActionType: i32 {
+        Value = 0i32,
         Button = 1i32,
         PassThrough = 2i32,
-        Value = 0i32,
     }
 }

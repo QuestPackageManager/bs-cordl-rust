@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DistanceMetric")]
     enum DistanceMetric: i32 {
-        CustomAxis = 2i32,
-        Orthographic = 1i32,
         Perspective = 0i32,
+        Orthographic = 1i32,
+        CustomAxis = 2i32,
     }
 }

@@ -142,11 +142,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "StyleSheet/OrderedSelectorType")]
     enum StyleSheet_OrderedSelectorType: i32 {
+        Name = 0i32,
+        Type = 1i32,
         Class = 2i32,
         Length = 3i32,
-        Name = 0i32,
         None = -1i32,
-        Type = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+StyleSheet+RebuildOptions")]

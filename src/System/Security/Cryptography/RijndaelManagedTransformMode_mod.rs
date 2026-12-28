@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Security.Cryptography", "RijndaelManagedTransformMode")]
     enum RijndaelManagedTransformMode: i32 {
-        Decrypt = 1i32,
         Encrypt = 0i32,
+        Decrypt = 1i32,
     }
 }

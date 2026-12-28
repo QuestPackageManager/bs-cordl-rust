@@ -218,10 +218,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine", "Texture2D/EXRFlags")]
     enum Texture2D_EXRFlags: i32 {
-        CompressPIZ = 8i32,
-        CompressRLE = 4i32,
-        CompressZIP = 2i32,
         None = 0i32,
         OutputAsFloat = 1i32,
+        CompressZIP = 2i32,
+        CompressRLE = 4i32,
+        CompressPIZ = 8i32,
     }
 }

@@ -27,28 +27,28 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "ConnectedPlayerManager/InternalMessageType")]
     enum ConnectedPlayerManager_InternalMessageType: u8 {
-        GameSpecificMessageType = 12u8,
-        KickPlayer = 8u8,
-        MultiplayerSession = 7u8,
-        Party = 6u8,
-        Ping = 10u8,
+        SyncTime = 0u8,
         PlayerConnected = 1u8,
-        PlayerDisconnected = 4u8,
         PlayerIdentity = 2u8,
         PlayerLatencyUpdate = 3u8,
+        PlayerDisconnected = 4u8,
         PlayerSortOrderUpdate = 5u8,
+        Party = 6u8,
+        MultiplayerSession = 7u8,
+        KickPlayer = 8u8,
         PlayerStateUpdate = 9u8,
+        Ping = 10u8,
         Pong = 11u8,
-        SyncTime = 0u8,
+        GameSpecificMessageType = 12u8,
     }
 }
 #[cfg(feature = "cordl_class_ConnectedPlayerManager+MessageType")]
 cordl_type! {
     #[il2cpp("", "ConnectedPlayerManager/MessageType")]
     enum ConnectedPlayerManager_MessageType: u8 {
-        GameSpecificMessageType = 12u8,
-        MultiplayerSession = 7u8,
-        Party = 6u8,
         PlayerIdentity = 2u8,
+        Party = 6u8,
+        MultiplayerSession = 7u8,
+        GameSpecificMessageType = 12u8,
     }
 }

@@ -5,9 +5,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Extensions.PerformanceSettings", "PerformanceLevelHint")]
     enum PerformanceLevelHint: i32 {
-        Boost = 75i32,
         PowerSavings = 0i32,
-        SustainedHigh = 50i32,
         SustainedLow = 25i32,
+        SustainedHigh = 50i32,
+        Boost = 75i32,
     }
 }

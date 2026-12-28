@@ -25,9 +25,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRProfile/State")]
     enum OVRProfile_State: i32 {
-        ERROR = 3i32,
-        LOADING = 1i32,
         NOT_TRIGGERED = 0i32,
+        LOADING = 1i32,
         READY = 2i32,
+        ERROR = 3i32,
     }
 }

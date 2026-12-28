@@ -48,7 +48,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "AdditionalContentModel/UpdateEntitlementsResult")]
     enum AdditionalContentModel_UpdateEntitlementsResult: i32 {
-        Failed = 1i32,
         OK = 0i32,
+        Failed = 1i32,
     }
 }

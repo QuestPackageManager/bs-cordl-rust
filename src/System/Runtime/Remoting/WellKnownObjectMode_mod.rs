@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Runtime.Remoting", "WellKnownObjectMode")]
     enum WellKnownObjectMode: i32 {
-        SingleCall = 2i32,
         Singleton = 1i32,
+        SingleCall = 2i32,
     }
 }

@@ -33,8 +33,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DebugActionState/DebugActionKeyType")]
     enum DebugActionState_DebugActionKeyType: i32 {
-        Axis = 1i32,
         Button = 0i32,
+        Axis = 1i32,
         Key = 2i32,
     }
 }

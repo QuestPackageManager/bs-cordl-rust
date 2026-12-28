@@ -50,8 +50,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.AsyncOperations", "GroupOperation/GroupOperationSettings")]
     enum GroupOperation_GroupOperationSettings: i32 {
-        AllowFailedDependencies = 2i32,
         None = 0i32,
         ReleaseDependenciesOnFailure = 1i32,
+        AllowFailedDependencies = 2i32,
     }
 }

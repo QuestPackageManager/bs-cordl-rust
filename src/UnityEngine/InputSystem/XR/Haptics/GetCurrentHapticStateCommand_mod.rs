@@ -9,6 +9,11 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u32>,
         }
+        accessors {
+            safe fn baseCommand, set_baseCommand: crate::UnityEngine::InputSystem::LowLevel::InputDeviceCommand = 0x0;
+            safe fn samplesQueued, set_samplesQueued: u32 = 0x8;
+            safe fn samplesAvailable, set_samplesAvailable: u32 = 0xc;
+        }
         consts {
             kSize: i32 = 16i32;
         }

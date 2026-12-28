@@ -19,10 +19,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("BeatSaber.Settings", "QuestSettings/FoveatedRenderingLevel")]
     enum QuestSettings_FoveatedRenderingLevel: i32 {
-        High = 3i32,
-        HighTop = 4i32,
+        Off = 0i32,
         Low = 1i32,
         Medium = 2i32,
-        Off = 0i32,
+        High = 3i32,
+        HighTop = 4i32,
     }
 }

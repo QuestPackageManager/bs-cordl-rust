@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.IO", "SearchOption")]
     enum SearchOption: i32 {
-        AllDirectories = 1i32,
         TopDirectoryOnly = 0i32,
+        AllDirectories = 1i32,
     }
 }

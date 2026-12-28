@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeVolumeBlendingTextureMemoryBudget")]
     enum ProbeVolumeBlendingTextureMemoryBudget: i32 {
-        MemoryBudgetHigh = 512i32,
         MemoryBudgetLow = 128i32,
         MemoryBudgetMedium = 256i32,
+        MemoryBudgetHigh = 512i32,
     }
 }

@@ -88,10 +88,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputControlPath/PathComponentType")]
     enum InputControlPath_PathComponentType: i32 {
-        DisplayName = 1i32,
-        Layout = 3i32,
         Name = 0i32,
+        DisplayName = 1i32,
         Usage = 2i32,
+        Layout = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputControlPath+PathParser")]

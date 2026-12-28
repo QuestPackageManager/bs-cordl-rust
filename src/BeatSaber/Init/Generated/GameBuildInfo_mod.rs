@@ -6,6 +6,7 @@ cordl_type! {
         consts {
             kDefaultPlatformVersion: &'static str = "1390";
             kPreReleaseLabel: &'static str = "";
+            kPreReleasePrefix: crate::BeatSaber::Init::GameVersion_PreReleasePrefix = <crate::BeatSaber::Init::GameVersion_PreReleasePrefix>::ReleaseCandidate;
         }
     }
 }

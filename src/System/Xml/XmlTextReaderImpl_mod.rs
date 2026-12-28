@@ -487,8 +487,8 @@ cordl_type! {
     #[il2cpp("System.Xml", "XmlTextReaderImpl/EntityExpandType")]
     enum XmlTextReaderImpl_EntityExpandType: i32 {
         All = 0i32,
-        OnlyCharacter = 2i32,
         OnlyGeneral = 1i32,
+        OnlyCharacter = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlTextReaderImpl+EntityType")]
@@ -499,41 +499,41 @@ cordl_type! {
         CharacterHex = 1i32,
         CharacterNamed = 2i32,
         Expanded = 3i32,
-        ExpandedInAttribute = 7i32,
-        FakeExpanded = 5i32,
         Skipped = 4i32,
+        FakeExpanded = 5i32,
         Unexpanded = 6i32,
+        ExpandedInAttribute = 7i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlTextReaderImpl+IncrementalReadState")]
 cordl_type! {
     #[il2cpp("System.Xml", "XmlTextReaderImpl/IncrementalReadState")]
     enum XmlTextReaderImpl_IncrementalReadState: i32 {
-        AttributeValue = 6i32,
-        Attributes = 5i32,
+        Text = 0i32,
+        StartTag = 1i32,
+        PI = 2i32,
         CDATA = 3i32,
         Comment = 4i32,
-        End = 9i32,
-        EndElement = 8i32,
-        PI = 2i32,
-        ReadContentAsBinary_End = 14i32,
-        ReadContentAsBinary_OnCachedValue = 12i32,
-        ReadContentAsBinary_OnPartialValue = 13i32,
+        Attributes = 5i32,
+        AttributeValue = 6i32,
         ReadData = 7i32,
+        EndElement = 8i32,
+        End = 9i32,
         ReadValueChunk_OnCachedValue = 10i32,
         ReadValueChunk_OnPartialValue = 11i32,
-        StartTag = 1i32,
-        Text = 0i32,
+        ReadContentAsBinary_OnCachedValue = 12i32,
+        ReadContentAsBinary_OnPartialValue = 13i32,
+        ReadContentAsBinary_End = 14i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlTextReaderImpl+InitInputType")]
 cordl_type! {
     #[il2cpp("System.Xml", "XmlTextReaderImpl/InitInputType")]
     enum XmlTextReaderImpl_InitInputType: i32 {
-        Invalid = 3i32,
+        UriString = 0i32,
         Stream = 1i32,
         TextReader = 2i32,
-        UriString = 0i32,
+        Invalid = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlTextReaderImpl+LaterInitParam")]
@@ -654,32 +654,32 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "XmlTextReaderImpl/ParsingFunction")]
     enum XmlTextReaderImpl_ParsingFunction: i32 {
-        AfterResolveEmptyEntityInContent = 18i32,
-        AfterResolveEntityInContent = 17i32,
-        DocumentContent = 5i32,
         ElementContent = 0i32,
-        EntityReference = 13i32,
-        Eof = 11i32,
-        Error = 10i32,
-        FragmentAttribute = 15i32,
-        GoToEof = 20i32,
-        InIncrementalRead = 14i32,
-        InReadAttributeValue = 22i32,
-        InReadContentAsBinary = 24i32,
-        InReadElementContentAsBinary = 25i32,
-        InReadValueChunk = 23i32,
-        MoveToElementContent = 6i32,
         NoData = 1i32,
         OpenUrl = 2i32,
-        PartialTextValue = 21i32,
-        PopElementContext = 7i32,
-        PopEmptyElementContext = 8i32,
-        ReaderClosed = 12i32,
-        ReportEndEntity = 16i32,
-        ResetAttributesRootLevel = 9i32,
         SwitchToInteractive = 3i32,
         SwitchToInteractiveXmlDecl = 4i32,
+        DocumentContent = 5i32,
+        MoveToElementContent = 6i32,
+        PopElementContext = 7i32,
+        PopEmptyElementContext = 8i32,
+        ResetAttributesRootLevel = 9i32,
+        Error = 10i32,
+        Eof = 11i32,
+        ReaderClosed = 12i32,
+        EntityReference = 13i32,
+        InIncrementalRead = 14i32,
+        FragmentAttribute = 15i32,
+        ReportEndEntity = 16i32,
+        AfterResolveEntityInContent = 17i32,
+        AfterResolveEmptyEntityInContent = 18i32,
         XmlDeclarationFragment = 19i32,
+        GoToEof = 20i32,
+        PartialTextValue = 21i32,
+        InReadAttributeValue = 22i32,
+        InReadValueChunk = 23i32,
+        InReadContentAsBinary = 24i32,
+        InReadElementContentAsBinary = 25i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlTextReaderImpl+ParsingMode")]
@@ -687,8 +687,8 @@ cordl_type! {
     #[il2cpp("System.Xml", "XmlTextReaderImpl/ParsingMode")]
     enum XmlTextReaderImpl_ParsingMode: i32 {
         Full = 0i32,
-        SkipContent = 2i32,
         SkipNode = 1i32,
+        SkipContent = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlTextReaderImpl+ParsingState")]

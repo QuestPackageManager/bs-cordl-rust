@@ -54,18 +54,18 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "GridLayoutGroup/Constraint")]
     enum GridLayoutGroup_Constraint: i32 {
+        Flexible = 0i32,
         FixedColumnCount = 1i32,
         FixedRowCount = 2i32,
-        Flexible = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UI+GridLayoutGroup+Corner")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "GridLayoutGroup/Corner")]
     enum GridLayoutGroup_Corner: i32 {
-        LowerLeft = 2i32,
-        LowerRight = 3i32,
         UpperLeft = 0i32,
         UpperRight = 1i32,
+        LowerLeft = 2i32,
+        LowerRight = 3i32,
     }
 }

@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "FocusType")]
     enum FocusType: i32 {
-        Keyboard = 1i32,
         Native = 0i32,
+        Keyboard = 1i32,
         Passive = 2i32,
     }
 }

@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "TypeNameAssemblyFormatHandling")]
     enum TypeNameAssemblyFormatHandling: i32 {
-        Full = 1i32,
         Simple = 0i32,
+        Full = 1i32,
     }
 }

@@ -5,7 +5,7 @@ cordl_type! {
     enum ParticleSystemCurveMode: i32 {
         Constant = 0i32,
         Curve = 1i32,
-        TwoConstants = 3i32,
         TwoCurves = 2i32,
+        TwoConstants = 3i32,
     }
 }

@@ -26,8 +26,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeVolumeBakingProcessSettings/SettingsVersion")]
     enum ProbeVolumeBakingProcessSettings_SettingsVersion: i32 {
-        Current = 1i32,
         Initial = 0i32,
+        Current = 1i32,
         Max = 2i32,
+        ;
+        ThreadedVirtualOffset = Current,
     }
 }

@@ -21,9 +21,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("BGLib.UnityExtension", "InfoBoxAttribute/Type")]
     enum InfoBoxAttribute_Type: i32 {
-        Error = 3i32,
-        Info = 1i32,
         None = 0i32,
+        Info = 1i32,
         Warning = 2i32,
+        Error = 3i32,
     }
 }

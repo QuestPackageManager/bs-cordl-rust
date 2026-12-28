@@ -24,7 +24,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "MultiplayerConditionalActiveByLayout/Condition")]
     enum MultiplayerConditionalActiveByLayout_Condition: i32 {
-        HideIf = 1i32,
         ShowIf = 0i32,
+        HideIf = 1i32,
     }
 }

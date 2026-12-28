@@ -26,7 +26,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXSpaceableBinder/BinderSpace")]
     enum VFXSpaceableBinder_BinderSpace: i32 {
         Automatic = 0i32,
-        Local = 2i32,
         World = 1i32,
+        Local = 2i32,
     }
 }

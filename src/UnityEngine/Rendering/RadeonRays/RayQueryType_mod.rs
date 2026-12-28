@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RadeonRays", "RayQueryType")]
     enum RayQueryType: i32 {
-        AnyHit = 1i32,
         ClosestHit = 0i32,
+        AnyHit = 1i32,
     }
 }

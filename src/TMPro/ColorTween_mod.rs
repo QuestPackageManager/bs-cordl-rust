@@ -54,7 +54,7 @@ cordl_type! {
     #[il2cpp("TMPro", "ColorTween/ColorTweenMode")]
     enum ColorTween_ColorTweenMode: i32 {
         All = 0i32,
-        Alpha = 2i32,
         RGB = 1i32,
+        Alpha = 2i32,
     }
 }

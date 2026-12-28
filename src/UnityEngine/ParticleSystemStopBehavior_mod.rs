@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "ParticleSystemStopBehavior")]
     enum ParticleSystemStopBehavior: i32 {
-        StopEmitting = 1i32,
         StopEmittingAndClear = 0i32,
+        StopEmitting = 1i32,
     }
 }

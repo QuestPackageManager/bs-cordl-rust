@@ -35,7 +35,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "DirectorControlPlayable/PauseAction")]
     enum DirectorControlPlayable_PauseAction: i32 {
-        PauseDirector = 1i32,
         StopDirector = 0i32,
+        PauseDirector = 1i32,
     }
 }

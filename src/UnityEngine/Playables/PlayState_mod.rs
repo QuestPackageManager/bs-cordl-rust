@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Playables", "PlayState")]
     enum PlayState: i32 {
-        Delayed = 2i32,
         Paused = 0i32,
         Playing = 1i32,
+        Delayed = 2i32,
     }
 }

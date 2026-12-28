@@ -89,8 +89,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "RenderObjects/RenderObjectsSettings/OverrideMaterialMode")]
     enum RenderObjects_RenderObjectsSettings_OverrideMaterialMode: i32 {
-        Material = 1i32,
         None = 0i32,
+        Material = 1i32,
         Shader = 2i32,
     }
 }

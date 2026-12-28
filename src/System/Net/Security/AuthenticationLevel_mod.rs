@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Net.Security", "AuthenticationLevel")]
     enum AuthenticationLevel: i32 {
+        None = 0i32,
         MutualAuthRequested = 1i32,
         MutualAuthRequired = 2i32,
-        None = 0i32,
     }
 }

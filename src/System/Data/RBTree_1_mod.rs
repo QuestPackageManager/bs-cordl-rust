@@ -117,8 +117,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Data", "RBTree`1/NodeColor")]
     enum RBTree_1_NodeColor<K>: i32 {
-        black = 1i32,
         red = 0i32,
+        black = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Data+RBTree_1+NodePath")]

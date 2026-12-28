@@ -154,8 +154,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "PlayerSaveData/GameplayModifiers/SongSpeed")]
     enum PlayerSaveData_GameplayModifiers_SongSpeed: i32 {
-        Faster = 1i32,
         Normal = 0i32,
+        Faster = 1i32,
         Slower = 2i32,
     }
 }
@@ -343,10 +343,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "PlayerSaveData/PlayerSensitivityFlagSaveData")]
     enum PlayerSaveData_PlayerSensitivityFlagSaveData: i32 {
-        Explicit = 3i32,
+        Unknown = 0i32,
         Safe = 1i32,
         Themes = 2i32,
-        Unknown = 0i32,
+        Explicit = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_PlayerSaveData+PlayerSpecificSettings")]
@@ -394,10 +394,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "PlayerSaveData/PlayerSpecificSettings/ArcVisibilityTypeSaveData")]
     enum PlayerSaveData_PlayerSpecificSettings_ArcVisibilityTypeSaveData: i32 {
-        High = 3i32,
-        Low = 1i32,
         None = 0i32,
+        Low = 1i32,
         Standard = 2i32,
+        High = 3i32,
     }
 }
 #[cfg(
@@ -407,8 +407,8 @@ cordl_type! {
     #[il2cpp("", "PlayerSaveData/PlayerSpecificSettings/EnvironmentEffectsFilterPresetSaveData")]
     enum PlayerSaveData_PlayerSpecificSettings_EnvironmentEffectsFilterPresetSaveData: i32 {
         AllEffects = 0i32,
-        NoEffects = 10i32,
         StrobeFilter = 1i32,
+        NoEffects = 10i32,
     }
 }
 #[cfg(
@@ -453,9 +453,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "PlayerSaveData/UserAgeCategorySaveData")]
     enum PlayerSaveData_UserAgeCategorySaveData: i32 {
-        Adult = 3i32,
+        Unknown = 0i32,
         Child = 1i32,
         Teen = 2i32,
-        Unknown = 0i32,
+        Adult = 3i32,
     }
 }

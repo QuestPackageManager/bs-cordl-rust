@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("BeatmapSaveDataVersion3", "TransitionType")]
     enum TransitionType: i32 {
-        Extend = 2i32,
         Instant = 0i32,
         Interpolate = 1i32,
+        Extend = 2i32,
     }
 }

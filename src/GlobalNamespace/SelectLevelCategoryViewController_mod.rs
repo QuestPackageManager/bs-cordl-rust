@@ -34,11 +34,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "SelectLevelCategoryViewController/LevelCategory")]
     enum SelectLevelCategoryViewController_LevelCategory: i32 {
-        All = 4i32,
+        None = 0i32,
+        MusicPacks = 1i32,
         CustomSongs = 2i32,
         Favorites = 3i32,
-        MusicPacks = 1i32,
-        None = 0i32,
+        All = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_SelectLevelCategoryViewController+LevelCategoryInfo")]

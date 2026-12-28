@@ -7,6 +7,9 @@ cordl_type! {
             pub m_RecorderCPU: crate::Unity::Profiling::ProfilerRecorder,
             pub m_RecorderGPU: crate::Unity::Profiling::ProfilerRecorder,
         }
+        consts {
+            s_RecorderDefaultOptions: i32 = 153i32;
+        }
         methods {
             virtual(1) fn Finalize();
             ctor fn New_0();

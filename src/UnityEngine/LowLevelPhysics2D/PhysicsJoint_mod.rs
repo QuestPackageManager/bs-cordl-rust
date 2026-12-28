@@ -31,11 +31,11 @@ cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsJoint/JointType")]
     enum PhysicsJoint_JointType: i32 {
         DistanceJoint = 0i32,
-        FixedJoint = 5i32,
-        HingeJoint = 4i32,
         IgnoreJoint = 1i32,
         RelativeJoint = 2i32,
         SliderJoint = 3i32,
+        HingeJoint = 4i32,
+        FixedJoint = 5i32,
         WheelJoint = 6i32,
     }
 }

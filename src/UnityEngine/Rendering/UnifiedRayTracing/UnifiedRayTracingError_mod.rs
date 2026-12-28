@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UnifiedRayTracing", "UnifiedRayTracingError")]
     enum UnifiedRayTracingError: i32 {
-        GraphicsBufferAllocationFailed = 1i32,
         Unknown = 0i32,
+        GraphicsBufferAllocationFailed = 1i32,
     }
 }

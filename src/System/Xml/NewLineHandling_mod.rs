@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Xml", "NewLineHandling")]
     enum NewLineHandling: i32 {
+        Replace = 0i32,
         Entitize = 1i32,
         None = 2i32,
-        Replace = 0i32,
     }
 }

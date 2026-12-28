@@ -5,10 +5,10 @@ cordl_type! {
     enum PkiStatus: i32 {
         Granted = 0i32,
         GrantedWithMods = 1i32,
-        KeyUpdateWarning = 6i32,
         Rejection = 2i32,
-        RevocationNotification = 5i32,
-        RevocationWarning = 4i32,
         Waiting = 3i32,
+        RevocationWarning = 4i32,
+        RevocationNotification = 5i32,
+        KeyUpdateWarning = 6i32,
     }
 }

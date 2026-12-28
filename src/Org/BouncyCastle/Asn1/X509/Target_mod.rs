@@ -30,7 +30,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Asn1.X509", "Target/Choice")]
     enum Target_Choice: i32 {
-        Group = 1i32,
         Name = 0i32,
+        Group = 1i32,
     }
 }

@@ -409,41 +409,41 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRManager/ColorSpace")]
     enum OVRManager_ColorSpace: i32 {
-        Adobe_RGB = 8i32,
-        P3 = 7i32,
-        Quest = 6i32,
+        Unknown = 0i32,
+        Unmanaged = 1i32,
         Rec_2020 = 2i32,
         Rec_709 = 3i32,
         Rift_CV1 = 4i32,
         Rift_S = 5i32,
-        Unknown = 0i32,
-        Unmanaged = 1i32,
+        Quest = 6i32,
+        P3 = 7i32,
+        Adobe_RGB = 8i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRManager+CompositionMethod")]
 cordl_type! {
     #[il2cpp("", "OVRManager/CompositionMethod")]
     enum OVRManager_CompositionMethod: i32 {
-        Direct = 1i32,
         External = 0i32,
+        Direct = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRManager+ControllerDrivenHandPosesType")]
 cordl_type! {
     #[il2cpp("", "OVRManager/ControllerDrivenHandPosesType")]
     enum OVRManager_ControllerDrivenHandPosesType: i32 {
+        None = 0i32,
         ConformingToController = 1i32,
         Natural = 2i32,
-        None = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRManager+DepthQuality")]
 cordl_type! {
     #[il2cpp("", "OVRManager/DepthQuality")]
     enum OVRManager_DepthQuality: i32 {
-        High = 2i32,
         Low = 0i32,
         Medium = 1i32,
+        High = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRManager+EventListener")]
@@ -460,30 +460,30 @@ cordl_type! {
     #[il2cpp("", "OVRManager/EyeTextureFormat")]
     enum OVRManager_EyeTextureFormat: i32 {
         Default = 0i32,
-        R11G11B10_FP = 3i32,
         R16G16B16A16_FP = 2i32,
+        R11G11B10_FP = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRManager+FixedFoveatedRenderingLevel")]
 cordl_type! {
     #[il2cpp("", "OVRManager/FixedFoveatedRenderingLevel")]
     enum OVRManager_FixedFoveatedRenderingLevel: i32 {
-        High = 3i32,
-        HighTop = 4i32,
+        Off = 0i32,
         Low = 1i32,
         Medium = 2i32,
-        Off = 0i32,
+        High = 3i32,
+        HighTop = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRManager+FoveatedRenderingLevel")]
 cordl_type! {
     #[il2cpp("", "OVRManager/FoveatedRenderingLevel")]
     enum OVRManager_FoveatedRenderingLevel: i32 {
-        High = 3i32,
-        HighTop = 4i32,
+        Off = 0i32,
         Low = 1i32,
         Medium = 2i32,
-        Off = 0i32,
+        High = 3i32,
+        HighTop = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRManager+InstantiateMrcCameraDelegate")]
@@ -511,9 +511,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRManager/MrcCameraType")]
     enum OVRManager_MrcCameraType: i32 {
-        Background = 2i32,
-        Foreground = 1i32,
         Normal = 0i32,
+        Foreground = 1i32,
+        Background = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRManager+Observable_1")]
@@ -558,20 +558,20 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRManager/PassthroughInitializationState")]
     enum OVRManager_PassthroughInitializationState: i32 {
-        Failed = 3i32,
-        Initialized = 2i32,
-        Pending = 1i32,
         Unspecified = 0i32,
+        Pending = 1i32,
+        Initialized = 2i32,
+        Failed = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRManager+ProcessorPerformanceLevel")]
 cordl_type! {
     #[il2cpp("", "OVRManager/ProcessorPerformanceLevel")]
     enum OVRManager_ProcessorPerformanceLevel: i32 {
-        Boost = 3i32,
         PowerSavings = 0i32,
-        SustainedHigh = 2i32,
         SustainedLow = 1i32,
+        SustainedHigh = 2i32,
+        Boost = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRManager+SystemHeadsetTheme")]
@@ -586,25 +586,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRManager/SystemHeadsetType")]
     enum OVRManager_SystemHeadsetType: i32 {
-        Meta_Link_Quest_3 = 4104i32,
-        Meta_Link_Quest_3S = 4105i32,
-        Meta_Link_Quest_Pro = 4103i32,
-        Meta_Quest_3 = 11i32,
-        Meta_Quest_3S = 12i32,
-        Meta_Quest_Pro = 10i32,
         None = 0i32,
-        Oculus_Link_Quest = 4101i32,
-        Oculus_Link_Quest_2 = 4102i32,
         Oculus_Quest = 8i32,
         Oculus_Quest_2 = 9i32,
-        PC_Placeholder_4106 = 4106i32,
-        PC_Placeholder_4107 = 4107i32,
-        PC_Placeholder_4108 = 4108i32,
-        PC_Placeholder_4109 = 4109i32,
-        PC_Placeholder_4110 = 4110i32,
-        PC_Placeholder_4111 = 4111i32,
-        PC_Placeholder_4112 = 4112i32,
-        PC_Placeholder_4113 = 4113i32,
+        Meta_Quest_Pro = 10i32,
+        Meta_Quest_3 = 11i32,
+        Meta_Quest_3S = 12i32,
         Placeholder_13 = 13i32,
         Placeholder_14 = 14i32,
         Placeholder_15 = 15i32,
@@ -613,22 +600,35 @@ cordl_type! {
         Placeholder_18 = 18i32,
         Placeholder_19 = 19i32,
         Placeholder_20 = 20i32,
-        Rift_CB = 4099i32,
-        Rift_CV1 = 4098i32,
         Rift_DK1 = 4096i32,
         Rift_DK2 = 4097i32,
+        Rift_CV1 = 4098i32,
+        Rift_CB = 4099i32,
         Rift_S = 4100i32,
+        Oculus_Link_Quest = 4101i32,
+        Oculus_Link_Quest_2 = 4102i32,
+        Meta_Link_Quest_Pro = 4103i32,
+        Meta_Link_Quest_3 = 4104i32,
+        Meta_Link_Quest_3S = 4105i32,
+        PC_Placeholder_4106 = 4106i32,
+        PC_Placeholder_4107 = 4107i32,
+        PC_Placeholder_4108 = 4108i32,
+        PC_Placeholder_4109 = 4109i32,
+        PC_Placeholder_4110 = 4110i32,
+        PC_Placeholder_4111 = 4111i32,
+        PC_Placeholder_4112 = 4112i32,
+        PC_Placeholder_4113 = 4113i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRManager+TiledMultiResLevel")]
 cordl_type! {
     #[il2cpp("", "OVRManager/TiledMultiResLevel")]
     enum OVRManager_TiledMultiResLevel: i32 {
-        LMSHigh = 3i32,
-        LMSHighTop = 4i32,
+        Off = 0i32,
         LMSLow = 1i32,
         LMSMedium = 2i32,
-        Off = 0i32,
+        LMSHigh = 3i32,
+        LMSHighTop = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRManager+TrackingOrigin")]
@@ -653,18 +653,18 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRManager/XRDevice")]
     enum OVRManager_XRDevice: i32 {
+        Unknown = 0i32,
         Oculus = 1i32,
         OpenVR = 2i32,
-        Unknown = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRManager+XrApi")]
 cordl_type! {
     #[il2cpp("", "OVRManager/XrApi")]
     enum OVRManager_XrApi: i32 {
-        CAPI = 1i32,
-        OpenXR = 3i32,
         Unknown = 0i32,
+        CAPI = 1i32,
         VRAPI = 2i32,
+        OpenXR = 3i32,
     }
 }

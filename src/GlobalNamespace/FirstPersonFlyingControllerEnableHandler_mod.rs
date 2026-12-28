@@ -7,6 +7,9 @@ cordl_type! {
             pub _flyingController: __il::Gc<crate::GlobalNamespace::FirstPersonFlyingController>,
             pub _commandLineParserResult: crate::BGLib::DotnetExtension::CommandLine::CommandLineParserResult,
         }
+        consts {
+            kKeyToToggleFPFC: crate::UnityEngine::KeyCode = <crate::UnityEngine::KeyCode>::F11;
+        }
         methods {
             inst fn InstallDependencies(commandLineParserResult: crate::BGLib::DotnetExtension::CommandLine::CommandLineParserResult);
             ctor fn New();

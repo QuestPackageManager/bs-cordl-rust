@@ -9,7 +9,7 @@ cordl_type! {
             pub _culture: __il::Gc<crate::System::Globalization::CultureInfo>,
         }
         consts {
-            DefaultDateTimeFormat: &'static str = "yyyy\\'-\\'MM\\'-\\'dd\\'T\\'HH\\':\\'mm\\':\\'ss.FFFFFFFK";
+            DefaultDateTimeFormat: &'static str = "yyyy'-'MM'-'dd'T'HH':'mm':'ss.FFFFFFFK";
         }
         methods {
             ctor fn New();

@@ -18,11 +18,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "RankModel/Rank")]
     enum RankModel_Rank: i32 {
-        A = 4i32,
-        B = 3i32,
-        C = 2i32,
-        D = 1i32,
         E = 0i32,
+        D = 1i32,
+        C = 2i32,
+        B = 3i32,
+        A = 4i32,
         S = 5i32,
         SS = 6i32,
         SSS = 7i32,

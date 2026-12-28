@@ -8,6 +8,7 @@ cordl_type! {
         }
         consts {
             AttributeFlagSuffix: &'static str = "_UxmlAttributeFlags";
+            k_DefaultFlags: crate::UnityEngine::UIElements::UxmlSerializedData_UxmlAttributeFlags = <crate::UnityEngine::UIElements::UxmlSerializedData_UxmlAttributeFlags>::OverriddenInUxml;
         }
         types {
             #[cfg(feature = "UnityEngine+UIElements+UxmlSerializedData+UxmlAttributeFlags")]
@@ -25,8 +26,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "UxmlSerializedData/UxmlAttributeFlags")]
     enum UxmlSerializedData_UxmlAttributeFlags: u8 {
-        DefaultValue = 2u8,
         Ignore = 0u8,
         OverriddenInUxml = 1u8,
+        DefaultValue = 2u8,
     }
 }

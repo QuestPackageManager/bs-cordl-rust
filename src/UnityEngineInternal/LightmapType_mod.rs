@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngineInternal", "LightmapType")]
     enum LightmapType: i32 {
+        StaticLightmap = 0i32,
         DynamicLightmap = 1i32,
         NoLightmap = -1i32,
-        StaticLightmap = 0i32,
     }
 }

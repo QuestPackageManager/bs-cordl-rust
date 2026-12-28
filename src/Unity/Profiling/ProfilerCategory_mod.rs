@@ -6,6 +6,9 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<2, u16>,
         }
+        accessors {
+            safe fn m_CategoryId, set_m_CategoryId: u16 = 0x0;
+        }
         methods {
             virtual(3) fn ToString() -> __il::Gc<__il::Il2CppString>;
             inst fn _ctor(category: u16) = ".ctor";

@@ -54,7 +54,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("HMUI", "SelectableCell/TransitionType")]
     enum SelectableCell_TransitionType: i32 {
-        Animated = 1i32,
         Instant = 0i32,
+        Animated = 1i32,
     }
 }

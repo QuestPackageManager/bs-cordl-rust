@@ -36,9 +36,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "RenderingLayerUtils/MaskSize")]
     enum RenderingLayerUtils_MaskSize: i32 {
+        Bits8 = 0i32,
         Bits16 = 1i32,
         Bits24 = 2i32,
         Bits32 = 3i32,
-        Bits8 = 0i32,
     }
 }

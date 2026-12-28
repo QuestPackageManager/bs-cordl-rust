@@ -95,9 +95,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.VFX", "VisualEffectControlTrackController/Event/ClipType")]
     enum VisualEffectControlTrackController_Event_ClipType: i32 {
+        None = 0i32,
         Enter = 1i32,
         Exit = 2i32,
-        None = 0i32,
     }
 }
 #[cfg(

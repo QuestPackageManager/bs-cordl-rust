@@ -71,8 +71,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Threading", "ExecutionContext/CaptureOptions")]
     enum ExecutionContext_CaptureOptions: i32 {
-        IgnoreSyncCtx = 1i32,
         None = 0i32,
+        IgnoreSyncCtx = 1i32,
         OptimizeDefaultCase = 2i32,
     }
 }
@@ -80,10 +80,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Threading", "ExecutionContext/Flags")]
     enum ExecutionContext_Flags: i32 {
-        IsFlowSuppressed = 2i32,
-        IsNewCapture = 1i32,
-        IsPreAllocatedDefault = 4i32,
         None = 0i32,
+        IsNewCapture = 1i32,
+        IsFlowSuppressed = 2i32,
+        IsPreAllocatedDefault = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Threading+ExecutionContext+Reader")]

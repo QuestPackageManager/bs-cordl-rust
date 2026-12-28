@@ -22,11 +22,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Bindings", "BlittableArrayWrapper/UpdateFlags")]
     enum BlittableArrayWrapper_UpdateFlags: i32 {
-        DataIsEmpty = 4i32,
-        DataIsNativeOwnedMemory = 3i32,
-        DataIsNativePointer = 2i32,
-        DataIsNull = 5i32,
         NoUpdateNeeded = 0i32,
         SizeChanged = 1i32,
+        DataIsNativePointer = 2i32,
+        DataIsNativeOwnedMemory = 3i32,
+        DataIsEmpty = 4i32,
+        DataIsNull = 5i32,
     }
 }

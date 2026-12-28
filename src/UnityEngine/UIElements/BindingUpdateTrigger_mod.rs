@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BindingUpdateTrigger")]
     enum BindingUpdateTrigger: i32 {
-        EveryUpdate = 2i32,
-        OnSourceChanged = 1i32,
         WhenDirty = 0i32,
+        OnSourceChanged = 1i32,
+        EveryUpdate = 2i32,
     }
 }

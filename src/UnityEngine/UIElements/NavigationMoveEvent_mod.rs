@@ -31,12 +31,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "NavigationMoveEvent/Direction")]
     enum NavigationMoveEvent_Direction: i32 {
-        Down = 4i32,
-        Left = 1i32,
-        Next = 5i32,
         None = 0i32,
-        Previous = 6i32,
-        Right = 3i32,
+        Left = 1i32,
         Up = 2i32,
+        Right = 3i32,
+        Down = 4i32,
+        Next = 5i32,
+        Previous = 6i32,
     }
 }

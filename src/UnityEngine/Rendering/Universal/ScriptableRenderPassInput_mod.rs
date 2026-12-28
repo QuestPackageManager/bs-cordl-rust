@@ -3,10 +3,10 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ScriptableRenderPassInput")]
     enum ScriptableRenderPassInput: i32 {
-        Color = 4i32,
-        Depth = 1i32,
-        Motion = 8i32,
         None = 0i32,
+        Depth = 1i32,
         Normal = 2i32,
+        Color = 4i32,
+        Motion = 8i32,
     }
 }

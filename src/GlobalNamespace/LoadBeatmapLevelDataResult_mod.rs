@@ -24,8 +24,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "LoadBeatmapLevelDataResult/ErrorType")]
     enum LoadBeatmapLevelDataResult_ErrorType: i32 {
-        BeatmapLevelDataNotFound = 2i32,
         BeatmapLevelNotFoundInRepository = 0i32,
         BeatmapLevelNotOwned = 1i32,
+        BeatmapLevelDataNotFound = 2i32,
     }
 }

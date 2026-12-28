@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Data.SqlTypes", "SqlBytesCharsState")]
     enum SqlBytesCharsState: i32 {
-        Buffer = 1i32,
         Null = 0i32,
+        Buffer = 1i32,
         Stream = 3i32,
     }
 }

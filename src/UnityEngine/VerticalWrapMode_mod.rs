@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "VerticalWrapMode")]
     enum VerticalWrapMode: i32 {
-        Overflow = 1i32,
         Truncate = 0i32,
+        Overflow = 1i32,
     }
 }

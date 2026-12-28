@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.UIR", "EntryFlags")]
     enum EntryFlags: u16 {
+        UsesTextCoreSettings = 1u16,
         IsPremultiplied = 2u16,
         SkipDynamicAtlas = 4u16,
-        UsesTextCoreSettings = 1u16,
     }
 }

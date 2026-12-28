@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("System.Threading.Tasks", "CausalitySynchronousWork")]
     enum CausalitySynchronousWork: i32 {
         CompletionNotification = 0i32,
-        Execution = 2i32,
         ProgressNotification = 1i32,
+        Execution = 2i32,
     }
 }

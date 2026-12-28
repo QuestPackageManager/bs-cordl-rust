@@ -99,26 +99,26 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "EventBase/EventPropagation")]
     enum EventBase_EventPropagation: i32 {
+        None = 0i32,
         Bubbles = 1i32,
+        TricklesDown = 2i32,
         BubblesOrTricklesDown = 3i32,
         IgnoreDisabledElements = 4i32,
-        None = 0i32,
-        TricklesDown = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+EventBase+LifeCycleStatus")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "EventBase/LifeCycleStatus")]
     enum EventBase_LifeCycleStatus: i32 {
-        Dispatched = 64i32,
-        Dispatching = 4i32,
-        IMGUIEventIsValid = 16i32,
-        ImmediatePropagationStopped = 2i32,
         None = 0i32,
+        PropagationStopped = 1i32,
+        ImmediatePropagationStopped = 2i32,
+        Dispatching = 4i32,
         Pooled = 8i32,
+        IMGUIEventIsValid = 16i32,
+        PropagateToIMGUI = 32i32,
+        Dispatched = 64i32,
         Processed = 128i32,
         ProcessedByFocusController = 256i32,
-        PropagateToIMGUI = 32i32,
-        PropagationStopped = 1i32,
     }
 }

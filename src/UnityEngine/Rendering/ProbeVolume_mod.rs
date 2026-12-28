@@ -37,17 +37,17 @@ cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeVolume/Mode")]
     enum ProbeVolume_Mode: i32 {
         Global = 0i32,
-        Local = 2i32,
         Scene = 1i32,
+        Local = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+ProbeVolume+Version")]
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeVolume/Version")]
     enum ProbeVolume_Version: i32 {
-        Count = 3i32,
         Initial = 0i32,
-        InvertOverrideLevels = 2i32,
         LocalMode = 1i32,
+        InvertOverrideLevels = 2i32,
+        Count = 3i32,
     }
 }

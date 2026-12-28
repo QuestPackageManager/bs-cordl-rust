@@ -191,10 +191,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputActionMap/Flags")]
     enum InputActionMap_Flags: i32 {
-        BindingResolutionNeedsFullReResolve = 2i32,
-        BindingsForEachActionInitialized = 8i32,
-        ControlsForEachActionInitialized = 4i32,
         NeedToResolveBindings = 1i32,
+        BindingResolutionNeedsFullReResolve = 2i32,
+        ControlsForEachActionInitialized = 4i32,
+        BindingsForEachActionInitialized = 8i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputActionMap+ReadActionJson")]

@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "SelectionType")]
     enum SelectionType: i32 {
-        Multiple = 2i32,
         None = 0i32,
         Single = 1i32,
+        Multiple = 2i32,
     }
 }

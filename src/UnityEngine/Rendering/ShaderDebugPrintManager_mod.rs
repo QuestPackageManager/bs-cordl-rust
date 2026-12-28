@@ -44,19 +44,19 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ShaderDebugPrintManager/DebugValueType")]
     enum ShaderDebugPrintManager_DebugValueType: i32 {
-        TypeBool = 13i32,
-        TypeFloat = 3i32,
-        TypeFloat2 = 6i32,
-        TypeFloat3 = 9i32,
-        TypeFloat4 = 12i32,
-        TypeInt = 2i32,
-        TypeInt2 = 5i32,
-        TypeInt3 = 8i32,
-        TypeInt4 = 11i32,
         TypeUint = 1i32,
+        TypeInt = 2i32,
+        TypeFloat = 3i32,
         TypeUint2 = 4i32,
+        TypeInt2 = 5i32,
+        TypeFloat2 = 6i32,
         TypeUint3 = 7i32,
+        TypeInt3 = 8i32,
+        TypeFloat3 = 9i32,
         TypeUint4 = 10i32,
+        TypeInt4 = 11i32,
+        TypeFloat4 = 12i32,
+        TypeBool = 13i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+ShaderDebugPrintManager+Profiling")]

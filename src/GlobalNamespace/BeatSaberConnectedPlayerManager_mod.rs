@@ -39,7 +39,7 @@ cordl_type! {
     #[il2cpp("", "BeatSaberConnectedPlayerManager/BeatSaberMessageType")]
     enum BeatSaberConnectedPlayerManager_BeatSaberMessageType: u8 {
         PlayerAvatarUpdate = 0u8,
-        PlayerColorSchemeUpdate = 2u8,
         PlayerControllerDataUpdate = 1u8,
+        PlayerColorSchemeUpdate = 2u8,
     }
 }

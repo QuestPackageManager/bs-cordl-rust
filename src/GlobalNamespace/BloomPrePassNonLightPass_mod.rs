@@ -30,8 +30,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "BloomPrePassNonLightPass/ExecutionTimeType")]
     enum BloomPrePassNonLightPass_ExecutionTimeType: i32 {
-        AfterBlur = 2i32,
-        BeforeBlur = 1i32,
         None = 0i32,
+        BeforeBlur = 1i32,
+        AfterBlur = 2i32,
     }
 }

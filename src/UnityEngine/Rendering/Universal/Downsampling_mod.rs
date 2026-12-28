@@ -5,7 +5,7 @@ cordl_type! {
     enum Downsampling: i32 {
         None = 0i32,
         _2xBilinear = 1i32,
-        _4xBilinear = 3i32,
         _4xBox = 2i32,
+        _4xBilinear = 3i32,
     }
 }

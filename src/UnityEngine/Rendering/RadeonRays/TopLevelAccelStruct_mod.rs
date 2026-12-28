@@ -12,6 +12,10 @@ cordl_type! {
             pub instanceInfos: __il::Gc<crate::UnityEngine::GraphicsBuffer>,
             pub instanceCount: u32,
         }
+        consts {
+            instanceInfoTarget: crate::UnityEngine::GraphicsBuffer_Target = <crate::UnityEngine::GraphicsBuffer_Target>::Structured;
+            topLevelBvhTarget: crate::UnityEngine::GraphicsBuffer_Target = <crate::UnityEngine::GraphicsBuffer_Target>::Structured;
+        }
         methods {
             inst fn Dispose();
         }

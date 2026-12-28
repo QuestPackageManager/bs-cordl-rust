@@ -80,10 +80,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine", "RectTransform/Edge")]
     enum RectTransform_Edge: i32 {
-        Bottom = 3i32,
         Left = 0i32,
         Right = 1i32,
         Top = 2i32,
+        Bottom = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+RectTransform+ReapplyDrivenProperties")]

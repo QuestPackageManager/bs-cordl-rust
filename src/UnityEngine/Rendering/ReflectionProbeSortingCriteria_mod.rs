@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ReflectionProbeSortingCriteria")]
     enum ReflectionProbeSortingCriteria: i32 {
-        Importance = 1i32,
-        ImportanceThenSize = 3i32,
         None = 0i32,
+        Importance = 1i32,
         Size = 2i32,
+        ImportanceThenSize = 3i32,
     }
 }

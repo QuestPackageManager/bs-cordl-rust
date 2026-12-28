@@ -3,10 +3,10 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("OVR.OpenVR", "EVRNotificationStyle")]
     enum EVRNotificationStyle: i32 {
+        None = 0i32,
         Application = 100i32,
-        Contact_Active = 202i32,
         Contact_Disabled = 200i32,
         Contact_Enabled = 201i32,
-        None = 0i32,
+        Contact_Active = 202i32,
     }
 }

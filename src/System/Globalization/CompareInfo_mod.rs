@@ -13,6 +13,12 @@ cordl_type! {
             pub culture: i32,
             pub collator: __il::Gc<crate::System::Globalization::ISimpleCollator>,
         }
+        consts {
+            ValidCompareMaskOffFlags: i32 = -536870944i32;
+            ValidHashCodeOfStringMaskOffFlags: i32 = -32i32;
+            ValidIndexMaskOffFlags: i32 = -32i32;
+            ValidSortkeyCtorMaskOffFlags: i32 = -536870944i32;
+        }
         methods {
             inst fn CompareOptionIgnoreCase(string1: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, string2: crate::System::ReadOnlySpan_1<__il::Il2CppChar>) -> i32;
             inst fn CompareOptionNone(string1: crate::System::ReadOnlySpan_1<__il::Il2CppChar>, string2: crate::System::ReadOnlySpan_1<__il::Il2CppChar>) -> i32;

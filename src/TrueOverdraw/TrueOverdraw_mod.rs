@@ -43,9 +43,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("TrueOverdraw", "TrueOverdraw/OverdrawType")]
     enum TrueOverdraw_OverdrawType: i32 {
-        Everything = 3i32,
         None = 0i32,
-        Opaque = 2i32,
         Transparent = 1i32,
+        Opaque = 2i32,
+        Everything = 3i32,
     }
 }

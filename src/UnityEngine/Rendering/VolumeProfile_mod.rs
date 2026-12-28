@@ -40,9 +40,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "VolumeProfile/DirtyState")]
     enum VolumeProfile_DirtyState: i32 {
+        None = 0i32,
         DirtyByComponentChange = 1i32,
         DirtyByProfileReset = 2i32,
-        None = 0i32,
         Other = 4i32,
     }
 }

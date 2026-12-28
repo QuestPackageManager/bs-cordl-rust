@@ -20,10 +20,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Diagnostics", "DebuggableAttribute/DebuggingModes")]
     enum DebuggableAttribute_DebuggingModes: i32 {
-        Default = 1i32,
-        DisableOptimizations = 256i32,
-        EnableEditAndContinue = 4i32,
-        IgnoreSymbolStoreSequencePoints = 2i32,
         None = 0i32,
+        Default = 1i32,
+        IgnoreSymbolStoreSequencePoints = 2i32,
+        EnableEditAndContinue = 4i32,
+        DisableOptimizations = 256i32,
     }
 }

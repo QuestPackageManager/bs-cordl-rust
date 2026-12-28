@@ -26,8 +26,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Unity.Collections", "GenerateTestsForBurstCompatibilityAttribute/BurstCompatibleCompileTarget")]
     enum GenerateTestsForBurstCompatibilityAttribute_BurstCompatibleCompileTarget: i32 {
-        Editor = 1i32,
         Player = 0i32,
+        Editor = 1i32,
         PlayerAndEditor = 2i32,
     }
 }

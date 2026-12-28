@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Experimental.GlobalIllumination", "LightMode")]
     enum LightMode: u8 {
-        Baked = 2u8,
-        Mixed = 1u8,
         Realtime = 0u8,
+        Mixed = 1u8,
+        Baked = 2u8,
         Unknown = 3u8,
     }
 }

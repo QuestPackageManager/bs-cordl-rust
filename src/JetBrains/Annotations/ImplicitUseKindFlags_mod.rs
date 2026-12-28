@@ -5,8 +5,8 @@ cordl_type! {
     enum ImplicitUseKindFlags: i32 {
         Access = 1i32,
         Assign = 2i32,
+        InstantiatedWithFixedConstructorSignature = 4i32,
         Default = 7i32,
         InstantiatedNoFixedConstructorSignature = 8i32,
-        InstantiatedWithFixedConstructorSignature = 4i32,
     }
 }

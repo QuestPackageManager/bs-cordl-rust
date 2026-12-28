@@ -25,7 +25,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "RenderingDebuggerRuntimeResources/Version")]
     enum RenderingDebuggerRuntimeResources_Version: i32 {
-        Count = 1i32,
         Initial = 0i32,
+        Count = 1i32,
+        ;
+        Last = Initial,
     }
 }

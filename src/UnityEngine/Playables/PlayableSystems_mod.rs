@@ -86,12 +86,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Playables", "PlayableSystems/PlayableSystemStage")]
     enum PlayableSystems_PlayableSystemStage: u16 {
-        AnimationBegin = 3u16,
-        AnimationEnd = 4u16,
         FixedUpdate = 0u16,
         FixedUpdatePostPhysics = 1u16,
+        Update = 2u16,
+        AnimationBegin = 3u16,
+        AnimationEnd = 4u16,
         LateUpdate = 5u16,
         Render = 6u16,
-        Update = 2u16,
     }
 }

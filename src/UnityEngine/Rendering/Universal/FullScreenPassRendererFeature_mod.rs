@@ -105,9 +105,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "FullScreenPassRendererFeature/InjectionPoint")]
     enum FullScreenPassRendererFeature_InjectionPoint: i32 {
-        AfterRenderingPostProcessing = 600i32,
-        BeforeRenderingPostProcessing = 550i32,
         BeforeRenderingTransparents = 450i32,
+        BeforeRenderingPostProcessing = 550i32,
+        AfterRenderingPostProcessing = 600i32,
     }
 }
 #[cfg(
@@ -116,9 +116,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "FullScreenPassRendererFeature/Version")]
     enum FullScreenPassRendererFeature_Version: i32 {
+        Initial = 0i32,
         AddFetchColorBufferCheckbox = 1i32,
         Count = 2i32,
-        Initial = 0i32,
         Uninitialised = -1i32,
+        ;
+        Latest = AddFetchColorBufferCheckbox,
     }
 }

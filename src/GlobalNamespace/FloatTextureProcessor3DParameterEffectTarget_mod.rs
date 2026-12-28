@@ -43,12 +43,12 @@ cordl_type! {
     #[il2cpp("", "FloatTextureProcessor3DParameterEffectTarget/TextureProcessor3DParameter")]
     enum FloatTextureProcessor3DParameterEffectTarget_TextureProcessor3DParameter: i32 {
         ComputeKernel = 0i32,
-        OutputOffset = 7i32,
+        TextureIndex = 1i32,
+        Speed = 2i32,
+        SpatialScale = 3i32,
+        Phase = 4i32,
         Param1 = 5i32,
         Param2 = 6i32,
-        Phase = 4i32,
-        SpatialScale = 3i32,
-        Speed = 2i32,
-        TextureIndex = 1i32,
+        OutputOffset = 7i32,
     }
 }

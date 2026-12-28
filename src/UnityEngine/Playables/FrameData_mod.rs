@@ -45,11 +45,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Playables", "FrameData/Flags")]
     enum FrameData_Flags: i32 {
+        Evaluate = 1i32,
+        SeekOccured = 2i32,
+        Loop = 4i32,
+        Hold = 8i32,
         EffectivePlayStateDelayed = 16i32,
         EffectivePlayStatePlaying = 32i32,
-        Evaluate = 1i32,
-        Hold = 8i32,
-        Loop = 4i32,
-        SeekOccured = 2i32,
     }
 }

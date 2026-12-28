@@ -6,5 +6,9 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<32, u64>,
         }
+        accessors {
+            safe fn offset0000, set_offset0000: crate::Unity::Collections::FixedBytes16Align8 = 0x0;
+            safe fn offset0016, set_offset0016: crate::Unity::Collections::FixedBytes16Align8 = 0x10;
+        }
     }
 }

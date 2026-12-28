@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "MemberSerialization")]
     enum MemberSerialization: i32 {
-        Fields = 2i32,
-        OptIn = 1i32,
         OptOut = 0i32,
+        OptIn = 1i32,
+        Fields = 2i32,
     }
 }

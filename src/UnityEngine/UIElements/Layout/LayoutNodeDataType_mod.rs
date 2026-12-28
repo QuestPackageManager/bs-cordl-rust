@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.Layout", "LayoutNodeDataType")]
     enum LayoutNodeDataType: i32 {
-        Cache = 3i32,
-        Computed = 2i32,
         Node = 0i32,
         Style = 1i32,
+        Computed = 2i32,
+        Cache = 3i32,
     }
 }

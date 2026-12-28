@@ -129,10 +129,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "XmlTextWriter/NamespaceState")]
     enum XmlTextWriter_NamespaceState: i32 {
-        DeclaredAndWrittenOut = 3i32,
-        DeclaredButNotWrittenOut = 2i32,
-        NotDeclaredButInScope = 1i32,
         Uninitialized = 0i32,
+        NotDeclaredButInScope = 1i32,
+        DeclaredButNotWrittenOut = 2i32,
+        DeclaredAndWrittenOut = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlTextWriter+SpecialAttr")]
@@ -140,25 +140,25 @@ cordl_type! {
     #[il2cpp("System.Xml", "XmlTextWriter/SpecialAttr")]
     enum XmlTextWriter_SpecialAttr: i32 {
         None = 0i32,
+        XmlSpace = 1i32,
         XmlLang = 2i32,
         XmlNs = 3i32,
-        XmlSpace = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlTextWriter+State")]
 cordl_type! {
     #[il2cpp("System.Xml", "XmlTextWriter/State")]
     enum XmlTextWriter_State: i32 {
-        AttrOnly = 6i32,
-        Attribute = 4i32,
-        Closed = 9i32,
-        Content = 5i32,
+        Start = 0i32,
+        Prolog = 1i32,
+        PostDTD = 2i32,
         Element = 3i32,
+        Attribute = 4i32,
+        Content = 5i32,
+        AttrOnly = 6i32,
         Epilog = 7i32,
         Error = 8i32,
-        PostDTD = 2i32,
-        Prolog = 1i32,
-        Start = 0i32,
+        Closed = 9i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlTextWriter+TagInfo")]
@@ -185,19 +185,19 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "XmlTextWriter/Token")]
     enum XmlTextWriter_Token: i32 {
-        Base64 = 10i32,
-        CData = 3i32,
-        Comment = 2i32,
-        Content = 9i32,
+        PI = 0i32,
         Doctype = 1i32,
-        Empty = 13i32,
-        EndAttribute = 8i32,
+        Comment = 2i32,
+        CData = 3i32,
+        StartElement = 4i32,
         EndElement = 5i32,
         LongEndElement = 6i32,
-        PI = 0i32,
-        RawData = 11i32,
         StartAttribute = 7i32,
-        StartElement = 4i32,
+        EndAttribute = 8i32,
+        Content = 9i32,
+        Base64 = 10i32,
+        RawData = 11i32,
         Whitespace = 12i32,
+        Empty = 13i32,
     }
 }

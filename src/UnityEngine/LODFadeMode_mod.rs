@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "LODFadeMode")]
     enum LODFadeMode: i32 {
-        CrossFade = 1i32,
         None = 0i32,
+        CrossFade = 1i32,
         SpeedTree = 2i32,
     }
 }

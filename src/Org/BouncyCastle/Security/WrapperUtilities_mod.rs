@@ -43,13 +43,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Security", "WrapperUtilities/WrapAlgorithm")]
     enum WrapperUtilities_WrapAlgorithm: i32 {
-        AESRFC3211WRAP = 6i32,
         AESWRAP = 0i32,
-        CAMELLIARFC3211WRAP = 7i32,
         CAMELLIAWRAP = 1i32,
-        DESEDERFC3211WRAP = 5i32,
         DESEDEWRAP = 2i32,
         RC2WRAP = 3i32,
         SEEDWRAP = 4i32,
+        DESEDERFC3211WRAP = 5i32,
+        AESRFC3211WRAP = 6i32,
+        CAMELLIARFC3211WRAP = 7i32,
     }
 }

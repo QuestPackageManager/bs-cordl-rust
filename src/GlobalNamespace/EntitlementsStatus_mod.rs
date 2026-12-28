@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "EntitlementsStatus")]
     enum EntitlementsStatus: i32 {
-        NotDownloaded = 2i32,
-        NotOwned = 1i32,
-        _cordl_Ok = 3i32,
         Unknown = 0i32,
+        NotOwned = 1i32,
+        NotDownloaded = 2i32,
+        _cordl_Ok = 3i32 => "Ok",
     }
 }

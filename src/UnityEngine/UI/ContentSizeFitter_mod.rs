@@ -39,8 +39,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "ContentSizeFitter/FitMode")]
     enum ContentSizeFitter_FitMode: i32 {
+        Unconstrained = 0i32,
         MinSize = 1i32,
         PreferredSize = 2i32,
-        Unconstrained = 0i32,
     }
 }

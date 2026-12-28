@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "MotionBlurMode")]
     enum MotionBlurMode: i32 {
-        CameraAndObjects = 1i32,
         CameraOnly = 0i32,
+        CameraAndObjects = 1i32,
     }
 }

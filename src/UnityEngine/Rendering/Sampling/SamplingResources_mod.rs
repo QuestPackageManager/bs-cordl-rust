@@ -28,8 +28,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Sampling", "SamplingResources/ResourceType")]
     enum SamplingResources_ResourceType: i32 {
-        All = 3i32,
         BlueNoiseTextures = 1i32,
         SobolMatrices = 2i32,
+        All = 3i32,
     }
 }

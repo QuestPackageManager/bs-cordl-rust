@@ -6,5 +6,9 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
+        accessors {
+            unsafe fn ifu_broadaddr, set_ifu_broadaddr: crate::System::IntPtr = 0x0;
+            unsafe fn ifu_dstaddr, set_ifu_dstaddr: crate::System::IntPtr = 0x0;
+        }
     }
 }

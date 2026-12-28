@@ -42,21 +42,21 @@ cordl_type! {
     #[il2cpp("", "MultiplayerLevelCompletionResults/MultiplayerPlayerLevelEndReason")]
     enum MultiplayerLevelCompletionResults_MultiplayerPlayerLevelEndReason: i32 {
         Cleared = 0i32,
-        ConnectedAfterLevelEnded = 7i32,
         Failed = 1i32,
         GivenUp = 2i32,
-        HostEndedLevel = 4i32,
         Quit = 3i32,
-        StartupFailed = 6i32,
+        HostEndedLevel = 4i32,
         WasInactive = 5i32,
+        StartupFailed = 6i32,
+        ConnectedAfterLevelEnded = 7i32,
     }
 }
 #[cfg(feature = "cordl_class_MultiplayerLevelCompletionResults+MultiplayerPlayerLevelEndState")]
 cordl_type! {
     #[il2cpp("", "MultiplayerLevelCompletionResults/MultiplayerPlayerLevelEndState")]
     enum MultiplayerLevelCompletionResults_MultiplayerPlayerLevelEndState: i32 {
+        SongFinished = 0i32,
         NotFinished = 1i32,
         NotStarted = 2i32,
-        SongFinished = 0i32,
     }
 }

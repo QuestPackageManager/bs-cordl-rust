@@ -82,21 +82,21 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "DebugDisplaySettingsMaterial/AlbedoDebugValidationPreset")]
     enum DebugDisplaySettingsMaterial_AlbedoDebugValidationPreset: i32 {
-        BlackAcrylicPaint = 1i32,
-        BlueSky = 12i32,
-        Custom = 14i32,
-        DarkSoil = 2i32,
         DefaultLuminance = 0i32,
+        BlackAcrylicPaint = 1i32,
+        DarkSoil = 2i32,
+        WornAsphalt = 3i32,
         DryClaySoil = 4i32,
-        DrySand = 8i32,
-        Foliage = 13i32,
-        FreshSnow = 11i32,
         GreenGrass = 5i32,
-        NewConcrete = 9i32,
         OldConcrete = 6i32,
         RedClayTile = 7i32,
+        DrySand = 8i32,
+        NewConcrete = 9i32,
         WhiteAcrylicPaint = 10i32,
-        WornAsphalt = 3i32,
+        FreshSnow = 11i32,
+        BlueSky = 12i32,
+        Foliage = 13i32,
+        Custom = 14i32,
     }
 }
 #[cfg(

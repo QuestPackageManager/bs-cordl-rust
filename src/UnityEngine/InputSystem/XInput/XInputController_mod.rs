@@ -50,27 +50,27 @@ cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.XInput", "XInputController/DeviceFlags")]
     enum XInputController_DeviceFlags: i32 {
         ForceFeedbackSupported = 1i32,
-        NoNavigation = 16i32,
-        PluginModulesSupported = 8i32,
-        VoiceSupported = 4i32,
         Wireless = 2i32,
+        VoiceSupported = 4i32,
+        PluginModulesSupported = 8i32,
+        NoNavigation = 16i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+XInput+XInputController+DeviceSubType")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.XInput", "XInputController/DeviceSubType")]
     enum XInputController_DeviceSubType: i32 {
-        ArcadePad = 19i32,
-        ArcadeStick = 3i32,
-        DancePad = 5i32,
-        DrumKit = 8i32,
-        FlightStick = 4i32,
+        Unknown = 0i32,
         Gamepad = 1i32,
+        Wheel = 2i32,
+        ArcadeStick = 3i32,
+        FlightStick = 4i32,
+        DancePad = 5i32,
         Guitar = 6i32,
         GuitarAlternate = 7i32,
+        DrumKit = 8i32,
         GuitarBass = 11i32,
-        Unknown = 0i32,
-        Wheel = 2i32,
+        ArcadePad = 19i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+XInput+XInputController+DeviceType")]

@@ -77,11 +77,11 @@ cordl_type! {
     #[il2cpp("", "MultiplayerController/State")]
     enum MultiplayerController_State: i32 {
         CheckingLobbyState = 0i32,
-        Finished = 6i32,
-        Gameplay = 4i32,
-        Intro = 3i32,
-        Outro = 5i32,
-        SongStartSync = 2i32,
         WaitingForPlayers = 1i32,
+        SongStartSync = 2i32,
+        Intro = 3i32,
+        Gameplay = 4i32,
+        Outro = 5i32,
+        Finished = 6i32,
     }
 }

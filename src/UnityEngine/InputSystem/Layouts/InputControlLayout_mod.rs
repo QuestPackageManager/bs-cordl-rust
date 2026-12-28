@@ -396,23 +396,23 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Layouts", "InputControlLayout/ControlItem/Flags")]
     enum InputControlLayout_ControlItem_Flags: i32 {
-        DontReset = 16i32,
-        IsFirstDefinedInThisLayout = 8i32,
+        isModifyingExistingControl = 1i32,
         IsNoisy = 2i32,
         IsSynthetic = 4i32,
-        isModifyingExistingControl = 1i32,
+        IsFirstDefinedInThisLayout = 8i32,
+        DontReset = 16i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+Layouts+InputControlLayout+Flags")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Layouts", "InputControlLayout/Flags")]
     enum InputControlLayout_Flags: i32 {
+        IsGenericTypeOfDevice = 1i32,
+        HideInUI = 2i32,
+        IsOverride = 4i32,
         CanRunInBackground = 8i32,
         CanRunInBackgroundIsSet = 16i32,
-        HideInUI = 2i32,
-        IsGenericTypeOfDevice = 1i32,
         IsNoisy = 32i32,
-        IsOverride = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+Layouts+InputControlLayout+LayoutJson")]

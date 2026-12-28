@@ -25,9 +25,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "GraphicSettingsConditionalActivator/ActivatorType")]
     enum GraphicSettingsConditionalActivator_ActivatorType: i32 {
-        burnmarkTrails = 2i32,
-        depthTexture = 1i32,
-        screenDisplacement = 3i32,
         smoke = 0i32,
+        depthTexture = 1i32,
+        burnmarkTrails = 2i32,
+        screenDisplacement = 3i32,
     }
 }

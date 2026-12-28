@@ -125,10 +125,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "XmlBaseWriter/DocumentState")]
     enum XmlBaseWriter_DocumentState: u8 {
-        Document = 1u8,
-        End = 3u8,
-        Epilog = 2u8,
         None = 0u8,
+        Document = 1u8,
+        Epilog = 2u8,
+        End = 3u8,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlBaseWriter+Element")]

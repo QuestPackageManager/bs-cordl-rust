@@ -550,13 +550,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "XmlBaseReader/XmlNode/XmlNodeFlags")]
     enum XmlBaseReader_XmlNode_XmlNodeFlags: i32 {
-        AtomicValue = 8i32,
+        None = 0i32,
         CanGetAttribute = 1i32,
         CanMoveToElement = 2i32,
-        HasContent = 32i32,
         HasValue = 4i32,
-        None = 0i32,
+        AtomicValue = 8i32,
         SkipValue = 16i32,
+        HasContent = 32i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlBaseReader+XmlTextNode")]

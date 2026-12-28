@@ -3,10 +3,10 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.XR", "MeshGenerationStatus")]
     enum MeshGenerationStatus: i32 {
-        Canceled = 3i32,
-        GenerationAlreadyInProgress = 2i32,
-        InvalidMeshId = 1i32,
         Success = 0i32,
+        InvalidMeshId = 1i32,
+        GenerationAlreadyInProgress = 2i32,
+        Canceled = 3i32,
         UnknownError = 4i32,
     }
 }

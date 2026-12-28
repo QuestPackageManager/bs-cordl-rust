@@ -5,7 +5,7 @@ cordl_type! {
     enum AceQualifier: i32 {
         AccessAllowed = 0i32,
         AccessDenied = 1i32,
-        SystemAlarm = 3i32,
         SystemAudit = 2i32,
+        SystemAlarm = 3i32,
     }
 }

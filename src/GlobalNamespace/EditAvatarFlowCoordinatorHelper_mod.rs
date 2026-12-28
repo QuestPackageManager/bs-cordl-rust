@@ -34,7 +34,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "EditAvatarFlowCoordinatorHelper/FinishAction")]
     enum EditAvatarFlowCoordinatorHelper_FinishAction: i32 {
-        Back = 1i32,
         Continue = 0i32,
+        Back = 1i32,
     }
 }

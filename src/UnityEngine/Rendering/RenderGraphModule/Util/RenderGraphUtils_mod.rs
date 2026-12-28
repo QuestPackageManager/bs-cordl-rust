@@ -42,8 +42,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule.Util", "RenderGraphUtils/BlitFilterMode")]
     enum RenderGraphUtils_BlitFilterMode: i32 {
-        ClampBilinear = 1i32,
         ClampNearest = 0i32,
+        ClampBilinear = 1i32,
     }
 }
 #[cfg(
@@ -165,7 +165,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule.Util", "RenderGraphUtils/FullScreenGeometryType")]
     enum RenderGraphUtils_FullScreenGeometryType: i32 {
         Mesh = 0i32,
-        ProceduralQuad = 2i32,
         ProceduralTriangle = 1i32,
+        ProceduralQuad = 2i32,
     }
 }

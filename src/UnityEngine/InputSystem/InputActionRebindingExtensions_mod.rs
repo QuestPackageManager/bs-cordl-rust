@@ -304,14 +304,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputActionRebindingExtensions/RebindingOperation/Flags")]
     enum InputActionRebindingExtensions_RebindingOperation_Flags: i32 {
-        AddNewBinding = 256i32,
-        Canceled = 4i32,
-        Completed = 2i32,
-        DontGeneralizePathOfSelectedControl = 128i32,
-        DontIgnoreNoisyControls = 64i32,
-        OnAfterUpdateHooked = 16i32,
-        OnEventHooked = 8i32,
         Started = 1i32,
+        Completed = 2i32,
+        Canceled = 4i32,
+        OnEventHooked = 8i32,
+        OnAfterUpdateHooked = 16i32,
+        DontIgnoreNoisyControls = 64i32,
+        DontGeneralizePathOfSelectedControl = 128i32,
+        AddNewBinding = 256i32,
         SuppressMatchingEvents = 512i32,
     }
 }

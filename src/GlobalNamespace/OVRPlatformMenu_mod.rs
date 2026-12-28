@@ -37,7 +37,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlatformMenu/eHandler")]
     enum OVRPlatformMenu_eHandler: i32 {
-        RetreatOneLevel = 1i32,
         ShowConfirmQuit = 0i32,
+        RetreatOneLevel = 1i32,
     }
 }

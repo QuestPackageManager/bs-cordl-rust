@@ -40,7 +40,7 @@ cordl_type! {
     #[il2cpp("System", "TypeSpec/DisplayNameFormat")]
     enum TypeSpec_DisplayNameFormat: i32 {
         Default = 0i32,
-        NO_MODIFIERS = 2i32,
         WANT_ASSEMBLY = 1i32,
+        NO_MODIFIERS = 2i32,
     }
 }

@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BindingStatus")]
     enum BindingStatus: i32 {
+        Success = 0i32,
         Failure = 1i32,
         Pending = 2i32,
-        Success = 0i32,
     }
 }

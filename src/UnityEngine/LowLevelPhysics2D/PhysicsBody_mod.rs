@@ -36,12 +36,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsBody/BodyConstraints")]
     enum PhysicsBody_BodyConstraints: i32 {
-        All = 7i32,
         None = 0i32,
-        Position = 3i32,
         PositionX = 1i32,
         PositionY = 2i32,
+        Position = 3i32,
         Rotation = 4i32,
+        All = 7i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsBody+BodyType")]
@@ -58,8 +58,8 @@ cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsBody/TransformWriteMode")]
     enum PhysicsBody_TransformWriteMode: i32 {
         Current = 0i32,
-        Extrapolate = 2i32,
         Interpolate = 1i32,
+        Extrapolate = 2i32,
         Off = 3i32,
     }
 }

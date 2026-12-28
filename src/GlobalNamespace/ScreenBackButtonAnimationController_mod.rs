@@ -26,8 +26,8 @@ cordl_type! {
         FadeIn = 0i32,
         FadeOut = 1i32,
         MoveIn = 2i32,
-        MoveIn2 = 4i32,
         MoveOut = 3i32,
+        MoveIn2 = 4i32,
         MoveOut2 = 5i32,
     }
 }

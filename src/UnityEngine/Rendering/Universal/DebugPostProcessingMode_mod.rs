@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "DebugPostProcessingMode")]
     enum DebugPostProcessingMode: i32 {
-        Auto = 1i32,
         Disabled = 0i32,
+        Auto = 1i32,
         Enabled = 2i32,
     }
 }

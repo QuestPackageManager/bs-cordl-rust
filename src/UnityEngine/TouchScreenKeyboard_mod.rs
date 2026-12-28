@@ -67,18 +67,18 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine", "TouchScreenKeyboard/InputFieldAppearance")]
     enum TouchScreenKeyboard_InputFieldAppearance: i32 {
-        AlwaysHidden = 2i32,
-        AlwaysVisible = 1i32,
         Customizable = 0i32,
+        AlwaysVisible = 1i32,
+        AlwaysHidden = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+TouchScreenKeyboard+Status")]
 cordl_type! {
     #[il2cpp("UnityEngine", "TouchScreenKeyboard/Status")]
     enum TouchScreenKeyboard_Status: i32 {
-        Canceled = 2i32,
-        Done = 1i32,
-        LostFocus = 3i32,
         Visible = 0i32,
+        Done = 1i32,
+        Canceled = 2i32,
+        LostFocus = 3i32,
     }
 }

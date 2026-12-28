@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "DateParseHandling")]
     enum DateParseHandling: i32 {
+        None = 0i32,
         DateTime = 1i32,
         DateTimeOffset = 2i32,
-        None = 0i32,
     }
 }

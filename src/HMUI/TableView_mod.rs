@@ -156,7 +156,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("HMUI", "TableView/TableType")]
     enum TableView_TableType: i32 {
-        Horizontal = 1i32,
         Vertical = 0i32,
+        Horizontal = 1i32,
     }
 }

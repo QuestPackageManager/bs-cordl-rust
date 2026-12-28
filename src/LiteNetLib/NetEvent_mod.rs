@@ -29,14 +29,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("LiteNetLib", "NetEvent/EType")]
     enum NetEvent_EType: i32 {
-        Broadcast = 6i32,
         Connect = 0i32,
-        ConnectionLatencyUpdated = 5i32,
-        ConnectionRequest = 7i32,
         Disconnect = 1i32,
-        Error = 4i32,
-        MessageDelivered = 8i32,
         Receive = 2i32,
         ReceiveUnconnected = 3i32,
+        Error = 4i32,
+        ConnectionLatencyUpdated = 5i32,
+        Broadcast = 6i32,
+        ConnectionRequest = 7i32,
+        MessageDelivered = 8i32,
     }
 }

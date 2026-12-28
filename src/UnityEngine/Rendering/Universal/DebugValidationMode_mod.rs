@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "DebugValidationMode")]
     enum DebugValidationMode: i32 {
+        None = 0i32,
         HighlightNanInfNegative = 1i32,
         HighlightOutsideOfRange = 2i32,
-        None = 0i32,
     }
 }

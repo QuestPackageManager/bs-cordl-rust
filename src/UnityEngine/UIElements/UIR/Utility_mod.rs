@@ -59,8 +59,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.UIR", "Utility/GPUBufferType")]
     enum Utility_GPUBufferType: i32 {
-        Index = 1i32,
         Vertex = 0i32,
+        Index = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+UIR+Utility+GPUBuffer_1")]

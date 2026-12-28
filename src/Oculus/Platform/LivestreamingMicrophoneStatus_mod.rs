@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Oculus.Platform", "LivestreamingMicrophoneStatus")]
     enum LivestreamingMicrophoneStatus: i32 {
-        MicrophoneOff = 2i32,
-        MicrophoneOn = 1i32,
         Unknown = 0i32,
+        MicrophoneOn = 1i32,
+        MicrophoneOff = 2i32,
     }
 }

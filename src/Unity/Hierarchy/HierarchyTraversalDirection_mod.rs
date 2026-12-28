@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Unity.Hierarchy", "HierarchyTraversalDirection")]
     enum HierarchyTraversalDirection: u32 {
-        Children = 1u32,
         Parents = 0u32,
+        Children = 1u32,
     }
 }

@@ -25,7 +25,7 @@ cordl_type! {
     #[il2cpp("", "TutorialScenesTransitionSetupData/TutorialEndStateType")]
     enum TutorialScenesTransitionSetupData_TutorialEndStateType: i32 {
         Completed = 0i32,
-        Restart = 2i32,
         ReturnToMenu = 1i32,
+        Restart = 2i32,
     }
 }

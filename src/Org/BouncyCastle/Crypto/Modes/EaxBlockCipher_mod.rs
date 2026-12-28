@@ -53,8 +53,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Modes", "EaxBlockCipher/Tag")]
     enum EaxBlockCipher_Tag: u8 {
-        C = 2u8,
-        H = 1u8,
         N = 0u8,
+        H = 1u8,
+        C = 2u8,
     }
 }

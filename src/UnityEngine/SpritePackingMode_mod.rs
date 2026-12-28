@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "SpritePackingMode")]
     enum SpritePackingMode: i32 {
-        Rectangle = 1i32,
         Tight = 0i32,
+        Rectangle = 1i32,
     }
 }

@@ -81,11 +81,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsShape/ShapeType")]
     enum PhysicsShape_ShapeType: i32 {
-        Capsule = 1i32,
-        ChainSegment = 4i32,
         Circle = 0i32,
-        Polygon = 3i32,
+        Capsule = 1i32,
         Segment = 2i32,
+        Polygon = 3i32,
+        ChainSegment = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsShape+SurfaceMaterial")]
@@ -120,9 +120,9 @@ cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsShape/SurfaceMaterial/MixingMode")]
     enum PhysicsShape_SurfaceMaterial_MixingMode: i32 {
         Average = 0i32,
-        Maximum = 4i32,
         Mean = 1i32,
-        Minimum = 3i32,
         Multiply = 2i32,
+        Minimum = 3i32,
+        Maximum = 4i32,
     }
 }

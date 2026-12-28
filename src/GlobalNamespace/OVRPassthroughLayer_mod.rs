@@ -192,13 +192,15 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPassthroughLayer/ColorMapEditorType")]
     enum OVRPassthroughLayer_ColorMapEditorType: i32 {
-        ColorAdjustment = 4i32,
-        ColorLut = 5i32,
+        None = 0i32,
         Controls = 1i32,
         Custom = 2i32,
         Grayscale = 3i32,
+        ColorAdjustment = 4i32,
+        ColorLut = 5i32,
         InterpolatedColorLut = 6i32,
-        None = 0i32,
+        ;
+        GrayscaleToColor = Controls,
     }
 }
 #[cfg(feature = "cordl_class_OVRPassthroughLayer+DeferredPassthroughMeshAddition")]

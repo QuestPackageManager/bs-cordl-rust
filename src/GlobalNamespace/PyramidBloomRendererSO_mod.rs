@@ -38,20 +38,20 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "PyramidBloomRendererSO/Pass")]
     enum PyramidBloomRendererSO_Pass: i32 {
-        Bilinear = 9i32,
-        BilinearGamma = 10i32,
+        Prefilter13 = 0i32,
+        Prefilter4 = 1i32,
         Downsample13 = 2i32,
         Downsample4 = 3i32,
         DownsampleBilinearGamma = 4i32,
-        Prefilter13 = 0i32,
-        Prefilter4 = 1i32,
-        UpsampleBox = 6i32,
-        UpsampleBoxGamma = 8i32,
         UpsampleTent = 5i32,
+        UpsampleBox = 6i32,
+        UpsampleTentGamma = 7i32,
+        UpsampleBoxGamma = 8i32,
+        Bilinear = 9i32,
+        BilinearGamma = 10i32,
+        UpsampleTentAndReinhardToneMapping = 11i32,
         UpsampleTentAndACESToneMapping = 12i32,
         UpsampleTentAndACESToneMappingGlobalIntensity = 13i32,
-        UpsampleTentAndReinhardToneMapping = 11i32,
-        UpsampleTentGamma = 7i32,
     }
 }
 #[cfg(feature = "cordl_class_PyramidBloomRendererSO+TextureType")]

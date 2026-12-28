@@ -33,7 +33,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "IncludeAdditionalRPAssets/Version")]
     enum IncludeAdditionalRPAssets_Version: i32 {
-        Count = 1i32,
         Initial = 0i32,
+        Count = 1i32,
+        ;
+        Last = Initial,
     }
 }

@@ -167,18 +167,18 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "XsdValidatingReader/ValidatingReaderState")]
     enum XsdValidatingReader_ValidatingReaderState: i32 {
-        ClearAttributes = 4i32,
-        _cordl_EOF = 9i32,
-        Error = 10i32,
-        Init = 1i32,
         None = 0i32,
-        OnAttribute = 3i32,
-        OnDefaultAttribute = -1i32,
-        OnReadAttributeValue = -2i32,
-        OnReadBinaryContent = 7i32,
-        ParseInlineSchema = 5i32,
+        Init = 1i32,
         Read = 2i32,
+        OnAttribute = 3i32,
+        ClearAttributes = 4i32,
+        ParseInlineSchema = 5i32,
         ReadAhead = 6i32,
+        OnReadBinaryContent = 7i32,
         ReaderClosed = 8i32,
+        _cordl_EOF = 9i32 => "EOF",
+        Error = 10i32,
+        OnReadAttributeValue = -2i32,
+        OnDefaultAttribute = -1i32,
     }
 }

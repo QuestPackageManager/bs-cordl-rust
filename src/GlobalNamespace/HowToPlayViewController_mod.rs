@@ -27,7 +27,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "HowToPlayViewController/HowToPlayOptions")]
     enum HowToPlayViewController_HowToPlayOptions: i32 {
-        Credits = 1i32,
         HowToPlay = 0i32,
+        Credits = 1i32,
     }
 }

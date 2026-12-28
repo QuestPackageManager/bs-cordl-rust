@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "RenderBufferLoadAction")]
     enum RenderBufferLoadAction: i32 {
+        Load = 0i32,
         Clear = 1i32,
         DontCare = 2i32,
-        Load = 0i32,
     }
 }

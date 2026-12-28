@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Oculus.Platform", "MediaContentType")]
     enum MediaContentType: i32 {
-        Photo = 1i32,
         Unknown = 0i32,
+        Photo = 1i32,
     }
 }

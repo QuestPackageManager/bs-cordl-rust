@@ -150,9 +150,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPassthroughColorLut/CreateState")]
     enum OVRPassthroughColorLut_CreateState: i32 {
-        Created = 2i32,
         Invalid = 0i32,
         Pending = 1i32,
+        Created = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPassthroughColorLut+WriteColorsAsBytesJob")]

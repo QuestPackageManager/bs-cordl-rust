@@ -9,6 +9,14 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<60, u32>,
         }
+        accessors {
+            safe fn isTracked, set_isTracked: bool = 0x0;
+            safe fn trackingState, set_trackingState: crate::UnityEngine::XR::InputTrackingState = 0x4;
+            safe fn position, set_position: crate::UnityEngine::Vector3 = 0x8;
+            safe fn rotation, set_rotation: crate::UnityEngine::Quaternion = 0x14;
+            safe fn velocity, set_velocity: crate::UnityEngine::Vector3 = 0x24;
+            safe fn angularVelocity, set_angularVelocity: crate::UnityEngine::Vector3 = 0x30;
+        }
         consts {
             kSizeInBytes: i32 = 60i32;
         }

@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Interactions", "PressBehavior")]
     enum PressBehavior: i32 {
-        PressAndRelease = 2i32,
         PressOnly = 0i32,
         ReleaseOnly = 1i32,
+        PressAndRelease = 2i32,
     }
 }

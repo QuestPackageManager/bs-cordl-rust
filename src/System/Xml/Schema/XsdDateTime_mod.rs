@@ -49,14 +49,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "XsdDateTime/DateTimeTypeCode")]
     enum XsdDateTime_DateTimeTypeCode: i32 {
-        Date = 2i32,
         DateTime = 0i32,
+        Time = 1i32,
+        Date = 2i32,
+        GYearMonth = 3i32,
+        GYear = 4i32,
+        GMonthDay = 5i32,
         GDay = 6i32,
         GMonth = 7i32,
-        GMonthDay = 5i32,
-        GYear = 4i32,
-        GYearMonth = 3i32,
-        Time = 1i32,
         XdrDateTime = 8i32,
     }
 }
@@ -97,9 +97,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "XsdDateTime/XsdDateTimeKind")]
     enum XsdDateTime_XsdDateTimeKind: i32 {
-        LocalEastOfZulu = 3i32,
-        LocalWestOfZulu = 2i32,
         Unspecified = 0i32,
         Zulu = 1i32,
+        LocalWestOfZulu = 2i32,
+        LocalEastOfZulu = 3i32,
     }
 }

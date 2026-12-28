@@ -21,8 +21,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "CompositeColorGroup/AssignMethod")]
     enum CompositeColorGroup_AssignMethod: i32 {
-        Ignore = 2i32,
-        Incremental = 1i32,
         Static = 0i32,
+        Incremental = 1i32,
+        Ignore = 2i32,
     }
 }

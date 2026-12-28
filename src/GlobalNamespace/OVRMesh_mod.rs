@@ -46,8 +46,8 @@ cordl_type! {
     enum OVRMesh_MeshType: i32 {
         HandLeft = 0i32,
         HandRight = 1i32,
-        None = -1i32,
         XRHandLeft = 4i32,
         XRHandRight = 5i32,
+        None = -1i32,
     }
 }

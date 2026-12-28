@@ -3,10 +3,10 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "VRControllerManufacturer")]
     enum VRControllerManufacturer: i32 {
-        HTC = 1i32,
-        Microsoft = 4i32,
-        Oculus = 2i32,
         Unknown = 0i32,
+        HTC = 1i32,
+        Oculus = 2i32,
         Valve = 3i32,
+        Microsoft = 4i32,
     }
 }

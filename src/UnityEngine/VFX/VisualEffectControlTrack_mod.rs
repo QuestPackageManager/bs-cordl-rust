@@ -29,8 +29,8 @@ cordl_type! {
     #[il2cpp("UnityEngine.VFX", "VisualEffectControlTrack/ReinitMode")]
     enum VisualEffectControlTrack_ReinitMode: i32 {
         None = 0i32,
-        OnBindingDisable = 2i32,
         OnBindingEnable = 1i32,
+        OnBindingDisable = 2i32,
         OnBindingEnableOrDisable = 3i32,
     }
 }

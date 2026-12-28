@@ -29,7 +29,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Composites", "Vector3Composite/Mode")]
     enum Vector3Composite_Mode: i32 {
         Analog = 0i32,
-        Digital = 2i32,
         DigitalNormalized = 1i32,
+        Digital = 2i32,
     }
 }

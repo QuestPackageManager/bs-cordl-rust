@@ -36,9 +36,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "MultiplayerModeSelectionViewController/MenuButton")]
     enum MultiplayerModeSelectionViewController_MenuButton: i32 {
-        CreateServer = 1i32,
-        GameBrowser = 3i32,
-        JoinWithCode = 2i32,
         QuickPlay = 0i32,
+        CreateServer = 1i32,
+        JoinWithCode = 2i32,
+        GameBrowser = 3i32,
     }
 }

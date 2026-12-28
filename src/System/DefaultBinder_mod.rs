@@ -58,19 +58,19 @@ cordl_type! {
     #[il2cpp("System", "DefaultBinder/Primitives")]
     enum DefaultBinder_Primitives: i32 {
         Boolean = 8i32,
-        Byte = 64i32,
         Char = 16i32,
-        DateTime = 65536i32,
-        Decimal = 32768i32,
-        Double = 16384i32,
-        Int16 = 128i32,
-        Int32 = 512i32,
-        Int64 = 2048i32,
         SByte = 32i32,
-        Single = 8192i32,
-        String = 262144i32,
+        Byte = 64i32,
+        Int16 = 128i32,
         UInt16 = 256i32,
+        Int32 = 512i32,
         UInt32 = 1024i32,
+        Int64 = 2048i32,
         UInt64 = 4096i32,
+        Single = 8192i32,
+        Double = 16384i32,
+        Decimal = 32768i32,
+        DateTime = 65536i32,
+        String = 262144i32,
     }
 }

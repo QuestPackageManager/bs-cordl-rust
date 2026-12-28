@@ -103,7 +103,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "SliderData/Type")]
     enum SliderData_Type: i32 {
-        Burst = 1i32,
         Normal = 0i32,
+        Burst = 1i32,
     }
 }

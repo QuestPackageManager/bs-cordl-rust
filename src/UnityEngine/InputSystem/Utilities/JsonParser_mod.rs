@@ -105,13 +105,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Utilities", "JsonParser/JsonValueType")]
     enum JsonParser_JsonValueType: i32 {
-        Any = 7i32,
-        Array = 5i32,
-        Bool = 1i32,
-        Integer = 3i32,
         None = 0i32,
-        Object = 6i32,
+        Bool = 1i32,
         Real = 2i32,
+        Integer = 3i32,
         String = 4i32,
+        Array = 5i32,
+        Object = 6i32,
+        Any = 7i32,
     }
 }

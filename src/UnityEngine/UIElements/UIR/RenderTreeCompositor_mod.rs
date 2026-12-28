@@ -85,8 +85,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.UIR", "RenderTreeCompositor/DrawOperationType")]
     enum RenderTreeCompositor_DrawOperationType: i32 {
-        Effect = 2i32,
-        RenderTree = 1i32,
         Undefined = 0i32,
+        RenderTree = 1i32,
+        Effect = 2i32,
     }
 }

@@ -29,8 +29,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Zenject", "ZenAutoInjecter/ContainerSources")]
     enum ZenAutoInjecter_ContainerSources: i32 {
-        ProjectContext = 1i32,
         SceneContext = 0i32,
+        ProjectContext = 1i32,
         SearchHierarchy = 2i32,
     }
 }

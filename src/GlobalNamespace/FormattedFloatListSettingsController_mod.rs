@@ -36,8 +36,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "FormattedFloatListSettingsController/ValueType")]
     enum FormattedFloatListSettingsController_ValueType: i32 {
-        InvertedNormalized = 2i32,
         Normal = 0i32,
         Normalized = 1i32,
+        InvertedNormalized = 2i32,
     }
 }

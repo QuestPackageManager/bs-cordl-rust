@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Oculus.Platform", "UserOrdering")]
     enum UserOrdering: i32 {
+        Unknown = 0i32,
         None = 1i32,
         PresenceAlphabetical = 2i32,
-        Unknown = 0i32,
     }
 }

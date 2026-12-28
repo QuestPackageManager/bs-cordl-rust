@@ -76,10 +76,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRVignette/MeshComplexityLevel")]
     enum OVRVignette_MeshComplexityLevel: i32 {
-        Detailed = 3i32,
-        Normal = 2i32,
-        Simple = 1i32,
-        VeryDetailed = 4i32,
         VerySimple = 0i32,
+        Simple = 1i32,
+        Normal = 2i32,
+        Detailed = 3i32,
+        VeryDetailed = 4i32,
     }
 }

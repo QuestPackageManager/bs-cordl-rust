@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "WhiteSpace")]
     enum WhiteSpace: i32 {
-        NoWrap = 1i32,
         Normal = 0i32,
+        NoWrap = 1i32,
         Pre = 2i32,
         PreWrap = 3i32,
     }

@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "TextOverflowPosition")]
     enum TextOverflowPosition: i32 {
         End = 0i32,
-        Middle = 2i32,
         Start = 1i32,
+        Middle = 2i32,
     }
 }

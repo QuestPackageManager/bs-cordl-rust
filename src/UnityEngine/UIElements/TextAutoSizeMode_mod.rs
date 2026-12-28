@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "TextAutoSizeMode")]
     enum TextAutoSizeMode: i32 {
-        BestFit = 1i32,
         None = 0i32,
+        BestFit = 1i32,
     }
 }

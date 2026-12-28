@@ -23,10 +23,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "IndirectBufferContext/BufferState")]
     enum IndirectBufferContext_BufferState: i32 {
-        AllInstancesOcclusionTested = 3i32,
-        NoOcclusionTest = 2i32,
-        OccludedInstancesReTested = 4i32,
         Pending = 0i32,
         Zeroed = 1i32,
+        NoOcclusionTest = 2i32,
+        AllInstancesOcclusionTested = 3i32,
+        OccludedInstancesReTested = 4i32,
     }
 }

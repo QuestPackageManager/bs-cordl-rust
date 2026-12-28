@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("", "EntitlementStatus")]
     enum EntitlementStatus: i32 {
         Failed = 0i32,
-        NotOwned = 2i32,
         Owned = 1i32,
+        NotOwned = 2i32,
     }
 }

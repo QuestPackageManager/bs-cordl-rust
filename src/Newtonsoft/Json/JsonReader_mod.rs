@@ -119,18 +119,18 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "JsonReader/State")]
     enum JsonReader_State: i32 {
-        Array = 6i32,
-        ArrayStart = 5i32,
-        Closed = 7i32,
+        Start = 0i32,
         Complete = 1i32,
-        Constructor = 10i32,
+        Property = 2i32,
+        ObjectStart = 3i32,
+        Object = 4i32,
+        ArrayStart = 5i32,
+        Array = 6i32,
+        Closed = 7i32,
+        PostValue = 8i32,
         ConstructorStart = 9i32,
+        Constructor = 10i32,
         Error = 11i32,
         Finished = 12i32,
-        Object = 4i32,
-        ObjectStart = 3i32,
-        PostValue = 8i32,
-        Property = 2i32,
-        Start = 0i32,
     }
 }

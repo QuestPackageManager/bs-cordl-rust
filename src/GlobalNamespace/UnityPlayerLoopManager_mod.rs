@@ -20,8 +20,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "UnityPlayerLoopManager/InsertPosition")]
     enum UnityPlayerLoopManager_InsertPosition: i32 {
-        After = 1i32,
         Before = 0i32,
+        After = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityPlayerLoopManager+SystemToInsert")]

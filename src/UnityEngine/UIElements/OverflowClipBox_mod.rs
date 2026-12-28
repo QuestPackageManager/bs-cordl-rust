@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "OverflowClipBox")]
     enum OverflowClipBox: i32 {
-        ContentBox = 1i32,
         PaddingBox = 0i32,
+        ContentBox = 1i32,
     }
 }

@@ -6,6 +6,15 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<48, u64>,
         }
+        accessors {
+            safe fn values, set_values: __il::Gc<__il::Il2CppObject> = 0x0;
+            safe fn keys, set_keys: __il::Gc<__il::Il2CppObject> = 0x8;
+            safe fn next, set_next: __il::Gc<__il::Il2CppObject> = 0x10;
+            safe fn buckets, set_buckets: __il::Gc<__il::Il2CppObject> = 0x18;
+            safe fn keyCapacity, set_keyCapacity: i32 = 0x20;
+            safe fn bucketCapacityMask, set_bucketCapacityMask: i32 = 0x24;
+            safe fn allocatedIndexLength, set_allocatedIndexLength: i32 = 0x28;
+        }
         consts {
             IntsPerCacheLine: i32 = 16i32;
             kFirstFreeTLSOffset: i32 = 64i32;

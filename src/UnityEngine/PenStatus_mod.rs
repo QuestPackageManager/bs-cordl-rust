@@ -3,10 +3,10 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "PenStatus")]
     enum PenStatus: i32 {
-        Barrel = 2i32,
-        Contact = 1i32,
-        Eraser = 8i32,
-        Inverted = 4i32,
         None = 0i32,
+        Contact = 1i32,
+        Barrel = 2i32,
+        Inverted = 4i32,
+        Eraser = 8i32,
     }
 }

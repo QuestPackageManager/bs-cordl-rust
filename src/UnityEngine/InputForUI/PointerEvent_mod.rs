@@ -57,12 +57,18 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "PointerEvent/Button")]
     enum PointerEvent_Button: u32 {
-        FingerInTouch = 1u32,
-        MouseBack = 16u32,
-        MouseForward = 8u32,
-        MouseMiddle = 4u32,
-        MouseRight = 2u32,
         None = 0u32,
+        FingerInTouch = 1u32,
+        MouseRight = 2u32,
+        MouseMiddle = 4u32,
+        MouseForward = 8u32,
+        MouseBack = 16u32,
+        ;
+        MouseLeft = FingerInTouch,
+        PenTipInTouch = FingerInTouch,
+        Primary = FingerInTouch,
+        PenEraserInTouch = MouseRight,
+        PenBarrelButton = MouseMiddle,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputForUI+PointerEvent+ButtonsState")]
@@ -84,11 +90,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "PointerEvent/Type")]
     enum PointerEvent_Type: i32 {
-        ButtonPressed = 3i32,
-        ButtonReleased = 4i32,
         PointerMoved = 1i32,
         Scroll = 2i32,
+        ButtonPressed = 3i32,
+        ButtonReleased = 4i32,
         State = 5i32,
         TouchCanceled = 6i32,
+        ;
+        TrackedCanceled = TouchCanceled,
     }
 }

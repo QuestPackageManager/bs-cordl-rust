@@ -186,6 +186,22 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<32, u64>,
         }
+        accessors {
+            safe fn m_ControlCount, set_m_ControlCount: u8 = 0x0;
+            safe fn m_InteractionCount, set_m_InteractionCount: u8 = 0x1;
+            safe fn m_ProcessorCount, set_m_ProcessorCount: u8 = 0x2;
+            safe fn m_MapIndex, set_m_MapIndex: u8 = 0x3;
+            safe fn m_Flags, set_m_Flags: u8 = 0x4;
+            safe fn m_PartIndex, set_m_PartIndex: u8 = 0x5;
+            safe fn m_ActionIndex, set_m_ActionIndex: u16 = 0x6;
+            safe fn m_CompositeOrCompositeBindingIndex, set_m_CompositeOrCompositeBindingIndex: u16 = 0x8;
+            safe fn m_ProcessorStartIndex, set_m_ProcessorStartIndex: u16 = 0xa;
+            safe fn m_InteractionStartIndex, set_m_InteractionStartIndex: u16 = 0xc;
+            safe fn m_ControlStartIndex, set_m_ControlStartIndex: u16 = 0xe;
+            safe fn m_PressTime, set_m_PressTime: f64 = 0x10;
+            safe fn m_TriggerEventIdForComposite, set_m_TriggerEventIdForComposite: i32 = 0x18;
+            safe fn __padding, set___padding: i32 = 0x1c;
+        }
         types {
             #[cfg(feature = "UnityEngine+InputSystem+InputActionState+BindingState+Flags")]
             pub Flags = crate::UnityEngine::InputSystem::InputActionState_BindingState_Flags;
@@ -238,10 +254,10 @@ cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputActionState/BindingState/Flags")]
     enum InputActionState_BindingState_Flags: i32 {
         ChainsWithNext = 1i32,
-        Composite = 4i32,
         EndOfChain = 2i32,
-        InitialStateCheckPending = 16i32,
+        Composite = 4i32,
         PartOfComposite = 8i32,
+        InitialStateCheckPending = 16i32,
         WantsInitialStateCheck = 32i32,
     }
 }
@@ -262,6 +278,18 @@ cordl_type! {
     struct InputActionState_InteractionState, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<48, u64>,
+        }
+        accessors {
+            safe fn m_TriggerControlIndex, set_m_TriggerControlIndex: u16 = 0x0;
+            safe fn m_Phase, set_m_Phase: u8 = 0x2;
+            safe fn m_Flags, set_m_Flags: u8 = 0x3;
+            safe fn m_TimerDuration, set_m_TimerDuration: f32 = 0x4;
+            safe fn m_StartTime, set_m_StartTime: f64 = 0x8;
+            safe fn m_TimerStartTime, set_m_TimerStartTime: f64 = 0x10;
+            safe fn m_PerformedTime, set_m_PerformedTime: f64 = 0x18;
+            safe fn m_TotalTimeoutCompletionTimeDone, set_m_TotalTimeoutCompletionTimeDone: f32 = 0x20;
+            safe fn m_TotalTimeoutCompletionTimeRemaining, set_m_TotalTimeoutCompletionTimeRemaining: f32 = 0x24;
+            safe fn m_TimerMonitorIndex, set_m_TimerMonitorIndex: i64 = 0x28;
         }
         types {
             #[cfg(feature = "UnityEngine+InputSystem+InputActionState+InteractionState+Flags")]
@@ -304,6 +332,26 @@ cordl_type! {
     struct InputActionState_TriggerState, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<68, u64>,
+        }
+        accessors {
+            safe fn m_Phase, set_m_Phase: u8 = 0x0;
+            safe fn m_Flags, set_m_Flags: u8 = 0x1;
+            safe fn m_MapIndex, set_m_MapIndex: u8 = 0x2;
+            safe fn m_ControlIndex, set_m_ControlIndex: u16 = 0x4;
+            safe fn m_Time, set_m_Time: f64 = 0x8;
+            safe fn m_StartTime, set_m_StartTime: f64 = 0x10;
+            safe fn m_BindingIndex, set_m_BindingIndex: u16 = 0x18;
+            safe fn m_InteractionIndex, set_m_InteractionIndex: u16 = 0x1a;
+            safe fn m_Magnitude, set_m_Magnitude: f32 = 0x1c;
+            safe fn m_LastPerformedInUpdate, set_m_LastPerformedInUpdate: u32 = 0x20;
+            safe fn m_LastCanceledInUpdate, set_m_LastCanceledInUpdate: u32 = 0x24;
+            safe fn m_PressedInUpdate, set_m_PressedInUpdate: u32 = 0x28;
+            safe fn m_ReleasedInUpdate, set_m_ReleasedInUpdate: u32 = 0x2c;
+            safe fn m_LastCompletedInUpdate, set_m_LastCompletedInUpdate: u32 = 0x30;
+            safe fn framePerformed, set_framePerformed: i32 = 0x34;
+            safe fn framePressed, set_framePressed: i32 = 0x38;
+            safe fn frameReleased, set_frameReleased: i32 = 0x3c;
+            safe fn frameCompleted, set_frameCompleted: i32 = 0x40;
         }
         consts {
             kMaxNumBindings: i32 = 65535i32;
@@ -368,12 +416,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputActionState/TriggerState/Flags")]
     enum InputActionState_TriggerState_Flags: i32 {
-        Button = 32i32,
-        HasMultipleConcurrentActuations = 8i32,
         HaveMagnitude = 1i32,
-        InProcessing = 16i32,
-        MayNeedConflictResolution = 4i32,
         PassThrough = 2i32,
+        MayNeedConflictResolution = 4i32,
+        HasMultipleConcurrentActuations = 8i32,
+        InProcessing = 16i32,
+        Button = 32i32,
         Pressed = 64i32,
     }
 }

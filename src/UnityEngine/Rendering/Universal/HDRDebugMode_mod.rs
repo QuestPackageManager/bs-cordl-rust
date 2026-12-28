@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "HDRDebugMode")]
     enum HDRDebugMode: i32 {
-        GamutClip = 2i32,
-        GamutView = 1i32,
         None = 0i32,
+        GamutView = 1i32,
+        GamutClip = 2i32,
         ValuesAbovePaperWhite = 3i32,
     }
 }

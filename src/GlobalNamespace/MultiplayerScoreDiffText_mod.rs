@@ -51,9 +51,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "MultiplayerScoreDiffText/State")]
     enum MultiplayerScoreDiffText_State: i32 {
+        Hidden = 0i32,
+        Displayed = 1i32,
         AnimatingDisplay = 2i32,
         AnimatingHide = 3i32,
-        Displayed = 1i32,
-        Hidden = 0i32,
     }
 }

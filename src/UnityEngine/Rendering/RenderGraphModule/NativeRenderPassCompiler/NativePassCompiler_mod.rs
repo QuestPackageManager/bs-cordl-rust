@@ -86,17 +86,17 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler", "NativePassCompiler/NativeCompilerProfileId")]
     enum NativePassCompiler_NativeCompilerProfileId: i32 {
+        NRPRGComp_PrepareNativePass = 0i32,
+        NRPRGComp_SetupContextData = 1i32,
         NRPRGComp_BuildGraph = 2i32,
         NRPRGComp_CullNodes = 3i32,
+        NRPRGComp_TryMergeNativePasses = 4i32,
+        NRPRGComp_FindResourceUsageRanges = 5i32,
         NRPRGComp_DetectMemorylessResources = 6i32,
+        NRPRGComp_PropagateTextureUVOrigin = 7i32,
+        NRPRGComp_ExecuteInitializeResources = 8i32,
         NRPRGComp_ExecuteBeginRenderpassCommand = 9i32,
         NRPRGComp_ExecuteDestroyResources = 10i32,
-        NRPRGComp_ExecuteInitializeResources = 8i32,
-        NRPRGComp_FindResourceUsageRanges = 5i32,
-        NRPRGComp_PrepareNativePass = 0i32,
-        NRPRGComp_PropagateTextureUVOrigin = 7i32,
-        NRPRGComp_SetupContextData = 1i32,
-        NRPRGComp_TryMergeNativePasses = 4i32,
     }
 }
 #[cfg(

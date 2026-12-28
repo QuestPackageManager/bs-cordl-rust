@@ -94,8 +94,8 @@ cordl_type! {
     enum Angle_Unit: i32 {
         Degree = 0i32,
         Gradian = 1i32,
-        None = 4i32,
         Radian = 2i32,
         Turn = 3i32,
+        None = 4i32,
     }
 }

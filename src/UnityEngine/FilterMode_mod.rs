@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "FilterMode")]
     enum FilterMode: i32 {
-        Bilinear = 1i32,
         Point = 0i32,
+        Bilinear = 1i32,
         Trilinear = 2i32,
     }
 }

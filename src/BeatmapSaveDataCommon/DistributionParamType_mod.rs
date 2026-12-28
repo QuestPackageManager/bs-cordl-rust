@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("BeatmapSaveDataCommon", "DistributionParamType")]
     enum DistributionParamType: i32 {
-        Step = 2i32,
         Wave = 1i32,
+        Step = 2i32,
     }
 }

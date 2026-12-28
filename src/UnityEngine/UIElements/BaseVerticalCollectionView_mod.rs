@@ -166,8 +166,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BaseVerticalCollectionView/RangeSelectionDirection")]
     enum BaseVerticalCollectionView_RangeSelectionDirection: i32 {
-        Down = 1i32,
         None = 0i32,
+        Down = 1i32,
         Up = -1i32,
     }
 }

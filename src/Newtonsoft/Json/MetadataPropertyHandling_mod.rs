@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("Newtonsoft.Json", "MetadataPropertyHandling")]
     enum MetadataPropertyHandling: i32 {
         Default = 0i32,
-        Ignore = 2i32,
         ReadAhead = 1i32,
+        Ignore = 2i32,
     }
 }

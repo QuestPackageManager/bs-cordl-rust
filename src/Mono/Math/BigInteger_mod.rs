@@ -117,8 +117,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Mono.Math", "BigInteger/Sign")]
     enum BigInteger_Sign: i32 {
-        Negative = -1i32,
-        Positive = 1i32,
         Zero = 0i32,
+        Positive = 1i32,
+        Negative = -1i32,
     }
 }

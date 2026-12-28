@@ -38,11 +38,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "StandardScoreSyncState/Score")]
     enum StandardScoreSyncState_Score: i32 {
-        Combo = 3i32,
-        Count = 5i32,
-        ImmediateMaxPossibleMultipliedScore = 2i32,
         ModifiedScore = 0i32,
         MultipliedScore = 1i32,
+        ImmediateMaxPossibleMultipliedScore = 2i32,
+        Combo = 3i32,
         Multiplier = 4i32,
+        Count = 5i32,
     }
 }

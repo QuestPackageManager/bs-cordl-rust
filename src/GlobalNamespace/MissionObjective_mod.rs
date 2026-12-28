@@ -29,9 +29,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "MissionObjective/ReferenceValueComparisonType")]
     enum MissionObjective_ReferenceValueComparisonType: i32 {
+        None = 0i32,
         Equal = 1i32,
         Max = 2i32,
         Min = 3i32,
-        None = 0i32,
     }
 }

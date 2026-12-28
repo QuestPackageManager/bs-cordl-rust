@@ -24,10 +24,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("HMUI", "ToggleWithCallbacks/SelectionState")]
     enum ToggleWithCallbacks_SelectionState: i32 {
-        Disabled = 4i32,
-        Highlighted = 1i32,
         Normal = 0i32,
+        Highlighted = 1i32,
         Pressed = 2i32,
         Selected = 3i32,
+        Disabled = 4i32,
     }
 }

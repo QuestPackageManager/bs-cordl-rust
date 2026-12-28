@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "DecalScaleMode")]
     enum DecalScaleMode: i32 {
-        InheritFromHierarchy = 1i32,
         ScaleInvariant = 0i32,
+        InheritFromHierarchy = 1i32,
     }
 }

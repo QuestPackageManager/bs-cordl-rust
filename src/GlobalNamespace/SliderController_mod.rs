@@ -92,9 +92,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "SliderController/LengthType")]
     enum SliderController_LengthType: i32 {
-        Long = 2i32,
-        Medium = 1i32,
         Short = 0i32,
+        Medium = 1i32,
+        Long = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_SliderController+Pool")]

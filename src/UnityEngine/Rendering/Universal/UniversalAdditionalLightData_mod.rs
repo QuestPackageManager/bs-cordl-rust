@@ -60,10 +60,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "UniversalAdditionalLightData/Version")]
     enum UniversalAdditionalLightData_Version: i32 {
-        Count = 5i32,
         Initial = 0i32,
         RenderingLayers = 2i32,
-        RenderingLayersMask = 4i32,
         SoftShadowQuality = 3i32,
+        RenderingLayersMask = 4i32,
+        Count = 5i32,
     }
 }

@@ -172,12 +172,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement", "ResourceManager/DiagnosticEventType")]
     enum ResourceManager_DiagnosticEventType: i32 {
-        AsyncOperationComplete = 3i32,
-        AsyncOperationCreate = 1i32,
-        AsyncOperationDestroy = 5i32,
         AsyncOperationFail = 0i32,
+        AsyncOperationCreate = 1i32,
         AsyncOperationPercentComplete = 2i32,
+        AsyncOperationComplete = 3i32,
         AsyncOperationReferenceCount = 4i32,
+        AsyncOperationDestroy = 5i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+ResourceManagement+ResourceManager+InstanceOperation")]

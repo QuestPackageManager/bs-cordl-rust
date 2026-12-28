@@ -141,14 +141,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputRemoting/MessageType")]
     enum InputRemoting_MessageType: i32 {
-        ChangeUsages = 7i32,
         Connect = 0i32,
         Disconnect = 1i32,
+        NewLayout = 2i32,
         NewDevice = 3i32,
         NewEvents = 4i32,
-        NewLayout = 2i32,
         RemoveDevice = 5i32,
         RemoveLayout = 6i32,
+        ChangeUsages = 7i32,
         StartSending = 8i32,
         StopSending = 9i32,
     }

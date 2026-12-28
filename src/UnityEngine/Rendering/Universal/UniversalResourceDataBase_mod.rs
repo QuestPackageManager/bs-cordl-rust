@@ -29,7 +29,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "UniversalResourceDataBase/ActiveID")]
     enum UniversalResourceDataBase_ActiveID: i32 {
-        BackBuffer = 1i32,
         Camera = 0i32,
+        BackBuffer = 1i32,
     }
 }

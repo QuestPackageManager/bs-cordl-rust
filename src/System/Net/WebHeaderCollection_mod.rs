@@ -58,13 +58,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Net", "WebHeaderCollection/RfcChar")]
     enum WebHeaderCollection_RfcChar: u8 {
-        CR = 3u8,
-        Colon = 6u8,
-        Ctl = 2u8,
-        Delim = 7u8,
         High = 0u8,
-        LF = 4u8,
         Reg = 1u8,
+        Ctl = 2u8,
+        CR = 3u8,
+        LF = 4u8,
         WS = 5u8,
+        Colon = 6u8,
+        Delim = 7u8,
     }
 }

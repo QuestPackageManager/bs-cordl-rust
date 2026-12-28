@@ -3,11 +3,11 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("OVR.OpenVR", "EVRSettingsError")]
     enum EVRSettingsError: i32 {
-        IPCFailed = 1i32,
-        JsonParseFailed = 4i32,
         None = 0i32,
-        ReadFailed = 3i32,
-        UnsetSettingHasNoDefault = 5i32,
+        IPCFailed = 1i32,
         WriteFailed = 2i32,
+        ReadFailed = 3i32,
+        JsonParseFailed = 4i32,
+        UnsetSettingHasNoDefault = 5i32,
     }
 }

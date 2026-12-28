@@ -73,9 +73,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger", "Telemetry/State")]
     enum Telemetry_State: i32 {
-        OnDisable = 2i32,
-        OnFocusLost = 1i32,
         OnStart = 0i32,
+        OnFocusLost = 1i32,
+        OnDisable = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_Meta+XR+ImmersiveDebugger+Telemetry+TelemetryTracker")]

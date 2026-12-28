@@ -70,17 +70,17 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "CanvasScaler/ScaleMode")]
     enum CanvasScaler_ScaleMode: i32 {
-        ConstantPhysicalSize = 2i32,
         ConstantPixelSize = 0i32,
         ScaleWithScreenSize = 1i32,
+        ConstantPhysicalSize = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UI+CanvasScaler+ScreenMatchMode")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "CanvasScaler/ScreenMatchMode")]
     enum CanvasScaler_ScreenMatchMode: i32 {
-        Expand = 1i32,
         MatchWidthOrHeight = 0i32,
+        Expand = 1i32,
         Shrink = 2i32,
     }
 }
@@ -89,9 +89,9 @@ cordl_type! {
     #[il2cpp("UnityEngine.UI", "CanvasScaler/Unit")]
     enum CanvasScaler_Unit: i32 {
         Centimeters = 0i32,
-        Inches = 2i32,
         Millimeters = 1i32,
-        Picas = 4i32,
+        Inches = 2i32,
         Points = 3i32,
+        Picas = 4i32,
     }
 }

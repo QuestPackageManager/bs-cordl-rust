@@ -40,10 +40,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "BloomPrePassBackgroundNonLightInstancedGroupRenderer/PropertyType")]
     enum BloomPrePassBackgroundNonLightInstancedGroupRenderer_PropertyType: i32 {
-        Color = 2i32,
         Float = 0i32,
-        Matrix4x4 = 3i32,
         Vector = 1i32,
+        Color = 2i32,
+        Matrix4x4 = 3i32,
     }
 }
 #[cfg(

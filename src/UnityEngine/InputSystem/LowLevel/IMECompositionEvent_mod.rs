@@ -9,6 +9,10 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<152, u32>,
         }
+        accessors {
+            safe fn baseEvent, set_baseEvent: crate::UnityEngine::InputSystem::LowLevel::InputEvent = 0x0;
+            safe fn compositionString, set_compositionString: crate::UnityEngine::InputSystem::LowLevel::IMECompositionString = 0x14;
+        }
         consts {
             Type: i32 = 1229800787i32;
             kIMECharBufferSize: i32 = 64i32;

@@ -46,9 +46,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "MultiplayerStatusData/AvailabilityStatus")]
     enum MultiplayerStatusData_AvailabilityStatus: i32 {
+        Online = 0i32,
         MaintenanceUpcoming = 1i32,
         Offline = 2i32,
-        Online = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_MultiplayerStatusData+UserMessage")]

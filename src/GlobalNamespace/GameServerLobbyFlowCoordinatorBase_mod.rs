@@ -28,9 +28,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "GameServerLobbyFlowCoordinatorBase/LobbyType")]
     enum GameServerLobbyFlowCoordinatorBase_LobbyType: i32 {
-        ClientSetup = 1i32,
         HostSetup = 0i32,
-        Party = 3i32,
+        ClientSetup = 1i32,
         QuickPlayLobby = 2i32,
+        Party = 3i32,
     }
 }

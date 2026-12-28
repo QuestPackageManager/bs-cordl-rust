@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "AudioRandomContainerLoopMode")]
     enum AudioRandomContainerLoopMode: i32 {
+        Infinite = 0i32,
         Clips = 1i32,
         Cycles = 2i32,
-        Infinite = 0i32,
     }
 }

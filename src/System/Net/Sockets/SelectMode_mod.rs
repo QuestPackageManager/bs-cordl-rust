@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Net.Sockets", "SelectMode")]
     enum SelectMode: i32 {
-        SelectError = 2i32,
         SelectRead = 0i32,
         SelectWrite = 1i32,
+        SelectError = 2i32,
     }
 }

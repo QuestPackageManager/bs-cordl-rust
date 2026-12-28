@@ -35,7 +35,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder.MeshOperations", "MeshValidation/AttributeValidationStrategy")]
     enum MeshValidation_AttributeValidationStrategy: i32 {
-        Nullify = 1i32,
         Resize = 0i32,
+        Nullify = 1i32,
     }
 }

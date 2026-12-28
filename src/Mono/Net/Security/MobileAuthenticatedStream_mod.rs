@@ -89,13 +89,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Mono.Net.Security", "MobileAuthenticatedStream/Operation")]
     enum MobileAuthenticatedStream_Operation: i32 {
-        Authenticated = 2i32,
-        Close = 6i32,
-        Handshake = 1i32,
         None = 0i32,
-        Read = 4i32,
+        Handshake = 1i32,
+        Authenticated = 2i32,
         Renegotiate = 3i32,
+        Read = 4i32,
         Write = 5i32,
+        Close = 6i32,
     }
 }
 #[cfg(feature = "cordl_class_Mono+Net+Security+MobileAuthenticatedStream+OperationType")]
@@ -103,8 +103,8 @@ cordl_type! {
     #[il2cpp("Mono.Net.Security", "MobileAuthenticatedStream/OperationType")]
     enum MobileAuthenticatedStream_OperationType: i32 {
         Read = 0i32,
+        Write = 1i32,
         Renegotiate = 2i32,
         Shutdown = 3i32,
-        Write = 1i32,
     }
 }

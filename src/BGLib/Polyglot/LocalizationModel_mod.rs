@@ -11,6 +11,9 @@ cordl_type! {
             pub _selectedCulture: __il::Gc<crate::System::Globalization::CultureInfo>,
             pub _onChangeLanguage: __il::Gc<crate::System::Action_1<__il::Gc<crate::BGLib::Polyglot::LocalizationModel>>>,
         }
+        consts {
+            kDefaultLanguage: crate::BGLib::Polyglot::LocalizationLanguage = <crate::BGLib::Polyglot::LocalizationLanguage>::English;
+        }
         methods {
             inst fn AddLocalizedString(key: __il::Gc<__il::Il2CppString>, values: __il::Gc<crate::System::Collections::Generic::List_1<__il::Gc<__il::Il2CppString>>>);
             inst fn AddOnLocalizeEvent(localize: __il::Gc<crate::BGLib::Polyglot::ILocalize>);

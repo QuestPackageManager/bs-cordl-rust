@@ -11,9 +11,22 @@ cordl_type! {
             pub m_Scheme: __il::Gc<__il::Il2CppString>,
         }
         consts {
+            FtpSyntaxFlags: i32 = 367005533i32;
+            GopherSyntaxFlags: i32 = 337645405i32;
+            LdapSyntaxFlags: i32 = 337645565i32;
+            MailtoSyntaxFlags: i32 = 335564796i32;
+            NetPipeSyntaxFlags: i32 = 400559729i32;
+            NetTcpSyntaxFlags: i32 = 400559737i32;
+            NewsSyntaxFlags: i32 = 268435536i32;
+            NntpSyntaxFlags: i32 = 337645405i32;
             NoDefaultPort: i32 = -1i32;
+            SchemeOnlyFlags: crate::System::UriSyntaxFlags = <crate::System::UriSyntaxFlags>::MayHavePath;
+            TelnetSyntaxFlags: i32 = 337645405i32;
+            UnknownV1SyntaxFlags: i32 = 351342590i32;
+            VsmacrosSyntaxFlags: i32 = 399519697i32;
             c_InitialTableSize: i32 = 25i32;
             c_MaxCapacity: i32 = 512i32;
+            c_UpdatableFlags: crate::System::UriSyntaxFlags = <crate::System::UriSyntaxFlags>::UnEscapeDotsAndSlashes;
         }
         types {
             #[cfg(feature = "System+UriParser+BuiltInUriParser")]

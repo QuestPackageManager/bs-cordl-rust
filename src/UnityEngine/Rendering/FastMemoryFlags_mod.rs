@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "FastMemoryFlags")]
     enum FastMemoryFlags: i32 {
         None = 0i32,
-        SpillBottom = 2i32,
         SpillTop = 1i32,
+        SpillBottom = 2i32,
     }
 }

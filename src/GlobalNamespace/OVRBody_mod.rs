@@ -16,6 +16,9 @@ cordl_type! {
             pub _onPermissionGranted: __il::Gc<crate::System::Action_1<__il::Gc<__il::Il2CppString>>>,
             pub _providedSkeletonType: crate::GlobalNamespace::OVRPlugin_BodyJointSet,
         }
+        consts {
+            BodyTrackingPermission: crate::GlobalNamespace::OVRPermissionsRequester_Permission = <crate::GlobalNamespace::OVRPermissionsRequester_Permission>::BodyTracking;
+        }
         methods {
             inst fn Awake();
             inst fn GetBodyState(step: crate::GlobalNamespace::OVRPlugin_Step);

@@ -9,6 +9,9 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<20, u8>,
         }
+        accessors {
+            safe fn baseEvent, set_baseEvent: crate::UnityEngine::InputSystem::LowLevel::InputEvent = 0x0;
+        }
         consts {
             Type: i32 = 1145259591i32;
         }

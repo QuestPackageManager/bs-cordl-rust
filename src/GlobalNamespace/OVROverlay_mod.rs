@@ -147,16 +147,16 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVROverlay/OverlayShape")]
     enum OVROverlay_OverlayShape: i32 {
-        Cubemap = 2i32,
+        Quad = 0i32,
         Cylinder = 1i32,
+        Cubemap = 2i32,
+        OffcenterCubemap = 4i32,
         Equirect = 5i32,
+        ReconstructionPassthrough = 7i32,
+        SurfaceProjectedPassthrough = 8i32,
         Fisheye = 9i32,
         KeyboardHandsPassthrough = 10i32,
         KeyboardMaskedHandsPassthrough = 11i32,
-        OffcenterCubemap = 4i32,
-        Quad = 0i32,
-        ReconstructionPassthrough = 7i32,
-        SurfaceProjectedPassthrough = 8i32,
     }
 }
 #[cfg(feature = "cordl_class_OVROverlay+OverlayType")]
@@ -164,7 +164,7 @@ cordl_type! {
     #[il2cpp("", "OVROverlay/OverlayType")]
     enum OVROverlay_OverlayType: i32 {
         None = 0i32,
-        Overlay = 2i32,
         Underlay = 1i32,
+        Overlay = 2i32,
     }
 }

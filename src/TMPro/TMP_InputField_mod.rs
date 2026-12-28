@@ -115,7 +115,7 @@ cordl_type! {
             pub m_ProcessingEvent: __il::Gc<crate::UnityEngine::Event>,
         }
         consts {
-            kEmailSpecialCharacters: &'static str = "!#$%&\\'*+-/=?^_`{|}~";
+            kEmailSpecialCharacters: &'static str = "!#$%&'*+-/=?^_`{|}~";
             kHScrollSpeed: f32 = 0.05f32;
             kOculusQuestDeviceModel: &'static str = "Oculus Quest";
             kVScrollSpeed: f32 = 0.1f32;
@@ -392,31 +392,31 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("TMPro", "TMP_InputField/CharacterValidation")]
     enum TMP_InputField_CharacterValidation: i32 {
-        Alphanumeric = 4i32,
-        CustomValidator = 8i32,
-        Decimal = 3i32,
-        Digit = 1i32,
-        EmailAddress = 7i32,
-        Integer = 2i32,
-        Name = 5i32,
         None = 0i32,
+        Digit = 1i32,
+        Integer = 2i32,
+        Decimal = 3i32,
+        Alphanumeric = 4i32,
+        Name = 5i32,
         Regex = 6i32,
+        EmailAddress = 7i32,
+        CustomValidator = 8i32,
     }
 }
 #[cfg(feature = "cordl_class_TMPro+TMP_InputField+ContentType")]
 cordl_type! {
     #[il2cpp("TMPro", "TMP_InputField/ContentType")]
     enum TMP_InputField_ContentType: i32 {
-        Alphanumeric = 4i32,
+        Standard = 0i32,
         Autocorrected = 1i32,
-        Custom = 9i32,
-        DecimalNumber = 3i32,
-        EmailAddress = 6i32,
         IntegerNumber = 2i32,
+        DecimalNumber = 3i32,
+        Alphanumeric = 4i32,
         Name = 5i32,
+        EmailAddress = 6i32,
         Password = 7i32,
         Pin = 8i32,
-        Standard = 0i32,
+        Custom = 9i32,
     }
 }
 #[cfg(feature = "cordl_class_TMPro+TMP_InputField+EditState")]
@@ -431,18 +431,18 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("TMPro", "TMP_InputField/InputType")]
     enum TMP_InputField_InputType: i32 {
+        Standard = 0i32,
         AutoCorrect = 1i32,
         Password = 2i32,
-        Standard = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_TMPro+TMP_InputField+LineType")]
 cordl_type! {
     #[il2cpp("TMPro", "TMP_InputField/LineType")]
     enum TMP_InputField_LineType: i32 {
-        MultiLineNewline = 2i32,
-        MultiLineSubmit = 1i32,
         SingleLine = 0i32,
+        MultiLineSubmit = 1i32,
+        MultiLineNewline = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_TMPro+TMP_InputField+OnChangeEvent")]

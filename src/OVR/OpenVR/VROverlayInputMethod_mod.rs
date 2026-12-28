@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("OVR.OpenVR", "VROverlayInputMethod")]
     enum VROverlayInputMethod: i32 {
-        DualAnalog = 2i32,
-        Mouse = 1i32,
         None = 0i32,
+        Mouse = 1i32,
+        DualAnalog = 2i32,
     }
 }

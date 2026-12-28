@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "EnvironmentContext")]
     enum EnvironmentContext: i32 {
-        BeatmapEditor = 1i32,
         Gameplay = 0i32,
+        BeatmapEditor = 1i32,
     }
 }

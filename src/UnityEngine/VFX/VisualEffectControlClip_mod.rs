@@ -64,8 +64,8 @@ cordl_type! {
     #[il2cpp("UnityEngine.VFX", "VisualEffectControlClip/ReinitMode")]
     enum VisualEffectControlClip_ReinitMode: i32 {
         None = 0i32,
+        OnExitClip = 1i32,
         OnEnterClip = 2i32,
         OnEnterOrExitClip = 3i32,
-        OnExitClip = 1i32,
     }
 }

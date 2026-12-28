@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "BloomFilterMode")]
     enum BloomFilterMode: i32 {
-        Dual = 1i32,
         Gaussian = 0i32,
+        Dual = 1i32,
         Kawase = 2i32,
     }
 }

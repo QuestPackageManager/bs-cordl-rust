@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "RenderBufferStoreAction")]
     enum RenderBufferStoreAction: i32 {
-        DontCare = 3i32,
-        Resolve = 1i32,
         Store = 0i32,
+        Resolve = 1i32,
         StoreAndResolve = 2i32,
+        DontCare = 3i32,
     }
 }

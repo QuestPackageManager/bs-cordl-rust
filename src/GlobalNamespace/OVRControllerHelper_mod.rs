@@ -61,10 +61,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRControllerHelper/ControllerType")]
     enum OVRControllerHelper_ControllerType: i32 {
-        Quest2 = 3i32,
         QuestAndRiftS = 1i32,
         Rift = 2i32,
-        TouchPlus = 5i32,
+        Quest2 = 3i32,
         TouchPro = 4i32,
+        TouchPlus = 5i32,
     }
 }

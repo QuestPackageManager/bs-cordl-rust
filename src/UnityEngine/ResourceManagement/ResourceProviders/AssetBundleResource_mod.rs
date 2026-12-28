@@ -80,9 +80,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.ResourceProviders", "AssetBundleResource/CacheStatus")]
     enum AssetBundleResource_CacheStatus: i32 {
+        Unknown = 0i32,
         Cached = 1i32,
         NotCached = 2i32,
-        Unknown = 0i32,
     }
 }
 #[cfg(
@@ -91,8 +91,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.ResourceProviders", "AssetBundleResource/LoadType")]
     enum AssetBundleResource_LoadType: i32 {
-        Local = 1i32,
         None = 0i32,
+        Local = 1i32,
         Web = 2i32,
     }
 }

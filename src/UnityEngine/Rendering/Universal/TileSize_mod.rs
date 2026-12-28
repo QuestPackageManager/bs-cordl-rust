@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "TileSize")]
     enum TileSize: i32 {
+        _8 = 8i32,
         _16 = 16i32,
         _32 = 32i32,
         _64 = 64i32,
-        _8 = 8i32,
     }
 }

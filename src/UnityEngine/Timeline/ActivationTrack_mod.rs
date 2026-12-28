@@ -30,7 +30,7 @@ cordl_type! {
     enum ActivationTrack_PostPlaybackState: i32 {
         Active = 0i32,
         Inactive = 1i32,
-        LeaveAsIs = 3i32,
         Revert = 2i32,
+        LeaveAsIs = 3i32,
     }
 }

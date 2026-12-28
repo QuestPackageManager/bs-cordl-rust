@@ -5,7 +5,7 @@ cordl_type! {
     enum CmsAttributeTableParameter: i32 {
         ContentType = 0i32,
         Digest = 1i32,
-        DigestAlgorithmIdentifier = 3i32,
         Signature = 2i32,
+        DigestAlgorithmIdentifier = 3i32,
     }
 }

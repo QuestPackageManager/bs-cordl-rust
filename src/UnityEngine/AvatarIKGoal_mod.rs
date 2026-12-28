@@ -4,8 +4,8 @@ cordl_type! {
     #[il2cpp("UnityEngine", "AvatarIKGoal")]
     enum AvatarIKGoal: i32 {
         LeftFoot = 0i32,
-        LeftHand = 2i32,
         RightFoot = 1i32,
+        LeftHand = 2i32,
         RightHand = 3i32,
     }
 }

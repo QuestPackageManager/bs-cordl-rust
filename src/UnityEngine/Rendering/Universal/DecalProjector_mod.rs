@@ -115,8 +115,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "DecalProjector/Version")]
     enum DecalProjector_Version: i32 {
-        Count = 2i32,
         Initial = 0i32,
         RenderingLayerMask = 1i32,
+        Count = 2i32,
     }
 }

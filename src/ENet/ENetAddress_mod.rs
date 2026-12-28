@@ -6,5 +6,8 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<18, u16>,
         }
+        accessors {
+            safe fn port, set_port: u16 = 0x10;
+        }
     }
 }

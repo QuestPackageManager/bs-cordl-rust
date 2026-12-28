@@ -10,6 +10,8 @@ cordl_type! {
         }
         consts {
             featureId: &'static str = "com.unity.openxr.feature.debugutils";
+            k_AllMessageSeverities: i32 = 4369i32;
+            k_AllMessageTypes: i32 = 15i32;
             k_DebugLogPrefix: &'static str = "[Debug Utils] ";
         }
         types {
@@ -57,19 +59,19 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features", "DebugUtilsFeature/MessageSeverity")]
     enum DebugUtilsFeature_MessageSeverity: i32 {
-        Error = 4096i32,
-        Info = 16i32,
         Verbose = 1i32,
+        Info = 16i32,
         Warning = 256i32,
+        Error = 4096i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+DebugUtilsFeature+MessageType")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features", "DebugUtilsFeature/MessageType")]
     enum DebugUtilsFeature_MessageType: i32 {
-        Conformance = 8i32,
         General = 1i32,
-        Performance = 4i32,
         Validation = 2i32,
+        Performance = 4i32,
+        Conformance = 8i32,
     }
 }

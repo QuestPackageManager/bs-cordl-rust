@@ -202,12 +202,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal.Internal", "DeferredLights/StencilDeferredPasses")]
     enum DeferredLights_StencilDeferredPasses: i32 {
+        StencilVolume = 0i32,
+        PunctualLit = 1i32,
+        PunctualSimpleLit = 2i32,
         DirectionalLit = 3i32,
         DirectionalSimpleLit = 4i32,
         Fog = 5i32,
-        PunctualLit = 1i32,
-        PunctualSimpleLit = 2i32,
         SSAOOnly = 6i32,
-        StencilVolume = 0i32,
     }
 }

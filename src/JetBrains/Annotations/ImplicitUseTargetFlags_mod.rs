@@ -6,5 +6,7 @@ cordl_type! {
         Default = 1i32,
         Members = 2i32,
         WithMembers = 3i32,
+        ;
+        Itself = Default,
     }
 }

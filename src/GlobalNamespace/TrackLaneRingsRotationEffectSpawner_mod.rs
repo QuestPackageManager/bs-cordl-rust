@@ -32,8 +32,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "TrackLaneRingsRotationEffectSpawner/RotationStepType")]
     enum TrackLaneRingsRotationEffectSpawner_RotationStepType: i32 {
-        MaxOr0 = 2i32,
-        Range = 1i32,
         Range0ToMax = 0i32,
+        Range = 1i32,
+        MaxOr0 = 2i32,
     }
 }

@@ -10,6 +10,10 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<4, u32>,
         }
+        accessors {
+            unsafe fn m_Data, set_m_Data: crate::UnityEngine::EntityId = 0x0;
+            safe fn m_IntData, set_m_IntData: i32 = 0x0;
+        }
         methods {
             inst fn CompareTo(other: crate::UnityEngine::Timeline::ObjectId) -> i32;
             virtual(0) fn Equals_Il2CppObject0(obj: __il::Gc<__il::Il2CppObject>) -> bool = "Equals";

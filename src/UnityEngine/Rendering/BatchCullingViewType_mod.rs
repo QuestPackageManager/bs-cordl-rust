@@ -3,11 +3,11 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "BatchCullingViewType")]
     enum BatchCullingViewType: i32 {
+        Unknown = 0i32,
         Camera = 1i32,
-        Filtering = 5i32,
         Light = 2i32,
         Picking = 3i32,
         SelectionOutline = 4i32,
-        Unknown = 0i32,
+        Filtering = 5i32,
     }
 }

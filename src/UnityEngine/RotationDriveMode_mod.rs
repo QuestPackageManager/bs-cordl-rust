@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "RotationDriveMode")]
     enum RotationDriveMode: i32 {
-        Slerp = 1i32,
         XYAndZ = 0i32,
+        Slerp = 1i32,
     }
 }

@@ -34,8 +34,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Asn1.IsisMtt.Ocsp", "RequestedCertificate/Choice")]
     enum RequestedCertificate_Choice: i32 {
+        PublicKeyCertificate = 0i32,
         AttributeCertificate = 1i32,
         Certificate = -1i32,
-        PublicKeyCertificate = 0i32,
     }
 }

@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ListViewReorderMode")]
     enum ListViewReorderMode: i32 {
-        Animated = 1i32,
         Simple = 0i32,
+        Animated = 1i32,
     }
 }

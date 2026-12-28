@@ -68,18 +68,18 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVROverlayCanvas/CanvasShape")]
     enum OVROverlayCanvas_CanvasShape: i32 {
-        Curved = 1i32,
         Flat = 0i32,
+        Curved = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVROverlayCanvas+DrawMode")]
 cordl_type! {
     #[il2cpp("", "OVROverlayCanvas/DrawMode")]
     enum OVROverlayCanvas_DrawMode: i32 {
-        AlphaToMask = 4i32,
         Opaque = 0i32,
         OpaqueWithClip = 1i32,
-        TransparentCorrectAlpha = 3i32,
         TransparentDefaultAlpha = 2i32,
+        TransparentCorrectAlpha = 3i32,
+        AlphaToMask = 4i32,
     }
 }

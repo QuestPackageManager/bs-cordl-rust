@@ -110,8 +110,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "DlcPromoPanelModel/PromoInfo/PromoType")]
     enum DlcPromoPanelModel_PromoInfo_PromoType: i32 {
-        Level = 1i32,
         Pack = 0i32,
+        Level = 1i32,
         Store = 2i32,
     }
 }

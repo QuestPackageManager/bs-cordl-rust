@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "DefaultValueHandling")]
     enum DefaultValueHandling: i32 {
-        Ignore = 1i32,
-        IgnoreAndPopulate = 3i32,
         Include = 0i32,
+        Ignore = 1i32,
         Populate = 2i32,
+        IgnoreAndPopulate = 3i32,
     }
 }

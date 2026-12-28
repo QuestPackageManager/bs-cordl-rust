@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Runtime.Serialization.Formatters", "FormatterTypeStyle")]
     enum FormatterTypeStyle: i32 {
-        TypesAlways = 1i32,
         TypesWhenNeeded = 0i32,
+        TypesAlways = 1i32,
         XsdString = 2i32,
     }
 }

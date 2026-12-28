@@ -40,10 +40,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Navigation/Mode")]
     enum Navigation_Mode: i32 {
+        None = 0i32,
+        Horizontal = 1i32,
+        Vertical = 2i32,
         Automatic = 3i32,
         Explicit = 4i32,
-        Horizontal = 1i32,
-        None = 0i32,
-        Vertical = 2i32,
     }
 }

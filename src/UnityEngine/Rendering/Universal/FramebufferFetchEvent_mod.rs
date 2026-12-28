@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "FramebufferFetchEvent")]
     enum FramebufferFetchEvent: i32 {
-        FetchGbufferInDeferred = 1i32,
         None = 0i32,
+        FetchGbufferInDeferred = 1i32,
     }
 }

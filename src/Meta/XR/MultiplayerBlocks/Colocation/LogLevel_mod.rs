@@ -3,10 +3,10 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Meta.XR.MultiplayerBlocks.Colocation", "LogLevel")]
     enum LogLevel: i32 {
-        Error = 3i32,
-        Info = 1i32,
-        SharedSpatialAnchorsError = 4i32,
         Verbose = 0i32,
+        Info = 1i32,
         Warning = 2i32,
+        Error = 3i32,
+        SharedSpatialAnchorsError = 4i32,
     }
 }

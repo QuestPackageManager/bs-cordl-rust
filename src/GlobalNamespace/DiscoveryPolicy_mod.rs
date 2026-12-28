@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("", "DiscoveryPolicy")]
     enum DiscoveryPolicy: u8 {
         Hidden = 0u8,
-        Public = 2u8,
         WithCode = 1u8,
+        Public = 2u8,
     }
 }

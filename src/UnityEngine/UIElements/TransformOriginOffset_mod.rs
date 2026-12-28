@@ -3,10 +3,10 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "TransformOriginOffset")]
     enum TransformOriginOffset: i32 {
-        Bottom = 4i32,
-        Center = 5i32,
         Left = 1i32,
         Right = 2i32,
         Top = 3i32,
+        Bottom = 4i32,
+        Center = 5i32,
     }
 }

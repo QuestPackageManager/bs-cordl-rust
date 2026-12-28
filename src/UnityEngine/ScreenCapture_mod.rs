@@ -18,9 +18,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine", "ScreenCapture/StereoScreenCaptureMode")]
     enum ScreenCapture_StereoScreenCaptureMode: i32 {
-        BothEyes = 3i32,
         LeftEye = 1i32,
-        MotionVectors = 4i32,
         RightEye = 2i32,
+        BothEyes = 3i32,
+        MotionVectors = 4i32,
     }
 }

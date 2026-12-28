@@ -18,8 +18,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("BGLib.Polyglot", "CsvReader/ParsingMode")]
     enum CsvReader_ParsingMode: i32 {
-        InQuote = 2i32,
         None = 0i32,
         OutQuote = 1i32,
+        InQuote = 2i32,
     }
 }

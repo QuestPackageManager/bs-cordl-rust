@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Runtime.InteropServices", "Architecture")]
     enum Architecture: i32 {
+        X86 = 0i32,
+        X64 = 1i32,
         Arm = 2i32,
         Arm64 = 3i32,
-        X64 = 1i32,
-        X86 = 0i32,
     }
 }

@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.SceneManagement", "LoadSceneMode")]
     enum LoadSceneMode: i32 {
-        Additive = 1i32,
         Single = 0i32,
+        Additive = 1i32,
     }
 }

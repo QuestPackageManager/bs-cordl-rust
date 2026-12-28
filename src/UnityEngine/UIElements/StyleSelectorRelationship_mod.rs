@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "StyleSelectorRelationship")]
     enum StyleSelectorRelationship: i32 {
+        None = 0i32,
         Child = 1i32,
         Descendent = 2i32,
-        None = 0i32,
     }
 }

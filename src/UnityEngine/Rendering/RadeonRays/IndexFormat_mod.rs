@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RadeonRays", "IndexFormat")]
     enum IndexFormat: i32 {
-        Int16 = 1i32,
         Int32 = 0i32,
+        Int16 = 1i32,
     }
 }

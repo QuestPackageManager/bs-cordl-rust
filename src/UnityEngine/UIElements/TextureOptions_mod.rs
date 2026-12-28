@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "TextureOptions")]
     enum TextureOptions: i32 {
         None = 0i32,
-        PremultipliedAlpha = 2i32,
         SkipDynamicAtlas = 1i32,
+        PremultipliedAlpha = 2i32,
     }
 }

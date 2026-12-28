@@ -3,14 +3,14 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger", "DebugGizmoType")]
     enum DebugGizmoType: i32 {
+        None = 0i32,
         Axis = 1i32,
-        Box = 8i32,
-        Cube = 6i32,
+        Point = 2i32,
         Line = 3i32,
         Lines = 4i32,
-        None = 0i32,
         Plane = 5i32,
-        Point = 2i32,
+        Cube = 6i32,
         TopCenterBox = 7i32,
+        Box = 8i32,
     }
 }

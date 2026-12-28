@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "CollectionVirtualizationMethod")]
     enum CollectionVirtualizationMethod: i32 {
-        DynamicHeight = 1i32,
         FixedHeight = 0i32,
+        DynamicHeight = 1i32,
     }
 }

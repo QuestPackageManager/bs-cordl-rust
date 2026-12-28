@@ -3,7 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "LightLayerEnum")]
     enum LightLayerEnum: i32 {
-        Everything = 255i32,
+        Nothing = 0i32,
+        LightLayerDefault = 1i32,
         LightLayer1 = 2i32,
         LightLayer2 = 4i32,
         LightLayer3 = 8i32,
@@ -11,7 +12,6 @@ cordl_type! {
         LightLayer5 = 32i32,
         LightLayer6 = 64i32,
         LightLayer7 = 128i32,
-        LightLayerDefault = 1i32,
-        Nothing = 0i32,
+        Everything = 255i32,
     }
 }

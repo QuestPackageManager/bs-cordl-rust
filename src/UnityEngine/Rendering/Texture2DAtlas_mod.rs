@@ -65,9 +65,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "Texture2DAtlas/BlitType")]
     enum Texture2DAtlas_BlitType: i32 {
-        CubeTo2DOctahedral = 1i32,
-        CubeTo2DOctahedralSingleChannel = 3i32,
         Default = 0i32,
+        CubeTo2DOctahedral = 1i32,
         SingleChannel = 2i32,
+        CubeTo2DOctahedralSingleChannel = 3i32,
     }
 }

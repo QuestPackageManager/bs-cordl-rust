@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "LightmapBakeType")]
     enum LightmapBakeType: i32 {
-        Baked = 2i32,
         Mixed = 1i32,
+        Baked = 2i32,
         Realtime = 4i32,
     }
 }

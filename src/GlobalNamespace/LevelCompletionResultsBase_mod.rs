@@ -47,8 +47,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "LevelCompletionResultsBase/LevelEndStateType")]
     enum LevelCompletionResultsBase_LevelEndStateType: i32 {
+        Incomplete = 0i32,
         Cleared = 1i32,
         Failed = 2i32,
-        Incomplete = 0i32,
     }
 }

@@ -23,7 +23,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXVisibilityEventBinder/Activation")]
     enum VFXVisibilityEventBinder_Activation: i32 {
-        OnBecameInvisible = 1i32,
         OnBecameVisible = 0i32,
+        OnBecameInvisible = 1i32,
     }
 }

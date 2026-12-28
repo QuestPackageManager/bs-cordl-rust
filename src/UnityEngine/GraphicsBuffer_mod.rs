@@ -102,23 +102,23 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine", "GraphicsBuffer/Target")]
     enum GraphicsBuffer_Target: i32 {
-        Append = 64i32,
-        Constant = 512i32,
-        CopyDestination = 8i32,
-        CopySource = 4i32,
-        Counter = 128i32,
-        Index = 2i32,
-        IndirectArguments = 256i32,
-        Raw = 32i32,
-        Structured = 16i32,
         Vertex = 1i32,
+        Index = 2i32,
+        CopySource = 4i32,
+        CopyDestination = 8i32,
+        Structured = 16i32,
+        Raw = 32i32,
+        Append = 64i32,
+        Counter = 128i32,
+        IndirectArguments = 256i32,
+        Constant = 512i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+GraphicsBuffer+UsageFlags")]
 cordl_type! {
     #[il2cpp("UnityEngine", "GraphicsBuffer/UsageFlags")]
     enum GraphicsBuffer_UsageFlags: i32 {
-        LockBufferForWrite = 1i32,
         None = 0i32,
+        LockBufferForWrite = 1i32,
     }
 }

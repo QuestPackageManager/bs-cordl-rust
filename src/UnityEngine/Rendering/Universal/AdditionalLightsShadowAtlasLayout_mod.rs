@@ -65,9 +65,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "AdditionalLightsShadowAtlasLayout/ShadowResolutionRequest/SettingsOptions")]
     enum AdditionalLightsShadowAtlasLayout_ShadowResolutionRequest_SettingsOptions: u16 {
-        All = 65535u16,
         None = 0u16,
-        PointLightShadow = 2u16,
         SoftShadow = 1u16,
+        PointLightShadow = 2u16,
+        All = 65535u16,
     }
 }

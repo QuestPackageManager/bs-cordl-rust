@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "LibraryVisibility")]
     enum LibraryVisibility: i32 {
         Default = 0i32,
-        Hidden = 2i32,
         Visible = 1i32,
+        Hidden = 2i32,
     }
 }

@@ -34,12 +34,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.Layout", "LayoutNative/LayoutLogEventType")]
     enum LayoutNative_LayoutLogEventType: i32 {
-        BeginLayout = 5i32,
-        CacheUsage = 4i32,
-        EndLayout = 6i32,
-        Error = 1i32,
-        Layout = 3i32,
-        Measure = 2i32,
         None = 0i32,
+        Error = 1i32,
+        Measure = 2i32,
+        Layout = 3i32,
+        CacheUsage = 4i32,
+        BeginLayout = 5i32,
+        EndLayout = 6i32,
     }
 }

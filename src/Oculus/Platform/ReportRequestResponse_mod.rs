@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Oculus.Platform", "ReportRequestResponse")]
     enum ReportRequestResponse: i32 {
-        Handled = 1i32,
-        Unavailable = 3i32,
-        Unhandled = 2i32,
         Unknown = 0i32,
+        Handled = 1i32,
+        Unhandled = 2i32,
+        Unavailable = 3i32,
     }
 }

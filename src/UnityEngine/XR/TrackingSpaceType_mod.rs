@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.XR", "TrackingSpaceType")]
     enum TrackingSpaceType: i32 {
-        RoomScale = 1i32,
         Stationary = 0i32,
+        RoomScale = 1i32,
     }
 }

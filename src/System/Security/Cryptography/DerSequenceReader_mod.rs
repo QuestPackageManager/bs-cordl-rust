@@ -56,20 +56,20 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Security.Cryptography", "DerSequenceReader/DerTag")]
     enum DerSequenceReader_DerTag: u8 {
-        BMPString = 30u8,
-        BitString = 3u8,
         Boolean = 1u8,
-        GeneralizedTime = 24u8,
-        IA5String = 22u8,
         Integer = 2u8,
+        BitString = 3u8,
+        OctetString = 4u8,
         Null = 5u8,
         ObjectIdentifier = 6u8,
-        OctetString = 4u8,
-        PrintableString = 19u8,
+        UTF8String = 12u8,
         Sequence = 16u8,
         Set = 17u8,
+        PrintableString = 19u8,
         T61String = 20u8,
+        IA5String = 22u8,
         UTCTime = 23u8,
-        UTF8String = 12u8,
+        GeneralizedTime = 24u8,
+        BMPString = 30u8,
     }
 }

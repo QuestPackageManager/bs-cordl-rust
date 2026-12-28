@@ -47,11 +47,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.UIR", "RenderTree/AllowedClasses")]
     enum RenderTree_AllowedClasses: i32 {
-        All = 31i32,
         Clipping = 1i32,
-        Color = 4i32,
         Opacity = 2i32,
+        Color = 4i32,
         TransformSize = 8i32,
         Visuals = 16i32,
+        All = 31i32,
     }
 }

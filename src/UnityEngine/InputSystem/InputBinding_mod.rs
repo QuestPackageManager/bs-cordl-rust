@@ -85,9 +85,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputBinding/DisplayStringOptions")]
     enum InputBinding_DisplayStringOptions: i32 {
-        DontIncludeInteractions = 4i32,
-        DontOmitDevice = 2i32,
         DontUseShortDisplayNames = 1i32,
+        DontOmitDevice = 2i32,
+        DontIncludeInteractions = 4i32,
         IgnoreBindingOverrides = 8i32,
     }
 }
@@ -95,8 +95,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputBinding/Flags")]
     enum InputBinding_Flags: i32 {
-        Composite = 4i32,
         None = 0i32,
+        Composite = 4i32,
         PartOfComposite = 8i32,
     }
 }

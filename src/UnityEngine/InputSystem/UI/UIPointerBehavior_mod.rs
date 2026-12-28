@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.UI", "UIPointerBehavior")]
     enum UIPointerBehavior: i32 {
-        AllPointersAsIs = 2i32,
         SingleMouseOrPenButMultiTouchAndTrack = 0i32,
         SingleUnifiedPointer = 1i32,
+        AllPointersAsIs = 2i32,
     }
 }

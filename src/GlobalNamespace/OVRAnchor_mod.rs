@@ -104,10 +104,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRAnchor/ConfigureTrackerResult")]
     enum OVRAnchor_ConfigureTrackerResult: i32 {
-        Failure = -1000i32,
+        Success = 0i32,
         Invalid = -1008i32,
         NotSupported = -1004i32,
-        Success = 0i32,
+        Failure = -1000i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRAnchor+DeferredKey")]
@@ -146,15 +146,15 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRAnchor/EraseResult")]
     enum OVRAnchor_EraseResult: i32 {
-        Failure = -1000i32,
-        FailureDataIsInvalid = -1008i32,
-        FailureInsufficientResources = -9000i32,
-        FailureInvalidAnchor = -1013i32,
-        FailurePermissionInsufficient = -9003i32,
-        FailurePersistenceNotEnabled = -2006i32,
-        FailureRateLimited = -9004i32,
-        FailureUnsupported = -1004i32,
         Success = 0i32,
+        FailureRateLimited = -9004i32,
+        FailurePermissionInsufficient = -9003i32,
+        FailureInsufficientResources = -9000i32,
+        FailurePersistenceNotEnabled = -2006i32,
+        FailureInvalidAnchor = -1013i32,
+        FailureDataIsInvalid = -1008i32,
+        FailureUnsupported = -1004i32,
+        Failure = -1000i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRAnchor+FetchOptions")]
@@ -177,17 +177,17 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRAnchor/FetchResult")]
     enum OVRAnchor_FetchResult: i32 {
-        Failure = -1000i32,
-        FailureDataIsInvalid = -1008i32,
-        FailureInsufficientResources = -9000i32,
-        FailureInsufficientView = -9002i32,
-        FailureInvalidOption = -1001i32,
-        FailurePermissionInsufficient = -9003i32,
-        FailureRateLimited = -9004i32,
+        Success = 0i32,
         FailureTooBright = -9006i32,
         FailureTooDark = -9005i32,
+        FailureRateLimited = -9004i32,
+        FailurePermissionInsufficient = -9003i32,
+        FailureInsufficientView = -9002i32,
+        FailureInsufficientResources = -9000i32,
+        FailureDataIsInvalid = -1008i32,
         FailureUnsupported = -1004i32,
-        Success = 0i32,
+        FailureInvalidOption = -1001i32,
+        Failure = -1000i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRAnchor+FetchTaskData")]
@@ -207,45 +207,50 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }
+        accessors {
+            unsafe fn Type, set_Type: crate::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterType = 0x0;
+            unsafe fn ComponentFilter, set_ComponentFilter: crate::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterInfoComponents = 0x0;
+            unsafe fn IdFilter, set_IdFilter: crate::GlobalNamespace::OVRPlugin_SpaceDiscoveryFilterInfoIds = 0x0;
+        }
     }
 }
 #[cfg(feature = "cordl_class_OVRAnchor+SaveResult")]
 cordl_type! {
     #[il2cpp("", "OVRAnchor/SaveResult")]
     enum OVRAnchor_SaveResult: i32 {
-        Failure = -1000i32,
-        FailureDataIsInvalid = -1008i32,
-        FailureInsufficientResources = -9000i32,
-        FailureInsufficientView = -9002i32,
-        FailureInvalidAnchor = -1013i32,
-        FailurePermissionInsufficient = -9003i32,
-        FailurePersistenceNotEnabled = -2006i32,
-        FailureRateLimited = -9004i32,
-        FailureStorageAtCapacity = -9001i32,
+        Success = 0i32,
         FailureTooBright = -9006i32,
         FailureTooDark = -9005i32,
+        FailureRateLimited = -9004i32,
+        FailurePermissionInsufficient = -9003i32,
+        FailureInsufficientView = -9002i32,
+        FailureStorageAtCapacity = -9001i32,
+        FailureInsufficientResources = -9000i32,
+        FailurePersistenceNotEnabled = -2006i32,
+        FailureInvalidAnchor = -1013i32,
+        FailureDataIsInvalid = -1008i32,
         FailureUnsupported = -1004i32,
-        Success = 0i32,
+        Failure = -1000i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRAnchor+ShareResult")]
 cordl_type! {
     #[il2cpp("", "OVRAnchor/ShareResult")]
     enum OVRAnchor_ShareResult: i32 {
-        Failure = -1000i32,
-        FailureCloudStorageDisabled = -2000i32,
-        FailureDataIsInvalid = -1008i32,
-        FailureHandleInvalid = -1013i32,
-        FailureInvalidParameter = -1001i32,
-        FailureLocalizationFailed = -2002i32,
-        FailureMappingInsufficient = -2001i32,
-        FailureNetworkRequestFailed = -2004i32,
-        FailureNetworkTimeout = -2003i32,
-        FailureOperationFailed = -1006i32,
+        Success = 0i32,
         FailurePermissionInsufficient = -9003i32,
         FailureSharableComponentNotEnabled = -2006i32,
+        FailureNetworkRequestFailed = -2004i32,
+        FailureNetworkTimeout = -2003i32,
+        FailureLocalizationFailed = -2002i32,
+        FailureMappingInsufficient = -2001i32,
+        FailureCloudStorageDisabled = -2000i32,
+        FailureHandleInvalid = -1013i32,
+        FailureDataIsInvalid = -1008i32,
+        FailureOperationFailed = -1006i32,
         FailureUnsupported = -1004i32,
-        Success = 0i32,
+        FailureInvalidParameter = -1001i32,
+        Failure = -1000i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRAnchor+Telemetry")]
@@ -318,21 +323,21 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRAnchor/Telemetry/MarkerId")]
     enum OVRAnchor_Telemetry_MarkerId: i32 {
-        ConfigureTracker = 163068237i32,
         DiscoverSpaces = 163054959i32,
-        EraseSingleSpace = 163062284i32,
-        EraseSpaces = 163061838i32,
-        QuerySpaces = 163069062i32,
-        SaveSpaceList = 163065048i32,
         SaveSpaces = 163056974i32,
+        EraseSpaces = 163061838i32,
+        EraseSingleSpace = 163062284i32,
+        SaveSpaceList = 163065048i32,
+        ConfigureTracker = 163068237i32,
+        QuerySpaces = 163069062i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRAnchor+TrackableType")]
 cordl_type! {
     #[il2cpp("", "OVRAnchor/TrackableType")]
     enum OVRAnchor_TrackableType: i32 {
-        Keyboard = 1i32,
         None = 0i32,
+        Keyboard = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRAnchor+Tracker")]

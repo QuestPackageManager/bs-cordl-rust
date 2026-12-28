@@ -5,7 +5,7 @@ cordl_type! {
     class StringUtils: __il::Il2CppObject {
         consts {
             CarriageReturn: __il::Il2CppChar = __il::Il2CppChar('\r' as u16);
-            CarriageReturnLineFeed: &'static str = "\\r\\n";
+            CarriageReturnLineFeed: &'static str = "\r\n";
             Empty: &'static str = "";
             LineFeed: __il::Il2CppChar = __il::Il2CppChar('\n' as u16);
             Tab: __il::Il2CppChar = __il::Il2CppChar('\t' as u16);
@@ -44,9 +44,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Newtonsoft.Json.Utilities", "StringUtils/SeparatedCaseState")]
     enum StringUtils_SeparatedCaseState: i32 {
-        Lower = 1i32,
-        NewWord = 3i32,
         Start = 0i32,
+        Lower = 1i32,
         Upper = 2i32,
+        NewWord = 3i32,
     }
 }

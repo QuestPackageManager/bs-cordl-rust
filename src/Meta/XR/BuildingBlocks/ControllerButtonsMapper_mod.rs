@@ -55,8 +55,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Meta.XR.BuildingBlocks", "ControllerButtonsMapper/ButtonClickAction/ButtonClickMode")]
     enum ControllerButtonsMapper_ButtonClickAction_ButtonClickMode: i32 {
-        OnButton = 2i32,
-        OnButtonDown = 1i32,
         OnButtonUp = 0i32,
+        OnButtonDown = 1i32,
+        OnButton = 2i32,
     }
 }

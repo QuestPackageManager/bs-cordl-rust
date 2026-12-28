@@ -70,11 +70,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OnTilePostProcessPass/UberShaderPasses")]
     enum OnTilePostProcessPass_UberShaderPasses: i32 {
-        MSAASoftwareResolve = 1i32,
-        MSAASoftwareResolveVisMesh = 4i32,
         Normal = 0i32,
-        NormalVisMesh = 3i32,
+        MSAASoftwareResolve = 1i32,
         TextureRead = 2i32,
+        NormalVisMesh = 3i32,
+        MSAASoftwareResolveVisMesh = 4i32,
         TextureReadVisMesh = 5i32,
     }
 }

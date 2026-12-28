@@ -48,21 +48,21 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "XsdDuration/DurationType")]
     enum XsdDuration_DurationType: i32 {
-        DayTimeDuration = 2i32,
         Duration = 0i32,
         YearMonthDuration = 1i32,
+        DayTimeDuration = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+Schema+XsdDuration+Parts")]
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "XsdDuration/Parts")]
     enum XsdDuration_Parts: i32 {
+        HasNone = 0i32,
+        HasYears = 1i32,
+        HasMonths = 2i32,
         HasDays = 4i32,
         HasHours = 8i32,
         HasMinutes = 16i32,
-        HasMonths = 2i32,
-        HasNone = 0i32,
         HasSeconds = 32i32,
-        HasYears = 1i32,
     }
 }

@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System", "ConsoleSpecialKey")]
     enum ConsoleSpecialKey: i32 {
-        ControlBreak = 1i32,
         ControlC = 0i32,
+        ControlBreak = 1i32,
     }
 }

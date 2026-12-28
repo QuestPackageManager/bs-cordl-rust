@@ -31,7 +31,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRCustomFace/RetargetingType")]
     enum OVRCustomFace_RetargetingType: i32 {
-        Custom = 1i32,
         OculusFace = 0i32,
+        Custom = 1i32,
     }
 }

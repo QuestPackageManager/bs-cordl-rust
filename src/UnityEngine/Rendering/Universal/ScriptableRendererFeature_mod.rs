@@ -37,8 +37,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ScriptableRendererFeature/IntermediateTextureUsage")]
     enum ScriptableRendererFeature_IntermediateTextureUsage: i32 {
-        NotRequired = 2i32,
-        Required = 1i32,
         Unknown = 0i32,
+        Required = 1i32,
+        NotRequired = 2i32,
     }
 }

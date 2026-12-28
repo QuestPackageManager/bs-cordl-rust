@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "LightShape")]
     enum LightShape: i32 {
-        Box = 2i32,
         Cone = 0i32,
         Pyramid = 1i32,
+        Box = 2i32,
     }
 }

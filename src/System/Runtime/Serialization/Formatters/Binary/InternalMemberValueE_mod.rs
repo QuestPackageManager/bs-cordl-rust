@@ -6,7 +6,7 @@ cordl_type! {
         Empty = 0i32,
         InlineValue = 1i32,
         Nested = 2i32,
-        Null = 4i32,
         Reference = 3i32,
+        Null = 4i32,
     }
 }

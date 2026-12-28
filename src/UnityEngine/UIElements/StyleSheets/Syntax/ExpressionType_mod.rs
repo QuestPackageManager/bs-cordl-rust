@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.StyleSheets.Syntax", "ExpressionType")]
     enum ExpressionType: i32 {
-        Combinator = 3i32,
+        Unknown = 0i32,
         Data = 1i32,
         Keyword = 2i32,
-        Unknown = 0i32,
+        Combinator = 3i32,
     }
 }

@@ -9,6 +9,12 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<20, u32>,
         }
+        accessors {
+            safe fn baseCommand, set_baseCommand: crate::UnityEngine::InputSystem::LowLevel::InputDeviceCommand = 0x0;
+            safe fn channel, set_channel: i32 = 0x8;
+            safe fn amplitude, set_amplitude: f32 = 0xc;
+            safe fn duration, set_duration: f32 = 0x10;
+        }
         consts {
             kSize: i32 = 20i32;
         }

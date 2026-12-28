@@ -76,8 +76,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("HMUI", "ViewController/AnimationType")]
     enum ViewController_AnimationType: i32 {
-        In = 1i32,
         None = 0i32,
+        In = 1i32,
         Out = 2i32,
     }
 }

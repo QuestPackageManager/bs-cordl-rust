@@ -5,8 +5,8 @@ cordl_type! {
     enum SchemaFormat: i32 {
         Public = 1i32,
         Remoting = 2i32,
-        RemotingSkipSchema = 4i32,
         WebService = 3i32,
+        RemotingSkipSchema = 4i32,
         WebServiceSkipSchema = 5i32,
     }
 }

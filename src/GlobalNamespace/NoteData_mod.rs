@@ -86,27 +86,27 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "NoteData/GameplayType")]
     enum NoteData_GameplayType: i32 {
-        Bomb = 1i32,
-        BurstSliderElement = 3i32,
-        BurstSliderHead = 2i32,
         Normal = 0i32,
+        Bomb = 1i32,
+        BurstSliderHead = 2i32,
+        BurstSliderElement = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_NoteData+ScoringType")]
 cordl_type! {
     #[il2cpp("", "NoteData/ScoringType")]
     enum NoteData_ScoringType: i32 {
-        ArcHead = 2i32,
-        ArcHeadArcTail = 6i32,
-        ArcTail = 3i32,
-        ChainHead = 4i32,
-        ChainHeadArcHead = 9i32,
-        ChainHeadArcHeadArcTail = 10i32,
-        ChainHeadArcTail = 7i32,
-        ChainLink = 5i32,
-        ChainLinkArcHead = 8i32,
-        Ignore = -1i32,
         NoScore = 0i32,
         Normal = 1i32,
+        ArcHead = 2i32,
+        ArcTail = 3i32,
+        ChainHead = 4i32,
+        ChainLink = 5i32,
+        ArcHeadArcTail = 6i32,
+        ChainHeadArcTail = 7i32,
+        ChainLinkArcHead = 8i32,
+        ChainHeadArcHead = 9i32,
+        ChainHeadArcHeadArcTail = 10i32,
+        Ignore = -1i32,
     }
 }

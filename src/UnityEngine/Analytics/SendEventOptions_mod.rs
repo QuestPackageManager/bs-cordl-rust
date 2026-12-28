@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Analytics", "SendEventOptions")]
     enum SendEventOptions: i32 {
+        kAppendNone = 0i32,
         kAppendBuildGuid = 1i32,
         kAppendBuildTarget = 2i32,
-        kAppendNone = 0i32,
     }
 }

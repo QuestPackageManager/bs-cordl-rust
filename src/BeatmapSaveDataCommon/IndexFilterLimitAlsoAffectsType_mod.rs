@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("BeatmapSaveDataCommon", "IndexFilterLimitAlsoAffectsType")]
     enum IndexFilterLimitAlsoAffectsType: i32 {
-        Distribution = 2i32,
-        Duration = 1i32,
         None = 0i32,
+        Duration = 1i32,
+        Distribution = 2i32,
     }
 }

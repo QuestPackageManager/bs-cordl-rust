@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Globalization", "MonthNameStyles")]
     enum MonthNameStyles: i32 {
+        Regular = 0i32,
         Genitive = 1i32,
         LeapYear = 2i32,
-        Regular = 0i32,
     }
 }

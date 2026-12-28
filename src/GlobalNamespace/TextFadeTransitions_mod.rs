@@ -31,8 +31,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "TextFadeTransitions/State")]
     enum TextFadeTransitions_State: i32 {
-        FadingIn = 2i32,
-        FadingOut = 1i32,
         NotInTransition = 0i32,
+        FadingOut = 1i32,
+        FadingIn = 2i32,
     }
 }

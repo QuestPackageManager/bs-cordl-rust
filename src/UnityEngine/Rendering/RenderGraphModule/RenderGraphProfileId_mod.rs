@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule", "RenderGraphProfileId")]
     enum RenderGraphProfileId: i32 {
         CompileRenderGraph = 0i32,
-        ComputeHashRenderGraph = 2i32,
         ExecuteRenderGraph = 1i32,
+        ComputeHashRenderGraph = 2i32,
     }
 }

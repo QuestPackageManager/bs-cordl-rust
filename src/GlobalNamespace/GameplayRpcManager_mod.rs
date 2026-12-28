@@ -226,20 +226,20 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "GameplayRpcManager/RpcType")]
     enum GameplayRpcManager_RpcType: u8 {
+        SetGameplaySceneSyncFinish = 0u8,
+        SetGameplaySceneReady = 1u8,
         GetGameplaySceneReady = 2u8,
+        SetActivePlayerFailedToConnect = 3u8,
+        SetGameplaySongReady = 4u8,
         GetGameplaySongReady = 5u8,
-        LevelFinished = 9u8,
+        SetSongStartTime = 6u8,
         NoteCut = 7u8,
         NoteMissed = 8u8,
+        LevelFinished = 9u8,
+        ReturnToMenu = 10u8,
+        RequestReturnToMenu = 11u8,
         NoteSpawned = 12u8,
         ObstacleSpawned = 13u8,
-        RequestReturnToMenu = 11u8,
-        ReturnToMenu = 10u8,
-        SetActivePlayerFailedToConnect = 3u8,
-        SetGameplaySceneReady = 1u8,
-        SetGameplaySceneSyncFinish = 0u8,
-        SetGameplaySongReady = 4u8,
-        SetSongStartTime = 6u8,
         SliderSpawned = 14u8,
     }
 }

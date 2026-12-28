@@ -122,13 +122,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Diagnostics", "Process/State")]
     enum Process_State: i32 {
-        Associated = 32i32,
-        Exited = 16i32,
         HaveId = 1i32,
-        HaveNtProcessInfo = 12i32,
-        HaveProcessInfo = 8i32,
         IsLocal = 2i32,
         IsNt = 4i32,
+        HaveProcessInfo = 8i32,
+        HaveNtProcessInfo = 12i32,
+        Exited = 16i32,
+        Associated = 32i32,
         IsWin2k = 64i32,
     }
 }
@@ -136,8 +136,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Diagnostics", "Process/StreamReadMode")]
     enum Process_StreamReadMode: i32 {
-        asyncMode = 2i32,
-        syncMode = 1i32,
         undefined = 0i32,
+        syncMode = 1i32,
+        asyncMode = 2i32,
     }
 }

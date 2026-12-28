@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Data", "SerializationFormat")]
     enum SerializationFormat: i32 {
-        Binary = 1i32,
         Xml = 0i32,
+        Binary = 1i32,
     }
 }

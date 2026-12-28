@@ -35,9 +35,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Newtonsoft.Json.Utilities", "ConvertUtils/ConvertResult")]
     enum ConvertUtils_ConvertResult: i32 {
-        CannotConvertNull = 1i32,
-        NoValidConversion = 3i32,
-        NotInstantiableType = 2i32,
         Success = 0i32,
+        CannotConvertNull = 1i32,
+        NotInstantiableType = 2i32,
+        NoValidConversion = 3i32,
     }
 }

@@ -54,12 +54,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVROverlayMeshGenerator/CubeFace")]
     enum OVROverlayMeshGenerator_CubeFace: i32 {
-        Back = 2i32,
         Bottom = 0i32,
-        COUNT = 6i32,
         Front = 1i32,
-        Left = 4i32,
+        Back = 2i32,
         Right = 3i32,
+        Left = 4i32,
         Top = 5i32,
+        COUNT = 6i32,
     }
 }

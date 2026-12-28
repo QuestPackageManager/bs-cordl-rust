@@ -107,7 +107,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.TextCore.Text", "TextHandle/TextHandleFlags")]
     enum TextHandle_TextHandleFlags: i32 {
-        IsCachedPermanentATG = 4i32,
         IsCachedPermanentTextCore = 2i32,
+        IsCachedPermanentATG = 4i32,
     }
 }

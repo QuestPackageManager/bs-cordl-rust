@@ -11,6 +11,9 @@ cordl_type! {
             pub bottomRight: crate::UnityEngine::Color,
             pub m_NativeInstance: crate::System::IntPtr,
         }
+        consts {
+            k_DefaultColorMode: crate::UnityEngine::TextCore::Text::ColorGradientMode = <crate::UnityEngine::TextCore::Text::ColorGradientMode>::FourCornersGradient;
+        }
         methods {
             static fn CreateNative(tl: crate::UnityEngine::Color32, tr: crate::UnityEngine::Color32, bl: crate::UnityEngine::Color32, br: crate::UnityEngine::Color32, managedObject: crate::System::IntPtr) -> crate::System::IntPtr;
             static fn CreateNative_Injected(tl: __il::ByRef<crate::UnityEngine::Color32>, tr: __il::ByRef<crate::UnityEngine::Color32>, bl: __il::ByRef<crate::UnityEngine::Color32>, br: __il::ByRef<crate::UnityEngine::Color32>, managedObject: crate::System::IntPtr) -> crate::System::IntPtr;

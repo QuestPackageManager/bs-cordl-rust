@@ -20,8 +20,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRSceneObjectTransformType/Transformation")]
     enum OVRSceneObjectTransformType_Transformation: i32 {
-        None = 2i32,
-        Plane = 1i32,
         Volume = 0i32,
+        Plane = 1i32,
+        None = 2i32,
     }
 }

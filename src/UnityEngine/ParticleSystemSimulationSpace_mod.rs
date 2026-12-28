@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "ParticleSystemSimulationSpace")]
     enum ParticleSystemSimulationSpace: i32 {
-        Custom = 2i32,
         Local = 0i32,
         World = 1i32,
+        Custom = 2i32,
     }
 }

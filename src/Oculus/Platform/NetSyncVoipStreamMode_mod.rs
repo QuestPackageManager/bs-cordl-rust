@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Oculus.Platform", "NetSyncVoipStreamMode")]
     enum NetSyncVoipStreamMode: i32 {
+        Unknown = 0i32,
         Ambisonic = 1i32,
         Mono = 2i32,
-        Unknown = 0i32,
     }
 }

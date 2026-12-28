@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "DepthOfFieldMode")]
     enum DepthOfFieldMode: i32 {
-        Bokeh = 2i32,
-        Gaussian = 1i32,
         Off = 0i32,
+        Gaussian = 1i32,
+        Bokeh = 2i32,
     }
 }

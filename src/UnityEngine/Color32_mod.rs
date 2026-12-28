@@ -10,6 +10,13 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<4, u32>,
         }
+        accessors {
+            safe fn rgba, set_rgba: i32 = 0x0;
+            safe fn r, set_r: u8 = 0x0;
+            safe fn g, set_g: u8 = 0x1;
+            safe fn b, set_b: u8 = 0x2;
+            safe fn a, set_a: u8 = 0x3;
+        }
         methods {
             inst fn Equals_ByRef2(other: __il::ByRef<crate::UnityEngine::Color32>) -> bool = "Equals";
             inst fn Equals_Color32_1(other: crate::UnityEngine::Color32) -> bool = "Equals";

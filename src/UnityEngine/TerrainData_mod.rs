@@ -43,14 +43,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine", "TerrainData/BoundaryValueType")]
     enum TerrainData_BoundaryValueType: i32 {
-        MaxAlphamapRes = 6i32,
-        MaxBaseMapRes = 8i32,
-        MaxCoveragePerRes = 4i32,
-        MaxDetailPatchCount = 3i32,
-        MaxDetailResPerPatch = 2i32,
         MaxHeightmapRes = 0i32,
-        MinAlphamapRes = 5i32,
-        MinBaseMapRes = 7i32,
         MinDetailResPerPatch = 1i32,
+        MaxDetailResPerPatch = 2i32,
+        MaxDetailPatchCount = 3i32,
+        MaxCoveragePerRes = 4i32,
+        MinAlphamapRes = 5i32,
+        MaxAlphamapRes = 6i32,
+        MinBaseMapRes = 7i32,
+        MaxBaseMapRes = 8i32,
     }
 }

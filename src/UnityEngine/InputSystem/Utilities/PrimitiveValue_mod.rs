@@ -10,6 +10,21 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }
+        accessors {
+            safe fn m_Type, set_m_Type: crate::System::TypeCode = 0x0;
+            unsafe fn m_BoolValue, set_m_BoolValue: bool = 0x4;
+            safe fn m_CharValue, set_m_CharValue: __il::Il2CppChar = 0x4;
+            safe fn m_ByteValue, set_m_ByteValue: u8 = 0x4;
+            safe fn m_SByteValue, set_m_SByteValue: i8 = 0x4;
+            safe fn m_ShortValue, set_m_ShortValue: i16 = 0x4;
+            safe fn m_UShortValue, set_m_UShortValue: u16 = 0x4;
+            safe fn m_IntValue, set_m_IntValue: i32 = 0x4;
+            safe fn m_UIntValue, set_m_UIntValue: u32 = 0x4;
+            safe fn m_LongValue, set_m_LongValue: i64 = 0x8;
+            safe fn m_ULongValue, set_m_ULongValue: u64 = 0x8;
+            safe fn m_FloatValue, set_m_FloatValue: f32 = 0x4;
+            safe fn m_DoubleValue, set_m_DoubleValue: f64 = 0x8;
+        }
         methods {
             inst fn ConvertTo(_cordl_type: crate::System::TypeCode) -> crate::UnityEngine::InputSystem::Utilities::PrimitiveValue;
             virtual(0) fn Equals_Il2CppObject1(obj: __il::Gc<__il::Il2CppObject>) -> bool = "Equals";

@@ -22,8 +22,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Buffers", "ArrayPoolEventSource/BufferAllocatedReason")]
     enum ArrayPoolEventSource_BufferAllocatedReason: i32 {
+        Pooled = 0i32,
         OverMaximumSize = 1i32,
         PoolExhausted = 2i32,
-        Pooled = 0i32,
     }
 }

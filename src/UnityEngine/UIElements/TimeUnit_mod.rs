@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "TimeUnit")]
     enum TimeUnit: i32 {
-        Millisecond = 1i32,
         Second = 0i32,
+        Millisecond = 1i32,
     }
 }

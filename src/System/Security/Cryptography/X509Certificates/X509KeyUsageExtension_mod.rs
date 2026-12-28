@@ -8,6 +8,7 @@ cordl_type! {
             pub _status: crate::System::Security::Cryptography::AsnDecodeStatus,
         }
         consts {
+            all: i32 = 33023i32;
             friendlyName: &'static str = "Key Usage";
             oid: &'static str = "2.5.29.15";
         }

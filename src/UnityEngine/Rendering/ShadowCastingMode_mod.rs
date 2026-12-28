@@ -5,7 +5,7 @@ cordl_type! {
     enum ShadowCastingMode: i32 {
         Off = 0i32,
         On = 1i32,
-        ShadowsOnly = 3i32,
         TwoSided = 2i32,
+        ShadowsOnly = 3i32,
     }
 }

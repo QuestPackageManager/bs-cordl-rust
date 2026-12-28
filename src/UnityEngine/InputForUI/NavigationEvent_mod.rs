@@ -37,21 +37,21 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "NavigationEvent/Direction")]
     enum NavigationEvent_Direction: i32 {
-        Down = 4i32,
-        Left = 1i32,
-        Next = 5i32,
         None = 0i32,
-        Previous = 6i32,
-        Right = 3i32,
+        Left = 1i32,
         Up = 2i32,
+        Right = 3i32,
+        Down = 4i32,
+        Next = 5i32,
+        Previous = 6i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputForUI+NavigationEvent+Type")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "NavigationEvent/Type")]
     enum NavigationEvent_Type: i32 {
-        Cancel = 3i32,
         Move = 1i32,
         Submit = 2i32,
+        Cancel = 3i32,
     }
 }

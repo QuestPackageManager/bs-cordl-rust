@@ -4,6 +4,7 @@ cordl_type! {
     #[il2cpp("", "OVRSpaceQuery", feature = "OVRSpaceQuery")]
     class OVRSpaceQuery: __il::Il2CppObject {
         consts {
+            DefaultStorageLocation: crate::GlobalNamespace::OVRPlugin_SpaceStorageLocation = <crate::GlobalNamespace::OVRPlugin_SpaceStorageLocation>::Cloud;
             DefaultTimeout: f64 = 0f64;
             MaxResultsForAnchors: i32 = 1024i32;
             MaxResultsForGroup: i32 = 1024i32;
@@ -78,6 +79,10 @@ cordl_type! {
     struct OVRSpaceQuery_QueryInfoUnion, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<80, u64>,
+        }
+        accessors {
+            unsafe fn V1, set_V1: crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo = 0x0;
+            unsafe fn V2, set_V2: crate::GlobalNamespace::OVRPlugin_SpaceQueryInfo2 = 0x0;
         }
     }
 }

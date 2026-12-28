@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Xml", "DtdProcessing")]
     enum DtdProcessing: i32 {
+        Prohibit = 0i32,
         Ignore = 1i32,
         Parse = 2i32,
-        Prohibit = 0i32,
     }
 }

@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ShadowCascadesOption")]
     enum ShadowCascadesOption: i32 {
-        FourCascades = 2i32,
         NoCascades = 0i32,
         TwoCascades = 1i32,
+        FourCascades = 2i32,
     }
 }

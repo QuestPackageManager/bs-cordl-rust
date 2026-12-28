@@ -614,9 +614,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("TMPro", "TMP_Text/TextInputSources")]
     enum TMP_Text_TextInputSources: i32 {
+        TextInputBox = 0i32,
         SetText = 1i32,
         SetTextArray = 2i32,
-        TextInputBox = 0i32,
         TextString = 3i32,
     }
 }

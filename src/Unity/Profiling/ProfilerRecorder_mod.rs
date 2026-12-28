@@ -9,6 +9,9 @@ cordl_type! {
         fields {
             pub handle: u64,
         }
+        consts {
+            SharedRecorder: i32 = 128i32;
+        }
         types {
             #[cfg(feature = "Unity+Profiling+ProfilerRecorder+ControlOptions")]
             pub ControlOptions = crate::Unity::Profiling::ProfilerRecorder_ControlOptions;
@@ -56,12 +59,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Unity.Profiling", "ProfilerRecorder/ControlOptions")]
     enum ProfilerRecorder_ControlOptions: i32 {
-        Release = 4i32,
-        Reset = 2i32,
-        SetFilterToCurrentThread = 5i32,
-        SetToCollectFromAllThreads = 6i32,
         Start = 0i32,
         Stop = 1i32,
+        Reset = 2i32,
+        Release = 4i32,
+        SetFilterToCurrentThread = 5i32,
+        SetToCollectFromAllThreads = 6i32,
     }
 }
 #[cfg(feature = "cordl_class_Unity+Profiling+ProfilerRecorder+CountOptions")]

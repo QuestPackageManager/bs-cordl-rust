@@ -57,12 +57,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "StandardLevelGameplayManager/GameState")]
     enum StandardLevelGameplayManager_GameState: i32 {
-        Failed = 5i32,
-        Finished = 4i32,
         Intro = 0i32,
-        Paused = 2i32,
         Playing = 1i32,
+        Paused = 2i32,
         Resuming = 3i32,
+        Finished = 4i32,
+        Failed = 5i32,
     }
 }
 #[cfg(feature = "cordl_class_StandardLevelGameplayManager+InitData")]

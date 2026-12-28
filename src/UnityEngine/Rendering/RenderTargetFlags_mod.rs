@@ -5,7 +5,7 @@ cordl_type! {
     enum RenderTargetFlags: i32 {
         None = 0i32,
         ReadOnlyDepth = 1i32,
-        ReadOnlyDepthStencil = 3i32,
         ReadOnlyStencil = 2i32,
+        ReadOnlyDepthStencil = 3i32,
     }
 }

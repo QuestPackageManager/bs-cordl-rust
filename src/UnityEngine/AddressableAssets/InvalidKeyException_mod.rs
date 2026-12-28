@@ -11,17 +11,17 @@ cordl_type! {
         }
         consts {
             BaseInvalidKeyMessageFormat: &'static str = "{0}, Key={1}, Type={2}";
-            IntersectionAvailableMessageFormat: &'static str = "\\nAn Intersection exists for Type={0}";
-            KeyAvailableAsTypeMessageFormat: &'static str = "\\nType={0} exists for {1}";
+            IntersectionAvailableMessageFormat: &'static str = "\nAn Intersection exists for Type={0}";
+            KeyAvailableAsTypeMessageFormat: &'static str = "\nType={0} exists for {1}";
             MergeModeBaseMessageFormat: &'static str = "{0} No {1} of Assets between {2} with Type={3}";
-            MergeModeNoLocationMessageFormat: &'static str = "\\nNo Location found for Key={0}";
+            MergeModeNoLocationMessageFormat: &'static str = "\nNo Location found for Key={0}";
             MultipleTypeMismatchMessageFormat: &'static str = "{0} No Asset found for Key={1} with Type={2}. Key exists as multiple Types={3}, which is not assignable from the requested Type={2}";
             MultipleTypesMessageFormat: &'static str = "{0} Enumerable key contains multiple Types. {1}, all Keys are expected to be strings";
             NoLocationMessageFormat: &'static str = "{0} No Location found for Key={1}";
             NoMergeModeMessageFormat: &'static str = "{0} No MergeMode is set to merge the multiple keys requested. {1}, Type={2}";
             TypeMismatchMessageFormat: &'static str = "{0} No Asset found for Key={1} with Type={2}. Key exists as Type={3}, which is not assignable from the requested Type={2}";
-            UnionAvailableForKeysMessageFormat: &'static str = "\\nUnion of Type={0} found with {1}";
-            UnionAvailableForKeysWithoutOtherMessageFormat: &'static str = "\\nUnion of Type={0} found with {1}. Without {2}";
+            UnionAvailableForKeysMessageFormat: &'static str = "\nUnion of Type={0} found with {1}";
+            UnionAvailableForKeysWithoutOtherMessageFormat: &'static str = "\nUnion of Type={0} found with {1}. Without {2}";
         }
         types {
             #[cfg(feature = "UnityEngine+AddressableAssets+InvalidKeyException+Format")]
@@ -70,16 +70,16 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.AddressableAssets", "InvalidKeyException/Format")]
     enum InvalidKeyException_Format: i32 {
-        IntersectionAvailable = 9i32,
-        KeyAvailableAsType = 10i32,
-        MergeModeBase = 6i32,
-        MultipleTypeMismatch = 5i32,
+        StandardMessage = 0i32,
+        NoMergeMode = 1i32,
         MultipleTypesRequested = 2i32,
         NoLocation = 3i32,
-        NoMergeMode = 1i32,
-        StandardMessage = 0i32,
         TypeMismatch = 4i32,
+        MultipleTypeMismatch = 5i32,
+        MergeModeBase = 6i32,
         UnionAvailableForKeys = 7i32,
         UnionAvailableForKeysWithoutOther = 8i32,
+        IntersectionAvailable = 9i32,
+        KeyAvailableAsType = 10i32,
     }
 }

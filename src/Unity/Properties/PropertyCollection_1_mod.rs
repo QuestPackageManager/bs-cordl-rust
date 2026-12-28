@@ -65,7 +65,7 @@ cordl_type! {
     enum PropertyCollection_1_EnumeratorType<TContainer>: i32 {
         Empty = 0i32,
         Enumerable = 1i32,
-        IndexedCollectionPropertyBag = 3i32,
         List = 2i32,
+        IndexedCollectionPropertyBag = 3i32,
     }
 }

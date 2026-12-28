@@ -81,5 +81,12 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
+        accessors {
+            unsafe fn boolVal, set_boolVal: bool = 0x0;
+            safe fn dblVal, set_dblVal: f64 = 0x0;
+            safe fn i64Val, set_i64Val: i64 = 0x0;
+            safe fn i32Val, set_i32Val: i32 = 0x0;
+            unsafe fn dtVal, set_dtVal: crate::System::DateTime = 0x0;
+        }
     }
 }

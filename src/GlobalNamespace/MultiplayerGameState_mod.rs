@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "MultiplayerGameState")]
     enum MultiplayerGameState: i32 {
-        Game = 2i32,
-        Lobby = 1i32,
         None = 0i32,
+        Lobby = 1i32,
+        Game = 2i32,
     }
 }

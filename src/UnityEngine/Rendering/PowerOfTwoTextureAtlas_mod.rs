@@ -44,9 +44,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "PowerOfTwoTextureAtlas/BlitType")]
     enum PowerOfTwoTextureAtlas_BlitType: i32 {
-        OctahedralPadding = 2i32,
-        OctahedralPaddingMultiply = 3i32,
         Padding = 0i32,
         PaddingMultiply = 1i32,
+        OctahedralPadding = 2i32,
+        OctahedralPaddingMultiply = 3i32,
     }
 }

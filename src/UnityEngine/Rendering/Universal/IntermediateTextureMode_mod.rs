@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "IntermediateTextureMode")]
     enum IntermediateTextureMode: i32 {
-        Always = 1i32,
         Auto = 0i32,
+        Always = 1i32,
     }
 }

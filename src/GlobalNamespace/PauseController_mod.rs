@@ -89,7 +89,7 @@ cordl_type! {
     #[il2cpp("", "PauseController/PauseState")]
     enum PauseController_PauseState: i32 {
         Paused = 0i32,
-        Playing = 2i32,
         Resuming = 1i32,
+        Playing = 2i32,
     }
 }

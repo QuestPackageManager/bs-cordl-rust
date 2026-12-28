@@ -117,10 +117,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "PackDefinitionSO/Tags")]
     enum PackDefinitionSO_Tags: i32 {
-        BuiltIn = 1i32,
-        CampaignOnly = 8i32,
-        DLC = 2i32,
         Hidden = 0i32,
+        BuiltIn = 1i32,
+        DLC = 2i32,
         InDevelopment = 4i32,
+        CampaignOnly = 8i32,
     }
 }

@@ -5,10 +5,10 @@ cordl_type! {
     enum UnescapeMode: i32 {
         CopyOnly = 0i32,
         Escape = 1i32,
-        EscapeUnescape = 3i32,
         Unescape = 2i32,
+        EscapeUnescape = 3i32,
+        V1ToStringFlag = 4i32,
         UnescapeAll = 8i32,
         UnescapeAllOrThrow = 24i32,
-        V1ToStringFlag = 4i32,
     }
 }

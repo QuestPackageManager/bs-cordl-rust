@@ -21,7 +21,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "TimeFieldAttribute/UseEditMode")]
     enum TimeFieldAttribute_UseEditMode: i32 {
-        ApplyEditMode = 1i32,
         None = 0i32,
+        ApplyEditMode = 1i32,
     }
 }

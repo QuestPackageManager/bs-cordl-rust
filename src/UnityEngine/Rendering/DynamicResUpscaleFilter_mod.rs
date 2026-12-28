@@ -5,9 +5,9 @@ cordl_type! {
     enum DynamicResUpscaleFilter: u8 {
         Bilinear = 0u8,
         CatmullRom = 1u8,
+        Lanczos = 2u8,
         ContrastAdaptiveSharpen = 3u8,
         EdgeAdaptiveScalingUpres = 4u8,
-        Lanczos = 2u8,
         TAAU = 5u8,
     }
 }

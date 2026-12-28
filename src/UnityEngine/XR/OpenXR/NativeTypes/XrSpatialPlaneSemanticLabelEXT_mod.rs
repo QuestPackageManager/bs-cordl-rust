@@ -3,10 +3,10 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.NativeTypes", "XrSpatialPlaneSemanticLabelEXT")]
     enum XrSpatialPlaneSemanticLabelEXT: i32 {
-        Ceiling = 4i32,
-        Floor = 2i32,
-        Table = 5i32,
         Uncategorized = 1i32,
+        Floor = 2i32,
         Wall = 3i32,
+        Ceiling = 4i32,
+        Table = 5i32,
     }
 }

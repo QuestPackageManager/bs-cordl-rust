@@ -110,8 +110,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRTelemetryConstants/Editor/AnnotationVariant")]
     enum OVRTelemetryConstants_Editor_AnnotationVariant: i32 {
-        Optional = 1i32,
         Required = 0i32,
+        Optional = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRTelemetryConstants+Editor+MarkerId")]
@@ -218,9 +218,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRTelemetryConstants/OVRManager/ConsentOrigins")]
     enum OVRTelemetryConstants_OVRManager_ConsentOrigins: i32 {
-        Legacy = 2i32,
         Popup = 0i32,
         Settings = 1i32,
+        Legacy = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRTelemetryConstants+OVRManager+MarkerId")]
@@ -272,28 +272,28 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRTelemetryConstants/ProjectSettings/DepthSubmissionMode")]
     enum OVRTelemetryConstants_ProjectSettings_DepthSubmissionMode: i32 {
+        Unknown = 0i32,
+        None = 1i32,
         Depth16Bit = 2i32,
         Depth24Bit = 3i32,
-        None = 1i32,
-        Unknown = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRTelemetryConstants+ProjectSettings+FoveatedRenderingAPI")]
 cordl_type! {
     #[il2cpp("", "OVRTelemetryConstants/ProjectSettings/FoveatedRenderingAPI")]
     enum OVRTelemetryConstants_ProjectSettings_FoveatedRenderingAPI: i32 {
+        Unknown = 0i32,
         Legacy = 1i32,
         SRP = 2i32,
-        Unknown = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRTelemetryConstants+ProjectSettings+FoveatedRenderingMode")]
 cordl_type! {
     #[il2cpp("", "OVRTelemetryConstants/ProjectSettings/FoveatedRenderingMode")]
     enum OVRTelemetryConstants_ProjectSettings_FoveatedRenderingMode: i32 {
-        EyeTrackedFoveatedRendering = 2i32,
-        FixedFoveatedRendering = 1i32,
         Unknown = 0i32,
+        FixedFoveatedRendering = 1i32,
+        EyeTrackedFoveatedRendering = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRTelemetryConstants+ProjectSettings+MarkerId")]
@@ -311,29 +311,29 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRTelemetryConstants/ProjectSettings/RenderThreadingMode")]
     enum OVRTelemetryConstants_ProjectSettings_RenderThreadingMode: i32 {
-        LegacyGraphicsJobs = 2i32,
-        Multithreaded = 1i32,
-        NativeGraphicsJobs = 3i32,
         Unknown = 0i32,
+        Multithreaded = 1i32,
+        LegacyGraphicsJobs = 2i32,
+        NativeGraphicsJobs = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRTelemetryConstants+ProjectSettings+RenderingPath")]
 cordl_type! {
     #[il2cpp("", "OVRTelemetryConstants/ProjectSettings/RenderingPath")]
     enum OVRTelemetryConstants_ProjectSettings_RenderingPath: i32 {
-        Deferred = 3i32,
+        Unknown = 0i32,
         Forward = 1i32,
         ForwardPlus = 2i32,
-        Unknown = 0i32,
+        Deferred = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRTelemetryConstants+ProjectSettings+XrPlugin")]
 cordl_type! {
     #[il2cpp("", "OVRTelemetryConstants/ProjectSettings/XrPlugin")]
     enum OVRTelemetryConstants_ProjectSettings_XrPlugin: i32 {
+        Unknown = 0i32,
         Oculus = 1i32,
         OpenXR = 2i32,
-        Unknown = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRTelemetryConstants+Scene")]

@@ -9,6 +9,10 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u32>,
         }
+        accessors {
+            safe fn _cordl_type, set__cordl_type: crate::UnityEngine::InputSystem::Utilities::FourCC = 0x0;
+            safe fn sizeInBytes, set_sizeInBytes: i32 = 0x4;
+        }
         consts {
             BaseCommandSize: i32 = 8i32;
             GenericFailure: i64 = -1i64;

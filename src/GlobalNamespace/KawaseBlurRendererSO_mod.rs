@@ -62,35 +62,35 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "KawaseBlurRendererSO/KernelSize")]
     enum KawaseBlurRendererSO_KernelSize: i32 {
-        Kernel127 = 5i32,
-        Kernel135 = 6i32,
-        Kernel143 = 7i32,
+        Kernel7 = 0i32,
         Kernel15 = 1i32,
         Kernel23 = 2i32,
         Kernel35 = 3i32,
         Kernel63 = 4i32,
-        Kernel7 = 0i32,
+        Kernel127 = 5i32,
+        Kernel135 = 6i32,
+        Kernel143 = 7i32,
     }
 }
 #[cfg(feature = "cordl_class_KawaseBlurRendererSO+Pass")]
 cordl_type! {
     #[il2cpp("", "KawaseBlurRendererSO/Pass")]
     enum KawaseBlurRendererSO_Pass: i32 {
-        AlphaAndDepthWeights = 4i32,
         AlphaWeights = 0i32,
         Blur = 1i32,
         BlurAndAdd = 2i32,
+        BlurWithAlphaWeights = 3i32,
+        AlphaAndDepthWeights = 4i32,
         BlurGamma = 5i32,
         BlurGammaAndAdd = 6i32,
-        BlurWithAlphaWeights = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_KawaseBlurRendererSO+WeightsType")]
 cordl_type! {
     #[il2cpp("", "KawaseBlurRendererSO/WeightsType")]
     enum KawaseBlurRendererSO_WeightsType: i32 {
-        AlphaAndDepthWeights = 2i32,
-        AlphaWeights = 1i32,
         None = 0i32,
+        AlphaWeights = 1i32,
+        AlphaAndDepthWeights = 2i32,
     }
 }

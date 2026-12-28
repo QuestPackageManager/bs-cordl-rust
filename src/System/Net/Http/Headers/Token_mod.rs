@@ -28,15 +28,15 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Net.Http.Headers", "Token/Type")]
     enum Token_Type: i32 {
-        End = 1i32,
         Error = 0i32,
-        OpenParens = 9i32,
+        End = 1i32,
+        Token = 2i32,
         QuotedString = 3i32,
-        SeparatorComma = 8i32,
-        SeparatorDash = 7i32,
         SeparatorEqual = 4i32,
         SeparatorSemicolon = 5i32,
         SeparatorSlash = 6i32,
-        Token = 2i32,
+        SeparatorDash = 7i32,
+        SeparatorComma = 8i32,
+        OpenParens = 9i32,
     }
 }

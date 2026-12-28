@@ -31,6 +31,10 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
+        accessors {
+            safe fn Along, set_Along: u64 = 0x0;
+            safe fn Adouble, set_Adouble: f64 = 0x0;
+        }
     }
 }
 #[cfg(feature = "cordl_class_LiteNetLib+Utils+FastBitConverter+ConverterHelperFloat")]
@@ -39,6 +43,10 @@ cordl_type! {
     struct FastBitConverter_ConverterHelperFloat, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<4, u32>,
+        }
+        accessors {
+            safe fn Aint, set_Aint: i32 = 0x0;
+            safe fn Afloat, set_Afloat: f32 = 0x0;
         }
     }
 }

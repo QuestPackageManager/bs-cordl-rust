@@ -43,6 +43,9 @@ cordl_type! {
             pub validForParseAsNumber: bool,
             pub validForParseAsCurrency: bool,
         }
+        consts {
+            InvalidNumberStyles: i32 = -1024i32;
+        }
         methods {
             inst fn Clone() -> __il::Gc<__il::Il2CppObject>;
             inst fn GetFormat(formatType: __il::Gc<crate::System::Type>) -> __il::Gc<__il::Il2CppObject>;

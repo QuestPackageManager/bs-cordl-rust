@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "InstanceCullerSplitDebugCounter")]
     enum InstanceCullerSplitDebugCounter: i32 {
-        Count = 3i32,
-        DrawCommands = 2i32,
         VisibleInstances = 0i32,
         VisiblePrimitives = 1i32,
+        DrawCommands = 2i32,
+        Count = 3i32,
     }
 }

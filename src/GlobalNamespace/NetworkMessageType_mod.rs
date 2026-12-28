@@ -3,12 +3,12 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "NetworkMessageType")]
     enum NetworkMessageType: u8 {
-        GameplayRpc = 1u8,
         MenuRpc = 0u8,
+        GameplayRpc = 1u8,
         NodePoseSyncState = 2u8,
-        NodePoseSyncStateDelta = 4u8,
-        OptionalAvatarData = 6u8,
         ScoreSyncState = 3u8,
+        NodePoseSyncStateDelta = 4u8,
         ScoreSyncStateDelta = 5u8,
+        OptionalAvatarData = 6u8,
     }
 }

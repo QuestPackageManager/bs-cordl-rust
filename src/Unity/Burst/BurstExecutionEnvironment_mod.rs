@@ -5,5 +5,7 @@ cordl_type! {
     enum BurstExecutionEnvironment: i32 {
         Default = 0i32,
         Deterministic = 1i32,
+        ;
+        NonDeterministic = Default,
     }
 }

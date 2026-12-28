@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ComputeQueueType")]
     enum ComputeQueueType: i32 {
-        Background = 1i32,
         Default = 0i32,
+        Background = 1i32,
         Urgent = 2i32,
     }
 }

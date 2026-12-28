@@ -94,10 +94,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "LocalServerConnectionManager/ConnectionState")]
     enum LocalServerConnectionManager_ConnectionState: i32 {
-        Connected = 2i32,
-        Connecting = 1i32,
-        Disconnecting = 3i32,
         Unconnected = 0i32,
+        Connecting = 1i32,
+        Connected = 2i32,
+        Disconnecting = 3i32,
     }
 }
 #[cfg(

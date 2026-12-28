@@ -51,10 +51,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "MultiplayerLobbyConnectionController/LobbyConnectionState")]
     enum MultiplayerLobbyConnectionController_LobbyConnectionState: i32 {
-        Connected = 2i32,
-        Connecting = 1i32,
-        ConnectionFailed = 3i32,
         None = 0i32,
+        Connecting = 1i32,
+        Connected = 2i32,
+        ConnectionFailed = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_MultiplayerLobbyConnectionController+LobbyConnectionType")]
@@ -62,8 +62,8 @@ cordl_type! {
     #[il2cpp("", "MultiplayerLobbyConnectionController/LobbyConnectionType")]
     enum MultiplayerLobbyConnectionController_LobbyConnectionType: i32 {
         None = 0i32,
-        PartyClient = 2i32,
         PartyHost = 1i32,
+        PartyClient = 2i32,
         QuickPlay = 3i32,
     }
 }

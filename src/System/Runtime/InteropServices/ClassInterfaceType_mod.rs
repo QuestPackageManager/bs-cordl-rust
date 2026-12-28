@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Runtime.InteropServices", "ClassInterfaceType")]
     enum ClassInterfaceType: i32 {
+        None = 0i32,
         AutoDispatch = 1i32,
         AutoDual = 2i32,
-        None = 0i32,
     }
 }

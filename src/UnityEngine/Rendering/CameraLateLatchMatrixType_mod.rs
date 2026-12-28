@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "CameraLateLatchMatrixType")]
     enum CameraLateLatchMatrixType: i32 {
-        InverseView = 1i32,
-        InverseViewProjection = 3i32,
         View = 0i32,
+        InverseView = 1i32,
         ViewProjection = 2i32,
+        InverseViewProjection = 3i32,
     }
 }

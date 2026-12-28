@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "HandleAxis")]
     enum HandleAxis: i32 {
-        Free = 8i32,
         X = 1i32,
         Y = 2i32,
         Z = 4i32,
+        Free = 8i32,
     }
 }

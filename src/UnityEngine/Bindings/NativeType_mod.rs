@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Bindings", "NativeType")]
     enum NativeType: i32 {
-        Custom = 1i32,
         ScriptingObjectPtr = 0i32,
+        Custom = 1i32,
     }
 }

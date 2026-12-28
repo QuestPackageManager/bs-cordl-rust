@@ -3,12 +3,12 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "DebugLightingFeatureFlags")]
     enum DebugLightingFeatureFlags: i32 {
-        AdditionalLights = 4i32,
-        AmbientOcclusion = 32i32,
-        Emission = 16i32,
+        None = 0i32,
         GlobalIllumination = 1i32,
         MainLight = 2i32,
-        None = 0i32,
+        AdditionalLights = 4i32,
         VertexLighting = 8i32,
+        Emission = 16i32,
+        AmbientOcclusion = 32i32,
     }
 }

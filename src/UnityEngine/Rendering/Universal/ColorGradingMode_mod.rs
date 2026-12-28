@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ColorGradingMode")]
     enum ColorGradingMode: i32 {
-        HighDynamicRange = 1i32,
         LowDynamicRange = 0i32,
+        HighDynamicRange = 1i32,
     }
 }

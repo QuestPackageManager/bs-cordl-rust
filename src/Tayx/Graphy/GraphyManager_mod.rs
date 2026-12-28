@@ -163,8 +163,8 @@ cordl_type! {
     #[il2cpp("Tayx.Graphy", "GraphyManager/LookForAudioListener")]
     enum GraphyManager_LookForAudioListener: i32 {
         ALWAYS = 0i32,
-        NEVER = 2i32,
         ON_SCENE_LOAD = 1i32,
+        NEVER = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_Tayx+Graphy+GraphyManager+Mode")]
@@ -179,11 +179,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Tayx.Graphy", "GraphyManager/ModulePosition")]
     enum GraphyManager_ModulePosition: i32 {
-        BOTTOM_LEFT = 3i32,
-        BOTTOM_RIGHT = 2i32,
-        FREE = 4i32,
-        TOP_LEFT = 1i32,
         TOP_RIGHT = 0i32,
+        TOP_LEFT = 1i32,
+        BOTTOM_RIGHT = 2i32,
+        BOTTOM_LEFT = 3i32,
+        FREE = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_Tayx+Graphy+GraphyManager+ModulePreset")]
@@ -191,37 +191,37 @@ cordl_type! {
     #[il2cpp("Tayx.Graphy", "GraphyManager/ModulePreset")]
     enum GraphyManager_ModulePreset: i32 {
         FPS_BASIC = 0i32,
-        FPS_BASIC_ADVANCED_FULL = 11i32,
+        FPS_TEXT = 1i32,
         FPS_FULL = 2i32,
+        FPS_TEXT_RAM_TEXT = 3i32,
+        FPS_FULL_RAM_TEXT = 4i32,
         FPS_FULL_RAM_FULL = 5i32,
+        FPS_TEXT_RAM_TEXT_AUDIO_TEXT = 6i32,
+        FPS_FULL_RAM_TEXT_AUDIO_TEXT = 7i32,
+        FPS_FULL_RAM_FULL_AUDIO_TEXT = 8i32,
         FPS_FULL_RAM_FULL_AUDIO_FULL = 9i32,
         FPS_FULL_RAM_FULL_AUDIO_FULL_ADVANCED_FULL = 10i32,
-        FPS_FULL_RAM_FULL_AUDIO_TEXT = 8i32,
-        FPS_FULL_RAM_TEXT = 4i32,
-        FPS_FULL_RAM_TEXT_AUDIO_TEXT = 7i32,
-        FPS_TEXT = 1i32,
-        FPS_TEXT_RAM_TEXT = 3i32,
-        FPS_TEXT_RAM_TEXT_AUDIO_TEXT = 6i32,
+        FPS_BASIC_ADVANCED_FULL = 11i32,
     }
 }
 #[cfg(feature = "cordl_class_Tayx+Graphy+GraphyManager+ModuleState")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy", "GraphyManager/ModuleState")]
     enum GraphyManager_ModuleState: i32 {
-        BACKGROUND = 3i32,
-        BASIC = 2i32,
         FULL = 0i32,
-        OFF = 4i32,
         TEXT = 1i32,
+        BASIC = 2i32,
+        BACKGROUND = 3i32,
+        OFF = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_Tayx+Graphy+GraphyManager+ModuleType")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy", "GraphyManager/ModuleType")]
     enum GraphyManager_ModuleType: i32 {
-        ADVANCED = 3i32,
-        AUDIO = 2i32,
         FPS = 0i32,
         RAM = 1i32,
+        AUDIO = 2i32,
+        ADVANCED = 3i32,
     }
 }

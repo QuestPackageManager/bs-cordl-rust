@@ -21,19 +21,19 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine", "GUILayoutOption/Type")]
     enum GUILayoutOption_Type: i32 {
-        alignEnd = 10i32,
-        alignJustify = 11i32,
-        alignMiddle = 9i32,
-        alignStart = 8i32,
-        equalSize = 12i32,
-        fixedHeight = 1i32,
         fixedWidth = 0i32,
-        maxHeight = 5i32,
+        fixedHeight = 1i32,
+        minWidth = 2i32,
         maxWidth = 3i32,
         minHeight = 4i32,
-        minWidth = 2i32,
-        spacing = 13i32,
-        stretchHeight = 7i32,
+        maxHeight = 5i32,
         stretchWidth = 6i32,
+        stretchHeight = 7i32,
+        alignStart = 8i32,
+        alignMiddle = 9i32,
+        alignEnd = 10i32,
+        alignJustify = 11i32,
+        equalSize = 12i32,
+        spacing = 13i32,
     }
 }

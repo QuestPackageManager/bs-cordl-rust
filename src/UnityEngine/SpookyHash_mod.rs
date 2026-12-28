@@ -26,6 +26,12 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
+        accessors {
+            unsafe fn p8, set_p8: __il::Gc<__il::Il2CppObject> = 0x0;
+            unsafe fn p32, set_p32: __il::Gc<__il::Il2CppObject> = 0x0;
+            unsafe fn p64, set_p64: __il::Gc<__il::Il2CppObject> = 0x0;
+            safe fn i, set_i: u64 = 0x0;
+        }
         methods {
             inst fn _ctor(p8: __il::Gc<__il::Il2CppObject>) = ".ctor";
         }

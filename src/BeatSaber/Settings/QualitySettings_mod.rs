@@ -45,27 +45,27 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("BeatSaber.Settings", "QualitySettings/MainEffectOption")]
     enum QualitySettings_MainEffectOption: i32 {
+        Off = 0i32,
         Game = 1i32,
         LightBaking = 2i32,
-        Off = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_BeatSaber+Settings+QualitySettings+MirrorQuality")]
 cordl_type! {
     #[il2cpp("BeatSaber.Settings", "QualitySettings/MirrorQuality")]
     enum QualitySettings_MirrorQuality: i32 {
-        High = 3i32,
+        Off = 0i32,
         Low = 1i32,
         Medium = 2i32,
-        Off = 0i32,
+        High = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_BeatSaber+Settings+QualitySettings+ObstacleQuality")]
 cordl_type! {
     #[il2cpp("BeatSaber.Settings", "QualitySettings/ObstacleQuality")]
     enum QualitySettings_ObstacleQuality: i32 {
-        High = 2i32,
         Low = 0i32,
         Medium = 1i32,
+        High = 2i32,
     }
 }

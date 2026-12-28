@@ -45,11 +45,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXMouseEventBinder/Activation")]
     enum VFXMouseEventBinder_Activation: i32 {
+        OnMouseUp = 0i32,
         OnMouseDown = 1i32,
-        OnMouseDrag = 5i32,
         OnMouseEnter = 2i32,
         OnMouseExit = 3i32,
         OnMouseOver = 4i32,
-        OnMouseUp = 0i32,
+        OnMouseDrag = 5i32,
     }
 }

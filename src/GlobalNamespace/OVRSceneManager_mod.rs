@@ -136,10 +136,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRSceneManager/LoadSceneModelResult")]
     enum OVRSceneManager_LoadSceneModelResult: i32 {
-        FailureScenePermissionNotGranted = -1i32,
-        FailureUnexpectedError = -2i32,
-        NoSceneModelToLoad = 1i32,
         Success = 0i32,
+        NoSceneModelToLoad = 1i32,
+        FailureUnexpectedError = -2i32,
+        FailureScenePermissionNotGranted = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRSceneManager+LogForwarder")]

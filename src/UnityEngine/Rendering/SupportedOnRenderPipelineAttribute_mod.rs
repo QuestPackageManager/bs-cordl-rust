@@ -28,8 +28,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "SupportedOnRenderPipelineAttribute/SupportedMode")]
     enum SupportedOnRenderPipelineAttribute_SupportedMode: i32 {
+        Unsupported = 0i32,
         Supported = 1i32,
         SupportedByBaseClass = 2i32,
-        Unsupported = 0i32,
     }
 }

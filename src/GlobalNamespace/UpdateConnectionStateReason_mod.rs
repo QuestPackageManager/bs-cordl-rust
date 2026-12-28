@@ -3,15 +3,15 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "UpdateConnectionStateReason")]
     enum UpdateConnectionStateReason: i32 {
-        Connected = 2i32,
-        ConnectionFailed = 8i32,
         Init = 0i32,
-        ManualDisconnect = 6i32,
-        OnDestroy = 9i32,
         PlayerOrderChanged = 1i32,
-        RemoteDisconnect = 7i32,
-        StartDedicatedServer = 4i32,
+        Connected = 2i32,
         StartSession = 3i32,
+        StartDedicatedServer = 4i32,
         SyncTimeInitialized = 5i32,
+        ManualDisconnect = 6i32,
+        RemoteDisconnect = 7i32,
+        ConnectionFailed = 8i32,
+        OnDestroy = 9i32,
     }
 }

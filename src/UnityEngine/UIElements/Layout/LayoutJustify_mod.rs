@@ -3,11 +3,11 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.Layout", "LayoutJustify")]
     enum LayoutJustify: i32 {
+        FlexStart = 0i32,
         Center = 1i32,
         FlexEnd = 2i32,
-        FlexStart = 0i32,
-        SpaceAround = 4i32,
         SpaceBetween = 3i32,
+        SpaceAround = 4i32,
         SpaceEvenly = 5i32,
     }
 }

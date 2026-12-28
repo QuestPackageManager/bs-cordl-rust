@@ -103,14 +103,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR", "OpenXRLoaderBase/LoaderState")]
     enum OpenXRLoaderBase_LoaderState: i32 {
-        DeinitializeAttempted = 7i32,
+        Uninitialized = 0i32,
         InitializeAttempted = 1i32,
         Initialized = 2i32,
         StartAttempted = 3i32,
         Started = 4i32,
         StopAttempted = 5i32,
         Stopped = 6i32,
-        Uninitialized = 0i32,
+        DeinitializeAttempted = 7i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+OpenXRLoaderBase+ReceiveNativeEventDelegate")]

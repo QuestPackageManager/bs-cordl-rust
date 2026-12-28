@@ -55,13 +55,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("HMUI", "AnimatedSwitchView/AnimationState")]
     enum AnimatedSwitchView_AnimationState: i32 {
-        DisablingOff = 32i32,
-        DisablingOn = 16i32,
-        HighlightingOff = 8i32,
-        HighlightingOn = 4i32,
         Idle = 0i32,
-        SwitchingOff = 2i32,
         SwitchingOn = 1i32,
+        SwitchingOff = 2i32,
+        HighlightingOn = 4i32,
+        HighlightingOff = 8i32,
+        DisablingOn = 16i32,
+        DisablingOff = 32i32,
     }
 }
 #[cfg(feature = "cordl_class_HMUI+AnimatedSwitchView+ColorBlock")]

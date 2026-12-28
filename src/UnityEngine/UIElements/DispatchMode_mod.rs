@@ -5,5 +5,7 @@ cordl_type! {
     enum DispatchMode: i32 {
         Default = 1i32,
         Immediate = 2i32,
+        ;
+        Queued = Default,
     }
 }

@@ -126,10 +126,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "PointerEventData/FramePressState")]
     enum PointerEventData_FramePressState: i32 {
-        NotChanged = 3i32,
         Pressed = 0i32,
-        PressedAndReleased = 2i32,
         Released = 1i32,
+        PressedAndReleased = 2i32,
+        NotChanged = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+PointerEventData+InputButton")]
@@ -137,7 +137,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "PointerEventData/InputButton")]
     enum PointerEventData_InputButton: i32 {
         Left = 0i32,
-        Middle = 2i32,
         Right = 1i32,
+        Middle = 2i32,
     }
 }

@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("BGNet.Core", "DeliveryMethod")]
     enum DeliveryMethod: u8 {
-        ReliableOrdered = 1u8,
         Unreliable = 0u8,
+        ReliableOrdered = 1u8,
     }
 }

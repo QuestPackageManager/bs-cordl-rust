@@ -6,5 +6,9 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
+        accessors {
+            safe fn dbl, set_dbl: f64 = 0x0;
+            safe fn uu, set_uu: u64 = 0x0;
+        }
     }
 }

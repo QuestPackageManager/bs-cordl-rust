@@ -44,6 +44,10 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
+        accessors {
+            unsafe fn pGetComponentState, set_pGetComponentState: __il::Gc<crate::OVR::OpenVR::IVRRenderModels__GetComponentState> = 0x0;
+            unsafe fn pGetComponentStatePacked, set_pGetComponentStatePacked: __il::Gc<crate::OVR::OpenVR::CVRRenderModels__GetComponentStatePacked> = 0x0;
+        }
     }
 }
 #[cfg(feature = "cordl_class_OVR+OpenVR+CVRRenderModels+_GetComponentStatePacked")]

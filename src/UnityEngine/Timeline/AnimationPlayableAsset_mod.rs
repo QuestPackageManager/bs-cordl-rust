@@ -84,9 +84,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "AnimationPlayableAsset/LoopMode")]
     enum AnimationPlayableAsset_LoopMode: i32 {
-        Off = 2i32,
-        On = 1i32,
         UseSourceAsset = 0i32,
+        On = 1i32,
+        Off = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+AnimationPlayableAsset+Versions")]

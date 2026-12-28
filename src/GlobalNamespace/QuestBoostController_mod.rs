@@ -37,9 +37,9 @@ cordl_type! {
     #[il2cpp("", "QuestBoostController/BoostModeReason")]
     enum QuestBoostController_BoostModeReason: i32 {
         DontBoost = 0i32,
-        FrameTimeThreshold = 8i32,
-        Loading = 4i32,
-        Requested = 16i32,
         StartupWindow = 2i32,
+        Loading = 4i32,
+        FrameTimeThreshold = 8i32,
+        Requested = 16i32,
     }
 }

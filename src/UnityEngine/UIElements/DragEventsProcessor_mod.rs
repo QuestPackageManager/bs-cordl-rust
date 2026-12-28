@@ -47,8 +47,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "DragEventsProcessor/DragState")]
     enum DragEventsProcessor_DragState: i32 {
+        None = 0i32,
         CanStartDrag = 1i32,
         Dragging = 2i32,
-        None = 0i32,
     }
 }

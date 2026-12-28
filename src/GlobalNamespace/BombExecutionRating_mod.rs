@@ -21,7 +21,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "BombExecutionRating/Rating")]
     enum BombExecutionRating_Rating: i32 {
-        NotGood = 1i32,
         OK = 0i32,
+        NotGood = 1i32,
     }
 }

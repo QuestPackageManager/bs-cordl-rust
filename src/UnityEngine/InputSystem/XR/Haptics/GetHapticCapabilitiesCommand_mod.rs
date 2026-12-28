@@ -9,6 +9,15 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<28, u32>,
         }
+        accessors {
+            safe fn baseCommand, set_baseCommand: crate::UnityEngine::InputSystem::LowLevel::InputDeviceCommand = 0x0;
+            safe fn numChannels, set_numChannels: u32 = 0x8;
+            safe fn supportsImpulse, set_supportsImpulse: bool = 0xc;
+            safe fn supportsBuffer, set_supportsBuffer: bool = 0xd;
+            safe fn frequencyHz, set_frequencyHz: u32 = 0x10;
+            safe fn maxBufferSize, set_maxBufferSize: u32 = 0x14;
+            safe fn optimalBufferSize, set_optimalBufferSize: u32 = 0x18;
+        }
         consts {
             kSize: i32 = 28i32;
         }

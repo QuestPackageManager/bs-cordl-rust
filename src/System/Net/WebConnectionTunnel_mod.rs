@@ -51,8 +51,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Net", "WebConnectionTunnel/NtlmAuthState")]
     enum WebConnectionTunnel_NtlmAuthState: i32 {
-        Challenge = 1i32,
         None = 0i32,
+        Challenge = 1i32,
         Response = 2i32,
     }
 }

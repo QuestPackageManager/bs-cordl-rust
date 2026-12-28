@@ -9,6 +9,20 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<56, u64>,
         }
+        accessors {
+            safe fn touchId, set_touchId: i32 = 0x0;
+            safe fn position, set_position: crate::UnityEngine::Vector2 = 0x4;
+            safe fn delta, set_delta: crate::UnityEngine::Vector2 = 0xc;
+            safe fn pressure, set_pressure: f32 = 0x14;
+            safe fn radius, set_radius: crate::UnityEngine::Vector2 = 0x18;
+            safe fn phaseId, set_phaseId: u8 = 0x20;
+            safe fn tapCount, set_tapCount: u8 = 0x21;
+            safe fn displayIndex, set_displayIndex: u8 = 0x22;
+            safe fn flags, set_flags: u8 = 0x23;
+            safe fn updateStepCount, set_updateStepCount: u32 = 0x24;
+            safe fn startTime, set_startTime: f64 = 0x28;
+            safe fn startPosition, set_startPosition: crate::UnityEngine::Vector2 = 0x30;
+        }
         consts {
             kSizeInBytes: i32 = 56i32;
         }

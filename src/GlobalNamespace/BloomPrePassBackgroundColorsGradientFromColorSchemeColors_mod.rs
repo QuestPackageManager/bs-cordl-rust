@@ -47,8 +47,8 @@ cordl_type! {
     #[il2cpp("", "BloomPrePassBackgroundColorsGradientFromColorSchemeColors/EnvironmentColor")]
     enum BloomPrePassBackgroundColorsGradientFromColorSchemeColors_EnvironmentColor: i32 {
         Color0 = 0i32,
-        Color0Boost = 2i32,
         Color1 = 1i32,
+        Color0Boost = 2i32,
         Color1Boost = 3i32,
     }
 }

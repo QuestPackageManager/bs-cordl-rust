@@ -169,17 +169,17 @@ cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ScrollView/NestedInteractionKind")]
     enum ScrollView_NestedInteractionKind: i32 {
         Default = 0i32,
-        ForwardScrolling = 2i32,
         StopScrolling = 1i32,
+        ForwardScrolling = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+ScrollView+TouchScrollBehavior")]
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ScrollView/TouchScrollBehavior")]
     enum ScrollView_TouchScrollBehavior: i32 {
-        Clamped = 2i32,
-        Elastic = 1i32,
         Unrestricted = 0i32,
+        Elastic = 1i32,
+        Clamped = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+ScrollView+TouchScrollingResult")]
@@ -187,8 +187,8 @@ cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ScrollView/TouchScrollingResult")]
     enum ScrollView_TouchScrollingResult: i32 {
         Apply = 0i32,
-        Block = 2i32,
         Forward = 1i32,
+        Block = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+ScrollView+UxmlFactory")]

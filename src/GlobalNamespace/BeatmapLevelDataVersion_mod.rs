@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "BeatmapLevelDataVersion")]
     enum BeatmapLevelDataVersion: i32 {
-        NoEnvironmentKeywords = 1i32,
         Original = 0i32,
+        NoEnvironmentKeywords = 1i32,
     }
 }

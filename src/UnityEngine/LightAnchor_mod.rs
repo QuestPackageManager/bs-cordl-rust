@@ -66,7 +66,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine", "LightAnchor/UpDirection")]
     enum LightAnchor_UpDirection: i32 {
-        Local = 1i32,
         World = 0i32,
+        Local = 1i32,
     }
 }

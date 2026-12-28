@@ -29,16 +29,16 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "EnvironmentSizeData/CeilingType")]
     enum EnvironmentSizeData_CeilingType: i32 {
-        LowCeiling = 1i32,
         NoCeiling = 0i32,
+        LowCeiling = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_EnvironmentSizeData+FloorType")]
 cordl_type! {
     #[il2cpp("", "EnvironmentSizeData/FloorType")]
     enum EnvironmentSizeData_FloorType: i32 {
-        CloseTo0 = 1i32,
         NoFloor = 0i32,
+        CloseTo0 = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_EnvironmentSizeData+TrackLaneType")]

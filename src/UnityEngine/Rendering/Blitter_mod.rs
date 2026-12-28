@@ -70,8 +70,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "Blitter/BlitColorAndDepthPassNames")]
     enum Blitter_BlitColorAndDepthPassNames: i32 {
-        ColorAndDepth = 1i32,
         ColorOnly = 0i32,
+        ColorAndDepth = 1i32,
         DepthOnly = 2i32,
     }
 }
@@ -84,28 +84,28 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "Blitter/BlitShaderPassNames")]
     enum Blitter_BlitShaderPassNames: i32 {
-        Bilinear = 1i32,
-        BilinearCubeToOctahedralPadding = 22i32,
-        BilinearQuad = 3i32,
-        BilinearQuadAlpha = 19i32,
-        BilinearQuadLuminance = 18i32,
-        BilinearQuadPadding = 5i32,
-        BilinearQuadPaddingAlphaBlend = 10i32,
-        BilinearQuadPaddingAlphaBlendOctahedral = 13i32,
-        BilinearQuadPaddingAlphaBlendRepeat = 12i32,
-        BilinearQuadPaddingOctahedral = 8i32,
-        BilinearQuadPaddingRepeat = 7i32,
-        BilinearQuadRed = 20i32,
-        CubeToOctahedral = 14i32,
-        CubeToOctahedralAlpha = 16i32,
-        CubeToOctahedralLuminance = 15i32,
-        CubeToOctahedralRed = 17i32,
         Nearest = 0i32,
-        NearestCubeToOctahedralPadding = 21i32,
+        Bilinear = 1i32,
         NearestQuad = 2i32,
+        BilinearQuad = 3i32,
         NearestQuadPadding = 4i32,
-        NearestQuadPaddingAlphaBlend = 9i32,
-        NearestQuadPaddingAlphaBlendRepeat = 11i32,
+        BilinearQuadPadding = 5i32,
         NearestQuadPaddingRepeat = 6i32,
+        BilinearQuadPaddingRepeat = 7i32,
+        BilinearQuadPaddingOctahedral = 8i32,
+        NearestQuadPaddingAlphaBlend = 9i32,
+        BilinearQuadPaddingAlphaBlend = 10i32,
+        NearestQuadPaddingAlphaBlendRepeat = 11i32,
+        BilinearQuadPaddingAlphaBlendRepeat = 12i32,
+        BilinearQuadPaddingAlphaBlendOctahedral = 13i32,
+        CubeToOctahedral = 14i32,
+        CubeToOctahedralLuminance = 15i32,
+        CubeToOctahedralAlpha = 16i32,
+        CubeToOctahedralRed = 17i32,
+        BilinearQuadLuminance = 18i32,
+        BilinearQuadAlpha = 19i32,
+        BilinearQuadRed = 20i32,
+        NearestCubeToOctahedralPadding = 21i32,
+        BilinearCubeToOctahedralPadding = 22i32,
     }
 }

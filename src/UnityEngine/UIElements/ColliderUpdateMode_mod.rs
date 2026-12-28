@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ColliderUpdateMode")]
     enum ColliderUpdateMode: i32 {
-        Keep = 1i32,
         MatchBoundingBox = 0i32,
+        Keep = 1i32,
         MatchDocumentRect = 2i32,
     }
 }

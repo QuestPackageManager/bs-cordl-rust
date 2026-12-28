@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("OVR.OpenVR", "EVROverlayIntersectionMaskPrimitiveType")]
     enum EVROverlayIntersectionMaskPrimitiveType: i32 {
-        OverlayIntersectionPrimitiveType_Circle = 1i32,
         OverlayIntersectionPrimitiveType_Rectangle = 0i32,
+        OverlayIntersectionPrimitiveType_Circle = 1i32,
     }
 }

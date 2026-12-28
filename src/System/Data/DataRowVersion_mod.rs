@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Data", "DataRowVersion")]
     enum DataRowVersion: i32 {
-        Current = 512i32,
-        Default = 1536i32,
         Original = 256i32,
+        Current = 512i32,
         Proposed = 1024i32,
+        Default = 1536i32,
     }
 }

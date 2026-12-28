@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Xml", "XmlNodeChangedAction")]
     enum XmlNodeChangedAction: i32 {
-        Change = 2i32,
         Insert = 0i32,
         Remove = 1i32,
+        Change = 2i32,
     }
 }

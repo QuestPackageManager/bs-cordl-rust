@@ -3,10 +3,10 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "LightShadowResolution")]
     enum LightShadowResolution: i32 {
-        FromQualitySettings = -1i32,
-        High = 2i32,
         Low = 0i32,
         Medium = 1i32,
+        High = 2i32,
         VeryHigh = 3i32,
+        FromQualitySettings = -1i32,
     }
 }

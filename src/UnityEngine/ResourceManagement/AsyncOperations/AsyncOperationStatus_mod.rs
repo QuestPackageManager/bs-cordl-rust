@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.AsyncOperations", "AsyncOperationStatus")]
     enum AsyncOperationStatus: i32 {
-        Failed = 2i32,
         None = 0i32,
         Succeeded = 1i32,
+        Failed = 2i32,
     }
 }

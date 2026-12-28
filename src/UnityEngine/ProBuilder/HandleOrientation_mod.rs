@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "HandleOrientation")]
     enum HandleOrientation: i32 {
-        ActiveElement = 2i32,
-        ActiveObject = 1i32,
         World = 0i32,
+        ActiveObject = 1i32,
+        ActiveElement = 2i32,
     }
 }

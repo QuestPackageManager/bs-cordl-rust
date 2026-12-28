@@ -48,10 +48,10 @@ cordl_type! {
         Following = 6i32,
         FollowingSibling = 7i32,
         Namespace = 8i32,
-        None = 13i32,
         Parent = 9i32,
         Preceding = 10i32,
         PrecedingSibling = 11i32,
-        _cordl_Self = 12i32,
+        _cordl_Self = 12i32 => "Self",
+        None = 13i32,
     }
 }

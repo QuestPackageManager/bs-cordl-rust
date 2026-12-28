@@ -141,9 +141,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "VRControllersRecorder/Mode")]
     enum VRControllersRecorder_Mode: i32 {
-        Off = 2i32,
-        Playback = 1i32,
         Record = 0i32,
+        Playback = 1i32,
+        Off = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_VRControllersRecorder+SavedData")]

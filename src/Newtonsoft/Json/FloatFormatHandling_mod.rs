@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "FloatFormatHandling")]
     enum FloatFormatHandling: i32 {
-        DefaultValue = 2i32,
         String = 0i32,
         Symbol = 1i32,
+        DefaultValue = 2i32,
     }
 }

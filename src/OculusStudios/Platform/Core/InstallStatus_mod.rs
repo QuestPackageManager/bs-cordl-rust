@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("OculusStudios.Platform.Core", "InstallStatus")]
     enum InstallStatus: i32 {
+        NotInstalled = 0i32,
         Downloading = 1i32,
         Installed = 2i32,
-        NotInstalled = 0i32,
     }
 }

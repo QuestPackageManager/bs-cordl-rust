@@ -156,8 +156,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("OVRSimpleJSON", "JSONNode/Enumerator/Type")]
     enum JSONNode_Enumerator_Type: i32 {
-        Array = 1i32,
         None = 0i32,
+        Array = 1i32,
         Object = 2i32,
     }
 }

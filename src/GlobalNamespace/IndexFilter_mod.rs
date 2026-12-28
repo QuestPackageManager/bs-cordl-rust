@@ -45,17 +45,17 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "IndexFilter/IndexFilterLimitAlsoAffectType")]
     enum IndexFilter_IndexFilterLimitAlsoAffectType: i32 {
-        Distribution = 2i32,
-        Duration = 1i32,
         None = 0i32,
+        Duration = 1i32,
+        Distribution = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_IndexFilter+IndexFilterRandomType")]
 cordl_type! {
     #[il2cpp("", "IndexFilter/IndexFilterRandomType")]
     enum IndexFilter_IndexFilterRandomType: i32 {
-        KeepOrder = 1i32,
         NoRandom = 0i32,
+        KeepOrder = 1i32,
         RandomElements = 2i32,
     }
 }

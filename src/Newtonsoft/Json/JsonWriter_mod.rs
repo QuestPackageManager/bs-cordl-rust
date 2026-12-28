@@ -238,16 +238,16 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "JsonWriter/State")]
     enum JsonWriter_State: i32 {
-        Array = 5i32,
-        ArrayStart = 4i32,
-        Closed = 8i32,
-        Constructor = 7i32,
-        ConstructorStart = 6i32,
-        Error = 9i32,
-        Object = 3i32,
-        ObjectStart = 2i32,
-        Property = 1i32,
         Start = 0i32,
+        Property = 1i32,
+        ObjectStart = 2i32,
+        Object = 3i32,
+        ArrayStart = 4i32,
+        Array = 5i32,
+        ConstructorStart = 6i32,
+        Constructor = 7i32,
+        Closed = 8i32,
+        Error = 9i32,
     }
 }
 #[cfg(

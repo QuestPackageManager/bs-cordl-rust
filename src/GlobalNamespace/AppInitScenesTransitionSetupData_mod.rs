@@ -25,9 +25,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "AppInitScenesTransitionSetupData/AppInitOverrideStartType")]
     enum AppInitScenesTransitionSetupData_AppInitOverrideStartType: i32 {
+        DoNotOverride = 0i32,
         Default = 1i32,
         DirectlyToMenu = 2i32,
-        DoNotOverride = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_AppInitScenesTransitionSetupData+AppInitSceneSetupData")]

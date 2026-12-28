@@ -142,13 +142,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BaseSlider`1/SliderKey")]
     enum BaseSlider_1_SliderKey<TValueType>: i32 {
+        None = 0i32,
+        Lowest = 1i32,
+        LowerPage = 2i32,
+        Lower = 3i32,
         Higher = 4i32,
         HigherPage = 5i32,
         Highest = 6i32,
-        Lower = 3i32,
-        LowerPage = 2i32,
-        Lowest = 1i32,
-        None = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+BaseSlider_1+UxmlTraits_1")]

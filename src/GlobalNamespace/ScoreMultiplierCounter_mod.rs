@@ -26,8 +26,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "ScoreMultiplierCounter/MultiplierEventType")]
     enum ScoreMultiplierCounter_MultiplierEventType: i32 {
-        Negative = 2i32,
-        Neutral = 1i32,
         Positive = 0i32,
+        Neutral = 1i32,
+        Negative = 2i32,
     }
 }

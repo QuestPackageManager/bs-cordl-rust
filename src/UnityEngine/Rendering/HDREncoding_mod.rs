@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "HDREncoding")]
     enum HDREncoding: i32 {
-        Gamma22 = 4i32,
-        Linear = 3i32,
-        PQ = 2i32,
         sRGB = 0i32,
+        PQ = 2i32,
+        Linear = 3i32,
+        Gamma22 = 4i32,
     }
 }

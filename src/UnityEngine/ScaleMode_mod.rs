@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "ScaleMode")]
     enum ScaleMode: i32 {
+        StretchToFill = 0i32,
         ScaleAndCrop = 1i32,
         ScaleToFit = 2i32,
-        StretchToFill = 0i32,
     }
 }

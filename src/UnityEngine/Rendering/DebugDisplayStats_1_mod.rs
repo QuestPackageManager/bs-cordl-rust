@@ -57,7 +57,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DebugDisplayStats`1/DebugProfilingType")]
     enum DebugDisplayStats_1_DebugProfilingType<TProfileId>: i32 {
         CPU = 0i32,
-        GPU = 2i32,
         InlineCPU = 1i32,
+        GPU = 2i32,
     }
 }

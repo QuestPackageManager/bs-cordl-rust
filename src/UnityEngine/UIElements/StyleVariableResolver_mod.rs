@@ -56,8 +56,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "StyleVariableResolver/Result")]
     enum StyleVariableResolver_Result: i32 {
+        Valid = 0i32,
         Invalid = 1i32,
         NotFound = 2i32,
-        Valid = 0i32,
     }
 }

@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "PickingMode")]
     enum PickingMode: i32 {
-        Ignore = 1i32,
         Position = 0i32,
+        Ignore = 1i32,
     }
 }

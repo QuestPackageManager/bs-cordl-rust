@@ -98,12 +98,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features", "OpenXRInteractionFeature/ActionType")]
     enum OpenXRInteractionFeature_ActionType: i32 {
+        Binary = 0i32,
         Axis1D = 1i32,
         Axis2D = 2i32,
-        Binary = 0i32,
-        Count = 5i32,
         Pose = 3i32,
         Vibrate = 4i32,
+        Count = 5i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+OpenXRInteractionFeature+DeviceConfig")]

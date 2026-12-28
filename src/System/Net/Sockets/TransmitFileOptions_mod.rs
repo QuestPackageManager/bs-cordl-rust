@@ -3,11 +3,11 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Net.Sockets", "TransmitFileOptions")]
     enum TransmitFileOptions: i32 {
+        UseDefaultWorkerThread = 0i32,
         Disconnect = 1i32,
         ReuseSocket = 2i32,
-        UseDefaultWorkerThread = 0i32,
-        UseKernelApc = 32i32,
-        UseSystemThread = 16i32,
         WriteBehind = 4i32,
+        UseSystemThread = 16i32,
+        UseKernelApc = 32i32,
     }
 }

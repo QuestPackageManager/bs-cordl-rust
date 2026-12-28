@@ -74,9 +74,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "MinMaxSlider/DragState")]
     enum MinMaxSlider_DragState: i32 {
+        MinThumb = 0i32,
         MaxThumb = 1i32,
         MiddleThumb = 2i32,
-        MinThumb = 0i32,
         NoThumb = 3i32,
     }
 }

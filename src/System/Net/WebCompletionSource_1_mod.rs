@@ -53,9 +53,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Net", "WebCompletionSource`1/Status")]
     enum WebCompletionSource_1_Status<T>: i32 {
-        Canceled = 2i32,
-        Completed = 1i32,
-        Faulted = 3i32,
         Running = 0i32,
+        Completed = 1i32,
+        Canceled = 2i32,
+        Faulted = 3i32,
     }
 }

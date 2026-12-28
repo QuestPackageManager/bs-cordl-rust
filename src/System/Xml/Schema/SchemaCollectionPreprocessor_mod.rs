@@ -63,8 +63,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "SchemaCollectionPreprocessor/Compositor")]
     enum SchemaCollectionPreprocessor_Compositor: i32 {
-        Import = 2i32,
-        Include = 1i32,
         Root = 0i32,
+        Include = 1i32,
+        Import = 2i32,
     }
 }

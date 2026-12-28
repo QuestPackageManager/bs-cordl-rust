@@ -36,10 +36,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Globalization", "DateTimeFormatInfoScanner/FoundDatePattern")]
     enum DateTimeFormatInfoScanner_FoundDatePattern: i32 {
-        FoundDayPatternFlag = 4i32,
-        FoundMonthPatternFlag = 2i32,
-        FoundYMDPatternFlag = 7i32,
-        FoundYearPatternFlag = 1i32,
         None = 0i32,
+        FoundYearPatternFlag = 1i32,
+        FoundMonthPatternFlag = 2i32,
+        FoundDayPatternFlag = 4i32,
+        FoundYMDPatternFlag = 7i32,
     }
 }

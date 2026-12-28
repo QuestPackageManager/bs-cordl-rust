@@ -34,8 +34,8 @@ cordl_type! {
     #[il2cpp("HMUI", "NavigationController/Alignment")]
     enum NavigationController_Alignment: i32 {
         Beginning = 0i32,
-        End = 2i32,
         Middle = 1i32,
+        End = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_HMUI+NavigationController+Orientation")]

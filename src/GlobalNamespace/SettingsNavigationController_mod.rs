@@ -30,8 +30,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "SettingsNavigationController/FinishAction")]
     enum SettingsNavigationController_FinishAction: i32 {
-        Apply = 2i32,
+        _cordl_Ok = 0i32 => "Ok",
         Cancel = 1i32,
-        _cordl_Ok = 0i32,
+        Apply = 2i32,
     }
 }

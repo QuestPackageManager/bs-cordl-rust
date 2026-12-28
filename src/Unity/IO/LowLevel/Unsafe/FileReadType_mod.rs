@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Unity.IO.LowLevel.Unsafe", "FileReadType")]
     enum FileReadType: i32 {
-        Async = 1i32,
         Sync = 0i32,
+        Async = 1i32,
     }
 }

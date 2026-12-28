@@ -10,8 +10,6 @@ cordl_type! {
         Bulgarian = 4i32,
         Catalan = 5i32,
         Chinese = 6i32,
-        ChineseSimplified = 40i32,
-        ChineseTraditional = 41i32,
         Czech = 7i32,
         Danish = 8i32,
         Dutch = 9i32,
@@ -23,7 +21,6 @@ cordl_type! {
         German = 15i32,
         Greek = 16i32,
         Hebrew = 17i32,
-        Hindi = 42i32,
         Hungarian = 18i32,
         Icelandic = 19i32,
         Indonesian = 20i32,
@@ -45,7 +42,10 @@ cordl_type! {
         Thai = 36i32,
         Turkish = 37i32,
         Ukrainian = 38i32,
-        Unknown = 43i32,
         Vietnamese = 39i32,
+        ChineseSimplified = 40i32,
+        ChineseTraditional = 41i32,
+        Hindi = 42i32,
+        Unknown = 43i32,
     }
 }

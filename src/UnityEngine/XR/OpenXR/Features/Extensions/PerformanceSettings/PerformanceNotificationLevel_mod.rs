@@ -5,8 +5,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features.Extensions.PerformanceSettings", "PerformanceNotificationLevel")]
     enum PerformanceNotificationLevel: i32 {
-        Impaired = 75i32,
         Normal = 0i32,
         Warning = 25i32,
+        Impaired = 75i32,
     }
 }

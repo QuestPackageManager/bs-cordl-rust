@@ -45,8 +45,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine", "TextAsset/CreateOptions")]
     enum TextAsset_CreateOptions: i32 {
-        CreateNativeObject = 1i32,
         None = 0i32,
+        CreateNativeObject = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+TextAsset+EncodingUtility")]

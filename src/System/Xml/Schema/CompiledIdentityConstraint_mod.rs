@@ -29,8 +29,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "CompiledIdentityConstraint/ConstraintRole")]
     enum CompiledIdentityConstraint_ConstraintRole: i32 {
+        Unique = 0i32,
         Key = 1i32,
         Keyref = 2i32,
-        Unique = 0i32,
     }
 }

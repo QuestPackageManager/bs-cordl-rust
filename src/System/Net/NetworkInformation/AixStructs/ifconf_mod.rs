@@ -6,5 +6,9 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }
+        accessors {
+            safe fn ifc_len, set_ifc_len: i32 = 0x0;
+            safe fn ifc_buf, set_ifc_buf: crate::System::IntPtr = 0x8;
+        }
     }
 }

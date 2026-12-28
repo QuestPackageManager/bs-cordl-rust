@@ -209,15 +209,15 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "XmlWellFormedWriter/AttributeValueCache/ItemType")]
     enum XmlWellFormedWriter_AttributeValueCache_ItemType: i32 {
-        CharEntity = 1i32,
         EntityRef = 0i32,
-        Raw = 6i32,
-        RawChars = 7i32,
+        CharEntity = 1i32,
+        SurrogateCharEntity = 2i32,
+        Whitespace = 3i32,
         String = 4i32,
         StringChars = 5i32,
-        SurrogateCharEntity = 2i32,
+        Raw = 6i32,
+        RawChars = 7i32,
         ValueString = 8i32,
-        Whitespace = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlWellFormedWriter+ElementScope")]
@@ -259,10 +259,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "XmlWellFormedWriter/NamespaceKind")]
     enum XmlWellFormedWriter_NamespaceKind: i32 {
-        Implied = 2i32,
-        NeedToWrite = 1i32,
-        Special = 3i32,
         Written = 0i32,
+        NeedToWrite = 1i32,
+        Implied = 2i32,
+        Special = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlWellFormedWriter+NamespaceResolverProxy")]
@@ -288,70 +288,70 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "XmlWellFormedWriter/SpecialAttribute")]
     enum XmlWellFormedWriter_SpecialAttribute: i32 {
-        DefaultXmlns = 1i32,
         No = 0i32,
+        DefaultXmlns = 1i32,
         PrefixedXmlns = 2i32,
-        XmlLang = 4i32,
         XmlSpace = 3i32,
+        XmlLang = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlWellFormedWriter+State")]
 cordl_type! {
     #[il2cpp("System.Xml", "XmlWellFormedWriter/State")]
     enum XmlWellFormedWriter_State: i32 {
-        AfterRootEle = 7i32,
-        AfterRootLevelAttr = 14i32,
-        Attribute = 8i32,
-        B64Attribute = 6i32,
-        B64Content = 5i32,
-        Closed = 15i32,
-        Content = 4i32,
+        Start = 0i32,
+        TopLevel = 1i32,
         Document = 2i32,
         Element = 3i32,
-        EndAttrEEle = 108i32,
-        EndAttrSAttr = 111i32,
-        EndAttrSCont = 109i32,
-        EndAttrSEle = 107i32,
-        EndDocument = 10i32,
-        Error = 16i32,
-        PostB64Attr = 113i32,
-        PostB64Cont = 112i32,
-        PostB64RootAttr = 114i32,
-        RootLevelAttr = 11i32,
-        RootLevelB64Attr = 13i32,
-        RootLevelSpecAttr = 12i32,
+        Content = 4i32,
+        B64Content = 5i32,
+        B64Attribute = 6i32,
+        AfterRootEle = 7i32,
+        Attribute = 8i32,
         SpecialAttr = 9i32,
-        Start = 0i32,
+        EndDocument = 10i32,
+        RootLevelAttr = 11i32,
+        RootLevelSpecAttr = 12i32,
+        RootLevelB64Attr = 13i32,
+        AfterRootLevelAttr = 14i32,
+        Closed = 15i32,
+        Error = 16i32,
         StartContent = 101i32,
-        StartContentB64 = 103i32,
         StartContentEle = 102i32,
+        StartContentB64 = 103i32,
         StartDoc = 104i32,
         StartDocEle = 106i32,
-        StartFragB64 = 117i32,
-        StartFragCont = 116i32,
+        EndAttrSEle = 107i32,
+        EndAttrEEle = 108i32,
+        EndAttrSCont = 109i32,
+        EndAttrSAttr = 111i32,
+        PostB64Cont = 112i32,
+        PostB64Attr = 113i32,
+        PostB64RootAttr = 114i32,
         StartFragEle = 115i32,
+        StartFragCont = 116i32,
+        StartFragB64 = 117i32,
         StartRootLevelAttr = 118i32,
-        TopLevel = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlWellFormedWriter+Token")]
 cordl_type! {
     #[il2cpp("System.Xml", "XmlWellFormedWriter/Token")]
     enum XmlWellFormedWriter_Token: i32 {
-        AtomicValue = 11i32,
-        Base64 = 12i32,
-        CData = 10i32,
+        StartDocument = 0i32,
+        EndDocument = 1i32,
+        PI = 2i32,
         Comment = 3i32,
         Dtd = 4i32,
-        EndAttribute = 8i32,
-        EndDocument = 1i32,
-        EndElement = 6i32,
-        PI = 2i32,
-        RawData = 13i32,
-        StartAttribute = 7i32,
-        StartDocument = 0i32,
         StartElement = 5i32,
+        EndElement = 6i32,
+        StartAttribute = 7i32,
+        EndAttribute = 8i32,
         Text = 9i32,
+        CData = 10i32,
+        AtomicValue = 11i32,
+        Base64 = 12i32,
+        RawData = 13i32,
         Whitespace = 14i32,
     }
 }

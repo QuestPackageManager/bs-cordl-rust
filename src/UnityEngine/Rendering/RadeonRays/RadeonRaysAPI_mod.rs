@@ -11,6 +11,9 @@ cordl_type! {
             pub buildTopLevelBvh: __il::Gc<crate::UnityEngine::Rendering::RadeonRays::HlbvhTopLevelBuilder>,
             pub restructureBvh: __il::Gc<crate::UnityEngine::Rendering::RadeonRays::RestructureBvh>,
         }
+        consts {
+            BufferTarget: crate::UnityEngine::GraphicsBuffer_Target = <crate::UnityEngine::GraphicsBuffer_Target>::Structured;
+        }
         methods {
             inst fn BuildMeshAccelStruct(cmd: __il::Gc<crate::UnityEngine::Rendering::CommandBuffer>, buildInfo: crate::UnityEngine::Rendering::RadeonRays::MeshBuildInfo, buildFlags: crate::UnityEngine::Rendering::RadeonRays::BuildFlags, scratchBuffer: __il::Gc<crate::UnityEngine::GraphicsBuffer>, result: __il::ByRef<crate::UnityEngine::Rendering::RadeonRays::BottomLevelLevelAccelStruct>);
             inst fn BuildSceneAccelStruct(cmd: __il::Gc<crate::UnityEngine::Rendering::CommandBuffer>, meshAccelStructsBuffer: __il::Gc<crate::UnityEngine::GraphicsBuffer>, instances: __il::Gc<__il::Il2CppArray<crate::UnityEngine::Rendering::RadeonRays::Instance>>, scratchBuffer: __il::Gc<crate::UnityEngine::GraphicsBuffer>) -> crate::UnityEngine::Rendering::RadeonRays::TopLevelAccelStruct;

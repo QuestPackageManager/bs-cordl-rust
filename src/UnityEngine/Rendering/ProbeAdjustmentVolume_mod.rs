@@ -54,14 +54,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeAdjustmentVolume/Mode")]
     enum ProbeAdjustmentVolume_Mode: i32 {
-        ApplyVirtualOffset = 2i32,
-        IntensityScale = 99i32,
         InvalidateProbes = 0i32,
-        OverrideRenderingLayerMask = 6i32,
-        OverrideSampleCount = 5i32,
-        OverrideSkyDirection = 4i32,
         OverrideValidityThreshold = 1i32,
+        ApplyVirtualOffset = 2i32,
         OverrideVirtualOffsetSettings = 3i32,
+        OverrideSkyDirection = 4i32,
+        OverrideSampleCount = 5i32,
+        OverrideRenderingLayerMask = 6i32,
+        IntensityScale = 99i32,
     }
 }
 #[cfg(
@@ -70,8 +70,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeAdjustmentVolume/RenderingLayerMaskOperation")]
     enum ProbeAdjustmentVolume_RenderingLayerMaskOperation: i32 {
-        Add = 1i32,
         Override = 0i32,
+        Add = 1i32,
         Remove = 2i32,
     }
 }
@@ -87,8 +87,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeAdjustmentVolume/Version")]
     enum ProbeAdjustmentVolume_Version: i32 {
-        Count = 2i32,
         Initial = 0i32,
         Mode = 1i32,
+        Count = 2i32,
     }
 }

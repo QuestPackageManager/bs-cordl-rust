@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Runtime.Serialization.Formatters.Binary", "InternalObjectTypeE")]
     enum InternalObjectTypeE: i32 {
-        Array = 2i32,
         Empty = 0i32,
         Object = 1i32,
+        Array = 2i32,
     }
 }

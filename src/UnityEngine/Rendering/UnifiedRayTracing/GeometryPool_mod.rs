@@ -34,7 +34,9 @@ cordl_type! {
             pub m_PendingCmds: i32,
         }
         consts {
+            IndexBufferTarget: crate::UnityEngine::GraphicsBuffer_Target = <crate::UnityEngine::GraphicsBuffer_Target>::Structured;
             InvalidHandle: i32 = -1i32;
+            VertexBufferTarget: crate::UnityEngine::GraphicsBuffer_Target = <crate::UnityEngine::GraphicsBuffer_Target>::Structured;
             kMaxThreadGroupsPerDispatch: i32 = 65535i32;
             kThreadGroupSize: i32 = 256i32;
         }

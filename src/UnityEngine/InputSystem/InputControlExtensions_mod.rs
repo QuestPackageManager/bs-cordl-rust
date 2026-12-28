@@ -124,11 +124,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputControlExtensions/Enumerate")]
     enum InputControlExtensions_Enumerate: i32 {
-        IgnoreControlsInCurrentState = 2i32,
         IgnoreControlsInDefaultState = 1i32,
+        IgnoreControlsInCurrentState = 2i32,
+        IncludeSyntheticControls = 4i32,
         IncludeNoisyControls = 8i32,
         IncludeNonLeafControls = 16i32,
-        IncludeSyntheticControls = 4i32,
     }
 }
 #[cfg(

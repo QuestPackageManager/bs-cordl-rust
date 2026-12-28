@@ -40,10 +40,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "NoteCutInfo/FailReason")]
     enum NoteCutInfo_FailReason: i32 {
-        CutHarder = 3i32,
         None = 0i32,
         TooSoon = 1i32,
         WrongColor = 2i32,
+        CutHarder = 3i32,
         WrongDirection = 4i32,
     }
 }

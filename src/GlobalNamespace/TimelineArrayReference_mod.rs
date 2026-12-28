@@ -25,10 +25,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "TimelineArrayReference/ArrayTypes")]
     enum TimelineArrayReference_ArrayTypes: i32 {
-        Canvas = 2i32,
-        DirectionalLight = 4i32,
-        TextMeshPro = 3i32,
-        Transform = 1i32,
         TubeLight = 0i32,
+        Transform = 1i32,
+        Canvas = 2i32,
+        TextMeshPro = 3i32,
+        DirectionalLight = 4i32,
     }
 }

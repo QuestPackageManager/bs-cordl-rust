@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "Formatting")]
     enum Formatting: i32 {
-        Indented = 1i32,
         None = 0i32,
+        Indented = 1i32,
     }
 }

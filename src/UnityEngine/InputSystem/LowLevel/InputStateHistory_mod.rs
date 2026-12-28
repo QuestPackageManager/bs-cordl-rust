@@ -153,6 +153,13 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<24, u64>,
         }
+        accessors {
+            safe fn _cordl_time, set__cordl_time: f64 = 0x0;
+            safe fn version, set_version: u32 = 0x8;
+            safe fn controlIndex, set_controlIndex: i32 = 0xc;
+            unsafe fn m_StateWithoutControlIndex, set_m_StateWithoutControlIndex: crate::UnityEngine::InputSystem::LowLevel::InputStateHistory_RecordHeader__m_StateWithoutControlIndex_e__FixedBuffer = 0xc;
+            safe fn m_StateWithControlIndex, set_m_StateWithControlIndex: crate::UnityEngine::InputSystem::LowLevel::InputStateHistory_RecordHeader__m_StateWithControlIndex_e__FixedBuffer = 0x10;
+        }
         consts {
             kSizeWithControlIndex: i32 = 16i32;
             kSizeWithoutControlIndex: i32 = 12i32;

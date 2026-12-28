@@ -22,10 +22,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "UserInfo/Platform")]
     enum UserInfo_Platform: i32 {
+        Test = 0i32,
+        Steam = 1i32,
         Oculus = 2i32,
         PS4 = 3i32,
         PS5 = 4i32,
-        Steam = 1i32,
-        Test = 0i32,
     }
 }

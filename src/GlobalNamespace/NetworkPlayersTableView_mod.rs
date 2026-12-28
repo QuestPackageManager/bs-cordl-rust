@@ -64,7 +64,7 @@ cordl_type! {
     #[il2cpp("", "NetworkPlayersTableView/CellInfo/CellType")]
     enum NetworkPlayersTableView_CellInfo_CellType: i32 {
         Header = 0i32,
-        Options = 2i32,
         Player = 1i32,
+        Options = 2i32,
     }
 }

@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BindingSourceSelectionMode")]
     enum BindingSourceSelectionMode: i32 {
-        AutoAssign = 1i32,
         Manual = 0i32,
+        AutoAssign = 1i32,
     }
 }

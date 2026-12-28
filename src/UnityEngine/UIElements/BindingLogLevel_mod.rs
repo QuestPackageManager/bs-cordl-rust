@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BindingLogLevel")]
     enum BindingLogLevel: i32 {
-        All = 2i32,
         None = 0i32,
         Once = 1i32,
+        All = 2i32,
     }
 }

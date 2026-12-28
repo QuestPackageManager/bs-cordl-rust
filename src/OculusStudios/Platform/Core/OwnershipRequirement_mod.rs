@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("OculusStudios.Platform.Core", "OwnershipRequirement")]
     enum OwnershipRequirement: i32 {
-        AllChildren = 2i32,
+        _cordl_Self = 0i32 => "Self",
         AnyChildren = 1i32,
-        _cordl_Self = 0i32,
+        AllChildren = 2i32,
     }
 }

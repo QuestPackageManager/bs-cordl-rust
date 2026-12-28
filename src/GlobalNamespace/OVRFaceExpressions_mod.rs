@@ -17,6 +17,10 @@ cordl_type! {
             pub _currentFaceVisemesState: crate::GlobalNamespace::OVRPlugin_FaceVisemesState,
             pub _onPermissionGranted: __il::Gc<crate::System::Action_1<__il::Gc<__il::Il2CppString>>>,
         }
+        consts {
+            FaceTrackingPermission: crate::GlobalNamespace::OVRPermissionsRequester_Permission = <crate::GlobalNamespace::OVRPermissionsRequester_Permission>::FaceTracking;
+            RecordAudioPermission: crate::GlobalNamespace::OVRPermissionsRequester_Permission = <crate::GlobalNamespace::OVRPermissionsRequester_Permission>::RecordAudio;
+        }
         types {
             #[cfg(feature = "OVRFaceExpressions+FaceExpression")]
             pub FaceExpression = crate::GlobalNamespace::OVRFaceExpressions_FaceExpression;
@@ -96,7 +100,6 @@ cordl_type! {
         EyesLookUpR = 21i32,
         InnerBrowRaiserL = 22i32,
         InnerBrowRaiserR = 23i32,
-        Invalid = -1i32,
         JawDrop = 24i32,
         JawSidewaysLeft = 25i32,
         JawSidewaysRight = 26i32,
@@ -126,24 +129,25 @@ cordl_type! {
         LipsToward = 50i32,
         LowerLipDepressorL = 51i32,
         LowerLipDepressorR = 52i32,
-        Max = 70i32,
         MouthLeft = 53i32,
         MouthRight = 54i32,
         NoseWrinklerL = 55i32,
         NoseWrinklerR = 56i32,
         OuterBrowRaiserL = 57i32,
         OuterBrowRaiserR = 58i32,
-        TongueBackDorsalVelar = 67i32,
-        TongueFrontDorsalPalate = 65i32,
-        TongueMidDorsalPalate = 66i32,
-        TongueOut = 68i32,
-        TongueRetreat = 69i32,
-        TongueTipAlveolar = 64i32,
-        TongueTipInterdental = 63i32,
         UpperLidRaiserL = 59i32,
         UpperLidRaiserR = 60i32,
         UpperLipRaiserL = 61i32,
         UpperLipRaiserR = 62i32,
+        TongueTipInterdental = 63i32,
+        TongueTipAlveolar = 64i32,
+        TongueFrontDorsalPalate = 65i32,
+        TongueMidDorsalPalate = 66i32,
+        TongueBackDorsalVelar = 67i32,
+        TongueOut = 68i32,
+        TongueRetreat = 69i32,
+        Max = 70i32,
+        Invalid = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRFaceExpressions+FaceExpressionsEnumerator")]
@@ -175,40 +179,40 @@ cordl_type! {
     #[il2cpp("", "OVRFaceExpressions/FaceRegionConfidence")]
     enum OVRFaceExpressions_FaceRegionConfidence: i32 {
         Lower = 0i32,
-        Max = 2i32,
         Upper = 1i32,
+        Max = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRFaceExpressions+FaceTrackingDataSource")]
 cordl_type! {
     #[il2cpp("", "OVRFaceExpressions/FaceTrackingDataSource")]
     enum OVRFaceExpressions_FaceTrackingDataSource: i32 {
+        Visual = 0i32,
         Audio = 1i32,
         Count = 2i32,
-        Visual = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRFaceExpressions+FaceViseme")]
 cordl_type! {
     #[il2cpp("", "OVRFaceExpressions/FaceViseme")]
     enum OVRFaceExpressions_FaceViseme: i32 {
-        AA = 10i32,
-        CH = 6i32,
-        Count = 15i32,
-        DD = 4i32,
-        E = 11i32,
+        SIL = 0i32,
+        PP = 1i32,
         FF = 2i32,
-        IH = 12i32,
-        Invalid = -1i32,
+        TH = 3i32,
+        DD = 4i32,
         KK = 5i32,
+        CH = 6i32,
+        SS = 7i32,
         NN = 8i32,
+        RR = 9i32,
+        AA = 10i32,
+        E = 11i32,
+        IH = 12i32,
         OH = 13i32,
         OU = 14i32,
-        PP = 1i32,
-        RR = 9i32,
-        SIL = 0i32,
-        SS = 7i32,
-        TH = 3i32,
+        Count = 15i32,
+        Invalid = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRFaceExpressions+WeightProvider")]

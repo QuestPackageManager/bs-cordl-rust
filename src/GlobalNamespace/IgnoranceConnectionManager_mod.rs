@@ -144,10 +144,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "IgnoranceConnectionManager/ConnectionState")]
     enum IgnoranceConnectionManager_ConnectionState: i32 {
-        Connected = 1i32,
         Connecting = 0i32,
-        Disconnected = 3i32,
+        Connected = 1i32,
         Disconnecting = 2i32,
+        Disconnected = 3i32,
         Disposed = 4i32,
     }
 }

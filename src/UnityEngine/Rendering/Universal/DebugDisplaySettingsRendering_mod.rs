@@ -134,9 +134,9 @@ cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "DebugDisplaySettingsRendering/TaaDebugMode")]
     enum DebugDisplaySettingsRendering_TaaDebugMode: i32 {
         None = 0i32,
-        ShowClampedHistory = 3i32,
         ShowRawFrame = 1i32,
         ShowRawFrameNoJitter = 2i32,
+        ShowClampedHistory = 3i32,
     }
 }
 #[cfg(

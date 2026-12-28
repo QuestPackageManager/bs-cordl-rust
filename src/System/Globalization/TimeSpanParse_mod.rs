@@ -46,10 +46,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Globalization", "TimeSpanParse/ParseFailureKind")]
     enum TimeSpanParse_ParseFailureKind: u8 {
+        None = 0u8,
         ArgumentNull = 1u8,
         Format = 2u8,
         FormatWithParameter = 3u8,
-        None = 0u8,
         Overflow = 4u8,
     }
 }
@@ -77,11 +77,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Globalization", "TimeSpanParse/TTT")]
     enum TimeSpanParse_TTT: u8 {
-        End = 1u8,
         None = 0u8,
+        End = 1u8,
         Num = 2u8,
-        NumOverflow = 4u8,
         Sep = 3u8,
+        NumOverflow = 4u8,
     }
 }
 #[cfg(feature = "cordl_class_System+Globalization+TimeSpanParse+TimeSpanRawInfo")]
@@ -150,10 +150,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Globalization", "TimeSpanParse/TimeSpanStandardStyles")]
     enum TimeSpanParse_TimeSpanStandardStyles: u8 {
-        Any = 3u8,
+        None = 0u8,
         Invariant = 1u8,
         Localized = 2u8,
-        None = 0u8,
+        Any = 3u8,
         RequireFull = 4u8,
     }
 }

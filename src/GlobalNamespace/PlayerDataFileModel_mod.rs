@@ -11,7 +11,10 @@ cordl_type! {
             pub _environmentsListModel: __il::Gc<crate::GlobalNamespace::EnvironmentsListModel>,
         }
         consts {
+            kOverrideStoragePreference: crate::GlobalNamespace::StoragePreference = <crate::GlobalNamespace::StoragePreference>::Local;
             kPlayerDataFileName: &'static str = "PlayerData.dat";
+            kStorageLoadPreference: crate::GlobalNamespace::StoragePreference = <crate::GlobalNamespace::StoragePreference>::Cloud;
+            kStorageSavePreference: crate::GlobalNamespace::StoragePreference = <crate::GlobalNamespace::StoragePreference>::Cloud;
         }
         methods {
             inst fn ColorOverrideTypeFromSaveData(c: crate::GlobalNamespace::PlayerSaveData_ColorOverrideType) -> crate::GlobalNamespace::ColorOverrideType;

@@ -73,7 +73,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.UI", "VirtualMouseInput/CursorMode")]
     enum VirtualMouseInput_CursorMode: i32 {
-        HardwareCursorIfAvailable = 1i32,
         SoftwareCursor = 0i32,
+        HardwareCursorIfAvailable = 1i32,
     }
 }

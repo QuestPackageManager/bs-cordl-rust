@@ -33,13 +33,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.Layout", "LayoutNodeData/FlexStatus")]
     enum LayoutNodeData_FlexStatus: i32 {
-        DependsOnParentSize = 64i32,
-        Fixed = 8i32,
-        HasNewLayout = 4i32,
         IsDirty = 1i32,
-        MaxViolation = 32i32,
+        HasNewLayout = 4i32,
+        Fixed = 8i32,
         MinViolation = 16i32,
-        UsesBaseline = 256i32,
+        MaxViolation = 32i32,
+        DependsOnParentSize = 64i32,
         UsesMeasure = 128i32,
+        UsesBaseline = 256i32,
     }
 }

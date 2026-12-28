@@ -5,8 +5,8 @@ cordl_type! {
     enum ParticleSystemGradientMode: i32 {
         Color = 0i32,
         Gradient = 1i32,
-        RandomColor = 4i32,
         TwoColors = 2i32,
         TwoGradients = 3i32,
+        RandomColor = 4i32,
     }
 }

@@ -22,12 +22,12 @@ cordl_type! {
     #[il2cpp("UnityEngine.AddressableAssets.Utility", "SerializationUtilities/ObjectType")]
     enum SerializationUtilities_ObjectType: i32 {
         AsciiString = 0i32,
-        Hash128 = 5i32,
-        Int32 = 4i32,
-        JsonObject = 7i32,
-        Type = 6i32,
+        UnicodeString = 1i32,
         UInt16 = 2i32,
         UInt32 = 3i32,
-        UnicodeString = 1i32,
+        Int32 = 4i32,
+        Hash128 = 5i32,
+        Type = 6i32,
+        JsonObject = 7i32,
     }
 }

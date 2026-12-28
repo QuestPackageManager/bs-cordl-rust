@@ -105,8 +105,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "XmlBinaryReader/ArrayState")]
     enum XmlBinaryReader_ArrayState: i32 {
-        Content = 2i32,
-        Element = 1i32,
         None = 0i32,
+        Element = 1i32,
+        Content = 2i32,
     }
 }

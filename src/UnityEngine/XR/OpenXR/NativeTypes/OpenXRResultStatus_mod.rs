@@ -38,13 +38,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.NativeTypes", "OpenXRResultStatus/StatusCode")]
     enum OpenXRResultStatus_StatusCode: i32 {
-        PlatformError = -1i32,
+        UnqualifiedSuccess = 0i32,
         PlatformQualifiedSuccess = 1i32,
+        Unsupported = -6i32,
+        ValidationFailure = -5i32,
         ProviderNotStarted = -4i32,
         ProviderUninitialized = -3i32,
         UnknownError = -2i32,
-        UnqualifiedSuccess = 0i32,
-        Unsupported = -6i32,
-        ValidationFailure = -5i32,
+        PlatformError = -1i32,
     }
 }

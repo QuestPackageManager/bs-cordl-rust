@@ -17,7 +17,7 @@ cordl_type! {
             pub m_ContentHash: i32,
         }
         consts {
-            TemplateAliasExistsError: &'static str = "VisualTreeAsset: could not register a template alias for asset `{0}`, alias is already defined for asset \\'{1}\\'";
+            TemplateAliasExistsError: &'static str = "VisualTreeAsset: could not register a template alias for asset `{0}`, alias is already defined for asset '{1}'";
         }
         types {
             #[cfg(feature = "UnityEngine+UIElements+VisualTreeAsset+AssetEntry")]

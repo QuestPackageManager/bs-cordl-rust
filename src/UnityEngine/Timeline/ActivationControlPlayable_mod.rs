@@ -30,9 +30,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "ActivationControlPlayable/InitialState")]
     enum ActivationControlPlayable_InitialState: i32 {
+        Unset = 0i32,
         Active = 1i32,
         Inactive = 2i32,
-        Unset = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+ActivationControlPlayable+PostPlaybackState")]

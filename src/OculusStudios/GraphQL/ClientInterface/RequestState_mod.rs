@@ -3,13 +3,13 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("OculusStudios.GraphQL.ClientInterface", "RequestState")]
     enum RequestState: i32 {
-        Complete = 6i32,
-        Converting = 4i32,
-        Enqueueing = 2i32,
         NotTracked = 0i32,
-        Processing = 3i32,
-        Retrying = 5i32,
         WaitingToAddToDictionary = 1i32,
+        Enqueueing = 2i32,
+        Processing = 3i32,
+        Converting = 4i32,
+        Retrying = 5i32,
+        Complete = 6i32,
         WaitingToRmFromDictionary = 7i32,
     }
 }

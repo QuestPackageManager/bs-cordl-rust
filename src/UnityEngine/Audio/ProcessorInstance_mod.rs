@@ -144,10 +144,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "ProcessorInstance/InitializationFlags")]
     enum ProcessorInstance_InitializationFlags: u32 {
-        UpdateControlAlways = 4u32,
         UpdateControlIfDataIsAvailable = 2u32,
-        UpdateProcessorAlways = 16u32,
+        UpdateControlAlways = 4u32,
         UpdateProcessorIfDataIsAvailable = 8u32,
+        UpdateProcessorAlways = 16u32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Audio+ProcessorInstance+Message")]
@@ -189,8 +189,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Audio", "ProcessorInstance/Response")]
     enum ProcessorInstance_Response: i32 {
-        Handled = 1i32,
         Unhandled = 0i32,
+        Handled = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Audio+ProcessorInstance+UpdateSetting")]
@@ -199,8 +199,8 @@ cordl_type! {
     enum ProcessorInstance_UpdateSetting: i32 {
         Default = 0i32,
         NeverUpdate = 1i32,
-        UpdateAlways = 3i32,
         UpdateIfDataIsAvailable = 2i32,
+        UpdateAlways = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Audio+ProcessorInstance+UpdatedDataContext")]

@@ -19,6 +19,9 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<128, u64>,
         }
+        accessors {
+            safe fn _value, set__value: i64 = 0x40;
+        }
         methods {
             inst fn AtomicAddAndGet(delta: i64) -> i64;
             inst fn AtomicCompareExchange(newValue: i64, comparand: i64) -> bool;

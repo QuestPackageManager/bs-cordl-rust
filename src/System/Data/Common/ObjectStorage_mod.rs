@@ -44,11 +44,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Data.Common", "ObjectStorage/Families")]
     enum ObjectStorage_Families: i32 {
-        ARRAY = 4i32,
-        BOOLEAN = 3i32,
         DATETIME = 0i32,
         NUMBER = 1i32,
         STRING = 2i32,
+        BOOLEAN = 3i32,
+        ARRAY = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Data+Common+ObjectStorage+TempAssemblyComparer")]

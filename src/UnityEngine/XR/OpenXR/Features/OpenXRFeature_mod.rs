@@ -117,35 +117,37 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features", "OpenXRFeature/NativeEvent")]
     enum OpenXRFeature_NativeEvent: i32 {
-        XrBeginSession = 4i32,
-        XrChangedSpaceApp = 6i32,
-        XrDestroyInstance = 9i32,
-        XrDestroySession = 8i32,
-        XrEndSession = 7i32,
-        XrExiting = 16i32,
-        XrFocused = 14i32,
-        XrIdle = 10i32,
-        XrInstanceChanged = 2i32,
-        XrInstanceLossPending = 18i32,
-        XrLossPending = 17i32,
-        XrReady = 11i32,
-        XrRequestGetSystemLoop = 21i32,
-        XrRequestRestartLoop = 20i32,
-        XrRestartRequested = 19i32,
-        XrSessionChanged = 3i32,
-        XrSessionStateChanged = 5i32,
         XrSetupConfigValues = 0i32,
-        XrStopping = 15i32,
-        XrSynchronized = 12i32,
         XrSystemIdChanged = 1i32,
+        XrInstanceChanged = 2i32,
+        XrSessionChanged = 3i32,
+        XrBeginSession = 4i32,
+        XrSessionStateChanged = 5i32,
+        XrChangedSpaceApp = 6i32,
+        XrEndSession = 7i32,
+        XrDestroySession = 8i32,
+        XrDestroyInstance = 9i32,
+        XrIdle = 10i32,
+        XrReady = 11i32,
+        XrSynchronized = 12i32,
         XrVisible = 13i32,
+        XrFocused = 14i32,
+        XrStopping = 15i32,
+        XrExiting = 16i32,
+        XrLossPending = 17i32,
+        XrInstanceLossPending = 18i32,
+        XrRestartRequested = 19i32,
+        XrRequestRestartLoop = 20i32,
+        XrRequestGetSystemLoop = 21i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+Features+OpenXRFeature+StatFlags")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR.Features", "OpenXRFeature/StatFlags")]
     enum OpenXRFeature_StatFlags: i32 {
-        All = 1i32,
         StatOptionNone = 0i32,
+        All = 1i32,
+        ;
+        ClearOnUpdate = All,
     }
 }

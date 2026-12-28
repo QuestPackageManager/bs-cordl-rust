@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Meta.XR.EnvironmentDepth", "OcclusionShadersMode")]
     enum OcclusionShadersMode: i32 {
-        HardOcclusion = 1i32,
         None = 0i32,
+        HardOcclusion = 1i32,
         SoftOcclusion = 2i32,
     }
 }

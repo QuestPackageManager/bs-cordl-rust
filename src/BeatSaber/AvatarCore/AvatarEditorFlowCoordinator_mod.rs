@@ -45,7 +45,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("BeatSaber.AvatarCore", "AvatarEditorFlowCoordinator/FinishAction")]
     enum AvatarEditorFlowCoordinator_FinishAction: i32 {
-        Apply = 1i32,
         Cancel = 0i32,
+        Apply = 1i32,
     }
 }

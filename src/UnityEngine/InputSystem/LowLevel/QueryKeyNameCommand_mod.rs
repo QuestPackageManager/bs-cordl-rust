@@ -9,6 +9,11 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<268, u32>,
         }
+        accessors {
+            safe fn baseCommand, set_baseCommand: crate::UnityEngine::InputSystem::LowLevel::InputDeviceCommand = 0x0;
+            safe fn scanOrKeyCode, set_scanOrKeyCode: i32 = 0x8;
+            safe fn nameBuffer, set_nameBuffer: crate::UnityEngine::InputSystem::LowLevel::QueryKeyNameCommand__nameBuffer_e__FixedBuffer = 0xc;
+        }
         consts {
             kMaxNameLength: i32 = 256i32;
             kSize: i32 = 268i32;

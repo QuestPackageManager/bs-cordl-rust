@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Oculus.Platform", "AccountAgeCategory")]
     enum AccountAgeCategory: i32 {
-        Ad = 3i32,
+        Unknown = 0i32,
         Ch = 1i32,
         Tn = 2i32,
-        Unknown = 0i32,
+        Ad = 3i32,
     }
 }

@@ -37,9 +37,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "ClampedDragger`1/DragDirection")]
     enum ClampedDragger_1_DragDirection<T>: i32 {
-        Free = 4i32,
-        HighToLow = 2i32,
-        LowToHigh = 1i32,
         None = 0i32,
+        LowToHigh = 1i32,
+        HighToLow = 2i32,
+        Free = 4i32,
     }
 }

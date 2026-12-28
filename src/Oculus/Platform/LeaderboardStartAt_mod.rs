@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Oculus.Platform", "LeaderboardStartAt")]
     enum LeaderboardStartAt: i32 {
+        Top = 0i32,
         CenteredOnViewer = 1i32,
         CenteredOnViewerOrTop = 2i32,
-        Top = 0i32,
         Unknown = 3i32,
     }
 }

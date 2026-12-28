@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.TextCore.Text", "AtlasPopulationMode")]
     enum AtlasPopulationMode: i32 {
+        Static = 0i32,
         Dynamic = 1i32,
         DynamicOS = 2i32,
-        Static = 0i32,
     }
 }

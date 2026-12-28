@@ -38,5 +38,10 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }
+        accessors {
+            safe fn DataPointer, set_DataPointer: u64 = 0x0;
+            safe fn Size, set_Size: u32 = 0x8;
+            safe fn Reserved, set_Reserved: i32 = 0xc;
+        }
     }
 }

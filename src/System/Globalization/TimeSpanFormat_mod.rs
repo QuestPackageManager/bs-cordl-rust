@@ -48,8 +48,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Globalization", "TimeSpanFormat/Pattern")]
     enum TimeSpanFormat_Pattern: i32 {
-        Full = 2i32,
-        Minimum = 1i32,
         None = 0i32,
+        Minimum = 1i32,
+        Full = 2i32,
     }
 }

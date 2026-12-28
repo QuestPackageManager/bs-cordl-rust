@@ -24,7 +24,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Net", "ContentDecodeStream/Mode")]
     enum ContentDecodeStream_Mode: i32 {
-        Deflate = 1i32,
         GZip = 0i32,
+        Deflate = 1i32,
     }
 }

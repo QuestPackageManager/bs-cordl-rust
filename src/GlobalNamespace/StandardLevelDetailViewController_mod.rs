@@ -101,14 +101,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "StandardLevelDetailViewController/ContentType")]
     enum StandardLevelDetailViewController_ContentType: i32 {
+        Loading = 0i32,
+        OwnedAndReady = 1i32,
+        NoAllowedDifficultyBeatmap = 2i32,
+        OwnedAndDownloading = 3i32,
         Buy = 4i32,
         BuyInfo = 5i32,
         Error = 6i32,
         Inactive = 7i32,
-        Loading = 0i32,
-        NoAllowedDifficultyBeatmap = 2i32,
-        OwnedAndDownloading = 3i32,
-        OwnedAndReady = 1i32,
     }
 }
 #[cfg(

@@ -56,7 +56,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "XmlSchemaInference/InferenceOption")]
     enum XmlSchemaInference_InferenceOption: i32 {
-        Relaxed = 1i32,
         Restricted = 0i32,
+        Relaxed = 1i32,
     }
 }

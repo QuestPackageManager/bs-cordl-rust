@@ -63,14 +63,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Crypto.Modes", "ChaCha20Poly1305/State")]
     enum ChaCha20Poly1305_State: i32 {
-        DecAad = 6i32,
-        DecData = 7i32,
-        DecFinal = 8i32,
-        DecInit = 5i32,
+        Uninitialized = 0i32,
+        EncInit = 1i32,
         EncAad = 2i32,
         EncData = 3i32,
         EncFinal = 4i32,
-        EncInit = 1i32,
-        Uninitialized = 0i32,
+        DecInit = 5i32,
+        DecAad = 6i32,
+        DecData = 7i32,
+        DecFinal = 8i32,
     }
 }

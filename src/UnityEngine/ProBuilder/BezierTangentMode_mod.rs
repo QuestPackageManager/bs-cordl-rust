@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "BezierTangentMode")]
     enum BezierTangentMode: i32 {
-        Aligned = 1i32,
         Free = 0i32,
+        Aligned = 1i32,
         Mirrored = 2i32,
     }
 }

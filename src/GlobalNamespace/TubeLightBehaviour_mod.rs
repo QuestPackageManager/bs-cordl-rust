@@ -31,7 +31,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "TubeLightBehaviour/ParameterType")]
     enum TubeLightBehaviour_ParameterType: i32 {
-        References = 1i32,
         Values = 0i32,
+        References = 1i32,
     }
 }

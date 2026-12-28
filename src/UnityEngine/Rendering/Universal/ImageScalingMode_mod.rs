@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ImageScalingMode")]
     enum ImageScalingMode: i32 {
-        Downscaling = 2i32,
         None = 0i32,
         Upscaling = 1i32,
+        Downscaling = 2i32,
     }
 }

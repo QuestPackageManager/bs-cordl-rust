@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "AlternatingRowBackground")]
     enum AlternatingRowBackground: i32 {
-        All = 2i32,
-        ContentOnly = 1i32,
         None = 0i32,
+        ContentOnly = 1i32,
+        All = 2i32,
     }
 }

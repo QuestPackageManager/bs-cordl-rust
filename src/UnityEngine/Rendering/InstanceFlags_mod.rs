@@ -3,11 +3,11 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "InstanceFlags")]
     enum InstanceFlags: u8 {
+        None = 0u8,
         AffectsLightmaps = 1u8,
-        HasMeshLod = 8u8,
         IsShadowsOff = 2u8,
         IsShadowsOnly = 4u8,
-        None = 0u8,
+        HasMeshLod = 8u8,
         SmallMeshCulling = 16u8,
     }
 }

@@ -113,21 +113,19 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.TextCore", "RichTextTagParser/TagType")]
     enum RichTextTagParser_TagType: i32 {
-        Action = 40i32,
+        Hyperlink = 0i32,
         Align = 1i32,
         AllCaps = 2i32,
         Alpha = 3i32,
         Bold = 4i32,
         Br = 5i32,
-        CSpace = 7i32,
         Color = 6i32,
-        Cr = 41i32,
+        CSpace = 7i32,
         Font = 8i32,
         FontWeight = 9i32,
         Gradient = 10i32,
-        Hyperlink = 0i32,
-        Indent = 12i32,
         Italic = 11i32,
+        Indent = 12i32,
         LineHeight = 13i32,
         LineIndent = 14i32,
         Link = 15i32,
@@ -136,30 +134,32 @@ cordl_type! {
         MarginLeft = 18i32,
         MarginRight = 19i32,
         Mark = 20i32,
-        Material = 38i32,
         Mspace = 21i32,
-        Nbsp = 44i32,
         NoBr = 22i32,
         NoParse = 23i32,
-        Page = 39i32,
-        Pos = 37i32,
-        Rotate = 36i32,
-        Shy = 45i32,
+        Strikethrough = 24i32,
         Size = 25i32,
         SmallCaps = 26i32,
         Space = 27i32,
         Sprite = 28i32,
-        Strikethrough = 24i32,
         Style = 29i32,
         Subscript = 30i32,
         Superscript = 31i32,
         Underline = 32i32,
-        Unknown = 46i32,
         Uppercase = 33i32,
         VOffset = 34i32,
         Width = 35i32,
-        Zwj = 43i32,
+        Rotate = 36i32,
+        Pos = 37i32,
+        Material = 38i32,
+        Page = 39i32,
+        Action = 40i32,
+        Cr = 41i32,
         Zwsp = 42i32,
+        Zwj = 43i32,
+        Nbsp = 44i32,
+        Shy = 45i32,
+        Unknown = 46i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+TextCore+RichTextTagParser+TagTypeInfo")]
@@ -191,10 +191,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.TextCore", "RichTextTagParser/TagUnitType")]
     enum RichTextTagParser_TagUnitType: i32 {
+        Unknown = 0i32,
+        Pixels = 1i32,
         FontUnits = 2i32,
         Percentage = 3i32,
-        Pixels = 1i32,
-        Unknown = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+TextCore+RichTextTagParser+TagValue")]
@@ -249,26 +249,26 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.TextCore", "RichTextTagParser/TagValueType")]
     enum RichTextTagParser_TagValueType: i32 {
-        BoolValue = 6i32,
-        ColorValue = 3i32,
-        GlyphMetricsValue = 5i32,
         None = 0i32,
         NumericalValue = 1i32,
         StringValue = 2i32,
+        ColorValue = 3i32,
         Vector4Value = 4i32,
+        GlyphMetricsValue = 5i32,
+        BoolValue = 6i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+TextCore+RichTextTagParser+ValueID")]
 cordl_type! {
     #[il2cpp("UnityEngine.TextCore", "RichTextTagParser/ValueID")]
     enum RichTextTagParser_ValueID: i32 {
-        AssetID = 2i32,
         Color = 0i32,
-        GlyphMetrics = 3i32,
-        Gradient = 7i32,
         Padding = 1i32,
+        AssetID = 2i32,
+        GlyphMetrics = 3i32,
         Scale = 4i32,
-        SpriteColor = 6i32,
         Tint = 5i32,
+        SpriteColor = 6i32,
+        Gradient = 7i32,
     }
 }

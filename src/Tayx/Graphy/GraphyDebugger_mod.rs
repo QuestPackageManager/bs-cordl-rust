@@ -58,11 +58,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Tayx.Graphy", "GraphyDebugger/DebugComparer")]
     enum GraphyDebugger_DebugComparer: i32 {
+        Less_than = 0i32,
+        Equals_or_less_than = 1i32,
         Equals = 2i32,
         Equals_or_greater_than = 3i32,
-        Equals_or_less_than = 1i32,
         Greater_than = 4i32,
-        Less_than = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_Tayx+Graphy+GraphyDebugger+DebugCondition")]
@@ -112,22 +112,22 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Tayx.Graphy", "GraphyDebugger/DebugVariable")]
     enum GraphyDebugger_DebugVariable: i32 {
-        Audio_DB = 7i32,
         Fps = 0i32,
-        Fps_Avg = 3i32,
-        Fps_Max = 2i32,
         Fps_Min = 1i32,
+        Fps_Max = 2i32,
+        Fps_Avg = 3i32,
         Ram_Allocated = 4i32,
-        Ram_Mono = 6i32,
         Ram_Reserved = 5i32,
+        Ram_Mono = 6i32,
+        Audio_DB = 7i32,
     }
 }
 #[cfg(feature = "cordl_class_Tayx+Graphy+GraphyDebugger+MessageType")]
 cordl_type! {
     #[il2cpp("Tayx.Graphy", "GraphyDebugger/MessageType")]
     enum GraphyDebugger_MessageType: i32 {
-        Error = 2i32,
         Log = 0i32,
         Warning = 1i32,
+        Error = 2i32,
     }
 }

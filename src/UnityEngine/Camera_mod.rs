@@ -456,11 +456,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine", "Camera/GateFitMode")]
     enum Camera_GateFitMode: i32 {
-        Fill = 3i32,
-        Horizontal = 2i32,
         None = 0i32,
-        Overscan = 4i32,
         Vertical = 1i32,
+        Horizontal = 2i32,
+        Fill = 3i32,
+        Overscan = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Camera+GateFitParameters")]
@@ -482,8 +482,8 @@ cordl_type! {
     #[il2cpp("UnityEngine", "Camera/MonoOrStereoscopicEye")]
     enum Camera_MonoOrStereoscopicEye: i32 {
         Left = 0i32,
-        Mono = 2i32,
         Right = 1i32,
+        Mono = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Camera+ProjectionMatrixMode")]

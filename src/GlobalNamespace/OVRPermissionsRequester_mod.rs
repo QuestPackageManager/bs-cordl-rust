@@ -31,10 +31,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPermissionsRequester/Permission")]
     enum OVRPermissionsRequester_Permission: i32 {
+        FaceTracking = 0i32,
         BodyTracking = 1i32,
         EyeTracking = 2i32,
-        FaceTracking = 0i32,
-        RecordAudio = 4i32,
         Scene = 3i32,
+        RecordAudio = 4i32,
     }
 }

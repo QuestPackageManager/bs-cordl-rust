@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("Unity.Properties", "InstantiationKind")]
     enum InstantiationKind: i32 {
         Activator = 0i32,
-        NotInstantiatable = 2i32,
         PropertyBagOverride = 1i32,
+        NotInstantiatable = 2i32,
     }
 }

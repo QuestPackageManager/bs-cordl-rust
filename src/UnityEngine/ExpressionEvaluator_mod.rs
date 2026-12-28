@@ -65,21 +65,21 @@ cordl_type! {
     #[il2cpp("UnityEngine", "ExpressionEvaluator/Op")]
     enum ExpressionEvaluator_Op: i32 {
         Add = 0i32,
-        Ceil = 12i32,
-        Cos = 9i32,
-        Div = 3i32,
-        Floor = 11i32,
-        Linear = 15i32,
-        _cordl_Mod = 4i32,
+        Sub = 1i32,
         Mul = 2i32,
+        Div = 3i32,
+        _cordl_Mod = 4i32 => "Mod",
         Neg = 5i32,
         Pow = 6i32,
-        Rand = 14i32,
-        Round = 13i32,
-        Sin = 8i32,
         Sqrt = 7i32,
-        Sub = 1i32,
+        Sin = 8i32,
+        Cos = 9i32,
         Tan = 10i32,
+        Floor = 11i32,
+        Ceil = 12i32,
+        Round = 13i32,
+        Rand = 14i32,
+        Linear = 15i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+ExpressionEvaluator+Operator")]

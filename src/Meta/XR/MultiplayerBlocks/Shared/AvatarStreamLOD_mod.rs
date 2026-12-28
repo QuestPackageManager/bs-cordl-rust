@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Meta.XR.MultiplayerBlocks.Shared", "AvatarStreamLOD")]
     enum AvatarStreamLOD: i32 {
-        High = 2i32,
         Low = 0i32,
         Medium = 1i32,
+        High = 2i32,
     }
 }

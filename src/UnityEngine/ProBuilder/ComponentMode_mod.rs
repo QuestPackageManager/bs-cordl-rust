@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "ComponentMode")]
     enum ComponentMode: i32 {
+        Vertex = 0i32,
         Edge = 1i32,
         Face = 2i32,
-        Vertex = 0i32,
     }
 }

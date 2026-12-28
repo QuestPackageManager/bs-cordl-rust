@@ -113,10 +113,10 @@ cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputControl/ControlFlags")]
     enum InputControl_ControlFlags: i32 {
         ConfigUpToDate = 1i32,
-        DontReset = 16i32,
-        IsButton = 8i32,
         IsNoisy = 2i32,
         IsSynthetic = 4i32,
+        IsButton = 8i32,
+        DontReset = 16i32,
         SetupFinished = 32i32,
         UsesStateFromOtherControl = 64i32,
     }

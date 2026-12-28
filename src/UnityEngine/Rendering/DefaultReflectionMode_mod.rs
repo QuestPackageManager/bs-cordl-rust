@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DefaultReflectionMode")]
     enum DefaultReflectionMode: i32 {
-        Custom = 1i32,
         Skybox = 0i32,
+        Custom = 1i32,
     }
 }

@@ -3,10 +3,10 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "RenderingPath")]
     enum RenderingPath: i32 {
+        VertexLit = 0i32,
+        Forward = 1i32,
         DeferredLighting = 2i32,
         DeferredShading = 3i32,
-        Forward = 1i32,
         UsePlayerSettings = -1i32,
-        VertexLit = 0i32,
     }
 }

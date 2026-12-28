@@ -45,9 +45,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "LayoutStyle/Direction")]
     enum LayoutStyle_Direction: i32 {
-        Down = 2i32,
         Left = 0i32,
         Right = 1i32,
+        Down = 2i32,
         Up = 3i32,
     }
 }
@@ -55,9 +55,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger.UserInterface.Generic", "LayoutStyle/Layout")]
     enum LayoutStyle_Layout: i32 {
+        Fixed = 0i32,
         Fill = 1i32,
         FillHorizontal = 2i32,
         FillVertical = 3i32,
-        Fixed = 0i32,
     }
 }

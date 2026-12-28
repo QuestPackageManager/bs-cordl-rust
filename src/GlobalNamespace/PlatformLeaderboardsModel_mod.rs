@@ -67,9 +67,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "PlatformLeaderboardsModel/GetScoresResult")]
     enum PlatformLeaderboardsModel_GetScoresResult: i32 {
+        _cordl_Ok = 0i32 => "Ok",
         Failed = 1i32,
         FailedTooManyRequests = 2i32,
-        _cordl_Ok = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_PlatformLeaderboardsModel+LeaderboardScore")]
@@ -96,18 +96,18 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "PlatformLeaderboardsModel/ScoresScope")]
     enum PlatformLeaderboardsModel_ScoresScope: i32 {
+        Global = 0i32,
         AroundPlayer = 1i32,
         Friends = 2i32,
-        Global = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_PlatformLeaderboardsModel+State")]
 cordl_type! {
     #[il2cpp("", "PlatformLeaderboardsModel/State")]
     enum PlatformLeaderboardsModel_State: i32 {
-        Initialized = 2i32,
-        Initializing = 1i32,
         NotInitialized = 0i32,
+        Initializing = 1i32,
+        Initialized = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_PlatformLeaderboardsModel+UploadScoreCompletionHandler")]
@@ -127,8 +127,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "PlatformLeaderboardsModel/UploadScoreResult")]
     enum PlatformLeaderboardsModel_UploadScoreResult: i32 {
+        _cordl_Ok = 0i32 => "Ok",
         Failed = 1i32,
         FailedTooManyRequests = 2i32,
-        _cordl_Ok = 0i32,
     }
 }

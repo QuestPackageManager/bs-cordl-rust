@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("Newtonsoft.Json.Schema", "UndefinedSchemaIdHandling")]
     enum UndefinedSchemaIdHandling: i32 {
         None = 0i32,
-        UseAssemblyQualifiedName = 2i32,
         UseTypeName = 1i32,
+        UseAssemblyQualifiedName = 2i32,
     }
 }

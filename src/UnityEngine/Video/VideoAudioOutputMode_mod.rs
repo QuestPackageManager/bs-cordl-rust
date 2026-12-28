@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Video", "VideoAudioOutputMode")]
     enum VideoAudioOutputMode: i32 {
-        APIOnly = 3i32,
+        None = 0i32,
         AudioSource = 1i32,
         Direct = 2i32,
-        None = 0i32,
+        APIOnly = 3i32,
     }
 }

@@ -29,14 +29,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "BeatSaberXRFeature/SessionState")]
     enum BeatSaberXRFeature_SessionState: i32 {
-        Exiting = 8i32,
-        Focused = 5i32,
-        Idle = 1i32,
-        Pending = 7i32,
-        Ready = 2i32,
-        Stopping = 6i32,
-        Synchronized = 3i32,
         Unknown = 0i32,
+        Idle = 1i32,
+        Ready = 2i32,
+        Synchronized = 3i32,
         Visible = 4i32,
+        Focused = 5i32,
+        Stopping = 6i32,
+        Pending = 7i32,
+        Exiting = 8i32,
     }
 }

@@ -139,7 +139,7 @@ cordl_type! {
             pub Flags: crate::GlobalNamespace::OVRPlugin_SpaceLocationFlags,
         }
         consts {
-            localToWorldPoseDeprecationMessage: &'static str = "Using this method after \\'await locatable.SetEnabledAsync(true);\\' is error-prone. OVRTask finishes the execution before OVRCameraRig.Update(), so camera will still use a pose from the previous frame. This results in descrepancy when localizing anchors against the stale camera pose.\\nUse an overload with the \\'trackingSpaceToWorldSpaceTransform\\' parameter instead.";
+            localToWorldPoseDeprecationMessage: &'static str = "Using this method after 'await locatable.SetEnabledAsync(true);' is error-prone. OVRTask finishes the execution before OVRCameraRig.Update(), so camera will still use a pose from the previous frame. This results in descrepancy when localizing anchors against the stale camera pose.\nUse an overload with the 'trackingSpaceToWorldSpaceTransform' parameter instead.";
         }
         methods {
             inst fn ComputeWorldPosition_Camera0(camera: __il::Gc<crate::UnityEngine::Camera>) -> crate::System::Nullable_1<crate::UnityEngine::Vector3> = "ComputeWorldPosition";

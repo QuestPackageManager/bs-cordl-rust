@@ -48,12 +48,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "FloatTextureProcessor3DMappingVectorEffectTarget/TextureProcessor3DMapping")]
     enum FloatTextureProcessor3DMappingVectorEffectTarget_TextureProcessor3DMapping: i32 {
-        Emissive = 6i32,
-        RadialDisplacement = 3i32,
-        Rotation = 5i32,
-        Scale = 4i32,
         XDisplacement = 0i32,
         YDisplacement = 1i32,
         ZDisplacement = 2i32,
+        RadialDisplacement = 3i32,
+        Scale = 4i32,
+        Rotation = 5i32,
+        Emissive = 6i32,
     }
 }

@@ -27,8 +27,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Unity.Burst.LowLevel", "BurstCompilerService/BurstLogType")]
     enum BurstCompilerService_BurstLogType: i32 {
-        Error = 2i32,
         Info = 0i32,
         Warning = 1i32,
+        Error = 2i32,
     }
 }

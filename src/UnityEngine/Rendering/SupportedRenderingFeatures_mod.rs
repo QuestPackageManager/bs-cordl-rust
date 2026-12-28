@@ -85,10 +85,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "SupportedRenderingFeatures/LightmapMixedBakeModes")]
     enum SupportedRenderingFeatures_LightmapMixedBakeModes: i32 {
-        IndirectOnly = 1i32,
         None = 0i32,
-        Shadowmask = 4i32,
+        IndirectOnly = 1i32,
         Subtractive = 2i32,
+        Shadowmask = 4i32,
     }
 }
 #[cfg(

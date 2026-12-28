@@ -75,6 +75,8 @@ cordl_type! {
             k_LinkedTemplateAssetOwnerPropertyName: &'static str = "--unity-linked-template-asset-owner";
             k_RootVisualContainerName: &'static str = "rootVisualContainer";
             k_VisualElementAssetPropertyName: &'static str = "--unity-visual-element-asset-property";
+            worldBoundingBoxDirtyDependencies: i32 = 25i32;
+            worldTransformInverseDirtyDependencies: i32 = 3i32;
         }
         types {
             #[cfg(feature = "UnityEngine+UIElements+VisualElement+BaseVisualElementScheduledItem")]
@@ -622,9 +624,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "VisualElement/MeasureMode")]
     enum VisualElement_MeasureMode: i32 {
-        AtMost = 2i32,
-        Exactly = 1i32,
         Undefined = 0i32,
+        Exactly = 1i32,
+        AtMost = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+VisualElement+SimpleScheduledItem")]

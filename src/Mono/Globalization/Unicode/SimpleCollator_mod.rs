@@ -116,11 +116,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Mono.Globalization.Unicode", "SimpleCollator/ExtenderType")]
     enum SimpleCollator_ExtenderType: i32 {
-        Buggy = 4i32,
-        Conditional = 3i32,
         None = 0i32,
         Simple = 1i32,
         Voiced = 2i32,
+        Conditional = 3i32,
+        Buggy = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_Mono+Globalization+Unicode+SimpleCollator+PreviousInfo")]

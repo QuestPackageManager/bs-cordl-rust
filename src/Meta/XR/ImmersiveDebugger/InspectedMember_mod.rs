@@ -10,6 +10,9 @@ cordl_type! {
             pub _SupportedGizmos_k__BackingField: __il::Gc<crate::System::Collections::Generic::List_1<crate::Meta::XR::ImmersiveDebugger::DebugGizmoType>>,
             pub _MemberInfo_k__BackingField: __il::Gc<crate::System::Reflection::MemberInfo>,
         }
+        consts {
+            Flags: i32 = 62i32;
+        }
         methods {
             inst fn Initialize();
             ctor fn New(member: __il::Gc<crate::System::Reflection::MemberInfo>);

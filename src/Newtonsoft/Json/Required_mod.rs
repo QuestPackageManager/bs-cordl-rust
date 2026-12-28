@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "Required")]
     enum Required: i32 {
+        Default = 0i32,
         AllowNull = 1i32,
         Always = 2i32,
-        Default = 0i32,
         DisallowNull = 3i32,
     }
 }

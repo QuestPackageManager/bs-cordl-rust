@@ -35,37 +35,37 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "CommandEvent/Command")]
     enum CommandEvent_Command: i32 {
-        ColorPickerChanged = 21i32,
-        Copy = 2i32,
-        Cut = 1i32,
-        Delete = 9i32,
-        DeselectAll = 5i32,
-        Duplicate = 7i32,
-        EyeDropperCancelled = 20i32,
-        EyeDropperClicked = 19i32,
-        EyeDropperUpdate = 18i32,
-        Find = 11i32,
-        FrameSelected = 22i32,
-        FrameSelectedWithLock = 23i32,
         Invalid = 0i32,
-        InvertSelection = 6i32,
-        ModifierKeysChanged = 17i32,
-        NewKeyboardFocus = 16i32,
-        OnLostFocus = 15i32,
+        Cut = 1i32,
+        Copy = 2i32,
         Paste = 3i32,
-        Rename = 8i32,
         SelectAll = 4i32,
+        DeselectAll = 5i32,
+        InvertSelection = 6i32,
+        Duplicate = 7i32,
+        Rename = 8i32,
+        Delete = 9i32,
+        SoftDelete = 10i32,
+        Find = 11i32,
         SelectChildren = 12i32,
         SelectPrefabRoot = 13i32,
-        SoftDelete = 10i32,
         UndoRedoPerformed = 14i32,
+        OnLostFocus = 15i32,
+        NewKeyboardFocus = 16i32,
+        ModifierKeysChanged = 17i32,
+        EyeDropperUpdate = 18i32,
+        EyeDropperClicked = 19i32,
+        EyeDropperCancelled = 20i32,
+        ColorPickerChanged = 21i32,
+        FrameSelected = 22i32,
+        FrameSelectedWithLock = 23i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputForUI+CommandEvent+Type")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "CommandEvent/Type")]
     enum CommandEvent_Type: i32 {
-        Execute = 2i32,
         Validate = 1i32,
+        Execute = 2i32,
     }
 }

@@ -20,12 +20,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "SelectSubMenuDestination/Destination")]
     enum SelectSubMenuDestination_Destination: i32 {
-        Campaign = 1i32,
         MainMenu = 0i32,
-        Multiplayer = 6i32,
+        Campaign = 1i32,
+        SoloFreePlay = 2i32,
         PartyFreePlay = 3i32,
         Settings = 4i32,
-        SoloFreePlay = 2i32,
         Tutorial = 5i32,
+        Multiplayer = 6i32,
     }
 }

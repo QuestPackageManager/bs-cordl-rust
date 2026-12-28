@@ -46,11 +46,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "ScreenshotRecorder/RecordingType")]
     enum ScreenshotRecorder_RecordingType: i32 {
-        F10ForScreenshot = 3i32,
-        Interval = 4i32,
-        Mono360Sequence = 2i32,
-        ScreenshotOnPause = 5i32,
         Sequence = 0i32,
         Stereo360Sequence = 1i32,
+        Mono360Sequence = 2i32,
+        F10ForScreenshot = 3i32,
+        Interval = 4i32,
+        ScreenshotOnPause = 5i32,
     }
 }

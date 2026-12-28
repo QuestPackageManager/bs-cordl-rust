@@ -131,10 +131,10 @@ cordl_type! {
     #[il2cpp("UnityEngine.UI", "Image/FillMethod")]
     enum Image_FillMethod: i32 {
         Horizontal = 0i32,
+        Vertical = 1i32,
+        Radial90 = 2i32,
         Radial180 = 3i32,
         Radial360 = 4i32,
-        Radial90 = 2i32,
-        Vertical = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UI+Image+Origin180")]
@@ -143,8 +143,8 @@ cordl_type! {
     enum Image_Origin180: i32 {
         Bottom = 0i32,
         Left = 1i32,
-        Right = 3i32,
         Top = 2i32,
+        Right = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UI+Image+Origin360")]
@@ -152,9 +152,9 @@ cordl_type! {
     #[il2cpp("UnityEngine.UI", "Image/Origin360")]
     enum Image_Origin360: i32 {
         Bottom = 0i32,
-        Left = 3i32,
         Right = 1i32,
         Top = 2i32,
+        Left = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UI+Image+Origin90")]
@@ -162,9 +162,9 @@ cordl_type! {
     #[il2cpp("UnityEngine.UI", "Image/Origin90")]
     enum Image_Origin90: i32 {
         BottomLeft = 0i32,
-        BottomRight = 3i32,
         TopLeft = 1i32,
         TopRight = 2i32,
+        BottomRight = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UI+Image+OriginHorizontal")]
@@ -187,9 +187,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Image/Type")]
     enum Image_Type: i32 {
-        Filled = 3i32,
         Simple = 0i32,
         Sliced = 1i32,
         Tiled = 2i32,
+        Filled = 3i32,
     }
 }

@@ -59,8 +59,8 @@ cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal.Internal", "FinalBlitPass/BlitType")]
     enum FinalBlitPass_BlitType: i32 {
         Core = 0i32,
-        Count = 2i32,
         HDR = 1i32,
+        Count = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+Internal+FinalBlitPass+PassData")]

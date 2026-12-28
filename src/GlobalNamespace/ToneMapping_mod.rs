@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "ToneMapping")]
     enum ToneMapping: i32 {
-        Aces = 1i32,
         None = 0i32,
+        Aces = 1i32,
     }
 }

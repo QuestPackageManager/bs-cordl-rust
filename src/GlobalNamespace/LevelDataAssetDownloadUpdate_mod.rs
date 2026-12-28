@@ -22,8 +22,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "LevelDataAssetDownloadUpdate/AssetDownloadingState")]
     enum LevelDataAssetDownloadUpdate_AssetDownloadingState: i32 {
-        Completed = 2i32,
-        Downloading = 1i32,
         PreparingToDownload = 0i32,
+        Downloading = 1i32,
+        Completed = 2i32,
     }
 }

@@ -33,9 +33,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "CubemapCapture/ImageType")]
     enum CubemapCapture_ImageType: i32 {
-        EXR = 3i32,
-        JPEG = 1i32,
         PNG = 0i32,
+        JPEG = 1i32,
         TGA = 2i32,
+        EXR = 3i32,
     }
 }

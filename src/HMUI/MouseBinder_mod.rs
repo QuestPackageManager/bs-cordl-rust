@@ -35,9 +35,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("HMUI", "MouseBinder/ButtonType")]
     enum MouseBinder_ButtonType: i32 {
-        Middle = 2i32,
         Primary = 0i32,
         Secondary = 1i32,
+        Middle = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_HMUI+MouseBinder+MouseEventType")]
@@ -45,7 +45,7 @@ cordl_type! {
     #[il2cpp("HMUI", "MouseBinder/MouseEventType")]
     enum MouseBinder_MouseEventType: i32 {
         ButtonDown = 0i32,
-        ButtonPress = 2i32,
         ButtonUp = 1i32,
+        ButtonPress = 2i32,
     }
 }

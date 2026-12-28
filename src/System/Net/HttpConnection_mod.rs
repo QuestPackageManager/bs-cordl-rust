@@ -66,16 +66,16 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Net", "HttpConnection/InputState")]
     enum HttpConnection_InputState: i32 {
-        Headers = 1i32,
         RequestLine = 0i32,
+        Headers = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Net+HttpConnection+LineState")]
 cordl_type! {
     #[il2cpp("System.Net", "HttpConnection/LineState")]
     enum HttpConnection_LineState: i32 {
+        None = 0i32,
         CR = 1i32,
         LF = 2i32,
-        None = 0i32,
     }
 }

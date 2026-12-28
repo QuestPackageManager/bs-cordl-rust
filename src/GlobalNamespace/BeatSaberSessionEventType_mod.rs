@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "BeatSaberSessionEventType")]
     enum BeatSaberSessionEventType: i32 {
-        SessionFinish = 2i32,
         SessionStart = 1i32,
+        SessionFinish = 2i32,
     }
 }

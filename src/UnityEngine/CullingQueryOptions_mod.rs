@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "CullingQueryOptions")]
     enum CullingQueryOptions: i32 {
-        IgnoreDistance = 2i32,
-        IgnoreVisibility = 1i32,
         Normal = 0i32,
+        IgnoreVisibility = 1i32,
+        IgnoreDistance = 2i32,
     }
 }

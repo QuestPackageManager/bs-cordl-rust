@@ -150,11 +150,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "TimelineClip/ClipExtrapolation")]
     enum TimelineClip_ClipExtrapolation: i32 {
-        Continue = 4i32,
+        None = 0i32,
         Hold = 1i32,
         Loop = 2i32,
-        None = 0i32,
         PingPong = 3i32,
+        Continue = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+TimelineClip+TimelineClipUpgrade")]
@@ -170,7 +170,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "TimelineClip/Versions")]
     enum TimelineClip_Versions: i32 {
-        ClipInFromGlobalToLocal = 1i32,
         Initial = 0i32,
+        ClipInFromGlobalToLocal = 1i32,
     }
 }

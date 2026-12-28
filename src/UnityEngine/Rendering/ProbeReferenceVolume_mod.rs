@@ -677,11 +677,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeReferenceVolume/CellStreamingRequest/State")]
     enum ProbeReferenceVolume_CellStreamingRequest_State: i32 {
+        Pending = 0i32,
         Active = 1i32,
         Canceled = 2i32,
-        Complete = 4i32,
         Invalid = 3i32,
-        Pending = 0i32,
+        Complete = 4i32,
     }
 }
 #[cfg(

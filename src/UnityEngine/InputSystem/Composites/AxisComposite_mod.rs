@@ -27,8 +27,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Composites", "AxisComposite/WhichSideWins")]
     enum AxisComposite_WhichSideWins: i32 {
-        Negative = 2i32,
         Neither = 0i32,
         Positive = 1i32,
+        Negative = 2i32,
     }
 }

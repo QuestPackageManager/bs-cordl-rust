@@ -100,18 +100,18 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputSettings/BackgroundBehavior")]
     enum InputSettings_BackgroundBehavior: i32 {
-        IgnoreFocus = 2i32,
-        ResetAndDisableAllDevices = 1i32,
         ResetAndDisableNonBackgroundDevices = 0i32,
+        ResetAndDisableAllDevices = 1i32,
+        IgnoreFocus = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputSettings+EditorInputBehaviorInPlayMode")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputSettings/EditorInputBehaviorInPlayMode")]
     enum InputSettings_EditorInputBehaviorInPlayMode: i32 {
-        AllDeviceInputAlwaysGoesToGameView = 2i32,
-        AllDevicesRespectGameViewFocus = 1i32,
         PointersAndKeyboardsRespectGameViewFocus = 0i32,
+        AllDevicesRespectGameViewFocus = 1i32,
+        AllDeviceInputAlwaysGoesToGameView = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputSettings+InputActionPropertyDrawerMode")]
@@ -119,16 +119,16 @@ cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputSettings/InputActionPropertyDrawerMode")]
     enum InputSettings_InputActionPropertyDrawerMode: i32 {
         Compact = 0i32,
-        MultilineBoth = 2i32,
         MultilineEffective = 1i32,
+        MultilineBoth = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputSettings+ScrollDeltaBehavior")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputSettings/ScrollDeltaBehavior")]
     enum InputSettings_ScrollDeltaBehavior: i32 {
-        KeepPlatformSpecificInputRange = 1i32,
         UniformAcrossAllPlatforms = 0i32,
+        KeepPlatformSpecificInputRange = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+InputSettings+UpdateMode")]

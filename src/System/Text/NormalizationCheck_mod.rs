@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Text", "NormalizationCheck")]
     enum NormalizationCheck: i32 {
-        Maybe = 2i32,
-        No = 1i32,
         Yes = 0i32,
+        No = 1i32,
+        Maybe = 2i32,
     }
 }

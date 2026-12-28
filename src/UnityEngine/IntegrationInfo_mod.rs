@@ -6,6 +6,15 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<312, u32>,
         }
+        accessors {
+            safe fn m_Id, set_m_Id: u32 = 0x0;
+            safe fn m_IntegrationVersion, set_m_IntegrationVersion: crate::UnityEngine::IntegrationInfo__m_IntegrationVersion_e__FixedBuffer = 0x4;
+            safe fn m_SdkVersion, set_m_SdkVersion: crate::UnityEngine::IntegrationInfo__m_SdkVersion_e__FixedBuffer = 0xa;
+            safe fn m_Features, set_m_Features: crate::UnityEngine::IntegrationInfo_SupportedUnityFeatures = 0x10;
+            safe fn m_Name, set_m_Name: crate::UnityEngine::IntegrationInfo__m_Name_e__FixedBuffer = 0x14;
+            safe fn m_Desc, set_m_Desc: crate::UnityEngine::IntegrationInfo__m_Desc_e__FixedBuffer = 0x24;
+            safe fn m_Limit, set_m_Limit: crate::UnityEngine::IntegrationLimits = 0x100;
+        }
         consts {
             k_FallbackIntegrationId: u32 = 3737844653u32;
             k_InvalidID: u32 = 0u32;
@@ -42,13 +51,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine", "IntegrationInfo/SupportedUnityFeatures")]
     enum IntegrationInfo_SupportedUnityFeatures: i32 {
-        ArticulationSupport = 8i32,
-        CharacterControllerSupport = 64i32,
-        DynamicsSupport = 2i32,
-        ImmediateModeSupport = 16i32,
         None = 0i32,
+        DynamicsSupport = 2i32,
         SDKVisualDebuggerSupport = 4i32,
+        ArticulationSupport = 8i32,
+        ImmediateModeSupport = 16i32,
         VehicleSupport = 32i32,
+        CharacterControllerSupport = 64i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+IntegrationInfo+_m_Desc_e__FixedBuffer")]

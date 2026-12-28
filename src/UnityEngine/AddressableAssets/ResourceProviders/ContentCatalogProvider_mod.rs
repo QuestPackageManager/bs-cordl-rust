@@ -30,10 +30,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.AddressableAssets.ResourceProviders", "ContentCatalogProvider/DependencyHashIndex")]
     enum ContentCatalogProvider_DependencyHashIndex: i32 {
-        Cache = 1i32,
-        Count = 3i32,
-        Local = 2i32,
         Remote = 0i32,
+        Cache = 1i32,
+        Local = 2i32,
+        Count = 3i32,
     }
 }
 #[cfg(

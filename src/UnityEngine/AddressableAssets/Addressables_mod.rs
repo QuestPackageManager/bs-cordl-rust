@@ -112,8 +112,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.AddressableAssets", "Addressables/MergeMode")]
     enum Addressables_MergeMode: i32 {
-        Intersection = 2i32,
         None = 0i32,
         Union = 1i32,
+        Intersection = 2i32,
+        ;
+        UseFirst = None,
     }
 }

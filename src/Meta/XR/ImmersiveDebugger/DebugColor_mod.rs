@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Meta.XR.ImmersiveDebugger", "DebugColor")]
     enum DebugColor: i32 {
-        Gray = 1i32,
         Red = 0i32,
+        Gray = 1i32,
     }
 }

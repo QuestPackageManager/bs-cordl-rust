@@ -59,18 +59,18 @@ cordl_type! {
     #[il2cpp("UnityEngine", "ObjectDispatcher/TransformTrackingType")]
     enum ObjectDispatcher_TransformTrackingType: i32 {
         GlobalTRS = 0i32,
-        Hierarchy = 2i32,
         LocalTRS = 1i32,
+        Hierarchy = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+ObjectDispatcher+TypeTrackingFlags")]
 cordl_type! {
     #[il2cpp("UnityEngine", "ObjectDispatcher/TypeTrackingFlags")]
     enum ObjectDispatcher_TypeTrackingFlags: i32 {
-        All = 7i32,
+        SceneObjects = 1i32,
         Assets = 2i32,
         Default = 3i32,
         EditorOnlyObjects = 4i32,
-        SceneObjects = 1i32,
+        All = 7i32,
     }
 }

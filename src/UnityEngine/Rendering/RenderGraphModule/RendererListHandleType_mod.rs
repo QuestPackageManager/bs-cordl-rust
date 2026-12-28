@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule", "RendererListHandleType")]
     enum RendererListHandleType: i32 {
-        Legacy = 1i32,
         Renderers = 0i32,
+        Legacy = 1i32,
     }
 }

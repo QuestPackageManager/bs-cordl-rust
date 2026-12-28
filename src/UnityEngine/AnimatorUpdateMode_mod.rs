@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "AnimatorUpdateMode")]
     enum AnimatorUpdateMode: i32 {
-        Fixed = 1i32,
         Normal = 0i32,
+        Fixed = 1i32,
         UnscaledTime = 2i32,
     }
 }

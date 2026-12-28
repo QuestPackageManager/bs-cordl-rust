@@ -68,8 +68,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System", "Exception/ExceptionMessageKind")]
     enum Exception_ExceptionMessageKind: i32 {
-        OutOfMemory = 3i32,
         ThreadAbort = 1i32,
         ThreadInterrupted = 2i32,
+        OutOfMemory = 3i32,
     }
 }

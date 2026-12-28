@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "LogOption")]
     enum LogOption: i32 {
-        NoStacktrace = 1i32,
         None = 0i32,
+        NoStacktrace = 1i32,
     }
 }

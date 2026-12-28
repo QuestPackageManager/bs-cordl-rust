@@ -2026,31 +2026,37 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
+        accessors {
+            safe fn longValue, set_longValue: i64 = 0x0;
+            safe fn doubleValue, set_doubleValue: f64 = 0x0;
+        }
     }
 }
 #[cfg(feature = "cordl_class_Unity+Mathematics+math+RotationOrder")]
 cordl_type! {
     #[il2cpp("Unity.Mathematics", "math/RotationOrder")]
     enum math_RotationOrder: u8 {
-        Default = 4u8,
         XYZ = 0u8,
         XZY = 1u8,
         YXZ = 2u8,
         YZX = 3u8,
+        Default = 4u8,
         ZYX = 5u8,
+        ;
+        ZXY = Default,
     }
 }
 #[cfg(feature = "cordl_class_Unity+Mathematics+math+ShuffleComponent")]
 cordl_type! {
     #[il2cpp("Unity.Mathematics", "math/ShuffleComponent")]
     enum math_ShuffleComponent: u8 {
-        LeftW = 3u8,
         LeftX = 0u8,
         LeftY = 1u8,
         LeftZ = 2u8,
-        RightW = 7u8,
+        LeftW = 3u8,
         RightX = 4u8,
         RightY = 5u8,
         RightZ = 6u8,
+        RightW = 7u8,
     }
 }

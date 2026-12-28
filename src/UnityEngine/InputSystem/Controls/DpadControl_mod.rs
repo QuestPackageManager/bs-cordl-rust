@@ -38,10 +38,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Controls", "DpadControl/ButtonBits")]
     enum DpadControl_ButtonBits: i32 {
+        Up = 0i32,
         Down = 1i32,
         Left = 2i32,
         Right = 3i32,
-        Up = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+Controls+DpadControl+DpadAxisControl")]

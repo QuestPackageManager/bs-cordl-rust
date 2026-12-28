@@ -81,9 +81,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System", "Guid/GuidParseThrowStyle")]
     enum Guid_GuidParseThrowStyle: i32 {
+        None = 0i32,
         All = 1i32,
         AllButOverflow = 2i32,
-        None = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Guid+GuidResult")]
@@ -113,30 +113,33 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System", "Guid/GuidStyles")]
     enum Guid_GuidStyles: i32 {
+        None = 0i32,
+        AllowParenthesis = 1i32,
         AllowBraces = 2i32,
         AllowDashes = 4i32,
         AllowHexPrefix = 8i32,
-        AllowParenthesis = 1i32,
         Any = 15i32,
-        BraceFormat = 96i32,
-        DigitFormat = 64i32,
-        HexFormat = 160i32,
-        None = 0i32,
-        ParenthesisFormat = 80i32,
-        RequireBraces = 32i32,
-        RequireHexPrefix = 128i32,
         RequireParenthesis = 16i32,
+        RequireBraces = 32i32,
+        DigitFormat = 64i32,
+        ParenthesisFormat = 80i32,
+        BraceFormat = 96i32,
+        RequireHexPrefix = 128i32,
+        HexFormat = 160i32,
+        ;
+        NumberFormat = None,
+        RequireDashes = DigitFormat,
     }
 }
 #[cfg(feature = "cordl_class_System+Guid+ParseFailureKind")]
 cordl_type! {
     #[il2cpp("System", "Guid/ParseFailureKind")]
     enum Guid_ParseFailureKind: i32 {
+        None = 0i32,
         ArgumentNull = 1i32,
         Format = 2i32,
-        FormatWithInnerException = 5i32,
         FormatWithParameter = 3i32,
         NativeException = 4i32,
-        None = 0i32,
+        FormatWithInnerException = 5i32,
     }
 }

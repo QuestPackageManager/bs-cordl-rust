@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "LightmapsModeLegacy")]
     enum LightmapsModeLegacy: i32 {
-        Directional = 2i32,
-        Dual = 1i32,
         Single = 0i32,
+        Dual = 1i32,
+        Directional = 2i32,
     }
 }

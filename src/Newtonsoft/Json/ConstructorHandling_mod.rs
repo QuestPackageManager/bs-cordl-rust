@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "ConstructorHandling")]
     enum ConstructorHandling: i32 {
-        AllowNonPublicDefaultConstructor = 1i32,
         Default = 0i32,
+        AllowNonPublicDefaultConstructor = 1i32,
     }
 }

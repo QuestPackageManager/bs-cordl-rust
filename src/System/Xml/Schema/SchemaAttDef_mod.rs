@@ -66,7 +66,7 @@ cordl_type! {
     #[il2cpp("System.Xml.Schema", "SchemaAttDef/Reserve")]
     enum SchemaAttDef_Reserve: i32 {
         None = 0i32,
-        XmlLang = 2i32,
         XmlSpace = 1i32,
+        XmlLang = 2i32,
     }
 }

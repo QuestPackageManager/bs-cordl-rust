@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Reflection", "ResourceLocation")]
     enum ResourceLocation: i32 {
+        Embedded = 1i32,
         ContainedInAnotherAssembly = 2i32,
         ContainedInManifestFile = 4i32,
-        Embedded = 1i32,
     }
 }

@@ -181,6 +181,17 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<544, u64>,
         }
+        accessors {
+            safe fn Acc, set_Acc: u64 = 0x0;
+            safe fn Buffer, set_Buffer: u8 = 0x40;
+            safe fn IsHash64, set_IsHash64: i32 = 0x140;
+            safe fn BufferedSize, set_BufferedSize: i32 = 0x144;
+            safe fn NbStripesSoFar, set_NbStripesSoFar: i32 = 0x148;
+            safe fn TotalLength, set_TotalLength: i64 = 0x150;
+            safe fn Seed, set_Seed: u64 = 0x158;
+            safe fn SecretKey, set_SecretKey: u8 = 0x160;
+            safe fn _PadEnd, set__PadEnd: u8 = 0x21c;
+        }
     }
 }
 #[cfg(feature = "cordl_class_Unity+Collections+xxHash3+ulong2")]

@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "PlayerNotifications")]
     enum PlayerNotifications: i32 {
-        BroadcastMessages = 1i32,
-        InvokeCSharpEvents = 3i32,
-        InvokeUnityEvents = 2i32,
         SendMessages = 0i32,
+        BroadcastMessages = 1i32,
+        InvokeUnityEvents = 2i32,
+        InvokeCSharpEvents = 3i32,
     }
 }

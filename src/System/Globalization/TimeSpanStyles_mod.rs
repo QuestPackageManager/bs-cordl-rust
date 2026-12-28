@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Globalization", "TimeSpanStyles")]
     enum TimeSpanStyles: i32 {
-        AssumeNegative = 1i32,
         None = 0i32,
+        AssumeNegative = 1i32,
     }
 }

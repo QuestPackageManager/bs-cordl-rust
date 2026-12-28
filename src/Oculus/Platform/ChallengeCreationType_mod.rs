@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Oculus.Platform", "ChallengeCreationType")]
     enum ChallengeCreationType: i32 {
-        DeveloperCreated = 2i32,
         Unknown = 0i32,
         UserCreated = 1i32,
+        DeveloperCreated = 2i32,
     }
 }

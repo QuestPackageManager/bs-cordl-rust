@@ -210,8 +210,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ProbeVolumeBakingSet/Version")]
     enum ProbeVolumeBakingSet_Version: i32 {
-        AssetsAlwaysReferenced = 2i32,
         Initial = 0i32,
         RemoveProbeVolumeSceneData = 1i32,
+        AssetsAlwaysReferenced = 2i32,
     }
 }

@@ -36,7 +36,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.VFX.Utility", "VFXAudioSpectrumBinder/AudioSourceMode")]
     enum VFXAudioSpectrumBinder_AudioSourceMode: i32 {
-        AudioListener = 1i32,
         AudioSource = 0i32,
+        AudioListener = 1i32,
     }
 }

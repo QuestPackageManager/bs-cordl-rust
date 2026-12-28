@@ -33,8 +33,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "InstancedMaterialLightWithId/MultiplyColorByAlphaType")]
     enum InstancedMaterialLightWithId_MultiplyColorByAlphaType: i32 {
-        AfterApplyingMinAlpha = 2i32,
-        BeforeApplyingMinAlpha = 1i32,
         None = 0i32,
+        BeforeApplyingMinAlpha = 1i32,
+        AfterApplyingMinAlpha = 2i32,
     }
 }

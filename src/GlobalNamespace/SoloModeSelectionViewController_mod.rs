@@ -32,9 +32,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "SoloModeSelectionViewController/MenuType")]
     enum SoloModeSelectionViewController_MenuType: i32 {
-        Back = 3i32,
         FreePlayMode = 0i32,
         NoArrowsMode = 1i32,
         OneSaberMode = 2i32,
+        Back = 3i32,
     }
 }

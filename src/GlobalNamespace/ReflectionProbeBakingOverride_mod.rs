@@ -27,8 +27,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "ReflectionProbeBakingOverride/ActiveStateHandling")]
     enum ReflectionProbeBakingOverride_ActiveStateHandling: i32 {
-        Disable = 2i32,
-        Enable = 1i32,
         LeaveAsIs = 0i32,
+        Enable = 1i32,
+        Disable = 2i32,
     }
 }

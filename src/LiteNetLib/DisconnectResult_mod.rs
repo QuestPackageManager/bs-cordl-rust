@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("LiteNetLib", "DisconnectResult")]
     enum DisconnectResult: i32 {
-        Disconnect = 2i32,
         None = 0i32,
         Reject = 1i32,
+        Disconnect = 2i32,
     }
 }

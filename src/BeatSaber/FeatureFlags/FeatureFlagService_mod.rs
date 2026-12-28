@@ -44,7 +44,7 @@ cordl_type! {
     #[il2cpp("BeatSaber.FeatureFlags", "FeatureFlagService/State")]
     enum FeatureFlagService_State: i32 {
         Initializing = 0i32,
-        Offline = 2i32,
         Ready = 1i32,
+        Offline = 2i32,
     }
 }

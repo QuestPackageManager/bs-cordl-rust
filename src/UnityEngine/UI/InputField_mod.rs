@@ -65,7 +65,7 @@ cordl_type! {
             pub m_ProcessingEvent: __il::Gc<crate::UnityEngine::Event>,
         }
         consts {
-            kEmailSpecialCharacters: &'static str = "!#$%&\\'*+-/=?^_`{|}~";
+            kEmailSpecialCharacters: &'static str = "!#$%&'*+-/=?^_`{|}~";
             kHScrollSpeed: f32 = 0.05f32;
             kOculusQuestDeviceModel: &'static str = "Oculus Quest";
             kVScrollSpeed: f32 = 0.1f32;
@@ -265,28 +265,28 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "InputField/CharacterValidation")]
     enum InputField_CharacterValidation: i32 {
-        Alphanumeric = 3i32,
-        Decimal = 2i32,
-        EmailAddress = 5i32,
-        Integer = 1i32,
-        Name = 4i32,
         None = 0i32,
+        Integer = 1i32,
+        Decimal = 2i32,
+        Alphanumeric = 3i32,
+        Name = 4i32,
+        EmailAddress = 5i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UI+InputField+ContentType")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "InputField/ContentType")]
     enum InputField_ContentType: i32 {
-        Alphanumeric = 4i32,
+        Standard = 0i32,
         Autocorrected = 1i32,
-        Custom = 9i32,
-        DecimalNumber = 3i32,
-        EmailAddress = 6i32,
         IntegerNumber = 2i32,
+        DecimalNumber = 3i32,
+        Alphanumeric = 4i32,
         Name = 5i32,
+        EmailAddress = 6i32,
         Password = 7i32,
         Pin = 8i32,
-        Standard = 0i32,
+        Custom = 9i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UI+InputField+EditState")]
@@ -311,18 +311,18 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "InputField/InputType")]
     enum InputField_InputType: i32 {
+        Standard = 0i32,
         AutoCorrect = 1i32,
         Password = 2i32,
-        Standard = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UI+InputField+LineType")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "InputField/LineType")]
     enum InputField_LineType: i32 {
-        MultiLineNewline = 2i32,
-        MultiLineSubmit = 1i32,
         SingleLine = 0i32,
+        MultiLineSubmit = 1i32,
+        MultiLineNewline = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UI+InputField+OnChangeEvent")]

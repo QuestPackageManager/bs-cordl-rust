@@ -93,13 +93,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("OculusStudios.GraphQL.Client", "HttpRequestManager/fastFallbackState")]
     enum HttpRequestManager_fastFallbackState: i32 {
-        CHECKING = 1i32,
-        ERROR_DNS = 7i32,
-        IPV4 = 6i32,
         NEEDS_CHECK = 0i32,
+        CHECKING = 1i32,
+        NOT_REQUIRED_IPV6_OK = 2i32,
         NOT_REQUIRED_DNS_ONLY_IPV4 = 3i32,
         NOT_REQUIRED_DNS_ONLY_IPV6 = 4i32,
-        NOT_REQUIRED_IPV6_OK = 2i32,
         NOT_REQUIRED_NO_IPV6 = 5i32,
+        IPV4 = 6i32,
+        ERROR_DNS = 7i32,
     }
 }

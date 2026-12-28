@@ -4,7 +4,7 @@ cordl_type! {
     #[il2cpp("OVR.OpenVR", "EVRMouseButton")]
     enum EVRMouseButton: i32 {
         Left = 1i32,
-        Middle = 4i32,
         Right = 2i32,
+        Middle = 4i32,
     }
 }

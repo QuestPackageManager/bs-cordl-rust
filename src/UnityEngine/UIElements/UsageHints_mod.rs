@@ -3,12 +3,12 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "UsageHints")]
     enum UsageHints: i32 {
-        DynamicColor = 8i32,
-        DynamicPostProcessing = 16i32,
+        None = 0i32,
         DynamicTransform = 1i32,
         GroupTransform = 2i32,
-        LargePixelCoverage = 32i32,
         MaskContainer = 4i32,
-        None = 0i32,
+        DynamicColor = 8i32,
+        DynamicPostProcessing = 16i32,
+        LargePixelCoverage = 32i32,
     }
 }

@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("TMPro", "CaretPosition")]
     enum CaretPosition: i32 {
-        Left = 1i32,
         None = 0i32,
+        Left = 1i32,
         Right = 2i32,
     }
 }

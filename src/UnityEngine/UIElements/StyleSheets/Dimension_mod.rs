@@ -34,14 +34,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.StyleSheets", "Dimension/Unit")]
     enum Dimension_Unit: i32 {
+        Unitless = 0i32,
+        Pixel = 1i32,
+        Percent = 2i32,
+        Second = 3i32,
+        Millisecond = 4i32,
         Degree = 5i32,
         Gradian = 6i32,
-        Millisecond = 4i32,
-        Percent = 2i32,
-        Pixel = 1i32,
         Radian = 7i32,
-        Second = 3i32,
         Turn = 8i32,
-        Unitless = 0i32,
     }
 }

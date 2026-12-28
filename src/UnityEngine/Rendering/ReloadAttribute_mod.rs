@@ -22,7 +22,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "ReloadAttribute/Package")]
     enum ReloadAttribute_Package: i32 {
         Builtin = 0i32,
-        BuiltinExtra = 2i32,
         Root = 1i32,
+        BuiltinExtra = 2i32,
     }
 }

@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.UnifiedRayTracing", "RayTracingBackend")]
     enum RayTracingBackend: i32 {
-        Compute = 1i32,
         Hardware = 0i32,
+        Compute = 1i32,
     }
 }

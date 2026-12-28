@@ -114,17 +114,17 @@ cordl_type! {
     #[il2cpp("UnityEngine", "TextSelectingUtilities/CharacterType")]
     enum TextSelectingUtilities_CharacterType: i32 {
         LetterLike = 0i32,
-        NewLine = 4i32,
         Symbol = 1i32,
         Symbol2 = 2i32,
         WhiteSpace = 3i32,
+        NewLine = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+TextSelectingUtilities+Direction")]
 cordl_type! {
     #[il2cpp("UnityEngine", "TextSelectingUtilities/Direction")]
     enum TextSelectingUtilities_Direction: i32 {
-        Backward = 1i32,
         Forward = 0i32,
+        Backward = 1i32,
     }
 }

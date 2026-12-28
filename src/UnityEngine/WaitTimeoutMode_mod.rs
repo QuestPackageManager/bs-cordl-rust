@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "WaitTimeoutMode")]
     enum WaitTimeoutMode: i32 {
-        InGameTime = 1i32,
         Realtime = 0i32,
+        InGameTime = 1i32,
     }
 }

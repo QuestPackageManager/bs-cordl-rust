@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "SendMessageOptions")]
     enum SendMessageOptions: i32 {
-        DontRequireReceiver = 1i32,
         RequireReceiver = 0i32,
+        DontRequireReceiver = 1i32,
     }
 }

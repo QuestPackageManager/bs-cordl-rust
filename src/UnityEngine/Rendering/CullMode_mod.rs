@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "CullMode")]
     enum CullMode: i32 {
-        Back = 2i32,
-        Front = 1i32,
         Off = 0i32,
+        Front = 1i32,
+        Back = 2i32,
     }
 }

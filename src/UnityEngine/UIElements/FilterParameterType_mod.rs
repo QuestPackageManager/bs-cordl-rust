@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "FilterParameterType")]
     enum FilterParameterType: i32 {
-        Color = 1i32,
         Float = 0i32,
+        Color = 1i32,
     }
 }

@@ -90,27 +90,27 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("HMUI", "ScrollView/ScrollDirection")]
     enum ScrollView_ScrollDirection: i32 {
+        None = 0i32,
+        Up = 1i32,
         Down = 2i32,
         Left = 3i32,
-        None = 0i32,
         Right = 4i32,
-        Up = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_HMUI+ScrollView+ScrollType")]
 cordl_type! {
     #[il2cpp("HMUI", "ScrollView/ScrollType")]
     enum ScrollView_ScrollType: i32 {
+        PageSize = 0i32,
         FixedCellSize = 1i32,
         FocusItems = 2i32,
-        PageSize = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_HMUI+ScrollView+ScrollViewDirection")]
 cordl_type! {
     #[il2cpp("HMUI", "ScrollView/ScrollViewDirection")]
     enum ScrollView_ScrollViewDirection: i32 {
-        Horizontal = 1i32,
         Vertical = 0i32,
+        Horizontal = 1i32,
     }
 }

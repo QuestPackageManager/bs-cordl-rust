@@ -121,10 +121,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "LightCookieManager/LightCookieShaderFormat")]
     enum LightCookieManager_LightCookieShaderFormat: i32 {
-        Alpha = 1i32,
-        None = -1i32,
         RGB = 0i32,
+        Alpha = 1i32,
         Red = 2i32,
+        None = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+Universal+LightCookieManager+Settings")]

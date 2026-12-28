@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "PlayerJoinBehavior")]
     enum PlayerJoinBehavior: i32 {
-        JoinPlayersManually = 2i32,
         JoinPlayersWhenButtonIsPressed = 0i32,
         JoinPlayersWhenJoinActionIsTriggered = 1i32,
+        JoinPlayersManually = 2i32,
     }
 }

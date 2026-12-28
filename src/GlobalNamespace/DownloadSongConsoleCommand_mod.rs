@@ -34,7 +34,7 @@ cordl_type! {
     #[il2cpp("", "DownloadSongConsoleCommand/AssetLookup")]
     enum DownloadSongConsoleCommand_AssetLookup: i32 {
         Found = 0i32,
-        ListError = 2i32,
         NotFound = 1i32,
+        ListError = 2i32,
     }
 }

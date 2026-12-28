@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "BatchCullingFlags")]
     enum BatchCullingFlags: i32 {
-        CullLightmappedShadowCasters = 1i32,
         None = 0i32,
+        CullLightmappedShadowCasters = 1i32,
     }
 }

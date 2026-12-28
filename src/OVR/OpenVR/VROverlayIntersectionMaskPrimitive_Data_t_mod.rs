@@ -6,5 +6,9 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u32>,
         }
+        accessors {
+            unsafe fn m_Rectangle, set_m_Rectangle: crate::OVR::OpenVR::IntersectionMaskRectangle_t = 0x0;
+            unsafe fn m_Circle, set_m_Circle: crate::OVR::OpenVR::IntersectionMaskCircle_t = 0x0;
+        }
     }
 }

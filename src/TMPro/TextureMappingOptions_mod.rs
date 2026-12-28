@@ -5,7 +5,7 @@ cordl_type! {
     enum TextureMappingOptions: i32 {
         Character = 0i32,
         Line = 1i32,
-        MatchAspect = 3i32,
         Paragraph = 2i32,
+        MatchAspect = 3i32,
     }
 }

@@ -105,32 +105,32 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRHand/HandFinger")]
     enum OVRHand_HandFinger: i32 {
-        Index = 1i32,
-        Max = 5i32,
-        Middle = 2i32,
-        Pinky = 4i32,
-        Ring = 3i32,
         Thumb = 0i32,
+        Index = 1i32,
+        Middle = 2i32,
+        Ring = 3i32,
+        Pinky = 4i32,
+        Max = 5i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRHand+MicrogestureType")]
 cordl_type! {
     #[il2cpp("", "OVRHand/MicrogestureType")]
     enum OVRHand_MicrogestureType: i32 {
-        Invalid = -1i32,
         NoGesture = 0i32,
-        SwipeBackward = 4i32,
-        SwipeForward = 3i32,
         SwipeLeft = 1i32,
         SwipeRight = 2i32,
+        SwipeForward = 3i32,
+        SwipeBackward = 4i32,
         ThumbTap = 5i32,
+        Invalid = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRHand+TrackingConfidence")]
 cordl_type! {
     #[il2cpp("", "OVRHand/TrackingConfidence")]
     enum OVRHand_TrackingConfidence: i32 {
-        High = 1065353216i32,
         Low = 0i32,
+        High = 1065353216i32,
     }
 }

@@ -17,10 +17,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "Clipping/OutCode")]
     enum Clipping_OutCode: i32 {
-        Bottom = 4i32,
         Inside = 0i32,
         Left = 1i32,
         Right = 2i32,
+        Bottom = 4i32,
         Top = 8i32,
     }
 }

@@ -23,10 +23,10 @@ cordl_type! {
     enum ShaderPropertyAttributeFilter_PropType: i32 {
         Any = 0i32,
         Color = 1i32,
+        Vector = 2i32,
         Float = 3i32,
-        Int = 6i32,
         Range = 4i32,
         Texture = 5i32,
-        Vector = 2i32,
+        Int = 6i32,
     }
 }

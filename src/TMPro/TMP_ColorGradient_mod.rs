@@ -10,6 +10,9 @@ cordl_type! {
             pub bottomLeft: crate::UnityEngine::Color,
             pub bottomRight: crate::UnityEngine::Color,
         }
+        consts {
+            k_DefaultColorMode: crate::TMPro::ColorMode = <crate::TMPro::ColorMode>::FourCornersGradient;
+        }
         methods {
             ctor fn New_0();
             ctor fn New_Color1(color: crate::UnityEngine::Color);

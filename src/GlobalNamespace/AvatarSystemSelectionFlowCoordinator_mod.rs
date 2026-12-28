@@ -41,7 +41,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "AvatarSystemSelectionFlowCoordinator/FinishAction")]
     enum AvatarSystemSelectionFlowCoordinator_FinishAction: i32 {
-        Back = 1i32,
         Continue = 0i32,
+        Back = 1i32,
     }
 }

@@ -6,6 +6,9 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
+        accessors {
+            safe fn handle, set_handle: u64 = 0x0;
+        }
         methods {
             static fn GetAvailable(outRecorderHandleList: __il::Gc<crate::System::Collections::Generic::List_1<crate::Unity::Profiling::LowLevel::Unsafe::ProfilerRecorderHandle>>);
             static fn GetAvailable_Injected(outRecorderHandleList: __il::ByRefMut<crate::UnityEngine::Bindings::BlittableListWrapper>);

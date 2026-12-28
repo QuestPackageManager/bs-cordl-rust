@@ -25,7 +25,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "DrawIfAttribute/DisablingType")]
     enum DrawIfAttribute_DisablingType: i32 {
-        DontDraw = 1i32,
         ReadOnly = 0i32,
+        DontDraw = 1i32,
     }
 }

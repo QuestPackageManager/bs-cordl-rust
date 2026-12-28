@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.TerrainUtils", "TerrainMapStatusCode")]
     enum TerrainMapStatusCode: i32 {
-        EdgeAlignmentMismatch = 8i32,
         OK = 0i32,
         Overlapping = 1i32,
         SizeMismatch = 4i32,
+        EdgeAlignmentMismatch = 8i32,
     }
 }

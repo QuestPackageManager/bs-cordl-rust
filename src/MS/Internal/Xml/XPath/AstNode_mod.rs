@@ -20,13 +20,13 @@ cordl_type! {
     #[il2cpp("MS.Internal.Xml.XPath", "AstNode/AstType")]
     enum AstNode_AstType: i32 {
         Axis = 0i32,
-        ConstantOperand = 3i32,
-        Error = 8i32,
+        Operator = 1i32,
         Filter = 2i32,
+        ConstantOperand = 3i32,
         Function = 4i32,
         Group = 5i32,
-        Operator = 1i32,
         Root = 6i32,
         Variable = 7i32,
+        Error = 8i32,
     }
 }

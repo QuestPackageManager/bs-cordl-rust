@@ -15,6 +15,13 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }
+        accessors {
+            safe fn flags, set_flags: i32 = 0x0;
+            safe fn hi, set_hi: i32 = 0x4;
+            safe fn lo, set_lo: i32 = 0x8;
+            safe fn mid, set_mid: i32 = 0xc;
+            safe fn ulomidLE, set_ulomidLE: u64 = 0x8;
+        }
         types {
             #[cfg(feature = "System+Decimal+DecCalc")]
             pub DecCalc = crate::System::Decimal_DecCalc;
@@ -128,6 +135,13 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }
+        accessors {
+            safe fn uflags, set_uflags: u32 = 0x0;
+            safe fn uhi, set_uhi: u32 = 0x4;
+            safe fn ulo, set_ulo: u32 = 0x8;
+            safe fn umid, set_umid: u32 = 0xc;
+            safe fn ulomidLE, set_ulomidLE: u64 = 0x8;
+        }
         types {
             #[cfg(feature = "System+Decimal+DecCalc+Buf12")]
             pub Buf12 = crate::System::Decimal_DecCalc_Buf12;
@@ -189,6 +203,13 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }
+        accessors {
+            safe fn U0, set_U0: u32 = 0x0;
+            safe fn U1, set_U1: u32 = 0x4;
+            safe fn U2, set_U2: u32 = 0x8;
+            safe fn ulo64LE, set_ulo64LE: u64 = 0x0;
+            safe fn uhigh64LE, set_uhigh64LE: u64 = 0x8;
+        }
         methods {
             inst fn get_High64() -> u64;
             inst fn get_Low64() -> u64;
@@ -204,6 +225,14 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
         }
+        accessors {
+            safe fn U0, set_U0: u32 = 0x0;
+            safe fn U1, set_U1: u32 = 0x4;
+            safe fn U2, set_U2: u32 = 0x8;
+            safe fn U3, set_U3: u32 = 0xc;
+            safe fn ulo64LE, set_ulo64LE: u64 = 0x0;
+            safe fn uhigh64LE, set_uhigh64LE: u64 = 0x8;
+        }
         methods {
             inst fn get_High64() -> u64;
             inst fn get_Low64() -> u64;
@@ -218,6 +247,17 @@ cordl_type! {
     struct Decimal_DecCalc_Buf24, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<24, u64>,
+        }
+        accessors {
+            safe fn U0, set_U0: u32 = 0x0;
+            safe fn U1, set_U1: u32 = 0x4;
+            safe fn U2, set_U2: u32 = 0x8;
+            safe fn U3, set_U3: u32 = 0xc;
+            safe fn U4, set_U4: u32 = 0x10;
+            safe fn U5, set_U5: u32 = 0x14;
+            safe fn ulo64LE, set_ulo64LE: u64 = 0x0;
+            safe fn umid64LE, set_umid64LE: u64 = 0x8;
+            safe fn uhigh64LE, set_uhigh64LE: u64 = 0x10;
         }
         methods {
             inst fn get_Low64() -> u64;
@@ -244,10 +284,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System", "Decimal/DecCalc/RoundingMode")]
     enum Decimal_DecCalc_RoundingMode: i32 {
-        AwayFromZero = 1i32,
-        Ceiling = 4i32,
-        Floor = 3i32,
         ToEven = 0i32,
+        AwayFromZero = 1i32,
         Truncate = 2i32,
+        Floor = 3i32,
+        Ceiling = 4i32,
     }
 }

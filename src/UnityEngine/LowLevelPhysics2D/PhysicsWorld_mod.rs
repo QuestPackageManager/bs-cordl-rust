@@ -117,43 +117,43 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsWorld/DrawContactType")]
     enum PhysicsWorld_DrawContactType: i32 {
+        Point = 1i32,
         AnchorA = 2i32,
         AnchorB = 3i32,
         Average = 4i32,
-        Point = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsWorld+DrawFillOptions")]
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsWorld/DrawFillOptions")]
     enum PhysicsWorld_DrawFillOptions: i32 {
-        All = 7i32,
         Interior = 1i32,
-        Orientation = 4i32,
         Outline = 2i32,
+        Orientation = 4i32,
+        All = 7i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsWorld+DrawOptions")]
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsWorld/DrawOptions")]
     enum PhysicsWorld_DrawOptions: i32 {
-        AllBodies = 16i32,
-        AllContactFriction = 2048i32,
-        AllContactImpulse = 1024i32,
-        AllContactNormal = 512i32,
-        AllContactPoints = 256i32,
-        AllCustom = 4096i32,
-        AllJoints = 128i32,
-        AllShapeBounds = 64i32,
-        AllShapes = 32i32,
-        AllSolverIslands = 8192i32,
-        DefaultAll = 4256i32,
-        DefaultSelected = 4106i32,
         Off = 0i32,
         SelectedBodies = 1i32,
-        SelectedJoints = 8i32,
-        SelectedShapeBounds = 4i32,
         SelectedShapes = 2i32,
+        SelectedShapeBounds = 4i32,
+        SelectedJoints = 8i32,
+        AllBodies = 16i32,
+        AllShapes = 32i32,
+        AllShapeBounds = 64i32,
+        AllJoints = 128i32,
+        AllContactPoints = 256i32,
+        AllContactNormal = 512i32,
+        AllContactImpulse = 1024i32,
+        AllContactFriction = 2048i32,
+        AllCustom = 4096i32,
+        DefaultSelected = 4106i32,
+        DefaultAll = 4256i32,
+        AllSolverIslands = 8192i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsWorld+DrawResults")]
@@ -288,8 +288,8 @@ cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsWorld/SimulationType")]
     enum PhysicsWorld_SimulationType: i32 {
         FixedUpdate = 0i32,
-        Script = 2i32,
         Update = 1i32,
+        Script = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+LowLevelPhysics2D+PhysicsWorld+TransformPlane")]
@@ -305,8 +305,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.LowLevelPhysics2D", "PhysicsWorld/TransformWriteMode")]
     enum PhysicsWorld_TransformWriteMode: i32 {
-        Fast2D = 1i32,
         Off = 0i32,
+        Fast2D = 1i32,
         Slow3D = 2i32,
     }
 }

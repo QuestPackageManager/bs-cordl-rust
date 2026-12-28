@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Mono.Security.Interface", "AlertLevel")]
     enum AlertLevel: u8 {
-        Fatal = 2u8,
         Warning = 1u8,
+        Fatal = 2u8,
     }
 }

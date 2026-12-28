@@ -50,7 +50,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "ScoreUIController/ScoreDisplayType")]
     enum ScoreUIController_ScoreDisplayType: i32 {
-        ModifiedScore = 1i32,
         MultipliedScore = 0i32,
+        ModifiedScore = 1i32,
     }
 }

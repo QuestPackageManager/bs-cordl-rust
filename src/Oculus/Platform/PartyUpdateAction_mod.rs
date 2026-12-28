@@ -3,10 +3,10 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Oculus.Platform", "PartyUpdateAction")]
     enum PartyUpdateAction: i32 {
-        Invite = 3i32,
+        Unknown = 0i32,
         Join = 1i32,
         Leave = 2i32,
+        Invite = 3i32,
         Uninvite = 4i32,
-        Unknown = 0i32,
     }
 }

@@ -11,6 +11,7 @@ cordl_type! {
             k_MotionVectorDepthTextureName: &'static str = "_MotionVectorDepthTexture";
             k_MotionVectorTextureName: &'static str = "_MotionVectorTexture";
             k_MotionVectorsLightModeTag: &'static str = "MotionVectors";
+            k_TargetFormat: crate::UnityEngine::Experimental::Rendering::GraphicsFormat = <crate::UnityEngine::Experimental::Rendering::GraphicsFormat>::R16G16_SFloat;
         }
         types {
             #[cfg(feature = "UnityEngine+Rendering+Universal+MotionVectorRenderPass+MotionMatrixPassData")]

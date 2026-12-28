@@ -71,8 +71,8 @@ cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "KeyEvent/Type")]
     enum KeyEvent_Type: i32 {
         KeyPressed = 1i32,
-        KeyReleased = 3i32,
         KeyRepeated = 2i32,
+        KeyReleased = 3i32,
         State = 4i32,
     }
 }

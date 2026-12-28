@@ -36,7 +36,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "BeatmapEventDataBox/DistributionParamType")]
     enum BeatmapEventDataBox_DistributionParamType: i32 {
-        Step = 2i32,
         Wave = 1i32,
+        Step = 2i32,
     }
 }

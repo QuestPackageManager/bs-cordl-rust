@@ -9,6 +9,11 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u32>,
         }
+        accessors {
+            safe fn baseCommand, set_baseCommand: crate::UnityEngine::InputSystem::LowLevel::InputDeviceCommand = 0x0;
+            safe fn lowFrequencyMotorSpeed, set_lowFrequencyMotorSpeed: f32 = 0x8;
+            safe fn highFrequencyMotorSpeed, set_highFrequencyMotorSpeed: f32 = 0xc;
+        }
         consts {
             kSize: i32 = 16i32;
         }

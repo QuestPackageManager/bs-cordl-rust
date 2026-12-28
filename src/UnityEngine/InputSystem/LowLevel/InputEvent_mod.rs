@@ -6,6 +6,9 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<20, u8>,
         }
+        accessors {
+            safe fn m_Event, set_m_Event: crate::UnityEngineInternal::Input::NativeInputEvent = 0x0;
+        }
         consts {
             InvalidEventId: i32 = 0i32;
             kAlignment: i32 = 4i32;

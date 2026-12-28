@@ -98,9 +98,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "Length/Unit")]
     enum Length_Unit: i32 {
+        Pixel = 0i32,
+        Percent = 1i32,
         Auto = 2i32,
         None = 3i32,
-        Percent = 1i32,
-        Pixel = 0i32,
     }
 }

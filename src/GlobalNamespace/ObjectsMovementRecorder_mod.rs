@@ -74,8 +74,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "ObjectsMovementRecorder/Mode")]
     enum ObjectsMovementRecorder_Mode: i32 {
-        Off = 2i32,
-        Playback = 1i32,
         Record = 0i32,
+        Playback = 1i32,
+        Off = 2i32,
     }
 }

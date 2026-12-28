@@ -3,10 +3,10 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Xml", "ValidationType")]
     enum ValidationType: i32 {
+        None = 0i32,
         Auto = 1i32,
         DTD = 2i32,
-        None = 0i32,
-        Schema = 4i32,
         XDR = 3i32,
+        Schema = 4i32,
     }
 }

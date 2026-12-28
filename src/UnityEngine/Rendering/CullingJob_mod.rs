@@ -64,9 +64,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "CullingJob/CrossFadeType")]
     enum CullingJob_CrossFadeType: i32 {
-        kCrossFadeIn = 2i32,
-        kCrossFadeOut = 1i32,
         kDisabled = 0i32,
+        kCrossFadeOut = 1i32,
+        kCrossFadeIn = 2i32,
         kVisible = 3i32,
     }
 }

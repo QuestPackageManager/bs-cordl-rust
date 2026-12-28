@@ -56,7 +56,7 @@ cordl_type! {
             pub m_CursorWidth: f32,
         }
         consts {
-            ZeroWidthSpace: &'static str = "\\u{200b}";
+            ZeroWidthSpace: &'static str = "\u{200b}";
         }
         types {
             #[cfg(feature = "UnityEngine+UIElements+TextElement+GlyphsEnumerable")]

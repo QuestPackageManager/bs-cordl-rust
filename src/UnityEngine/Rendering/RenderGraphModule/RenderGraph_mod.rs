@@ -650,7 +650,7 @@ cordl_type! {
             k_AddingOlderAttachmentVersion: &'static str = "The pass adds an older version while a higher version is already registered with the pass. Make sure you only access the latest version.";
             k_AttachmentsDoNotMatch: &'static str = "Low level rendergraph error: Attachments in renderpass do not match.";
             k_BeginNoActivePass: &'static str = "Compiler error: Pass is marked as beginning a native sub pass but no pass is currently active.";
-            k_CannotDetermineSubPassFlagNoDepth: &'static str = "SubPassFlag for merging cannot be determined if native pass doesn\\'t have a depth attachment. Make sure your pass has a depth attachment.";
+            k_CannotDetermineSubPassFlagNoDepth: &'static str = "SubPassFlag for merging cannot be determined if native pass doesn't have a depth attachment. Make sure your pass has a depth attachment.";
             k_ErrorDefaultMessage: &'static str = "Invalid render graph state, impossible to log the exception.";
             k_InvalidDepthAndColorTargets: &'static str = "Neither depth nor color render targets are correctly set up.";
             k_InvalidGetRenderTargetInfoResultsError: &'static str = "GetRenderTargetInfo returned invalid results. Check that the width, height, and number of MSAA samples is not 0.";
@@ -671,7 +671,7 @@ cordl_type! {
             k_NonIncrementalDestructionCall: &'static str = "Something went wrong when compiling the graph. The Destruction lists must be set-up incrementally for all passes, AddLastUse is called in an arbitrary non-incremental way.";
             k_NonTextureAsAttachmentError: &'static str = "Only textures can be used as a fragment attachment.";
             k_OneResourceTwoVersionsError: &'static str = "A pass is using SetAttachment or UseTexture on two versions of the same resource. Make sure you only access the latest version.";
-            k_ReadWriteTransient: &'static str = "This pass is reading or writing a transient resource. Transient resources are always assumed to be both read and written using \\'AccessFlags.ReadWrite\\'.";
+            k_ReadWriteTransient: &'static str = "This pass is reading or writing a transient resource. Transient resources are always assumed to be both read and written using 'AccessFlags.ReadWrite'.";
             k_RenderGraphExecutionError: &'static str = "Render Graph Execution error";
             k_RenderPassHasInvalidProperties: &'static str = "Invalid render pass properties. One or more properties are zero.";
             k_RenderPassIsEmpty: &'static str = "Empty render pass";
@@ -681,7 +681,7 @@ cordl_type! {
             k_SetRenderAttachmentTextureAlreadyUsed: &'static str = "SetRenderAttachment is called on a texture that is already used through UseTexture/SetRenderAttachment. Check your code and make sure the texture is only used once.";
             k_ShadingRateImageAttachmentDoesNotMatch: &'static str = "Low level rendergraph error: Shading rate image attachment in renderpass does not match.";
             k_TextureAlreadyBeingUsedThroughSetAttachment: &'static str = "UseTexture is called on a texture that is already used through SetRenderAttachment. Check your code and make sure the texture is only used once.";
-            k_UndisposedBuilderPreviousPass: &'static str = "Finish building the previous pass first by disposing of the pass builder object before adding a new pass. You can manually dispose of the builder with \\'builder.Dispose()\\'.";
+            k_UndisposedBuilderPreviousPass: &'static str = "Finish building the previous pass first by disposing of the pass builder object before adding a new pass. You can manually dispose of the builder with 'builder.Dispose()'.";
             k_UseTextureRandWriteTwoVersionsError: &'static str = "A pass is using UseTextureRandomWrite on two versions of the same resource.  Make sure you only access the latest version.";
             k_WriteToResourceTwice: &'static str = "The pass writes to a resource twice. You can only write the same resource once within a pass.";
             k_WriteToVersionedResource: &'static str = "The pass writes to a versioned resource handle. You can only write to unversioned resource handles to avoid branches in the resource history.";

@@ -120,10 +120,12 @@ cordl_type! {
     enum TimelineAsset_MediaType: i32 {
         Animation = 0i32,
         Audio = 1i32,
-        Group = 5i32,
-        Hybrid = 4i32,
-        Script = 3i32,
         Texture = 2i32,
+        Script = 3i32,
+        Hybrid = 4i32,
+        Group = 5i32,
+        ;
+        Video = Texture,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Timeline+TimelineAsset+TimelineAssetUpgrade")]

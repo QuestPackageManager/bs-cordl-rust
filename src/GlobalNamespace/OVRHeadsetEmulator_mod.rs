@@ -50,8 +50,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRHeadsetEmulator/OpMode")]
     enum OVRHeadsetEmulator_OpMode: i32 {
-        AlwaysOn = 2i32,
-        EditorOnly = 1i32,
         Off = 0i32,
+        EditorOnly = 1i32,
+        AlwaysOn = 2i32,
     }
 }

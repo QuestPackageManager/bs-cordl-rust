@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System", "UriFormat")]
     enum UriFormat: i32 {
-        SafeUnescaped = 3i32,
-        Unescaped = 2i32,
         UriEscaped = 1i32,
+        Unescaped = 2i32,
+        SafeUnescaped = 3i32,
     }
 }

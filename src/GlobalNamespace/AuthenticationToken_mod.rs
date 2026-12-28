@@ -34,15 +34,17 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "AuthenticationToken/PlatformType")]
     enum AuthenticationToken_PlatformType: u8 {
-        Oculus = 2u8,
-        OculusRift = 1u8,
-        PS4 = 4u8,
-        PS4Cert = 6u8,
-        PS4Dev = 5u8,
-        PS5 = 7u8,
-        PS5Cert = 9u8,
-        PS5Dev = 8u8,
-        Steam = 3u8,
         Test = 0u8,
+        OculusRift = 1u8,
+        Oculus = 2u8,
+        Steam = 3u8,
+        PS4 = 4u8,
+        PS4Dev = 5u8,
+        PS4Cert = 6u8,
+        PS5 = 7u8,
+        PS5Dev = 8u8,
+        PS5Cert = 9u8,
+        ;
+        OculusQuest = Oculus,
     }
 }

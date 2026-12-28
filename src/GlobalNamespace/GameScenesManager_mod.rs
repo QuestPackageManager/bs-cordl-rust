@@ -92,34 +92,34 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "GameScenesManager/SceneDismissType")]
     enum GameScenesManager_SceneDismissType: i32 {
-        Deactivate = 2i32,
         DoNotUnload = 0i32,
         Unload = 1i32,
+        Deactivate = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_GameScenesManager+ScenePresentType")]
 cordl_type! {
     #[il2cpp("", "GameScenesManager/ScenePresentType")]
     enum GameScenesManager_ScenePresentType: i32 {
-        Activate = 3i32,
         DoNotLoad = 0i32,
         Load = 1i32,
         LoadAndDoNotActivate = 2i32,
+        Activate = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_GameScenesManager+SceneTransitionType")]
 cordl_type! {
     #[il2cpp("", "GameScenesManager/SceneTransitionType")]
     enum GameScenesManager_SceneTransitionType: i32 {
-        Activate = 6i32,
-        Append = 5i32,
-        ClearAndOpen = 4i32,
-        Deactivate = 8i32,
         None = 0i32,
-        Pop = 2i32,
         Push = 1i32,
-        Remove = 7i32,
+        Pop = 2i32,
         Replace = 3i32,
+        ClearAndOpen = 4i32,
+        Append = 5i32,
+        Activate = 6i32,
+        Remove = 7i32,
+        Deactivate = 8i32,
     }
 }
 #[cfg(feature = "cordl_class_GameScenesManager+ScenesStackData")]

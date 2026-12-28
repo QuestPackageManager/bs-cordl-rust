@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.Util", "BundleSource")]
     enum BundleSource: i32 {
+        None = 0i32,
+        Local = 1i32,
         Cache = 2i32,
         Download = 4i32,
-        Local = 1i32,
-        None = 0i32,
     }
 }

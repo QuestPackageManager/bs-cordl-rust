@@ -137,9 +137,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine", "Awaitable/AwaiterCompletionThreadAffinity")]
     enum Awaitable_AwaiterCompletionThreadAffinity: i32 {
-        BackgroundThread = 2i32,
-        MainThread = 1i32,
         None = 0i32,
+        MainThread = 1i32,
+        BackgroundThread = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Awaitable+DoubleBufferedAwaitableList")]

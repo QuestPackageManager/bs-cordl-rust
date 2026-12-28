@@ -69,15 +69,15 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Newtonsoft.Json.Bson", "BsonReader/BsonReaderState")]
     enum BsonReader_BsonReaderState: i32 {
+        Normal = 0i32,
+        ReferenceStart = 1i32,
+        ReferenceRef = 2i32,
+        ReferenceId = 3i32,
+        CodeWScopeStart = 4i32,
         CodeWScopeCode = 5i32,
         CodeWScopeScope = 6i32,
-        CodeWScopeScopeEnd = 8i32,
         CodeWScopeScopeObject = 7i32,
-        CodeWScopeStart = 4i32,
-        Normal = 0i32,
-        ReferenceId = 3i32,
-        ReferenceRef = 2i32,
-        ReferenceStart = 1i32,
+        CodeWScopeScopeEnd = 8i32,
     }
 }
 #[cfg(feature = "cordl_class_Newtonsoft+Json+Bson+BsonReader+ContainerContext")]

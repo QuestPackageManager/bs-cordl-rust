@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "AnimationPlayMode")]
     enum AnimationPlayMode: i32 {
-        Mix = 2i32,
-        Queue = 1i32,
         Stop = 0i32,
+        Queue = 1i32,
+        Mix = 2i32,
     }
 }

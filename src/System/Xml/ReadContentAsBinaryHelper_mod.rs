@@ -39,8 +39,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "ReadContentAsBinaryHelper/State")]
     enum ReadContentAsBinaryHelper_State: i32 {
+        None = 0i32,
         InReadContent = 1i32,
         InReadElementContent = 2i32,
-        None = 0i32,
     }
 }

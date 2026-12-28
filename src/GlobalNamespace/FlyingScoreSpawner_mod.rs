@@ -43,7 +43,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "FlyingScoreSpawner/SpawnPosition")]
     enum FlyingScoreSpawner_SpawnPosition: i32 {
-        AboveGround = 1i32,
         Underground = 0i32,
+        AboveGround = 1i32,
     }
 }

@@ -59,9 +59,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("BeatSaber.TrackDefinitions", "EnvironmentTracksDefinitionSO/BasicEventTrackPage")]
     enum EnvironmentTracksDefinitionSO_BasicEventTrackPage: i32 {
-        Count = 2i32,
         Page1 = 0i32,
         Page2 = 1i32,
+        Count = 2i32,
     }
 }
 #[cfg(

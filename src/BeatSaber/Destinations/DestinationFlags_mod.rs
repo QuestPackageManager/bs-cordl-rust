@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("BeatSaber.Destinations", "DestinationFlags")]
     enum DestinationFlags: i32 {
-        LoadMenu = 1i32,
-        MockOnlineServices = 64i32,
         None = 0i32,
+        LoadMenu = 1i32,
         RequiresHealthWarning = 2i32,
+        MockOnlineServices = 64i32,
     }
 }

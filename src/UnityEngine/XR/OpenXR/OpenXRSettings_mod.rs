@@ -130,19 +130,19 @@ cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR", "OpenXRSettings/BackendFovationApi")]
     enum OpenXRSettings_BackendFovationApi: u8 {
         Legacy = 0u8,
-        QuadViews = 2u8,
         SRPFoveation = 1u8,
+        QuadViews = 2u8,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+OpenXRSettings+ColorSubmissionModeGroup")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR", "OpenXRSettings/ColorSubmissionModeGroup")]
     enum OpenXRSettings_ColorSubmissionModeGroup: i32 {
+        kRenderTextureFormatGroup8888 = 0i32,
         kRenderTextureFormatGroup1010102_Float = 1i32,
-        kRenderTextureFormatGroup111110_Float = 4i32,
         kRenderTextureFormatGroup16161616_Float = 2i32,
         kRenderTextureFormatGroup565 = 3i32,
-        kRenderTextureFormatGroup8888 = 0i32,
+        kRenderTextureFormatGroup111110_Float = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+OpenXRSettings+ColorSubmissionModeList")]
@@ -162,17 +162,17 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR", "OpenXRSettings/DepthSubmissionMode")]
     enum OpenXRSettings_DepthSubmissionMode: i32 {
+        None = 0i32,
         Depth16Bit = 1i32,
         Depth24Bit = 2i32,
-        None = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+OpenXRSettings+LatencyOptimization")]
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR", "OpenXRSettings/LatencyOptimization")]
     enum OpenXRSettings_LatencyOptimization: i32 {
-        PrioritizeInputPolling = 1i32,
         PrioritizeRendering = 0i32,
+        PrioritizeInputPolling = 1i32,
     }
 }
 #[cfg(
@@ -181,9 +181,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR", "OpenXRSettings/MultiviewRenderRegionsOptimizationMode")]
     enum OpenXRSettings_MultiviewRenderRegionsOptimizationMode: u8 {
-        AllPasses = 2u8,
-        FinalPass = 1u8,
         None = 0u8,
+        FinalPass = 1u8,
+        AllPasses = 2u8,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+XR+OpenXR+OpenXRSettings+RenderMode")]
@@ -200,7 +200,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.XR.OpenXR", "OpenXRSettings/SpaceWarpMotionVectorTextureFormat")]
     enum OpenXRSettings_SpaceWarpMotionVectorTextureFormat: i32 {
-        RG16f = 1i32,
         RGBA16f = 0i32,
+        RG16f = 1i32,
     }
 }

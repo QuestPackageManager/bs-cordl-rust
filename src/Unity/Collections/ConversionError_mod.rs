@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Unity.Collections", "ConversionError")]
     enum ConversionError: i32 {
-        CodePoint = 3i32,
-        Encoding = 2i32,
         None = 0i32,
         Overflow = 1i32,
+        Encoding = 2i32,
+        CodePoint = 3i32,
     }
 }

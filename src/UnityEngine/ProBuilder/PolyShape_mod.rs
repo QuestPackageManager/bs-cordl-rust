@@ -40,9 +40,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "PolyShape/PolyEditMode")]
     enum PolyShape_PolyEditMode: i32 {
-        Edit = 3i32,
-        Height = 2i32,
         None = 0i32,
         Path = 1i32,
+        Height = 2i32,
+        Edit = 3i32,
     }
 }

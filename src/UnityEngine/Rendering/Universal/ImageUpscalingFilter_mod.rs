@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ImageUpscalingFilter")]
     enum ImageUpscalingFilter: i32 {
-        FSR = 2i32,
         Linear = 0i32,
         Point = 1i32,
+        FSR = 2i32,
         STP = 3i32,
     }
 }

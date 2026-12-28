@@ -62,7 +62,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Toggle/ToggleTransition")]
     enum Toggle_ToggleTransition: i32 {
-        Fade = 1i32,
         None = 0i32,
+        Fade = 1i32,
     }
 }

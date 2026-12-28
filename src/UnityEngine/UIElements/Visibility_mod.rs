@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "Visibility")]
     enum Visibility: i32 {
-        Hidden = 1i32,
         Visible = 0i32,
+        Hidden = 1i32,
     }
 }

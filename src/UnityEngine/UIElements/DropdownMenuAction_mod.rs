@@ -32,10 +32,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "DropdownMenuAction/Status")]
     enum DropdownMenuAction_Status: i32 {
-        Checked = 4i32,
-        Disabled = 2i32,
-        Hidden = 8i32,
         None = 0i32,
         Normal = 1i32,
+        Disabled = 2i32,
+        Checked = 4i32,
+        Hidden = 8i32,
     }
 }

@@ -51,8 +51,8 @@ cordl_type! {
     #[il2cpp("", "BezierPath/ControlMode")]
     enum BezierPath_ControlMode: i32 {
         Aligned = 0i32,
-        Automatic = 3i32,
-        Free = 2i32,
         Mirrored = 1i32,
+        Free = 2i32,
+        Automatic = 3i32,
     }
 }

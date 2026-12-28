@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ScreenSpaceLensFlareResolution")]
     enum ScreenSpaceLensFlareResolution: i32 {
-        Eighth = 8i32,
         Half = 2i32,
         Quarter = 4i32,
+        Eighth = 8i32,
     }
 }

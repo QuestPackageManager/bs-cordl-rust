@@ -53,8 +53,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Net", "HttpListenerRequestUriBuilder/ParsingResult")]
     enum HttpListenerRequestUriBuilder_ParsingResult: i32 {
-        EncodingError = 2i32,
-        InvalidString = 1i32,
         Success = 0i32,
+        InvalidString = 1i32,
+        EncodingError = 2i32,
     }
 }

@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Unity.Collections", "FormatError")]
     enum FormatError: i32 {
-        BadFormatSpecifier = 2i32,
         None = 0i32,
         Overflow = 1i32,
+        BadFormatSpecifier = 2i32,
     }
 }

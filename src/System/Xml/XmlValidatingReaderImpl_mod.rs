@@ -102,14 +102,14 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "XmlValidatingReaderImpl/ParsingFunction")]
     enum XmlValidatingReaderImpl_ParsingFunction: i32 {
-        Error = 6i32,
-        InReadBinaryContent = 4i32,
-        Init = 1i32,
-        None = 7i32,
-        ParseDtdFromContext = 2i32,
         Read = 0i32,
-        ReaderClosed = 5i32,
+        Init = 1i32,
+        ParseDtdFromContext = 2i32,
         ResolveEntityInternally = 3i32,
+        InReadBinaryContent = 4i32,
+        ReaderClosed = 5i32,
+        Error = 6i32,
+        None = 7i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlValidatingReaderImpl+ValidationEventHandling")]

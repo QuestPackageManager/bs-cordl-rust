@@ -11,6 +11,7 @@ cordl_type! {
         }
         consts {
             kCurrentVersion: &'static str = "";
+            kDefaulLastSelectedBeatmapDifficulty: crate::GlobalNamespace::BeatmapDifficulty = <crate::GlobalNamespace::BeatmapDifficulty>::Normal;
         }
         types {
             #[cfg(feature = "PlayerSaveDataV1_0_1+AchievementsData")]
@@ -103,8 +104,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "PlayerSaveDataV1_0_1/GameplayModifiers/SongSpeed")]
     enum PlayerSaveDataV1_0_1_GameplayModifiers_SongSpeed: i32 {
-        Faster = 1i32,
         Normal = 0i32,
+        Faster = 1i32,
         Slower = 2i32,
     }
 }

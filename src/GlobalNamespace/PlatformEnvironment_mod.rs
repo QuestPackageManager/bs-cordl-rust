@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "PlatformEnvironment")]
     enum PlatformEnvironment: u8 {
-        Certification = 1u8,
         Development = 0u8,
+        Certification = 1u8,
         Production = 2u8,
     }
 }

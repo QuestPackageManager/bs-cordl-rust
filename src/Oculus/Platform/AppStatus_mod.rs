@@ -3,13 +3,13 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Oculus.Platform", "AppStatus")]
     enum AppStatus: i32 {
+        Unknown = 0i32,
+        Entitled = 1i32,
         DownloadQueued = 2i32,
         Downloading = 3i32,
-        Entitled = 1i32,
-        InstallQueued = 7i32,
-        Installed = 5i32,
         Installing = 4i32,
+        Installed = 5i32,
         Uninstalling = 6i32,
-        Unknown = 0i32,
+        InstallQueued = 7i32,
     }
 }

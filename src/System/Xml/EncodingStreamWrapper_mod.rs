@@ -68,9 +68,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "EncodingStreamWrapper/SupportedEncoding")]
     enum EncodingStreamWrapper_SupportedEncoding: i32 {
-        None = 3i32,
-        UTF16BE = 2i32,
-        UTF16LE = 1i32,
         UTF8 = 0i32,
+        UTF16LE = 1i32,
+        UTF16BE = 2i32,
+        None = 3i32,
     }
 }

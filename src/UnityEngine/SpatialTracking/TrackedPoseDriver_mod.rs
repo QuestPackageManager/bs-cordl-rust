@@ -61,8 +61,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.SpatialTracking", "TrackedPoseDriver/DeviceType")]
     enum TrackedPoseDriver_DeviceType: i32 {
-        GenericXRController = 1i32,
         GenericXRDevice = 0i32,
+        GenericXRController = 1i32,
         GenericXRRemote = 2i32,
     }
 }
@@ -70,34 +70,34 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.SpatialTracking", "TrackedPoseDriver/TrackedPose")]
     enum TrackedPoseDriver_TrackedPose: i32 {
+        LeftEye = 0i32,
+        RightEye = 1i32,
         Center = 2i32,
+        Head = 3i32,
+        LeftPose = 4i32,
+        RightPose = 5i32,
         ColorCamera = 6i32,
         DepthCameraDeprecated = 7i32,
-        DeviceDeprecated = 9i32,
         FisheyeCameraDeprected = 8i32,
-        Head = 3i32,
-        LeftEye = 0i32,
-        LeftPose = 4i32,
+        DeviceDeprecated = 9i32,
         RemotePose = 10i32,
-        RightEye = 1i32,
-        RightPose = 5i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+SpatialTracking+TrackedPoseDriver+TrackingType")]
 cordl_type! {
     #[il2cpp("UnityEngine.SpatialTracking", "TrackedPoseDriver/TrackingType")]
     enum TrackedPoseDriver_TrackingType: i32 {
-        PositionOnly = 2i32,
         RotationAndPosition = 0i32,
         RotationOnly = 1i32,
+        PositionOnly = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+SpatialTracking+TrackedPoseDriver+UpdateType")]
 cordl_type! {
     #[il2cpp("UnityEngine.SpatialTracking", "TrackedPoseDriver/UpdateType")]
     enum TrackedPoseDriver_UpdateType: i32 {
-        BeforeRender = 2i32,
-        Update = 1i32,
         UpdateAndBeforeRender = 0i32,
+        Update = 1i32,
+        BeforeRender = 2i32,
     }
 }

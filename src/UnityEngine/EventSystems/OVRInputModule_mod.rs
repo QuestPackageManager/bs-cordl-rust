@@ -95,8 +95,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "OVRInputModule/InputMode")]
     enum OVRInputModule_InputMode: i32 {
-        Buttons = 1i32,
         Mouse = 0i32,
+        Buttons = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+EventSystems+OVRInputModule+InputSource")]

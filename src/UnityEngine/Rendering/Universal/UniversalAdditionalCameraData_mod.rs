@@ -122,8 +122,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "UniversalAdditionalCameraData/Version")]
     enum UniversalAdditionalCameraData_Version: i32 {
-        Count = 3i32,
-        DepthAndOpaqueTextureOptions = 2i32,
         Initial = 0i32,
+        DepthAndOpaqueTextureOptions = 2i32,
+        Count = 3i32,
     }
 }

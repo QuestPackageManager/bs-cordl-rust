@@ -124,19 +124,19 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem", "InputDevice/DeviceFlags")]
     enum InputDevice_DeviceFlags: i32 {
+        UpdateBeforeRender = 1i32,
+        HasStateCallbacks = 2i32,
+        HasControlsWithDefaultState = 4i32,
+        Remote = 8i32,
+        Native = 16i32,
+        DisabledInFrontend = 32i32,
+        DisabledStateHasBeenQueriedFromRuntime = 64i32,
+        DisabledInRuntime = 128i32,
+        DisabledWhileInBackground = 256i32,
+        HasDontResetControls = 1024i32,
         CanRunInBackground = 2048i32,
         CanRunInBackgroundHasBeenQueried = 4096i32,
-        DisabledInFrontend = 32i32,
-        DisabledInRuntime = 128i32,
-        DisabledStateHasBeenQueriedFromRuntime = 64i32,
-        DisabledWhileInBackground = 256i32,
-        HasControlsWithDefaultState = 4i32,
-        HasDontResetControls = 1024i32,
         HasEventMerger = 8192i32,
         HasEventPreProcessor = 16384i32,
-        HasStateCallbacks = 2i32,
-        Native = 16i32,
-        Remote = 8i32,
-        UpdateBeforeRender = 1i32,
     }
 }

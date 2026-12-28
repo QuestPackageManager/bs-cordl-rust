@@ -4,10 +4,10 @@ cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "ProjectionAxis")]
     enum ProjectionAxis: i32 {
         X = 0i32,
-        XNegative = 3i32,
         Y = 1i32,
-        YNegative = 4i32,
         Z = 2i32,
+        XNegative = 3i32,
+        YNegative = 4i32,
         ZNegative = 5i32,
     }
 }

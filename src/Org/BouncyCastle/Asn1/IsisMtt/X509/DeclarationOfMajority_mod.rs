@@ -35,8 +35,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Asn1.IsisMtt.X509", "DeclarationOfMajority/Choice")]
     enum DeclarationOfMajority_Choice: i32 {
-        DateOfBirth = 2i32,
-        FullAgeAtCountry = 1i32,
         NotYoungerThan = 0i32,
+        FullAgeAtCountry = 1i32,
+        DateOfBirth = 2i32,
     }
 }

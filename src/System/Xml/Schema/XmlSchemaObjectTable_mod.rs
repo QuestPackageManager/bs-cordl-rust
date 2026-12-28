@@ -40,9 +40,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml.Schema", "XmlSchemaObjectTable/EnumeratorType")]
     enum XmlSchemaObjectTable_EnumeratorType: i32 {
-        DictionaryEntry = 2i32,
         Keys = 0i32,
         Values = 1i32,
+        DictionaryEntry = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+Schema+XmlSchemaObjectTable+ValuesCollection")]

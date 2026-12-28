@@ -40,10 +40,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "MissionObjectiveChecker/Status")]
     enum MissionObjectiveChecker_Status: i32 {
-        Cleared = 3i32,
-        Failed = 4i32,
         None = 0i32,
         NotClearedYet = 1i32,
         NotFailedYet = 2i32,
+        Cleared = 3i32,
+        Failed = 4i32,
     }
 }

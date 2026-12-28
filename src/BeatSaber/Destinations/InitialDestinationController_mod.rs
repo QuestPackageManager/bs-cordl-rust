@@ -9,6 +9,9 @@ cordl_type! {
             pub _initializationTask: __il::Gc<crate::System::Threading::Tasks::Task>,
             pub _currentState_k__BackingField: crate::BeatSaber::Destinations::InitialDestinationController_State,
         }
+        consts {
+            kDefaultInitialDestinationFlags: crate::BeatSaber::Destinations::DestinationFlags = <crate::BeatSaber::Destinations::DestinationFlags>::RequiresHealthWarning;
+        }
         types {
             #[cfg(feature = "BeatSaber+Destinations+InitialDestinationController+State")]
             pub State = crate::BeatSaber::Destinations::InitialDestinationController_State;
@@ -32,8 +35,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("BeatSaber.Destinations", "InitialDestinationController/State")]
     enum InitialDestinationController_State: i32 {
-        FinishedInitialization = 2i32,
-        Initializing = 1i32,
         NotInitialized = 0i32,
+        Initializing = 1i32,
+        FinishedInitialization = 2i32,
     }
 }

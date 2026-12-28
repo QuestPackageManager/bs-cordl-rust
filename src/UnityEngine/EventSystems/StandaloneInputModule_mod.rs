@@ -72,7 +72,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.EventSystems", "StandaloneInputModule/InputMode")]
     enum StandaloneInputModule_InputMode: i32 {
-        Buttons = 1i32,
         Mouse = 0i32,
+        Buttons = 1i32,
     }
 }

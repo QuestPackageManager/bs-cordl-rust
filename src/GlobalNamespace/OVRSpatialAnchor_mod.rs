@@ -202,16 +202,16 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRSpatialAnchor/OperationResult")]
     enum OVRSpatialAnchor_OperationResult: i32 {
-        Failure = -1000i32,
-        Failure_DataIsInvalid = -1008i32,
+        Success = 0i32,
         Failure_GroupNotFound = -2009i32,
-        Failure_InvalidParameter = -1001i32,
-        Failure_SpaceCloudStorageDisabled = -2000i32,
-        Failure_SpaceLocalizationFailed = -2002i32,
-        Failure_SpaceMappingInsufficient = -2001i32,
         Failure_SpaceNetworkRequestFailed = -2004i32,
         Failure_SpaceNetworkTimeout = -2003i32,
-        Success = 0i32,
+        Failure_SpaceLocalizationFailed = -2002i32,
+        Failure_SpaceMappingInsufficient = -2001i32,
+        Failure_SpaceCloudStorageDisabled = -2000i32,
+        Failure_DataIsInvalid = -1008i32,
+        Failure_InvalidParameter = -1001i32,
+        Failure = -1000i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRSpatialAnchor+SaveOptions")]

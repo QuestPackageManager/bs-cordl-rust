@@ -27,7 +27,7 @@ cordl_type! {
         }
         consts {
             k_DefaultSortingOrder: i32 = 0i32;
-            k_EditorElementsWarningMessage: &'static str = "The VisualTreeAsset contains editor-only elements that are incompatible at runtime.\\nTo fix this, remove the editor elements from the VisualTreeAsset.";
+            k_EditorElementsWarningMessage: &'static str = "The VisualTreeAsset contains editor-only elements that are incompatible at runtime.\nTo fix this, remove the editor elements from the VisualTreeAsset.";
             k_RootStyleClassName: &'static str = "unity-ui-document__root";
             k_VisualElementNameSuffix: &'static str = "-container";
         }

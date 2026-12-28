@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "NoteVisualModifierType")]
     enum NoteVisualModifierType: i32 {
+        Normal = 0i32,
         DisappearingArrow = 1i32,
         Ghost = 2i32,
-        Normal = 0i32,
     }
 }

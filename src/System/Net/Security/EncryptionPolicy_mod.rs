@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Net.Security", "EncryptionPolicy")]
     enum EncryptionPolicy: i32 {
+        RequireEncryption = 0i32,
         AllowNoEncryption = 1i32,
         NoEncryption = 2i32,
-        RequireEncryption = 0i32,
     }
 }

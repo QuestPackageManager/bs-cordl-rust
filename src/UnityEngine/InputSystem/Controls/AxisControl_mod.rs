@@ -39,9 +39,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.Controls", "AxisControl/Clamp")]
     enum AxisControl_Clamp: i32 {
-        AfterNormalize = 2i32,
-        BeforeNormalize = 1i32,
         None = 0i32,
+        BeforeNormalize = 1i32,
+        AfterNormalize = 2i32,
         ToConstantBeforeNormalize = 3i32,
     }
 }

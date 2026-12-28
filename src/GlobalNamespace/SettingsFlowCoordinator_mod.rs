@@ -50,8 +50,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "SettingsFlowCoordinator/FinishAction")]
     enum SettingsFlowCoordinator_FinishAction: i32 {
-        Apply = 2i32,
         Cancel = 0i32,
-        _cordl_Ok = 1i32,
+        _cordl_Ok = 1i32 => "Ok",
+        Apply = 2i32,
     }
 }

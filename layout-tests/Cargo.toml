@@ -7,6 +7,10 @@ publish = false
 [dependencies]
 # Only the definitions of the tested types.
 bs_cordl = { path = "..", features = [
+    "enum_names",
+    "derive_Debug",
+    "derive_Default",
+    "derive_PartialEq",
     "cordl_class_BeatmapSaveDataVersion3+BeatmapSaveDataItem",
     "cordl_class_BeatmapSaveDataVersion3+ColorNoteData",
     "cordl_class_BeatmapSaveDataVersion3+ObstacleData",
@@ -68,6 +72,7 @@ bs_cordl = { path = "..", features = [
     "cordl_class_UnityEngine+Component",
     "cordl_class_UnityEngine+EventSystems+UIBehaviour",
     "cordl_class_UnityEngine+GameObject",
+    "cordl_class_UnityEngine+KeyCode",
     "cordl_class_UnityEngine+Matrix4x4",
     "cordl_class_UnityEngine+MonoBehaviour",
     "cordl_class_UnityEngine+Object",

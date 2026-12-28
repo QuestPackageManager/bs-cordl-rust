@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Timeline", "TrackOffset")]
     enum TrackOffset: i32 {
-        ApplySceneOffsets = 1i32,
         ApplyTransformOffsets = 0i32,
+        ApplySceneOffsets = 1i32,
         Auto = 2i32,
     }
 }

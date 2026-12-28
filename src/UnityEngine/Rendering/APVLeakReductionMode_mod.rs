@@ -6,5 +6,8 @@ cordl_type! {
         None = 0i32,
         Performance = 1i32,
         Quality = 2i32,
+        ;
+        ValidityBased = Performance,
+        ValidityAndNormalBased = Quality,
     }
 }

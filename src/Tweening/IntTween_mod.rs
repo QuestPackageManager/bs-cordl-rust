@@ -25,8 +25,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Tweening", "IntTween/RoundingType")]
     enum IntTween_RoundingType: i32 {
-        Ceil = 2i32,
         Floor = 0i32,
         Round = 1i32,
+        Ceil = 2i32,
     }
 }

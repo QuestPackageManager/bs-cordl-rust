@@ -28,8 +28,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "BaseVisualTreeHierarchyTrackerUpdater/State")]
     enum BaseVisualTreeHierarchyTrackerUpdater_State: i32 {
+        Waiting = 0i32,
         TrackingAddOrMove = 1i32,
         TrackingRemove = 2i32,
-        Waiting = 0i32,
     }
 }

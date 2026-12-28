@@ -18,8 +18,8 @@ cordl_type! {
     #[il2cpp("System", "AppContext/SwitchValueState")]
     enum AppContext_SwitchValueState: i32 {
         HasFalseValue = 1i32,
-        HasLookedForOverride = 4i32,
         HasTrueValue = 2i32,
+        HasLookedForOverride = 4i32,
         UnknownValue = 8i32,
     }
 }

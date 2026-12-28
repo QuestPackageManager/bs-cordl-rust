@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "UISubset")]
     enum UISubset: i32 {
-        All = -1i32,
-        LowLevel = 2i32,
         UIToolkit_UGUI = 1i32,
+        LowLevel = 2i32,
+        All = -1i32,
     }
 }

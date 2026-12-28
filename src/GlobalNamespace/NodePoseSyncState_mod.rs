@@ -36,9 +36,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "NodePoseSyncState/NodePose")]
     enum NodePoseSyncState_NodePose: i32 {
-        Count = 3i32,
         Head = 0i32,
         LeftController = 1i32,
         RightController = 2i32,
+        Count = 3i32,
     }
 }

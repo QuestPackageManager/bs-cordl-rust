@@ -34,9 +34,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Zenject", "ZenjectBinding/BindTypes")]
     enum ZenjectBinding_BindTypes: i32 {
+        _cordl_Self = 0i32 => "Self",
         AllInterfaces = 1i32,
         AllInterfacesAndSelf = 2i32,
         BaseType = 3i32,
-        _cordl_Self = 0i32,
     }
 }

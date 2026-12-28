@@ -3,11 +3,11 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.Profiling", "ContentStatus")]
     enum ContentStatus: i32 {
-        Active = 256i32,
-        Downloading = 4i32,
-        Loading = 64i32,
         None = 0i32,
         Queue = 2i32,
+        Downloading = 4i32,
         Released = 16i32,
+        Loading = 64i32,
+        Active = 256i32,
     }
 }

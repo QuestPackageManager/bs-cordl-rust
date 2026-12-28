@@ -9,6 +9,15 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<144, u64>,
         }
+        accessors {
+            safe fn _type, set__type: crate::UnityEngine::InputForUI::Event_Type = 0x0;
+            safe fn _managedEvent, set__managedEvent: __il::Gc<__il::Il2CppObject> = 0x8;
+            unsafe fn _keyEvent, set__keyEvent: crate::UnityEngine::InputForUI::KeyEvent = 0x10;
+            unsafe fn _pointerEvent, set__pointerEvent: crate::UnityEngine::InputForUI::PointerEvent = 0x10;
+            unsafe fn _textInputEvent, set__textInputEvent: crate::UnityEngine::InputForUI::TextInputEvent = 0x10;
+            unsafe fn _commandEvent, set__commandEvent: crate::UnityEngine::InputForUI::CommandEvent = 0x10;
+            unsafe fn _navigationEvent, set__navigationEvent: crate::UnityEngine::InputForUI::NavigationEvent = 0x10;
+        }
         types {
             #[cfg(feature = "UnityEngine+InputForUI+Event+IMapFn_1")]
             IMapFn_1<TOutputType> = crate::UnityEngine::InputForUI::Event_IMapFn_1<TOutputType>;
@@ -104,12 +113,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputForUI", "Event/Type")]
     enum Event_Type: i32 {
-        CommandEvent = 5i32,
-        IMECompositionEvent = 4i32,
         Invalid = 0i32,
         KeyEvent = 1i32,
-        NavigationEvent = 6i32,
         PointerEvent = 2i32,
         TextInputEvent = 3i32,
+        IMECompositionEvent = 4i32,
+        CommandEvent = 5i32,
+        NavigationEvent = 6i32,
     }
 }

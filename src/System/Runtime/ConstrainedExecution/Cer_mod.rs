@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Runtime.ConstrainedExecution", "Cer")]
     enum Cer: i32 {
-        MayFail = 1i32,
         None = 0i32,
+        MayFail = 1i32,
         Success = 2i32,
     }
 }

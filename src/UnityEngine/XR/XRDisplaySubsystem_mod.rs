@@ -21,9 +21,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.XR", "XRDisplaySubsystem/TextureLayout")]
     enum XRDisplaySubsystem_TextureLayout: i32 {
-        SeparateTexture2Ds = 4i32,
-        SingleTexture2D = 2i32,
         Texture2DArray = 1i32,
+        SingleTexture2D = 2i32,
+        SeparateTexture2Ds = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+XR+XRDisplaySubsystem+XRBlitParams")]

@@ -53,9 +53,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "LevelPackDetailViewController/ContentType")]
     enum LevelPackDetailViewController_ContentType: i32 {
-        Buyable = 2i32,
-        Error = 3i32,
         Loading = 0i32,
         NonBuyable = 1i32,
+        Buyable = 2i32,
+        Error = 3i32,
     }
 }

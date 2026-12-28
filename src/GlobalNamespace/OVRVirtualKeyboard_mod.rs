@@ -332,9 +332,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRVirtualKeyboard/KeyboardPosition")]
     enum OVRVirtualKeyboard_KeyboardPosition: i32 {
-        Custom = 2i32,
-        Direct = 1i32,
         Far = 0i32,
+        Direct = 1i32,
+        Custom = 2i32,
+        ;
+        Near = Direct,
     }
 }
 #[cfg(feature = "cordl_class_OVRVirtualKeyboard+TextHandlerScope")]

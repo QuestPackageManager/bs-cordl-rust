@@ -5,7 +5,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.ResourceManagement.ResourceProviders", "ProviderBehaviourFlags")]
     enum ProviderBehaviourFlags: i32 {
-        CanProvideWithFailedDependencies = 1i32,
         None = 0i32,
+        CanProvideWithFailedDependencies = 1i32,
     }
 }

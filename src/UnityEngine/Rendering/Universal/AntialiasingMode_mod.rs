@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "AntialiasingMode")]
     enum AntialiasingMode: i32 {
-        FastApproximateAntialiasing = 1i32,
         None = 0i32,
+        FastApproximateAntialiasing = 1i32,
         SubpixelMorphologicalAntiAliasing = 2i32,
         TemporalAntiAliasing = 3i32,
     }

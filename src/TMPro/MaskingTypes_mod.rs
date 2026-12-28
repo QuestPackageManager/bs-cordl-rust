@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("TMPro", "MaskingTypes")]
     enum MaskingTypes: i32 {
-        MaskHard = 1i32,
         MaskOff = 0i32,
+        MaskHard = 1i32,
         MaskSoft = 2i32,
     }
 }

@@ -43,9 +43,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "HDROutputUtils/Operation")]
     enum HDROutputUtils_Operation: i32 {
+        None = 0i32,
         ColorConversion = 1i32,
         ColorEncoding = 2i32,
-        None = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+HDROutputUtils+ShaderKeywords")]

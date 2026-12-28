@@ -162,24 +162,24 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.UIR", "UIRenderDevice/EvaluationFlags")]
     enum UIRenderDevice_EvaluationFlags: i32 {
-        ForceRenderTypeBitOffset = 3i32,
-        ForceRenderTypeBits = 56i32,
-        ForceRenderTypeSolid = 8i32,
-        ForceRenderTypeSvgGradient = 32i32,
-        ForceRenderTypeText = 24i32,
-        ForceRenderTypeTextured = 16i32,
-        IsRenderingNestedTreeRT = 1024i32,
-        IsSerializing = 512i32,
-        MustApplyBatchProps = 2i32,
-        MustApplyMaterial = 1i32,
-        MustApplyStencil = 4i32,
         None = 0i32,
+        MustApplyMaterial = 1i32,
+        MustApplyBatchProps = 2i32,
+        ForceRenderTypeBitOffset = 3i32,
+        MustApplyStencil = 4i32,
+        TextureSlotCountBitOffset = 6i32,
+        ForceRenderTypeSolid = 8i32,
+        ForceRenderTypeTextured = 16i32,
+        ForceRenderTypeText = 24i32,
+        ForceRenderTypeSvgGradient = 32i32,
+        ForceRenderTypeBits = 56i32,
         TextureSlotCount1 = 64i32,
         TextureSlotCount2 = 128i32,
         TextureSlotCount4 = 192i32,
         TextureSlotCount8 = 256i32,
-        TextureSlotCountBitOffset = 6i32,
         TextureSlotCountBits = 448i32,
+        IsSerializing = 512i32,
+        IsRenderingNestedTreeRT = 1024i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+UIR+UIRenderDevice+EvaluationState")]

@@ -19,6 +19,9 @@ cordl_type! {
             pub _beatmapDataCallbackWrapper: __il::Gc<crate::GlobalNamespace::BeatmapDataCallbackWrapper>,
             pub _asyncOperationHandles: __il::Gc<crate::System::Collections::Generic::List_1<crate::UnityEngine::ResourceManagement::AsyncOperations::AsyncOperationHandle>>,
         }
+        consts {
+            kCharacterDisplayEventType: crate::GlobalNamespace::BasicBeatmapEventType = <crate::GlobalNamespace::BasicBeatmapEventType>::Special0;
+        }
         methods {
             inst fn CleanupAddressables();
             static fn GetCharacterWithAnimationClip(charDictionary: __il::Gc<crate::System::Collections::Generic::Dictionary_2<i32, __il::Gc<crate::GlobalNamespace::BTSCharacter>>>, animDictionary: __il::Gc<crate::System::Collections::Generic::Dictionary_2<i32, __il::Gc<crate::UnityEngine::AnimationClip>>>, prefabId: i32, animationId: i32) -> __il::Gc<crate::System::Tuple_2<__il::Gc<crate::GlobalNamespace::BTSCharacter>, __il::Gc<crate::UnityEngine::AnimationClip>>>;

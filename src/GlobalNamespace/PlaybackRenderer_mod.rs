@@ -70,7 +70,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "PlaybackRenderer/PlaybackScreenshot/Type")]
     enum PlaybackRenderer_PlaybackScreenshot_Type: i32 {
-        Background = 2i32,
         Foreground = 1i32,
+        Background = 2i32,
     }
 }

@@ -58,8 +58,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "MultiplayerEnvironmentResizeController/ResizeType")]
     enum MultiplayerEnvironmentResizeController_ResizeType: i32 {
-        Length = 2i32,
         None = 0i32,
         Position = 1i32,
+        Length = 2i32,
     }
 }

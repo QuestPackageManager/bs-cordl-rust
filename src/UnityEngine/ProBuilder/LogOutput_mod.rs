@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "LogOutput")]
     enum LogOutput: i32 {
+        None = 0i32,
         Console = 1i32,
         File = 2i32,
-        None = 0i32,
     }
 }

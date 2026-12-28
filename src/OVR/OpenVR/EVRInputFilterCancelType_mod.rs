@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("OVR.OpenVR", "EVRInputFilterCancelType")]
     enum EVRInputFilterCancelType: i32 {
-        VRInputFilterCancel_Momentum = 1i32,
         VRInputFilterCancel_Timers = 0i32,
+        VRInputFilterCancel_Momentum = 1i32,
     }
 }

@@ -88,7 +88,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.Rendering.RenderGraphModule", "DebugMessageHandler/MessageType")]
     enum DebugMessageHandler_MessageType: u8 {
         Activate = 0u8,
-        AnalyticsData = 2u8,
         DebugData = 1u8,
+        AnalyticsData = 2u8,
     }
 }

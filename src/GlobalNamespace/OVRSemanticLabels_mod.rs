@@ -48,21 +48,21 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRSemanticLabels/Classification")]
     enum OVRSemanticLabels_Classification: i32 {
-        Bed = 9i32,
+        Floor = 0i32,
         Ceiling = 1i32,
+        WallFace = 2i32,
+        Table = 3i32,
         Couch = 4i32,
         DoorFrame = 5i32,
-        Floor = 0i32,
-        InvisibleWallFace = 15i32,
-        Lamp = 11i32,
-        Other = 7i32,
-        Plant = 12i32,
-        SceneMesh = 14i32,
-        Screen = 10i32,
-        Storage = 8i32,
-        Table = 3i32,
-        WallArt = 13i32,
-        WallFace = 2i32,
         WindowFrame = 6i32,
+        Other = 7i32,
+        Storage = 8i32,
+        Bed = 9i32,
+        Screen = 10i32,
+        Lamp = 11i32,
+        Plant = 12i32,
+        WallArt = 13i32,
+        SceneMesh = 14i32,
+        InvisibleWallFace = 15i32,
     }
 }

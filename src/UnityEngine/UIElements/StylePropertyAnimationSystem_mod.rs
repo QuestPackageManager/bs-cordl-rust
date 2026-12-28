@@ -186,11 +186,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "StylePropertyAnimationSystem/TransitionState")]
     enum StylePropertyAnimationSystem_TransitionState: i32 {
-        Canceled = 8i32,
-        Ended = 4i32,
         None = 0i32,
         Running = 1i32,
         Started = 2i32,
+        Ended = 4i32,
+        Canceled = 8i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+StylePropertyAnimationSystem+Values")]

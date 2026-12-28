@@ -52,8 +52,8 @@ cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ScreenSpaceAmbientOcclusionSettings/AOSampleOption")]
     enum ScreenSpaceAmbientOcclusionSettings_AOSampleOption: i32 {
         High = 0i32,
-        Low = 2i32,
         Medium = 1i32,
+        Low = 2i32,
     }
 }
 #[cfg(
@@ -63,8 +63,8 @@ cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ScreenSpaceAmbientOcclusionSettings/BlurQualityOptions")]
     enum ScreenSpaceAmbientOcclusionSettings_BlurQualityOptions: i32 {
         High = 0i32,
-        Low = 2i32,
         Medium = 1i32,
+        Low = 2i32,
     }
 }
 #[cfg(
@@ -83,8 +83,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering.Universal", "ScreenSpaceAmbientOcclusionSettings/NormalQuality")]
     enum ScreenSpaceAmbientOcclusionSettings_NormalQuality: i32 {
-        High = 2i32,
         Low = 0i32,
         Medium = 1i32,
+        High = 2i32,
     }
 }

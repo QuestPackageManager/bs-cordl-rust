@@ -81,8 +81,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "RayTracingAccelerationStructure/ManagementMode")]
     enum RayTracingAccelerationStructure_ManagementMode: i32 {
-        Automatic = 1i32,
         Manual = 0i32,
+        Automatic = 1i32,
     }
 }
 #[cfg(
@@ -91,12 +91,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "RayTracingAccelerationStructure/RayTracingModeMask")]
     enum RayTracingAccelerationStructure_RayTracingModeMask: i32 {
-        DynamicGeometry = 8i32,
-        DynamicGeometryManualUpdate = 16i32,
-        DynamicTransform = 4i32,
-        Everything = 30i32,
         Nothing = 0i32,
         Static = 2i32,
+        DynamicTransform = 4i32,
+        DynamicGeometry = 8i32,
+        DynamicGeometryManualUpdate = 16i32,
+        Everything = 30i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+RayTracingAccelerationStructure+Settings")]

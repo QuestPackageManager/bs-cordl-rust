@@ -6,6 +6,41 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
+        accessors {
+            safe fn Byte0, set_Byte0: u8 = 0x0;
+            safe fn Byte1, set_Byte1: u8 = 0x1;
+            safe fn Byte2, set_Byte2: u8 = 0x2;
+            safe fn Byte3, set_Byte3: u8 = 0x3;
+            safe fn Byte4, set_Byte4: u8 = 0x4;
+            safe fn Byte5, set_Byte5: u8 = 0x5;
+            safe fn Byte6, set_Byte6: u8 = 0x6;
+            safe fn Byte7, set_Byte7: u8 = 0x7;
+            safe fn SByte0, set_SByte0: i8 = 0x0;
+            safe fn SByte1, set_SByte1: i8 = 0x1;
+            safe fn SByte2, set_SByte2: i8 = 0x2;
+            safe fn SByte3, set_SByte3: i8 = 0x3;
+            safe fn SByte4, set_SByte4: i8 = 0x4;
+            safe fn SByte5, set_SByte5: i8 = 0x5;
+            safe fn SByte6, set_SByte6: i8 = 0x6;
+            safe fn SByte7, set_SByte7: i8 = 0x7;
+            safe fn UShort0, set_UShort0: u16 = 0x0;
+            safe fn UShort1, set_UShort1: u16 = 0x2;
+            safe fn UShort2, set_UShort2: u16 = 0x4;
+            safe fn UShort3, set_UShort3: u16 = 0x6;
+            safe fn SShort0, set_SShort0: i16 = 0x0;
+            safe fn SShort1, set_SShort1: i16 = 0x2;
+            safe fn SShort2, set_SShort2: i16 = 0x4;
+            safe fn SShort3, set_SShort3: i16 = 0x6;
+            safe fn UInt0, set_UInt0: u32 = 0x0;
+            safe fn UInt1, set_UInt1: u32 = 0x4;
+            safe fn SInt0, set_SInt0: i32 = 0x0;
+            safe fn SInt1, set_SInt1: i32 = 0x4;
+            safe fn ULong0, set_ULong0: u64 = 0x0;
+            safe fn SLong0, set_SLong0: i64 = 0x0;
+            safe fn Float0, set_Float0: f32 = 0x0;
+            safe fn Float1, set_Float1: f32 = 0x4;
+            safe fn Double0, set_Double0: f64 = 0x0;
+        }
         methods {
             inst fn _ctor_f32_12(f: f32) = ".ctor";
             inst fn _ctor_f32_f32_13(a: f32, b: f32) = ".ctor";

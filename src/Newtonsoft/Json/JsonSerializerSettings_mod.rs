@@ -38,8 +38,25 @@ cordl_type! {
         }
         consts {
             DefaultCheckAdditionalContent: bool = false;
-            DefaultDateFormatString: &'static str = "yyyy\\'-\\'MM\\'-\\'dd\\'T\\'HH\\':\\'mm\\':\\'ss.FFFFFFFK";
+            DefaultConstructorHandling: crate::Newtonsoft::Json::ConstructorHandling = <crate::Newtonsoft::Json::ConstructorHandling>::Default;
+            DefaultDateFormatHandling: crate::Newtonsoft::Json::DateFormatHandling = <crate::Newtonsoft::Json::DateFormatHandling>::IsoDateFormat;
+            DefaultDateFormatString: &'static str = "yyyy'-'MM'-'dd'T'HH':'mm':'ss.FFFFFFFK";
+            DefaultDateParseHandling: crate::Newtonsoft::Json::DateParseHandling = <crate::Newtonsoft::Json::DateParseHandling>::DateTime;
+            DefaultDateTimeZoneHandling: crate::Newtonsoft::Json::DateTimeZoneHandling = <crate::Newtonsoft::Json::DateTimeZoneHandling>::RoundtripKind;
+            DefaultDefaultValueHandling: crate::Newtonsoft::Json::DefaultValueHandling = <crate::Newtonsoft::Json::DefaultValueHandling>::Include;
+            DefaultFloatFormatHandling: crate::Newtonsoft::Json::FloatFormatHandling = <crate::Newtonsoft::Json::FloatFormatHandling>::String;
+            DefaultFloatParseHandling: crate::Newtonsoft::Json::FloatParseHandling = <crate::Newtonsoft::Json::FloatParseHandling>::Double;
+            DefaultFormatting: crate::Newtonsoft::Json::Formatting = <crate::Newtonsoft::Json::Formatting>::None;
             DefaultMaxDepth: i32 = 64i32;
+            DefaultMetadataPropertyHandling: crate::Newtonsoft::Json::MetadataPropertyHandling = <crate::Newtonsoft::Json::MetadataPropertyHandling>::Default;
+            DefaultMissingMemberHandling: crate::Newtonsoft::Json::MissingMemberHandling = <crate::Newtonsoft::Json::MissingMemberHandling>::Ignore;
+            DefaultNullValueHandling: crate::Newtonsoft::Json::NullValueHandling = <crate::Newtonsoft::Json::NullValueHandling>::Include;
+            DefaultObjectCreationHandling: crate::Newtonsoft::Json::ObjectCreationHandling = <crate::Newtonsoft::Json::ObjectCreationHandling>::Auto;
+            DefaultPreserveReferencesHandling: crate::Newtonsoft::Json::PreserveReferencesHandling = <crate::Newtonsoft::Json::PreserveReferencesHandling>::None;
+            DefaultReferenceLoopHandling: crate::Newtonsoft::Json::ReferenceLoopHandling = <crate::Newtonsoft::Json::ReferenceLoopHandling>::Error;
+            DefaultStringEscapeHandling: crate::Newtonsoft::Json::StringEscapeHandling = <crate::Newtonsoft::Json::StringEscapeHandling>::Default;
+            DefaultTypeNameAssemblyFormatHandling: crate::Newtonsoft::Json::TypeNameAssemblyFormatHandling = <crate::Newtonsoft::Json::TypeNameAssemblyFormatHandling>::Simple;
+            DefaultTypeNameHandling: crate::Newtonsoft::Json::TypeNameHandling = <crate::Newtonsoft::Json::TypeNameHandling>::None;
         }
         methods {
             ctor fn New_0();

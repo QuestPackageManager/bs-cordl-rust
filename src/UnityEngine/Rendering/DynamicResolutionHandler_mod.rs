@@ -13,8 +13,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DynamicResolutionHandler/UpsamplerScheduleType")]
     enum DynamicResolutionHandler_UpsamplerScheduleType: i32 {
+        BeforePost = 0i32,
         AfterDepthOfField = 1i32,
         AfterPost = 2i32,
-        BeforePost = 0i32,
     }
 }

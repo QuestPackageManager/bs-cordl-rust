@@ -76,10 +76,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Net", "CommandStream/PipelineEntryFlags")]
     enum CommandStream_PipelineEntryFlags: i32 {
+        UserCommand = 1i32,
+        GiveDataStream = 2i32,
         CreateDataConnection = 4i32,
         DontLogParameter = 8i32,
-        GiveDataStream = 2i32,
-        UserCommand = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Net+CommandStream+PipelineInstruction")]
@@ -88,8 +88,8 @@ cordl_type! {
     enum CommandStream_PipelineInstruction: i32 {
         Abort = 0i32,
         Advance = 1i32,
-        GiveStream = 4i32,
         Pause = 2i32,
         Reread = 3i32,
+        GiveStream = 4i32,
     }
 }

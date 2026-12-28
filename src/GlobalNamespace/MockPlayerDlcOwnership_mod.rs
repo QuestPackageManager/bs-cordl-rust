@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "MockPlayerDlcOwnership")]
     enum MockPlayerDlcOwnership: i32 {
-        FreeSongsOnly = 1i32,
         SameAsLocalPlayer = 0i32,
+        FreeSongsOnly = 1i32,
     }
 }

@@ -93,12 +93,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Runtime.Serialization", "ExtensionDataReader/ExtensionDataNodeType")]
     enum ExtensionDataReader_ExtensionDataNodeType: i32 {
+        None = 0i32,
         Element = 1i32,
         EndElement = 2i32,
-        None = 0i32,
-        NullElement = 6i32,
-        ReferencedElement = 5i32,
         Text = 3i32,
         Xml = 4i32,
+        ReferencedElement = 5i32,
+        NullElement = 6i32,
     }
 }

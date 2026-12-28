@@ -35,11 +35,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Net", "ContextAwareResult/StateFlags")]
     enum ContextAwareResult_StateFlags: u8 {
-        CaptureContext = 2u8,
-        CaptureIdentity = 1u8,
         None = 0u8,
-        PostBlockFinished = 16u8,
-        PostBlockStarted = 8u8,
+        CaptureIdentity = 1u8,
+        CaptureContext = 2u8,
         ThreadSafeContextCopy = 4u8,
+        PostBlockStarted = 8u8,
+        PostBlockFinished = 16u8,
     }
 }

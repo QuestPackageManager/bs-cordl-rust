@@ -97,17 +97,17 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.XR", "TrackedPoseDriver/TrackingType")]
     enum TrackedPoseDriver_TrackingType: i32 {
-        PositionOnly = 2i32,
         RotationAndPosition = 0i32,
         RotationOnly = 1i32,
+        PositionOnly = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+InputSystem+XR+TrackedPoseDriver+UpdateType")]
 cordl_type! {
     #[il2cpp("UnityEngine.InputSystem.XR", "TrackedPoseDriver/UpdateType")]
     enum TrackedPoseDriver_UpdateType: i32 {
-        BeforeRender = 2i32,
-        Update = 1i32,
         UpdateAndBeforeRender = 0i32,
+        Update = 1i32,
+        BeforeRender = 2i32,
     }
 }

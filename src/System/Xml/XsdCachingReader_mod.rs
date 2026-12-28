@@ -89,11 +89,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "XsdCachingReader/CachingReaderState")]
     enum XsdCachingReader_CachingReaderState: i32 {
-        Error = 5i32,
-        Init = 1i32,
         None = 0i32,
-        ReaderClosed = 4i32,
+        Init = 1i32,
         Record = 2i32,
         Replay = 3i32,
+        ReaderClosed = 4i32,
+        Error = 5i32,
     }
 }

@@ -13,7 +13,16 @@ cordl_type! {
             pub m_serializationCtor: __il::Gc<crate::System::Reflection::RuntimeConstructorInfo>,
         }
         consts {
+            BinderGetSetField: i32 = 3072i32;
+            BinderGetSetProperty: i32 = 12288i32;
+            BinderNonCreateInstance: i32 = 15616i32;
+            BinderNonFieldGetSet: i32 = 16773888i32;
+            BinderSetInvokeField: i32 = 2304i32;
+            BinderSetInvokeProperty: i32 = 8448i32;
+            ClassicBindingMask: i32 = 61696i32;
             GenericParameterCountAny: i32 = -1i32;
+            InvocationMask: i32 = 65280i32;
+            MemberBindingMask: i32 = 255i32;
         }
         types {
             #[cfg(feature = "System+RuntimeType+ListBuilder_1")]
@@ -198,8 +207,8 @@ cordl_type! {
     #[il2cpp("System", "RuntimeType/MemberListType")]
     enum RuntimeType_MemberListType: i32 {
         All = 0i32,
-        CaseInsensitive = 2i32,
         CaseSensitive = 1i32,
+        CaseInsensitive = 2i32,
         HandleToInfo = 3i32,
     }
 }

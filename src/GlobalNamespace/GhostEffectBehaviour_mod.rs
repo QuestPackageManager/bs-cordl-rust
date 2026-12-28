@@ -52,7 +52,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "GhostEffectBehaviour/GhostEffectType")]
     enum GhostEffectBehaviour_GhostEffectType: i32 {
-        Canvas = 1i32,
         TextMeshPro = 0i32,
+        Canvas = 1i32,
     }
 }

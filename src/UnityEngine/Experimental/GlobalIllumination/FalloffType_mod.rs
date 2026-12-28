@@ -5,8 +5,8 @@ cordl_type! {
     enum FalloffType: u8 {
         InverseSquared = 0u8,
         InverseSquaredNoRangeAttenuation = 1u8,
-        Legacy = 3u8,
         Linear = 2u8,
+        Legacy = 3u8,
         Undefined = 4u8,
     }
 }

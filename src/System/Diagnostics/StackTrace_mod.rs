@@ -43,8 +43,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Diagnostics", "StackTrace/TraceFormat")]
     enum StackTrace_TraceFormat: i32 {
-        NoResourceLookup = 2i32,
         Normal = 0i32,
         TrailingNewLine = 1i32,
+        NoResourceLookup = 2i32,
     }
 }

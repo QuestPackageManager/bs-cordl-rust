@@ -3,12 +3,12 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "RefreshMask")]
     enum RefreshMask: i32 {
-        All = 31i32,
-        Bounds = 22i32,
-        Collisions = 16i32,
+        UV = 1i32,
         Colors = 2i32,
         Normals = 4i32,
         Tangents = 8i32,
-        UV = 1i32,
+        Collisions = 16i32,
+        Bounds = 22i32,
+        All = 31i32,
     }
 }

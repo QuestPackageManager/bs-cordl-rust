@@ -265,11 +265,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DebugUI/Flags")]
     enum DebugUI_Flags: i32 {
-        EditorForceUpdate = 8i32,
-        EditorOnly = 2i32,
-        FrequentlyUsed = 16i32,
         None = 0i32,
+        EditorOnly = 2i32,
         RuntimeOnly = 4i32,
+        EditorForceUpdate = 8i32,
+        FrequentlyUsed = 16i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugUI+FloatField")]
@@ -463,9 +463,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "DebugUI/MessageBox/Style")]
     enum DebugUI_MessageBox_Style: i32 {
-        Error = 2i32,
         Info = 0i32,
         Warning = 1i32,
+        Error = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+DebugUI+ObjectField")]

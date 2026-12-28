@@ -16,16 +16,16 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("TMPro", "TMP_Compatibility/AnchorPositions")]
     enum TMP_Compatibility_AnchorPositions: i32 {
-        BaseLine = 9i32,
-        Bottom = 7i32,
-        BottomLeft = 6i32,
-        BottomRight = 8i32,
-        Center = 4i32,
-        Left = 3i32,
-        None = 10i32,
-        Right = 5i32,
-        Top = 1i32,
         TopLeft = 0i32,
+        Top = 1i32,
         TopRight = 2i32,
+        Left = 3i32,
+        Center = 4i32,
+        Right = 5i32,
+        BottomLeft = 6i32,
+        Bottom = 7i32,
+        BottomRight = 8i32,
+        BaseLine = 9i32,
+        None = 10i32,
     }
 }

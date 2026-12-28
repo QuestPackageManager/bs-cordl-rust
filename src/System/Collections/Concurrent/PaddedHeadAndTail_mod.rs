@@ -6,5 +6,9 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<384, u32>,
         }
+        accessors {
+            safe fn Head, set_Head: i32 = 0x80;
+            safe fn Tail, set_Tail: i32 = 0x100;
+        }
     }
 }

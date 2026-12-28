@@ -102,9 +102,9 @@ cordl_type! {
     #[il2cpp("System.Net", "FtpWebRequest/RequestStage")]
     enum FtpWebRequest_RequestStage: i32 {
         CheckForError = 0i32,
-        ReadReady = 3i32,
-        ReleaseConnection = 4i32,
         RequestStarted = 1i32,
         WriteReady = 2i32,
+        ReadReady = 3i32,
+        ReleaseConnection = 4i32,
     }
 }

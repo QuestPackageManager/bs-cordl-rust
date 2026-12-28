@@ -58,9 +58,9 @@ cordl_type! {
     #[il2cpp("System.Xml.Schema", "SchemaDeclBase/Use")]
     enum SchemaDeclBase_Use: i32 {
         Default = 0i32,
-        Fixed = 3i32,
-        Implied = 2i32,
         Required = 1i32,
+        Implied = 2i32,
+        Fixed = 3i32,
         RequiredFixed = 4i32,
     }
 }

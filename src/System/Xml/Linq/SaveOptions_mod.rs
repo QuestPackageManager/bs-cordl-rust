@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Xml.Linq", "SaveOptions")]
     enum SaveOptions: i32 {
-        DisableFormatting = 1i32,
         None = 0i32,
+        DisableFormatting = 1i32,
         OmitDuplicateNamespaces = 2i32,
     }
 }

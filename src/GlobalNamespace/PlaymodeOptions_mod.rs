@@ -3,9 +3,9 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "PlaymodeOptions")]
     enum PlaymodeOptions: i32 {
-        AutoPlay = 4i32,
         Default = 1i32,
         Playback = 2i32,
         Recording = 3i32,
+        AutoPlay = 4i32,
     }
 }

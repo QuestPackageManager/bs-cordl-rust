@@ -128,9 +128,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "DynamicHeightVirtualizationController`1/ScrollDirection")]
     enum DynamicHeightVirtualizationController_1_ScrollDirection<T>: i32 {
-        Down = 2i32,
         Idle = 0i32,
         Up = 1i32,
+        Down = 2i32,
     }
 }
 #[cfg(
@@ -139,9 +139,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "DynamicHeightVirtualizationController`1/VirtualizationChange")]
     enum DynamicHeightVirtualizationController_1_VirtualizationChange<T>: i32 {
-        ForcedScroll = 3i32,
         None = 0i32,
         Resize = 1i32,
         Scroll = 2i32,
+        ForcedScroll = 3i32,
     }
 }

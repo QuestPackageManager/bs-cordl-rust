@@ -46,8 +46,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Runtime.Diagnostics", "DiagnosticsEventProvider/WriteEventErrorCode")]
     enum DiagnosticsEventProvider_WriteEventErrorCode: i32 {
-        EventTooBig = 2i32,
         NoError = 0i32,
         NoFreeBuffers = 1i32,
+        EventTooBig = 2i32,
     }
 }

@@ -64,11 +64,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVREnumerable`1/Enumerator/CollectionType")]
     enum OVREnumerable_1_Enumerator_CollectionType<T>: i32 {
-        Enumerable = 5i32,
-        List = 2i32,
         None = 0i32,
-        Queue = 4i32,
         ReadOnlyList = 1i32,
+        List = 2i32,
         Set = 3i32,
+        Queue = 4i32,
+        Enumerable = 5i32,
     }
 }

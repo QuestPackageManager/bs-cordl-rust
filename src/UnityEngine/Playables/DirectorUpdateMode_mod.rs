@@ -5,7 +5,7 @@ cordl_type! {
     enum DirectorUpdateMode: i32 {
         DSPClock = 0i32,
         GameTime = 1i32,
-        Manual = 3i32,
         UnscaledGameTime = 2i32,
+        Manual = 3i32,
     }
 }

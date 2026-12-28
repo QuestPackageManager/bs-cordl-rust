@@ -94,7 +94,7 @@ cordl_type! {
     #[il2cpp("", "PlayerSettingsPanelController/PlayerSettingsPanelLayout")]
     enum PlayerSettingsPanelController_PlayerSettingsPanelLayout: i32 {
         All = 0i32,
-        Multiplayer = 2i32,
         Singleplayer = 1i32,
+        Multiplayer = 2i32,
     }
 }

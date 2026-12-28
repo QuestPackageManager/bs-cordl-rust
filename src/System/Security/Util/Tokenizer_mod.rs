@@ -96,12 +96,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Security.Util", "Tokenizer/TokenSource")]
     enum Tokenizer_TokenSource: i32 {
+        UnicodeByteArray = 0i32,
+        UTF8ByteArray = 1i32,
         ASCIIByteArray = 2i32,
         CharArray = 3i32,
+        String = 4i32,
         NestedStrings = 5i32,
         Other = 6i32,
-        String = 4i32,
-        UTF8ByteArray = 1i32,
-        UnicodeByteArray = 0i32,
     }
 }

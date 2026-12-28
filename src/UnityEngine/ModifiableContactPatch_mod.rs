@@ -27,9 +27,9 @@ cordl_type! {
     #[il2cpp("UnityEngine", "ModifiableContactPatch/Flags")]
     enum ModifiableContactPatch_Flags: i32 {
         HasFaceIndices = 1i32,
-        HasMaxImpulse = 32i32,
         HasModifiedMassRatios = 8i32,
         HasTargetVelocity = 16i32,
+        HasMaxImpulse = 32i32,
         RegeneratePatches = 64i32,
     }
 }

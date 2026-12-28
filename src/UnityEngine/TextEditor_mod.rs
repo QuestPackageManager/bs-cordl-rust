@@ -46,7 +46,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine", "TextEditor/DblClickSnapping")]
     enum TextEditor_DblClickSnapping: u8 {
-        PARAGRAPHS = 1u8,
         WORDS = 0u8,
+        PARAGRAPHS = 1u8,
     }
 }

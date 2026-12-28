@@ -3,7 +3,7 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Org.BouncyCastle.Bcpg", "RevocationKeyTag")]
     enum RevocationKeyTag: u8 {
-        ClassDefault = 128u8,
         ClassSensitive = 64u8,
+        ClassDefault = 128u8,
     }
 }

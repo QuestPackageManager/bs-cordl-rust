@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "SRPLensFlareDistribution")]
     enum SRPLensFlareDistribution: i32 {
+        Uniform = 0i32,
         Curve = 1i32,
         Random = 2i32,
-        Uniform = 0i32,
     }
 }

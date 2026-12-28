@@ -53,16 +53,16 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "AutoUnwrapSettings/Anchor")]
     enum AutoUnwrapSettings_Anchor: i32 {
-        LowerCenter = 7i32,
-        LowerLeft = 6i32,
-        LowerRight = 8i32,
-        MiddleCenter = 4i32,
-        MiddleLeft = 3i32,
-        MiddleRight = 5i32,
-        None = 9i32,
-        UpperCenter = 1i32,
         UpperLeft = 0i32,
+        UpperCenter = 1i32,
         UpperRight = 2i32,
+        MiddleLeft = 3i32,
+        MiddleCenter = 4i32,
+        MiddleRight = 5i32,
+        LowerLeft = 6i32,
+        LowerCenter = 7i32,
+        LowerRight = 8i32,
+        None = 9i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+ProBuilder+AutoUnwrapSettings+Fill")]
@@ -70,7 +70,7 @@ cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "AutoUnwrapSettings/Fill")]
     enum AutoUnwrapSettings_Fill: i32 {
         Fit = 0i32,
-        Stretch = 2i32,
         Tile = 1i32,
+        Stretch = 2i32,
     }
 }

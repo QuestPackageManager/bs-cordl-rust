@@ -33,7 +33,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRSpace/StorageLocation")]
     enum OVRSpace_StorageLocation: i32 {
-        Cloud = 1i32,
         Local = 0i32,
+        Cloud = 1i32,
     }
 }

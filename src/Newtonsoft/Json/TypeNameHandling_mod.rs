@@ -3,10 +3,10 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("Newtonsoft.Json", "TypeNameHandling")]
     enum TypeNameHandling: i32 {
-        All = 3i32,
-        Arrays = 2i32,
-        Auto = 4i32,
         None = 0i32,
         Objects = 1i32,
+        Arrays = 2i32,
+        All = 3i32,
+        Auto = 4i32,
     }
 }

@@ -117,11 +117,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("BeatSaber.Settings", "LegacySettingsV2/FoveatedRenderingLevel")]
     enum LegacySettingsV2_FoveatedRenderingLevel: i32 {
-        High = 3i32,
-        HighTop = 4i32,
+        Off = 0i32,
         Low = 1i32,
         Medium = 2i32,
-        Off = 0i32,
+        High = 3i32,
+        HighTop = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_BeatSaber+Settings+LegacySettingsV2+GraphicSettings")]
@@ -176,10 +176,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("BeatSaber.Settings", "LegacySettingsV2/MirrorQualityPreset")]
     enum LegacySettingsV2_MirrorQualityPreset: i32 {
-        Fake = 1i32,
         Off = 0i32,
-        RenderedHQ = 3i32,
+        Fake = 1i32,
         RenderedLQ = 2i32,
+        RenderedHQ = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_BeatSaber+Settings+LegacySettingsV2+ObstaclesQuality")]
@@ -187,9 +187,9 @@ cordl_type! {
     #[il2cpp("BeatSaber.Settings", "LegacySettingsV2/ObstaclesQuality")]
     enum LegacySettingsV2_ObstaclesQuality: i32 {
         DefaultObstacleQualityBaseOnDisplacement = 0i32,
-        ObstacleHW = 3i32,
-        ObstacleLW = 2i32,
         TexturedObstacle = 1i32,
+        ObstacleLW = 2i32,
+        ObstacleHW = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_BeatSaber+Settings+LegacySettingsV2+PerformancePreset")]
@@ -226,10 +226,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("BeatSaber.Settings", "LegacySettingsV2/ProcessorPerformanceLevel")]
     enum LegacySettingsV2_ProcessorPerformanceLevel: i32 {
-        Boost = 3i32,
         PowerSavings = 0i32,
-        SustainedHigh = 2i32,
         SustainedLow = 1i32,
+        SustainedHigh = 2i32,
+        Boost = 3i32,
         Unknown = -1i32,
     }
 }
@@ -256,7 +256,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("BeatSaber.Settings", "LegacySettingsV2/WindowMode")]
     enum LegacySettingsV2_WindowMode: i32 {
-        Fullscreen = 1i32,
         Windowed = 0i32,
+        Fullscreen = 1i32,
     }
 }

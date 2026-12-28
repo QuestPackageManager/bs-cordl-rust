@@ -29,13 +29,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "NoteCutHapticEffect/Type")]
     enum NoteCutHapticEffect_Type: i32 {
-        ArcHead = 5i32,
-        ArcHeadAndTail = 7i32,
-        ArcTail = 6i32,
-        BadCut = 4i32,
-        Bomb = 3i32,
+        Normal = 0i32,
         ChainHead = 1i32,
         ChainLink = 2i32,
-        Normal = 0i32,
+        Bomb = 3i32,
+        BadCut = 4i32,
+        ArcHead = 5i32,
+        ArcTail = 6i32,
+        ArcHeadAndTail = 7i32,
     }
 }

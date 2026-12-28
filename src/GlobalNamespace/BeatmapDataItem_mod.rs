@@ -45,7 +45,7 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "BeatmapDataItem/BeatmapDataItemType")]
     enum BeatmapDataItem_BeatmapDataItemType: i32 {
-        BeatmapEvent = 1i32,
         BeatmapObject = 0i32,
+        BeatmapEvent = 1i32,
     }
 }

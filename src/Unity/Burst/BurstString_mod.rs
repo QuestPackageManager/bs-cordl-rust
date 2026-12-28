@@ -91,9 +91,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Unity.Burst", "BurstString/CutoffMode")]
     enum BurstString_CutoffMode: i32 {
-        FractionLength = 2i32,
-        TotalLength = 1i32,
         Unique = 0i32,
+        TotalLength = 1i32,
+        FractionLength = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_Unity+Burst+BurstString+FormatOptions")]
@@ -136,17 +136,17 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Unity.Burst", "BurstString/NumberBufferKind")]
     enum BurstString_NumberBufferKind: i32 {
-        Float = 1i32,
         Integer = 0i32,
+        Float = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_Unity+Burst+BurstString+NumberFormatKind")]
 cordl_type! {
     #[il2cpp("Unity.Burst", "BurstString/NumberFormatKind")]
     enum BurstString_NumberFormatKind: u8 {
+        General = 0u8,
         Decimal = 1u8,
         DecimalForceSigned = 2u8,
-        General = 0u8,
         Hexadecimal = 3u8,
     }
 }
@@ -211,6 +211,10 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<4, u32>,
         }
+        accessors {
+            safe fn m_floatingPoint, set_m_floatingPoint: f32 = 0x0;
+            safe fn m_integer, set_m_integer: u32 = 0x0;
+        }
         methods {
             inst fn GetExponent() -> u32;
             inst fn GetMantissa() -> u32;
@@ -224,6 +228,10 @@ cordl_type! {
     struct BurstString_tFloatUnion64, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
+        }
+        accessors {
+            safe fn m_floatingPoint, set_m_floatingPoint: f64 = 0x0;
+            safe fn m_integer, set_m_integer: u64 = 0x0;
         }
         methods {
             inst fn GetExponent() -> u32;

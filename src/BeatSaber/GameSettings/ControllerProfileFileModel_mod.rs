@@ -8,6 +8,7 @@ cordl_type! {
         }
         consts {
             kFileName: &'static str = "ControllerProfiles.dat";
+            kStoragePreference: crate::GlobalNamespace::StoragePreference = <crate::GlobalNamespace::StoragePreference>::Cloud;
         }
         methods {
             inst fn LoadAsync() -> __il::Gc<crate::System::Threading::Tasks::Task_1<__il::Gc<crate::BeatSaber::GameSettings::ControllerProfilesSaveData>>>;

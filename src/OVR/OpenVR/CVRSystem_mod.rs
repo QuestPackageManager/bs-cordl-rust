@@ -80,6 +80,10 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
+        accessors {
+            unsafe fn pGetControllerState, set_pGetControllerState: __il::Gc<crate::OVR::OpenVR::IVRSystem__GetControllerState> = 0x0;
+            unsafe fn pGetControllerStatePacked, set_pGetControllerStatePacked: __il::Gc<crate::OVR::OpenVR::CVRSystem__GetControllerStatePacked> = 0x0;
+        }
     }
 }
 #[cfg(feature = "cordl_class_OVR+OpenVR+CVRSystem+GetControllerStateWithPoseUnion")]
@@ -89,6 +93,10 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
         }
+        accessors {
+            unsafe fn pGetControllerStateWithPose, set_pGetControllerStateWithPose: __il::Gc<crate::OVR::OpenVR::IVRSystem__GetControllerStateWithPose> = 0x0;
+            unsafe fn pGetControllerStateWithPosePacked, set_pGetControllerStateWithPosePacked: __il::Gc<crate::OVR::OpenVR::CVRSystem__GetControllerStateWithPosePacked> = 0x0;
+        }
     }
 }
 #[cfg(feature = "cordl_class_OVR+OpenVR+CVRSystem+PollNextEventUnion")]
@@ -97,6 +105,10 @@ cordl_type! {
     struct CVRSystem_PollNextEventUnion, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<8, u64>,
+        }
+        accessors {
+            unsafe fn pPollNextEvent, set_pPollNextEvent: __il::Gc<crate::OVR::OpenVR::IVRSystem__PollNextEvent> = 0x0;
+            unsafe fn pPollNextEventPacked, set_pPollNextEventPacked: __il::Gc<crate::OVR::OpenVR::CVRSystem__PollNextEventPacked> = 0x0;
         }
     }
 }

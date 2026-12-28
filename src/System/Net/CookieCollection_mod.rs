@@ -67,7 +67,7 @@ cordl_type! {
     enum CookieCollection_Stamp: i32 {
         Check = 0i32,
         Set = 1i32,
-        SetToMaxUsed = 3i32,
         SetToUnused = 2i32,
+        SetToMaxUsed = 3i32,
     }
 }

@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine.Events", "UnityEventCallState")]
     enum UnityEventCallState: i32 {
-        EditorAndRuntime = 1i32,
         Off = 0i32,
+        EditorAndRuntime = 1i32,
         RuntimeOnly = 2i32,
     }
 }

@@ -31,9 +31,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("BeatSaber.TrackDefinitions", "EventTrackDefinitionSO/DataTransformationType")]
     enum EventTrackDefinitionSO_DataTransformationType: i32 {
-        DeltaRotation = 2i32,
-        Light = 1i32,
         NoTransformation = 0i32,
+        Light = 1i32,
+        DeltaRotation = 2i32,
         Switch = 3i32,
         TurnOffValueDuration = 4i32,
         ValueDuration = 5i32,

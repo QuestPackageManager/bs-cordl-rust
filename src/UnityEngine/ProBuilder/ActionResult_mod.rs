@@ -31,9 +31,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.ProBuilder", "ActionResult/Status")]
     enum ActionResult_Status: i32 {
-        Canceled = 2i32,
-        Failure = 1i32,
-        NoChange = 3i32,
         Success = 0i32,
+        Failure = 1i32,
+        Canceled = 2i32,
+        NoChange = 3i32,
     }
 }

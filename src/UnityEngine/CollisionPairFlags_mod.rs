@@ -3,11 +3,11 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("UnityEngine", "CollisionPairFlags")]
     enum CollisionPairFlags: u16 {
+        RemovedShape = 1u16,
+        RemovedOtherShape = 2u16,
         ActorPairHasFirstTouch = 4u16,
         ActorPairLostTouch = 8u16,
-        InternalContactsAreFlipped = 32u16,
         InternalHasImpulses = 16u16,
-        RemovedOtherShape = 2u16,
-        RemovedShape = 1u16,
+        InternalContactsAreFlipped = 32u16,
     }
 }

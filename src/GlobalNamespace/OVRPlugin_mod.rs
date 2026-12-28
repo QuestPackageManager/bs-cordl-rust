@@ -1067,8 +1067,8 @@ cordl_type! {
     enum OVRPlugin_ActionTypes: i32 {
         Boolean = 1i32,
         Float = 2i32,
-        Pose = 4i32,
         Vector2 = 3i32,
+        Pose = 4i32,
         Vibration = 100i32,
     }
 }
@@ -1121,12 +1121,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/BlendFactor")]
     enum OVRPlugin_BlendFactor: i32 {
-        DstAlpha = 4i32,
-        One = 1i32,
-        OneMinusDstAlpha = 5i32,
-        OneMinusSrcAlpha = 3i32,
-        SrcAlpha = 2i32,
         Zero = 0i32,
+        One = 1i32,
+        SrcAlpha = 2i32,
+        OneMinusSrcAlpha = 3i32,
+        DstAlpha = 4i32,
+        OneMinusDstAlpha = 5i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+BodyJointLocation")]
@@ -1149,9 +1149,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/BodyJointSet")]
     enum OVRPlugin_BodyJointSet: i32 {
+        UpperBody = 0i32,
         FullBody = 1i32,
         None = -1i32,
-        UpperBody = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+BodyState")]
@@ -1362,17 +1362,17 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/BodyTrackingCalibrationState")]
     enum OVRPlugin_BodyTrackingCalibrationState: i32 {
+        Valid = 1i32,
         Calibrating = 2i32,
         Invalid = 3i32,
-        Valid = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+BodyTrackingFidelity2")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/BodyTrackingFidelity2")]
     enum OVRPlugin_BodyTrackingFidelity2: i32 {
-        High = 2i32,
         Low = 1i32,
+        High = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+Bone")]
@@ -1402,93 +1402,224 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/BoneId")]
     enum OVRPlugin_BoneId: i32 {
-        Body_Chest = 5i32,
-        Body_End = 70i32,
-        Body_Head = 7i32,
-        Body_Hips = 1i32,
-        Body_LeftArmLower = 11i32,
-        Body_LeftArmUpper = 10i32,
-        Body_LeftHandIndexDistal = 27i32,
-        Body_LeftHandIndexIntermediate = 26i32,
-        Body_LeftHandIndexMetacarpal = 24i32,
-        Body_LeftHandIndexProximal = 25i32,
-        Body_LeftHandIndexTip = 28i32,
-        Body_LeftHandLittleDistal = 42i32,
-        Body_LeftHandLittleIntermediate = 41i32,
-        Body_LeftHandLittleMetacarpal = 39i32,
-        Body_LeftHandLittleProximal = 40i32,
-        Body_LeftHandLittleTip = 43i32,
-        Body_LeftHandMiddleDistal = 32i32,
-        Body_LeftHandMiddleIntermediate = 31i32,
-        Body_LeftHandMiddleMetacarpal = 29i32,
-        Body_LeftHandMiddleProximal = 30i32,
-        Body_LeftHandMiddleTip = 33i32,
-        Body_LeftHandPalm = 18i32,
-        Body_LeftHandRingDistal = 37i32,
-        Body_LeftHandRingIntermediate = 36i32,
-        Body_LeftHandRingMetacarpal = 34i32,
-        Body_LeftHandRingProximal = 35i32,
-        Body_LeftHandRingTip = 38i32,
-        Body_LeftHandThumbDistal = 22i32,
-        Body_LeftHandThumbMetacarpal = 20i32,
-        Body_LeftHandThumbProximal = 21i32,
-        Body_LeftHandThumbTip = 23i32,
-        Body_LeftHandWrist = 19i32,
-        Body_LeftHandWristTwist = 12i32,
-        Body_LeftScapula = 9i32,
-        Body_LeftShoulder = 8i32,
-        Body_Neck = 6i32,
-        Body_RightArmLower = 16i32,
-        Body_RightArmUpper = 15i32,
-        Body_RightHandIndexDistal = 53i32,
-        Body_RightHandIndexIntermediate = 52i32,
-        Body_RightHandIndexMetacarpal = 50i32,
-        Body_RightHandIndexProximal = 51i32,
-        Body_RightHandIndexTip = 54i32,
-        Body_RightHandLittleDistal = 68i32,
-        Body_RightHandLittleIntermediate = 67i32,
-        Body_RightHandLittleMetacarpal = 65i32,
-        Body_RightHandLittleProximal = 66i32,
-        Body_RightHandLittleTip = 69i32,
-        Body_RightHandMiddleDistal = 58i32,
-        Body_RightHandMiddleIntermediate = 57i32,
-        Body_RightHandMiddleMetacarpal = 55i32,
-        Body_RightHandMiddleProximal = 56i32,
-        Body_RightHandMiddleTip = 59i32,
-        Body_RightHandPalm = 44i32,
-        Body_RightHandRingDistal = 63i32,
-        Body_RightHandRingIntermediate = 62i32,
-        Body_RightHandRingMetacarpal = 60i32,
-        Body_RightHandRingProximal = 61i32,
-        Body_RightHandRingTip = 64i32,
-        Body_RightHandThumbDistal = 48i32,
-        Body_RightHandThumbMetacarpal = 46i32,
-        Body_RightHandThumbProximal = 47i32,
-        Body_RightHandThumbTip = 49i32,
-        Body_RightHandWrist = 45i32,
-        Body_RightHandWristTwist = 17i32,
-        Body_RightScapula = 14i32,
-        Body_RightShoulder = 13i32,
         Body_Root = 0i32,
+        Body_Hips = 1i32,
         Body_SpineLower = 2i32,
         Body_SpineMiddle = 3i32,
         Body_SpineUpper = 4i32,
-        FullBody_End = 84i32,
-        FullBody_Invalid = 85i32,
-        FullBody_LeftFootAnkle = 73i32,
+        Body_Chest = 5i32,
+        Body_Neck = 6i32,
+        Body_Head = 7i32,
+        Body_LeftShoulder = 8i32,
+        Body_LeftScapula = 9i32,
+        Body_LeftArmUpper = 10i32,
+        Body_LeftArmLower = 11i32,
+        Body_LeftHandWristTwist = 12i32,
+        Body_RightShoulder = 13i32,
+        Body_RightScapula = 14i32,
+        Body_RightArmUpper = 15i32,
+        Body_RightArmLower = 16i32,
+        Body_RightHandWristTwist = 17i32,
+        Body_LeftHandPalm = 18i32,
+        Body_LeftHandWrist = 19i32,
+        Body_LeftHandThumbMetacarpal = 20i32,
+        Body_LeftHandThumbProximal = 21i32,
+        Body_LeftHandThumbDistal = 22i32,
+        Body_LeftHandThumbTip = 23i32,
+        Body_LeftHandIndexMetacarpal = 24i32,
+        Body_LeftHandIndexProximal = 25i32,
+        Body_LeftHandIndexIntermediate = 26i32,
+        Body_LeftHandIndexDistal = 27i32,
+        Body_LeftHandIndexTip = 28i32,
+        Body_LeftHandMiddleMetacarpal = 29i32,
+        Body_LeftHandMiddleProximal = 30i32,
+        Body_LeftHandMiddleIntermediate = 31i32,
+        Body_LeftHandMiddleDistal = 32i32,
+        Body_LeftHandMiddleTip = 33i32,
+        Body_LeftHandRingMetacarpal = 34i32,
+        Body_LeftHandRingProximal = 35i32,
+        Body_LeftHandRingIntermediate = 36i32,
+        Body_LeftHandRingDistal = 37i32,
+        Body_LeftHandRingTip = 38i32,
+        Body_LeftHandLittleMetacarpal = 39i32,
+        Body_LeftHandLittleProximal = 40i32,
+        Body_LeftHandLittleIntermediate = 41i32,
+        Body_LeftHandLittleDistal = 42i32,
+        Body_LeftHandLittleTip = 43i32,
+        Body_RightHandPalm = 44i32,
+        Body_RightHandWrist = 45i32,
+        Body_RightHandThumbMetacarpal = 46i32,
+        Body_RightHandThumbProximal = 47i32,
+        Body_RightHandThumbDistal = 48i32,
+        Body_RightHandThumbTip = 49i32,
+        Body_RightHandIndexMetacarpal = 50i32,
+        Body_RightHandIndexProximal = 51i32,
+        Body_RightHandIndexIntermediate = 52i32,
+        Body_RightHandIndexDistal = 53i32,
+        Body_RightHandIndexTip = 54i32,
+        Body_RightHandMiddleMetacarpal = 55i32,
+        Body_RightHandMiddleProximal = 56i32,
+        Body_RightHandMiddleIntermediate = 57i32,
+        Body_RightHandMiddleDistal = 58i32,
+        Body_RightHandMiddleTip = 59i32,
+        Body_RightHandRingMetacarpal = 60i32,
+        Body_RightHandRingProximal = 61i32,
+        Body_RightHandRingIntermediate = 62i32,
+        Body_RightHandRingDistal = 63i32,
+        Body_RightHandRingTip = 64i32,
+        Body_RightHandLittleMetacarpal = 65i32,
+        Body_RightHandLittleProximal = 66i32,
+        Body_RightHandLittleIntermediate = 67i32,
+        Body_RightHandLittleDistal = 68i32,
+        Body_RightHandLittleTip = 69i32,
+        Body_End = 70i32,
+        FullBody_LeftLowerLeg = 71i32,
         FullBody_LeftFootAnkleTwist = 72i32,
-        FullBody_LeftFootBall = 76i32,
+        FullBody_LeftFootAnkle = 73i32,
         FullBody_LeftFootSubtalar = 74i32,
         FullBody_LeftFootTransverse = 75i32,
-        FullBody_LeftLowerLeg = 71i32,
-        FullBody_RightFootAnkle = 80i32,
+        FullBody_LeftFootBall = 76i32,
+        FullBody_RightUpperLeg = 77i32,
+        FullBody_RightLowerLeg = 78i32,
         FullBody_RightFootAnkleTwist = 79i32,
-        FullBody_RightFootBall = 83i32,
+        FullBody_RightFootAnkle = 80i32,
         FullBody_RightFootSubtalar = 81i32,
         FullBody_RightFootTransverse = 82i32,
-        FullBody_RightLowerLeg = 78i32,
-        FullBody_RightUpperLeg = 77i32,
+        FullBody_RightFootBall = 83i32,
+        FullBody_End = 84i32,
+        FullBody_Invalid = 85i32,
         Invalid = -1i32,
+        ;
+        Body_Start = Body_Root,
+        FullBody_Root = Body_Root,
+        FullBody_Start = Body_Root,
+        Hand_Start = Body_Root,
+        Hand_WristRoot = Body_Root,
+        XRHand_Palm = Body_Root,
+        XRHand_Start = Body_Root,
+        FullBody_Hips = Body_Hips,
+        Hand_ForearmStub = Body_Hips,
+        XRHand_Wrist = Body_Hips,
+        FullBody_SpineLower = Body_SpineLower,
+        Hand_Thumb0 = Body_SpineLower,
+        XRHand_ThumbMetacarpal = Body_SpineLower,
+        FullBody_SpineMiddle = Body_SpineMiddle,
+        Hand_Thumb1 = Body_SpineMiddle,
+        XRHand_ThumbProximal = Body_SpineMiddle,
+        FullBody_SpineUpper = Body_SpineUpper,
+        Hand_Thumb2 = Body_SpineUpper,
+        XRHand_ThumbDistal = Body_SpineUpper,
+        FullBody_Chest = Body_Chest,
+        Hand_Thumb3 = Body_Chest,
+        XRHand_ThumbTip = Body_Chest,
+        FullBody_Neck = Body_Neck,
+        Hand_Index1 = Body_Neck,
+        XRHand_IndexMetacarpal = Body_Neck,
+        FullBody_Head = Body_Head,
+        Hand_Index2 = Body_Head,
+        XRHand_IndexProximal = Body_Head,
+        FullBody_LeftShoulder = Body_LeftShoulder,
+        Hand_Index3 = Body_LeftShoulder,
+        XRHand_IndexIntermediate = Body_LeftShoulder,
+        FullBody_LeftScapula = Body_LeftScapula,
+        Hand_Middle1 = Body_LeftScapula,
+        XRHand_IndexDistal = Body_LeftScapula,
+        FullBody_LeftArmUpper = Body_LeftArmUpper,
+        Hand_Middle2 = Body_LeftArmUpper,
+        XRHand_IndexTip = Body_LeftArmUpper,
+        FullBody_LeftArmLower = Body_LeftArmLower,
+        Hand_Middle3 = Body_LeftArmLower,
+        XRHand_MiddleMetacarpal = Body_LeftArmLower,
+        FullBody_LeftHandWristTwist = Body_LeftHandWristTwist,
+        Hand_Ring1 = Body_LeftHandWristTwist,
+        XRHand_MiddleProximal = Body_LeftHandWristTwist,
+        FullBody_RightShoulder = Body_RightShoulder,
+        Hand_Ring2 = Body_RightShoulder,
+        XRHand_MiddleIntermediate = Body_RightShoulder,
+        FullBody_RightScapula = Body_RightScapula,
+        Hand_Ring3 = Body_RightScapula,
+        XRHand_MiddleDistal = Body_RightScapula,
+        FullBody_RightArmUpper = Body_RightArmUpper,
+        Hand_Pinky0 = Body_RightArmUpper,
+        XRHand_MiddleTip = Body_RightArmUpper,
+        FullBody_RightArmLower = Body_RightArmLower,
+        Hand_Pinky1 = Body_RightArmLower,
+        XRHand_RingMetacarpal = Body_RightArmLower,
+        FullBody_RightHandWristTwist = Body_RightHandWristTwist,
+        Hand_Pinky2 = Body_RightHandWristTwist,
+        XRHand_RingProximal = Body_RightHandWristTwist,
+        FullBody_LeftHandPalm = Body_LeftHandPalm,
+        Hand_Pinky3 = Body_LeftHandPalm,
+        XRHand_RingIntermediate = Body_LeftHandPalm,
+        FullBody_LeftHandWrist = Body_LeftHandWrist,
+        Hand_MaxSkinnable = Body_LeftHandWrist,
+        Hand_ThumbTip = Body_LeftHandWrist,
+        XRHand_RingDistal = Body_LeftHandWrist,
+        FullBody_LeftHandThumbMetacarpal = Body_LeftHandThumbMetacarpal,
+        Hand_IndexTip = Body_LeftHandThumbMetacarpal,
+        XRHand_RingTip = Body_LeftHandThumbMetacarpal,
+        FullBody_LeftHandThumbProximal = Body_LeftHandThumbProximal,
+        Hand_MiddleTip = Body_LeftHandThumbProximal,
+        XRHand_LittleMetacarpal = Body_LeftHandThumbProximal,
+        FullBody_LeftHandThumbDistal = Body_LeftHandThumbDistal,
+        Hand_RingTip = Body_LeftHandThumbDistal,
+        XRHand_LittleProximal = Body_LeftHandThumbDistal,
+        FullBody_LeftHandThumbTip = Body_LeftHandThumbTip,
+        Hand_PinkyTip = Body_LeftHandThumbTip,
+        XRHand_LittleIntermediate = Body_LeftHandThumbTip,
+        FullBody_LeftHandIndexMetacarpal = Body_LeftHandIndexMetacarpal,
+        Hand_End = Body_LeftHandIndexMetacarpal,
+        XRHand_LittleDistal = Body_LeftHandIndexMetacarpal,
+        FullBody_LeftHandIndexProximal = Body_LeftHandIndexProximal,
+        XRHand_LittleTip = Body_LeftHandIndexProximal,
+        FullBody_LeftHandIndexIntermediate = Body_LeftHandIndexIntermediate,
+        XRHand_End = Body_LeftHandIndexIntermediate,
+        XRHand_Max = Body_LeftHandIndexIntermediate,
+        FullBody_LeftHandIndexDistal = Body_LeftHandIndexDistal,
+        FullBody_LeftHandIndexTip = Body_LeftHandIndexTip,
+        FullBody_LeftHandMiddleMetacarpal = Body_LeftHandMiddleMetacarpal,
+        FullBody_LeftHandMiddleProximal = Body_LeftHandMiddleProximal,
+        FullBody_LeftHandMiddleIntermediate = Body_LeftHandMiddleIntermediate,
+        FullBody_LeftHandMiddleDistal = Body_LeftHandMiddleDistal,
+        FullBody_LeftHandMiddleTip = Body_LeftHandMiddleTip,
+        FullBody_LeftHandRingMetacarpal = Body_LeftHandRingMetacarpal,
+        FullBody_LeftHandRingProximal = Body_LeftHandRingProximal,
+        FullBody_LeftHandRingIntermediate = Body_LeftHandRingIntermediate,
+        FullBody_LeftHandRingDistal = Body_LeftHandRingDistal,
+        FullBody_LeftHandRingTip = Body_LeftHandRingTip,
+        FullBody_LeftHandLittleMetacarpal = Body_LeftHandLittleMetacarpal,
+        FullBody_LeftHandLittleProximal = Body_LeftHandLittleProximal,
+        FullBody_LeftHandLittleIntermediate = Body_LeftHandLittleIntermediate,
+        FullBody_LeftHandLittleDistal = Body_LeftHandLittleDistal,
+        FullBody_LeftHandLittleTip = Body_LeftHandLittleTip,
+        FullBody_RightHandPalm = Body_RightHandPalm,
+        FullBody_RightHandWrist = Body_RightHandWrist,
+        FullBody_RightHandThumbMetacarpal = Body_RightHandThumbMetacarpal,
+        FullBody_RightHandThumbProximal = Body_RightHandThumbProximal,
+        FullBody_RightHandThumbDistal = Body_RightHandThumbDistal,
+        FullBody_RightHandThumbTip = Body_RightHandThumbTip,
+        FullBody_RightHandIndexMetacarpal = Body_RightHandIndexMetacarpal,
+        FullBody_RightHandIndexProximal = Body_RightHandIndexProximal,
+        FullBody_RightHandIndexIntermediate = Body_RightHandIndexIntermediate,
+        FullBody_RightHandIndexDistal = Body_RightHandIndexDistal,
+        FullBody_RightHandIndexTip = Body_RightHandIndexTip,
+        FullBody_RightHandMiddleMetacarpal = Body_RightHandMiddleMetacarpal,
+        FullBody_RightHandMiddleProximal = Body_RightHandMiddleProximal,
+        FullBody_RightHandMiddleIntermediate = Body_RightHandMiddleIntermediate,
+        FullBody_RightHandMiddleDistal = Body_RightHandMiddleDistal,
+        FullBody_RightHandMiddleTip = Body_RightHandMiddleTip,
+        FullBody_RightHandRingMetacarpal = Body_RightHandRingMetacarpal,
+        FullBody_RightHandRingProximal = Body_RightHandRingProximal,
+        FullBody_RightHandRingIntermediate = Body_RightHandRingIntermediate,
+        FullBody_RightHandRingDistal = Body_RightHandRingDistal,
+        FullBody_RightHandRingTip = Body_RightHandRingTip,
+        FullBody_RightHandLittleMetacarpal = Body_RightHandLittleMetacarpal,
+        FullBody_RightHandLittleProximal = Body_RightHandLittleProximal,
+        FullBody_RightHandLittleIntermediate = Body_RightHandLittleIntermediate,
+        FullBody_RightHandLittleDistal = Body_RightHandLittleDistal,
+        FullBody_RightHandLittleTip = Body_RightHandLittleTip,
+        FullBody_LeftUpperLeg = Body_End,
+        Max = FullBody_End,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+Bool")]
@@ -1552,10 +1683,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/CameraAnchorType")]
     enum OVRPlugin_CameraAnchorType: i32 {
-        CameraAnchorType_Count = 2i32,
-        CameraAnchorType_Custom = 1i32,
-        CameraAnchorType_EnumSize = 2147483647i32,
         CameraAnchorType_PreDefined = 0i32,
+        CameraAnchorType_Custom = 1i32,
+        CameraAnchorType_Count = 2i32,
+        CameraAnchorType_EnumSize = 2147483647i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+CameraDevice")]
@@ -1572,17 +1703,17 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/CameraDeviceDepthQuality")]
     enum OVRPlugin_CameraDeviceDepthQuality: i32 {
-        High = 2i32,
         Low = 0i32,
         Medium = 1i32,
+        High = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+CameraDeviceDepthSensingMode")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/CameraDeviceDepthSensingMode")]
     enum OVRPlugin_CameraDeviceDepthSensingMode: i32 {
-        Fill = 1i32,
         Standard = 0i32,
+        Fill = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+CameraDeviceIntrinsicsParameters")]
@@ -1638,13 +1769,13 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/CameraStatus")]
     enum OVRPlugin_CameraStatus: i32 {
-        CameraStatus_Calibrated = 4i32,
+        CameraStatus_None = 0i32,
+        CameraStatus_Connected = 1i32,
         CameraStatus_Calibrating = 2i32,
         CameraStatus_CalibrationFailed = 3i32,
-        CameraStatus_Connected = 1i32,
-        CameraStatus_EnumSize = 2147483647i32,
-        CameraStatus_None = 0i32,
+        CameraStatus_Calibrated = 4i32,
         CameraStatus_ThirdPerson = 5i32,
+        CameraStatus_EnumSize = 2147483647i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+ColocationSessionStartAdvertisementInfo")]
@@ -1661,15 +1792,15 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/ColorSpace")]
     enum OVRPlugin_ColorSpace: i32 {
-        Adobe_RGB = 8i32,
-        P3 = 7i32,
-        Quest = 6i32,
+        Unknown = 0i32,
+        Unmanaged = 1i32,
         Rec_2020 = 2i32,
         Rec_709 = 3i32,
         Rift_CV1 = 4i32,
         Rift_S = 5i32,
-        Unknown = 0i32,
-        Unmanaged = 1i32,
+        Quest = 6i32,
+        P3 = 7i32,
+        Adobe_RGB = 8i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+Colorf")]
@@ -1691,17 +1822,17 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/Controller")]
     enum OVRPlugin_Controller: i32 {
+        None = 0i32,
+        LTouch = 1i32,
+        RTouch = 2i32,
+        Touch = 3i32,
+        Remote = 4i32,
+        Gamepad = 16i32,
+        LHand = 32i32,
+        RHand = 64i32,
+        Hands = 96i32,
         Active = -2147483648i32,
         All = -1i32,
-        Gamepad = 16i32,
-        Hands = 96i32,
-        LHand = 32i32,
-        LTouch = 1i32,
-        None = 0i32,
-        RHand = 64i32,
-        RTouch = 2i32,
-        Remote = 4i32,
-        Touch = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+ControllerState")]
@@ -1876,8 +2007,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/DynamicObjectClass")]
     enum OVRPlugin_DynamicObjectClass: i32 {
-        Keyboard = 1000587000i32,
         None = 0i32,
+        Keyboard = 1000587000i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+DynamicObjectData")]
@@ -1913,48 +2044,48 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/EventType")]
     enum OVRPlugin_EventType: i32 {
-        BoundaryVisibilityChanged = 510i32,
-        ColocationSessionAdvertisementComplete = 371i32,
-        ColocationSessionDiscoveryComplete = 375i32,
-        ColocationSessionDiscoveryResult = 374i32,
-        ColocationSessionStartAdvertisementComplete = 370i32,
-        ColocationSessionStartDiscoveryComplete = 373i32,
-        ColocationSessionStopAdvertisementComplete = 372i32,
-        ColocationSessionStopDiscoveryComplete = 376i32,
-        CreateDynamicObjectTrackerResult = 650i32,
-        DisplayRefreshRateChanged = 1i32,
-        PassthroughLayerResumed = 500i32,
-        SceneCaptureComplete = 100i32,
-        SetDynamicObjectTrackedClassesResult = 651i32,
-        SpaceDiscoveryComplete = 301i32,
-        SpaceDiscoveryResultsAvailable = 300i32,
-        SpaceEraseComplete = 54i32,
-        SpaceListSaveResult = 57i32,
-        SpaceQueryComplete = 52i32,
-        SpaceQueryResults = 51i32,
-        SpaceSaveComplete = 53i32,
-        SpaceSetComponentStatusComplete = 50i32,
-        SpaceShareResult = 56i32,
-        SpaceShareToGroupsComplete = 58i32,
-        SpacesEraseResult = 303i32,
-        SpacesSaveResult = 302i32,
-        SpatialAnchorCreateComplete = 49i32,
         Unknown = 0i32,
-        VirtualKeyboardBackspace = 202i32,
+        DisplayRefreshRateChanged = 1i32,
+        SpatialAnchorCreateComplete = 49i32,
+        SpaceSetComponentStatusComplete = 50i32,
+        SpaceQueryResults = 51i32,
+        SpaceQueryComplete = 52i32,
+        SpaceSaveComplete = 53i32,
+        SpaceEraseComplete = 54i32,
+        SpaceShareResult = 56i32,
+        SpaceListSaveResult = 57i32,
+        SpaceShareToGroupsComplete = 58i32,
+        SceneCaptureComplete = 100i32,
         VirtualKeyboardCommitText = 201i32,
+        VirtualKeyboardBackspace = 202i32,
         VirtualKeyboardEnter = 203i32,
-        VirtualKeyboardHidden = 205i32,
         VirtualKeyboardShown = 204i32,
+        VirtualKeyboardHidden = 205i32,
+        SpaceDiscoveryResultsAvailable = 300i32,
+        SpaceDiscoveryComplete = 301i32,
+        SpacesSaveResult = 302i32,
+        SpacesEraseResult = 303i32,
+        ColocationSessionStartAdvertisementComplete = 370i32,
+        ColocationSessionAdvertisementComplete = 371i32,
+        ColocationSessionStopAdvertisementComplete = 372i32,
+        ColocationSessionStartDiscoveryComplete = 373i32,
+        ColocationSessionDiscoveryResult = 374i32,
+        ColocationSessionDiscoveryComplete = 375i32,
+        ColocationSessionStopDiscoveryComplete = 376i32,
+        PassthroughLayerResumed = 500i32,
+        BoundaryVisibilityChanged = 510i32,
+        CreateDynamicObjectTrackerResult = 650i32,
+        SetDynamicObjectTrackedClassesResult = 651i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+Eye")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/Eye")]
     enum OVRPlugin_Eye: i32 {
-        Count = 2i32,
         Left = 0i32,
-        None = -1i32,
         Right = 1i32,
+        Count = 2i32,
+        None = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+EyeGazeState")]
@@ -1996,24 +2127,26 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/EyeTextureFormat")]
     enum OVRPlugin_EyeTextureFormat: i32 {
-        B8G8R8A8 = 5i32,
-        B8G8R8A8_sRGB = 4i32,
         Default = 0i32,
-        EnumSize = 2147483647i32,
-        R11G11B10_FP = 3i32,
-        R16G16B16A16_FP = 2i32,
-        R5G6B5 = 11i32,
         R8G8B8A8 = 1i32,
+        R16G16B16A16_FP = 2i32,
+        R11G11B10_FP = 3i32,
+        B8G8R8A8_sRGB = 4i32,
+        B8G8R8A8 = 5i32,
+        R5G6B5 = 11i32,
+        EnumSize = 2147483647i32,
+        ;
+        R8G8B8A8_sRGB = Default,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+FaceConstants")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/FaceConstants")]
     enum OVRPlugin_FaceConstants: i32 {
+        MaxFaceRegionConfidences = 2i32,
         FaceVisemesCount = 15i32,
         MaxFaceExpressions = 63i32,
         MaxFaceExpressions2 = 70i32,
-        MaxFaceRegionConfidences = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+FaceExpression")]
@@ -2044,7 +2177,6 @@ cordl_type! {
         Eyes_Look_Up_R = 21i32,
         Inner_Brow_Raiser_L = 22i32,
         Inner_Brow_Raiser_R = 23i32,
-        Invalid = -1i32,
         Jaw_Drop = 24i32,
         Jaw_Sideways_Left = 25i32,
         Jaw_Sideways_Right = 26i32,
@@ -2074,7 +2206,6 @@ cordl_type! {
         Lips_Toward = 50i32,
         Lower_Lip_Depressor_L = 51i32,
         Lower_Lip_Depressor_R = 52i32,
-        Max = 63i32,
         Mouth_Left = 53i32,
         Mouth_Right = 54i32,
         Nose_Wrinkler_L = 55i32,
@@ -2085,6 +2216,8 @@ cordl_type! {
         Upper_Lid_Raiser_R = 60i32,
         Upper_Lip_Raiser_L = 61i32,
         Upper_Lip_Raiser_R = 62i32,
+        Max = 63i32,
+        Invalid = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+FaceExpression2")]
@@ -2115,7 +2248,6 @@ cordl_type! {
         Eyes_Look_Up_R = 21i32,
         Inner_Brow_Raiser_L = 22i32,
         Inner_Brow_Raiser_R = 23i32,
-        Invalid = -1i32,
         Jaw_Drop = 24i32,
         Jaw_Sideways_Left = 25i32,
         Jaw_Sideways_Right = 26i32,
@@ -2145,24 +2277,25 @@ cordl_type! {
         Lips_Toward = 50i32,
         Lower_Lip_Depressor_L = 51i32,
         Lower_Lip_Depressor_R = 52i32,
-        Max = 70i32,
         Mouth_Left = 53i32,
         Mouth_Right = 54i32,
         Nose_Wrinkler_L = 55i32,
         Nose_Wrinkler_R = 56i32,
         Outer_Brow_Raiser_L = 57i32,
         Outer_Brow_Raiser_R = 58i32,
-        Tongue_Back_Dorsal_Velar = 67i32,
-        Tongue_Front_Dorsal_Palate = 65i32,
-        Tongue_Mid_Dorsal_Palate = 66i32,
-        Tongue_Out = 68i32,
-        Tongue_Retreat = 69i32,
-        Tongue_Tip_Alveolar = 64i32,
-        Tongue_Tip_Interdental = 63i32,
         Upper_Lid_Raiser_L = 59i32,
         Upper_Lid_Raiser_R = 60i32,
         Upper_Lip_Raiser_L = 61i32,
         Upper_Lip_Raiser_R = 62i32,
+        Tongue_Tip_Interdental = 63i32,
+        Tongue_Tip_Alveolar = 64i32,
+        Tongue_Front_Dorsal_Palate = 65i32,
+        Tongue_Mid_Dorsal_Palate = 66i32,
+        Tongue_Back_Dorsal_Velar = 67i32,
+        Tongue_Out = 68i32,
+        Tongue_Retreat = 69i32,
+        Max = 70i32,
+        Invalid = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+FaceExpressionStatus")]
@@ -2193,8 +2326,8 @@ cordl_type! {
     #[il2cpp("", "OVRPlugin/FaceRegionConfidence")]
     enum OVRPlugin_FaceRegionConfidence: i32 {
         Lower = 0i32,
-        Max = 2i32,
         Upper = 1i32,
+        Max = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+FaceState")]
@@ -2372,32 +2505,32 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/FaceTrackingDataSource")]
     enum OVRPlugin_FaceTrackingDataSource: i32 {
+        Visual = 0i32,
         Audio = 1i32,
         Count = 2i32,
-        Visual = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+FaceViseme")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/FaceViseme")]
     enum OVRPlugin_FaceViseme: i32 {
-        AA = 10i32,
-        CH = 6i32,
-        Count = 15i32,
-        DD = 4i32,
-        E = 11i32,
+        SIL = 0i32,
+        PP = 1i32,
         FF = 2i32,
-        IH = 12i32,
-        Invalid = -1i32,
+        TH = 3i32,
+        DD = 4i32,
         KK = 5i32,
+        CH = 6i32,
+        SS = 7i32,
         NN = 8i32,
+        RR = 9i32,
+        AA = 10i32,
+        E = 11i32,
+        IH = 12i32,
         OH = 13i32,
         OU = 14i32,
-        PP = 1i32,
-        RR = 9i32,
-        SIL = 0i32,
-        SS = 7i32,
-        TH = 3i32,
+        Count = 15i32,
+        Invalid = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+FaceVisemesState")]
@@ -2440,39 +2573,39 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/FeatureType")]
     enum OVRPlugin_FeatureType: i32 {
-        BodyTracking = 4i32,
-        Count = 7i32,
-        EnumSize = 2147483647i32,
-        EyeTracking = 2i32,
-        FaceTracking = 3i32,
-        GazeBasedFoveatedRendering = 6i32,
         HandTracking = 0i32,
         KeyboardTracking = 1i32,
+        EyeTracking = 2i32,
+        FaceTracking = 3i32,
+        BodyTracking = 4i32,
         Passthrough = 5i32,
+        GazeBasedFoveatedRendering = 6i32,
+        Count = 7i32,
+        EnumSize = 2147483647i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+FixedFoveatedRenderingLevel")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/FixedFoveatedRenderingLevel")]
     enum OVRPlugin_FixedFoveatedRenderingLevel: i32 {
-        EnumSize = 2147483647i32,
-        High = 3i32,
-        HighTop = 4i32,
+        Off = 0i32,
         Low = 1i32,
         Medium = 2i32,
-        Off = 0i32,
+        High = 3i32,
+        HighTop = 4i32,
+        EnumSize = 2147483647i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+FoveatedRenderingLevel")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/FoveatedRenderingLevel")]
     enum OVRPlugin_FoveatedRenderingLevel: i32 {
-        EnumSize = 2147483647i32,
-        High = 3i32,
-        HighTop = 4i32,
+        Off = 0i32,
         Low = 1i32,
         Medium = 2i32,
-        Off = 0i32,
+        High = 3i32,
+        HighTop = 4i32,
+        EnumSize = 2147483647i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+Fovf")]
@@ -2594,23 +2727,23 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/HandFinger")]
     enum OVRPlugin_HandFinger: i32 {
-        Index = 1i32,
-        Max = 5i32,
-        Middle = 2i32,
-        Pinky = 4i32,
-        Ring = 3i32,
         Thumb = 0i32,
+        Index = 1i32,
+        Middle = 2i32,
+        Ring = 3i32,
+        Pinky = 4i32,
+        Max = 5i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+HandFingerPinch")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/HandFingerPinch")]
     enum OVRPlugin_HandFingerPinch: i32 {
+        Thumb = 1i32,
         Index = 2i32,
         Middle = 4i32,
-        Pinky = 16i32,
         Ring = 8i32,
-        Thumb = 1i32,
+        Pinky = 16i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+HandState")]
@@ -2739,11 +2872,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/HandStatus")]
     enum OVRPlugin_HandStatus: i32 {
-        DominantHand = 128i32,
         HandTracked = 1i32,
         InputStateValid = 2i32,
-        MenuPressed = 256i32,
         SystemGestureInProgress = 64i32,
+        DominantHand = 128i32,
+        MenuPressed = 256i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+HandTrackingState")]
@@ -2768,9 +2901,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/Handedness")]
     enum OVRPlugin_Handedness: i32 {
+        Unsupported = 0i32,
         LeftHanded = 1i32,
         RightHanded = 2i32,
-        Unsupported = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+HapticsAmplitudeEnvelopeVibration")]
@@ -2819,10 +2952,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/HapticsLocation")]
     enum OVRPlugin_HapticsLocation: i32 {
-        Hand = 1i32,
-        Index = 4i32,
         None = 0i32,
+        Hand = 1i32,
         Thumb = 2i32,
+        Index = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+HapticsPcmVibration")]
@@ -2852,12 +2985,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/InsightPassthroughColorMapType")]
     enum OVRPlugin_InsightPassthroughColorMapType: i32 {
+        None = 0i32,
+        MonoToRgba = 1i32,
+        MonoToMono = 2i32,
         BrightnessContrastSaturation = 4i32,
         ColorLut = 6i32,
         InterpolatedColorLut = 7i32,
-        MonoToMono = 2i32,
-        MonoToRgba = 1i32,
-        None = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+InsightPassthroughKeyboardHandsIntensity")]
@@ -2908,9 +3041,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/InsightPassthroughStyleFlags")]
     enum OVRPlugin_InsightPassthroughStyleFlags: i32 {
+        HasTextureOpacityFactor = 1i32,
         HasEdgeColor = 2i32,
         HasTextureColorMap = 4i32,
-        HasTextureOpacityFactor = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+InteractionProfile")]
@@ -2919,8 +3052,8 @@ cordl_type! {
     enum OVRPlugin_InteractionProfile: i32 {
         None = 0i32,
         Touch = 1i32,
-        TouchPlus = 4i32,
         TouchPro = 2i32,
+        TouchPlus = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+KeyboardDescription")]
@@ -3004,36 +3137,36 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/LayerFlags")]
     enum OVRPlugin_LayerFlags: i32 {
-        AndroidSurfaceSwapChain = 128i32,
-        BicubicFiltering = 16384i32,
-        ChromaticAberrationCorrection = 16i32,
-        LoadingScreen = 2i32,
-        NoAllocation = 32i32,
-        ProtectedContent = 64i32,
         Static = 1i32,
+        LoadingScreen = 2i32,
         SymmetricFov = 4i32,
         TextureOriginAtBottomLeft = 8i32,
+        ChromaticAberrationCorrection = 16i32,
+        NoAllocation = 32i32,
+        ProtectedContent = 64i32,
+        AndroidSurfaceSwapChain = 128i32,
+        BicubicFiltering = 16384i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+LayerLayout")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/LayerLayout")]
     enum OVRPlugin_LayerLayout: i32 {
-        Array = 3i32,
-        DoubleWide = 2i32,
-        EnumSize = 15i32,
-        Mono = 1i32,
         Stereo = 0i32,
+        Mono = 1i32,
+        DoubleWide = 2i32,
+        Array = 3i32,
+        EnumSize = 15i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+LayerSharpenType")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/LayerSharpenType")]
     enum OVRPlugin_LayerSharpenType: i32 {
-        Automatic = 262144i32,
         None = 0i32,
         Normal = 8192i32,
         Quality = 65536i32,
+        Automatic = 262144i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+LayerSubmit")]
@@ -3054,8 +3187,8 @@ cordl_type! {
     #[il2cpp("", "OVRPlugin/LayerSuperSamplingType")]
     enum OVRPlugin_LayerSuperSamplingType: i32 {
         None = 0i32,
-        Normal = 4096i32,
         Quality = 256i32,
+        Normal = 4096i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+LogCallback2DelegateType")]
@@ -3076,8 +3209,8 @@ cordl_type! {
     #[il2cpp("", "OVRPlugin/LogLevel")]
     enum OVRPlugin_LogLevel: i32 {
         Debug = 0i32,
-        Error = 2i32,
         Info = 1i32,
+        Error = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+Media")]
@@ -3128,9 +3261,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/Media/InputVideoBufferType")]
     enum OVRPlugin_Media_InputVideoBufferType: i32 {
-        EnumSize = 2147483647i32,
         Memory = 0i32,
         TextureHandle = 1i32,
+        EnumSize = 2147483647i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+Media+MrcActivationMode")]
@@ -3146,16 +3279,16 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/Media/PlatformCameraMode")]
     enum OVRPlugin_Media_PlatformCameraMode: i32 {
-        Disabled = -1i32,
-        EnumSize = 2147483647i32,
         Initialized = 0i32,
-        MobileMRC = 7i32,
+        UserControlled = 1i32,
+        SmartNavigated = 2i32,
+        StabilizedPoV = 3i32,
         RemoteDroneControlled = 4i32,
         RemoteSpatialMapped = 5i32,
-        SmartNavigated = 2i32,
         SpectatorMode = 6i32,
-        StabilizedPoV = 3i32,
-        UserControlled = 1i32,
+        MobileMRC = 7i32,
+        EnumSize = 2147483647i32,
+        Disabled = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+Mesh")]
@@ -3183,8 +3316,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/MeshConstants")]
     enum OVRPlugin_MeshConstants: i32 {
-        MaxIndices = 18000i32,
         MaxVertices = 3000i32,
+        MaxIndices = 18000i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+MeshType")]
@@ -3193,44 +3326,44 @@ cordl_type! {
     enum OVRPlugin_MeshType: i32 {
         HandLeft = 0i32,
         HandRight = 1i32,
-        None = -1i32,
         XRHandLeft = 4i32,
         XRHandRight = 5i32,
+        None = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+MicrogestureType")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/MicrogestureType")]
     enum OVRPlugin_MicrogestureType: i32 {
-        Invalid = -1i32,
         NoGesture = 0i32,
-        SwipeBackward = 4i32,
-        SwipeForward = 3i32,
         SwipeLeft = 1i32,
         SwipeRight = 2i32,
+        SwipeForward = 3i32,
+        SwipeBackward = 4i32,
         ThumbTap = 5i32,
+        Invalid = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+Node")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/Node")]
     enum OVRPlugin_Node: i32 {
+        EyeLeft = 0i32,
+        EyeRight = 1i32,
+        EyeCenter = 2i32,
+        HandLeft = 3i32,
+        HandRight = 4i32,
+        TrackerZero = 5i32,
+        TrackerOne = 6i32,
+        TrackerTwo = 7i32,
+        TrackerThree = 8i32,
+        Head = 9i32,
+        DeviceObjectZero = 10i32,
+        TrackedKeyboard = 11i32,
         ControllerLeft = 12i32,
         ControllerRight = 13i32,
         Count = 14i32,
-        DeviceObjectZero = 10i32,
-        EyeCenter = 2i32,
-        EyeLeft = 0i32,
-        EyeRight = 1i32,
-        HandLeft = 3i32,
-        HandRight = 4i32,
-        Head = 9i32,
         None = -1i32,
-        TrackedKeyboard = 11i32,
-        TrackerOne = 6i32,
-        TrackerThree = 8i32,
-        TrackerTwo = 7i32,
-        TrackerZero = 5i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+OVRP_0_1_0")]
@@ -4507,36 +4640,41 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/OverlayFlag")]
     enum OVRPlugin_OverlayFlag: i32 {
-        AutoFiltering = 1024i32,
-        BicubicFiltering = 64i32,
-        EfficientSharpen = 32i32,
-        EfficientSuperSample = 16i32,
-        ExpensiveSharpen = 128i32,
-        ExpensiveSuperSample = 8i32,
-        HeadLocked = 2i32,
-        Hidden = 512i32,
-        NoDepth = 4i32,
         None = 0i32,
         OnTop = 1i32,
-        PremultipliedAlpha = 1048576i32,
-        SecureContent = 256i32,
+        HeadLocked = 2i32,
+        NoDepth = 4i32,
+        ExpensiveSuperSample = 8i32,
+        EfficientSuperSample = 16i32,
+        EfficientSharpen = 32i32,
+        BicubicFiltering = 64i32,
+        ExpensiveSharpen = 128i32,
         ShapeFlagRangeMask = 240i32,
+        SecureContent = 256i32,
+        Hidden = 512i32,
+        AutoFiltering = 1024i32,
+        PremultipliedAlpha = 1048576i32,
+        ;
+        ShapeFlag_Quad = None,
+        ShapeFlag_Cylinder = EfficientSuperSample,
+        ShapeFlag_Cubemap = EfficientSharpen,
+        ShapeFlag_OffcenterCubemap = BicubicFiltering,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+OverlayShape")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/OverlayShape")]
     enum OVRPlugin_OverlayShape: i32 {
-        Cubemap = 2i32,
+        Quad = 0i32,
         Cylinder = 1i32,
+        Cubemap = 2i32,
+        OffcenterCubemap = 4i32,
         Equirect = 5i32,
+        ReconstructionPassthrough = 7i32,
+        SurfaceProjectedPassthrough = 8i32,
         Fisheye = 9i32,
         KeyboardHandsPassthrough = 10i32,
         KeyboardMaskedHandsPassthrough = 11i32,
-        OffcenterCubemap = 4i32,
-        Quad = 0i32,
-        ReconstructionPassthrough = 7i32,
-        SurfaceProjectedPassthrough = 8i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+PassthroughCapabilities")]
@@ -4562,9 +4700,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/PassthroughCapabilityFlags")]
     enum OVRPlugin_PassthroughCapabilityFlags: i32 {
+        Passthrough = 1i32,
         Color = 2i32,
         Depth = 4i32,
-        Passthrough = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+PassthroughColorLutChannels")]
@@ -4616,12 +4754,16 @@ cordl_type! {
         App_CpuTime_Float = 0i32,
         App_GpuTime_Float = 1i32,
         Compositor_CpuTime_Float = 3i32,
-        Compositor_DroppedFrameCount_Int = 5i32,
         Compositor_GpuTime_Float = 4i32,
-        Compositor_SpaceWarp_Mode_Int = 14i32,
-        Count = 40i32,
+        Compositor_DroppedFrameCount_Int = 5i32,
+        System_GpuUtilPercentage_Float = 7i32,
+        System_CpuUtilAveragePercentage_Float = 8i32,
+        System_CpuUtilWorstPercentage_Float = 9i32,
         Device_CpuClockFrequencyInMHz_Float = 10i32,
+        Device_GpuClockFrequencyInMHz_Float = 11i32,
         Device_CpuClockLevel_Int = 12i32,
+        Device_GpuClockLevel_Int = 13i32,
+        Compositor_SpaceWarp_Mode_Int = 14i32,
         Device_CpuCore0UtilPercentage_Float = 32i32,
         Device_CpuCore1UtilPercentage_Float = 33i32,
         Device_CpuCore2UtilPercentage_Float = 34i32,
@@ -4630,12 +4772,8 @@ cordl_type! {
         Device_CpuCore5UtilPercentage_Float = 37i32,
         Device_CpuCore6UtilPercentage_Float = 38i32,
         Device_CpuCore7UtilPercentage_Float = 39i32,
-        Device_GpuClockFrequencyInMHz_Float = 11i32,
-        Device_GpuClockLevel_Int = 13i32,
+        Count = 40i32,
         EnumSize = 2147483647i32,
-        System_CpuUtilAveragePercentage_Float = 8i32,
-        System_CpuUtilWorstPercentage_Float = 9i32,
-        System_GpuUtilPercentage_Float = 7i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+PinnedArray_1")]
@@ -4706,11 +4844,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/ProcessorPerformanceLevel")]
     enum OVRPlugin_ProcessorPerformanceLevel: i32 {
+        PowerSavings = 0i32,
+        SustainedLow = 1i32,
+        SustainedHigh = 2i32,
         Boost = 3i32,
         EnumSize = 2147483647i32,
-        PowerSavings = 0i32,
-        SustainedHigh = 2i32,
-        SustainedLow = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+Qpl")]
@@ -4813,9 +4951,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/Qpl/ResultType")]
     enum OVRPlugin_Qpl_ResultType: i16 {
-        Cancel = 4i16,
-        Fail = 3i16,
         Success = 2i16,
+        Fail = 3i16,
+        Cancel = 4i16,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+Qpl+Variant")]
@@ -4824,6 +4962,18 @@ cordl_type! {
     struct OVRPlugin_Qpl_Variant, default = zeroed {
         fields {
             __cordl_padding: crate::__cordl::Padding<16, u64>,
+        }
+        accessors {
+            safe fn Type, set_Type: crate::GlobalNamespace::OVRPlugin_Qpl_VariantType = 0x0;
+            safe fn Count, set_Count: i32 = 0x4;
+            unsafe fn StringValue, set_StringValue: __il::Gc<__il::Il2CppObject> = 0x8;
+            safe fn LongValue, set_LongValue: i64 = 0x8;
+            safe fn DoubleValue, set_DoubleValue: f64 = 0x8;
+            unsafe fn BoolValue, set_BoolValue: crate::GlobalNamespace::OVRPlugin_Bool = 0x8;
+            unsafe fn StringValues, set_StringValues: __il::Gc<__il::Il2CppObject> = 0x8;
+            unsafe fn LongValues, set_LongValues: __il::Gc<__il::Il2CppObject> = 0x8;
+            unsafe fn DoubleValues, set_DoubleValues: __il::Gc<__il::Il2CppObject> = 0x8;
+            unsafe fn BoolValues, set_BoolValues: __il::Gc<__il::Il2CppObject> = 0x8;
         }
         methods {
             static fn From_Il2CppObject0(value: __il::Gc<__il::Il2CppObject>) -> crate::GlobalNamespace::OVRPlugin_Qpl_Variant = "From";
@@ -4841,15 +4991,15 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/Qpl/VariantType")]
     enum OVRPlugin_Qpl_VariantType: i32 {
-        Bool = 4i32,
-        BoolArray = 8i32,
-        Double = 3i32,
-        DoubleArray = 7i32,
-        Int = 2i32,
-        IntArray = 6i32,
         None = 0i32,
         String = 1i32,
+        Int = 2i32,
+        Double = 3i32,
+        Bool = 4i32,
         StringArray = 5i32,
+        IntArray = 6i32,
+        DoubleArray = 7i32,
+        BoolArray = 8i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+Quatf")]
@@ -4872,9 +5022,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/RecenterFlags")]
     enum OVRPlugin_RecenterFlags: i32 {
-        Count = -2147483647i32,
         Default = 0i32,
         IgnoreAll = -2147483648i32,
+        Count = -2147483647i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+Rectf")]
@@ -4961,47 +5111,47 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/Result")]
     enum OVRPlugin_Result: i32 {
-        Failure = -1000i32,
-        Failure_ColocationSessionNetworkFailed = -3002i32,
-        Failure_ColocationSessionNoDiscoveryMethodAvailable = -3003i32,
-        Failure_DataIsInvalid = -1008i32,
-        Failure_DeprecatedOperation = -1009i32,
-        Failure_ErrorInitializationFailed = -1011i32,
-        Failure_ErrorLimitReached = -1010i32,
-        Failure_FutureInvalid = -10001i32,
-        Failure_FuturePending = -10000i32,
-        Failure_HandleInvalid = -1013i32,
-        Failure_InsufficientSize = -1007i32,
-        Failure_InvalidOperation = -1003i32,
-        Failure_InvalidParameter = -1001i32,
-        Failure_NotInitialized = -1002i32,
-        Failure_NotYetImplemented = -1005i32,
-        Failure_OperationFailed = -1006i32,
-        Failure_RuntimeUnavailable = -1012i32,
-        Failure_SpaceCloudStorageDisabled = -2000i32,
-        Failure_SpaceComponentNotEnabled = -2006i32,
-        Failure_SpaceComponentNotSupported = -2005i32,
-        Failure_SpaceComponentStatusAlreadySet = -2008i32,
-        Failure_SpaceComponentStatusPending = -2007i32,
-        Failure_SpaceGroupNotFound = -2009i32,
-        Failure_SpaceInsufficientResources = -9000i32,
-        Failure_SpaceInsufficientView = -9002i32,
-        Failure_SpaceLocalizationFailed = -2002i32,
-        Failure_SpaceMappingInsufficient = -2001i32,
-        Failure_SpaceNetworkRequestFailed = -2004i32,
-        Failure_SpaceNetworkTimeout = -2003i32,
-        Failure_SpacePermissionInsufficient = -9003i32,
-        Failure_SpaceRateLimited = -9004i32,
-        Failure_SpaceStorageAtCapacity = -9001i32,
-        Failure_SpaceTooBright = -9006i32,
-        Failure_SpaceTooDark = -9005i32,
-        Failure_Unsupported = -1004i32,
         Success = 0i32,
-        Success_ColocationSessionAlreadyAdvertising = 3001i32,
-        Success_ColocationSessionAlreadyDiscovering = 3002i32,
         Success_EventUnavailable = 1i32,
         Success_Pending = 2i32,
+        Success_ColocationSessionAlreadyAdvertising = 3001i32,
+        Success_ColocationSessionAlreadyDiscovering = 3002i32,
         Warning_BoundaryVisibilitySuppressionNotAllowed = 9030i32,
+        Failure_FutureInvalid = -10001i32,
+        Failure_FuturePending = -10000i32,
+        Failure_SpaceTooBright = -9006i32,
+        Failure_SpaceTooDark = -9005i32,
+        Failure_SpaceRateLimited = -9004i32,
+        Failure_SpacePermissionInsufficient = -9003i32,
+        Failure_SpaceInsufficientView = -9002i32,
+        Failure_SpaceStorageAtCapacity = -9001i32,
+        Failure_SpaceInsufficientResources = -9000i32,
+        Failure_ColocationSessionNoDiscoveryMethodAvailable = -3003i32,
+        Failure_ColocationSessionNetworkFailed = -3002i32,
+        Failure_SpaceGroupNotFound = -2009i32,
+        Failure_SpaceComponentStatusAlreadySet = -2008i32,
+        Failure_SpaceComponentStatusPending = -2007i32,
+        Failure_SpaceComponentNotEnabled = -2006i32,
+        Failure_SpaceComponentNotSupported = -2005i32,
+        Failure_SpaceNetworkRequestFailed = -2004i32,
+        Failure_SpaceNetworkTimeout = -2003i32,
+        Failure_SpaceLocalizationFailed = -2002i32,
+        Failure_SpaceMappingInsufficient = -2001i32,
+        Failure_SpaceCloudStorageDisabled = -2000i32,
+        Failure_HandleInvalid = -1013i32,
+        Failure_RuntimeUnavailable = -1012i32,
+        Failure_ErrorInitializationFailed = -1011i32,
+        Failure_ErrorLimitReached = -1010i32,
+        Failure_DeprecatedOperation = -1009i32,
+        Failure_DataIsInvalid = -1008i32,
+        Failure_InsufficientSize = -1007i32,
+        Failure_OperationFailed = -1006i32,
+        Failure_NotYetImplemented = -1005i32,
+        Failure_Unsupported = -1004i32,
+        Failure_InvalidOperation = -1003i32,
+        Failure_NotInitialized = -1002i32,
+        Failure_InvalidParameter = -1001i32,
+        Failure = -1000i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+RoomLayout")]
@@ -5359,40 +5509,40 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/SkeletonConstants")]
     enum OVRPlugin_SkeletonConstants: i32 {
-        MaxBodyBones = 70i32,
         MaxBoneCapsules = 19i32,
-        MaxBones = 84i32,
         MaxHandBones = 24i32,
         MaxXRHandBones = 26i32,
+        MaxBodyBones = 70i32,
+        MaxBones = 84i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+SkeletonType")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/SkeletonType")]
     enum OVRPlugin_SkeletonType: i32 {
-        Body = 2i32,
-        FullBody = 3i32,
         HandLeft = 0i32,
         HandRight = 1i32,
-        None = -1i32,
+        Body = 2i32,
+        FullBody = 3i32,
         XRHandLeft = 4i32,
         XRHandRight = 5i32,
+        None = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+SpaceComponentType")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/SpaceComponentType")]
     enum OVRPlugin_SpaceComponentType: i32 {
+        Locatable = 0i32,
+        Storable = 1i32,
+        Sharable = 2i32,
         Bounded2D = 3i32,
         Bounded3D = 4i32,
-        DynamicObject = 1000288007i32,
-        Locatable = 0i32,
-        RoomLayout = 6i32,
         SemanticLabels = 5i32,
-        Sharable = 2i32,
+        RoomLayout = 6i32,
         SpaceContainer = 7i32,
-        Storable = 1i32,
         TriangleMesh = 1000269000i32,
+        DynamicObject = 1000288007i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+SpaceContainerInternal")]
@@ -5440,9 +5590,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/SpaceDiscoveryFilterType")]
     enum OVRPlugin_SpaceDiscoveryFilterType: i32 {
-        Component = 3i32,
-        Ids = 2i32,
         None = 0i32,
+        Ids = 2i32,
+        Component = 3i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+SpaceDiscoveryInfo")]
@@ -5500,18 +5650,18 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/SpaceFlags")]
     enum OVRPlugin_SpaceFlags: i32 {
-        AllowRecentering = 1i32,
         None = 0i32,
+        AllowRecentering = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+SpaceLocationFlags")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/SpaceLocationFlags")]
     enum OVRPlugin_SpaceLocationFlags: u64 {
-        OrientationTracked = 4u64,
         OrientationValid = 1u64,
-        PositionTracked = 8u64,
         PositionValid = 2u64,
+        OrientationTracked = 4u64,
+        PositionTracked = 8u64,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+SpaceLocationf")]
@@ -5535,10 +5685,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/SpaceQueryFilterType")]
     enum OVRPlugin_SpaceQueryFilterType: i32 {
+        None = 0i32,
+        Ids = 1i32,
         Components = 2i32,
         Group = 3i32,
-        Ids = 1i32,
-        None = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+SpaceQueryInfo")]
@@ -5606,17 +5756,17 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/SpaceStorageLocation")]
     enum OVRPlugin_SpaceStorageLocation: i32 {
-        Cloud = 2i32,
         Invalid = 0i32,
         Local = 1i32,
+        Cloud = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+SpaceStoragePersistenceMode")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/SpaceStoragePersistenceMode")]
     enum OVRPlugin_SpaceStoragePersistenceMode: i32 {
-        Indefinite = 1i32,
         Invalid = 0i32,
+        Indefinite = 1i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+SpatialAnchorCreateInfo")]
@@ -5642,25 +5792,12 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/SystemHeadset")]
     enum OVRPlugin_SystemHeadset: i32 {
-        Meta_Link_Quest_3 = 4104i32,
-        Meta_Link_Quest_3S = 4105i32,
-        Meta_Link_Quest_Pro = 4103i32,
-        Meta_Quest_3 = 11i32,
-        Meta_Quest_3S = 12i32,
-        Meta_Quest_Pro = 10i32,
         None = 0i32,
-        Oculus_Link_Quest = 4101i32,
-        Oculus_Link_Quest_2 = 4102i32,
         Oculus_Quest = 8i32,
         Oculus_Quest_2 = 9i32,
-        PC_Placeholder_4106 = 4106i32,
-        PC_Placeholder_4107 = 4107i32,
-        PC_Placeholder_4108 = 4108i32,
-        PC_Placeholder_4109 = 4109i32,
-        PC_Placeholder_4110 = 4110i32,
-        PC_Placeholder_4111 = 4111i32,
-        PC_Placeholder_4112 = 4112i32,
-        PC_Placeholder_4113 = 4113i32,
+        Meta_Quest_Pro = 10i32,
+        Meta_Quest_3 = 11i32,
+        Meta_Quest_3S = 12i32,
         Placeholder_13 = 13i32,
         Placeholder_14 = 14i32,
         Placeholder_15 = 15i32,
@@ -5669,20 +5806,33 @@ cordl_type! {
         Placeholder_18 = 18i32,
         Placeholder_19 = 19i32,
         Placeholder_20 = 20i32,
-        Rift_CB = 4099i32,
-        Rift_CV1 = 4098i32,
         Rift_DK1 = 4096i32,
         Rift_DK2 = 4097i32,
+        Rift_CV1 = 4098i32,
+        Rift_CB = 4099i32,
         Rift_S = 4100i32,
+        Oculus_Link_Quest = 4101i32,
+        Oculus_Link_Quest_2 = 4102i32,
+        Meta_Link_Quest_Pro = 4103i32,
+        Meta_Link_Quest_3 = 4104i32,
+        Meta_Link_Quest_3S = 4105i32,
+        PC_Placeholder_4106 = 4106i32,
+        PC_Placeholder_4107 = 4107i32,
+        PC_Placeholder_4108 = 4108i32,
+        PC_Placeholder_4109 = 4109i32,
+        PC_Placeholder_4110 = 4110i32,
+        PC_Placeholder_4111 = 4111i32,
+        PC_Placeholder_4112 = 4112i32,
+        PC_Placeholder_4113 = 4113i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+SystemRegion")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/SystemRegion")]
     enum OVRPlugin_SystemRegion: i32 {
-        China = 2i32,
-        Japan = 1i32,
         Unspecified = 0i32,
+        Japan = 1i32,
+        China = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+TextureRectMatrixf")]
@@ -5704,31 +5854,31 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/TiledMultiResLevel")]
     enum OVRPlugin_TiledMultiResLevel: i32 {
-        EnumSize = 2147483647i32,
-        LMSHigh = 3i32,
-        LMSHighTop = 4i32,
+        Off = 0i32,
         LMSLow = 1i32,
         LMSMedium = 2i32,
-        Off = 0i32,
+        LMSHigh = 3i32,
+        LMSHighTop = 4i32,
+        EnumSize = 2147483647i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+TrackedKeyboardFlags")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/TrackedKeyboardFlags")]
     enum OVRPlugin_TrackedKeyboardFlags: i32 {
-        Connected = 8i32,
         Exists = 1i32,
         Local = 2i32,
         Remote = 4i32,
+        Connected = 8i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+TrackedKeyboardPresentationStyles")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/TrackedKeyboardPresentationStyles")]
     enum OVRPlugin_TrackedKeyboardPresentationStyles: i32 {
-        MR = 2i32,
-        Opaque = 1i32,
         Unknown = 0i32,
+        Opaque = 1i32,
+        MR = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+TrackedKeyboardQueryFlags")]
@@ -5743,31 +5893,31 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/Tracker")]
     enum OVRPlugin_Tracker: i32 {
+        Zero = 0i32,
+        One = 1i32,
+        Two = 2i32,
+        Three = 3i32,
         Count = 4i32,
         None = -1i32,
-        One = 1i32,
-        Three = 3i32,
-        Two = 2i32,
-        Zero = 0i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+TrackingConfidence")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/TrackingConfidence")]
     enum OVRPlugin_TrackingConfidence: i32 {
-        High = 1065353216i32,
         Low = 0i32,
+        High = 1065353216i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+TrackingOrigin")]
 cordl_type! {
     #[il2cpp("", "OVRPlugin/TrackingOrigin")]
     enum OVRPlugin_TrackingOrigin: i32 {
-        Count = 5i32,
         EyeLevel = 0i32,
         FloorLevel = 1i32,
         Stage = 2i32,
         View = 4i32,
+        Count = 5i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+TriangleMeshInternal")]
@@ -5917,16 +6067,16 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/VirtualKeyboardInputSource")]
     enum OVRPlugin_VirtualKeyboardInputSource: i32 {
-        ControllerDirectLeft = 5i32,
-        ControllerDirectRight = 6i32,
+        Invalid = 0i32,
         ControllerRayLeft = 1i32,
         ControllerRayRight = 2i32,
-        EnumSize = 2147483647i32,
-        HandDirectIndexTipLeft = 7i32,
-        HandDirectIndexTipRight = 8i32,
         HandRayLeft = 3i32,
         HandRayRight = 4i32,
-        Invalid = 0i32,
+        ControllerDirectLeft = 5i32,
+        ControllerDirectRight = 6i32,
+        HandDirectIndexTipLeft = 7i32,
+        HandDirectIndexTipRight = 8i32,
+        EnumSize = 2147483647i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+VirtualKeyboardInputStateFlags")]
@@ -5953,8 +6103,8 @@ cordl_type! {
     #[il2cpp("", "OVRPlugin/VirtualKeyboardLocationType")]
     enum OVRPlugin_VirtualKeyboardLocationType: i32 {
         Custom = 0i32,
-        Direct = 2i32,
         Far = 1i32,
+        Direct = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_OVRPlugin+VirtualKeyboardModelAnimationState")]
@@ -6074,10 +6224,10 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "OVRPlugin/XrApi")]
     enum OVRPlugin_XrApi: i32 {
-        CAPI = 1i32,
-        EnumSize = 2147483647i32,
-        OpenXR = 3i32,
         Unknown = 0i32,
+        CAPI = 1i32,
         VRAPI = 2i32,
+        OpenXR = 3i32,
+        EnumSize = 2147483647i32,
     }
 }

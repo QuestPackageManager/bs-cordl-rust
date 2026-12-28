@@ -482,37 +482,37 @@ cordl_type! {
     #[il2cpp("Unity.Burst.Intrinsics", "X86/Avx/CMP")]
     enum X86_Avx_CMP: i32 {
         EQ_OQ = 0i32,
-        EQ_OS = 16i32,
-        EQ_UQ = 8i32,
-        EQ_US = 24i32,
-        FALSE_OQ = 11i32,
-        FALSE_OS = 27i32,
-        GE_OQ = 29i32,
-        GE_OS = 13i32,
-        GT_OQ = 30i32,
-        GT_OS = 14i32,
-        LE_OQ = 18i32,
-        LE_OS = 2i32,
-        LT_OQ = 17i32,
         LT_OS = 1i32,
-        NEQ_OQ = 12i32,
-        NEQ_OS = 28i32,
-        NEQ_UQ = 4i32,
-        NEQ_US = 20i32,
-        NGE_UQ = 25i32,
-        NGE_US = 9i32,
-        NGT_UQ = 26i32,
-        NGT_US = 10i32,
-        NLE_UQ = 22i32,
-        NLE_US = 6i32,
-        NLT_UQ = 21i32,
-        NLT_US = 5i32,
-        ORD_Q = 7i32,
-        ORD_S = 23i32,
-        TRUE_UQ = 15i32,
-        TRUE_US = 31i32,
+        LE_OS = 2i32,
         UNORD_Q = 3i32,
+        NEQ_UQ = 4i32,
+        NLT_US = 5i32,
+        NLE_US = 6i32,
+        ORD_Q = 7i32,
+        EQ_UQ = 8i32,
+        NGE_US = 9i32,
+        NGT_US = 10i32,
+        FALSE_OQ = 11i32,
+        NEQ_OQ = 12i32,
+        GE_OS = 13i32,
+        GT_OS = 14i32,
+        TRUE_UQ = 15i32,
+        EQ_OS = 16i32,
+        LT_OQ = 17i32,
+        LE_OQ = 18i32,
         UNORD_S = 19i32,
+        NEQ_US = 20i32,
+        NLT_UQ = 21i32,
+        NLE_UQ = 22i32,
+        ORD_S = 23i32,
+        EQ_US = 24i32,
+        NGE_UQ = 25i32,
+        NGT_UQ = 26i32,
+        FALSE_OS = 27i32,
+        NEQ_OS = 28i32,
+        GE_OQ = 29i32,
+        GT_OQ = 30i32,
+        TRUE_US = 31i32,
     }
 }
 #[cfg(feature = "cordl_class_Unity+Burst+Intrinsics+X86+Bmi1")]
@@ -680,32 +680,38 @@ cordl_type! {
         fields {
             __cordl_padding: crate::__cordl::Padding<4, u32>,
         }
+        accessors {
+            safe fn f, set_f: f32 = 0x0;
+            safe fn u, set_u: u32 = 0x0;
+        }
     }
 }
 #[cfg(feature = "cordl_class_Unity+Burst+Intrinsics+X86+MXCSRBits")]
 cordl_type! {
     #[il2cpp("Unity.Burst.Intrinsics", "X86/MXCSRBits")]
     enum X86_MXCSRBits: i32 {
-        DenormalFlag = 2i32,
-        DenormalOperationMask = 256i32,
-        DenormalsAreZeroes = 64i32,
-        DivideByZeroFlag = 4i32,
-        DivideByZeroMask = 512i32,
-        ExceptionMask = 8064i32,
-        FlagMask = 63i32,
-        FlushToZero = 32768i32,
-        InvalidOperationFlag = 1i32,
-        InvalidOperationMask = 128i32,
-        OverflowFlag = 8i32,
-        OverflowMask = 1024i32,
-        PrecisionFlag = 32i32,
-        PrecisionMask = 4096i32,
-        RoundDown = 8192i32,
         RoundToNearest = 0i32,
-        RoundTowardZero = 24576i32,
-        RoundUp = 16384i32,
+        InvalidOperationFlag = 1i32,
+        DenormalFlag = 2i32,
+        DivideByZeroFlag = 4i32,
+        OverflowFlag = 8i32,
         UnderflowFlag = 16i32,
+        PrecisionFlag = 32i32,
+        FlagMask = 63i32,
+        DenormalsAreZeroes = 64i32,
+        InvalidOperationMask = 128i32,
+        DenormalOperationMask = 256i32,
+        DivideByZeroMask = 512i32,
+        OverflowMask = 1024i32,
         UnderflowMask = 2048i32,
+        PrecisionMask = 4096i32,
+        ExceptionMask = 8064i32,
+        RoundDown = 8192i32,
+        RoundUp = 16384i32,
+        RoundTowardZero = 24576i32,
+        FlushToZero = 32768i32,
+        ;
+        RoundingControlMask = RoundTowardZero,
     }
 }
 #[cfg(feature = "cordl_class_Unity+Burst+Intrinsics+X86+Popcnt")]
@@ -723,16 +729,25 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Unity.Burst.Intrinsics", "X86/RoundingMode")]
     enum X86_RoundingMode: i32 {
-        FROUND_CEIL = 2i32,
-        FROUND_CEIL_NOEXC = 10i32,
-        FROUND_CUR_DIRECTION = 4i32,
-        FROUND_FLOOR = 1i32,
-        FROUND_FLOOR_NOEXC = 9i32,
-        FROUND_NEARBYINT = 12i32,
         FROUND_NINT = 0i32,
-        FROUND_NINT_NOEXC = 8i32,
+        FROUND_FLOOR = 1i32,
+        FROUND_CEIL = 2i32,
         FROUND_TO_ZERO = 3i32,
+        FROUND_CUR_DIRECTION = 4i32,
+        FROUND_NINT_NOEXC = 8i32,
+        FROUND_FLOOR_NOEXC = 9i32,
+        FROUND_CEIL_NOEXC = 10i32,
         FROUND_TRUNC_NOEXC = 11i32,
+        FROUND_NEARBYINT = 12i32,
+        ;
+        FROUND_RAISE_EXC = FROUND_NINT,
+        FROUND_TO_NEAREST_INT = FROUND_NINT,
+        FROUND_TO_NEG_INF = FROUND_FLOOR,
+        FROUND_TO_POS_INF = FROUND_CEIL,
+        FROUND_TRUNC = FROUND_TO_ZERO,
+        FROUND_RINT = FROUND_CUR_DIRECTION,
+        FROUND_NO_EXC = FROUND_NINT_NOEXC,
+        FROUND_RINT_NOEXC = FROUND_NEARBYINT,
     }
 }
 #[cfg(feature = "cordl_class_Unity+Burst+Intrinsics+X86+RoundingScope")]
@@ -1192,16 +1207,22 @@ cordl_type! {
     #[il2cpp("Unity.Burst.Intrinsics", "X86/Sse4_2/SIDD")]
     enum X86_Sse4_2_SIDD: i32 {
         BIT_MASK = 0i32,
-        CMP_EQUAL_EACH = 8i32,
-        CMP_EQUAL_ORDERED = 12i32,
-        CMP_RANGES = 4i32,
-        MASKED_NEGATIVE_POLARITY = 48i32,
-        MASKED_POSITIVE_POLARITY = 32i32,
-        MOST_SIGNIFICANT = 64i32,
-        NEGATIVE_POLARITY = 16i32,
+        UWORD_OPS = 1i32,
         SBYTE_OPS = 2i32,
         SWORD_OPS = 3i32,
-        UWORD_OPS = 1i32,
+        CMP_RANGES = 4i32,
+        CMP_EQUAL_EACH = 8i32,
+        CMP_EQUAL_ORDERED = 12i32,
+        NEGATIVE_POLARITY = 16i32,
+        MASKED_POSITIVE_POLARITY = 32i32,
+        MASKED_NEGATIVE_POLARITY = 48i32,
+        MOST_SIGNIFICANT = 64i32,
+        ;
+        CMP_EQUAL_ANY = BIT_MASK,
+        LEAST_SIGNIFICANT = BIT_MASK,
+        POSITIVE_POLARITY = BIT_MASK,
+        UBYTE_OPS = BIT_MASK,
+        UNIT_MASK = MOST_SIGNIFICANT,
     }
 }
 #[cfg(feature = "cordl_class_Unity+Burst+Intrinsics+X86+Sse4_2+StrBoolArray")]

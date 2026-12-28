@@ -57,8 +57,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements.Layout", "LayoutManager/SharedManagerState")]
     enum LayoutManager_SharedManagerState: i32 {
+        Uninitialized = 0i32,
         Initialized = 1i32,
         Shutdown = 2i32,
-        Uninitialized = 0i32,
     }
 }

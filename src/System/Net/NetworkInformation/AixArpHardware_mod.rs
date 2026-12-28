@@ -3,11 +3,11 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Net.NetworkInformation", "AixArpHardware")]
     enum AixArpHardware: i32 {
-        ATM = 37i32,
         ETHER = 6i32,
         FDDI = 15i32,
-        LOOPBACK = 24i32,
         PPP = 23i32,
+        LOOPBACK = 24i32,
         SLIP = 28i32,
+        ATM = 37i32,
     }
 }

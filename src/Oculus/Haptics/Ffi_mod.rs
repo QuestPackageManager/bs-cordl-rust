@@ -68,9 +68,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Oculus.Haptics", "Ffi/Controller")]
     enum Ffi_Controller: i32 {
-        Both = 2i32,
         Left = 0i32,
         Right = 1i32,
+        Both = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_Oculus+Haptics+Ffi+HapticsSdkPlayCallback")]
@@ -103,11 +103,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Oculus.Haptics", "Ffi/LogLevel")]
     enum Ffi_LogLevel: i32 {
-        Debug = 1i32,
-        Error = 4i32,
-        Info = 2i32,
         Trace = 0i32,
+        Debug = 1i32,
+        Info = 2i32,
         Warn = 3i32,
+        Error = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_Oculus+Haptics+Ffi+NullBackendStatistics")]
@@ -124,23 +124,23 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("Oculus.Haptics", "Ffi/Result")]
     enum Ffi_Result: i32 {
+        Success = 0i32,
+        PlayerInvalidSeekPosition = -16i32,
+        InvalidPlayCallbackPointer = -15i32,
+        NoClipLoaded = -14i32,
+        PlayerInvalidPriority = -13i32,
+        PlayerInvalidFrequencyShift = -12i32,
+        PlayerInvalidAmplitude = -11i32,
+        PlayerIdInvalid = -10i32,
         ClipIdInvalid = -9i32,
         CreatePlayerFailed = -8i32,
-        Error = -1i32,
-        InstanceAlreadyInitialized = -3i32,
-        InstanceAlreadyUninitialized = -4i32,
-        InstanceInitializationFailed = -2i32,
-        InstanceNotInitialized = -5i32,
-        InvalidPlayCallbackPointer = -15i32,
-        InvalidUtf8 = -6i32,
         LoadClipFailed = -7i32,
-        NoClipLoaded = -14i32,
-        PlayerIdInvalid = -10i32,
-        PlayerInvalidAmplitude = -11i32,
-        PlayerInvalidFrequencyShift = -12i32,
-        PlayerInvalidPriority = -13i32,
-        PlayerInvalidSeekPosition = -16i32,
-        Success = 0i32,
+        InvalidUtf8 = -6i32,
+        InstanceNotInitialized = -5i32,
+        InstanceAlreadyUninitialized = -4i32,
+        InstanceAlreadyInitialized = -3i32,
+        InstanceInitializationFailed = -2i32,
+        Error = -1i32,
     }
 }
 #[cfg(feature = "cordl_class_Oculus+Haptics+Ffi+SdkVersion")]

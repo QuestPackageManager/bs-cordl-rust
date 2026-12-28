@@ -22,13 +22,13 @@ cordl_type! {
     #[il2cpp("", "BeatmapDataStats/Events")]
     enum BeatmapDataStats_Events: i32 {
         BPM = 0i32,
+        JumpSpeed = 1i32,
         Basic = 2i32,
         Boost = 3i32,
         Color = 4i32,
-        FX = 7i32,
-        JumpSpeed = 1i32,
         Rotation = 5i32,
         Translation = 6i32,
+        FX = 7i32,
     }
 }
 #[cfg(feature = "cordl_class_BeatmapDataStats+Objects")]
@@ -36,7 +36,7 @@ cordl_type! {
     #[il2cpp("", "BeatmapDataStats/Objects")]
     enum BeatmapDataStats_Objects: i32 {
         Notes = 0i32,
-        Obstacles = 2i32,
         Sliders = 1i32,
+        Obstacles = 2i32,
     }
 }

@@ -162,9 +162,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "ScrollRect/MovementType")]
     enum ScrollRect_MovementType: i32 {
-        Clamped = 2i32,
-        Elastic = 1i32,
         Unrestricted = 0i32,
+        Elastic = 1i32,
+        Clamped = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UI+ScrollRect+ScrollRectEvent")]
@@ -181,8 +181,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "ScrollRect/ScrollbarVisibility")]
     enum ScrollRect_ScrollbarVisibility: i32 {
+        Permanent = 0i32,
         AutoHide = 1i32,
         AutoHideAndExpandViewport = 2i32,
-        Permanent = 0i32,
     }
 }

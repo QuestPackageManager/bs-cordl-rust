@@ -114,11 +114,11 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "STP/HistoryTextureType")]
     enum STP_HistoryTextureType: i32 {
-        Convergence = 2i32,
-        Count = 4i32,
         DepthMotion = 0i32,
-        Feedback = 3i32,
         Luma = 1i32,
+        Convergence = 2i32,
+        Feedback = 3i32,
+        Count = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+Rendering+STP+HistoryUpdateInfo")]
@@ -173,8 +173,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.Rendering", "STP/ProfileId")]
     enum STP_ProfileId: i32 {
-        StpPreTaa = 1i32,
         StpSetup = 0i32,
+        StpPreTaa = 1i32,
         StpTaa = 2i32,
     }
 }

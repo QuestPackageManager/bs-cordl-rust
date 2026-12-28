@@ -6,8 +6,11 @@ cordl_type! {
         consts {
             kGraphicsSettingsPath: &'static str = "GraphicsSettings.json";
             kLegacySettingsPath: &'static str = "settings.cfg";
+            kLegacyV2StoragePreference: crate::GlobalNamespace::StoragePreference = <crate::GlobalNamespace::StoragePreference>::Local;
             kMainSettingsPath: &'static str = "MainSettings.json";
             kSettingsPath: &'static str = "settings.ini";
+            kStorageLoadPreference: crate::GlobalNamespace::StoragePreference = <crate::GlobalNamespace::StoragePreference>::Local;
+            kStorageSavePreference: crate::GlobalNamespace::StoragePreference = <crate::GlobalNamespace::StoragePreference>::Local;
         }
         methods {
             static fn Decode(settings: __il::ByRefMut<crate::BeatSaber::Settings::Settings>, text: __il::Gc<__il::Il2CppString>) -> bool;

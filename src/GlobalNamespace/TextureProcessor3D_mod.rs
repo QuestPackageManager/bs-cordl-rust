@@ -169,17 +169,17 @@ cordl_type! {
     #[il2cpp("", "TextureProcessor3D/ComputeKernel")]
     enum TextureProcessor3D_ComputeKernel: i32 {
         Constant = 0i32,
-        CylindricalWave = 3i32,
-        PerlinNoise3D = 5i32,
-        PlanarWave = 2i32,
-        Ramp3D = 6i32,
-        RectRipple = 9i32,
-        SphericalWave = 4i32,
-        SplitPlane = 7i32,
         Texture = 1i32,
-        TextureMaskAdd = 11i32,
-        TextureMaskMult = 10i32,
+        PlanarWave = 2i32,
+        CylindricalWave = 3i32,
+        SphericalWave = 4i32,
+        PerlinNoise3D = 5i32,
+        Ramp3D = 6i32,
+        SplitPlane = 7i32,
         WaveRipple = 8i32,
+        RectRipple = 9i32,
+        TextureMaskMult = 10i32,
+        TextureMaskAdd = 11i32,
     }
 }
 #[cfg(feature = "cordl_class_TextureProcessor3D+MotionPreset")]

@@ -45,9 +45,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UIElements", "PanelInputConfiguration/PanelInputRedirection")]
     enum PanelInputConfiguration_PanelInputRedirection: i32 {
-        Always = 2i32,
         AutoSwitch = 0i32,
         Never = 1i32,
+        Always = 2i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UIElements+PanelInputConfiguration+Settings")]

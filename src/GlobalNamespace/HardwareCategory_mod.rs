@@ -3,11 +3,11 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("", "HardwareCategory")]
     enum HardwareCategory: i32 {
-        MobileGPU = 5i32,
+        Standalone = 0i32,
         Quest1 = 1i32,
         Quest2 = 2i32,
         Quest3 = 3i32,
         QuestPro = 4i32,
-        Standalone = 0i32,
+        MobileGPU = 5i32,
     }
 }

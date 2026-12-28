@@ -8,6 +8,9 @@ cordl_type! {
             crate::System::Runtime::InteropServices::_Module,
             crate::System::Runtime::Serialization::ISerializable,
         }
+        consts {
+            DefaultLookup: i32 = 28i32;
+        }
         methods {
             virtual(0) fn Equals(o: __il::Gc<__il::Il2CppObject>) -> bool;
             static fn FilterTypeNameIgnoreCaseImpl(cls: __il::Gc<crate::System::Type>, filterCriteria: __il::Gc<__il::Il2CppObject>) -> bool;

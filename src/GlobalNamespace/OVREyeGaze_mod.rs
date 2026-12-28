@@ -16,6 +16,9 @@ cordl_type! {
             pub _viewTransform: __il::Gc<crate::UnityEngine::Transform>,
             pub _onPermissionGranted: __il::Gc<crate::System::Action_1<__il::Gc<__il::Il2CppString>>>,
         }
+        consts {
+            EyeTrackingPermission: crate::GlobalNamespace::OVRPermissionsRequester_Permission = <crate::GlobalNamespace::OVRPermissionsRequester_Permission>::EyeTracking;
+        }
         types {
             #[cfg(feature = "OVREyeGaze+EyeId")]
             pub EyeId = crate::GlobalNamespace::OVREyeGaze_EyeId;
@@ -54,7 +57,7 @@ cordl_type! {
     #[il2cpp("", "OVREyeGaze/EyeTrackingMode")]
     enum OVREyeGaze_EyeTrackingMode: i32 {
         HeadSpace = 0i32,
-        TrackingSpace = 2i32,
         WorldSpace = 1i32,
+        TrackingSpace = 2i32,
     }
 }

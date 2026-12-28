@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.IO.Compression", "CompressionLevel")]
     enum CompressionLevel: i32 {
+        Optimal = 0i32,
         Fastest = 1i32,
         NoCompression = 2i32,
-        Optimal = 0i32,
     }
 }

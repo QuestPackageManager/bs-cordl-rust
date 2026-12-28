@@ -106,20 +106,20 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Selectable/SelectionState")]
     enum Selectable_SelectionState: i32 {
-        Disabled = 4i32,
-        Highlighted = 1i32,
         Normal = 0i32,
+        Highlighted = 1i32,
         Pressed = 2i32,
         Selected = 3i32,
+        Disabled = 4i32,
     }
 }
 #[cfg(feature = "cordl_class_UnityEngine+UI+Selectable+Transition")]
 cordl_type! {
     #[il2cpp("UnityEngine.UI", "Selectable/Transition")]
     enum Selectable_Transition: i32 {
-        Animation = 3i32,
-        ColorTint = 1i32,
         None = 0i32,
+        ColorTint = 1i32,
         SpriteSwap = 2i32,
+        Animation = 3i32,
     }
 }

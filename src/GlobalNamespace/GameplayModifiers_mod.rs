@@ -89,8 +89,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("", "GameplayModifiers/SongSpeed")]
     enum GameplayModifiers_SongSpeed: i32 {
-        Faster = 1i32,
         Normal = 0i32,
+        Faster = 1i32,
         Slower = 2i32,
         SuperFast = 3i32,
     }

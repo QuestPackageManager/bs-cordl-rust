@@ -27,8 +27,8 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("BGLib.AppFlow.Initialization", "AsyncLoader/SynchronizationStep")]
     enum AsyncLoader_SynchronizationStep: i32 {
-        AfterAsyncInstallers = 2i32,
         PreloadStep1 = 0i32,
         PreloadStep2 = 1i32,
+        AfterAsyncInstallers = 2i32,
     }
 }

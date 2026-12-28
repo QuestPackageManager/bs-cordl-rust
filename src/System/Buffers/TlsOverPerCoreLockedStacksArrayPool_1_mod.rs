@@ -52,9 +52,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Buffers", "TlsOverPerCoreLockedStacksArrayPool`1/MemoryPressure")]
     enum TlsOverPerCoreLockedStacksArrayPool_1_MemoryPressure<T>: i32 {
-        High = 2i32,
         Low = 0i32,
         Medium = 1i32,
+        High = 2i32,
     }
 }
 #[cfg(

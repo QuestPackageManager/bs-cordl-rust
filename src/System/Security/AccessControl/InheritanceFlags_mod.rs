@@ -3,8 +3,8 @@ use crate::__cordl::prelude::*;
 cordl_type! {
     #[il2cpp("System.Security.AccessControl", "InheritanceFlags")]
     enum InheritanceFlags: i32 {
-        ContainerInherit = 1i32,
         None = 0i32,
+        ContainerInherit = 1i32,
         ObjectInherit = 2i32,
     }
 }

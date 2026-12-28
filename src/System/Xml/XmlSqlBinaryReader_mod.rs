@@ -315,15 +315,15 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "XmlSqlBinaryReader/ScanState")]
     enum XmlSqlBinaryReader_ScanState: i32 {
+        Doc = 0i32,
+        XmlText = 1i32,
         Attr = 2i32,
         AttrVal = 3i32,
         AttrValPseudoValue = 4i32,
-        Closed = 8i32,
-        Doc = 0i32,
-        _cordl_EOF = 7i32,
-        Error = 6i32,
         Init = 5i32,
-        XmlText = 1i32,
+        Error = 6i32,
+        _cordl_EOF = 7i32 => "EOF",
+        Closed = 8i32,
     }
 }
 #[cfg(feature = "cordl_class_System+Xml+XmlSqlBinaryReader+SymbolTables")]

@@ -48,9 +48,9 @@ cordl_type! {
 cordl_type! {
     #[il2cpp("System.Xml", "StringHandle/StringHandleType")]
     enum StringHandle_StringHandleType: i32 {
-        ConstString = 3i32,
         Dictionary = 0i32,
-        EscapedUTF8 = 2i32,
         UTF8 = 1i32,
+        EscapedUTF8 = 2i32,
+        ConstString = 3i32,
     }
 }
